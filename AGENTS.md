@@ -25,7 +25,7 @@ The files are in data/<table>/<BE|NL|DE>.parquet and in clusters/. Read one by a
 
 ```python
 import pandas as pd
-base = "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/"
+base = "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/"
 pd.read_parquet(base + "clusters/bridges_BE.parquet")          # one row per bridge
 pd.read_parquet(base + "clusters/bridge_members_BE.parquet")   # every record that belongs to a bridge
 pd.read_parquet(base + "data/crashes/BE.parquet")              # data/<table>/<country>.parquet

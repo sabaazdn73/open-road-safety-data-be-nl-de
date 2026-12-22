@@ -161,11 +161,11 @@ https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ shows the bridges i
 
 ### One file by address
 
-Every file has a fixed address under the tag v1.0.0. [files.json](files.json) lists all files with their address, size, number of rows and SHA-256 value.
+Every file has an address on the branch main. [files.json](files.json) lists all files with their address, size, number of rows and SHA-256 value.
 
 ```python
 import pandas as pd
-base = "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/"
+base = "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/"
 bridges = pd.read_parquet(base + "clusters/bridges_BE.parquet")
 crashes = pd.read_parquet(base + "data/crashes/BE.parquet", columns=["crash_id", "year", "severity", "lon", "lat", "nuts3"])
 ```
@@ -174,7 +174,7 @@ crashes = pd.read_parquet(base + "data/crashes/BE.parquet", columns=["crash_id",
 -- DuckDB
 INSTALL httpfs; LOAD httpfs;
 SELECT nuts3, count(*) AS bridges
-FROM 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/clusters/bridges_DE.parquet'
+FROM 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_DE.parquet'
 WHERE condition_value >= 3.0 GROUP BY nuts3 ORDER BY bridges DESC;
 ```
 
