@@ -1,6 +1,6 @@
 # Data dictionary
 
-Every table has one Parquet file per country in data/<table>/ (after `python code/download.py`; the list of files with their addresses is in files.json). Empty cells mean that the source gives no value. The share of filled cells is given per country.
+Every table has one Parquet file per country in data/<table>/ (the list of files with their addresses is in files.json). Empty cells mean that the source gives no value. The share of filled cells is given per country.
 
 ## bridges
 

@@ -21,17 +21,17 @@ A dataset, not a model. Open records of bridges, road works, crashes, traffic co
 
 ## Reading the data
 
-The files are not in the git tree. They are assets of release v1.0.0. Read one by address, or fetch them with `python code/download.py` (options in its first lines).
+The files are in data/<table>/<BE|NL|DE>.parquet and in clusters/. Read one by address, clone the repository, or fetch single tables with `python code/download.py` (options in its first lines).
 
 ```python
 import pandas as pd
-base = "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/"
-pd.read_parquet(base + "cluster_bridges_BE.parquet")       # one row per bridge
-pd.read_parquet(base + "cluster_bridge_members_BE.parquet")  # every record that belongs to a bridge
-pd.read_parquet(base + "crashes_BE.parquet")                # table <name>_<country>.parquet
+base = "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/"
+pd.read_parquet(base + "clusters/bridges_BE.parquet")          # one row per bridge
+pd.read_parquet(base + "clusters/bridge_members_BE.parquet")   # every record that belongs to a bridge
+pd.read_parquet(base + "data/crashes/BE.parquet")              # data/<table>/<country>.parquet
 ```
 
-File names: tables are `<table>_<BE|NL|DE>.parquet` (bridges, works, crashes, count_sites, counts, links, limit_signs, pavement_surface, detours, dangerous_points, safety_measures). Clusters are `cluster_bridges_`, `cluster_bridge_members_`, `cluster_roads_<country>.parquet` and `cluster_works_sites_BE.parquet`. Not every table exists for every country: check files.json.
+Tables: bridges, works, crashes, count_sites, counts, links, limit_signs, pavement_surface, detours, dangerous_points, safety_measures. Clusters: bridges_<country>, bridge_members_<country>, roads_<country> and works_sites_BE. Not every table exists for every country: check files.json.
 
 For the data of one place use `python code/extract.py` (region, circle, rectangle, bridge or road number). It needs the files on disk.
 
@@ -40,7 +40,7 @@ For the data of one place use `python code/extract.py` (region, circle, rectangl
 - Every record: country, nuts3 (region, NUTS 2024 level 3), lon, lat (WGS 84), source_id (key of CATALOGUE.csv), source_key (identifier in the source).
 - Table keys: bridge_id, work_id, crash_id, site_id, link_id, sign_id, surface_id, detour_id, point_id, measure_id.
 - Bridge cluster: cluster_id (BR-<country>-<number>). bridge_members links a cluster to records of any table: fields table, record_id, relation, distance_m, theme.
-- crashes.link_id points to links.link_id. counts.site_id points to count_sites.site_id. works.site_key groups the periods of one works site; cluster_works_sites_BE has one row per site_key.
+- crashes.link_id points to links.link_id. counts.site_id points to count_sites.site_id. works.site_key groups the periods of one works site; clusters/works_sites_BE.parquet has one row per site_key.
 - Road numbers of Belgium have five characters: N2 is N0020, N80 is N0800, A13 is A0130.
 
 ## Rules when you answer with these data

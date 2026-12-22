@@ -11,8 +11,8 @@
 
 ## Data
 
-- [Release v1.0.0](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/tag/v1.0.0): 35 Parquet files, about 310 MB
-- File address: https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/<file>, for example crashes_BE.parquet or cluster_bridges_DE.parquet
+- 35 Parquet files, about 310 MB, in [data/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/data) and [clusters/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/clusters)
+- File address: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/<path>, for example data/crashes/BE.parquet or clusters/bridges_DE.parquet
 - [regions.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/regions.csv): records per region
 - [Map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/): bridges, works, crashes, counting places and limit signs, with downloads per region or around a point
 

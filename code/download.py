@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Fetch the tables of the dataset from the release page into data/ and clusters/.
+"""Fetch tables of the dataset by address into data/ and clusters/, for use without a clone of the repository.
 
   python download.py                       all files (about 310 MB)
   python download.py crashes works         only these tables
