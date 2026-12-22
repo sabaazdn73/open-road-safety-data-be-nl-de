@@ -21,7 +21,7 @@ if cc == 'BE':
     u1, u2 = c.CD_ROAD_USR_TYPE1, c.CD_ROAD_USR_TYPE2
     has = lambda *k: (u1.isin(k) | u2.isin(k)).astype('int8')
     d = pd.DataFrame(dict(crash_id=['BE%06d' % (i + 1) for i in range(len(c))], municipality_code=c.CD_NIS, municipality=np.where(c.TX_RGN_COLLISION_NL.str.contains('Waals'), c.TX_MUNTY_COLLISION_FR, c.TX_MUNTY_COLLISION_NL),
-        year=c.DT_YEAR_COLLISION.astype('int16'), month=c.DT_MONTH_COLLISION.astype('int8'), weekday=c.CD_DAY_OF_WEEK.astype('int8'), hour=pd.to_numeric(c.DT_TIME, errors='coerce').astype('Int8'),
+        year=c.DT_YEAR_COLLISION.astype('int16'), month=c.DT_MONTH_COLLISION.astype('int8'), weekday=c.CD_DAY_OF_WEEK.astype('int8'), hour=pd.to_numeric(c.DT_TIME, errors='coerce').where(lambda v: v <= 23).astype('Int8'),
         severity=c.CD_CLASS_ACCIDENTS.map({'1': 'fatal', '2': 'fatal', '3': 'serious', '4': 'slight'}), pedestrian=has('08'), bicycle=has('03'), motorcycle_moped=has('06', '07'), car=has('09'), goods_vehicle=has('04', '05'),
         junction=c.CD_CROSSWAY.map({'1': 'yes', '2': 'no'}), collision=many('CD_COLLISION_TYPE', 'coll'), light=c.CD_LIGHT_CONDITION.map({'1': 'day', '2': 'twilight', '3': 'dark', '4': 'dark', '5': 'dark'}),
         surface=many('CD_ROAD_CONDITION', 'surface'), weather=many('CD_WEATHER', 'weather'), built_up=c.CD_BUILD_UP_AREA.map({'1': 'yes', '2': 'no'}), road_type=many('CD_ROAD_TYPE', 'road'),
