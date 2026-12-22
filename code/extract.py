@@ -2,7 +2,9 @@
 """Take the data of any place out of the dataset.
 
 Examples
-  python extract.py --region BE211 --out antwerp                    all tables of one NUTS 3 region (codes in data/regions.csv)
+  python extract.py --region BE211 --out antwerp                    all tables of one region, by its NUTS code of any level: BE211 (arrondissement), BE22 (province), BE2 (Flanders), NL (country)
+  python extract.py --region Hasselt --out hasselt                  or by its name. A name of several regions, such as Limburg, is answered with the list of their codes
+  python extract.py --find limburg                                  list the regions whose name holds a word. Codes and names: data/regions.csv and data/region_groups.csv
   python extract.py --near 4.4025 51.2194 --km 2 --out point        everything within 2 km of a point (longitude latitude)
   python extract.py --bbox 4.3 51.15 4.5 51.3 --out box             everything in a rectangle
   python extract.py --bridge BR-BE-000181 --out one_bridge          every record of one bridge cluster, with the rule and the distance of each relation
@@ -10,17 +12,40 @@ Examples
 Options: --tables crashes works    only these tables        --format csv | parquet | gpkg
 Needs pandas and pyarrow. gpkg also needs geopandas.
 """
-import argparse, os, sys, glob
+import argparse, os, re, sys, glob, unicodedata
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TABLES = ['bridges', 'works', 'crashes', 'count_sites', 'counts', 'counts_hourly', 'limit_signs', 'dangerous_points', 'safety_measures', 'pavement_surface', 'detours', 'links']
 KEY = dict(bridges='bridge_id', works='work_id', crashes='crash_id', count_sites='site_id', limit_signs='sign_id', dangerous_points='point_id', safety_measures='measure_id', pavement_surface='surface_id', detours='detour_id', links='link_id')
 def read(table, cc, filters=None): return pd.read_parquet(f'{HERE}/data/{table}/{cc}.parquet', filters=filters)
 def km(lon, lat, x, y): return 111.32 * np.hypot((lon - x) * np.cos(np.radians(y)), lat - y)
+def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', str(s).lower()) if not unicodedata.combining(c)).strip()
+def plain(s): return re.sub(r'(^|/)\s*(arr\. |prov\. )(de )?', r'\1', re.sub(r' \((be|nl|de)\)$', '', norm(s)))
+def region_table():
+    """Every region of every level: code, level, country, name and the words by which it is found."""
+    r = pd.read_csv(f'{HERE}/data/regions.csv', dtype=str); g = pd.read_csv(f'{HERE}/data/region_groups.csv', dtype=str).fillna('')
+    t = pd.concat([pd.DataFrame(dict(code=g.code, level=g.level.astype(int), country=g.country, name=g.name, words=g.search_words)), pd.DataFrame(dict(code=r.nuts3, level=3, country=r.country, name=r.region, words=''))], ignore_index=True)
+    t['keys'] = [sorted({plain(n)} | set(plain(n).split('/')) | {norm(w) for w in ws.split(';') if w.strip()}) for n, ws in zip(t.name, t.words)]; return t, sorted(r.nuts3)
+def regions_of(words):
+    """NUTS 3 codes for codes of any level (BE, BE2, BE22, BE224) or names (Hasselt, Flanders, Zuid-Limburg)."""
+    t, n3 = region_table(); codes = set(t.code); out = []
+    for w in words:
+        if w.upper() in codes: c = w.upper()
+        else:
+            h = t[[norm(w) in k for k in t['keys']]]
+            if len(h) > 1 and len({tuple(x for x in n3 if x.startswith(c)) for c in h.code}) == 1: h = h.sort_values('level').head(1)   # one area with a code on several levels, such as Berlin
+            if len(h) != 1: sys.exit((f'"{w}" is the name of {len(h)} regions. Give the code:\n' + h[['code', 'level', 'country', 'name']].to_string(index=False)) if len(h) else f'No region is called "{w}". Try: python extract.py --find {w}')
+            c = h.code.iloc[0]
+        out += [x for x in n3 if x.startswith(c)]
+    return sorted(set(out))
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); g = p.add_mutually_exclusive_group(required=True)
-    g.add_argument('--region', nargs='+'); g.add_argument('--country'); g.add_argument('--near', nargs=2, type=float); g.add_argument('--bbox', nargs=4, type=float); g.add_argument('--bridge'); g.add_argument('--road')
-    p.add_argument('--km', type=float, default=1); p.add_argument('--tables', nargs='+', choices=TABLES); p.add_argument('--format', default='csv', choices=['csv', 'parquet', 'gpkg']); p.add_argument('--out', required=True); a = p.parse_args()
+    g.add_argument('--region', nargs='+'); g.add_argument('--find'); g.add_argument('--country'); g.add_argument('--near', nargs=2, type=float); g.add_argument('--bbox', nargs=4, type=float); g.add_argument('--bridge'); g.add_argument('--road')
+    p.add_argument('--km', type=float, default=1); p.add_argument('--tables', nargs='+', choices=TABLES); p.add_argument('--format', default='csv', choices=['csv', 'parquet', 'gpkg']); p.add_argument('--out'); a = p.parse_args()
+    if a.find:
+        t, _ = region_table(); q = norm(a.find); h = t[[any(q in k for k in ks) for ks in t['keys']]].sort_values(['level', 'code']); print(h[['code', 'level', 'country', 'name']].to_string(index=False) if len(h) else 'No region found'); return
+    if not a.out: p.error('--out is needed')
+    if a.region: a.region = regions_of(a.region)
     os.makedirs(a.out, exist_ok=True); out = {}; want = a.tables or TABLES
     if a.bridge:
         cc = a.bridge.split('-')[1]; h = pd.read_parquet(f'{HERE}/clusters/bridges_{cc}.parquet'); h = h[h.cluster_id == a.bridge]

@@ -15,6 +15,7 @@ The scripts in code/ read the source files from the folder raw/ (or the folder n
 | bridges.py | raw_be_nl_de/de_bast_bridges/de_bridges_bast_esri_2026-11.json |
 | clusters_roads.py | map/be_awv_beheersegmenten.csv |
 | common.py | boundaries/nuts3_2024_be_de_nl_lu.geojson |
+| region_groups.py | boundaries/NUTS_AT_2024.csv (names of all NUTS levels, from https://gisco-services.ec.europa.eu/distribution/v2/nuts/csv/) |
 | counts.py | awv_counts_2007_2016/telposten_hourly_2007_2016.csv |
 | counts.py | awv_counts_2007_2016/telposten_locations.csv |
 | counts.py | verkeerscentrum_2013_2026/raw/verkeerscentrum_volume_segments_month_2013_2026.json |
