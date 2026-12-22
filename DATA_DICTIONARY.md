@@ -25,7 +25,7 @@ One row per record of a source: a bridge, a part of a bridge or another structur
 | material | Main material | 0% | 0% | 97% |
 | year_built | Year of construction | 0% | 52% | 97% |
 | length_m | Length in metres | 1% | 1% | 97% |
-| width_m | Width in metres | 1% | 1% | 97% |
+| width_m | Width in metres. Germany: restored from a file without decimal signs, see README, Limits | 1% | 1% | 95% |
 | area_m2 | Area in square metres | 86% | 59% | 97% |
 | condition_value | Condition mark of the source. Only comparable within one scale | 0% | 0% | 97% |
 | condition_text | Condition in words | 0% | 0% | 0% |
@@ -90,7 +90,7 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 | year | Year | 100% | 100% | 100% |
 | month | Month | 100% | 0% | 100% |
 | weekday | 1 Monday to 7 Sunday | 100% | 0% | 100% |
-| hour | Hour, 0 to 23 | 100% | 0% | 100% |
+| hour | Hour, 0 to 23. Empty when the source gives no hour | 100% | 0% | 100% |
 | severity | Severity of the crash | 100% | 100% | 100% |
 | pedestrian | 1 when a pedestrian was involved. Belgium: first two road users only | 100% | 100% | 100% |
 | bicycle | 1 when a bicycle was involved | 100% | 100% | 100% |
@@ -285,3 +285,29 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 122,870, NL 246,753, DE 235,290 |
 | works_sites_BE.parquet | One row per works site in Belgium, with all periods, sources, closures and detour lines. | BE 603,084 |
 | roads_<country>.parquet | One row per numbered road. | BE 822, NL 585, DE 512 |
+
+## regions
+
+Two CSV files in data/. The region of a record is the field nuts3 of its table.
+
+| File | Content | Rows |
+|---|---|---|
+| regions.csv | One row per region of NUTS 2024 level 3 | 484 |
+| region_groups.csv | One row per country and per area of NUTS levels 1 and 2, with the totals of its level 3 regions | 87 |
+
+| Field | Meaning | File |
+|---|---|---|
+| nuts3, region | Code and name of the region of level 3 | regions.csv |
+| nuts2, nuts2_name, nuts1, nuts1_name | Code and name of the province or government region (level 2) and of the region, group of provinces or state (level 1) | regions.csv |
+| code, level, name | Code, NUTS level (0 country, 1, 2) and name of the area | region_groups.csv |
+| part_of | Code of the next larger area | region_groups.csv |
+| search_words | English and other common names, separated by a semicolon. An aid for the search, not official names | region_groups.csv |
+| nuts3_regions | Number of level 3 regions in the area | region_groups.csv |
+| country | BE, NL or DE | both |
+| lon_min, lat_min, lon_max, lat_max | Bounding box, WGS 84 | both |
+| area_km2 | Area in square kilometres | both |
+| bridges, works, crashes, count_sites, limit_signs, dangerous_points, pavement_surface, detours, links | Rows of each table with this region | both |
+| crashes_injury, crashes_fatal, crash_first_year | Crashes with injuries, fatal crashes, first year of the crash table | both |
+| bridge_clusters, other_structures, bridges_with_condition, bridges_restricted_or_closed | Bridges and other structures of the cluster files, bridges with a condition mark, bridges with a restriction or closed | both |
+
+Names: Eurostat GISCO, NUTS 2024.
