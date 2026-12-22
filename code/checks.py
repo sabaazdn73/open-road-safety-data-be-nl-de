@@ -48,6 +48,10 @@ ck('works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder 
 g_ = pd.read_csv(OUT + 'data/region_groups.csv'); T_ = ['bridges', 'works', 'crashes', 'links']
 for lv in (0, 1, 2): ck(f'region_groups.csv, totals of level {lv} equal the totals of regions.csv', [int(g_[g_.level == lv][t].sum()) for t in T_], [int(rg[t].sum()) for t in T_])
 ck('regions.csv, names of the upper levels that differ from region_groups.csv', int((rg.nuts2_name.values != g_.set_index('code').name.reindex(rg.nuts2).values).sum() + (rg.nuts1_name.values != g_.set_index('code').name.reindex(rg.nuts1).values).sum()), 0)
+# added with version 1.2.0
+s_ = P('count_sites', 'BE', columns=['site_id', 'source_id']); ck('count_sites BE, permanent loops of AWV with coordinates', int((s_.source_id == 'awv_loops').sum()), 1025)
+ck('counts_hourly BE, rows without a counting place', int((~P('counts_hourly', 'BE', columns=['site_id']).site_id.isin(set(s_.site_id))).sum()), 0)
+ck('bridges BE, records of the list of July 2021 and bridge clusters with a condition mark', [int((P('bridges', 'BE', columns=['source_id']).source_id == 'vr_2021_condition').sum()), int(pd.read_parquet(OUT + 'clusters/bridges_BE.parquet', columns=['condition_value']).condition_value.notna().sum())], [27, 44])
 o = ['# Checks', '', 'Run on ' + pd.Timestamp.now().strftime('%d %B %Y').lstrip('0') + '. ' + f'{sum(r[3] == "yes" for r in R_)} of {len(R_)} checks have the expected value.', '', '| Check | Found | Expected | Equal |', '|---|---|---|---|'] + [f'| {a} | {b_} | {d} | {e} |' for a, b_, d, e, _ in R_]
 o += ['', '## Share of crashes with coordinates', '', '| Year | ' + ' | '.join(CC) + ' |', '|---|---|---|---|'] + [f'| {y} | ' + ' | '.join('' if not len(k := c[x][c[x].year == y]) else f'{100 * k.lon.notna().mean():.1f}% of {len(k):,}' for x in CC) + ' |' for y in range(2016, 2026)]
 open(OUT + 'CHECKS.md', 'w').write('\n'.join(o) + '\n'); print(sum(r[3] != 'yes' for r in R_), 'not equal')

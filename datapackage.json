@@ -1,7 +1,7 @@
 {
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
- "version": "1.1.0",
+ "version": "1.2.0",
  "created": "2026-12-22",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
  "contributors": [
@@ -16,7 +16,7 @@
    "path": "data/bridges/BE.parquet",
    "format": "parquet",
    "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
-   "rows": 6361,
+   "rows": 6388,
    "schema": {
     "primaryKey": [
      "bridge_id"
@@ -110,7 +110,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres"
+      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
      },
      {
       "name": "area_m2",
@@ -200,8 +200,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridges/BE.parquet",
-   "bytes": 296374,
-   "hash": "sha256:1aaa22d6366fcf88772a0374a347f352220cad9aecef45e936260855219b1ee6"
+   "bytes": 297352,
+   "hash": "sha256:5d9fd8a04cb2a347b868a141847295abf89104f6f2166aac4cfd724f8e815101"
   },
   {
    "name": "bridges_nl",
@@ -302,7 +302,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres"
+      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
      },
      {
       "name": "area_m2",
@@ -494,7 +494,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres"
+      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
      },
      {
       "name": "area_m2",
@@ -1067,7 +1067,7 @@
      {
       "name": "hour",
       "type": "int8",
-      "description": "Hour, 0 to 23"
+      "description": "Hour, 0 to 23. Empty when the source gives no hour"
      },
      {
       "name": "severity",
@@ -1259,7 +1259,7 @@
      {
       "name": "hour",
       "type": "int8",
-      "description": "Hour, 0 to 23"
+      "description": "Hour, 0 to 23. Empty when the source gives no hour"
      },
      {
       "name": "severity",
@@ -1451,7 +1451,7 @@
      {
       "name": "hour",
       "type": "int8",
-      "description": "Hour, 0 to 23"
+      "description": "Hour, 0 to 23. Empty when the source gives no hour"
      },
      {
       "name": "severity",
@@ -1594,7 +1594,7 @@
    "path": "data/count_sites/BE.parquet",
    "format": "parquet",
    "description": "One row per counting place.",
-   "rows": 2911,
+   "rows": 3936,
    "schema": {
     "primaryKey": [
      "site_id"
@@ -1663,8 +1663,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/BE.parquet",
-   "bytes": 100222,
-   "hash": "sha256:41e8db548700d1d1c39e22b1c7f9987d41a16d7d7bdb8c7f02737d75b1e23996"
+   "bytes": 123569,
+   "hash": "sha256:257d67a06bf8bd59c3ea51fad17261cb5dc94b4ae071ecde39771d3d4bf6b58c"
   },
   {
    "name": "count_sites_nl",
@@ -1825,7 +1825,7 @@
    "path": "data/counts/BE.parquet",
    "format": "parquet",
    "description": "Traffic counts in long form.",
-   "rows": 326748,
+   "rows": 332075,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -1892,8 +1892,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/BE.parquet",
-   "bytes": 1167422,
-   "hash": "sha256:9fe0af588fe881cb5bbb258e8d4815579df807f75de1d20a1577ad7c0065efec"
+   "bytes": 1204743,
+   "hash": "sha256:1f506ea25f7c4cb2c6cf5de990187ea1dc8aee34df967b56208afeeda54ed7af"
   },
   {
    "name": "counts_nl",
@@ -2044,6 +2044,176 @@
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/DE.parquet",
    "bytes": 136158,
    "hash": "sha256:61adbed324c0879d64b4a91356f7f23630d4af9df67efd30642506868198ccbe"
+  },
+  {
+   "name": "counts_hourly_be",
+   "path": "data/counts_hourly/BE.parquet",
+   "format": "parquet",
+   "description": "Hourly means of the loops of AWV, one direction, 2008 to 2016.",
+   "rows": 29244,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "year",
+      "type": "int64",
+      "description": "Year"
+     },
+     {
+      "name": "day_type",
+      "type": "string",
+      "description": "Days in the mean"
+     },
+     {
+      "name": "days_counted",
+      "type": "double",
+      "description": "Number of days in the value"
+     },
+     {
+      "name": "t16",
+      "type": "double",
+      "description": "Vehicles from 6:00 to 22:00"
+     },
+     {
+      "name": "t24",
+      "type": "double",
+      "description": "Vehicles in 24 hours"
+     },
+     {
+      "name": "h00",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h01",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h02",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h03",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h04",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h05",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h06",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h07",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h08",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h09",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h10",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h11",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h12",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h13",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h14",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h15",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h16",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h17",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h18",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h19",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h20",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h21",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h22",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "h23",
+      "type": "double",
+      "description": "Vehicles in that hour"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts_hourly/BE.parquet",
+   "bytes": 1379944,
+   "hash": "sha256:8894745a6790ad83c1e61270478ce046594caa0f410822cb1d360db951c25557"
   },
   {
    "name": "limit_signs_be",

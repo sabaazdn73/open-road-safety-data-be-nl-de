@@ -1,5 +1,22 @@
 # Changes
 
+## 1.2.0, 22 December 2026
+
+Two sources were added after their terms were read again.
+
+New records
+- Counts of the permanent loops of Agentschap Wegen en Verkeer on regional roads and motorways, 2008 to 2016 (source awv_loops): 1,025 counting places, 5,327 yearly values, and the new table counts_hourly with 29,244 rows of hourly means per day type. Terms: Gebruiksrecht Open Data Agentschap Wegen en Verkeer.
+- Condition class of July 2021 of 27 structures of Flanders (source vr_2021_condition, annex to a note to the Flemish Government). Bridges of Flanders with a condition mark: 44 (17 before).
+- Changed files: data/bridges/BE.parquet, data/count_sites/BE.parquet, data/counts/BE.parquet, clusters/bridges_BE.parquet, clusters/bridge_members_BE.parquet, clusters/roads_BE.parquet, data/regions.csv, data/region_groups.csv and the map files of Belgium. The identifiers of the bridge clusters are unchanged. The centre of 25 clusters moved by the added record, so a few works and crashes near them changed.
+
+Map
+- Three new layers: pavement works with a closure, dangerous points of the official lists of Flanders, and small safety measures of AWV. Their records were in the files of the map before, without a layer.
+
+Documentation and checks
+- README: a list of the pavement and road safety records and where they are. Three sources remain outside the files: the bridge file of Wallonia, Straatvinken and the Autobahn API.
+- CHECKS.md: 103 checks (99 before).
+- The default of the variable EXCLUDE in code/common.py no longer names the two added sources.
+
 ## 1.1.0, 22 December 2026
 
 After a second audit of all files.

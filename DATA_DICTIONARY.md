@@ -1,10 +1,10 @@
 # Data dictionary
 
-Every table has one Parquet file per country in data/<table>/ (the list of files with their addresses is in files.json). Empty cells mean that the source gives no value. The share of filled cells is given per country.
+Every table has one Parquet file per country in data/<table>/. Empty cells mean that the source gives no value. The share of filled cells is given per country.
 
 ## bridges
 
-One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. Rows: BE 6,361, NL 9,605, DE 54,317. Key: bridge_id.
+One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. Rows: BE 6,388, NL 9,605, DE 54,317. Key: bridge_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
@@ -27,9 +27,9 @@ One row per record of a source: a bridge, a part of a bridge or another structur
 | length_m | Length in metres | 1% | 1% | 97% |
 | width_m | Width in metres. Germany: restored from a file without decimal signs, see README, Limits | 1% | 1% | 95% |
 | area_m2 | Area in square metres | 86% | 59% | 97% |
-| condition_value | Condition mark of the source. Only comparable within one scale | 0% | 0% | 97% |
-| condition_text | Condition in words | 0% | 0% | 0% |
-| condition_scale | Scale of the mark | 0% | 0% | 97% |
+| condition_value | Condition mark of the source. Only comparable within one scale | 1% | 0% | 97% |
+| condition_text | Condition in words | 1% | 0% | 0% |
+| condition_scale | Scale of the mark | 1% | 0% | 97% |
 | last_inspection | Year of the last main inspection | 0% | 0% | 97% |
 | load_index | Germany: Traglastindex I to V, V is the largest gap to the required load level | 0% | 0% | 89% |
 | service_state | State of service | 0% | 0% | 97% |
@@ -120,7 +120,7 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 
 ## count_sites
 
-One row per counting place. Rows: BE 2,911, NL 4,381, DE 10,910. Key: site_id.
+One row per counting place. Rows: BE 3,936, NL 4,381, DE 10,910. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
@@ -139,22 +139,60 @@ One row per counting place. Rows: BE 2,911, NL 4,381, DE 10,910. Key: site_id.
 
 ## counts
 
-Traffic counts in long form. Rows: BE 326,748, NL 12,766, DE 21,820. Key: site_id.
+Traffic counts in long form. Rows: BE 332,075, NL 12,766, DE 21,820. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key | 100% | 100% | 100% |
 | year | Year | 100% | 100% | 100% |
-| month | Month | 100% | 4% | 3% |
+| month | Month | 98% | 4% | 3% |
 | day | Date for counts of one day | 1% | 4% | 3% |
 | quantity | What was counted | 100% | 100% | 100% |
 | value | Number | 100% | 100% | 100% |
 | period | Time to which the value refers | 100% | 100% | 100% |
 | directions | one or both | 100% | 100% | 100% |
 | method | How the value was obtained | 100% | 100% | 100% |
-| days_counted | Number of days in the value | 1% | 4% | 3% |
+| days_counted | Number of days in the value | 3% | 4% | 3% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% | 100% |
+
+## counts_hourly
+
+Hourly means of the loops of AWV, one direction, 2008 to 2016. Rows: BE 29,244. Key: site_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| site_id | Key | 100% |
+| year | Year | 100% |
+| day_type | Days in the mean | 100% |
+| days_counted | Number of days in the value | 100% |
+| t16 | Vehicles from 6:00 to 22:00 | 100% |
+| t24 | Vehicles in 24 hours | 100% |
+| h00 | Vehicles from 0:00 to 1:00 | 100% |
+| h01 | Vehicles from 1:00 to 2:00 | 100% |
+| h02 | Vehicles from 2:00 to 3:00 | 100% |
+| h03 | Vehicles from 3:00 to 4:00 | 100% |
+| h04 | Vehicles from 4:00 to 5:00 | 100% |
+| h05 | Vehicles from 5:00 to 6:00 | 100% |
+| h06 | Vehicles from 6:00 to 7:00 | 100% |
+| h07 | Vehicles from 7:00 to 8:00 | 100% |
+| h08 | Vehicles from 8:00 to 9:00 | 100% |
+| h09 | Vehicles from 9:00 to 10:00 | 100% |
+| h10 | Vehicles from 10:00 to 11:00 | 100% |
+| h11 | Vehicles from 11:00 to 12:00 | 100% |
+| h12 | Vehicles from 12:00 to 13:00 | 100% |
+| h13 | Vehicles from 13:00 to 14:00 | 100% |
+| h14 | Vehicles from 14:00 to 15:00 | 100% |
+| h15 | Vehicles from 15:00 to 16:00 | 100% |
+| h16 | Vehicles from 16:00 to 17:00 | 100% |
+| h17 | Vehicles from 17:00 to 18:00 | 100% |
+| h18 | Vehicles from 18:00 to 19:00 | 100% |
+| h19 | Vehicles from 19:00 to 20:00 | 100% |
+| h20 | Vehicles from 20:00 to 21:00 | 100% |
+| h21 | Vehicles from 21:00 to 22:00 | 100% |
+| h22 | Vehicles from 22:00 to 23:00 | 100% |
+| h23 | Vehicles from 23:00 to 24:00 | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
 
 ## limit_signs
 
@@ -282,7 +320,7 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | File | Content | Rows |
 |---|---|---|
 | bridges_<country>.parquet | One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface. | BE 5,739, NL 7,797, DE 41,499 |
-| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 122,870, NL 246,753, DE 235,290 |
+| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 124,054, NL 246,753, DE 235,290 |
 | works_sites_BE.parquet | One row per works site in Belgium, with all periods, sources, closures and detour lines. | BE 603,084 |
 | roads_<country>.parquet | One row per numbered road. | BE 822, NL 585, DE 512 |
 

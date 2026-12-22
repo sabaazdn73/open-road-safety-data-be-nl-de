@@ -1,6 +1,6 @@
 # Checks
 
-Run on 22 December 2026. 99 of 99 checks have the expected value.
+Run on 22 December 2026. 103 of 103 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -35,8 +35,8 @@ Run on 22 December 2026. 99 of 99 checks have the expected value.
 | crashes BE, link that is not in links | 0 | 0 | yes |
 | bridge clusters BE, members without a cluster | 0 | 0 | yes |
 | bridge clusters BE, records that are not in their table | 0 | 0 | yes |
-| bridges BE, records with coordinates in exactly one cluster | 6361 | 6361 | yes |
-| bridge clusters BE, sum of crashes equals the list of members | 20172 | 20172 | yes |
+| bridges BE, records with coordinates in exactly one cluster | 6388 | 6388 | yes |
+| bridge clusters BE, sum of crashes equals the list of members | 20178 | 20178 | yes |
 | counts NL, values without a counting place | 0 | 0 | yes |
 | crashes NL, link that is not in links | 0 | 0 | yes |
 | bridge clusters NL, members without a cluster | 0 | 0 | yes |
@@ -69,6 +69,7 @@ Run on 22 December 2026. 99 of 99 checks have the expected value.
 | bridges, fields or types that differ between the countries | 0 | 0 | yes |
 | count_sites, fields or types that differ between the countries | 0 | 0 | yes |
 | counts, fields or types that differ between the countries | 0 | 0 | yes |
+| counts_hourly, fields or types that differ between the countries | 0 | 0 | yes |
 | crashes, fields or types that differ between the countries | 0 | 0 | yes |
 | dangerous_points, fields or types that differ between the countries | 0 | 0 | yes |
 | detours, fields or types that differ between the countries | 0 | 0 | yes |
@@ -78,10 +79,10 @@ Run on 22 December 2026. 99 of 99 checks have the expected value.
 | safety_measures, fields or types that differ between the countries | 0 | 0 | yes |
 | works, fields or types that differ between the countries | 0 | 0 | yes |
 | bridge clusters, fields or types that differ between the countries | 0 | 0 | yes |
-| regions.csv, sum of bridges equals the rows of the tables with a region | 69719 | 69719 | yes |
+| regions.csv, sum of bridges equals the rows of the tables with a region | 69746 | 69746 | yes |
 | regions.csv, sum of works equals the rows of the tables with a region | 760083 | 760083 | yes |
 | regions.csv, sum of crashes equals the rows of the tables with a region | 3783471 | 3783471 | yes |
-| regions.csv, sum of count_sites equals the rows of the tables with a region | 18202 | 18202 | yes |
+| regions.csv, sum of count_sites equals the rows of the tables with a region | 19227 | 19227 | yes |
 | regions.csv, sum of limit_signs equals the rows of the tables with a region | 30032 | 30032 | yes |
 | regions.csv, sum of bridges and other structures equals the cluster files | 55035 | 55035 | yes |
 | bridge clusters BE, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
@@ -99,10 +100,13 @@ Run on 22 December 2026. 99 of 99 checks have the expected value.
 | bridges DE, years of the last inspection after 2026 | 0 | 0 | yes |
 | works BE, records with coordinates that lie in no region (geometry of the source outside Belgium or off the coast) | 92 | 92 | yes |
 | works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder of the source) | 3418 | 3418 | yes |
-| region_groups.csv, totals of level 0 equal the totals of regions.csv | [69719, 760083, 3783471, 4357080] | [69719, 760083, 3783471, 4357080] | yes |
-| region_groups.csv, totals of level 1 equal the totals of regions.csv | [69719, 760083, 3783471, 4357080] | [69719, 760083, 3783471, 4357080] | yes |
-| region_groups.csv, totals of level 2 equal the totals of regions.csv | [69719, 760083, 3783471, 4357080] | [69719, 760083, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 0 equal the totals of regions.csv | [69746, 760083, 3783471, 4357080] | [69746, 760083, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 1 equal the totals of regions.csv | [69746, 760083, 3783471, 4357080] | [69746, 760083, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 2 equal the totals of regions.csv | [69746, 760083, 3783471, 4357080] | [69746, 760083, 3783471, 4357080] | yes |
 | regions.csv, names of the upper levels that differ from region_groups.csv | 0 | 0 | yes |
+| count_sites BE, permanent loops of AWV with coordinates | 1025 | 1025 | yes |
+| counts_hourly BE, rows without a counting place | 0 | 0 | yes |
+| bridges BE, records of the list of July 2021 and bridge clusters with a condition mark | [27, 44] | [27, 44] | yes |
 
 ## Share of crashes with coordinates
 
