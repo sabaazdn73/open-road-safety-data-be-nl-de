@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get('OUT', os.path.dirname(HERE)).rstrip('/') + '/'                 # the folder of the dataset
 RAW = os.environ.get('RAW', OUT + 'raw').rstrip('/') + '/'                               # the folder of the source files, see docs/SOURCE_FILES.md
 # Sources that are read only when their files are there and they are not named here. The release leaves them out: their terms do not permit redistribution or do not state it.
-EXCLUDE = set(filter(None, os.environ.get('EXCLUDE', 'wallonia_bdoa,vr_2021_condition,autobahn_api,straatvinken,awv_loops').replace(' ', '').split(',')))
+EXCLUDE = set(filter(None, os.environ.get('EXCLUDE', 'wallonia_bdoa,autobahn_api,straatvinken').replace(' ', '').split(',')))
 def use(source_id): return source_id not in EXCLUDE
 NEW = RAW + 'raw_be_nl_de/'
 L72, WGS, RD, UTM, LAEA = 'EPSG:31370', 'EPSG:4326', 'EPSG:28992', 'EPSG:25832', 'EPSG:3035'
