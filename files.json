@@ -2,9 +2,9 @@
  {
   "path": "data/bridges/BE.parquet",
   "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridges/BE.parquet",
-  "bytes": 296374,
-  "rows": 6361,
-  "sha256": "1aaa22d6366fcf88772a0374a347f352220cad9aecef45e936260855219b1ee6"
+  "bytes": 297352,
+  "rows": 6388,
+  "sha256": "5d9fd8a04cb2a347b868a141847295abf89104f6f2166aac4cfd724f8e815101"
  },
  {
   "path": "data/bridges/DE.parquet",
@@ -23,9 +23,9 @@
  {
   "path": "data/count_sites/BE.parquet",
   "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/BE.parquet",
-  "bytes": 100222,
-  "rows": 2911,
-  "sha256": "41e8db548700d1d1c39e22b1c7f9987d41a16d7d7bdb8c7f02737d75b1e23996"
+  "bytes": 123569,
+  "rows": 3936,
+  "sha256": "257d67a06bf8bd59c3ea51fad17261cb5dc94b4ae071ecde39771d3d4bf6b58c"
  },
  {
   "path": "data/count_sites/DE.parquet",
@@ -44,9 +44,9 @@
  {
   "path": "data/counts/BE.parquet",
   "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/BE.parquet",
-  "bytes": 1167422,
-  "rows": 326748,
-  "sha256": "9fe0af588fe881cb5bbb258e8d4815579df807f75de1d20a1577ad7c0065efec"
+  "bytes": 1204743,
+  "rows": 332075,
+  "sha256": "1f506ea25f7c4cb2c6cf5de990187ea1dc8aee34df967b56208afeeda54ed7af"
  },
  {
   "path": "data/counts/DE.parquet",
@@ -61,6 +61,13 @@
   "bytes": 92162,
   "rows": 12766,
   "sha256": "edbe8db0df88e32dd5c2bc27be16840c6e00dfd62f3044eb30228c4a2adce4cb"
+ },
+ {
+  "path": "data/counts_hourly/BE.parquet",
+  "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts_hourly/BE.parquet",
+  "bytes": 1379944,
+  "rows": 29244,
+  "sha256": "8894745a6790ad83c1e61270478ce046594caa0f410822cb1d360db951c25557"
  },
  {
   "path": "data/crashes/BE.parquet",
@@ -177,9 +184,9 @@
  {
   "path": "clusters/bridge_members_BE.parquet",
   "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_BE.parquet",
-  "bytes": 770487,
-  "rows": 122870,
-  "sha256": "80cd3e34c00c7f99ecb475c255592f03eae9f43da622e17e6d1d4260394fcf6c"
+  "bytes": 779895,
+  "rows": 124054,
+  "sha256": "0025666337d5084348b0c888633e0c9fb14c8a4776c8bfa00d210a84823d0599"
  },
  {
   "path": "clusters/bridge_members_DE.parquet",
@@ -198,9 +205,9 @@
  {
   "path": "clusters/bridges_BE.parquet",
   "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_BE.parquet",
-  "bytes": 312979,
+  "bytes": 320673,
   "rows": 5739,
-  "sha256": "cc92597bcb21a3afc6fcabefbc88f53c9a10f4ba238c1aa45aaee5b4524403e5"
+  "sha256": "e0b2be947f2cf1fcf2214ee3b11d2ae007bffd54129bf539108038437893beb4"
  },
  {
   "path": "clusters/bridges_DE.parquet",
@@ -219,9 +226,9 @@
  {
   "path": "clusters/roads_BE.parquet",
   "url": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_BE.parquet",
-  "bytes": 39170,
+  "bytes": 39806,
   "rows": 822,
-  "sha256": "0a7c6f670277d6563597f3f05bde2dfdbfac8bc6fc7c2e516435c734ee866b4b"
+  "sha256": "aecbcb831cb8372031d0927268c65bae4c03f38cb6ede92c9508aafb93d8ed55"
  },
  {
   "path": "clusters/roads_DE.parquet",
