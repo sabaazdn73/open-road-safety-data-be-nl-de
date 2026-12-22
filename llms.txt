@@ -1,0 +1,29 @@
+# Open road safety data for Belgium, the Netherlands and Germany
+
+> Open records of bridges, road works, crashes, traffic counts and road links from 30 public sources, in Parquet tables with the same fields in each country, joined per bridge, per road and per region (NUTS 2024 level 3). Version 1.0.0, data as of 22 December 2026. A dataset with joins in space; no safety analysis and no model.
+
+## Start here
+
+- [README](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/README.md): what the dataset holds, how it is organised, limits
+- [AGENTS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/AGENTS.md): how to read the files, keys and joins, rules for answers
+- [files.json](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/files.json): every file with address, size, rows and SHA-256
+- [datapackage.json](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/datapackage.json): fields and types of every table
+
+## Data
+
+- [Release v1.0.0](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/tag/v1.0.0): 35 Parquet files, about 310 MB
+- File address: https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/<file>, for example crashes_BE.parquet or cluster_bridges_DE.parquet
+- [regions.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/regions.csv): records per region
+- [Map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/): bridges, works, crashes, counting places and limit signs, with downloads per region or around a point
+
+## Reference
+
+- [DATA_DICTIONARY.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_DICTIONARY.md): meaning of every field, share of filled cells per country
+- [CATALOGUE.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/CATALOGUE.csv): sources, holders, periods, licences, addresses
+- [DATA_LICENCES.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_LICENCES.md): terms and attribution of each source
+- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 87 checks of the files
+- [code/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/code): download.py, extract.py, and the scripts that made the files
+
+## Maintainer
+
+Saba Azadegan, independent researcher. https://github.com/sabaazdn73

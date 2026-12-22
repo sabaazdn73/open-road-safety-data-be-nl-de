@@ -1,0 +1,10 @@
+# reading the tables and extract.py
+pandas>=2.0
+pyarrow>=14
+numpy
+# rebuilding the tables from the sources (code/refresh.py --build)
+geopandas
+shapely>=2.0
+pyproj
+pyogrio
+xlrd
