@@ -1,0 +1,42 @@
+name: Report an error in the data
+description: A wrong value, a wrong place, a wrong join or a missing record
+title: "Error: "
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - A table in data/
+        - A cluster in clusters/
+        - The regions
+        - The map
+        - The documentation
+        - A script in code/
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Table and key of the record
+      placeholder: "Example: bridges, DE-5221557._2   or   clusters, BR-BE-000181"
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      placeholder: "Example: width_m"
+  - type: input
+    id: found
+    attributes:
+      label: Value in the dataset
+  - type: input
+    id: expected
+    attributes:
+      label: Value you expect
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How you know
+      description: A page of the holder, a photograph, a document. If the source itself is wrong, please say so
+    validations:
+      required: true

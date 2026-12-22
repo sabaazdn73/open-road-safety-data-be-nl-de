@@ -13,7 +13,8 @@
 
 - 35 Parquet files, about 310 MB, in [data/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/data) and [clusters/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/clusters)
 - File address: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/<path>, for example data/crashes/BE.parquet or clusters/bridges_DE.parquet
-- [regions.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/regions.csv): records per region
+- [regions.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/regions.csv): records per region of NUTS level 3, with the codes and names of levels 2 and 1
+- [region_groups.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/region_groups.csv): countries, regions, states and provinces with their totals and search words
 - [Map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/): bridges, works, crashes, counting places and limit signs, with downloads per region or around a point
 
 ## Reference
@@ -21,8 +22,13 @@
 - [DATA_DICTIONARY.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_DICTIONARY.md): meaning of every field, share of filled cells per country
 - [CATALOGUE.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/CATALOGUE.csv): sources, holders, periods, licences, addresses
 - [DATA_LICENCES.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_LICENCES.md): terms and attribution of each source
-- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 87 checks of the files
+- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 99 checks of the files
 - [code/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/code): download.py, extract.py, and the scripts that made the files
+
+## Taking part
+
+- [CONTRIBUTING.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CONTRIBUTING.md): how to propose a source, report an error or send a change
+- [CHANGELOG.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHANGELOG.md): changes per version
 
 ## Maintainer
 

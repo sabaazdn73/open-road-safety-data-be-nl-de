@@ -1,6 +1,6 @@
 # Checks
 
-Run on 22 December 2026. 87 of 87 checks have the expected value.
+Run on 22 December 2026. 99 of 99 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -91,6 +91,18 @@ Run on 22 December 2026. 87 of 87 checks have the expected value.
 | bridge clusters DE, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
 | bridge clusters DE, clusters without a structure group | 0 | 0 | yes |
 | works BE, records of AWV with lanes closed and with the full carriageway closed, as recounted from the source file | [20534, 12772] | [20534, 12772] | yes |
+| bridge clusters BE, member records that are missing from their table | 0 | 0 | yes |
+| bridge clusters NL, member records that are missing from their table | 0 | 0 | yes |
+| bridge clusters DE, member records that are missing from their table | 0 | 0 | yes |
+| crashes BE, hours outside 0 to 23 (the source writes 99 for an unknown hour) | 0 | 0 | yes |
+| bridges DE, parts of the file of BASt whose width differs more than 31% from area / length | 0 | 0 | yes |
+| bridges DE, years of the last inspection after 2026 | 0 | 0 | yes |
+| works BE, records with coordinates that lie in no region (geometry of the source outside Belgium or off the coast) | 92 | 92 | yes |
+| works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder of the source) | 3418 | 3418 | yes |
+| region_groups.csv, totals of level 0 equal the totals of regions.csv | [69719, 760083, 3783471, 4357080] | [69719, 760083, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 1 equal the totals of regions.csv | [69719, 760083, 3783471, 4357080] | [69719, 760083, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 2 equal the totals of regions.csv | [69719, 760083, 3783471, 4357080] | [69719, 760083, 3783471, 4357080] | yes |
+| regions.csv, names of the upper levels that differ from region_groups.csv | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
 

@@ -1,0 +1,68 @@
+name: Propose a source
+description: An open source of road data that is not in the dataset yet
+title: "Source: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of the source
+      placeholder: "Example: Wegenregister, layer Wegsegment"
+    validations:
+      required: true
+  - type: input
+    id: holder
+    attributes:
+      label: Holder
+      description: The body that publishes the records
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: Page, download link or web service
+    validations:
+      required: true
+  - type: input
+    id: terms
+    attributes:
+      label: Terms of use
+      description: Name of the licence and the page where it is stated. Write "not stated" if you found none
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: What the records are about
+      multiple: true
+      options:
+        - Bridges and other structures
+        - Condition or inspections
+        - Road works, closures, detours
+        - Crashes
+        - Traffic counts
+        - Road network
+        - Signs and limits
+        - Pavement
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: coverage
+    attributes:
+      label: Area and period
+      placeholder: "Example: Wallonia, regional roads, 2015 to 2025"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Format, size and anything else that helps
+      description: File format, number of records, whether the records have coordinates, how often the source changes
+  - type: checkboxes
+    id: personal
+    attributes:
+      label: Personal data
+      options:
+        - label: As far as I know the records hold no names, number plates or other personal data
+          required: true

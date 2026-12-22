@@ -6,8 +6,9 @@ Open records of bridges, road works, crashes, traffic counts and road links from
 - Files: 35 Parquet files in [data/](data) and [clusters/](clusters), about 309 MB, listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
 - For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json)
+- To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md)
 
-Version 1.0.0, data as of 22 December 2026.
+Version 1.1.0, data as of 22 December 2026.
 
 ## Why this dataset exists
 
@@ -93,6 +94,22 @@ Groups of one identifier whose parts lie more than 150 m from their common centr
 
 Each row of bridge_members names the rule (field relation) and the distance, so that a user can apply a stricter rule.
 
+| Table of the record | Value of relation | Meaning |
+|---|---|---|
+| bridges | own record | The record that starts the cluster |
+| bridges | same identifier | Parts with the same structure number or the same outline key |
+| bridges | same name within 60 m | Parts with the same name, each at most 60 m from another part (Netherlands). distance_m is the distance to the first part and can be larger than 60 m |
+| bridges | nearest within 75 m, nearest within 100 m | A record of another list, attached to the nearest bridge within this distance |
+| works | works on a structure, within 60 m | Works whose record names a structure |
+| works | other works at the bridge, within 40 m | Other works at the place of the bridge |
+| crashes, limit_signs | within 100 m | |
+| dangerous_points, safety_measures | within 200 m | |
+| count_sites | within 1000 m, 3 nearest | Counts with a volume per day |
+| count_sites | within 300 m, 3 nearest | Short counts of one hour or twelve hours |
+| pavement_surface | within 30 m | |
+| links | within 40 m | Road links of the traffic model that are marked as a bridge |
+| detours | same works site | Detour lines of works on the structure |
+
 Two numbers describe crashes at a bridge, and they differ in meaning:
 
 - crashes_injury_100m: injury crashes within 100 m of the centre point. These are crashes around the structure.
@@ -100,7 +117,20 @@ Two numbers describe crashes at a bridge, and they differ in meaning:
 
 ### Regions
 
-Every record has the code of its statistical region (NUTS 2024, level 3; 61 groups of level 2 on the map). [data/regions.csv](data/regions.csv) gives the name, the bounding box and the number of records of each table per region.
+Every record has the code of its statistical region of NUTS 2024, level 3 (field nuts3): an arrondissement in Belgium, a COROP region in the Netherlands, a district (Kreis) in Germany. The code comes from the coordinates. The first characters of the code give the larger areas, so one field serves every level.
+
+| Level | Belgium | Netherlands | Germany | Example |
+|---|---|---|---|---|
+| 0 | country | country | country | BE |
+| 1 | 3 regions | 4 groups of provinces | 16 states | BE2 Vlaams Gewest (Flanders) |
+| 2 | 11 provinces | 12 provinces | 38 government regions | BE22 Prov. Limburg (BE), NL42 Limburg (NL) |
+| 3 | 44 arrondissements | 40 COROP regions | 400 districts | BE224 Arr. Hasselt |
+
+- [data/regions.csv](data/regions.csv): the 484 regions of level 3, with name, the codes and names of levels 2 and 1, bounding box, area and the number of records of each table.
+- [data/region_groups.csv](data/region_groups.csv): the 87 areas of levels 0, 1 and 2 with the same totals, and a column search_words with English and other common names (Flanders, Bavaria). These words help to find a region. They are not official names.
+- Names are those of the table of Eurostat (GISCO, NUTS 2024). All 484 names of level 3 were compared with this table on 22 December 2026 and are equal.
+- Two provinces are called Limburg: BE22 in Belgium and NL42 in the Netherlands. The city of Hasselt lies in the arrondissement BE224. A municipality is not a region of this dataset; use the search by point or by rectangle for a single town.
+- The region of a crash comes from its coordinates and follows the borders of NUTS 2024. The field municipality of the Belgian crash table follows the municipalities of 2025. After a merger of municipalities the two can differ: the arrondissement of the municipality code differs from the region for 1.4% of the Belgian crashes.
 
 ## Sources in the files
 
@@ -157,7 +187,7 @@ Consequences: no regional bridges of Wallonia (only bridges over waterways), no 
 
 ### On the map
 
-https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ shows the bridges in five classes, works with a closure or on a structure, injury crashes, counting places and limit signs. "Data of a region" and "Data around a point" save all tables of that place as CSV files in one ZIP file. Each card saves its item as an Excel file or a GeoJSON file.
+https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ shows the bridges in five classes, works with a closure or on a structure, injury crashes, counting places and limit signs. The search box finds towns and regions of every level by name (Limburg, Hasselt, Flanders, Bayern). "Data of a region" and "Data around a point" save all tables of that place as CSV files in one ZIP file; a region can be an arrondissement, a district or a province. Countries, states and the three Belgian regions show their totals and are too large for one download on the map. Each card saves its item as an Excel file or a GeoJSON file.
 
 ### One file by address
 
@@ -185,7 +215,9 @@ git clone --depth 1 https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
 cd open-road-safety-data-be-nl-de
 pip install pandas pyarrow
 
-python code/extract.py --region BE211 --out antwerp                    # all tables of one region
+python code/extract.py --region BE211 --out antwerp                    # all tables of one region, by code of any level (BE211, BE22, BE2, NL)
+python code/extract.py --region Hasselt --out hasselt                  # or by name; a name of several regions is answered with their codes
+python code/extract.py --find limburg                                  # list the regions whose name holds a word
 python code/extract.py --near 4.4025 51.2194 --km 2 --out point        # everything within 2 km of a point
 python code/extract.py --bbox 4.3 51.15 4.5 51.3 --out box             # everything in a rectangle
 python code/extract.py --bridge BR-BE-000181 --out one_bridge          # every record of one bridge
@@ -196,9 +228,21 @@ Without git: `python code/download.py crashes works --country BE` fetches single
 
 extract.py writes CSV, Parquet or GeoPackage (option --format) and adds the list of the sources used, with their licences.
 
+### Where the files are stored
+
+The files are stored in this repository on GitHub, and nowhere else. A reader needs no account and no key.
+
+| What | Where | Size |
+|---|---|---|
+| Tables and clusters | data/ and clusters/ of the branch main, as Parquet files. Address of a file: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/ followed by its path | about 309 MB, largest file 87 MB |
+| Regions | data/regions.csv and data/region_groups.csv | below 0.1 MB |
+| Map | docs/, served by GitHub Pages | about 74 MB, loaded per region |
+
+GitHub keeps every earlier state of the files in the history of the repository. A copy with a DOI in a research archive does not exist yet.
+
 ## Checks
 
-[CHECKS.md](CHECKS.md) lists 87 checks, all with the expected value: totals against the sources, unique keys, references between tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv. The share of crashes with coordinates is given per year and country.
+[CHECKS.md](CHECKS.md) lists 99 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
 
 ## Limits
 
@@ -212,6 +256,9 @@ extract.py writes CSV, Parquet or GeoPackage (option --format) and adds the list
 - Traffic per road link is modelled (NILU), not counted.
 - Telraam counts are from one day (13 October 2026), in daylight, at places chosen by volunteers.
 - Signs: 115 values are in another unit or misread in the source. The field value_plausible marks them.
+- Width of German bridges: the file of BASt gives the width without its decimal sign (149 for 14.9 m). The field width_m is restored with the factor 1, 0.1 or 0.01 that agrees with area divided by length. 848 parts where no factor agrees within 30% have no width. 153 parts keep a width above 100 m, because their area and length in the source give it.
+- Values are those of the source. Known values that cannot be right: 3,418 Belgian works end after 2035 (3,347 of them in 2099, a placeholder of GIPOD), one starts in 1919, and 92 Belgian works have coordinates outside Belgium or off the coast; these 92 have no region. For 45 Belgian crashes the source gives a municipality in the province of Liège and coordinates in Brussels.
+- Crashes: an unknown hour is an empty cell. Regions follow the coordinates, see Regions.
 
 ## Rebuilding and refreshing
 
@@ -236,8 +283,10 @@ Some sources show a check for people or need a new link each year. They are list
 
 ## How to refer to this dataset
 
-Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.0.0. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.1.0. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+
+GitHub shows this reference under "Cite this repository" ([CITATION.cff](CITATION.cff)).
 
 ## Contact
 
-Saba Azadegan, independent researcher. Questions, errors and sources that should be added: please open an issue in this repository.
+Saba Azadegan, independent researcher. Questions, errors and sources that should be added: please open an issue in this repository. [CONTRIBUTING.md](CONTRIBUTING.md) says what an issue or a pull request should hold.
