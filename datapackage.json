@@ -1,0 +1,2921 @@
+{
+ "name": "open-road-safety-data-be-nl-de",
+ "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
+ "version": "1.0.0",
+ "created": "2026-12-22",
+ "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
+ "contributors": [
+  {
+   "title": "Saba Azadegan",
+   "role": "maintainer"
+  }
+ ],
+ "resources": [
+  {
+   "name": "bridges_be",
+   "path": "data/bridges/BE.parquet",
+   "format": "parquet",
+   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
+   "rows": 6361,
+   "schema": {
+    "primaryKey": [
+     "bridge_id"
+    ],
+    "fields": [
+     {
+      "name": "bridge_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "carries",
+      "type": "string",
+      "description": "Road on the structure"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "roads_at_bridge",
+      "type": "string",
+      "description": "Flanders: street names that meet the outline of the bridge in plan, over or under it"
+     },
+     {
+      "name": "road_numbers",
+      "type": "string",
+      "description": "Flanders: numbers of regional roads and motorways that meet the outline"
+     },
+     {
+      "name": "road_class",
+      "type": "string",
+      "description": "Class of the main road"
+     },
+     {
+      "name": "road_manager",
+      "type": "string",
+      "description": "Manager of the main road"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Structural type, source language for Wallonia and Germany"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "year_built",
+      "type": "int16",
+      "description": "Year of construction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres"
+     },
+     {
+      "name": "area_m2",
+      "type": "double",
+      "description": "Area in square metres"
+     },
+     {
+      "name": "condition_value",
+      "type": "double",
+      "description": "Condition mark of the source. Only comparable within one scale"
+     },
+     {
+      "name": "condition_text",
+      "type": "string",
+      "description": "Condition in words"
+     },
+     {
+      "name": "condition_scale",
+      "type": "string",
+      "description": "Scale of the mark"
+     },
+     {
+      "name": "last_inspection",
+      "type": "int16",
+      "description": "Year of the last main inspection"
+     },
+     {
+      "name": "load_index",
+      "type": "string",
+      "description": "Germany: Traglastindex I to V, V is the largest gap to the required load level"
+     },
+     {
+      "name": "service_state",
+      "type": "string",
+      "description": "State of service"
+     },
+     {
+      "name": "restriction",
+      "type": "string",
+      "description": "Restriction for traffic"
+     },
+     {
+      "name": "strengthening",
+      "type": "string",
+      "description": "Germany: state of recalculation and strengthening"
+     },
+     {
+      "name": "increased_inspection",
+      "type": "string",
+      "description": "Netherlands: yes when the structure is under increased inspection"
+     },
+     {
+      "name": "deferred_works",
+      "type": "string",
+      "description": "Netherlands: yes when works are deferred"
+     },
+     {
+      "name": "planned_works",
+      "type": "string",
+      "description": "Planned works"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "source_key",
+      "type": "string",
+      "description": "Identifier in the source"
+     },
+     {
+      "name": "group_key",
+      "type": "string",
+      "description": "Structures with the same value are parts of one bridge"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/bridges_BE.parquet",
+   "bytes": 296374,
+   "hash": "sha256:1aaa22d6366fcf88772a0374a347f352220cad9aecef45e936260855219b1ee6"
+  },
+  {
+   "name": "bridges_nl",
+   "path": "data/bridges/NL.parquet",
+   "format": "parquet",
+   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
+   "rows": 9605,
+   "schema": {
+    "primaryKey": [
+     "bridge_id"
+    ],
+    "fields": [
+     {
+      "name": "bridge_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "carries",
+      "type": "string",
+      "description": "Road on the structure"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "roads_at_bridge",
+      "type": "string",
+      "description": "Flanders: street names that meet the outline of the bridge in plan, over or under it"
+     },
+     {
+      "name": "road_numbers",
+      "type": "string",
+      "description": "Flanders: numbers of regional roads and motorways that meet the outline"
+     },
+     {
+      "name": "road_class",
+      "type": "string",
+      "description": "Class of the main road"
+     },
+     {
+      "name": "road_manager",
+      "type": "string",
+      "description": "Manager of the main road"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Structural type, source language for Wallonia and Germany"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "year_built",
+      "type": "int16",
+      "description": "Year of construction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres"
+     },
+     {
+      "name": "area_m2",
+      "type": "double",
+      "description": "Area in square metres"
+     },
+     {
+      "name": "condition_value",
+      "type": "double",
+      "description": "Condition mark of the source. Only comparable within one scale"
+     },
+     {
+      "name": "condition_text",
+      "type": "string",
+      "description": "Condition in words"
+     },
+     {
+      "name": "condition_scale",
+      "type": "string",
+      "description": "Scale of the mark"
+     },
+     {
+      "name": "last_inspection",
+      "type": "int16",
+      "description": "Year of the last main inspection"
+     },
+     {
+      "name": "load_index",
+      "type": "string",
+      "description": "Germany: Traglastindex I to V, V is the largest gap to the required load level"
+     },
+     {
+      "name": "service_state",
+      "type": "string",
+      "description": "State of service"
+     },
+     {
+      "name": "restriction",
+      "type": "string",
+      "description": "Restriction for traffic"
+     },
+     {
+      "name": "strengthening",
+      "type": "string",
+      "description": "Germany: state of recalculation and strengthening"
+     },
+     {
+      "name": "increased_inspection",
+      "type": "string",
+      "description": "Netherlands: yes when the structure is under increased inspection"
+     },
+     {
+      "name": "deferred_works",
+      "type": "string",
+      "description": "Netherlands: yes when works are deferred"
+     },
+     {
+      "name": "planned_works",
+      "type": "string",
+      "description": "Planned works"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "source_key",
+      "type": "string",
+      "description": "Identifier in the source"
+     },
+     {
+      "name": "group_key",
+      "type": "string",
+      "description": "Structures with the same value are parts of one bridge"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/bridges_NL.parquet",
+   "bytes": 413362,
+   "hash": "sha256:a1d927ca7d5cd4ca34407726dafc418c7ade6048e121d8c9448774d8bac9956f"
+  },
+  {
+   "name": "bridges_de",
+   "path": "data/bridges/DE.parquet",
+   "format": "parquet",
+   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
+   "rows": 54317,
+   "schema": {
+    "primaryKey": [
+     "bridge_id"
+    ],
+    "fields": [
+     {
+      "name": "bridge_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "carries",
+      "type": "string",
+      "description": "Road on the structure"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "roads_at_bridge",
+      "type": "string",
+      "description": "Flanders: street names that meet the outline of the bridge in plan, over or under it"
+     },
+     {
+      "name": "road_numbers",
+      "type": "string",
+      "description": "Flanders: numbers of regional roads and motorways that meet the outline"
+     },
+     {
+      "name": "road_class",
+      "type": "string",
+      "description": "Class of the main road"
+     },
+     {
+      "name": "road_manager",
+      "type": "string",
+      "description": "Manager of the main road"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Structural type, source language for Wallonia and Germany"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "year_built",
+      "type": "int16",
+      "description": "Year of construction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres"
+     },
+     {
+      "name": "area_m2",
+      "type": "double",
+      "description": "Area in square metres"
+     },
+     {
+      "name": "condition_value",
+      "type": "double",
+      "description": "Condition mark of the source. Only comparable within one scale"
+     },
+     {
+      "name": "condition_text",
+      "type": "string",
+      "description": "Condition in words"
+     },
+     {
+      "name": "condition_scale",
+      "type": "string",
+      "description": "Scale of the mark"
+     },
+     {
+      "name": "last_inspection",
+      "type": "int16",
+      "description": "Year of the last main inspection"
+     },
+     {
+      "name": "load_index",
+      "type": "string",
+      "description": "Germany: Traglastindex I to V, V is the largest gap to the required load level"
+     },
+     {
+      "name": "service_state",
+      "type": "string",
+      "description": "State of service"
+     },
+     {
+      "name": "restriction",
+      "type": "string",
+      "description": "Restriction for traffic"
+     },
+     {
+      "name": "strengthening",
+      "type": "string",
+      "description": "Germany: state of recalculation and strengthening"
+     },
+     {
+      "name": "increased_inspection",
+      "type": "string",
+      "description": "Netherlands: yes when the structure is under increased inspection"
+     },
+     {
+      "name": "deferred_works",
+      "type": "string",
+      "description": "Netherlands: yes when works are deferred"
+     },
+     {
+      "name": "planned_works",
+      "type": "string",
+      "description": "Planned works"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "source_key",
+      "type": "string",
+      "description": "Identifier in the source"
+     },
+     {
+      "name": "group_key",
+      "type": "string",
+      "description": "Structures with the same value are parts of one bridge"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/bridges_DE.parquet",
+   "bytes": 3263331,
+   "hash": "sha256:9372ea10700c3456b1d9876d79b9cba21672b8399aab813f071d057ff9c3ec72"
+  },
+  {
+   "name": "works_be",
+   "path": "data/works/BE.parquet",
+   "format": "parquet",
+   "description": "One row per work, road and period.",
+   "rows": 752876,
+   "schema": {
+    "primaryKey": [
+     "work_id"
+    ],
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place in words"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of the object"
+     },
+     {
+      "name": "action",
+      "type": "string",
+      "description": "Kind of works"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "Type in the source language"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Description in the source language"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start of the period"
+     },
+     {
+      "name": "end",
+      "type": "string",
+      "description": "End of the period"
+     },
+     {
+      "name": "date_precision",
+      "type": "string",
+      "description": "Meaning and precision of start and end"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "State of the works"
+     },
+     {
+      "name": "closure",
+      "type": "string",
+      "description": "Largest effect on motor traffic that the source records. On a road with separate carriageways a closed carriageway can mean one direction"
+     },
+     {
+      "name": "detour",
+      "type": "string",
+      "description": "yes when the source records a detour"
+     },
+     {
+      "name": "mobile",
+      "type": "string",
+      "description": "yes for moving works"
+     },
+     {
+      "name": "site_key",
+      "type": "string",
+      "description": "Works with the same value belong to one site"
+     },
+     {
+      "name": "gipod_id",
+      "type": "string",
+      "description": "Number in GIPOD"
+     },
+     {
+      "name": "structure_key",
+      "type": "string",
+      "description": "Number of the structure in the source"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "wkt",
+      "type": "string",
+      "description": "Line or outline in WGS 84, simplified by up to 5 m"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/works_BE.parquet",
+   "bytes": 53038697,
+   "hash": "sha256:c94369f6cd2cbdde80a3056263db63770137c85647da60186c920c25c1a131d6"
+  },
+  {
+   "name": "works_nl",
+   "path": "data/works/NL.parquet",
+   "format": "parquet",
+   "description": "One row per work, road and period.",
+   "rows": 9231,
+   "schema": {
+    "primaryKey": [
+     "work_id"
+    ],
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place in words"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of the object"
+     },
+     {
+      "name": "action",
+      "type": "string",
+      "description": "Kind of works"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "Type in the source language"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Description in the source language"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start of the period"
+     },
+     {
+      "name": "end",
+      "type": "string",
+      "description": "End of the period"
+     },
+     {
+      "name": "date_precision",
+      "type": "string",
+      "description": "Meaning and precision of start and end"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "State of the works"
+     },
+     {
+      "name": "closure",
+      "type": "string",
+      "description": "Largest effect on motor traffic that the source records. On a road with separate carriageways a closed carriageway can mean one direction"
+     },
+     {
+      "name": "detour",
+      "type": "string",
+      "description": "yes when the source records a detour"
+     },
+     {
+      "name": "mobile",
+      "type": "string",
+      "description": "yes for moving works"
+     },
+     {
+      "name": "site_key",
+      "type": "string",
+      "description": "Works with the same value belong to one site"
+     },
+     {
+      "name": "gipod_id",
+      "type": "string",
+      "description": "Number in GIPOD"
+     },
+     {
+      "name": "structure_key",
+      "type": "string",
+      "description": "Number of the structure in the source"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "wkt",
+      "type": "string",
+      "description": "Line or outline in WGS 84, simplified by up to 5 m"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/works_NL.parquet",
+   "bytes": 659371,
+   "hash": "sha256:9bd4bff0169d111992f87894636406e333be6375924712e4614c0fdda7792d52"
+  },
+  {
+   "name": "works_de",
+   "path": "data/works/DE.parquet",
+   "format": "parquet",
+   "description": "One row per work, road and period.",
+   "rows": 0,
+   "schema": {
+    "primaryKey": [
+     "work_id"
+    ],
+    "fields": [
+     {
+      "name": "work_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place in words"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of the object"
+     },
+     {
+      "name": "action",
+      "type": "string",
+      "description": "Kind of works"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "Type in the source language"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Description in the source language"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start of the period"
+     },
+     {
+      "name": "end",
+      "type": "string",
+      "description": "End of the period"
+     },
+     {
+      "name": "date_precision",
+      "type": "string",
+      "description": "Meaning and precision of start and end"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "State of the works"
+     },
+     {
+      "name": "closure",
+      "type": "string",
+      "description": "Largest effect on motor traffic that the source records. On a road with separate carriageways a closed carriageway can mean one direction"
+     },
+     {
+      "name": "detour",
+      "type": "string",
+      "description": "yes when the source records a detour"
+     },
+     {
+      "name": "mobile",
+      "type": "string",
+      "description": "yes for moving works"
+     },
+     {
+      "name": "site_key",
+      "type": "string",
+      "description": "Works with the same value belong to one site"
+     },
+     {
+      "name": "gipod_id",
+      "type": "string",
+      "description": "Number in GIPOD"
+     },
+     {
+      "name": "structure_key",
+      "type": "string",
+      "description": "Number of the structure in the source"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "wkt",
+      "type": "string",
+      "description": "Line or outline in WGS 84, simplified by up to 5 m"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/works_DE.parquet",
+   "bytes": 10888,
+   "hash": "sha256:6eed6c078432fc4a099ca1e76bd151f56ddada1b5428dbd2fae63962e585cb41"
+  },
+  {
+   "name": "crashes_be",
+   "path": "data/crashes/BE.parquet",
+   "format": "parquet",
+   "description": "One row per crash. Belgium and Germany: crashes with injured or killed persons. Netherlands: all registered crashes, including damage only.",
+   "rows": 326515,
+   "schema": {
+    "primaryKey": [
+     "crash_id"
+    ],
+    "fields": [
+     {
+      "name": "crash_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality_code",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Code of the municipality in the source"
+     },
+     {
+      "name": "municipality",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Municipality"
+     },
+     {
+      "name": "year",
+      "type": "int16",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "int8",
+      "description": "Month"
+     },
+     {
+      "name": "weekday",
+      "type": "int8",
+      "description": "1 Monday to 7 Sunday"
+     },
+     {
+      "name": "hour",
+      "type": "int8",
+      "description": "Hour, 0 to 23"
+     },
+     {
+      "name": "severity",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Severity of the crash"
+     },
+     {
+      "name": "pedestrian",
+      "type": "int8",
+      "description": "1 when a pedestrian was involved. Belgium: first two road users only"
+     },
+     {
+      "name": "bicycle",
+      "type": "int8",
+      "description": "1 when a bicycle was involved"
+     },
+     {
+      "name": "motorcycle_moped",
+      "type": "int8",
+      "description": "1 when a motorcycle or moped was involved"
+     },
+     {
+      "name": "car",
+      "type": "int8",
+      "description": "1 when a passenger car was involved"
+     },
+     {
+      "name": "goods_vehicle",
+      "type": "int8",
+      "description": "1 when a goods vehicle was involved. Belgium and the Netherlands: vans included. Germany: goods vehicles as defined by the source, not given for 2017"
+     },
+     {
+      "name": "junction",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "At a junction"
+     },
+     {
+      "name": "collision",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Type of collision, classes of the source"
+     },
+     {
+      "name": "light",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Light"
+     },
+     {
+      "name": "surface",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "State of the road surface, or type of the surface layer"
+     },
+     {
+      "name": "pavement",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Netherlands: type of pavement recorded by the police"
+     },
+     {
+      "name": "weather",
+      "type": "string",
+      "description": "Belgium: weather"
+     },
+     {
+      "name": "built_up",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Inside the built-up area"
+     },
+     {
+      "name": "road_type",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Type of road"
+     },
+     {
+      "name": "speed_limit",
+      "type": "int16",
+      "description": "Speed limit in km/h"
+     },
+     {
+      "name": "on_bridge",
+      "type": "int8",
+      "description": "Netherlands: 1 when the police recorded bridge or viaduct"
+     },
+     {
+      "name": "in_tunnel",
+      "type": "int8",
+      "description": "Netherlands: 1 when the police recorded tunnel"
+     },
+     {
+      "name": "road_works",
+      "type": "int8",
+      "description": "1 when road works were recorded (Netherlands: work in progress; Belgium: works as an obstacle)"
+     },
+     {
+      "name": "temporary_closure",
+      "type": "int8",
+      "description": "Netherlands: 1 when a temporary closure was recorded"
+     },
+     {
+      "name": "location_level",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Precision of the place"
+     },
+     {
+      "name": "road",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "road_manager_kind",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Kind of road manager"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "link_id",
+      "type": "int64",
+      "description": "Key of links"
+     },
+     {
+      "name": "link_distance_m",
+      "type": "double",
+      "description": "Distance to that link in metres"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/crashes_BE.parquet",
+   "bytes": 8192336,
+   "hash": "sha256:aa3ca7184587a3867af0b3477e3f8544fa582a05b116b2e022bb03560e2ad8cd"
+  },
+  {
+   "name": "crashes_nl",
+   "path": "data/crashes/NL.parquet",
+   "format": "parquet",
+   "description": "One row per crash. Belgium and Germany: crashes with injured or killed persons. Netherlands: all registered crashes, including damage only.",
+   "rows": 1237603,
+   "schema": {
+    "primaryKey": [
+     "crash_id"
+    ],
+    "fields": [
+     {
+      "name": "crash_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality_code",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Code of the municipality in the source"
+     },
+     {
+      "name": "municipality",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Municipality"
+     },
+     {
+      "name": "year",
+      "type": "int16",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "int8",
+      "description": "Month"
+     },
+     {
+      "name": "weekday",
+      "type": "int8",
+      "description": "1 Monday to 7 Sunday"
+     },
+     {
+      "name": "hour",
+      "type": "int8",
+      "description": "Hour, 0 to 23"
+     },
+     {
+      "name": "severity",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Severity of the crash"
+     },
+     {
+      "name": "pedestrian",
+      "type": "int8",
+      "description": "1 when a pedestrian was involved. Belgium: first two road users only"
+     },
+     {
+      "name": "bicycle",
+      "type": "int8",
+      "description": "1 when a bicycle was involved"
+     },
+     {
+      "name": "motorcycle_moped",
+      "type": "int8",
+      "description": "1 when a motorcycle or moped was involved"
+     },
+     {
+      "name": "car",
+      "type": "int8",
+      "description": "1 when a passenger car was involved"
+     },
+     {
+      "name": "goods_vehicle",
+      "type": "int8",
+      "description": "1 when a goods vehicle was involved. Belgium and the Netherlands: vans included. Germany: goods vehicles as defined by the source, not given for 2017"
+     },
+     {
+      "name": "junction",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "At a junction"
+     },
+     {
+      "name": "collision",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Type of collision, classes of the source"
+     },
+     {
+      "name": "light",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Light"
+     },
+     {
+      "name": "surface",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "State of the road surface, or type of the surface layer"
+     },
+     {
+      "name": "pavement",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Netherlands: type of pavement recorded by the police"
+     },
+     {
+      "name": "weather",
+      "type": "string",
+      "description": "Belgium: weather"
+     },
+     {
+      "name": "built_up",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Inside the built-up area"
+     },
+     {
+      "name": "road_type",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Type of road"
+     },
+     {
+      "name": "speed_limit",
+      "type": "int16",
+      "description": "Speed limit in km/h"
+     },
+     {
+      "name": "on_bridge",
+      "type": "int8",
+      "description": "Netherlands: 1 when the police recorded bridge or viaduct"
+     },
+     {
+      "name": "in_tunnel",
+      "type": "int8",
+      "description": "Netherlands: 1 when the police recorded tunnel"
+     },
+     {
+      "name": "road_works",
+      "type": "int8",
+      "description": "1 when road works were recorded (Netherlands: work in progress; Belgium: works as an obstacle)"
+     },
+     {
+      "name": "temporary_closure",
+      "type": "int8",
+      "description": "Netherlands: 1 when a temporary closure was recorded"
+     },
+     {
+      "name": "location_level",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Precision of the place"
+     },
+     {
+      "name": "road",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "road_manager_kind",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Kind of road manager"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "link_id",
+      "type": "int64",
+      "description": "Key of links"
+     },
+     {
+      "name": "link_distance_m",
+      "type": "double",
+      "description": "Distance to that link in metres"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/crashes_NL.parquet",
+   "bytes": 27448250,
+   "hash": "sha256:d7046cb40b3268d92663752a82ae23e346b274146060733314f1c05cf308c321"
+  },
+  {
+   "name": "crashes_de",
+   "path": "data/crashes/DE.parquet",
+   "format": "parquet",
+   "description": "One row per crash. Belgium and Germany: crashes with injured or killed persons. Netherlands: all registered crashes, including damage only.",
+   "rows": 2219353,
+   "schema": {
+    "primaryKey": [
+     "crash_id"
+    ],
+    "fields": [
+     {
+      "name": "crash_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality_code",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Code of the municipality in the source"
+     },
+     {
+      "name": "municipality",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Municipality"
+     },
+     {
+      "name": "year",
+      "type": "int16",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "int8",
+      "description": "Month"
+     },
+     {
+      "name": "weekday",
+      "type": "int8",
+      "description": "1 Monday to 7 Sunday"
+     },
+     {
+      "name": "hour",
+      "type": "int8",
+      "description": "Hour, 0 to 23"
+     },
+     {
+      "name": "severity",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Severity of the crash"
+     },
+     {
+      "name": "pedestrian",
+      "type": "int8",
+      "description": "1 when a pedestrian was involved. Belgium: first two road users only"
+     },
+     {
+      "name": "bicycle",
+      "type": "int8",
+      "description": "1 when a bicycle was involved"
+     },
+     {
+      "name": "motorcycle_moped",
+      "type": "int8",
+      "description": "1 when a motorcycle or moped was involved"
+     },
+     {
+      "name": "car",
+      "type": "int8",
+      "description": "1 when a passenger car was involved"
+     },
+     {
+      "name": "goods_vehicle",
+      "type": "int8",
+      "description": "1 when a goods vehicle was involved. Belgium and the Netherlands: vans included. Germany: goods vehicles as defined by the source, not given for 2017"
+     },
+     {
+      "name": "junction",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "At a junction"
+     },
+     {
+      "name": "collision",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Type of collision, classes of the source"
+     },
+     {
+      "name": "light",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Light"
+     },
+     {
+      "name": "surface",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "State of the road surface, or type of the surface layer"
+     },
+     {
+      "name": "pavement",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Netherlands: type of pavement recorded by the police"
+     },
+     {
+      "name": "weather",
+      "type": "string",
+      "description": "Belgium: weather"
+     },
+     {
+      "name": "built_up",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Inside the built-up area"
+     },
+     {
+      "name": "road_type",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Type of road"
+     },
+     {
+      "name": "speed_limit",
+      "type": "int16",
+      "description": "Speed limit in km/h"
+     },
+     {
+      "name": "on_bridge",
+      "type": "int8",
+      "description": "Netherlands: 1 when the police recorded bridge or viaduct"
+     },
+     {
+      "name": "in_tunnel",
+      "type": "int8",
+      "description": "Netherlands: 1 when the police recorded tunnel"
+     },
+     {
+      "name": "road_works",
+      "type": "int8",
+      "description": "1 when road works were recorded (Netherlands: work in progress; Belgium: works as an obstacle)"
+     },
+     {
+      "name": "temporary_closure",
+      "type": "int8",
+      "description": "Netherlands: 1 when a temporary closure was recorded"
+     },
+     {
+      "name": "location_level",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Precision of the place"
+     },
+     {
+      "name": "road",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "road_manager_kind",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Kind of road manager"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "link_id",
+      "type": "int64",
+      "description": "Key of links"
+     },
+     {
+      "name": "link_distance_m",
+      "type": "double",
+      "description": "Distance to that link in metres"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/crashes_DE.parquet",
+   "bytes": 63921310,
+   "hash": "sha256:83a46d8d1b5be93179e0242baeef34bf4b023ef27885b09f7e4bf969bac052bf"
+  },
+  {
+   "name": "count_sites_be",
+   "path": "data/count_sites/BE.parquet",
+   "format": "parquet",
+   "description": "One row per counting place.",
+   "rows": 2911,
+   "schema": {
+    "primaryKey": [
+     "site_id"
+    ],
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "direction",
+      "type": "string",
+      "description": "Direction in the source"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "first_year",
+      "type": "int16",
+      "description": "First year with a value"
+     },
+     {
+      "name": "last_year",
+      "type": "int16",
+      "description": "Last year with a value"
+     },
+     {
+      "name": "values",
+      "type": "int64",
+      "description": "Number of values"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/count_sites_BE.parquet",
+   "bytes": 100222,
+   "hash": "sha256:41e8db548700d1d1c39e22b1c7f9987d41a16d7d7bdb8c7f02737d75b1e23996"
+  },
+  {
+   "name": "count_sites_nl",
+   "path": "data/count_sites/NL.parquet",
+   "format": "parquet",
+   "description": "One row per counting place.",
+   "rows": 4381,
+   "schema": {
+    "primaryKey": [
+     "site_id"
+    ],
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "direction",
+      "type": "string",
+      "description": "Direction in the source"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "first_year",
+      "type": "int16",
+      "description": "First year with a value"
+     },
+     {
+      "name": "last_year",
+      "type": "int16",
+      "description": "Last year with a value"
+     },
+     {
+      "name": "values",
+      "type": "int64",
+      "description": "Number of values"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/count_sites_NL.parquet",
+   "bytes": 166441,
+   "hash": "sha256:1f0eff8a3b00730cc392e9efc25ce222e0c2b70af5b024b46a3cf48cc65ccf05"
+  },
+  {
+   "name": "count_sites_de",
+   "path": "data/count_sites/DE.parquet",
+   "format": "parquet",
+   "description": "One row per counting place.",
+   "rows": 10910,
+   "schema": {
+    "primaryKey": [
+     "site_id"
+    ],
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "direction",
+      "type": "string",
+      "description": "Direction in the source"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "first_year",
+      "type": "int16",
+      "description": "First year with a value"
+     },
+     {
+      "name": "last_year",
+      "type": "int16",
+      "description": "Last year with a value"
+     },
+     {
+      "name": "values",
+      "type": "int64",
+      "description": "Number of values"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/count_sites_DE.parquet",
+   "bytes": 272414,
+   "hash": "sha256:1e65b8457a072826b2ca7367563f2fe8932c2ad4d8d6c36f52f723c263caf2d4"
+  },
+  {
+   "name": "counts_be",
+   "path": "data/counts/BE.parquet",
+   "format": "parquet",
+   "description": "Traffic counts in long form.",
+   "rows": 326748,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "year",
+      "type": "int16",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "int8",
+      "description": "Month"
+     },
+     {
+      "name": "day",
+      "type": "string",
+      "description": "Date for counts of one day"
+     },
+     {
+      "name": "quantity",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "What was counted"
+     },
+     {
+      "name": "value",
+      "type": "double",
+      "description": "Number"
+     },
+     {
+      "name": "period",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Time to which the value refers"
+     },
+     {
+      "name": "directions",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "one or both"
+     },
+     {
+      "name": "method",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "How the value was obtained"
+     },
+     {
+      "name": "days_counted",
+      "type": "int32",
+      "description": "Number of days in the value"
+     },
+     {
+      "name": "nuts3",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "source_id",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/counts_BE.parquet",
+   "bytes": 1167422,
+   "hash": "sha256:9fe0af588fe881cb5bbb258e8d4815579df807f75de1d20a1577ad7c0065efec"
+  },
+  {
+   "name": "counts_nl",
+   "path": "data/counts/NL.parquet",
+   "format": "parquet",
+   "description": "Traffic counts in long form.",
+   "rows": 12766,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "year",
+      "type": "int16",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "int8",
+      "description": "Month"
+     },
+     {
+      "name": "day",
+      "type": "string",
+      "description": "Date for counts of one day"
+     },
+     {
+      "name": "quantity",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "What was counted"
+     },
+     {
+      "name": "value",
+      "type": "double",
+      "description": "Number"
+     },
+     {
+      "name": "period",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Time to which the value refers"
+     },
+     {
+      "name": "directions",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "one or both"
+     },
+     {
+      "name": "method",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "How the value was obtained"
+     },
+     {
+      "name": "days_counted",
+      "type": "int32",
+      "description": "Number of days in the value"
+     },
+     {
+      "name": "nuts3",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "source_id",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/counts_NL.parquet",
+   "bytes": 92162,
+   "hash": "sha256:edbe8db0df88e32dd5c2bc27be16840c6e00dfd62f3044eb30228c4a2adce4cb"
+  },
+  {
+   "name": "counts_de",
+   "path": "data/counts/DE.parquet",
+   "format": "parquet",
+   "description": "Traffic counts in long form.",
+   "rows": 21820,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "year",
+      "type": "int16",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "int8",
+      "description": "Month"
+     },
+     {
+      "name": "day",
+      "type": "string",
+      "description": "Date for counts of one day"
+     },
+     {
+      "name": "quantity",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "What was counted"
+     },
+     {
+      "name": "value",
+      "type": "double",
+      "description": "Number"
+     },
+     {
+      "name": "period",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Time to which the value refers"
+     },
+     {
+      "name": "directions",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "one or both"
+     },
+     {
+      "name": "method",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "How the value was obtained"
+     },
+     {
+      "name": "days_counted",
+      "type": "int32",
+      "description": "Number of days in the value"
+     },
+     {
+      "name": "nuts3",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "source_id",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/counts_DE.parquet",
+   "bytes": 136158,
+   "hash": "sha256:61adbed324c0879d64b4a91356f7f23630d4af9df67efd30642506868198ccbe"
+  },
+  {
+   "name": "limit_signs_be",
+   "path": "data/limit_signs/BE.parquet",
+   "format": "parquet",
+   "description": "Signs that limit mass, axle load, height, width or length.",
+   "rows": 14098,
+   "schema": {
+    "primaryKey": [
+     "sign_id"
+    ],
+    "fields": [
+     {
+      "name": "sign_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "limit",
+      "type": "string",
+      "description": "What the sign limits"
+     },
+     {
+      "name": "value",
+      "type": "double",
+      "description": "Number"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of the value"
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "Text or value of the sign"
+     },
+     {
+      "name": "sign_code",
+      "type": "string",
+      "description": "National code of the sign"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager"
+     },
+     {
+      "name": "placed",
+      "type": "string",
+      "description": "Date of placing, Netherlands: first seen"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "value_plausible",
+      "type": "string",
+      "description": "yes when the value lies in the usual range of the limit (mass 0.5 to 60 t, axle load 0.5 to 20 t, height and width 1.5 to 7 m, length 3 to 30 m), no when it is in another unit or misread"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/limit_signs_BE.parquet",
+   "bytes": 594117,
+   "hash": "sha256:7228168d2b8e9e0a279abdaad3ac60007475fe9c4fc400e29a1745747b602f85"
+  },
+  {
+   "name": "limit_signs_nl",
+   "path": "data/limit_signs/NL.parquet",
+   "format": "parquet",
+   "description": "Signs that limit mass, axle load, height, width or length.",
+   "rows": 15934,
+   "schema": {
+    "primaryKey": [
+     "sign_id"
+    ],
+    "fields": [
+     {
+      "name": "sign_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "limit",
+      "type": "string",
+      "description": "What the sign limits"
+     },
+     {
+      "name": "value",
+      "type": "double",
+      "description": "Number"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of the value"
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "Text or value of the sign"
+     },
+     {
+      "name": "sign_code",
+      "type": "string",
+      "description": "National code of the sign"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager"
+     },
+     {
+      "name": "placed",
+      "type": "string",
+      "description": "Date of placing, Netherlands: first seen"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "value_plausible",
+      "type": "string",
+      "description": "yes when the value lies in the usual range of the limit (mass 0.5 to 60 t, axle load 0.5 to 20 t, height and width 1.5 to 7 m, length 3 to 30 m), no when it is in another unit or misread"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/limit_signs_NL.parquet",
+   "bytes": 735639,
+   "hash": "sha256:d6f4c124b983314d577ed8fc6fb7ad3171705912bd744ebfc1930c3ddedaa34e"
+  },
+  {
+   "name": "dangerous_points_be",
+   "path": "data/dangerous_points/BE.parquet",
+   "format": "parquet",
+   "description": "Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline.",
+   "rows": 2709,
+   "schema": {
+    "primaryKey": [
+     "point_id"
+    ],
+    "fields": [
+     {
+      "name": "point_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "list_year",
+      "type": "int64",
+      "description": "Year of the list"
+     },
+     {
+      "name": "list",
+      "type": "string",
+      "description": "Road users for whom the list is made"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Description in the source language"
+     },
+     {
+      "name": "priority",
+      "type": "double",
+      "description": "Priority score of the source"
+     },
+     {
+      "name": "by_casualties",
+      "type": "string",
+      "description": "On the list because of casualties"
+     },
+     {
+      "name": "by_vulnerable_users",
+      "type": "string",
+      "description": "On the list because of vulnerable road users"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/dangerous_points_BE.parquet",
+   "bytes": 74503,
+   "hash": "sha256:9a2ba5411367d2b5912f4b2e269947a770bef1ca8dcccf580fcedc73baec323d"
+  },
+  {
+   "name": "safety_measures_be",
+   "path": "data/safety_measures/BE.parquet",
+   "format": "parquet",
+   "description": "Small safety measures of AWV.",
+   "rows": 888,
+   "schema": {
+    "primaryKey": [
+     "measure_id"
+    ],
+    "fields": [
+     {
+      "name": "measure_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "programme",
+      "type": "string",
+      "description": "Programme"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "State of the works"
+     },
+     {
+      "name": "list_years",
+      "type": "string",
+      "description": "Years in which the place was on the list"
+     },
+     {
+      "name": "measures_nl",
+      "type": "string",
+      "description": "Measures, in Dutch"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/safety_measures_BE.parquet",
+   "bytes": 27797,
+   "hash": "sha256:40987353a2eb0fb1990faf4edec9d4e20e954da450a707a17a1b137afb7f6695"
+  },
+  {
+   "name": "pavement_surface_be",
+   "path": "data/pavement_surface/BE.parquet",
+   "format": "parquet",
+   "description": "Surface layer of roads.",
+   "rows": 23236,
+   "schema": {
+    "primaryKey": [
+     "surface_id"
+    ],
+    "fields": [
+     {
+      "name": "surface_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "State of the road surface, or type of the surface layer"
+     },
+     {
+      "name": "source_code",
+      "type": "string",
+      "description": "Code of the source"
+     },
+     {
+      "name": "laid",
+      "type": "string",
+      "description": "Date of laying"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "on_structure",
+      "type": "string",
+      "description": "yes when the layer lies on a structure"
+     },
+     {
+      "name": "area_m2",
+      "type": "int64",
+      "description": "Area in square metres"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/pavement_surface_BE.parquet",
+   "bytes": 553090,
+   "hash": "sha256:32b5e7f086b3d5c497eb0e2026e5b1848671394f72db0f1caea31eeb776da554"
+  },
+  {
+   "name": "pavement_surface_nl",
+   "path": "data/pavement_surface/NL.parquet",
+   "format": "parquet",
+   "description": "Surface layer of roads.",
+   "rows": 120957,
+   "schema": {
+    "primaryKey": [
+     "surface_id"
+    ],
+    "fields": [
+     {
+      "name": "surface_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "State of the road surface, or type of the surface layer"
+     },
+     {
+      "name": "source_code",
+      "type": "string",
+      "description": "Code of the source"
+     },
+     {
+      "name": "laid",
+      "type": "string",
+      "description": "Date of laying"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "on_structure",
+      "type": "string",
+      "description": "yes when the layer lies on a structure"
+     },
+     {
+      "name": "area_m2",
+      "type": "int64",
+      "description": "Area in square metres"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/pavement_surface_NL.parquet",
+   "bytes": 3168037,
+   "hash": "sha256:f44f91358b267777f180bd25fdbc9c4f605579d58afc689ea1d320954939f07d"
+  },
+  {
+   "name": "detours_be",
+   "path": "data/detours/BE.parquet",
+   "format": "parquet",
+   "description": "Detour lines in Flanders.",
+   "rows": 22860,
+   "schema": {
+    "primaryKey": [
+     "detour_id"
+    ],
+    "fields": [
+     {
+      "name": "detour_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of the object"
+     },
+     {
+      "name": "site_key",
+      "type": "string",
+      "description": "Works with the same value belong to one site"
+     },
+     {
+      "name": "route",
+      "type": "string",
+      "description": "Route in words"
+     },
+     {
+      "name": "road_users",
+      "type": "string",
+      "description": "Road users for whom the detour is meant"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     },
+     {
+      "name": "wkt",
+      "type": "string",
+      "description": "Line or outline in WGS 84, simplified by up to 5 m"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/detours_BE.parquet",
+   "bytes": 5845243,
+   "hash": "sha256:62b98bbd5a10aeadb261e4150110c401da1fdc0b8c8494b79a58700b1adaf8a6"
+  },
+  {
+   "name": "links_be",
+   "path": "data/links/BE.parquet",
+   "format": "parquet",
+   "description": "Road links with modelled traffic and the number of crashes, for use as a road graph. The geometry is in the source file under the same link_id.",
+   "rows": 390889,
+   "schema": {
+    "primaryKey": [
+     "link_id"
+    ],
+    "fields": [
+     {
+      "name": "link_id",
+      "type": "int64",
+      "description": "Key of links"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "osm_category",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Road class of OpenStreetMap"
+     },
+     {
+      "name": "speed_limit",
+      "type": "int16",
+      "description": "Speed limit in km/h"
+     },
+     {
+      "name": "length_m",
+      "type": "int64",
+      "description": "Length in metres"
+     },
+     {
+      "name": "light_per_day",
+      "type": "int64",
+      "description": "Modelled light vehicles per day"
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "int64",
+      "description": "Modelled heavy vehicles per day"
+     },
+     {
+      "name": "bridge",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "yes when the link is on a bridge"
+     },
+     {
+      "name": "tunnel",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "yes when the link is in a tunnel"
+     },
+     {
+      "name": "crashes_injury",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons whose nearest link, within 30 m, is this link. Dutch crashes placed only on a street or a municipality are not counted"
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "int32",
+      "description": "Fatal crashes"
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "int32",
+      "description": "Netherlands: crashes with damage only"
+     },
+     {
+      "name": "crashes_pedestrian_or_bicycle",
+      "type": "int32",
+      "description": "Injury crashes with a pedestrian or a bicycle"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/links_BE.parquet",
+   "bytes": 10487097,
+   "hash": "sha256:162205cf2e65ae2a4087c9f3179dc26e60646f536c5a97507dc4a86a370fdd19"
+  },
+  {
+   "name": "links_nl",
+   "path": "data/links/NL.parquet",
+   "format": "parquet",
+   "description": "Road links with modelled traffic and the number of crashes, for use as a road graph. The geometry is in the source file under the same link_id.",
+   "rows": 675706,
+   "schema": {
+    "primaryKey": [
+     "link_id"
+    ],
+    "fields": [
+     {
+      "name": "link_id",
+      "type": "int64",
+      "description": "Key of links"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "osm_category",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Road class of OpenStreetMap"
+     },
+     {
+      "name": "speed_limit",
+      "type": "int16",
+      "description": "Speed limit in km/h"
+     },
+     {
+      "name": "length_m",
+      "type": "int64",
+      "description": "Length in metres"
+     },
+     {
+      "name": "light_per_day",
+      "type": "int64",
+      "description": "Modelled light vehicles per day"
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "int64",
+      "description": "Modelled heavy vehicles per day"
+     },
+     {
+      "name": "bridge",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "yes when the link is on a bridge"
+     },
+     {
+      "name": "tunnel",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "yes when the link is in a tunnel"
+     },
+     {
+      "name": "crashes_injury",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons whose nearest link, within 30 m, is this link. Dutch crashes placed only on a street or a municipality are not counted"
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "int32",
+      "description": "Fatal crashes"
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "int32",
+      "description": "Netherlands: crashes with damage only"
+     },
+     {
+      "name": "crashes_pedestrian_or_bicycle",
+      "type": "int32",
+      "description": "Injury crashes with a pedestrian or a bicycle"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/links_NL.parquet",
+   "bytes": 17945225,
+   "hash": "sha256:c9585cf45c05399bdf74fa0bc977b064b7b005d9f0afea097a43715a79ed524d"
+  },
+  {
+   "name": "links_de",
+   "path": "data/links/DE.parquet",
+   "format": "parquet",
+   "description": "Road links with modelled traffic and the number of crashes, for use as a road graph. The geometry is in the source file under the same link_id.",
+   "rows": 3290486,
+   "schema": {
+    "primaryKey": [
+     "link_id"
+    ],
+    "fields": [
+     {
+      "name": "link_id",
+      "type": "int64",
+      "description": "Key of links"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "osm_category",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Road class of OpenStreetMap"
+     },
+     {
+      "name": "speed_limit",
+      "type": "int16",
+      "description": "Speed limit in km/h"
+     },
+     {
+      "name": "length_m",
+      "type": "int64",
+      "description": "Length in metres"
+     },
+     {
+      "name": "light_per_day",
+      "type": "int64",
+      "description": "Modelled light vehicles per day"
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "int64",
+      "description": "Modelled heavy vehicles per day"
+     },
+     {
+      "name": "bridge",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "yes when the link is on a bridge"
+     },
+     {
+      "name": "tunnel",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "yes when the link is in a tunnel"
+     },
+     {
+      "name": "crashes_injury",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons whose nearest link, within 30 m, is this link. Dutch crashes placed only on a street or a municipality are not counted"
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "int32",
+      "description": "Fatal crashes"
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "int32",
+      "description": "Netherlands: crashes with damage only"
+     },
+     {
+      "name": "crashes_pedestrian_or_bicycle",
+      "type": "int32",
+      "description": "Injury crashes with a pedestrian or a bicycle"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/links_DE.parquet",
+   "bytes": 87219525,
+   "hash": "sha256:6d6c476a24d444de5750c160c0318c88ae87a5028d240dea42e46cc41bd41d5d"
+  }
+ ],
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "title": "Creative Commons Attribution 4.0, for the joins and the fields added in this dataset. Every source keeps its own terms, see CATALOGUE.csv and DATA_LICENCES.md"
+  }
+ ],
+ "description": "Open records of bridges, road works, crashes, traffic counts, road links, limit signs, dangerous points, detours and pavement surface for Belgium, the Netherlands and Germany, in tables with the same fields per country and joined per bridge, road and region."
+}
