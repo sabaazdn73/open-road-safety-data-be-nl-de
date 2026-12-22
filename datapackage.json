@@ -199,7 +199,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/bridges_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/bridges/BE.parquet",
    "bytes": 296374,
    "hash": "sha256:1aaa22d6366fcf88772a0374a347f352220cad9aecef45e936260855219b1ee6"
   },
@@ -391,7 +391,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/bridges_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/bridges/NL.parquet",
    "bytes": 413362,
    "hash": "sha256:a1d927ca7d5cd4ca34407726dafc418c7ade6048e121d8c9448774d8bac9956f"
   },
@@ -583,7 +583,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/bridges_DE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/bridges/DE.parquet",
    "bytes": 3263331,
    "hash": "sha256:9372ea10700c3456b1d9876d79b9cba21672b8399aab813f071d057ff9c3ec72"
   },
@@ -725,7 +725,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/works_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/works/BE.parquet",
    "bytes": 53038697,
    "hash": "sha256:c94369f6cd2cbdde80a3056263db63770137c85647da60186c920c25c1a131d6"
   },
@@ -867,7 +867,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/works_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/works/NL.parquet",
    "bytes": 659371,
    "hash": "sha256:9bd4bff0169d111992f87894636406e333be6375924712e4614c0fdda7792d52"
   },
@@ -1009,7 +1009,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/works_DE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/works/DE.parquet",
    "bytes": 10888,
    "hash": "sha256:6eed6c078432fc4a099ca1e76bd151f56ddada1b5428dbd2fae63962e585cb41"
   },
@@ -1201,7 +1201,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/crashes_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/crashes/BE.parquet",
    "bytes": 8192336,
    "hash": "sha256:aa3ca7184587a3867af0b3477e3f8544fa582a05b116b2e022bb03560e2ad8cd"
   },
@@ -1393,7 +1393,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/crashes_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/crashes/NL.parquet",
    "bytes": 27448250,
    "hash": "sha256:d7046cb40b3268d92663752a82ae23e346b274146060733314f1c05cf308c321"
   },
@@ -1585,7 +1585,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/crashes_DE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/crashes/DE.parquet",
    "bytes": 63921310,
    "hash": "sha256:83a46d8d1b5be93179e0242baeef34bf4b023ef27885b09f7e4bf969bac052bf"
   },
@@ -1662,7 +1662,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/count_sites_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/count_sites/BE.parquet",
    "bytes": 100222,
    "hash": "sha256:41e8db548700d1d1c39e22b1c7f9987d41a16d7d7bdb8c7f02737d75b1e23996"
   },
@@ -1739,7 +1739,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/count_sites_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/count_sites/NL.parquet",
    "bytes": 166441,
    "hash": "sha256:1f0eff8a3b00730cc392e9efc25ce222e0c2b70af5b024b46a3cf48cc65ccf05"
   },
@@ -1816,7 +1816,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/count_sites_DE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/count_sites/DE.parquet",
    "bytes": 272414,
    "hash": "sha256:1e65b8457a072826b2ca7367563f2fe8932c2ad4d8d6c36f52f723c263caf2d4"
   },
@@ -1891,7 +1891,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/counts_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/counts/BE.parquet",
    "bytes": 1167422,
    "hash": "sha256:9fe0af588fe881cb5bbb258e8d4815579df807f75de1d20a1577ad7c0065efec"
   },
@@ -1966,7 +1966,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/counts_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/counts/NL.parquet",
    "bytes": 92162,
    "hash": "sha256:edbe8db0df88e32dd5c2bc27be16840c6e00dfd62f3044eb30228c4a2adce4cb"
   },
@@ -2041,7 +2041,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/counts_DE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/counts/DE.parquet",
    "bytes": 136158,
    "hash": "sha256:61adbed324c0879d64b4a91356f7f23630d4af9df67efd30642506868198ccbe"
   },
@@ -2128,7 +2128,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/limit_signs_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/limit_signs/BE.parquet",
    "bytes": 594117,
    "hash": "sha256:7228168d2b8e9e0a279abdaad3ac60007475fe9c4fc400e29a1745747b602f85"
   },
@@ -2215,7 +2215,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/limit_signs_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/limit_signs/NL.parquet",
    "bytes": 735639,
    "hash": "sha256:d6f4c124b983314d577ed8fc6fb7ad3171705912bd744ebfc1930c3ddedaa34e"
   },
@@ -2297,7 +2297,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/dangerous_points_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/dangerous_points/BE.parquet",
    "bytes": 74503,
    "hash": "sha256:9a2ba5411367d2b5912f4b2e269947a770bef1ca8dcccf580fcedc73baec323d"
   },
@@ -2364,7 +2364,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/safety_measures_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/safety_measures/BE.parquet",
    "bytes": 27797,
    "hash": "sha256:40987353a2eb0fb1990faf4edec9d4e20e954da450a707a17a1b137afb7f6695"
   },
@@ -2451,7 +2451,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/pavement_surface_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/pavement_surface/BE.parquet",
    "bytes": 553090,
    "hash": "sha256:32b5e7f086b3d5c497eb0e2026e5b1848671394f72db0f1caea31eeb776da554"
   },
@@ -2538,7 +2538,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/pavement_surface_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/pavement_surface/NL.parquet",
    "bytes": 3168037,
    "hash": "sha256:f44f91358b267777f180bd25fdbc9c4f605579d58afc689ea1d320954939f07d"
   },
@@ -2615,7 +2615,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/detours_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/detours/BE.parquet",
    "bytes": 5845243,
    "hash": "sha256:62b98bbd5a10aeadb261e4150110c401da1fdc0b8c8494b79a58700b1adaf8a6"
   },
@@ -2712,7 +2712,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/links_BE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/links/BE.parquet",
    "bytes": 10487097,
    "hash": "sha256:162205cf2e65ae2a4087c9f3179dc26e60646f536c5a97507dc4a86a370fdd19"
   },
@@ -2809,7 +2809,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/links_NL.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/links/NL.parquet",
    "bytes": 17945225,
    "hash": "sha256:c9585cf45c05399bdf74fa0bc977b064b7b005d9f0afea097a43715a79ed524d"
   },
@@ -2906,7 +2906,7 @@
      }
     ]
    },
-   "remote": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/links_DE.parquet",
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/data/links/DE.parquet",
    "bytes": 87219525,
    "hash": "sha256:6d6c476a24d444de5750c160c0318c88ae87a5028d240dea42e46cc41bd41d5d"
   }

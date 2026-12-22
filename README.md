@@ -3,7 +3,7 @@
 Open records of bridges, road works, crashes, traffic counts and road links from 30 public sources, in tables with the same fields in each country and joined per bridge, per road and per region.
 
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
-- Files: [release v1.0.0](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/tag/v1.0.0), 35 Parquet files, about 309 MB
+- Files: 35 Parquet files in [data/](data) and [clusters/](clusters), about 309 MB, listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
 - For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json)
 
@@ -161,31 +161,29 @@ https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ shows the bridges i
 
 ### One file by address
 
-Every file of the release has a fixed address, listed in [files.json](files.json) with its size, number of rows and SHA-256 value.
+Every file has a fixed address under the tag v1.0.0. [files.json](files.json) lists all files with their address, size, number of rows and SHA-256 value.
 
 ```python
 import pandas as pd
-base = "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/"
-bridges = pd.read_parquet(base + "cluster_bridges_BE.parquet")
-crashes = pd.read_parquet(base + "crashes_BE.parquet", columns=["crash_id", "year", "severity", "lon", "lat", "nuts3"])
+base = "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/"
+bridges = pd.read_parquet(base + "clusters/bridges_BE.parquet")
+crashes = pd.read_parquet(base + "data/crashes/BE.parquet", columns=["crash_id", "year", "severity", "lon", "lat", "nuts3"])
 ```
 
 ```sql
 -- DuckDB
 INSTALL httpfs; LOAD httpfs;
 SELECT nuts3, count(*) AS bridges
-FROM 'https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/releases/download/v1.0.0/cluster_bridges_DE.parquet'
+FROM 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.0.0/clusters/bridges_DE.parquet'
 WHERE condition_value >= 3.0 GROUP BY nuts3 ORDER BY bridges DESC;
 ```
 
 ### All files, and the data of one place
 
 ```
-git clone https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+git clone --depth 1 https://github.com/sabaazdn73/open-road-safety-data-be-nl-de      # about 400 MB with the map
 cd open-road-safety-data-be-nl-de
 pip install pandas pyarrow
-python code/download.py                                  # all files into data/ and clusters/
-python code/download.py crashes works --country BE       # or a part
 
 python code/extract.py --region BE211 --out antwerp                    # all tables of one region
 python code/extract.py --near 4.4025 51.2194 --km 2 --out point        # everything within 2 km of a point
@@ -193,6 +191,8 @@ python code/extract.py --bbox 4.3 51.15 4.5 51.3 --out box             # everyth
 python code/extract.py --bridge BR-BE-000181 --out one_bridge          # every record of one bridge
 python code/extract.py --road N0020 --out n2                           # one road number (N2)
 ```
+
+Without git: `python code/download.py crashes works --country BE` fetches single tables by address (the script and files.json are enough).
 
 extract.py writes CSV, Parquet or GeoPackage (option --format) and adds the list of the sources used, with their licences.
 
