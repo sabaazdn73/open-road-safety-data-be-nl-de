@@ -46,7 +46,12 @@ def save(df, table, country, sort=('nuts3',)):
     """One Parquet file per table and country, sorted by region, so that a reader can fetch one region cheaply."""
     d = OUT + 'data/' + table; os.makedirs(d, exist_ok=True)
     df = df.sort_values(list(sort), kind='stable', na_position='last').reset_index(drop=True)
-    pq.write_table(pa.Table.from_pandas(df, preserve_index=False), f'{d}/{country}.parquet', compression='zstd', row_group_size=50000)
+    for k in df.columns:      # a text of no characters is an empty cell
+        if df[k].dtype == object or pd.api.types.is_string_dtype(df[k].dtype):
+            e = df[k].astype(object).map(lambda v: isinstance(v, str) and not v.strip())
+            if e.any(): df[k] = df[k].where(~e)
+    t = pa.Table.from_pandas(df, preserve_index=False); t = t.cast(pa.schema([pa.field(f.name, pa.string() if f.type == pa.large_string() else f.type) for f in t.schema]))      # the same text type with every version of pandas
+    pq.write_table(t, f'{d}/{country}.parquet', compression='zstd', row_group_size=50000)
     print(table, country, df.shape, round(os.path.getsize(f'{d}/{country}.parquet') / 1e6, 1), 'MB', flush=True)
 
 def load(table, country=None, columns=None):

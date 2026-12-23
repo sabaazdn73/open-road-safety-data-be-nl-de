@@ -5,8 +5,11 @@ import csv; csv.field_size_limit(10**9)
 def reg(d, cc):
     d.insert(1, 'country', cc); d.insert(2, 'nuts3', nuts3(pd.to_numeric(d.lon), pd.to_numeric(d.lat), cc)); return d
 def number(s):
-    # first number in the text of a sign: '3,5t' gives 3.5
-    v = s.astype(str).str.replace(',', '.', regex=False).str.extract(r'(\d+(?:\.\d+)?)')[0]; return pd.to_numeric(v, errors='coerce')
+    # number on a sign from the text of the source: '3,5t' gives 3.5. A number split by its unit ('3t5', '3m80', '3,t,5', '3.,5,t') gives 3.5, 3.8, 3.5, 3.5.
+    # Names of symbols and sign codes before the number ('sy-C27 ,2,50', 'C29,2,10') and a unit before it ('t,3,5') are skipped.
+    t = s.astype(str).str.replace(r'sy-[A-Za-z0-9-]+', '', regex=True).str.replace(r'^[\s,+]*C\d+_?', '', regex=True).str.replace(r'^[\s,+]+', '', regex=True).str.replace(r'^(?:TON|ton|t|T)\s*,\s*(?=\d)', '', regex=True)
+    a = t.str.extract(r'^(\d+)(?:[mMtT]|\s*,\s*(?:TON|ton|[tTmM])\s*,\s*|\.\s*[tTmM]?\s*,\s*)(\d{1,2})(?![\d.])')
+    v = t.str.replace(',', '.', regex=False).str.extract(r'(\d+(?:\.\d+)?)')[0]; return pd.to_numeric((a[0] + '.' + a[1]).where(a[0].notna(), v), errors='coerce')
 # 1. Signs that limit mass, axle load, height, width or length ---------------------------------------------------
 RNG = {'total mass': (0.5, 60), 'axle load': (0.5, 20), 'height': (1.5, 7), 'width': (1.5, 7), 'length': (3, 30)}      # tonnes and metres; values outside are in another unit or misread
 def plaus(d): lo = d.limit.map(lambda k: RNG.get(k, (np.nan, np.nan))[0]); hi = d.limit.map(lambda k: RNG.get(k, (np.nan, np.nan))[1]); return np.where(d.value.isna() | lo.isna(), None, np.where((d.value >= lo) & (d.value <= hi), 'yes', 'no'))
@@ -14,13 +17,13 @@ q = pd.read_csv(NEW + 'be_awv_flanders/Verkeersborden_C21_C23_C24_C25_C27_C29.cs
 p = shapely.from_wkt(q.geometry); lon, lat = to_wgs(shapely.get_x(p), shapely.get_y(p), L72)
 KB = {'C21': ('total mass', 't'), 'C23': ('goods vehicles prohibited', None), 'C25': ('length', 'm'), 'C27': ('width', 'm'), 'C29': ('height', 'm')}
 dt_ = pd.to_datetime(q.datum_plaatsing, format='%d/%m/%Y', errors='coerce')
-d = pd.DataFrame(dict(sign_id='BE-' + q.UUID, limit=q.bordcode.map(lambda k: KB[k][0]), value=number(q.parameters), unit=q.bordcode.map(lambda k: KB[k][1]), text=q.parameters, sign_code=q.bordcode, manager=q.beheerder, placed=dt_.where(dt_.dt.year > 1950).dt.strftime('%Y-%m-%d'), source_id='awv_signs', lon=lon, lat=lat))
+d = pd.DataFrame(dict(sign_id='BE-' + q.UUID, limit=q.bordcode.map(lambda k: KB[k][0]), value=number(q.parameters), unit=q.bordcode.map(lambda k: KB[k][1]), text=q.parameters, sign_code=q.bordcode, manager=q.beheerder, placed=dt_.where((dt_.dt.year > 1950) & (dt_ <= pd.Timestamp.now())).dt.strftime('%Y-%m-%d'), source_id='awv_signs', lon=lon, lat=lat))
 d['value_plausible'] = plaus(d); d = d.drop_duplicates(); n_ = d.groupby('sign_id').cumcount(); d['sign_id'] = d.sign_id.where(n_ == 0, d.sign_id + '-' + (n_ + 1).astype(str)); print('signs', len(d))      # the server gives some signs twice; a second, different plate gets a number
 save(reg(d, 'BE'), 'limit_signs', 'BE'); print(d.limit.value_counts().to_dict())
 q = pd.read_csv(NEW + 'nl_ndw/nl_signs_weight_height_width_length.csv', dtype=str)
 KN = {'C17': ('length', 'm'), 'C18': ('width', 'm'), 'C19': ('height', 'm'), 'C20': ('axle load', 't'), 'C21': ('total mass', 't')}
 q = q[(q.status == 'PLACED') & q.removedOn.isna()]
-d = pd.DataFrame(dict(sign_id='NL-' + q.id, limit=q.rvvCode.map(lambda k: KN[k][0]), value=number(q.blackCode), unit=q.rvvCode.map(lambda k: KN[k][1]), text=q.blackCode.fillna('') + np.where(q.textSigns.notna(), ' | ' + q.textSigns.fillna(''), ''), sign_code=q.rvvCode, manager=q.countyName, placed=q.firstSeenOn, source_id='ndw_signs', lon=pd.to_numeric(q.longitude), lat=pd.to_numeric(q.latitude)))
+d = pd.DataFrame(dict(sign_id='NL-' + q.id, limit=q.rvvCode.map(lambda k: KN[k][0]), value=number(q.blackCode), unit=q.rvvCode.map(lambda k: KN[k][1]), text=(q.blackCode.fillna('') + np.where(q.textSigns.notna(), ' | ' + q.textSigns.fillna(''), '')).replace('', np.nan), sign_code=q.rvvCode, manager=q.countyName, placed=q.firstSeenOn, source_id='ndw_signs', lon=pd.to_numeric(q.longitude), lat=pd.to_numeric(q.latitude)))
 d['value_plausible'] = plaus(d); save(reg(d, 'NL'), 'limit_signs', 'NL'); print(d.limit.value_counts().to_dict())
 # 2. Dangerous points of Flanders, lists of 2018 to 2025 ---------------------------------------------------------
 m = json.load(open(NEW + 'be_mow/be_mow_points_bridges_2026-12-22.json'))['layers']; R = []

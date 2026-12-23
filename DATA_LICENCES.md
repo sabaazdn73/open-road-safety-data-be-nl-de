@@ -31,6 +31,7 @@ All records were read from the sources on or before 22 December 2026. Fields wer
 | Traffic signs, types C17 to C21 | Nationaal Dataportaal Wegverkeer | CC0 1.0 (terms of use of the open data of NDW, read on 22 December 2026) | https://opendata.ndw.nu/ |
 | Gevaarlijke punten 2018 to 2025 | Bron: Departement Mobiliteit en Openbare Werken | Modellicentie voor gratis hergebruik Vlaanderen v1.0 (2018 to 2024), Gratis Open Data Licentie Vlaanderen (2025) | https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs |
 | Kleine verkeersveiligheidsingrepen | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Dated closures and restrictions of bridges in Flanders (compiled/bridge_closures_flanders.csv) | Open road safety data for Belgium, the Netherlands and Germany. Each row names the pages of the bridge owners that its dates and texts were taken from | CC BY 4.0 for the compilation | https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/compiled/bridge_closures_flanders.csv |
 | KernGIS droog, surface layer | Rijkswaterstaat | CC0 | https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows |
 | Toplagen | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
 | Traffic indicators, volume per segment and month | Bron: Vlaams Verkeerscentrum | Gratis Open Data Licentie Vlaanderen | https://indicatoren.verkeerscentrum.be |

@@ -15,7 +15,7 @@ if use('awv_loops'):
     DT = {'AlgGem': 'all days', 'WdGem': 'working days', 'ZaGem': 'Saturdays', 'ZoGem': 'Sundays', 'weekdag': 'all days', 'werkdag': 'working days', 'weekenddag': 'weekend days', 'maandag': 'Mondays', 'dinsdag': 'Tuesdays', 'woensdag': 'Wednesdays', 'donderdag': 'Thursdays', 'vrijdag': 'Fridays', 'zaterdag': 'Saturdays', 'zondag': 'Sundays'}
     h = t.copy(); h['site_id'] = 'BE-A' + h.post.astype(int).astype(str); h['day_type'] = h.day_type.map(lambda s: DT.get(s, s)); h['source_id'] = 'awv_loops'
     h = h[['site_id', 'year', 'day_type', 'days_counted', 'T16', 'T24'] + [f'h{i:02d}' for i in range(24)] + ['source_id']].rename(columns={'T16': 't16', 'T24': 't24'})
-    os.makedirs(OUT + 'data/counts_hourly', exist_ok=True); h.to_parquet(OUT + 'data/counts_hourly/BE.parquet', index=False, compression='zstd'); print('counts_hourly BE', h.shape)
+    os.makedirs(OUT + 'data/counts_hourly', exist_ok=True); h['days_counted'] = pd.to_numeric(h.days_counted).where(lambda v: v != 0).astype('Int32'); h.to_parquet(OUT + 'data/counts_hourly/BE.parquet', index=False, compression='zstd'); print('counts_hourly BE', h.shape)
     z = h[h.day_type == 'all days']; cnt('BE', site_id=z.site_id, year=z.year, quantity='motor vehicles per day', value=z.t24, period='mean of all days of the year', directions='one', method='observed', days_counted=z.days_counted)
 # Verkeerscentrum 2013 to 2026
 V = json.load(open(RAW + 'verkeerscentrum_2013_2026/raw/verkeerscentrum_volume_segments_month_2013_2026.json')); gg = {}
@@ -65,7 +65,9 @@ q = pd.DataFrame(json.load(open(RAW + 'map/nrw_map.json')), columns='id road cls
 site('DE', site_id=i.values, name='', road=q.road.values, direction='both', lon=[a.x for a in p], lat=[a.y for a in p], source_id='nrw_census_2021')
 for col, lab in (('dtv', 'motor vehicles per day'), ('sv', 'heavy vehicles per day')): cnt('DE', site_id=i, year=2021, quantity=lab, value=q[col], period='mean of all days of the year', directions='both', method=q.method.map({'a': 'permanent counter', 'm': 'manual count', 't': 'temporary counter'}))
 for c in S:
-    s = pd.concat(S[c], ignore_index=True); s.insert(1, 'country', c); s.insert(2, 'nuts3', nuts3(s.lon, s.lat, c)); assert s.site_id.is_unique, c
-    v = pd.concat(C[c], ignore_index=True); v = v[v.value.notna()]; v['month'] = pd.to_numeric(v.month).astype('Int8'); v['year'] = v.year.astype('int16'); v['days_counted'] = pd.to_numeric(v.days_counted).astype('Int32'); v = v.merge(s[['site_id', 'nuts3', 'source_id']], on='site_id'); 
+    s = pd.concat(S[c], ignore_index=True)
+    for k in ('name', 'road', 'direction'): s[k] = s[k].where(s[k].fillna('') != '')      # no text is an empty cell
+    s.insert(1, 'country', c); s.insert(2, 'nuts3', nuts3(s.lon, s.lat, c)); assert s.site_id.is_unique, c
+    v = pd.concat(C[c], ignore_index=True); v = v[v.value.notna()]; v['month'] = pd.to_numeric(v.month).astype('Int8'); v['year'] = v.year.astype('int16'); v['days_counted'] = pd.to_numeric(v.days_counted).where(lambda x: x != 0).astype('Int32')      # a mean over 0 days: the number of days is not known; v = v.merge(s[['site_id', 'nuts3', 'source_id']], on='site_id'); 
     for k in ('quantity', 'period', 'directions', 'method', 'source_id', 'nuts3'): v[k] = v[k].astype('category')
     s = s.merge(v.groupby('site_id').agg(first_year=('year', 'min'), last_year=('year', 'max'), values=('value', 'size')).reset_index(), on='site_id', how='left'); save(s, 'count_sites', c); save(v, 'counts', c, ('nuts3', 'site_id', 'year')); print(s.source_id.value_counts().to_dict())
