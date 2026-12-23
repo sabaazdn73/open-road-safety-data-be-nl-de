@@ -43,7 +43,7 @@ def comp(p, r):
         while par[i] != i: par[i] = par[par[i]]; i = par[i]
         return i
     for i, j in cKDTree(p).query_pairs(r): par[root(j)] = root(i)
-    return pd.factorize([root(i) for i in range(len(p))])[0]
+    return pd.factorize(np.array([root(i) for i in range(len(p))]))[0]
 for idx in pd.Series(np.arange(n)).groupby(pd.factorize(key)[0]).agg(list):
     if len(idx) < 2 or np.hypot(*(P[idx] - P[idx].mean(0)).T).max() <= 150: continue
     lab = comp(P[idx], 200)
