@@ -12,6 +12,8 @@ Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pave
 
 Version 1.2.2, data as of 22 December 2026.
 
+Archived at Zenodo. DOI of all versions, which always leads to the latest one: https://doi.org/10.5281/zenodo.25568485. DOI of version 1.2.2: https://doi.org/10.5281/zenodo.25568486.
+
 ## Why this dataset exists
 
 I compiled this dataset while preparing a doctoral research proposal for Hasselt University. For the United States a joined open dataset of crashes, road networks and traffic volumes exists: ML4RoadSafety (Nippani et al., NeurIPS 2023 Datasets and Benchmarks, arXiv:2311.00164). For Belgium, and for Flanders in particular, I found the sources only as separate files, with different formats, keys and languages. A search on 22 December 2026 showed no joined open dataset. This is not proof that none exists.
@@ -350,7 +352,7 @@ Some sources show a check for people or need a new link each year. They are list
 
 ## How to refer to this dataset
 
-Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.2.2. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.2.2. Zenodo. https://doi.org/10.5281/zenodo.25568485
 
 GitHub shows this reference under "Cite this repository" ([CITATION.cff](CITATION.cff)).
 
