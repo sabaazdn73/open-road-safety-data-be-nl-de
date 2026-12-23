@@ -1,7 +1,9 @@
 # Works sites of Belgium: the periods of works with a closed carriageway or closed lanes, grouped by site.
 # Usage: python works_sites.py
+# Runs before clean_positions.py, on the works as built: a site keeps its code when the place of its works is removed afterwards.
+# An end after the year 2262 cannot be read as a date by every version of pandas; such periods (two records, years 3202 and 6209) are left out.
 from common import *
-w = pd.read_parquet(OUT + 'data/works/BE.parquet'); w = w[w.lon.notna() & w.start.notna() & w.end.notna() & w.closure.isin(['full carriageway', 'closed except local traffic', 'one direction closed', 'lanes']) & (w.kind != 'event')].reset_index(drop=True)
+w = pd.read_parquet(OUT + 'data/works/BE.parquet'); w = w[w.lon.notna() & w.start.notna() & w.end.notna() & (w.end.fillna('').str[:4] < '2263') & w.closure.isin(['full carriageway', 'closed except local traffic', 'one direction closed', 'lanes']) & (w.kind != 'event')].reset_index(drop=True)
 # start and end hold dates with and without a time, so the format is given
 s, e = (pd.to_datetime(w[k].str[:16], errors='coerce', format='ISO8601') for k in ('start', 'end')); ok = s.notna() & e.notna() & (e >= s) & (e >= '2017-01-01') & (s <= '2026-12-31'); w, s, e = w[ok].reset_index(drop=True), s[ok].values.astype('datetime64[m]'), e[ok].values.astype('datetime64[m]')
 day = w.date_precision.eq('day').values | w.date_precision.eq('month').values; e = np.where(day, e + np.timedelta64(1439, 'm'), e)       # a period given by day runs to the end of its last day

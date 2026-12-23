@@ -98,7 +98,7 @@ if r:
 # 5. signs, dangerous points, measures, surface ------------------------------------------------------------------
 r = radius(get('limit_signs'), 'sign_id', 'limit_signs', 'restriction', 100)
 if r:
-    q, d = r; q['lim'], q['v'] = d.limit.values[q.i], d.value.values[q.i]; z = q[(q.lim == 'total mass') & (q.v >= 1) & (q.v <= 60)]; out['mass_limit_sign_t'] = z.groupby('c').v.min(); z = q[(q.lim == 'height') & (q.v >= 1.5) & (q.v <= 6)]; out['height_limit_sign_m'] = z.groupby('c').v.min()
+    q, d = r; q['lim'], q['v'], q['ok'] = d.limit.values[q.i], d.value.values[q.i], d.value_plausible.values[q.i] == 'yes'; z = q[(q.lim == 'total mass') & q.ok]; out['mass_limit_sign_t'] = z.groupby('c').v.min(); z = q[(q.lim == 'height') & q.ok]; out['height_limit_sign_m'] = z.groupby('c').v.min()      # the lowest plausible value within 100 m
 radius(get('dangerous_points'), 'point_id', 'dangerous_points', 'hazard list', 200); radius(get('safety_measures'), 'measure_id', 'safety_measures', 'safety measure', 200)
 r = radius(get('pavement_surface'), 'surface_id', 'pavement_surface', 'pavement', 30)
 if r:
@@ -133,11 +133,12 @@ bs = b.assign(c=u, o=b.source_id.map(order).fillna(1)).sort_values(['c', 'o'], k
 best = lambda k: bs[bs[k].notna()].drop_duplicates('c').set_index('c')[k]
 head = pd.DataFrame(dict(cluster_id=cid, country=cc)); 
 for k in ('nuts3', 'municipality', 'name', 'structure_kind', 'carries', 'crosses', 'roads_at_bridge', 'road_numbers', 'owner', 'design', 'material', 'year_built', 'length_m', 'width_m', 'load_index', 'service_state', 'restriction', 'strengthening', 'increased_inspection', 'deferred_works', 'planned_works', 'last_inspection'): head[k] = best(k)
+head['last_inspection'] = bs[bs.last_inspection.notna()].groupby('c').last_inspection.max()      # the newest inspection among the parts
 w_ = bs[bs.condition_value.notna()].sort_values(['c', 'condition_value'], ascending=[True, False]).drop_duplicates('c').set_index('c')          # several parts: the worst mark
 for k in ('condition_value', 'condition_text', 'condition_scale'): head[k] = w_[k]
 head['structure_kind'] = head.structure_kind.fillna('bridge (kind not given)'); head['parts'] = pd.Series(u).value_counts().sort_index().values
 GRP = {'culvert': 'culvert', 'retaining wall': 'retaining wall', 'tunnel': 'tunnel or underpass', 'underpass': 'tunnel or underpass', 'wildlife crossing': 'wildlife crossing', 'other structure': 'other structure'}
-head.insert(2, 'structure_group', head.structure_kind.map(GRP).fillna('bridge').values); k0 = pd.Series(key0).groupby(u).first(); head['structure_number'] = k0.str[3:].where(pd.Series(b.source_id.values).groupby(u).first().eq('bast_bridges')).values if cc == 'DE' else None; head['parts_elsewhere'] = np.where(split, 'yes', None)
+head.insert(2, 'structure_group', head.structure_kind.map(GRP).fillna('bridge').values); k0 = pd.Series(np.where(b.source_id.values == 'bast_bridges', key0, None)).groupby(u).first(); head['structure_number'] = k0.str[3:].values if cc == 'DE' else None; head['parts_elsewhere'] = np.where(split, 'yes', None)
 head['lon'], head['lat'] = to_wgs(C[:, 0], C[:, 1], CRS); head = head.join(out)
 src = mem.merge(pd.concat([b[['bridge_id', 'source_id']].rename(columns={'bridge_id': 'record_id'})]), on='record_id', how='left')
 SRC = {'links': 'nilu_adt', 'crashes': {'BE': 'statbel_crashes', 'NL': 'bron', 'DE': 'unfallatlas'}[cc], 'dangerous_points': 'mow_dangerous_points', 'safety_measures': 'awv_small_measures', 'detours': 'awv_local_detours', 'limit_signs': {'BE': 'awv_signs', 'NL': 'ndw_signs', 'DE': ''}[cc], 'pavement_surface': {'BE': 'awv_surface_layer_2019', 'NL': 'rws_surface_layer', 'DE': ''}[cc]}

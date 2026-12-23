@@ -1,5 +1,33 @@
 # Changes
 
+## 1.3.0, 23 December 2026
+
+Every pair of related tables of version 1.2.1 was checked row by row. This version corrects what the check found and adds two tables.
+
+Added
+- Table bridge_closures: 15 bridges of Flanders with dated closures or restrictions, compiled from the pages of the owners, each linked to its bridge record and cluster. The list is compiled/bridge_closures_flanders.csv.
+- Table pavement_works: 839 periods of pavement works of AWV in the province of Limburg with a class (renewal, local repair, combined works, small works, asphalt works of unknown kind). The list is compiled/pavement_works_limburg.csv.
+- Map: both tables as layers, and counting places coloured by vehicles per day.
+- regions.csv and region_groups.csv: field safety_measures.
+- code/compiled_tables.py, code/files_list.py; 22 more checks (131 in all).
+
+Corrected
+- Works of Belgium, GIPOD: the point of an outline that crosses itself was not the centre of the outline. The point is now the centre of the largest part of the outline after it is made valid: the place of 101,276 records changed, of 16,302 by more than 100 m and of 3,335 by more than 1 km. 909 records changed region. 74 of the 92 records left without coordinates in version 1.2.1 have their place and outline again; 18 remain without. In this version the points were computed from the published outlines (field wkt). Works sites: place of 73,827 sites, region of 451.
+- Works: status period over for 1,300 Dutch records and 45 records of GIPOD whose period had ended. gipod_id: the placeholder -1 removed from 280 records of AWV. Empty texts and placeholders are empty cells (action, source_type, description, structure_key: 65 cells).
+- Limit signs of Belgium: 142 values read from texts such as 3t5, 3m80 or C29,2,10 were wrong (3.0 for 3.5, 29.2 for 2.10). One date of placing in 2050 removed. The limits of signs in the bridge clusters use the same ranges as value_plausible: 24 height limits and 1 mass limit changed in Belgium, 1 mass limit in the Netherlands.
+- Road clusters of the Netherlands: counting places of provincial roads were never attached, because the road number was written in another way; 66 provincial roads now have their 297 places and a volume. National roads are keyed by three digits: RD-NL-national N18 is part of RD-NL-national 018, and RD-NL-national N209 is now RD-NL-national 209.
+- Road clusters of Belgium: crashes_per_km_year is 0 and not empty for 42 roads without a crash. Germany: a census section given in several parts counts once (count_sites of 87 roads, volume_median of 74), and volume_last_year is filled.
+- regions.csv and region_groups.csv: bridges_restricted_or_closed missed 30 bridges whose state begins with not in service or is ruined (2,924 before, 2,954 now). The field works follows the corrected regions.
+- Bridge clusters of Germany: structure_number filled for 3 clusters; last_inspection is the newest among the parts (146 clusters); 6 values of strengthening translated (469 parts, 297 clusters).
+- Bridges of the Netherlands: the fairway file gave the village Vriescheloo to 19 bridges elsewhere in the country; that municipality is removed (17 clusters). Sizes of zero are empty cells (32 Dutch and 3 Belgian bridges).
+- Counts: days_counted is empty where the source gives 0 days for a mean (1 site and year). Texts of no characters are empty cells in count_sites (name, road), limit_signs NL (text), pavement_surface NL (source_code) and bridges NL (source_key).
+- CATALOGUE.csv: period of the loops of AWV is 2008 to 2016.
+- Map: switching a layer on no longer changes the zoom; a line under the list of layers names the layers that need a closer view. Opening the data of a region no longer zooms out. The data around a point move the view only when the circle is not in view. A click selects the mark nearest to the pointer.
+- README and DATA_DICTIONARY.md: statements that the files did not bear out (common fields of the tables, relations of the bridge members, 13 sources of one bridge, 849 widths, origin of the misplaced works, periods of GIPOD, coverage of the works sites, duplicates among the detours, parts of the German census sections, municipalities of the dangerous points).
+
+Changed
+- All text fields are stored with the Arrow type string in every file. code/works_sites.py leaves out two periods that end after the year 2262, so that every version of pandas gives the same sites and codes.
+
 ## 1.2.2, 23 December 2026
 
 Changed

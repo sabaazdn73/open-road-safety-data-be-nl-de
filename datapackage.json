@@ -1,7 +1,7 @@
 {
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
- "version": "1.2.2",
+ "version": "1.3.0",
  "created": "2026-12-22",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
  "contributors": [
@@ -15,7 +15,7 @@
    "name": "bridges_be",
    "path": "data/bridges/BE.parquet",
    "format": "parquet",
-   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
+   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. A record without coordinates (564 parts of the German file) is in no cluster.",
    "rows": 6388,
    "schema": {
     "primaryKey": [
@@ -200,14 +200,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridges/BE.parquet",
-   "bytes": 297352,
-   "hash": "sha256:5d9fd8a04cb2a347b868a141847295abf89104f6f2166aac4cfd724f8e815101"
+   "bytes": 297292,
+   "hash": "sha256:b95d7a6035f0ef1628c1aa62f5ea64c2383107d990c6bb10f90713938e629dc4"
   },
   {
    "name": "bridges_nl",
    "path": "data/bridges/NL.parquet",
    "format": "parquet",
-   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
+   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. A record without coordinates (564 parts of the German file) is in no cluster.",
    "rows": 9605,
    "schema": {
     "primaryKey": [
@@ -392,14 +392,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridges/NL.parquet",
-   "bytes": 413362,
-   "hash": "sha256:a1d927ca7d5cd4ca34407726dafc418c7ade6048e121d8c9448774d8bac9956f"
+   "bytes": 413442,
+   "hash": "sha256:c23c0e2dc9c716f204aec371c3f36d6f5b4589cda4e2a192492f04d656718bbb"
   },
   {
    "name": "bridges_de",
    "path": "data/bridges/DE.parquet",
    "format": "parquet",
-   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/.",
+   "description": "One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. A record without coordinates (564 parts of the German file) is in no cluster.",
    "rows": 54317,
    "schema": {
     "primaryKey": [
@@ -584,8 +584,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridges/DE.parquet",
-   "bytes": 3277302,
-   "hash": "sha256:296c535a2ba90ae90692ef324c180ca764cb854e5f892c3d5cc5cf5318c43a70"
+   "bytes": 3277012,
+   "hash": "sha256:665b0a7d9b8ccce05b2afb5b01838de61f2427a7e8e82744b2fe0abc09e2cb76"
   },
   {
    "name": "works_be",
@@ -651,7 +651,7 @@
      {
       "name": "start",
       "type": "string",
-      "description": "Start of the period"
+      "description": "Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time"
      },
      {
       "name": "end",
@@ -691,12 +691,12 @@
      {
       "name": "gipod_id",
       "type": "string",
-      "description": "Number in GIPOD"
+      "description": "Number in GIPOD. The numbers that AWV gives do not occur among the GIPOD records of this table"
      },
      {
       "name": "structure_key",
       "type": "string",
-      "description": "Number of the structure in the source"
+      "description": "Number of the structure in the source. Wallonia: number in the regional bridge database, which is not in these files"
      },
      {
       "name": "length_m",
@@ -726,8 +726,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/works/BE.parquet",
-   "bytes": 53101772,
-   "hash": "sha256:7d2b04e1b1c9b6bfe7271a6c64a63e3d495dedc2026f11da8852cef79371b315"
+   "bytes": 53116516,
+   "hash": "sha256:cc02afe6f9c8061dd9b512666907c471a52009fcea120167c46ab5c428649095"
   },
   {
    "name": "works_nl",
@@ -793,7 +793,7 @@
      {
       "name": "start",
       "type": "string",
-      "description": "Start of the period"
+      "description": "Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time"
      },
      {
       "name": "end",
@@ -833,12 +833,12 @@
      {
       "name": "gipod_id",
       "type": "string",
-      "description": "Number in GIPOD"
+      "description": "Number in GIPOD. The numbers that AWV gives do not occur among the GIPOD records of this table"
      },
      {
       "name": "structure_key",
       "type": "string",
-      "description": "Number of the structure in the source"
+      "description": "Number of the structure in the source. Wallonia: number in the regional bridge database, which is not in these files"
      },
      {
       "name": "length_m",
@@ -868,8 +868,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/works/NL.parquet",
-   "bytes": 659371,
-   "hash": "sha256:9bd4bff0169d111992f87894636406e333be6375924712e4614c0fdda7792d52"
+   "bytes": 659893,
+   "hash": "sha256:198b42288046311af5331723711a00a1de9adf7e3cfef4ce0c4648a79b481b1a"
   },
   {
    "name": "works_de",
@@ -935,7 +935,7 @@
      {
       "name": "start",
       "type": "string",
-      "description": "Start of the period"
+      "description": "Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time"
      },
      {
       "name": "end",
@@ -975,12 +975,12 @@
      {
       "name": "gipod_id",
       "type": "string",
-      "description": "Number in GIPOD"
+      "description": "Number in GIPOD. The numbers that AWV gives do not occur among the GIPOD records of this table"
      },
      {
       "name": "structure_key",
       "type": "string",
-      "description": "Number of the structure in the source"
+      "description": "Number of the structure in the source. Wallonia: number in the regional bridge database, which is not in these files"
      },
      {
       "name": "length_m",
@@ -1593,7 +1593,7 @@
    "name": "count_sites_be",
    "path": "data/count_sites/BE.parquet",
    "format": "parquet",
-   "description": "One row per counting place.",
+   "description": "One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values.",
    "rows": 3936,
    "schema": {
     "primaryKey": [
@@ -1663,14 +1663,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/BE.parquet",
-   "bytes": 123569,
-   "hash": "sha256:257d67a06bf8bd59c3ea51fad17261cb5dc94b4ae071ecde39771d3d4bf6b58c"
+   "bytes": 123549,
+   "hash": "sha256:021fa1d240a5c7c5eab82b777875a867cb42a88f8a423762b3d8cf658c592ff9"
   },
   {
    "name": "count_sites_nl",
    "path": "data/count_sites/NL.parquet",
    "format": "parquet",
-   "description": "One row per counting place.",
+   "description": "One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values.",
    "rows": 4381,
    "schema": {
     "primaryKey": [
@@ -1740,14 +1740,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/NL.parquet",
-   "bytes": 166441,
-   "hash": "sha256:1f0eff8a3b00730cc392e9efc25ce222e0c2b70af5b024b46a3cf48cc65ccf05"
+   "bytes": 166545,
+   "hash": "sha256:6a6588de361378d09315cbc3a6c20be5cd4fe10fb717aa76835f92d0b3c64791"
   },
   {
    "name": "count_sites_de",
    "path": "data/count_sites/DE.parquet",
    "format": "parquet",
-   "description": "One row per counting place.",
+   "description": "One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values.",
    "rows": 10910,
    "schema": {
     "primaryKey": [
@@ -1817,14 +1817,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/DE.parquet",
-   "bytes": 272414,
-   "hash": "sha256:1e65b8457a072826b2ca7367563f2fe8932c2ad4d8d6c36f52f723c263caf2d4"
+   "bytes": 272437,
+   "hash": "sha256:fe295309a37a1289c0d1bde4a58b86857e78c48a17ec030dad1d62c581b8d951"
   },
   {
    "name": "counts_be",
    "path": "data/counts/BE.parquet",
    "format": "parquet",
-   "description": "Traffic counts in long form.",
+   "description": "Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together.",
    "rows": 332075,
    "schema": {
     "primaryKey": null,
@@ -1877,7 +1877,7 @@
      {
       "name": "days_counted",
       "type": "int32",
-      "description": "Number of days in the value"
+      "description": "Number of days in the value. Empty when the source gives 0 days for a mean"
      },
      {
       "name": "nuts3",
@@ -1892,14 +1892,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/BE.parquet",
-   "bytes": 1204743,
-   "hash": "sha256:1f506ea25f7c4cb2c6cf5de990187ea1dc8aee34df967b56208afeeda54ed7af"
+   "bytes": 1204739,
+   "hash": "sha256:9a52f0d5a4f7416349f32ca3f2fbb5d6b58c663e01f8cd5d9ea43981e29ef556"
   },
   {
    "name": "counts_nl",
    "path": "data/counts/NL.parquet",
    "format": "parquet",
-   "description": "Traffic counts in long form.",
+   "description": "Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together.",
    "rows": 12766,
    "schema": {
     "primaryKey": null,
@@ -1952,7 +1952,7 @@
      {
       "name": "days_counted",
       "type": "int32",
-      "description": "Number of days in the value"
+      "description": "Number of days in the value. Empty when the source gives 0 days for a mean"
      },
      {
       "name": "nuts3",
@@ -1974,7 +1974,7 @@
    "name": "counts_de",
    "path": "data/counts/DE.parquet",
    "format": "parquet",
-   "description": "Traffic counts in long form.",
+   "description": "Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together.",
    "rows": 21820,
    "schema": {
     "primaryKey": null,
@@ -2027,7 +2027,7 @@
      {
       "name": "days_counted",
       "type": "int32",
-      "description": "Number of days in the value"
+      "description": "Number of days in the value. Empty when the source gives 0 days for a mean"
      },
      {
       "name": "nuts3",
@@ -2072,7 +2072,7 @@
      {
       "name": "days_counted",
       "type": "double",
-      "description": "Number of days in the value"
+      "description": "Number of days in the value. Empty when the source gives 0 days for a mean"
      },
      {
       "name": "t16",
@@ -2212,14 +2212,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts_hourly/BE.parquet",
-   "bytes": 1379944,
-   "hash": "sha256:8894745a6790ad83c1e61270478ce046594caa0f410822cb1d360db951c25557"
+   "bytes": 1379921,
+   "hash": "sha256:f1f144495bab4c74e1765cacfbd9d135d3e969ecac7f48be4e214c5410faa402"
   },
   {
    "name": "limit_signs_be",
    "path": "data/limit_signs/BE.parquet",
    "format": "parquet",
-   "description": "Signs that limit mass, axle load, height, width or length.",
+   "description": "Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23).",
    "rows": 14098,
    "schema": {
     "primaryKey": [
@@ -2244,7 +2244,7 @@
      {
       "name": "limit",
       "type": "string",
-      "description": "What the sign limits"
+      "description": "What the sign limits: total mass, axle load, height, width, length, or goods vehicles prohibited (Belgian sign C23; its value, where the sign has one, has no unit)"
      },
      {
       "name": "value",
@@ -2299,14 +2299,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/limit_signs/BE.parquet",
-   "bytes": 594117,
-   "hash": "sha256:7228168d2b8e9e0a279abdaad3ac60007475fe9c4fc400e29a1745747b602f85"
+   "bytes": 594339,
+   "hash": "sha256:5f770c2976e10ef08c398b6e4d19949a2af588aef6c985563162fcc6c0f2dd48"
   },
   {
    "name": "limit_signs_nl",
    "path": "data/limit_signs/NL.parquet",
    "format": "parquet",
-   "description": "Signs that limit mass, axle load, height, width or length.",
+   "description": "Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23).",
    "rows": 15934,
    "schema": {
     "primaryKey": [
@@ -2331,7 +2331,7 @@
      {
       "name": "limit",
       "type": "string",
-      "description": "What the sign limits"
+      "description": "What the sign limits: total mass, axle load, height, width, length, or goods vehicles prohibited (Belgian sign C23; its value, where the sign has one, has no unit)"
      },
      {
       "name": "value",
@@ -2386,14 +2386,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/limit_signs/NL.parquet",
-   "bytes": 735639,
-   "hash": "sha256:d6f4c124b983314d577ed8fc6fb7ad3171705912bd744ebfc1930c3ddedaa34e"
+   "bytes": 736106,
+   "hash": "sha256:60da9f54c274dc5f7afcb35ac751163e1b8b215cf744a5052ee63f109b3f20e7"
   },
   {
    "name": "dangerous_points_be",
    "path": "data/dangerous_points/BE.parquet",
    "format": "parquet",
-   "description": "Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline.",
+   "description": "Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline. Municipality names are those of the list year.",
    "rows": 2709,
    "schema": {
     "primaryKey": [
@@ -2475,7 +2475,7 @@
    "name": "safety_measures_be",
    "path": "data/safety_measures/BE.parquet",
    "format": "parquet",
-   "description": "Small safety measures of AWV.",
+   "description": "Small safety measures of AWV. Measures of the programme of dangerous points name their list years; the list of 2026 is not in dangerous_points.",
    "rows": 888,
    "schema": {
     "primaryKey": [
@@ -2709,14 +2709,14 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/pavement_surface/NL.parquet",
-   "bytes": 3168037,
-   "hash": "sha256:f44f91358b267777f180bd25fdbc9c4f605579d58afc689ea1d320954939f07d"
+   "bytes": 3167580,
+   "hash": "sha256:d73d3f42840226c5b762e3e502e56d70f1d5eee57a07fe7e3e3a5935352ee0ab"
   },
   {
    "name": "detours_be",
    "path": "data/detours/BE.parquet",
    "format": "parquet",
-   "description": "Detour lines in Flanders.",
+   "description": "Detour lines in Flanders. The source gives 6,474 lines more than once under different keys, and 1,708 lines belong to sites that are not in the works table.",
    "rows": 22860,
    "schema": {
     "primaryKey": [
@@ -2788,6 +2788,285 @@
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/detours/BE.parquet",
    "bytes": 5845243,
    "hash": "sha256:62b98bbd5a10aeadb261e4150110c401da1fdc0b8c8494b79a58700b1adaf8a6"
+  },
+  {
+   "name": "bridge_closures_be",
+   "path": "data/bridge_closures/BE.parquet",
+   "format": "parquet",
+   "description": "Dated closures and restrictions of bridges in Flanders, compiled from the pages of the owners named in the field sources. One row per bridge and closure. The list is compiled/bridge_closures_flanders.csv.",
+   "rows": 15,
+   "schema": {
+    "primaryKey": [
+     "closure_id"
+    ],
+    "fields": [
+     {
+      "name": "closure_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place in words"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "type",
+      "type": "string",
+      "description": "closure, restriction, or announced or unknown"
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time"
+     },
+     {
+      "name": "end",
+      "type": "string",
+      "description": "End of the period"
+     },
+     {
+      "name": "date_note",
+      "type": "string",
+      "description": "Note on the dates"
+     },
+     {
+      "name": "dates_complete",
+      "type": "string",
+      "description": "yes when start and end are both known to the day"
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "description": "Reason given by the owner"
+     },
+     {
+      "name": "condition",
+      "type": "string",
+      "description": "What the owner or the list of July 2021 says about the condition"
+     },
+     {
+      "name": "detour_route",
+      "type": "string",
+      "description": "Detour named by the owner"
+     },
+     {
+      "name": "bridge_record",
+      "type": "string",
+      "description": "bridge_id of the outline in the table bridges; two for a pair of bridges"
+     },
+     {
+      "name": "bridge_cluster",
+      "type": "string",
+      "description": "cluster_id in clusters/bridges_BE.parquet"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Note"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Pages the row was taken from"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridge_closures/BE.parquet",
+   "bytes": 11375,
+   "hash": "sha256:bc1e1b0996766dab8f70dede9e369569d5178acb7b576f88ce146e4d6c96b6b7"
+  },
+  {
+   "name": "pavement_works_be",
+   "path": "data/pavement_works/BE.parquet",
+   "format": "parquet",
+   "description": "Pavement works of AWV in the province of Limburg: 839 executed periods of 354 sites whose Dutch description names works on the pavement. The class is a reading of the type and the description, not a field of the source. A row is a period of works on a road section. The list holds fewer sites than the works of kind pavement in the table works (785 sites in Limburg), which follow the type of AWV alone. The same sites are in works under site_key. The list is compiled/pavement_works_limburg.csv.",
+   "rows": 839,
+   "schema": {
+    "primaryKey": [
+     "pavement_work_id"
+    ],
+    "fields": [
+     {
+      "name": "pavement_work_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "site_key",
+      "type": "string",
+      "description": "Works with the same value belong to one site"
+     },
+     {
+      "name": "gipod_id",
+      "type": "string",
+      "description": "Number in GIPOD. The numbers that AWV gives do not occur among the GIPOD records of this table"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "works_class",
+      "type": "string",
+      "description": "Class of the works: renewal; local repair; combined with redesign or cycle path works; small block or concrete works, place on road not stated; asphalt works, kind not stated"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "Type in the source language"
+     },
+     {
+      "name": "description",
+      "type": "string",
+      "description": "Description in the source language"
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time"
+     },
+     {
+      "name": "end",
+      "type": "string",
+      "description": "End of the period"
+     },
+     {
+      "name": "days",
+      "type": "int32",
+      "description": "Days from start to end"
+     },
+     {
+      "name": "full_carriageway_closed",
+      "type": "string",
+      "description": "yes when the whole carriageway was taken"
+     },
+     {
+      "name": "carriageway_occupation",
+      "type": "string",
+      "description": "Lanes taken, in the source language"
+     },
+     {
+      "name": "other_occupation",
+      "type": "string",
+      "description": "Other parts taken (hard shoulder, cycle path, verge), in the source language"
+     },
+     {
+      "name": "measures",
+      "type": "string",
+      "description": "Traffic measures, in the source language"
+     },
+     {
+      "name": "detour_in_measures",
+      "type": "string",
+      "description": "yes when the measures name a detour"
+     },
+     {
+      "name": "detour_lines",
+      "type": "int32",
+      "description": "Detour lines of the site in the table detours"
+     },
+     {
+      "name": "phase",
+      "type": "string",
+      "description": "Phase, in the source language"
+     },
+     {
+      "name": "reference_points",
+      "type": "string",
+      "description": "Road and reference points of the section"
+     },
+     {
+      "name": "section_length_m",
+      "type": "int32",
+      "description": "Length between the reference points, summed over the source records of the row; it can differ from length_m of the same site in works"
+     },
+     {
+      "name": "records",
+      "type": "int32",
+      "description": "Number of source records behind the row"
+     },
+     {
+      "name": "quality_note",
+      "type": "string",
+      "description": "What is missing in the row"
+     },
+     {
+      "name": "possible_duplicate_of",
+      "type": "string",
+      "description": "Key of a row with the same site, section and dates"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/pavement_works/BE.parquet",
+   "bytes": 77063,
+   "hash": "sha256:1d31e7bd7039d6d5a0f1b160bda2c8a06e4e4247b2b06f90524035b8c8ecfed8"
   },
   {
    "name": "links_be",

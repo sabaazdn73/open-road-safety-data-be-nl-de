@@ -43,7 +43,7 @@ ck('crashes BE, hours outside 0 to 23 (the source writes 99 for an unknown hour)
 bd = P('bridges', 'DE', columns=['width_m', 'length_m', 'area_m2', 'last_inspection', 'source_id']); q = bd[(bd.source_id == 'bast_bridges') & bd.width_m.notna()]
 ck('bridges DE, parts of the file of BASt whose width differs more than 31% from area / length', int((np.abs(np.log(q.width_m * q.length_m / q.area_m2)) > np.log(1.31)).sum()), 0)
 ck('bridges DE, years of the last inspection after 2026', int((bd.last_inspection > 2026).sum()), 0)
-ck('works BE, records with coordinates that lie in no region (the source gave 92 such points outside Belgium or off the coast; removed since version 1.2.1)', int((w.lon.notna() & w.nuts3.isna()).sum()), 0)
+ck('works BE, records with coordinates that lie in no region (18 such points outside Belgium or off the coast are removed)', int((w.lon.notna() & w.nuts3.isna()).sum()), 0)
 ck('works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder of the source)', int((pd.to_numeric(w.end.str[:4], errors='coerce') > 2035).sum()), 3418)
 g_ = pd.read_csv(OUT + 'data/region_groups.csv'); T_ = ['bridges', 'works', 'crashes', 'links']
 for lv in (0, 1, 2): ck(f'region_groups.csv, totals of level {lv} equal the totals of regions.csv', [int(g_[g_.level == lv][t].sum()) for t in T_], [int(rg[t].sum()) for t in T_])
@@ -53,8 +53,8 @@ s_ = P('count_sites', 'BE', columns=['site_id', 'source_id']); ck('count_sites B
 ck('counts_hourly BE, rows without a counting place', int((~P('counts_hourly', 'BE', columns=['site_id']).site_id.isin(set(s_.site_id))).sum()), 0)
 ck('bridges BE, records of the list of July 2021 and bridge clusters with a condition mark', [int((P('bridges', 'BE', columns=['source_id']).source_id == 'vr_2021_condition').sum()), int(pd.read_parquet(OUT + 'clusters/bridges_BE.parquet', columns=['condition_value']).condition_value.notna().sum())], [27, 44])
 # added with version 1.2.1
-ck('works BE, records without coordinates (1,290 of the source and the 92 removed ones)', int(w.lon.isna().sum()), 1382)
-ws_ = pd.read_parquet(OUT + 'clusters/works_sites_BE.parquet', columns=['lon', 'lat', 'nuts3']); ck('works sites BE, sites without coordinates and sites with coordinates in no region', [int(ws_.lon.isna().sum()), int((ws_.lon.notna() & ws_.nuts3.isna()).sum())], [40, 0])
+ck('works BE, records without coordinates (1,290 of the source and the 18 removed ones)', int(w.lon.isna().sum()), 1308)
+ws_ = pd.read_parquet(OUT + 'clusters/works_sites_BE.parquet', columns=['lon', 'lat', 'nuts3']); ck('works sites BE, sites without coordinates and sites with coordinates in no region', [int(ws_.lon.isna().sum()), int((ws_.lon.notna() & ws_.nuts3.isna()).sum())], [8, 0])
 _B = {'BE': (49.4, 51.6, 2.5, 6.5), 'NL': (50.7, 53.8, 3.2, 7.3), 'DE': (47.2, 55.1, 5.8, 15.1)}
 for t_ in ('works', 'crashes', 'bridges', 'count_sites'):
     n_ = 0
@@ -62,6 +62,37 @@ for t_ in ('works', 'crashes', 'bridges', 'count_sites'):
         if os.path.exists(f'{OUT}data/{t_}/{c_}.parquet'):
             q_ = P(t_, c_, columns=['lon', 'lat']); a_ = _B[c_]; n_ += int(((q_.lat < a_[0]) | (q_.lat > a_[1]) | (q_.lon < a_[2]) | (q_.lon > a_[3])).sum())
     ck(f'{t_}, points outside the box of latitude and longitude of their country', n_, 0)
+# added with version 1.3.0, after a row by row audit of all tables against each other
+import shapely, pyarrow.compute as pc
+n_ = 0
+for f_ in sorted(glob.glob(OUT + 'data/*/*.parquet') + glob.glob(OUT + 'clusters/*.parquet')):
+    for a_ in pq.read_schema(f_):
+        if pa.types.is_string(a_.type) or pa.types.is_large_string(a_.type) or (pa.types.is_dictionary(a_.type) and pa.types.is_string(a_.type.value_type)): n_ += pc.sum(pc.equal(pc.utf8_trim_whitespace(pq.read_table(f_, columns=[a_.name]).column(0).cast(pa.string())), '')).as_py() or 0
+ck('all tables, text cells that hold no characters (such a cell is empty)', int(n_), 0)
+ck('all files, text fields stored as another type than string', sum(pa.types.is_large_string(a_.type) for f_ in glob.glob(OUT + 'data/*/*.parquet') + glob.glob(OUT + 'clusters/*.parquet') for a_ in pq.read_schema(f_)), 0)
+g_ = P('limit_signs', 'BE'); x_ = g_.text.fillna('').str.extract(r'^\+?(\d+)[mMtT](\d{1,2})'); ck('limit_signs BE, signs written as 3t5 or 3m80 whose value differs from 3.5 or 3.8', int((x_[0].notna() & ((g_.value - (x_[0] + '.' + x_[1]).astype(float)).abs() > 1e-9)).sum()), 0)
+ck('limit_signs, dates of placing after the day of the data', sum(int((P('limit_signs', c_, columns=['placed']).placed.fillna('').str[:10] > '2026-12-22').sum()) for c_ in ('BE', 'NL')), 0)
+for c_ in ('BE', 'NL'):
+    h_ = pd.read_parquet(f'{OUT}clusters/bridges_{c_}.parquet', columns=['cluster_id', 'mass_limit_sign_t', 'height_limit_sign_m']); m_ = pd.read_parquet(f'{OUT}clusters/bridge_members_{c_}.parquet', columns=['cluster_id', 'table', 'record_id']); m_ = m_[m_.table.astype(str) == 'limit_signs'].merge(P('limit_signs', c_, columns=['sign_id', 'limit', 'value', 'value_plausible']), left_on='record_id', right_on='sign_id'); m_ = m_[m_.value_plausible == 'yes']
+    ck(f'bridge clusters {c_}, limits of signs that differ from the lowest plausible sign within 100 m', sum(int((h_[f_].fillna(-1) != h_.cluster_id.map(m_[m_.limit == l_].groupby('cluster_id').value.min()).fillna(-1)).sum()) for l_, f_ in (('total mass', 'mass_limit_sign_t'), ('height', 'height_limit_sign_m'))), 0)
+r_ = pd.read_parquet(OUT + 'clusters/roads_NL.parquet', columns=['road', 'count_sites']); ck('road clusters NL, national roads not written with three digits, and provincial roads with counting places', [int((r_.road.str.startswith('national') & ~r_.road.str.fullmatch(r'national \d{3}')).sum()), int((r_.road.str.startswith('provincial') & (r_.count_sites > 0)).sum())], [0, 66])
+r_ = pd.read_parquet(OUT + 'clusters/roads_BE.parquet', columns=['length_km', 'crashes_per_km_year']); ck('road clusters BE, roads of 0.5 km or longer without a crash rate', int(((r_.length_km >= .5) & r_.crashes_per_km_year.isna()).sum()), 0)
+k_ = pd.concat([pd.read_parquet(f'{OUT}clusters/bridges_{c_}.parquet', columns=['restriction', 'service_state', 'structure_group']) for c_ in CC]); k_ = k_[k_.structure_group.astype(str) == 'bridge']
+ck('regions.csv, bridges restricted or closed against the bridge clusters', int(rg.bridges_restricted_or_closed.sum()), int((k_.restriction.notna() | k_.service_state.fillna('').str.startswith(('closed to traffic', 'traffic limited', 'out of service', 'not in service', 'ruined'))).sum()))
+ck('regions.csv, safety measures against the table', int(rg.safety_measures.sum()), int(P('safety_measures', 'BE', columns=['nuts3']).nuts3.notna().sum()))
+h_ = pd.read_parquet(OUT + 'clusters/bridges_DE.parquet', columns=['cluster_id', 'structure_number', 'last_inspection']); m_ = pd.read_parquet(OUT + 'clusters/bridge_members_DE.parquet', columns=['cluster_id', 'table', 'record_id']); m_ = m_[m_.table.astype(str) == 'bridges'].merge(P('bridges', 'DE', columns=['bridge_id', 'source_id', 'last_inspection']), left_on='record_id', right_on='bridge_id')
+ck('bridge clusters DE, clusters with parts of BASt and no structure number, and clusters whose last inspection is older than that of a part', [int((h_.structure_number.isna() & h_.cluster_id.isin(set(m_.cluster_id[m_.source_id == 'bast_bridges']))).sum()), int((h_.last_inspection.fillna(0) < h_.cluster_id.map(m_.groupby('cluster_id').last_inspection.max()).fillna(0)).sum())], [0, 0])
+ck('works, periods that are over and have another status than period over (GIPOD and the Netherlands)', [int(((w.source_id == 'gipod') & w.end.notna() & (w.end < '2026-12-22') & (w.status != 'period over')).sum()), int(((lambda n_: n_.end.notna() & (n_.end.str[:10] < '2026-12-22') & (n_.status != 'period over'))(P('works', 'NL', columns=['end', 'status']))).sum())], [0, 0])
+ck('works BE, numbers of GIPOD that hold the placeholder -1', int(w.gipod_id.fillna('').str.contains(r'(?:^|;)-1(?:;|$)').sum()), 0)
+q_ = w[(w.source_id == 'gipod') & w.wkt.notna() & w.lon.notna()]; import pyproj; tf_ = pyproj.Transformer.from_crs(4326, 31370, always_xy=True); m_ = lambda g: shapely.transform(g, lambda c: np.column_stack(tf_.transform(c[:, 0], c[:, 1]))); d_ = shapely.distance(shapely.make_valid(m_(shapely.from_wkt(q_.wkt.values))), m_(shapely.points(q_.lon.values, q_.lat.values)))
+ck('works BE (GIPOD), points more than 100 m and more than 1 km from their own outline (long or curved outlines, whose centre lies outside them)', [int((d_ > 100).sum()), int((d_ > 1000).sum())], [2664, 255])
+ck('works sites BE, sites and their codes (the codes do not change between versions)', [len(ws_), int(pd.read_parquet(OUT + 'clusters/works_sites_BE.parquet', columns=['cluster_id']).cluster_id.is_unique)], [603084, 1])
+for t_ in ('bridges',):
+    ck('bridges, sizes of zero (length, width, area)', sum(int((P(t_, c_, columns=[k_])[k_] == 0).sum()) for c_ in CC for k_ in ('length_m', 'width_m', 'area_m2') if k_ in pq.read_schema(f'{OUT}data/{t_}/{c_}.parquet').names), 0)
+ck('bridges DE, values of strengthening in German', int(P('bridges', 'DE', columns=['strengthening']).strengthening.fillna('').str.startswith('Nachrechnung').sum()), 0)
+ck('counts BE, means over 0 days', [int((P('counts', 'BE', columns=['days_counted']).days_counted == 0).sum()), int((P('counts_hourly', 'BE', columns=['days_counted']).days_counted == 0).sum())], [0, 0])
+b_ = P('bridge_closures', 'BE'); ck('bridge_closures BE, rows, rows without a bridge record of the table bridges, rows without a cluster', [len(b_), int((~b_.bridge_record.str.split('; ').explode().isin(set(P('bridges', 'BE', columns=['bridge_id']).bridge_id))).sum()), int((~b_.bridge_cluster.str.split('; ').explode().isin(set(pd.read_parquet(OUT + 'clusters/bridges_BE.parquet', columns=['cluster_id']).cluster_id))).sum())], [15, 0, 0])
+p_ = P('pavement_works', 'BE'); ck('pavement_works BE, rows, and rows whose site is not in the works table', [len(p_), int((~p_.site_key.isin(set(w.site_key))).sum())], [839, 0])
 o = ['# Checks', '', 'Run on ' + pd.Timestamp.now().strftime('%d %B %Y').lstrip('0') + '. ' + f'{sum(r[3] == "yes" for r in R_)} of {len(R_)} checks have the expected value.', '', '| Check | Found | Expected | Equal |', '|---|---|---|---|'] + [f'| {a} | {b_} | {d} | {e} |' for a, b_, d, e, _ in R_]
 o += ['', '## Share of crashes with coordinates', '', '| Year | ' + ' | '.join(CC) + ' |', '|---|---|---|---|'] + [f'| {y} | ' + ' | '.join('' if not len(k := c[x][c[x].year == y]) else f'{100 * k.lon.notna().mean():.1f}% of {len(k):,}' for x in CC) + ' |' for y in range(2016, 2026)]
 open(OUT + 'CHECKS.md', 'w').write('\n'.join(o) + '\n'); print(sum(r[3] != 'yes' for r in R_), 'not equal')

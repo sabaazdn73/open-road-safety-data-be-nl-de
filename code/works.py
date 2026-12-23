@@ -8,6 +8,8 @@ def fin(d, cc):
     d['country'] = cc; d['nuts3'] = nuts3(pd.to_numeric(d.lon), pd.to_numeric(d.lat), cc)
     for k in COLS:
         if k not in d: d[k] = None
+    for k, e in (('action', ['']), ('source_type', ['']), ('description', ['', '0']), ('structure_key', ['', 'Néant'])): d[k] = d[k].where(~d[k].isin(e))      # an empty text or a placeholder of the source is an empty cell
+    d['gipod_id'] = d.gipod_id.map(lambda v: (';'.join(x for x in str(v).split(';') if x != '-1') or None) if v is not None and v == v else None)      # -1 stands for no number
     return d[COLS]
 from pyproj import Transformer
 T = Transformer.from_crs(L72, WGS, always_xy=True)
@@ -91,7 +93,7 @@ q = pd.DataFrame(R, columns='id owner start end cause text type subject manageme
 br = q.text.fillna('').str.contains(r'brug|viaduct|kunstwerk|duiker|tunnel', case=False) & ~q.text.fillna('').str.contains(r'brugge\b|bruggenlaan|brugstraat|brugweg', case=False) | q.subject.fillna('').str.contains('bridge', case=False)
 pv = q.type.fillna('').str.contains('resurfac|asphalt|pavement|roadSurface', case=False) | q.text.fillna('').str.contains('asfalt|deklaag|verharding|freez|frees', case=False) | q.subject.fillna('').str.contains('surface', case=False)
 d = pd.DataFrame(dict(work_id='NL-' + q.id, road=q.road, kind=np.select([br & pv, br, pv], ['pavement and structure', 'structure', 'pavement'], 'other'), action=q.type, source_type=q.cause, description=q.text, owner=q.owner, start=q.start.str[:16].str.replace('T', ' '), end=q.end.str[:16].str.replace('T', ' '), date_precision='minute, UTC',
-    status=np.where(q.start.str[:10] > '2026-12-22', 'planned', 'under way'), closure=np.where(q.management.str.contains('roadClosed|carriagewayClosures'), 'full carriageway', np.where(q.management.str.contains('lane', case=False), 'lanes', 'unknown')), detour=np.where(q.reroute, 'yes', 'not recorded'), site_key=q.id, source_id='ndw_planned_works', lon=q.lon, lat=q.lat))
+    status=np.where(q.end.notna() & (q.end.str[:10] < '2026-12-22'), 'period over', np.where(q.start.str[:10] > '2026-12-22', 'planned', 'under way')), closure=np.where(q.management.str.contains('roadClosed|carriagewayClosures'), 'full carriageway', np.where(q.management.str.contains('lane', case=False), 'lanes', 'unknown')), detour=np.where(q.reroute, 'yes', 'not recorded'), site_key=q.id, source_id='ndw_planned_works', lon=q.lon, lat=q.lat))
 NL = fin(d, 'NL').drop_duplicates('work_id'); save(NL, 'works', 'NL', ('nuts3', 'start')); print(NL.kind.value_counts().to_dict(), NL.closure.value_counts().to_dict())
 
 # 5. Germany, current and announced works on motorways (Autobahn API, snapshot) -----------------------------------

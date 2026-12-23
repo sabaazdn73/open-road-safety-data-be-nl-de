@@ -4,7 +4,7 @@ Every table has one Parquet file per country in data/<table>/. Empty cells mean 
 
 ## bridges
 
-One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. Rows: BE 6,388, NL 9,605, DE 54,317. Key: bridge_id.
+One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, retaining wall, wildlife crossing). Records of the same bridge have the same cluster in clusters/. A record without coordinates (564 parts of the German file) is in no cluster. Rows: BE 6,388, NL 9,605, DE 54,317. Key: bridge_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ One row per work, road and period. Rows: BE 752,876, NL 9,231, DE 0. Key: work_i
 | source_type | Type in the source language | 100% | 95% |  |
 | description | Description in the source language | 7% | 95% |  |
 | owner | Owner or manager | 7% | 100% |  |
-| start | Start of the period | 100% | 100% |  |
+| start | Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time | 100% | 100% |  |
 | end | End of the period | 100% | 100% |  |
 | date_precision | Meaning and precision of start and end | 100% | 100% |  |
 | status | State of the works | 100% | 100% |  |
@@ -68,8 +68,8 @@ One row per work, road and period. Rows: BE 752,876, NL 9,231, DE 0. Key: work_i
 | detour | yes when the source records a detour | 100% | 100% |  |
 | mobile | yes for moving works | 7% | 0% |  |
 | site_key | Works with the same value belong to one site | 100% | 100% |  |
-| gipod_id | Number in GIPOD | 99% | 0% |  |
-| structure_key | Number of the structure in the source | 0% | 0% |  |
+| gipod_id | Number in GIPOD. The numbers that AWV gives do not occur among the GIPOD records of this table | 99% | 0% |  |
+| structure_key | Number of the structure in the source. Wallonia: number in the regional bridge database, which is not in these files | 0% | 0% |  |
 | length_m | Length in metres | 7% | 0% |  |
 | source_id | Key of CATALOGUE.csv | 100% | 100% |  |
 | lon | Longitude, WGS 84 | 100% | 93% |  |
@@ -120,15 +120,15 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 
 ## count_sites
 
-One row per counting place. Rows: BE 3,936, NL 4,381, DE 10,910. Key: site_id.
+One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 3,936, NL 4,381, DE 10,910. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key | 100% | 100% | 100% |
 | country | BE, NL or DE | 100% | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
-| name | Name in the source language | 100% | 100% | 100% |
-| road | Road number of the source | 100% | 100% | 100% |
+| name | Name in the source language | 53% | 94% | 0% |
+| road | Road number of the source | 53% | 94% | 97% |
 | direction | Direction in the source | 100% | 100% | 100% |
 | lon | Longitude, WGS 84 | 100% | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% | 100% |
@@ -139,7 +139,7 @@ One row per counting place. Rows: BE 3,936, NL 4,381, DE 10,910. Key: site_id.
 
 ## counts
 
-Traffic counts in long form. Rows: BE 332,075, NL 12,766, DE 21,820. Key: site_id.
+Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 332,075, NL 12,766, DE 21,820. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
@@ -152,7 +152,7 @@ Traffic counts in long form. Rows: BE 332,075, NL 12,766, DE 21,820. Key: site_i
 | period | Time to which the value refers | 100% | 100% | 100% |
 | directions | one or both | 100% | 100% | 100% |
 | method | How the value was obtained | 100% | 100% | 100% |
-| days_counted | Number of days in the value | 3% | 4% | 3% |
+| days_counted | Number of days in the value. Empty when the source gives 0 days for a mean | 3% | 4% | 3% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% | 100% |
 
@@ -165,7 +165,7 @@ Hourly means of the loops of AWV, one direction, 2008 to 2016. Rows: BE 29,244. 
 | site_id | Key | 100% |
 | year | Year | 100% |
 | day_type | Days in the mean | 100% |
-| days_counted | Number of days in the value | 100% |
+| days_counted | Number of days in the value. Empty when the source gives 0 days for a mean | 100% |
 | t16 | Vehicles from 6:00 to 22:00 | 100% |
 | t24 | Vehicles in 24 hours | 100% |
 | h00 | Vehicles from 0:00 to 1:00 | 100% |
@@ -196,17 +196,17 @@ Hourly means of the loops of AWV, one direction, 2008 to 2016. Rows: BE 29,244. 
 
 ## limit_signs
 
-Signs that limit mass, axle load, height, width or length. Rows: BE 14,098, NL 15,934. Key: sign_id.
+Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23). Rows: BE 14,098, NL 15,934. Key: sign_id.
 
 | Field | Meaning | BE | NL |
 |---|---|---|---|
 | sign_id | Key | 100% | 100% |
 | country | BE, NL or DE | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
-| limit | What the sign limits | 100% | 100% |
+| limit | What the sign limits: total mass, axle load, height, width, length, or goods vehicles prohibited (Belgian sign C23; its value, where the sign has one, has no unit) | 100% | 100% |
 | value | Number | 78% | 99% |
 | unit | Unit of the value | 79% | 100% |
-| text | Text or value of the sign | 78% | 100% |
+| text | Text or value of the sign | 78% | 99% |
 | sign_code | National code of the sign | 100% | 100% |
 | manager | Manager | 100% | 100% |
 | placed | Date of placing, Netherlands: first seen | 41% | 100% |
@@ -217,7 +217,7 @@ Signs that limit mass, axle load, height, width or length. Rows: BE 14,098, NL 1
 
 ## dangerous_points
 
-Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline. Rows: BE 2,709. Key: point_id.
+Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline. Municipality names are those of the list year. Rows: BE 2,709. Key: point_id.
 
 | Field | Meaning | BE |
 |---|---|---|
@@ -237,7 +237,7 @@ Official yearly lists of dangerous places in Flanders. The place is a point insi
 
 ## safety_measures
 
-Small safety measures of AWV. Rows: BE 888. Key: measure_id.
+Small safety measures of AWV. Measures of the programme of dangerous points name their list years; the list of 2026 is not in dangerous_points. Rows: BE 888. Key: measure_id.
 
 | Field | Meaning | BE |
 |---|---|---|
@@ -262,7 +262,7 @@ Surface layer of roads. Rows: BE 23,236, NL 120,957. Key: surface_id.
 | country | BE, NL or DE | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
 | surface | State of the road surface, or type of the surface layer | 100% | 54% |
-| source_code | Code of the source | 57% | 98% |
+| source_code | Code of the source | 57% | 97% |
 | laid | Date of laying | 56% | 72% |
 | road | Road number of the source | 100% | 0% |
 | length_m | Length in metres | 100% | 0% |
@@ -275,7 +275,7 @@ Surface layer of roads. Rows: BE 23,236, NL 120,957. Key: surface_id.
 
 ## detours
 
-Detour lines in Flanders. Rows: BE 22,860. Key: detour_id.
+Detour lines in Flanders. The source gives 6,474 lines more than once under different keys, and 1,708 lines belong to sites that are not in the works table. Rows: BE 22,860. Key: detour_id.
 
 | Field | Meaning | BE |
 |---|---|---|
@@ -291,6 +291,69 @@ Detour lines in Flanders. Rows: BE 22,860. Key: detour_id.
 | lon | Longitude, WGS 84 | 100% |
 | lat | Latitude, WGS 84 | 100% |
 | wkt | Line or outline in WGS 84, simplified by up to 5 m | 100% |
+
+## bridge_closures
+
+Dated closures and restrictions of bridges in Flanders, compiled from the pages of the owners named in the field sources. One row per bridge and closure. The list is compiled/bridge_closures_flanders.csv. Rows: BE 15. Key: closure_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| closure_id | Key | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| name | Name in the source language | 100% |
+| place | Place in words | 100% |
+| crosses | Road, water or railway under the structure | 100% |
+| owner | Owner or manager | 100% |
+| type | closure, restriction, or announced or unknown | 100% |
+| start | Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time | 80% |
+| end | End of the period | 67% |
+| date_note | Note on the dates | 40% |
+| dates_complete | yes when start and end are both known to the day | 100% |
+| reason | Reason given by the owner | 93% |
+| condition | What the owner or the list of July 2021 says about the condition | 53% |
+| detour_route | Detour named by the owner | 60% |
+| bridge_record | bridge_id of the outline in the table bridges; two for a pair of bridges | 100% |
+| bridge_cluster | cluster_id in clusters/bridges_BE.parquet | 100% |
+| note | Note | 53% |
+| sources | Pages the row was taken from | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| lon | Longitude, WGS 84 | 100% |
+| lat | Latitude, WGS 84 | 100% |
+
+## pavement_works
+
+Pavement works of AWV in the province of Limburg: 839 executed periods of 354 sites whose Dutch description names works on the pavement. The class is a reading of the type and the description, not a field of the source. A row is a period of works on a road section. The list holds fewer sites than the works of kind pavement in the table works (785 sites in Limburg), which follow the type of AWV alone. The same sites are in works under site_key. The list is compiled/pavement_works_limburg.csv. Rows: BE 839. Key: pavement_work_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| pavement_work_id | Key | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| site_key | Works with the same value belong to one site | 100% |
+| gipod_id | Number in GIPOD. The numbers that AWV gives do not occur among the GIPOD records of this table | 96% |
+| road | Road number of the source | 94% |
+| works_class | Class of the works: renewal; local repair; combined with redesign or cycle path works; small block or concrete works, place on road not stated; asphalt works, kind not stated | 100% |
+| source_type | Type in the source language | 100% |
+| description | Description in the source language | 100% |
+| start | Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time | 98% |
+| end | End of the period | 98% |
+| days | Days from start to end | 98% |
+| full_carriageway_closed | yes when the whole carriageway was taken | 87% |
+| carriageway_occupation | Lanes taken, in the source language | 87% |
+| other_occupation | Other parts taken (hard shoulder, cycle path, verge), in the source language | 15% |
+| measures | Traffic measures, in the source language | 84% |
+| detour_in_measures | yes when the measures name a detour | 84% |
+| detour_lines | Detour lines of the site in the table detours | 100% |
+| phase | Phase, in the source language | 100% |
+| reference_points | Road and reference points of the section | 94% |
+| section_length_m | Length between the reference points, summed over the source records of the row; it can differ from length_m of the same site in works | 100% |
+| records | Number of source records behind the row | 100% |
+| quality_note | What is missing in the row | 19% |
+| possible_duplicate_of | Key of a row with the same site, section and dates | 2% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| lon | Longitude, WGS 84 | 100% |
+| lat | Latitude, WGS 84 | 100% |
 
 ## links
 
@@ -322,7 +385,7 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | bridges_<country>.parquet | One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface. | BE 5,739, NL 7,797, DE 41,499 |
 | bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 124,054, NL 246,753, DE 235,290 |
 | works_sites_BE.parquet | One row per works site in Belgium, with all periods, sources, closures and detour lines. | BE 603,084 |
-| roads_<country>.parquet | One row per numbered road. | BE 822, NL 585, DE 512 |
+| roads_<country>.parquet | One row per numbered road. | BE 822, NL 584, DE 512 |
 
 ## regions
 
