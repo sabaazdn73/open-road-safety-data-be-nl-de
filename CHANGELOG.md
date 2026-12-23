@@ -1,5 +1,15 @@
 # Changes
 
+## 1.2.1, 23 December 2026
+
+Corrected
+- Works of Belgium: for 92 records (84 of GIPOD, 8 of AWV) the source gives a point outside Belgium or off the coast, for example at latitude 0 or 60. These records are kept; their fields lon, lat and wkt are now empty. The same holds for the 40 works sites built from them. The codes of the works sites did not change.
+
+Added
+- code/clean_positions.py, the step of the build that applies this rule.
+- README: the readers the dataset is meant for and keywords; the address of every source that is not in the files; data behind a sign-in or a request, with the address and what it needs; open sources that are known and not used yet; where the specifications of a road section or a structure can be looked up, per country.
+- CHECKS.md: six new checks (works and works sites without coordinates, points outside the box of their country in four tables).
+
 ## 1.2.0, 22 December 2026
 
 Two sources were added after their terms were read again.

@@ -1,7 +1,7 @@
 {
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
- "version": "1.2.0",
+ "version": "1.2.1",
  "created": "2026-12-22",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
  "contributors": [
@@ -726,8 +726,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/works/BE.parquet",
-   "bytes": 53038697,
-   "hash": "sha256:c94369f6cd2cbdde80a3056263db63770137c85647da60186c920c25c1a131d6"
+   "bytes": 53101772,
+   "hash": "sha256:7d2b04e1b1c9b6bfe7271a6c64a63e3d495dedc2026f11da8852cef79371b315"
   },
   {
    "name": "works_nl",

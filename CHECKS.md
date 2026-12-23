@@ -1,6 +1,6 @@
 # Checks
 
-Run on 22 December 2026. 103 of 103 checks have the expected value.
+Run on 23 December 2026. 109 of 109 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Run on 22 December 2026. 103 of 103 checks have the expected value.
 | crashes BE, hours outside 0 to 23 (the source writes 99 for an unknown hour) | 0 | 0 | yes |
 | bridges DE, parts of the file of BASt whose width differs more than 31% from area / length | 0 | 0 | yes |
 | bridges DE, years of the last inspection after 2026 | 0 | 0 | yes |
-| works BE, records with coordinates that lie in no region (geometry of the source outside Belgium or off the coast) | 92 | 92 | yes |
+| works BE, records with coordinates that lie in no region (the source gave 92 such points outside Belgium or off the coast; removed since version 1.2.1) | 0 | 0 | yes |
 | works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder of the source) | 3418 | 3418 | yes |
 | region_groups.csv, totals of level 0 equal the totals of regions.csv | [69746, 760083, 3783471, 4357080] | [69746, 760083, 3783471, 4357080] | yes |
 | region_groups.csv, totals of level 1 equal the totals of regions.csv | [69746, 760083, 3783471, 4357080] | [69746, 760083, 3783471, 4357080] | yes |
@@ -107,6 +107,12 @@ Run on 22 December 2026. 103 of 103 checks have the expected value.
 | count_sites BE, permanent loops of AWV with coordinates | 1025 | 1025 | yes |
 | counts_hourly BE, rows without a counting place | 0 | 0 | yes |
 | bridges BE, records of the list of July 2021 and bridge clusters with a condition mark | [27, 44] | [27, 44] | yes |
+| works BE, records without coordinates (1,290 of the source and the 92 removed ones) | 1382 | 1382 | yes |
+| works sites BE, sites without coordinates and sites with coordinates in no region | [40, 0] | [40, 0] | yes |
+| works, points outside the box of latitude and longitude of their country | 0 | 0 | yes |
+| crashes, points outside the box of latitude and longitude of their country | 0 | 0 | yes |
+| bridges, points outside the box of latitude and longitude of their country | 0 | 0 | yes |
+| count_sites, points outside the box of latitude and longitude of their country | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
 

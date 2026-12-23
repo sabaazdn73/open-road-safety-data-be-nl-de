@@ -1,14 +1,16 @@
 # Open road safety data for Belgium, the Netherlands and Germany
 
-Open records of bridges, road works, crashes, traffic counts and road links from 32 public sources, in tables with the same fields in each country and joined per bridge, per road and per region.
+Open records of bridges, road works, crashes, traffic counts and road links from 32 public sources, in tables with the same fields in each country and joined per bridge, per road and per region. The dataset is meant for researchers and engineers who work on roads, road safety, pavements and bridges.
+
+Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pavement works, road works, work zones, lane closures, detours, traffic counts, traffic volume, road network, Flanders, Wallonia, Brussels, Belgium, the Netherlands, Germany, North Rhine-Westphalia.
 
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
-- Files: 36 Parquet files in [data/](data) and [clusters/](clusters), about 310 MB, listed in [files.json](files.json)
+- Files: 36 Parquet files in [data/](data) and [clusters/](clusters), about 314 MB, listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
 - For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json)
 - To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md)
 
-Version 1.2.0, data as of 22 December 2026.
+Version 1.2.1, data as of 22 December 2026.
 
 ## Why this dataset exists
 
@@ -186,13 +188,65 @@ Full description of each source, with what it is used for and how often it chang
 
 The code can read three more sources. Their records are not published here, because the terms do not permit redistribution or do not state it. A user who fetches them can build a fuller version on their own machine (see Rebuilding).
 
-| Source | Holder | Reason |
-|---|---|---|
-| Ouvrages d'art régionaux (BDOA) | SPW Mobilité et Infrastructures | the terms of SPW permit free use, but no redistribution to third parties. The code can read the file when you fetch it yourself |
-| Autobahn API | Die Autobahn GmbH des Bundes | the documentation of the API states no licence. The code can read a file that you fetch yourself |
-| Straatvinken | University of Antwerp, HIVA KU Leuven and Ringland Academie | no terms of reuse were found on the pages read. The code can read the files when you fetch them yourself |
+| Source | Holder | Address | Reason |
+|---|---|---|---|
+| Ouvrages d'art régionaux (BDOA) | SPW Mobilité et Infrastructures | https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/BDOA/MapServer | the terms of SPW permit free use, but no redistribution to third parties |
+| Autobahn API | Die Autobahn GmbH des Bundes | https://verkehr.autobahn.de/o/autobahn/ | the documentation of the API states no licence |
+| Straatvinken | University of Antwerp, HIVA KU Leuven and Ringland Academie | https://www.straatvinken.be | no terms of reuse were found on the pages read |
+
+A source that states no terms is not free to republish: without a licence the holder keeps the rights. These three sources are therefore named with their address, and the code reads the files that you fetch yourself.
 
 Consequences: no regional bridges of Wallonia (only bridges over waterways), no works for Germany, and no counts by residents on municipal streets.
+
+### Data behind a sign-in or a request
+
+These data exist and are not open files. The address shows where to ask or sign in.
+
+| Data | Holder | Address | What it needs |
+|---|---|---|---|
+| Traffic counts after 2016 on motorways, regional roads, local roads and cycle paths, per quarter of an hour, hour and day and per road segment (Vlaams Dataportaal Verkeersgegevens) | Vlaams Verkeerscentrum | https://wegenenverkeer.vlaanderen.be/dataportaalverkeersgegevens/ (described on https://www.verkeerscentrum.be/data) | sign-in with a Belgian digital key, for example itsme |
+| Exact date of a Belgian injury crash | Statbel | https://statbel.fgov.be | request for microdata; the open files give year, month, weekday and hour |
+| Pavement condition per road section in Flanders (rutting, skid resistance, evenness, visual class) | Agentschap Wegen en Verkeer | https://wegenenverkeer.be/wegen/wegennet/staat-van-de-wegen | request to the agency; the open reports give shares per province and road class |
+| Inspection findings and condition per bridge in Flanders | Agentschap Wegen en Verkeer, De Vlaamse Waterweg | https://wegenenverkeer.be | request to the owner; open are the list of July 2021 and the rating of the movable bridges |
+| Pavement condition of the German federal trunk roads (ZEB) | Bundesanstalt für Straßenwesen | https://www.bast.de/EN/Highway_Construction/Subjects/zeb.html | provided through the IT ZEB server of BASt; no open download was found on 23 December 2026 |
+
+### Open sources that are known and not used yet
+
+| Data | Holder | Address | Licence as stated on the page |
+|---|---|---|---|
+| Automatic traffic counts on federal trunk roads | Bundesanstalt für Straßenwesen | https://www.bast.de | CC BY 4.0; the pages show a check for people |
+| Works and counts of Brussels | Brussels Mobility | https://data.mobility.brussels | CC0 |
+| Counting sections with traffic volumes, provincial roads of Noord-Brabant | Provincie Noord-Brabant | https://data.overheid.nl/dataset/73540-telvakken--verkeersintensiteit | CC0 |
+| Traffic volumes on the provincial roads of Flevoland | Provincie Flevoland | https://data.overheid.nl/dataset/49261-verkeersintensiteiten-provinciale-wegen-flevoland | CC0 |
+| Electronic counting points, provincial roads of Overijssel | Provincie Overijssel | https://data.overheid.nl/en/dataset/79470-elektronische-meetpunten | CC0 |
+| Composition of traffic, provincial roads of Gelderland | Provincie Gelderland | https://data.overheid.nl/en/dataset/samenstelling-verkeer | public domain |
+| Lanes and speed limits of the Dutch national roads (Weggegevens) | Rijkswaterstaat | https://data.overheid.nl/dataset/47465-weggegevens---maximumsnelheden-en-rijbanen--weggeg- | see the page |
+| Road characteristics of all Dutch roads (Wegkenmerkendatabase) | Rijkswaterstaat | https://data.overheid.nl/dataset/58498-wegkenmerkendatabase-wkd---csv-bestanden | public domain |
+| Regional road network of Wallonia with kilometre posts | SPW Mobilité et Infrastructures | https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/RES_ROUTIER_REGIONAL/MapServer | to be checked |
+| Yearly traffic indicators of the Flemish motorways, counts per segment | Vlaams Verkeerscentrum | https://www.verkeerscentrum.be/studies | report |
+
+The Dutch provinces list their traffic volumes in one group: https://data.overheid.nl/en/community/group/verkeersintensiteiten-provincies. To add one of these sources, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Where the specifications of a road section or a structure can be looked up
+
+The tables of this dataset hold a selection of fields. The services below give the full record of a road section, a pavement layer or a structure at the source.
+
+| Country | What | Address |
+|---|---|---|
+| Belgium, Flanders | road segments: category, class, manager, street name (Wegenregister) | https://geo.api.vlaanderen.be/Wegenregister/wfs |
+| Belgium, Flanders | surface layer per section, traffic signs, detours, small safety measures (AWV) | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Belgium, Flanders | outline of bridges and other structures (GRB, layer KNW) | https://geo.api.vlaanderen.be/GRB/wfs |
+| Belgium, Flanders | fixed and movable bridges over waterways, dangerous points | https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs |
+| Belgium, Flanders | works per road and reference point (Werf_Innames) | https://www.vlaanderen.be/datavindplaats/catalogus/werf-werven |
+| Belgium, Wallonia | regional road network, kilometre posts and projects | https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/RES_ROUTIER_REGIONAL/MapServer |
+| Netherlands | structures and surface layer of the national roads (KernGIS droog) | https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows |
+| Netherlands | state of the infrastructure of Rijkswaterstaat | https://geo.rijkswaterstaat.nl/services/ogc/gdr/staatvandeinfrastructuur_rws/ows |
+| Netherlands | lanes and speed limits of the national roads; road characteristics of all roads | see the two rows of Rijkswaterstaat in the table above |
+| Netherlands | planned works and traffic signs (NDW) | https://opendata.ndw.nu/ |
+| Germany | bridges of the federal trunk roads with condition mark (BASt) | https://www.bast.de/fokusbruecken |
+| Germany | traffic census of North Rhine-Westphalia | https://www.strassen.nrw.de/de/periodische-verkehrszaehlungen.html |
+| Germany | crashes with injury (Unfallatlas) | https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/ |
+
 
 ## Getting the data
 
@@ -245,7 +299,7 @@ The files are stored in this repository on GitHub, and nowhere else. A reader ne
 
 | What | Where | Size |
 |---|---|---|
-| Tables and clusters | data/ and clusters/ of the branch main, as Parquet files. Address of a file: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/ followed by its path | about 310 MB, largest file 87 MB |
+| Tables and clusters | data/ and clusters/ of the branch main, as Parquet files. Address of a file: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/ followed by its path | about 314 MB, largest file 87 MB |
 | Regions | data/regions.csv and data/region_groups.csv | below 0.1 MB |
 | Map | docs/, served by GitHub Pages | about 74 MB, loaded per region |
 
@@ -253,7 +307,7 @@ GitHub keeps every earlier state of the files in the history of the repository. 
 
 ## Checks
 
-[CHECKS.md](CHECKS.md) lists 103 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
+[CHECKS.md](CHECKS.md) lists 109 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
 
 ## Limits
 
@@ -270,7 +324,7 @@ GitHub keeps every earlier state of the files in the history of the repository. 
 - Telraam counts are from one day (13 October 2026), in daylight, at places chosen by volunteers.
 - Signs: 115 values are in another unit or misread in the source. The field value_plausible marks them.
 - Width of German bridges: the file of BASt gives the width without its decimal sign (149 for 14.9 m). The field width_m is restored with the factor 1, 0.1 or 0.01 that agrees with area divided by length. 848 parts where no factor agrees within 30% have no width. 153 parts keep a width above 100 m, because their area and length in the source give it.
-- Values are those of the source. Known values that cannot be right: 3,418 Belgian works end after 2035 (3,347 of them in 2099, a placeholder of GIPOD), one starts in 1919, and 92 Belgian works have coordinates outside Belgium or off the coast; these 92 have no region. For 45 Belgian crashes the source gives a municipality in the province of Liège and coordinates in Brussels.
+- Values are those of the source. Known values that cannot be right: 3,418 Belgian works end after 2035 (3,347 of them in 2099, a placeholder of GIPOD), and one starts in 1919. For 92 Belgian works the source gives coordinates outside Belgium or off the coast (for example at latitude 0 or 60); since version 1.2.1 these 92 records are kept without coordinates and without a region, and the same holds for 40 works sites. For 45 Belgian crashes the source gives a municipality in the province of Liège and coordinates in Brussels.
 - Crashes: an unknown hour is an empty cell. Regions follow the coordinates, see Regions.
 
 ## Rebuilding and refreshing
@@ -282,7 +336,7 @@ pip install -r requirements.txt
 python code/refresh.py --list            # sources, how often they change, and whether a script can fetch them
 python code/refresh.py --get monthly     # fetch what a script may fetch
 python code/refresh.py --build           # make the tables, the clusters and the checks
-EXCLUDE= python code/refresh.py --build  # also read the five sources that are not in the files, if you fetched them
+EXCLUDE= python code/refresh.py --build  # also read the three sources that are not in the files, if you fetched them
 ```
 
 Some sources show a check for people or need a new link each year. They are listed with the page to open and have to be fetched by hand. The rebuild was run on one machine and has not been repeated on a second machine yet. There is no automatic refresh.
@@ -296,7 +350,7 @@ Some sources show a check for people or need a new link each year. They are list
 
 ## How to refer to this dataset
 
-Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.2.0. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.2.1. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
 
 GitHub shows this reference under "Cite this repository" ([CITATION.cff](CITATION.cff)).
 
