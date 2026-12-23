@@ -220,7 +220,7 @@ These data exist and are not open files. The address shows where to ask or sign 
 | Traffic volumes on the provincial roads of Flevoland | Provincie Flevoland | https://data.overheid.nl/dataset/49261-verkeersintensiteiten-provinciale-wegen-flevoland | CC0 |
 | Electronic counting points, provincial roads of Overijssel | Provincie Overijssel | https://data.overheid.nl/en/dataset/79470-elektronische-meetpunten | CC0 |
 | Composition of traffic, provincial roads of Gelderland | Provincie Gelderland | https://data.overheid.nl/en/dataset/samenstelling-verkeer | public domain |
-| Lanes and speed limits of the Dutch national roads (Weggegevens) | Rijkswaterstaat | https://data.overheid.nl/dataset/47465-weggegevens---maximumsnelheden-en-rijbanen--weggeg- | see the page |
+| Lanes and speed limits of the Dutch national roads (Weggegevens) | Rijkswaterstaat | https://data.overheid.nl/dataset/47465-weggegevens---maximumsnelheden-en-rijbanen--weggeg- | CC0 |
 | Road characteristics of all Dutch roads (Wegkenmerkendatabase) | Rijkswaterstaat | https://data.overheid.nl/dataset/58498-wegkenmerkendatabase-wkd---csv-bestanden | public domain |
 | Regional road network of Wallonia with kilometre posts | SPW Mobilité et Infrastructures | https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/RES_ROUTIER_REGIONAL/MapServer | to be checked |
 | Yearly traffic indicators of the Flemish motorways, counts per segment | Vlaams Verkeerscentrum | https://www.verkeerscentrum.be/studies | report |
