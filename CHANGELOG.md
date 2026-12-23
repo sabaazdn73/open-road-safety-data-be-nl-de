@@ -1,5 +1,13 @@
 # Changes
 
+## Code corrections after 1.3.0, 23 December 2026
+
+The steps from clusters_bridges.py to checks.py were run on the published files of version 1.3.0. They give the published files back. Two statements in the code were corrected. No data file changed.
+
+- code/clusters_bridges.py: the step for Germany stopped with pandas 3, because pd.factorize was given a list. It now gets an array.
+- code/clusters_roads.py: the statement that fills the field label of the German roads stood inside a comment, so the step left the field empty. The published file has the field filled, and the step now fills it.
+- Note on code/works_sites.py: the step runs before clean_positions.py. Run on the published works table, it leaves out the eight sites whose place was removed afterwards and numbers the sites anew, so the published file of sites should be used as it is.
+
 ## 1.3.0, 23 December 2026
 
 Every pair of related tables of version 1.2.1 was checked row by row. This version corrects what the check found and adds two tables.
