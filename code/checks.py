@@ -43,7 +43,7 @@ ck('crashes BE, hours outside 0 to 23 (the source writes 99 for an unknown hour)
 bd = P('bridges', 'DE', columns=['width_m', 'length_m', 'area_m2', 'last_inspection', 'source_id']); q = bd[(bd.source_id == 'bast_bridges') & bd.width_m.notna()]
 ck('bridges DE, parts of the file of BASt whose width differs more than 31% from area / length', int((np.abs(np.log(q.width_m * q.length_m / q.area_m2)) > np.log(1.31)).sum()), 0)
 ck('bridges DE, years of the last inspection after 2026', int((bd.last_inspection > 2026).sum()), 0)
-ck('works BE, records with coordinates that lie in no region (geometry of the source outside Belgium or off the coast)', int((w.lon.notna() & w.nuts3.isna()).sum()), 92)
+ck('works BE, records with coordinates that lie in no region (the source gave 92 such points outside Belgium or off the coast; removed since version 1.2.1)', int((w.lon.notna() & w.nuts3.isna()).sum()), 0)
 ck('works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder of the source)', int((pd.to_numeric(w.end.str[:4], errors='coerce') > 2035).sum()), 3418)
 g_ = pd.read_csv(OUT + 'data/region_groups.csv'); T_ = ['bridges', 'works', 'crashes', 'links']
 for lv in (0, 1, 2): ck(f'region_groups.csv, totals of level {lv} equal the totals of regions.csv', [int(g_[g_.level == lv][t].sum()) for t in T_], [int(rg[t].sum()) for t in T_])
@@ -52,6 +52,16 @@ ck('regions.csv, names of the upper levels that differ from region_groups.csv', 
 s_ = P('count_sites', 'BE', columns=['site_id', 'source_id']); ck('count_sites BE, permanent loops of AWV with coordinates', int((s_.source_id == 'awv_loops').sum()), 1025)
 ck('counts_hourly BE, rows without a counting place', int((~P('counts_hourly', 'BE', columns=['site_id']).site_id.isin(set(s_.site_id))).sum()), 0)
 ck('bridges BE, records of the list of July 2021 and bridge clusters with a condition mark', [int((P('bridges', 'BE', columns=['source_id']).source_id == 'vr_2021_condition').sum()), int(pd.read_parquet(OUT + 'clusters/bridges_BE.parquet', columns=['condition_value']).condition_value.notna().sum())], [27, 44])
+# added with version 1.2.1
+ck('works BE, records without coordinates (1,290 of the source and the 92 removed ones)', int(w.lon.isna().sum()), 1382)
+ws_ = pd.read_parquet(OUT + 'clusters/works_sites_BE.parquet', columns=['lon', 'lat', 'nuts3']); ck('works sites BE, sites without coordinates and sites with coordinates in no region', [int(ws_.lon.isna().sum()), int((ws_.lon.notna() & ws_.nuts3.isna()).sum())], [40, 0])
+_B = {'BE': (49.4, 51.6, 2.5, 6.5), 'NL': (50.7, 53.8, 3.2, 7.3), 'DE': (47.2, 55.1, 5.8, 15.1)}
+for t_ in ('works', 'crashes', 'bridges', 'count_sites'):
+    n_ = 0
+    for c_ in CC:
+        if os.path.exists(f'{OUT}data/{t_}/{c_}.parquet'):
+            q_ = P(t_, c_, columns=['lon', 'lat']); a_ = _B[c_]; n_ += int(((q_.lat < a_[0]) | (q_.lat > a_[1]) | (q_.lon < a_[2]) | (q_.lon > a_[3])).sum())
+    ck(f'{t_}, points outside the box of latitude and longitude of their country', n_, 0)
 o = ['# Checks', '', 'Run on ' + pd.Timestamp.now().strftime('%d %B %Y').lstrip('0') + '. ' + f'{sum(r[3] == "yes" for r in R_)} of {len(R_)} checks have the expected value.', '', '| Check | Found | Expected | Equal |', '|---|---|---|---|'] + [f'| {a} | {b_} | {d} | {e} |' for a, b_, d, e, _ in R_]
 o += ['', '## Share of crashes with coordinates', '', '| Year | ' + ' | '.join(CC) + ' |', '|---|---|---|---|'] + [f'| {y} | ' + ' | '.join('' if not len(k := c[x][c[x].year == y]) else f'{100 * k.lon.notna().mean():.1f}% of {len(k):,}' for x in CC) + ' |' for y in range(2016, 2026)]
 open(OUT + 'CHECKS.md', 'w').write('\n'.join(o) + '\n'); print(sum(r[3] != 'yes' for r in R_), 'not equal')

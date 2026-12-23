@@ -6,8 +6,8 @@ abstract: "Open records of bridges, road works, crashes, traffic counts and road
 authors:
   - family-names: Azadegan
     given-names: Saba
-version: 1.2.0
-date-released: 2026-12-22
+version: 1.2.1
+date-released: 2026-12-23
 repository-code: "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de"
 url: "https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/"
 license:
@@ -18,6 +18,9 @@ keywords:
   - open data
   - bridges
   - road works
+  - work zones
+  - detours
+  - pavement
   - crashes
   - traffic counts
   - Belgium
