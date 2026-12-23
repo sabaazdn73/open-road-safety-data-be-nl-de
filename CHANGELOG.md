@@ -1,5 +1,10 @@
 # Changes
 
+## 1.2.2, 23 December 2026
+
+Changed
+- CITATION.cff: the field license holds one value (CC-BY-4.0, the licence of the joins, cluster identifiers and added fields), so that the archive of the release accepts the file. The code stays under MIT (LICENSE), and every source keeps its own terms (DATA_LICENCES.md). No change to the data.
+
 ## 1.2.1, 23 December 2026
 
 Corrected
