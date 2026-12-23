@@ -10,7 +10,7 @@ Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pave
 - For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json)
 - To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md)
 
-Version 1.2.1, data as of 22 December 2026.
+Version 1.2.2, data as of 22 December 2026.
 
 ## Why this dataset exists
 
@@ -350,7 +350,7 @@ Some sources show a check for people or need a new link each year. They are list
 
 ## How to refer to this dataset
 
-Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.2.1. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.2.2. https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
 
 GitHub shows this reference under "Cite this repository" ([CITATION.cff](CITATION.cff)).
 
