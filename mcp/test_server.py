@@ -18,7 +18,7 @@ def ask(method, params=None, mid=1):
     return json.loads(p.stdout.readline())
 
 
-def tool(name, **args):
+def tool(name, /, **args):
     r = ask("tools/call", {"name": name, "arguments": args})["result"]; t = r["content"][0]["text"]
     return {"error": t} if r.get("isError") else json.loads(t)
 
