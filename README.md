@@ -1,6 +1,6 @@
 # Open Road Safety Data: Belgium, the Netherlands and Germany
 
-![Arch bridge on pavement layers drawn as a data matrix](icon.png)
+![Arch bridge on pavement layers drawn as a data matrix](.claude-plugin/icon.png)
 
 This plugin adds one skill to Claude. With it Claude can look up open road data of Belgium, the Netherlands and Germany and name the source of every number: bridges, road works, injury crashes, traffic counts, speed limits, road width, pavement surface, cycle paths, mass and height limits, and routes for exceptional transport.
 
