@@ -1,6 +1,6 @@
 # Open road safety data for Belgium, the Netherlands and Germany
 
-> Open records of bridges, road works, crashes, traffic counts and road links from 33 sources, in Parquet tables with the same fields in each country, joined per bridge, per road and per region (NUTS 2024 level 3). Version 1.3.0, data as of 22 December 2026. A dataset with joins in space; no safety analysis and no model.
+> Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 58 sources, in Parquet tables with the same fields in each country, joined per bridge, per road and per region (NUTS 2024 level 3). Version 1.4.0, data as of 22 and 24 December 2026. A dataset with joins in space; no safety analysis and no model.
 
 ## Start here
 
@@ -11,7 +11,7 @@
 
 ## Data
 
-- 38 Parquet files, about 314 MB, in [data/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/data) and [clusters/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/clusters)
+- 48 Parquet files, about 376 MB, in [data/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/data) and [clusters/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/clusters)
 - File address: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/<path>, for example data/crashes/BE.parquet or clusters/bridges_DE.parquet
 - [regions.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/regions.csv): records per region of NUTS level 3, with the codes and names of levels 2 and 1
 - [region_groups.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/region_groups.csv): countries, regions, states and provinces with their totals and search words
@@ -22,8 +22,9 @@
 - [DATA_DICTIONARY.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_DICTIONARY.md): meaning of every field, share of filled cells per country
 - [CATALOGUE.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/CATALOGUE.csv): sources, holders, periods, licences, addresses
 - [DATA_LICENCES.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_LICENCES.md): terms and attribution of each source
-- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 131 checks of the files
-- [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md): read-only tools for an assistant (find_bridges, get_bridge, near, crash_counts, find_works, traffic_counts, region_profile, sources, sql), run on your own computer
+- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 181 checks of the files
+- [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md): read-only tools for an assistant (find_bridges, get_bridge, near, crash_counts, find_works, traffic_counts, road_attributes, region_profile, sources, sql), run on your own computer
+- [Skill](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/skill/open-road-safety-data/SKILL.md): a folder for agents that load skills, with a script that fetches and queries single files
 - [code/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/code): download.py, extract.py, and the scripts that made the files
 
 ## Taking part

@@ -1,8 +1,8 @@
 {
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
- "version": "1.3.0",
- "created": "2026-12-22",
+ "version": "1.4.0",
+ "created": "2026-12-24",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
  "contributors": [
   {
@@ -110,7 +110,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+      "description": "Width in metres"
      },
      {
       "name": "area_m2",
@@ -302,7 +302,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+      "description": "Width in metres"
      },
      {
       "name": "area_m2",
@@ -494,7 +494,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+      "description": "Width in metres"
      },
      {
       "name": "area_m2",
@@ -1137,7 +1137,7 @@
      {
       "name": "road_type",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Type of road"
+      "description": "Type of the road"
      },
      {
       "name": "speed_limit",
@@ -1147,7 +1147,7 @@
      {
       "name": "on_bridge",
       "type": "int8",
-      "description": "Netherlands: 1 when the police recorded bridge or viaduct"
+      "description": "yes when the source places the barrier on a bridge"
      },
      {
       "name": "in_tunnel",
@@ -1329,7 +1329,7 @@
      {
       "name": "road_type",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Type of road"
+      "description": "Type of the road"
      },
      {
       "name": "speed_limit",
@@ -1339,7 +1339,7 @@
      {
       "name": "on_bridge",
       "type": "int8",
-      "description": "Netherlands: 1 when the police recorded bridge or viaduct"
+      "description": "yes when the source places the barrier on a bridge"
      },
      {
       "name": "in_tunnel",
@@ -1521,7 +1521,7 @@
      {
       "name": "road_type",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Type of road"
+      "description": "Type of the road"
      },
      {
       "name": "speed_limit",
@@ -1531,7 +1531,7 @@
      {
       "name": "on_bridge",
       "type": "int8",
-      "description": "Netherlands: 1 when the police recorded bridge or viaduct"
+      "description": "yes when the source places the barrier on a bridge"
      },
      {
       "name": "in_tunnel",
@@ -1671,7 +1671,7 @@
    "path": "data/count_sites/NL.parquet",
    "format": "parquet",
    "description": "One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values.",
-   "rows": 4381,
+   "rows": 5477,
    "schema": {
     "primaryKey": [
      "site_id"
@@ -1740,15 +1740,15 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/NL.parquet",
-   "bytes": 166545,
-   "hash": "sha256:6a6588de361378d09315cbc3a6c20be5cd4fe10fb717aa76835f92d0b3c64791"
+   "bytes": 211441,
+   "hash": "sha256:6e10f28295a668651a5150ef2053db9d8d97a20e8df91d599f119ece7615b199"
   },
   {
    "name": "count_sites_de",
    "path": "data/count_sites/DE.parquet",
    "format": "parquet",
    "description": "One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values.",
-   "rows": 10910,
+   "rows": 13340,
    "schema": {
     "primaryKey": [
      "site_id"
@@ -1817,8 +1817,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/DE.parquet",
-   "bytes": 272437,
-   "hash": "sha256:fe295309a37a1289c0d1bde4a58b86857e78c48a17ec030dad1d62c581b8d951"
+   "bytes": 364621,
+   "hash": "sha256:d03a428ecc31669e80c72faac7b4edffb72a7df0305dc08ff69c5581d46de7ce"
   },
   {
    "name": "counts_be",
@@ -1888,19 +1888,24 @@
       "name": "source_id",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
       "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/BE.parquet",
-   "bytes": 1204739,
-   "hash": "sha256:9a52f0d5a4f7416349f32ca3f2fbb5d6b58c663e01f8cd5d9ea43981e29ef556"
+   "bytes": 1206526,
+   "hash": "sha256:d743b2593919b12f6ddeb3ff86f435a2f810c7e188736cf3f527091b8504e8c6"
   },
   {
    "name": "counts_nl",
    "path": "data/counts/NL.parquet",
    "format": "parquet",
    "description": "Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together.",
-   "rows": 12766,
+   "rows": 21038,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -1963,19 +1968,24 @@
       "name": "source_id",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
       "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/NL.parquet",
-   "bytes": 92162,
-   "hash": "sha256:edbe8db0df88e32dd5c2bc27be16840c6e00dfd62f3044eb30228c4a2adce4cb"
+   "bytes": 125589,
+   "hash": "sha256:c1a9f7496b5d2a91e4bb1c709f03d716ab8805b32397b33f3c1f266852afc0e5"
   },
   {
    "name": "counts_de",
    "path": "data/counts/DE.parquet",
    "format": "parquet",
    "description": "Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together.",
-   "rows": 21820,
+   "rows": 86670,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -2038,12 +2048,17 @@
       "name": "source_id",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
       "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/DE.parquet",
-   "bytes": 136158,
-   "hash": "sha256:61adbed324c0879d64b4a91356f7f23630d4af9df67efd30642506868198ccbe"
+   "bytes": 517071,
+   "hash": "sha256:7c521b5006ac1e68c71e2b23a15e0080c06d61387d7477b2d343749cfdacdd6e"
   },
   {
    "name": "counts_hourly_be",
@@ -2220,7 +2235,7 @@
    "path": "data/limit_signs/BE.parquet",
    "format": "parquet",
    "description": "Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23).",
-   "rows": 14098,
+   "rows": 14579,
    "schema": {
     "primaryKey": [
      "sign_id"
@@ -2299,8 +2314,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/limit_signs/BE.parquet",
-   "bytes": 594339,
-   "hash": "sha256:5f770c2976e10ef08c398b6e4d19949a2af588aef6c985563162fcc6c0f2dd48"
+   "bytes": 608452,
+   "hash": "sha256:60a7054851c8e63f8487866b0556ce305807cc851185d64cc47242401e90dd2f"
   },
   {
    "name": "limit_signs_nl",
@@ -2394,7 +2409,7 @@
    "path": "data/dangerous_points/BE.parquet",
    "format": "parquet",
    "description": "Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline. Municipality names are those of the list year.",
-   "rows": 2709,
+   "rows": 2853,
    "schema": {
     "primaryKey": [
      "point_id"
@@ -2468,8 +2483,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/dangerous_points/BE.parquet",
-   "bytes": 74503,
-   "hash": "sha256:9a2ba5411367d2b5912f4b2e269947a770bef1ca8dcccf580fcedc73baec323d"
+   "bytes": 79454,
+   "hash": "sha256:f421f627b6414a6c6785c835b43216acd5da15b5afef20ed4b0b4750e9032aaf"
   },
   {
    "name": "safety_measures_be",
@@ -2616,21 +2631,26 @@
      },
      {
       "name": "area_m2",
-      "type": "int64",
+      "type": "double",
       "description": "Area in square metres"
+     },
+     {
+      "name": "road_part",
+      "type": "string",
+      "description": "Part of the road to which the surface belongs (provinces of Zuid-Holland and Utrecht)"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/pavement_surface/BE.parquet",
-   "bytes": 553090,
-   "hash": "sha256:32b5e7f086b3d5c497eb0e2026e5b1848671394f72db0f1caea31eeb776da554"
+   "bytes": 553770,
+   "hash": "sha256:b406a0f963e25a3f113e9a9377dd1d5662e97b3b0353513e721d4e52106c4b71"
   },
   {
    "name": "pavement_surface_nl",
    "path": "data/pavement_surface/NL.parquet",
    "format": "parquet",
    "description": "Surface layer of roads.",
-   "rows": 120957,
+   "rows": 192452,
    "schema": {
     "primaryKey": [
      "surface_id"
@@ -2703,14 +2723,19 @@
      },
      {
       "name": "area_m2",
-      "type": "int64",
+      "type": "double",
       "description": "Area in square metres"
+     },
+     {
+      "name": "road_part",
+      "type": "string",
+      "description": "Part of the road to which the surface belongs (provinces of Zuid-Holland and Utrecht)"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/pavement_surface/NL.parquet",
-   "bytes": 3167580,
-   "hash": "sha256:d73d3f42840226c5b762e3e502e56d70f1d5eee57a07fe7e3e3a5935352ee0ab"
+   "bytes": 5017205,
+   "hash": "sha256:84078745b6fd0260dde5235ddccbdd45b5c16e1ce381b9134bcc2b87e3aa588a"
   },
   {
    "name": "detours_be",
@@ -3360,6 +3385,1276 @@
    "hash": "sha256:6d6c476a24d444de5750c160c0318c88ae87a5028d240dea42e46cc41bd41d5d"
   },
   {
+   "name": "road_segments_be",
+   "path": "data/road_segments/BE.parquet",
+   "format": "parquet",
+   "description": "One row per road segment with its speed limit, width, lanes and restrictions. Netherlands: all segments of the national road database with the characteristics of the WKD. Flanders: the speed regimes that AWV derives every day. Wallonia: the regional roads, without a speed limit. Brussels: the segments of Brussels Mobility.",
+   "rows": 562481,
+   "schema": {
+    "primaryKey": [
+     "segment_id"
+    ],
+    "fields": [
+     {
+      "name": "segment_id",
+      "type": "string",
+      "description": "Key of the table road_segments. NL- and the number of the segment in the national road database (WVK_ID); BE-F and the number of the segment in the Wegenregister; BE-W for Wallonia; BE-B for Brussels"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source. Netherlands: state roads have a number of three digits (002 is A2)"
+     },
+     {
+      "name": "street",
+      "type": "string",
+      "description": "Name of the street or of the road"
+     },
+     {
+      "name": "road_class",
+      "type": "string",
+      "description": "Class of the road. Netherlands: from the WKD; Flanders: only motorways and residential yards"
+     },
+     {
+      "name": "manager_type",
+      "type": "string",
+      "description": "Kind of the manager"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager of the road"
+     },
+     {
+      "name": "max_speed",
+      "type": "double",
+      "description": "Speed limit in km/h. For a segment with several limits, the limit of the longest part"
+     },
+     {
+      "name": "max_speed_lowest",
+      "type": "double",
+      "description": "Lowest limit on the segment"
+     },
+     {
+      "name": "max_speed_highest",
+      "type": "double",
+      "description": "Highest limit on the segment"
+     },
+     {
+      "name": "max_speed_night",
+      "type": "double",
+      "description": "Netherlands: limit from 19 to 6 h where it differs"
+     },
+     {
+      "name": "speed_basis",
+      "type": "string",
+      "description": "Netherlands: reliability that the source gives for the limit (100% or 50%). Flanders: the traffic sign from which AWV derives the limit"
+     },
+     {
+      "name": "built_up_area",
+      "type": "string",
+      "description": "yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that"
+     },
+     {
+      "name": "lanes",
+      "type": "double",
+      "description": "Number of lanes, both directions of the segment together"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres"
+     },
+     {
+      "name": "width_quality",
+      "type": "string",
+      "description": "Reliability of the width as given by the source"
+     },
+     {
+      "name": "narrowest_width_m",
+      "type": "double",
+      "description": "Width at a narrowing with a traffic sign"
+     },
+     {
+      "name": "median_width_m",
+      "type": "double",
+      "description": "Width of the median or traffic island beside the segment"
+     },
+     {
+      "name": "guard_rail",
+      "type": "string",
+      "description": "Place of a guard rail on the segment: outer verge, median, or both"
+     },
+     {
+      "name": "limit_total_mass_t",
+      "type": "double",
+      "description": "Lowest limit of the total mass on a sign of the segment (C21), in tonnes"
+     },
+     {
+      "name": "limit_axle_load_t",
+      "type": "double",
+      "description": "Lowest limit of the axle load (C20), in tonnes"
+     },
+     {
+      "name": "limit_height_m",
+      "type": "double",
+      "description": "Lowest limit of the height (C19), in metres"
+     },
+     {
+      "name": "limit_length_m",
+      "type": "double",
+      "description": "Lowest limit of the length (C17), in metres"
+     },
+     {
+      "name": "separate_carriageways",
+      "type": "string",
+      "description": "yes when the source marks a road with separate carriageways"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length of the segment in metres"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "Type in the source: carriageway code of the national road database, speed zones of AWV, subtype of Wallonia, typology of Brussels"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude of the middle of the segment or of its longest part, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude of the middle of the segment or of its longest part, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_segments/BE.parquet",
+   "bytes": 10995177,
+   "hash": "sha256:10a5eaf0e373b343ce523b4f1d9044e83ee6d352b15bb176b4f668813203aaa9"
+  },
+  {
+   "name": "road_segments_nl",
+   "path": "data/road_segments/NL.parquet",
+   "format": "parquet",
+   "description": "One row per road segment with its speed limit, width, lanes and restrictions. Netherlands: all segments of the national road database with the characteristics of the WKD. Flanders: the speed regimes that AWV derives every day. Wallonia: the regional roads, without a speed limit. Brussels: the segments of Brussels Mobility.",
+   "rows": 1676590,
+   "schema": {
+    "primaryKey": [
+     "segment_id"
+    ],
+    "fields": [
+     {
+      "name": "segment_id",
+      "type": "string",
+      "description": "Key of the table road_segments. NL- and the number of the segment in the national road database (WVK_ID); BE-F and the number of the segment in the Wegenregister; BE-W for Wallonia; BE-B for Brussels"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source. Netherlands: state roads have a number of three digits (002 is A2)"
+     },
+     {
+      "name": "street",
+      "type": "string",
+      "description": "Name of the street or of the road"
+     },
+     {
+      "name": "road_class",
+      "type": "string",
+      "description": "Class of the road. Netherlands: from the WKD; Flanders: only motorways and residential yards"
+     },
+     {
+      "name": "manager_type",
+      "type": "string",
+      "description": "Kind of the manager"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager of the road"
+     },
+     {
+      "name": "max_speed",
+      "type": "double",
+      "description": "Speed limit in km/h. For a segment with several limits, the limit of the longest part"
+     },
+     {
+      "name": "max_speed_lowest",
+      "type": "double",
+      "description": "Lowest limit on the segment"
+     },
+     {
+      "name": "max_speed_highest",
+      "type": "double",
+      "description": "Highest limit on the segment"
+     },
+     {
+      "name": "max_speed_night",
+      "type": "double",
+      "description": "Netherlands: limit from 19 to 6 h where it differs"
+     },
+     {
+      "name": "speed_basis",
+      "type": "string",
+      "description": "Netherlands: reliability that the source gives for the limit (100% or 50%). Flanders: the traffic sign from which AWV derives the limit"
+     },
+     {
+      "name": "built_up_area",
+      "type": "string",
+      "description": "yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that"
+     },
+     {
+      "name": "lanes",
+      "type": "double",
+      "description": "Number of lanes, both directions of the segment together"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres"
+     },
+     {
+      "name": "width_quality",
+      "type": "string",
+      "description": "Reliability of the width as given by the source"
+     },
+     {
+      "name": "narrowest_width_m",
+      "type": "double",
+      "description": "Width at a narrowing with a traffic sign"
+     },
+     {
+      "name": "median_width_m",
+      "type": "double",
+      "description": "Width of the median or traffic island beside the segment"
+     },
+     {
+      "name": "guard_rail",
+      "type": "string",
+      "description": "Place of a guard rail on the segment: outer verge, median, or both"
+     },
+     {
+      "name": "limit_total_mass_t",
+      "type": "double",
+      "description": "Lowest limit of the total mass on a sign of the segment (C21), in tonnes"
+     },
+     {
+      "name": "limit_axle_load_t",
+      "type": "double",
+      "description": "Lowest limit of the axle load (C20), in tonnes"
+     },
+     {
+      "name": "limit_height_m",
+      "type": "double",
+      "description": "Lowest limit of the height (C19), in metres"
+     },
+     {
+      "name": "limit_length_m",
+      "type": "double",
+      "description": "Lowest limit of the length (C17), in metres"
+     },
+     {
+      "name": "separate_carriageways",
+      "type": "string",
+      "description": "yes when the source marks a road with separate carriageways"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length of the segment in metres"
+     },
+     {
+      "name": "source_type",
+      "type": "string",
+      "description": "Type in the source: carriageway code of the national road database, speed zones of AWV, subtype of Wallonia, typology of Brussels"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude of the middle of the segment or of its longest part, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude of the middle of the segment or of its longest part, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_segments/NL.parquet",
+   "bytes": 35177105,
+   "hash": "sha256:389e96fe304b4b44f9d0450b97658816244314dec7a1a9f59a722a11da351790"
+  },
+  {
+   "name": "transport_routes_be",
+   "path": "data/transport_routes/BE.parquet",
+   "format": "parquet",
+   "description": "Road segments of the networks for exceptional transport, cranes and long goods vehicles in Flanders and Wallonia, the main network and the network with a charge per kilometre in Wallonia. A road can be in several networks and has one row in each.",
+   "rows": 111043,
+   "schema": {
+    "primaryKey": [
+     "route_id"
+    ],
+    "fields": [
+     {
+      "name": "route_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "network",
+      "type": "string",
+      "description": "Network to which the segment belongs"
+     },
+     {
+      "name": "route_status",
+      "type": "string",
+      "description": "Long goods vehicles in Flanders: base network, access route or prohibited"
+     },
+     {
+      "name": "max_mass_t",
+      "type": "double",
+      "description": "Largest mass allowed on the network, in tonnes. Empty when the network allows the legal mass only"
+     },
+     {
+      "name": "max_height_m",
+      "type": "double",
+      "description": "Largest height allowed on the network"
+     },
+     {
+      "name": "max_length_m",
+      "type": "double",
+      "description": "Largest length allowed on the network. Empty when the source gives none"
+     },
+     {
+      "name": "max_width_m",
+      "type": "double",
+      "description": "Largest width allowed on the network"
+     },
+     {
+      "name": "extra_restriction",
+      "type": "string",
+      "description": "What is restricted further on this segment"
+     },
+     {
+      "name": "remark",
+      "type": "string",
+      "description": "Text of the source on the further restriction, in the source language"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "street",
+      "type": "string",
+      "description": "Name of the street or of the road"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "road_type",
+      "type": "string",
+      "description": "Type of the road"
+     },
+     {
+      "name": "segment_id",
+      "type": "string",
+      "description": "Segment of the table road_segments. 85% of the numbers occur there; the others belong to another state of the Wegenregister"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/transport_routes/BE.parquet",
+   "bytes": 2271695,
+   "hash": "sha256:4d95c807d3e9e0aa8360bf18f39a5fadacf3b1df754d7e2081c05bb95bd555c3"
+  },
+  {
+   "name": "cycle_paths_be",
+   "path": "data/cycle_paths/BE.parquet",
+   "format": "parquet",
+   "description": "Inventory of the cycle paths along the regional roads of Flanders. Sections without a cycle path are rows too (path_type is no cycle path).",
+   "rows": 60229,
+   "schema": {
+    "primaryKey": [
+     "path_id"
+    ],
+    "fields": [
+     {
+      "name": "path_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "from_reference_point",
+      "type": "double",
+      "description": "Kilometre post before the start"
+     },
+     {
+      "name": "from_offset_m",
+      "type": "int64",
+      "description": "Distance from that post to the start in metres, negative against the direction of the posts"
+     },
+     {
+      "name": "to_reference_point",
+      "type": "double",
+      "description": "Kilometre post before the end"
+     },
+     {
+      "name": "to_offset_m",
+      "type": "int64",
+      "description": "Distance from that post to the end in metres"
+     },
+     {
+      "name": "side",
+      "type": "string",
+      "description": "Side of the road in the direction of the kilometre posts"
+     },
+     {
+      "name": "path_type",
+      "type": "string",
+      "description": "Position of the cycle path"
+     },
+     {
+      "name": "raised",
+      "type": "string",
+      "description": "yes when the path is higher than the carriageway"
+     },
+     {
+      "name": "distance_to_carriageway_m",
+      "type": "double",
+      "description": "Distance to the carriageway in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width of the cycle path in metres"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "Surface of the cycle path"
+     },
+     {
+      "name": "surface_detail",
+      "type": "string",
+      "description": "Kind of the surface in the source language"
+     },
+     {
+      "name": "two_way",
+      "type": "string",
+      "description": "yes when the path is used in both directions"
+     },
+     {
+      "name": "surveyed",
+      "type": "string",
+      "description": "Date of the survey"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/cycle_paths/BE.parquet",
+   "bytes": 1980905,
+   "hash": "sha256:b9ad4e96433b4dfd09ffc922afd6dd8973292fe8190455731810c4dd08495cc9"
+  },
+  {
+   "name": "cycle_path_condition_be",
+   "path": "data/cycle_path_condition/BE.parquet",
+   "format": "parquet",
+   "description": "Survey of the cycle paths along the regional roads of Flanders: evenness per section (2015 to 2021) and layout (width and buffer to the carriageway).",
+   "rows": 136062,
+   "schema": {
+    "primaryKey": [
+     "section_id"
+    ],
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "measure",
+      "type": "string",
+      "description": "evenness or layout"
+     },
+     {
+      "name": "survey_year",
+      "type": "double",
+      "description": "Year of the survey. Layout: not given per section"
+     },
+     {
+      "name": "evenness_class",
+      "type": "double",
+      "description": "Evenness class of the source, 1 (best) to 5. Classes 1 and 2 hold 60.6% of the length, which agrees with the share that AWV reports as excellent or fair for 2021 (60.5%)"
+     },
+     {
+      "name": "layout_score",
+      "type": "double",
+      "description": "Score of the layout, 1 (best) to 5, made by the source from the two scores that follow. Scores 1 to 3 hold 57.2% of the length; AWV reports 57.5% as excellent, good or moderate for 2021"
+     },
+     {
+      "name": "width_score",
+      "type": "double",
+      "description": "Score of the width, 1 (best) to 5"
+     },
+     {
+      "name": "buffer_score",
+      "type": "double",
+      "description": "Score of the distance to the carriageway, 1 (best) to 5"
+     },
+     {
+      "name": "path_type",
+      "type": "string",
+      "description": "Position of the cycle path"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "Surface of the cycle path"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "from_km",
+      "type": "double",
+      "description": "Start on the kilometre scale of the road"
+     },
+     {
+      "name": "to_km",
+      "type": "double",
+      "description": "End on the kilometre scale of the road"
+     },
+     {
+      "name": "side",
+      "type": "string",
+      "description": "Side of the road in the direction of the kilometre posts"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/cycle_path_condition/BE.parquet",
+   "bytes": 4006875,
+   "hash": "sha256:f14983a5c49480f12866cfc98604d1fc3903edd367f53d9225ac13d08702db70"
+  },
+  {
+   "name": "road_features_be",
+   "path": "data/road_features/BE.parquet",
+   "format": "parquet",
+   "description": "Objects and marks along the road: safety barriers, medians, section speed control, junctions, interchanges, pedestrian crossings, hard shoulders, emergency bays, rush-hour lanes, overtaking bans.",
+   "rows": 45100,
+   "schema": {
+    "primaryKey": [
+     "feature_id"
+    ],
+    "fields": [
+     {
+      "name": "feature_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of the object"
+     },
+     {
+      "name": "detail",
+      "type": "string",
+      "description": "Kind of the object in more detail"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source. State roads of the Netherlands: state road and the number"
+     },
+     {
+      "name": "from_km",
+      "type": "double",
+      "description": "Start on the kilometre scale of the road"
+     },
+     {
+      "name": "to_km",
+      "type": "double",
+      "description": "End on the kilometre scale of the road"
+     },
+     {
+      "name": "side",
+      "type": "string",
+      "description": "Side of the road in the direction of the kilometre posts"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width of the median in metres"
+     },
+     {
+      "name": "distance_to_carriageway_m",
+      "type": "double",
+      "description": "Distance to the carriageway in metres"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "containment_level",
+      "type": "string",
+      "description": "Containment level of the barrier (N2, H1, H2, H4b)"
+     },
+     {
+      "name": "working_width_class",
+      "type": "string",
+      "description": "Working width class of the barrier (W2 to W6)"
+     },
+     {
+      "name": "impact_severity",
+      "type": "string",
+      "description": "Impact severity class of the barrier (A or B)"
+     },
+     {
+      "name": "on_bridge",
+      "type": "string",
+      "description": "yes when the source places the barrier on a bridge"
+     },
+     {
+      "name": "paved",
+      "type": "string",
+      "description": "yes when the median is paved"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "State of the section speed control"
+     },
+     {
+      "name": "product",
+      "type": "string",
+      "description": "Product name in the source"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name of the object, or the roads that meet at the junction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_features/BE.parquet",
+   "bytes": 1358574,
+   "hash": "sha256:2a0096f3a903f1cd422bb0f17a936fd3d95ebc24ab51a5c0b6c7a4556d4e3de0"
+  },
+  {
+   "name": "road_features_nl",
+   "path": "data/road_features/NL.parquet",
+   "format": "parquet",
+   "description": "Objects and marks along the road: safety barriers, medians, section speed control, junctions, interchanges, pedestrian crossings, hard shoulders, emergency bays, rush-hour lanes, overtaking bans.",
+   "rows": 18913,
+   "schema": {
+    "primaryKey": [
+     "feature_id"
+    ],
+    "fields": [
+     {
+      "name": "feature_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of the object"
+     },
+     {
+      "name": "detail",
+      "type": "string",
+      "description": "Kind of the object in more detail"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source. State roads of the Netherlands: state road and the number"
+     },
+     {
+      "name": "from_km",
+      "type": "double",
+      "description": "Start on the kilometre scale of the road"
+     },
+     {
+      "name": "to_km",
+      "type": "double",
+      "description": "End on the kilometre scale of the road"
+     },
+     {
+      "name": "side",
+      "type": "string",
+      "description": "Side of the road in the direction of the kilometre posts"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width of the median in metres"
+     },
+     {
+      "name": "distance_to_carriageway_m",
+      "type": "double",
+      "description": "Distance to the carriageway in metres"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "containment_level",
+      "type": "string",
+      "description": "Containment level of the barrier (N2, H1, H2, H4b)"
+     },
+     {
+      "name": "working_width_class",
+      "type": "string",
+      "description": "Working width class of the barrier (W2 to W6)"
+     },
+     {
+      "name": "impact_severity",
+      "type": "string",
+      "description": "Impact severity class of the barrier (A or B)"
+     },
+     {
+      "name": "on_bridge",
+      "type": "string",
+      "description": "yes when the source places the barrier on a bridge"
+     },
+     {
+      "name": "paved",
+      "type": "string",
+      "description": "yes when the median is paved"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "State of the section speed control"
+     },
+     {
+      "name": "product",
+      "type": "string",
+      "description": "Product name in the source"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name of the object, or the roads that meet at the junction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_features/NL.parquet",
+   "bytes": 636835,
+   "hash": "sha256:7c41fe9e4ef4f73998065204ef974793ad60fbcaf550e755b8f3b3c8b83369c3"
+  },
+  {
+   "name": "structures_be",
+   "path": "data/structures/BE.parquet",
+   "format": "parquet",
+   "description": "Structures from the lists of road authorities, kept apart from the table bridges. The same structure can be in both tables: nearest_bridge_cluster names the bridge cluster within 50 m.",
+   "rows": 191,
+   "schema": {
+    "primaryKey": [
+     "structure_id"
+    ],
+    "fields": [
+     {
+      "name": "structure_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "position",
+      "type": "string",
+      "description": "In the road or over the road; for a tunnel the part of the tunnel"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source. State roads of the Netherlands: state road and the number"
+     },
+     {
+      "name": "from_km",
+      "type": "double",
+      "description": "Start on the kilometre scale of the road"
+     },
+     {
+      "name": "to_km",
+      "type": "double",
+      "description": "End on the kilometre scale of the road"
+     },
+     {
+      "name": "clearance_height_m",
+      "type": "double",
+      "description": "Clearance height in metres where the source gives it"
+     },
+     {
+      "name": "year_built",
+      "type": "double",
+      "description": "Year of construction"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager of the structure"
+     },
+     {
+      "name": "transport_mass_rule",
+      "type": "string",
+      "description": "Zuid-Holland: what the province allows for exceptional transport over the structure, translated"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "nearest_bridge_cluster",
+      "type": "string",
+      "description": "cluster_id of the nearest bridge in clusters/ within 50 m"
+     },
+     {
+      "name": "nearest_bridge_cluster_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length of the structure along the road in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/structures/BE.parquet",
+   "bytes": 17013,
+   "hash": "sha256:5beadea607c8b243e01fec441146d0aa6217ec7f7db6c77a664b77969f60d1e9"
+  },
+  {
+   "name": "structures_nl",
+   "path": "data/structures/NL.parquet",
+   "format": "parquet",
+   "description": "Structures from the lists of road authorities, kept apart from the table bridges. The same structure can be in both tables: nearest_bridge_cluster names the bridge cluster within 50 m.",
+   "rows": 8372,
+   "schema": {
+    "primaryKey": [
+     "structure_id"
+    ],
+    "fields": [
+     {
+      "name": "structure_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "position",
+      "type": "string",
+      "description": "In the road or over the road; for a tunnel the part of the tunnel"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source. State roads of the Netherlands: state road and the number"
+     },
+     {
+      "name": "from_km",
+      "type": "double",
+      "description": "Start on the kilometre scale of the road"
+     },
+     {
+      "name": "to_km",
+      "type": "double",
+      "description": "End on the kilometre scale of the road"
+     },
+     {
+      "name": "clearance_height_m",
+      "type": "double",
+      "description": "Clearance height in metres where the source gives it"
+     },
+     {
+      "name": "year_built",
+      "type": "double",
+      "description": "Year of construction"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager of the structure"
+     },
+     {
+      "name": "transport_mass_rule",
+      "type": "string",
+      "description": "Zuid-Holland: what the province allows for exceptional transport over the structure, translated"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "nearest_bridge_cluster",
+      "type": "string",
+      "description": "cluster_id of the nearest bridge in clusters/ within 50 m"
+     },
+     {
+      "name": "nearest_bridge_cluster_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length of the structure along the road in metres"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/structures/NL.parquet",
+   "bytes": 350271,
+   "hash": "sha256:74a128cf9118b3164f4a39428493bff953ddd0634cd665e9b8755066163a8a8d"
+  },
+  {
+   "name": "reference_points_be",
+   "path": "data/reference_points/BE.parquet",
+   "format": "parquet",
+   "description": "Kilometre posts of the regional roads of Flanders and Wallonia.",
+   "rows": 93644,
+   "schema": {
+    "primaryKey": [
+     "point_id"
+    ],
+    "fields": [
+     {
+      "name": "point_id",
+      "type": "string",
+      "description": "Key"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the source"
+     },
+     {
+      "name": "km",
+      "type": "double",
+      "description": "Kilometre on the post"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude, WGS 84"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/reference_points/BE.parquet",
+   "bytes": 2312497,
+   "hash": "sha256:50c6cdd9c9cb08c9d7de257c0d07cf6fd6e8fdf45a6f71f4e25dbebcbb835126"
+  },
+  {
    "name": "clusters_bridges_be",
    "path": "clusters/bridges_BE.parquet",
    "format": "parquet",
@@ -3453,7 +4748,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+      "description": "Width in metres"
      },
      {
       "name": "load_index",
@@ -3708,8 +5003,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_BE.parquet",
-   "bytes": 320662,
-   "hash": "sha256:883d4305ce52d932b17404fa577e906213babef693cc0220a7287fcfc9466e87"
+   "bytes": 320983,
+   "hash": "sha256:156ad64ca4076924ae85c4f6657aa96d2bfad908b3087f10d720df76ab87de42"
   },
   {
    "name": "clusters_bridges_nl",
@@ -3805,7 +5100,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+      "description": "Width in metres"
      },
      {
       "name": "load_index",
@@ -4060,8 +5355,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_NL.parquet",
-   "bytes": 438198,
-   "hash": "sha256:d391393dec5a210a58f6481d455543f0f87a813d6f6920c01eb3768b1c79cfa4"
+   "bytes": 443613,
+   "hash": "sha256:66711c0c669144c143daf18701da3f953d1c87e5ae81145ace98738e2136f4cc"
   },
   {
    "name": "clusters_bridges_de",
@@ -4157,7 +5452,7 @@
      {
       "name": "width_m",
       "type": "double",
-      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+      "description": "Width in metres"
      },
      {
       "name": "load_index",
@@ -4412,15 +5707,15 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_DE.parquet",
-   "bytes": 2888372,
-   "hash": "sha256:5ec838d18304f1fcfd8008961fc0b62de07e9e694860666f6e9bfc6e86e543de"
+   "bytes": 2951774,
+   "hash": "sha256:fe5ffa89759a56144bcfbfee3f813ce36e705265de4ac47558857d97efa51384"
   },
   {
    "name": "clusters_bridge_members_be",
    "path": "clusters/bridge_members_BE.parquet",
    "format": "parquet",
    "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
-   "rows": 124054,
+   "rows": 124099,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -4457,15 +5752,15 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_BE.parquet",
-   "bytes": 779895,
-   "hash": "sha256:0025666337d5084348b0c888633e0c9fb14c8a4776c8bfa00d210a84823d0599"
+   "bytes": 785091,
+   "hash": "sha256:af961af7280527e4c1caf6a0aee87707ad629857f521f0171e63629ba8911c3e"
   },
   {
    "name": "clusters_bridge_members_nl",
    "path": "clusters/bridge_members_NL.parquet",
    "format": "parquet",
    "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
-   "rows": 246753,
+   "rows": 247699,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -4502,15 +5797,15 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_NL.parquet",
-   "bytes": 1636543,
-   "hash": "sha256:6bc4e05aa252742101b8f88a44ce52ce841bd70118fcc237ae9622c9f3d24a21"
+   "bytes": 1648459,
+   "hash": "sha256:ed994a7183cfbf91fb2057588727299d320bb9b2c47846f8c3d7af915e32b9fa"
   },
   {
    "name": "clusters_bridge_members_de",
    "path": "clusters/bridge_members_DE.parquet",
    "format": "parquet",
    "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
-   "rows": 235290,
+   "rows": 242075,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -4547,8 +5842,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_DE.parquet",
-   "bytes": 2015906,
-   "hash": "sha256:8c2150a313ef71a8ca2dbf955ec47057531056c7cdb614599ac7b427e0256610"
+   "bytes": 2095302,
+   "hash": "sha256:787d102947e489fb73161fa88bf8d760eb7049f1bdfcc7df5072684a0d1344be"
   },
   {
    "name": "clusters_works_sites_be",
@@ -4749,6 +6044,31 @@
       "description": "crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer"
      },
      {
+      "name": "speed_limit_main",
+      "type": "int16",
+      "description": "Speed limit of the longest part of the road, in km/h"
+     },
+     {
+      "name": "cycle_path_km",
+      "type": "double",
+      "description": "Flanders: length of the cycle paths along the road, both sides added, in km"
+     },
+     {
+      "name": "cycle_path_width_median",
+      "type": "double",
+      "description": "Flanders: median width of these cycle paths in metres"
+     },
+     {
+      "name": "safety_barrier_km",
+      "type": "double",
+      "description": "Flanders: length of the safety barriers of the inventory of AWV, in km"
+     },
+     {
+      "name": "route_120t_km",
+      "type": "double",
+      "description": "Flanders: length of its segments in the network for exceptional transport of 120 t, in km"
+     },
+     {
       "name": "crashes_damage_only",
       "type": "int64",
       "description": "Netherlands: crashes with damage only"
@@ -4767,6 +6087,11 @@
       "name": "crashes_on_porous_asphalt",
       "type": "int64",
       "description": "Netherlands: crashes for which the police recorded porous asphalt"
+     },
+     {
+      "name": "road_width_median",
+      "type": "double",
+      "description": "Netherlands: median width of its segments in metres"
      },
      {
       "name": "bridges_condition_3_0_or_worse",
@@ -4796,8 +6121,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_BE.parquet",
-   "bytes": 39875,
-   "hash": "sha256:faa58faacf7a0c6175cb5e86d85c5a4fbaf997765dc590d656f9b80996577971"
+   "bytes": 47863,
+   "hash": "sha256:dc5fc2f53e5bc4ef730d10169fbef3988e950d75f89280ee229c06b44607fb59"
   },
   {
    "name": "clusters_roads_nl",
@@ -4901,6 +6226,31 @@
       "description": "crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer"
      },
      {
+      "name": "speed_limit_main",
+      "type": "int16",
+      "description": "Speed limit of the longest part of the road, in km/h"
+     },
+     {
+      "name": "cycle_path_km",
+      "type": "double",
+      "description": "Flanders: length of the cycle paths along the road, both sides added, in km"
+     },
+     {
+      "name": "cycle_path_width_median",
+      "type": "double",
+      "description": "Flanders: median width of these cycle paths in metres"
+     },
+     {
+      "name": "safety_barrier_km",
+      "type": "double",
+      "description": "Flanders: length of the safety barriers of the inventory of AWV, in km"
+     },
+     {
+      "name": "route_120t_km",
+      "type": "double",
+      "description": "Flanders: length of its segments in the network for exceptional transport of 120 t, in km"
+     },
+     {
       "name": "crashes_damage_only",
       "type": "int64",
       "description": "Netherlands: crashes with damage only"
@@ -4919,6 +6269,11 @@
       "name": "crashes_on_porous_asphalt",
       "type": "int64",
       "description": "Netherlands: crashes for which the police recorded porous asphalt"
+     },
+     {
+      "name": "road_width_median",
+      "type": "double",
+      "description": "Netherlands: median width of its segments in metres"
      },
      {
       "name": "bridges_condition_3_0_or_worse",
@@ -4948,8 +6303,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_NL.parquet",
-   "bytes": 26694,
-   "hash": "sha256:45391603e8b050bc76b4ad26c9c1549ec4f1ef706776829764e8865f5e4fc2d7"
+   "bytes": 31997,
+   "hash": "sha256:588ddbd8c301053c62bb2ba94c8d32f2c8a616199982c79619b5450b47e5dd36"
   },
   {
    "name": "clusters_roads_de",
@@ -5053,6 +6408,31 @@
       "description": "crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer"
      },
      {
+      "name": "speed_limit_main",
+      "type": "int16",
+      "description": "Speed limit of the longest part of the road, in km/h"
+     },
+     {
+      "name": "cycle_path_km",
+      "type": "double",
+      "description": "Flanders: length of the cycle paths along the road, both sides added, in km"
+     },
+     {
+      "name": "cycle_path_width_median",
+      "type": "double",
+      "description": "Flanders: median width of these cycle paths in metres"
+     },
+     {
+      "name": "safety_barrier_km",
+      "type": "double",
+      "description": "Flanders: length of the safety barriers of the inventory of AWV, in km"
+     },
+     {
+      "name": "route_120t_km",
+      "type": "double",
+      "description": "Flanders: length of its segments in the network for exceptional transport of 120 t, in km"
+     },
+     {
       "name": "crashes_damage_only",
       "type": "int64",
       "description": "Netherlands: crashes with damage only"
@@ -5071,6 +6451,11 @@
       "name": "crashes_on_porous_asphalt",
       "type": "int64",
       "description": "Netherlands: crashes for which the police recorded porous asphalt"
+     },
+     {
+      "name": "road_width_median",
+      "type": "double",
+      "description": "Netherlands: median width of its segments in metres"
      },
      {
       "name": "bridges_condition_3_0_or_worse",
@@ -5100,8 +6485,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_DE.parquet",
-   "bytes": 24212,
-   "hash": "sha256:fb6ba01c35ae85436cfb4f1d6a78b4ffc55d38d7fe48d0f5b044003c92fa9131"
+   "bytes": 29050,
+   "hash": "sha256:da1408c20814b2144d057b63d9b13e325c63f2b5bdb18418892c18a5c5647f5f"
   }
  ],
  "licenses": [

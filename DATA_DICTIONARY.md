@@ -25,7 +25,7 @@ One row per record of a source: a bridge, a part of a bridge or another structur
 | material | Main material | 0% | 0% | 97% |
 | year_built | Year of construction | 0% | 52% | 97% |
 | length_m | Length in metres | 1% | 1% | 97% |
-| width_m | Width in metres. Germany: restored from a file without decimal signs, see README, Limits | 1% | 1% | 95% |
+| width_m | Width in metres | 1% | 1% | 95% |
 | area_m2 | Area in square metres | 86% | 59% | 97% |
 | condition_value | Condition mark of the source. Only comparable within one scale | 1% | 0% | 97% |
 | condition_text | Condition in words | 1% | 0% | 0% |
@@ -104,9 +104,9 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 | pavement | Netherlands: type of pavement recorded by the police | 0% | 64% | 0% |
 | weather | Belgium: weather | 100% | 0% | 0% |
 | built_up | Inside the built-up area | 96% | 66% | 0% |
-| road_type | Type of road | 100% | 28% | 0% |
+| road_type | Type of the road | 100% | 28% | 0% |
 | speed_limit | Speed limit in km/h | 0% | 85% | 0% |
-| on_bridge | Netherlands: 1 when the police recorded bridge or viaduct | 0% | 100% | 0% |
+| on_bridge | yes when the source places the barrier on a bridge | 0% | 100% | 0% |
 | in_tunnel | Netherlands: 1 when the police recorded tunnel | 0% | 100% | 0% |
 | road_works | 1 when road works were recorded (Netherlands: work in progress; Belgium: works as an obstacle) | 100% | 100% | 0% |
 | temporary_closure | Netherlands: 1 when a temporary closure was recorded | 0% | 100% | 0% |
@@ -120,15 +120,15 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 
 ## count_sites
 
-One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 3,936, NL 4,381, DE 10,910. Key: site_id.
+One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 3,936, NL 5,477, DE 13,340. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key | 100% | 100% | 100% |
 | country | BE, NL or DE | 100% | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
-| name | Name in the source language | 53% | 94% | 0% |
-| road | Road number of the source | 53% | 94% | 97% |
+| name | Name in the source language | 53% | 96% | 18% |
+| road | Road number of the source | 53% | 95% | 98% |
 | direction | Direction in the source | 100% | 100% | 100% |
 | lon | Longitude, WGS 84 | 100% | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% | 100% |
@@ -139,22 +139,23 @@ One row per counting place. A census section of North Rhine-Westphalia that the 
 
 ## counts
 
-Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 332,075, NL 12,766, DE 21,820. Key: site_id.
+Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 332,075, NL 21,038, DE 86,670. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key | 100% | 100% | 100% |
 | year | Year | 100% | 100% | 100% |
-| month | Month | 98% | 4% | 3% |
-| day | Date for counts of one day | 1% | 4% | 3% |
+| month | Month | 98% | 2% | 1% |
+| day | Date for counts of one day | 1% | 2% | 1% |
 | quantity | What was counted | 100% | 100% | 100% |
 | value | Number | 100% | 100% | 100% |
 | period | Time to which the value refers | 100% | 100% | 100% |
 | directions | one or both | 100% | 100% | 100% |
 | method | How the value was obtained | 100% | 100% | 100% |
-| days_counted | Number of days in the value. Empty when the source gives 0 days for a mean | 3% | 4% | 3% |
+| days_counted | Number of days in the value. Empty when the source gives 0 days for a mean | 3% | 2% | 76% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% | 100% |
+| note | Remark on the value: remarks of the source (for example works at the counting place) and how the value was read | 0% | 29% | 21% |
 
 ## counts_hourly
 
@@ -196,7 +197,7 @@ Hourly means of the loops of AWV, one direction, 2008 to 2016. Rows: BE 29,244. 
 
 ## limit_signs
 
-Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23). Rows: BE 14,098, NL 15,934. Key: sign_id.
+Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23). Rows: BE 14,579, NL 15,934. Key: sign_id.
 
 | Field | Meaning | BE | NL |
 |---|---|---|---|
@@ -204,12 +205,12 @@ Signs that limit mass, axle load, height, width or length, and in Belgium signs 
 | country | BE, NL or DE | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
 | limit | What the sign limits: total mass, axle load, height, width, length, or goods vehicles prohibited (Belgian sign C23; its value, where the sign has one, has no unit) | 100% | 100% |
-| value | Number | 78% | 99% |
+| value | Number | 79% | 99% |
 | unit | Unit of the value | 79% | 100% |
-| text | Text or value of the sign | 78% | 99% |
+| text | Text or value of the sign | 79% | 99% |
 | sign_code | National code of the sign | 100% | 100% |
 | manager | Manager | 100% | 100% |
-| placed | Date of placing, Netherlands: first seen | 41% | 100% |
+| placed | Date of placing, Netherlands: first seen | 40% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% |
 | lon | Longitude, WGS 84 | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% |
@@ -217,7 +218,7 @@ Signs that limit mass, axle load, height, width or length, and in Belgium signs 
 
 ## dangerous_points
 
-Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline. Municipality names are those of the list year. Rows: BE 2,709. Key: point_id.
+Official yearly lists of dangerous places in Flanders. The place is a point inside the published outline. Municipality names are those of the list year. Rows: BE 2,853. Key: point_id.
 
 | Field | Meaning | BE |
 |---|---|---|
@@ -226,11 +227,11 @@ Official yearly lists of dangerous places in Flanders. The place is a point insi
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
 | list_year | Year of the list | 100% |
 | list | Road users for whom the list is made | 100% |
-| municipality | Municipality | 100% |
+| municipality | Municipality | 95% |
 | description | Description in the source language | 100% |
-| priority | Priority score of the source | 18% |
-| by_casualties | On the list because of casualties | 82% |
-| by_vulnerable_users | On the list because of vulnerable road users | 82% |
+| priority | Priority score of the source | 17% |
+| by_casualties | On the list because of casualties | 78% |
+| by_vulnerable_users | On the list because of vulnerable road users | 78% |
 | lon | Longitude, WGS 84 | 100% |
 | lat | Latitude, WGS 84 | 100% |
 | source_id | Key of CATALOGUE.csv | 100% |
@@ -254,24 +255,25 @@ Small safety measures of AWV. Measures of the programme of dangerous points name
 
 ## pavement_surface
 
-Surface layer of roads. Rows: BE 23,236, NL 120,957. Key: surface_id.
+Surface layer of roads. Rows: BE 23,236, NL 192,452. Key: surface_id.
 
 | Field | Meaning | BE | NL |
 |---|---|---|---|
 | surface_id | Key | 100% | 100% |
 | country | BE, NL or DE | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
-| surface | State of the road surface, or type of the surface layer | 100% | 54% |
-| source_code | Code of the source | 57% | 97% |
-| laid | Date of laying | 56% | 72% |
-| road | Road number of the source | 100% | 0% |
+| surface | State of the road surface, or type of the surface layer | 100% | 70% |
+| source_code | Code of the source | 57% | 98% |
+| laid | Date of laying | 56% | 56% |
+| road | Road number of the source | 100% | 19% |
 | length_m | Length in metres | 100% | 0% |
 | manager | Manager | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% |
 | lon | Longitude, WGS 84 | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% |
-| on_structure | yes when the layer lies on a structure | 0% | 100% |
+| on_structure | yes when the layer lies on a structure | 0% | 63% |
 | area_m2 | Area in square metres | 0% | 100% |
+| road_part | Part of the road to which the surface belongs (provinces of Zuid-Holland and Utrecht) | 0% | 37% |
 
 ## detours
 
@@ -378,12 +380,205 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | lon | Longitude, WGS 84 | 100% | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% | 100% |
 
+## road_segments
+
+One row per road segment with its speed limit, width, lanes and restrictions. Netherlands: all segments of the national road database with the characteristics of the WKD. Flanders: the speed regimes that AWV derives every day. Wallonia: the regional roads, without a speed limit. Brussels: the segments of Brussels Mobility. Rows: BE 562,481, NL 1,676,590. Key: segment_id.
+
+| Field | Meaning | BE | NL |
+|---|---|---|---|
+| segment_id | Key of the table road_segments. NL- and the number of the segment in the national road database (WVK_ID); BE-F and the number of the segment in the Wegenregister; BE-W for Wallonia; BE-B for Brussels | 100% | 100% |
+| country | BE, NL or DE | 100% | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
+| municipality | Municipality | 0% | 100% |
+| road | Road number of the source. Netherlands: state roads have a number of three digits (002 is A2) | 13% | 4% |
+| street | Name of the street or of the road | 1% | 100% |
+| road_class | Class of the road. Netherlands: from the WKD; Flanders: only motorways and residential yards | 3% | 94% |
+| manager_type | Kind of the manager | 5% | 100% |
+| manager | Manager of the road | 3% | 100% |
+| max_speed | Speed limit in km/h. For a segment with several limits, the limit of the longest part | 95% | 77% |
+| max_speed_lowest | Lowest limit on the segment | 95% | 77% |
+| max_speed_highest | Highest limit on the segment | 95% | 77% |
+| max_speed_night | Netherlands: limit from 19 to 6 h where it differs | 0% | 0% |
+| speed_basis | Netherlands: reliability that the source gives for the limit (100% or 50%). Flanders: the traffic sign from which AWV derives the limit | 95% | 77% |
+| built_up_area | yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that | 94% | 100% |
+| lanes | Number of lanes, both directions of the segment together | 4% | 14% |
+| width_m | Width in metres | 0% | 69% |
+| width_quality | Reliability of the width as given by the source | 0% | 69% |
+| narrowest_width_m | Width at a narrowing with a traffic sign | 0% | 0% |
+| median_width_m | Width of the median or traffic island beside the segment | 0% | 1% |
+| guard_rail | Place of a guard rail on the segment: outer verge, median, or both | 0% | 1% |
+| limit_total_mass_t | Lowest limit of the total mass on a sign of the segment (C21), in tonnes | 0% | 0% |
+| limit_axle_load_t | Lowest limit of the axle load (C20), in tonnes | 0% | 0% |
+| limit_height_m | Lowest limit of the height (C19), in metres | 0% | 0% |
+| limit_length_m | Lowest limit of the length (C17), in metres | 0% | 0% |
+| separate_carriageways | yes when the source marks a road with separate carriageways | 94% | 0% |
+| length_m | Length of the segment in metres | 100% | 100% |
+| source_type | Type in the source: carriageway code of the national road database, speed zones of AWV, subtype of Wallonia, typology of Brussels | 70% | 100% |
+| source_id | Key of CATALOGUE.csv | 100% | 100% |
+| lon | Longitude of the middle of the segment or of its longest part, WGS 84 | 100% | 100% |
+| lat | Latitude of the middle of the segment or of its longest part, WGS 84 | 100% | 100% |
+
+## transport_routes
+
+Road segments of the networks for exceptional transport, cranes and long goods vehicles in Flanders and Wallonia, the main network and the network with a charge per kilometre in Wallonia. A road can be in several networks and has one row in each. Rows: BE 111,043. Key: route_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| route_id | Key | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| network | Network to which the segment belongs | 100% |
+| route_status | Long goods vehicles in Flanders: base network, access route or prohibited | 8% |
+| max_mass_t | Largest mass allowed on the network, in tonnes. Empty when the network allows the legal mass only | 80% |
+| max_height_m | Largest height allowed on the network | 88% |
+| max_length_m | Largest length allowed on the network. Empty when the source gives none | 70% |
+| max_width_m | Largest width allowed on the network | 88% |
+| extra_restriction | What is restricted further on this segment | 1% |
+| remark | Text of the source on the further restriction, in the source language | 2% |
+| road | Road number of the source | 26% |
+| street | Name of the street or of the road | 75% |
+| municipality | Municipality | 21% |
+| road_type | Type of the road | 89% |
+| segment_id | Segment of the table road_segments. 85% of the numbers occur there; the others belong to another state of the Wegenregister | 62% |
+| length_m | Length in metres | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| lon | Longitude, WGS 84 | 100% |
+| lat | Latitude, WGS 84 | 100% |
+
+## cycle_paths
+
+Inventory of the cycle paths along the regional roads of Flanders. Sections without a cycle path are rows too (path_type is no cycle path). Rows: BE 60,229. Key: path_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| path_id | Key | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| road | Road number of the source | 100% |
+| from_reference_point | Kilometre post before the start | 100% |
+| from_offset_m | Distance from that post to the start in metres, negative against the direction of the posts | 100% |
+| to_reference_point | Kilometre post before the end | 100% |
+| to_offset_m | Distance from that post to the end in metres | 100% |
+| side | Side of the road in the direction of the kilometre posts | 92% |
+| path_type | Position of the cycle path | 100% |
+| raised | yes when the path is higher than the carriageway | 92% |
+| distance_to_carriageway_m | Distance to the carriageway in metres | 92% |
+| width_m | Width of the cycle path in metres | 92% |
+| surface | Surface of the cycle path | 92% |
+| surface_detail | Kind of the surface in the source language | 66% |
+| two_way | yes when the path is used in both directions | 92% |
+| surveyed | Date of the survey | 100% |
+| length_m | Length in metres | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| lon | Longitude, WGS 84 | 100% |
+| lat | Latitude, WGS 84 | 100% |
+
+## cycle_path_condition
+
+Survey of the cycle paths along the regional roads of Flanders: evenness per section (2015 to 2021) and layout (width and buffer to the carriageway). Rows: BE 136,062. Key: section_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| section_id | Key | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| measure | evenness or layout | 100% |
+| survey_year | Year of the survey. Layout: not given per section | 83% |
+| evenness_class | Evenness class of the source, 1 (best) to 5. Classes 1 and 2 hold 60.6% of the length, which agrees with the share that AWV reports as excellent or fair for 2021 (60.5%) | 83% |
+| layout_score | Score of the layout, 1 (best) to 5, made by the source from the two scores that follow. Scores 1 to 3 hold 57.2% of the length; AWV reports 57.5% as excellent, good or moderate for 2021 | 17% |
+| width_score | Score of the width, 1 (best) to 5 | 17% |
+| buffer_score | Score of the distance to the carriageway, 1 (best) to 5 | 17% |
+| path_type | Position of the cycle path | 83% |
+| surface | Surface of the cycle path | 83% |
+| road | Road number of the source | 100% |
+| from_km | Start on the kilometre scale of the road | 100% |
+| to_km | End on the kilometre scale of the road | 100% |
+| side | Side of the road in the direction of the kilometre posts | 100% |
+| length_m | Length in metres | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| lon | Longitude, WGS 84 | 100% |
+| lat | Latitude, WGS 84 | 100% |
+
+## road_features
+
+Objects and marks along the road: safety barriers, medians, section speed control, junctions, interchanges, pedestrian crossings, hard shoulders, emergency bays, rush-hour lanes, overtaking bans. Rows: BE 45,100, NL 18,913. Key: feature_id.
+
+| Field | Meaning | BE | NL |
+|---|---|---|---|
+| feature_id | Key | 100% | 100% |
+| country | BE, NL or DE | 100% | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
+| kind | Kind of the object | 100% | 100% |
+| detail | Kind of the object in more detail | 56% | 3% |
+| road | Road number of the source. State roads of the Netherlands: state road and the number | 100% | 100% |
+| from_km | Start on the kilometre scale of the road | 79% | 88% |
+| to_km | End on the kilometre scale of the road | 54% | 88% |
+| side | Side of the road in the direction of the kilometre posts | 52% | 88% |
+| width_m | Width of the median in metres | 20% | 0% |
+| distance_to_carriageway_m | Distance to the carriageway in metres | 37% | 0% |
+| material | Main material | 36% | 1% |
+| containment_level | Containment level of the barrier (N2, H1, H2, H4b) | 3% | 0% |
+| working_width_class | Working width class of the barrier (W2 to W6) | 3% | 0% |
+| impact_severity | Impact severity class of the barrier (A or B) | 3% | 0% |
+| on_bridge | yes when the source places the barrier on a bridge | 7% | 0% |
+| paved | yes when the median is paved | 21% | 0% |
+| status | State of the section speed control | 1% | 0% |
+| product | Product name in the source | 52% | 0% |
+| name | Name of the object, or the roads that meet at the junction | 10% | 0% |
+| length_m | Length in metres | 75% | 100% |
+| source_id | Key of CATALOGUE.csv | 100% | 100% |
+| lon | Longitude, WGS 84 | 100% | 100% |
+| lat | Latitude, WGS 84 | 100% | 100% |
+
+## structures
+
+Structures from the lists of road authorities, kept apart from the table bridges. The same structure can be in both tables: nearest_bridge_cluster names the bridge cluster within 50 m. Rows: BE 191, NL 8,372. Key: structure_id.
+
+| Field | Meaning | BE | NL |
+|---|---|---|---|
+| structure_id | Key | 100% | 100% |
+| country | BE, NL or DE | 100% | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
+| name | Name in the source language | 100% | 95% |
+| structure_kind | Kind of structure | 100% | 100% |
+| position | In the road or over the road; for a tunnel the part of the tunnel | 71% | 85% |
+| road | Road number of the source. State roads of the Netherlands: state road and the number | 0% | 96% |
+| from_km | Start on the kilometre scale of the road | 0% | 85% |
+| to_km | End on the kilometre scale of the road | 0% | 40% |
+| clearance_height_m | Clearance height in metres where the source gives it | 0% | 0% |
+| year_built | Year of construction | 0% | 10% |
+| owner | Owner or manager | 0% | 11% |
+| manager | Manager of the structure | 100% | 100% |
+| transport_mass_rule | Zuid-Holland: what the province allows for exceptional transport over the structure, translated | 0% | 8% |
+| municipality | Municipality | 0% | 11% |
+| nearest_bridge_cluster | cluster_id of the nearest bridge in clusters/ within 50 m | 0% | 75% |
+| nearest_bridge_cluster_m | Distance to it in metres | 0% | 75% |
+| length_m | Length of the structure along the road in metres | 0% | 40% |
+| source_id | Key of CATALOGUE.csv | 100% | 100% |
+| lon | Longitude, WGS 84 | 100% | 100% |
+| lat | Latitude, WGS 84 | 100% | 100% |
+
+## reference_points
+
+Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644. Key: point_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| point_id | Key | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| road | Road number of the source | 100% |
+| km | Kilometre on the post | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| lon | Longitude, WGS 84 | 100% |
+| lat | Latitude, WGS 84 | 100% |
+
 ## clusters
 
 | File | Content | Rows |
 |---|---|---|
 | bridges_<country>.parquet | One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface. | BE 5,739, NL 7,797, DE 41,499 |
-| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 124,054, NL 246,753, DE 235,290 |
+| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 124,099, NL 247,699, DE 242,075 |
 | works_sites_BE.parquet | One row per works site in Belgium, with all periods, sources, closures and detour lines. | BE 603,084 |
 | roads_<country>.parquet | One row per numbered road. | BE 822, NL 584, DE 512 |
 
@@ -407,7 +602,7 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | material | Main material | 0% | 0% | 96% |
 | year_built | Year of construction | 0% | 48% | 96% |
 | length_m | Length in metres | 1% | 1% | 96% |
-| width_m | Width in metres. Germany: restored from a file without decimal signs, see README, Limits | 1% | 2% | 95% |
+| width_m | Width in metres | 1% | 2% | 95% |
 | load_index | Germany: Traglastindex I to V, V is the largest gap to the required load level | 0% | 0% | 87% |
 | service_state | State of service | 0% | 0% | 96% |
 | restriction | Restriction for traffic | 0% | 1% | 7% |
@@ -433,11 +628,11 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | crashes_injury_100m | Crashes with injured or killed persons within 100 m of the centre point. Dutch crashes placed only on a street or a municipality are not counted | 100% | 100% | 100% |
 | crashes_fatal_100m | Fatal crashes among them | 100% | 100% | 100% |
 | crashes_damage_only_100m | Netherlands: crashes with damage only within 100 m | 100% | 100% | 100% |
-| nearest_count_site | Nearest counting place with a volume per day, within 1 km. It can lie on another road | 35% | 58% | 15% |
-| nearest_count_m | Distance to it in metres | 35% | 58% | 15% |
-| nearest_count_vehicles_per_day | Latest volume per day at that place, in the directions given in nearest_count_directions | 35% | 58% | 15% |
-| nearest_count_year | Year of that volume | 35% | 58% | 15% |
-| nearest_count_directions | one or both directions | 35% | 58% | 15% |
+| nearest_count_site | Nearest counting place with a volume per day, within 1 km. It can lie on another road | 35% | 60% | 26% |
+| nearest_count_m | Distance to it in metres | 35% | 60% | 26% |
+| nearest_count_vehicles_per_day | Latest volume per day at that place, in the directions given in nearest_count_directions | 35% | 60% | 26% |
+| nearest_count_year | Year of that volume | 35% | 60% | 26% |
+| nearest_count_directions | one or both directions | 35% | 60% | 26% |
 | nearest_short_count_site | Nearest place with a count of one hour or twelve hours, within 300 m | 6% | 1% | 0% |
 | nearest_short_count_m | Distance to it in metres | 6% | 1% | 0% |
 | nearest_short_count_value | Latest value of the short count | 6% | 1% | 0% |
@@ -445,8 +640,8 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | nearest_short_count_year | Year of the short count | 6% | 1% | 0% |
 | mass_limit_sign_t | Lowest plausible limit of the total mass on a sign within 100 m, in tonnes. The sign can belong to another road | 8% | 5% | 0% |
 | height_limit_sign_m | Lowest plausible limit of the height on a sign within 100 m, in metres. The sign can belong to another road | 8% | 6% | 0% |
-| surface | Surface layer within 30 m, first the one recorded on the structure | 7% | 39% | 0% |
-| surface_laid | Year in which that layer was laid | 4% | 40% | 0% |
+| surface | Surface layer within 30 m, first the one recorded on the structure | 7% | 40% | 0% |
+| surface_laid | Year in which that layer was laid | 4% | 41% | 0% |
 | works | Works linked to the structure | 100% | 100% | 0% |
 | works_on_structure | Works among them whose record names a structure | 100% | 100% | 0% |
 | works_full_closure | Works among them with a closed carriageway | 100% | 100% | 0% |
@@ -508,15 +703,21 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | last_pavement_renewal | Latest start of a construction, renewal or structural maintenance of the pavement, up to 22 December 2026 | 66% | 0% | 0% |
 | bridges | Bridges on, over or under the road. Germany: bridges that carry the road, parts of one structure counted once | 100% | 0% | 100% |
 | count_sites | Counting places with a volume per day | 100% | 100% | 100% |
-| volume_median | Median over the counting places of the latest volume per day in both directions. A count of one direction is doubled | 17% | 20% | 21% |
-| volume_last_year | Latest year among these volumes | 17% | 20% | 21% |
+| volume_median | Median over the counting places of the latest volume per day in both directions. A count of one direction is doubled | 17% | 48% | 80% |
+| volume_last_year | Latest year among these volumes | 17% | 48% | 80% |
 | asphalt_share_2019 | Share of asphalt in the length with a known surface, archive of 2019 | 83% | 0% | 0% |
 | label | Road number as written on signs | 100% | 100% | 100% |
 | crashes_per_km_year | crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer | 85% | 0% | 0% |
+| speed_limit_main | Speed limit of the longest part of the road, in km/h | 94% | 98% | 0% |
+| cycle_path_km | Flanders: length of the cycle paths along the road, both sides added, in km | 66% | 0% | 0% |
+| cycle_path_width_median | Flanders: median width of these cycle paths in metres | 66% | 0% | 0% |
+| safety_barrier_km | Flanders: length of the safety barriers of the inventory of AWV, in km | 53% | 0% | 0% |
+| route_120t_km | Flanders: length of its segments in the network for exceptional transport of 120 t, in km | 21% | 0% | 0% |
 | crashes_damage_only | Netherlands: crashes with damage only | 0% | 100% | 0% |
 | crashes_marked_on_bridge | Netherlands: crashes for which the police recorded bridge or viaduct | 0% | 100% | 0% |
 | crashes_marked_road_works | Netherlands: crashes for which road works were recorded | 0% | 100% | 0% |
 | crashes_on_porous_asphalt | Netherlands: crashes for which the police recorded porous asphalt | 0% | 100% | 0% |
+| road_width_median | Netherlands: median width of its segments in metres | 0% | 98% | 0% |
 | bridges_condition_3_0_or_worse | Germany: bridges with a condition mark of 3.0 or worse | 0% | 0% | 100% |
 | bridges_load_index_4_or_5 | Germany: bridges with Traglastindex IV or V | 0% | 0% | 100% |
 | bridges_restricted | Germany: bridges with a recorded restriction | 0% | 0% | 100% |
@@ -543,7 +744,7 @@ Two CSV files in data/. The region of a record is the field nuts3 of its table.
 | country | BE, NL or DE | both |
 | lon_min, lat_min, lon_max, lat_max | Bounding box, WGS 84 | both |
 | area_km2 | Area in square kilometres | both |
-| bridges, works, crashes, count_sites, limit_signs, dangerous_points, pavement_surface, detours, links | Rows of each table with this region | both |
+| bridges, works, crashes, count_sites, limit_signs, dangerous_points, pavement_surface, detours, links, safety_measures, road_segments, transport_routes, cycle_paths, road_features, structures | Rows of each table with this region | both |
 | crashes_injury, crashes_fatal, crash_first_year | Crashes with injuries, fatal crashes, first year of the crash table | both |
 | bridge_clusters, other_structures, bridges_with_condition, bridges_restricted_or_closed | Bridges and other structures of the cluster files, bridges with a condition mark, bridges with a restriction or closed | both |
 

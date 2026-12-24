@@ -1,6 +1,6 @@
 # Checks
 
-Run on 23 December 2026. 131 of 131 checks have the expected value.
+Run on 24 December 2026. 181 of 181 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Run on 23 December 2026. 131 of 131 checks have the expected value.
 | Netherlands, crashes of 2024 as in the web service of Rijkswaterstaat | 126380 | 126380 | yes |
 | Germany, bridge parts as in the file of BASt | 52553 | 52553 | yes |
 | Germany, parts per class of the condition mark as counted from the class field of the source | [3672, 8636, 25823, 12152, 2065, 205] | [3672, 8636, 25823, 12152, 2065, 205] | yes |
-| Belgium, limit signs: 14,144 rows of the server without 46 rows that it gives twice | 14098 | 14098 | yes |
+| Belgium, limit signs of AWV: 14,144 rows of the server without 46 rows that it gives twice; signs C21 to C29 of Brussels | [14098, 481] | [14098, 481] | yes |
 | bridges BE, keys that occur twice | 0 | 0 | yes |
 | bridges NL, keys that occur twice | 0 | 0 | yes |
 | bridges DE, keys that occur twice | 0 | 0 | yes |
@@ -31,6 +31,17 @@ Run on 23 December 2026. 131 of 131 checks have the expected value.
 | links BE, keys that occur twice | 0 | 0 | yes |
 | links NL, keys that occur twice | 0 | 0 | yes |
 | links DE, keys that occur twice | 0 | 0 | yes |
+| road_segments BE, keys that occur twice | 0 | 0 | yes |
+| road_segments NL, keys that occur twice | 0 | 0 | yes |
+| transport_routes BE, keys that occur twice | 0 | 0 | yes |
+| cycle_paths BE, keys that occur twice | 0 | 0 | yes |
+| cycle_path_condition BE, keys that occur twice | 0 | 0 | yes |
+| road_features BE, keys that occur twice | 0 | 0 | yes |
+| road_features NL, keys that occur twice | 0 | 0 | yes |
+| structures BE, keys that occur twice | 0 | 0 | yes |
+| structures NL, keys that occur twice | 0 | 0 | yes |
+| reference_points BE, keys that occur twice | 0 | 0 | yes |
+| dangerous_points BE, keys that occur twice | 0 | 0 | yes |
 | counts BE, values without a counting place | 0 | 0 | yes |
 | crashes BE, link that is not in links | 0 | 0 | yes |
 | bridge clusters BE, members without a cluster | 0 | 0 | yes |
@@ -65,6 +76,17 @@ Run on 23 December 2026. 131 of 131 checks have the expected value.
 | limit_signs NL, places outside the box of the country | 0 | 0 | yes |
 | pavement_surface BE, places outside the box of the country | 0 | 0 | yes |
 | pavement_surface NL, places outside the box of the country | 0 | 0 | yes |
+| dangerous_points BE, places outside the box of the country | 0 | 0 | yes |
+| road_segments BE, places outside the box of the country | 0 | 0 | yes |
+| road_segments NL, places outside the box of the country | 0 | 0 | yes |
+| transport_routes BE, places outside the box of the country | 0 | 0 | yes |
+| cycle_paths BE, places outside the box of the country | 0 | 0 | yes |
+| cycle_path_condition BE, places outside the box of the country | 0 | 0 | yes |
+| road_features BE, places outside the box of the country | 0 | 0 | yes |
+| road_features NL, places outside the box of the country | 0 | 0 | yes |
+| structures BE, places outside the box of the country | 0 | 0 | yes |
+| structures NL, places outside the box of the country | 0 | 0 | yes |
+| reference_points BE, places outside the box of the country | 0 | 0 | yes |
 | works BE, periods that end before they start (nine projects of Wallonia have such dates in the source) | [9, 0] | [9, 0] | yes |
 | bridge_closures, fields or types that differ between the countries | 0 | 0 | yes |
 | bridges, fields or types that differ between the countries | 0 | 0 | yes |
@@ -72,20 +94,33 @@ Run on 23 December 2026. 131 of 131 checks have the expected value.
 | counts, fields or types that differ between the countries | 0 | 0 | yes |
 | counts_hourly, fields or types that differ between the countries | 0 | 0 | yes |
 | crashes, fields or types that differ between the countries | 0 | 0 | yes |
+| cycle_path_condition, fields or types that differ between the countries | 0 | 0 | yes |
+| cycle_paths, fields or types that differ between the countries | 0 | 0 | yes |
 | dangerous_points, fields or types that differ between the countries | 0 | 0 | yes |
 | detours, fields or types that differ between the countries | 0 | 0 | yes |
 | limit_signs, fields or types that differ between the countries | 0 | 0 | yes |
 | links, fields or types that differ between the countries | 0 | 0 | yes |
 | pavement_surface, fields or types that differ between the countries | 0 | 0 | yes |
 | pavement_works, fields or types that differ between the countries | 0 | 0 | yes |
+| reference_points, fields or types that differ between the countries | 0 | 0 | yes |
+| road_features, fields or types that differ between the countries | 0 | 0 | yes |
+| road_segments, fields or types that differ between the countries | 0 | 0 | yes |
 | safety_measures, fields or types that differ between the countries | 0 | 0 | yes |
+| structures, fields or types that differ between the countries | 0 | 0 | yes |
+| transport_routes, fields or types that differ between the countries | 0 | 0 | yes |
 | works, fields or types that differ between the countries | 0 | 0 | yes |
 | bridge clusters, fields or types that differ between the countries | 0 | 0 | yes |
 | regions.csv, sum of bridges equals the rows of the tables with a region | 69746 | 69746 | yes |
 | regions.csv, sum of works equals the rows of the tables with a region | 760157 | 760157 | yes |
 | regions.csv, sum of crashes equals the rows of the tables with a region | 3783471 | 3783471 | yes |
-| regions.csv, sum of count_sites equals the rows of the tables with a region | 19227 | 19227 | yes |
-| regions.csv, sum of limit_signs equals the rows of the tables with a region | 30032 | 30032 | yes |
+| regions.csv, sum of count_sites equals the rows of the tables with a region | 22753 | 22753 | yes |
+| regions.csv, sum of limit_signs equals the rows of the tables with a region | 30513 | 30513 | yes |
+| regions.csv, sum of pavement_surface equals the rows of the tables with a region | 215683 | 215683 | yes |
+| regions.csv, sum of road_segments equals the rows of the tables with a region | 2239071 | 2239071 | yes |
+| regions.csv, sum of transport_routes equals the rows of the tables with a region | 111043 | 111043 | yes |
+| regions.csv, sum of cycle_paths equals the rows of the tables with a region | 60229 | 60229 | yes |
+| regions.csv, sum of road_features equals the rows of the tables with a region | 64013 | 64013 | yes |
+| regions.csv, sum of structures equals the rows of the tables with a region | 8563 | 8563 | yes |
 | regions.csv, sum of bridges and other structures equals the cluster files | 55035 | 55035 | yes |
 | bridge clusters BE, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
 | bridge clusters BE, clusters without a structure group | 0 | 0 | yes |
@@ -118,10 +153,10 @@ Run on 23 December 2026. 131 of 131 checks have the expected value.
 | all tables, text cells that hold no characters (such a cell is empty) | 0 | 0 | yes |
 | all files, text fields stored as another type than string | 0 | 0 | yes |
 | limit_signs BE, signs written as 3t5 or 3m80 whose value differs from 3.5 or 3.8 | 0 | 0 | yes |
-| limit_signs, dates of placing after the day of the data | 0 | 0 | yes |
+| limit_signs, dates of placing after 22 December 2026 | 0 | 0 | yes |
 | bridge clusters BE, limits of signs that differ from the lowest plausible sign within 100 m | 0 | 0 | yes |
 | bridge clusters NL, limits of signs that differ from the lowest plausible sign within 100 m | 0 | 0 | yes |
-| road clusters NL, national roads not written with three digits, and provincial roads with counting places | [0, 66] | [0, 66] | yes |
+| road clusters NL, national roads not written with three digits, and provincial roads with counting places | [0, 229] | [0, 229] | yes |
 | road clusters BE, roads of 0.5 km or longer without a crash rate | 0 | 0 | yes |
 | regions.csv, bridges restricted or closed against the bridge clusters | 2954 | 2954 | yes |
 | regions.csv, safety measures against the table | 888 | 888 | yes |
@@ -135,6 +170,21 @@ Run on 23 December 2026. 131 of 131 checks have the expected value.
 | counts BE, means over 0 days | [0, 0] | [0, 0] | yes |
 | bridge_closures BE, rows, rows without a bridge record of the table bridges, rows without a cluster | [15, 0, 0] | [15, 0, 0] | yes |
 | pavement_works BE, rows, and rows whose site is not in the works table | [839, 0] | [839, 0] | yes |
+| road_segments NL, segments, and segments in a built-up area or partly in one, as in the two files of the WKD (1,252,922 segments in the file of the built-up areas, 45 of them with a length of 0 there) | [1676590, 1252877] | [1676590, 1252877] | yes |
+| road_segments NL, speed limits outside 5 to 130 km/h, and limits outside their own lowest and highest value | [0, 0] | [0, 0] | yes |
+| road_segments BE, segments per source as counted in the source files (AWV, Wallonia, Brussels) | [530652, 6525, 25304] | [530652, 6525, 25304] | yes |
+| transport_routes BE, rows per source as counted in the layers (77,163 of AWV, 33,880 of Wallonia) | [77163, 33880] | [77163, 33880] | yes |
+| transport_routes BE, share of the segment numbers that occur in road_segments, in percent | 85 | 85 | yes |
+| cycle_paths BE, sections, and those without a cycle path | [60229, 4751] | [60229, 4751] | yes |
+| cycle_path_condition BE, share of the length in evenness classes 1 and 2, in percent (AWV reports 60.5 for 2021 as excellent or fair) | 60.6 | 60.6 | yes |
+| cycle_path_condition BE, share of the length with layout scores 1 to 3, in percent (AWV reports 57.5 for 2021 as excellent, good or moderate) | 57.2 | 57.2 | yes |
+| road_features BE, safety barriers, medians, sections with speed control, junctions and pedestrian crossings, as counted in the layers | [23579, 9572, 605, 3640, 7244] | [23579, 9572, 605, 3640, 7244] | yes |
+| structures NL, rows per source (national roads 3,384 in and 3,736 over the road; Zuid-Holland; Utrecht) | [7120, 960, 292] | [7120, 960, 292] | yes |
+| structures, nearest bridge clusters that do not exist | 0 | 0 | yes |
+| count_sites DE, permanent counters of BASt with a value (the file names 2,523 counters) | 2430 | 2430 | yes |
+| counts DE, years of a counter of BASt with more heavy vehicles than motor vehicles | 0 | 0 | yes |
+| count_sites NL, places of Utrecht, Flevoland, Overijssel and Zeeland with a value | [380, 190, 238, 288] | [380, 190, 238, 288] | yes |
+| all tables, sources without a row in CATALOGUE.csv | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
 

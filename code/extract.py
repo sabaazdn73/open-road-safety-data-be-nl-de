@@ -15,8 +15,8 @@ Needs pandas and pyarrow. gpkg also needs geopandas.
 import argparse, os, re, sys, glob, unicodedata
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TABLES = ['bridges', 'works', 'crashes', 'count_sites', 'counts', 'counts_hourly', 'limit_signs', 'dangerous_points', 'safety_measures', 'pavement_surface', 'detours', 'links']
-KEY = dict(bridges='bridge_id', works='work_id', crashes='crash_id', count_sites='site_id', limit_signs='sign_id', dangerous_points='point_id', safety_measures='measure_id', pavement_surface='surface_id', detours='detour_id', links='link_id')
+TABLES = ['bridges', 'works', 'crashes', 'count_sites', 'counts', 'counts_hourly', 'limit_signs', 'dangerous_points', 'safety_measures', 'pavement_surface', 'detours', 'links', 'bridge_closures', 'pavement_works', 'road_segments', 'transport_routes', 'cycle_paths', 'cycle_path_condition', 'road_features', 'structures', 'reference_points']
+KEY = dict(bridges='bridge_id', works='work_id', crashes='crash_id', count_sites='site_id', limit_signs='sign_id', dangerous_points='point_id', safety_measures='measure_id', pavement_surface='surface_id', detours='detour_id', links='link_id', bridge_closures='closure_id', pavement_works='pavement_work_id', road_segments='segment_id', transport_routes='route_id', cycle_paths='path_id', cycle_path_condition='section_id', road_features='feature_id', structures='structure_id', reference_points='point_id')
 def read(table, cc, filters=None): return pd.read_parquet(f'{HERE}/data/{table}/{cc}.parquet', filters=filters)
 def km(lon, lat, x, y): return 111.32 * np.hypot((lon - x) * np.cos(np.radians(y)), lat - y)
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', str(s).lower()) if not unicodedata.combining(c)).strip()
@@ -66,7 +66,7 @@ def main():
                 if not os.path.exists(f): continue
                 col = pq.ParquetFile(f).schema_arrow.names
                 if a.road:
-                    if 'road' in col: d = read(t, cc); L.append(d[d.road.astype(str) == a.road])
+                    if 'road' in col: d = read(t, cc); r_ = d.road.astype(str); L.append(d[(r_ == a.road) | (r_.str.fullmatch(re.escape(a.road) + r'\d{3}') if re.fullmatch(r'[A-Z]\d{4}', a.road) else False)])      # the register of Flanders adds three digits for the direction
                     continue
                 if t in ('counts', 'counts_hourly') and (a.near or a.bbox or t == 'counts_hourly'): continue
                 d = read(t, cc, flt if 'nuts3' in col else None)

@@ -4,7 +4,7 @@ The files of this dataset hold records of the sources below. Each source keeps i
 
 The joins, the cluster identifiers and the fields added in this dataset are under CC BY 4.0: name "Open road safety data for Belgium, the Netherlands and Germany", the version and the address of the repository.
 
-All records were read from the sources on or before 22 December 2026. Fields were renamed, values were translated into English where the dictionary says so, coordinates were converted to WGS 84, and lines and outlines were simplified by up to 5 m.
+All records were read from the sources on or before 24 December 2026. Fields were renamed, values were translated into English where the dictionary says so, coordinates were converted to WGS 84, and lines and outlines were simplified by up to 5 m.
 
 | Source | Holder to name | Licence | Address |
 |---|---|---|---|
@@ -39,6 +39,31 @@ All records were read from the sources on or before 22 December 2026. Fields wer
 | INWEVA 2025 | Rijkswaterstaat | CC0 | https://data.overheid.nl/dataset/84377-inweva-weekdagen-2025 |
 | Traffic volumes on provincial roads | Provincie Zuid-Holland | public domain | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs |
 | Straßenverkehrszählung 2021 | Straßen.NRW | Data licence Germany Zero 2.0 | https://www.strassen.nrw.de/de/periodische-verkehrszaehlungen.html |
+| Automatic traffic counts, series 2003 to 2025 | Bundesanstalt für Straßen- und Verkehrswesen | CC BY 4.0 | https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/zaehl_node.html |
+| Verkeersintensiteiten, both directions, working day | Provincie Utrecht | Public Domain Mark | https://services.geodata-utrecht.nl/geoserver/v01_1_mobiliteit/wfs |
+| Verkeersintensiteiten provinciale wegen Flevoland | Provincie Flevoland | CC0 | https://data.overheid.nl/dataset/49261-verkeersintensiteiten-provinciale-wegen-flevoland |
+| Verkeersintensiteit op provinciale wegen (B22) | Provincie Overijssel | CC0 | https://services.geodataoverijssel.nl/geoserver/B22_wegen/wfs |
+| Verkeerstellingen, points and road sections | Provincie Zeeland | CC0 | https://opengeodata.zeeland.nl/geoserver/Infra/wfs |
+| Wegkenmerkendatabase (WKD) on the national road database | Rijkswaterstaat | CC0 | https://downloads.rijkswaterstaatdata.nl/wkd/ |
+| Weggegevens (WEGGEG): structures in and over the road, edge strips, overtaking bans | Rijkswaterstaat | CC0 | https://geo.rijkswaterstaat.nl/services/ogc/gdr/weggeg/ows |
+| Afgeleide snelheidsregimes | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Réseau routier régional: network, thematic networks, junctions and kilometre posts | SPW Mobilité et Infrastructures | CC BY 4.0 | https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/RES_ROUTIER_REGIONAL/MapServer |
+| Road segments of Brussels | Brussels Mobility | CC0 | https://data.mobility.brussels/geoserver/bm_network/wfs |
+| Networks for exceptional transport (motorways, 90 t, 120 t, crane 108 t) and for long goods vehicles (LZV) | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Fietspaden | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Staat van de fietspaden langs gewestwegen (2021) | Bron: Departement Mobiliteit en Openbare Werken | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://metadata.vlaanderen.be/srv/api/records/5174b07f-5567-4bff-a2ea-325c2b310575 |
+| Afschermende constructies | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Middenbermen | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Trajectcontroles | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Referentiepunten | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Kunstwerken | Provincie Zuid-Holland | Public Domain Mark | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs |
+| Verharding | Provincie Zuid-Holland | Public Domain Mark | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs |
+| Geleiderail | Provincie Zuid-Holland | Public Domain Mark | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs |
+| Assetdata kunstwerken | Provincie Utrecht | Public Domain Mark | https://services.geodata-utrecht.nl/geoserver/v01_2_1_Wegen_Assets/wfs |
+| Assetdata verhardingen | Provincie Utrecht | Public Domain Mark | https://services.geodata-utrecht.nl/geoserver/v01_2_1_Wegen_Assets/wfs |
+| Traffic signs, types C21 to C29 | Brussels Mobility | CC0 | https://data.mobility.brussels/geoserver/bm_equipment/wfs |
+| Crash concentration zones (ZACA), 2020 and 2021 and 2024 list | Brussels Mobility | CC0 | https://data.mobility.brussels/geoserver/bm_security/wfs |
+| Tunnel sections | Brussels Mobility | CC0 | https://data.mobility.brussels/geoserver/bm_network/wfs |
 | Modelled Light and Heavy duty Annual Daily Traffic on all European roads | Markelj, Grythe, Schneider, Mijling and Lopez-Aparicio (2026) | CC BY 4.0 | https://doi.org/10.5281/zenodo.22638377 |
 
 ## Licences in short
