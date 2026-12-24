@@ -1,7 +1,5 @@
 # Open Road Safety Data: Belgium, the Netherlands and Germany
 
-![Arch bridge on pavement layers drawn as a data matrix](.claude-plugin/icon.png)
-
 This plugin adds one skill to Claude. With it Claude can look up open road data of Belgium, the Netherlands and Germany and name the source of every number: bridges, road works, injury crashes, traffic counts, speed limits, road width, pavement surface, cycle paths, mass and height limits, and routes for exceptional transport.
 
 The data come from the public dataset [open-road-safety-data-be-nl-de](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de): 58 open sources in tables with the same fields in each country. The dataset is archived at Zenodo with the DOI [10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485), and a [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) shows the records.
