@@ -92,6 +92,11 @@ for what, args, word in (("a second statement", {"query": "select 1; drop table 
                          ("a pragma function", {"query": "select 1 where 1=(select 1) union select * from pragma_database_list"}, "error")):
     check("sql refuses " + what, word in tool("sql", **args).get("error", ""), True)
 check("a name with several regions is refused", "several regions" in tool("region_profile", region="Limburg").get("error", ""), True)
+plain = lambda s: "".join(c for c in __import__("unicodedata").normalize("NFD", str(s)).replace("\u2019", "'") if not __import__("unicodedata").combining(c)).lower()
+c = pd.concat([pd.read_parquet(os.path.join(a.data, "clusters", "bridges_%s.parquet" % k), columns=["name", "municipality"]) for k in ("BE", "NL", "DE")])
+for k in ("municipality", "name"):
+    m = plain(next(x for x in c[k].dropna().value_counts().index if plain(x) != str(x).lower()))
+    check("a %s without its accents: %s" % (k, m), tool("find_bridges", **{k: m}, limit=1)["found"], int(c[k].dropna().map(lambda x: m in plain(x)).sum()))
 check("unknown tool", tool("nothing").get("error"), "error: unknown tool: nothing")
 check("unknown method", ask("nothing")["error"]["code"], -32601)
 for what, text in (("text that is not JSON", "not json"), ("deep JSON", "[" * 100000)):

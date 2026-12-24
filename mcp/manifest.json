@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "open-road-safety-data",
   "display_name": "Open road safety data: Belgium, the Netherlands, Germany",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Bridges, road works, crashes, traffic counts, speed limits and road links from open sources, read only.",
   "long_description": "Looks up records of the open road safety dataset: bridges and other structures with their linked records, road works, crashes, traffic counts, signs, detours, speed limits, transport routes, cycle paths and modelled traffic, by region, road number or distance from a point. Runs on this computer and reads one SQLite file that build_db.py makes from the dataset. Nothing is sent anywhere by the server.",
   "icon": "icon.png",

@@ -6,7 +6,7 @@ Python 3.8 or later, standard library only. Reads road_data.sqlite, made by buil
     python3 server.py [--db FILE]                          # MCP server on standard input and output
     python3 server.py [--db FILE] --cli TOOL '{"json":1}'  # one call from the command line
 """
-import json, math, os, re, sqlite3, subprocess, sys, time
+import json, math, os, re, sqlite3, subprocess, sys, time, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB = os.environ.get("ROAD_DATA_DB") or os.path.join(HERE, "road_data.sqlite")
@@ -17,6 +17,13 @@ RULES = ["A link between a crash and a bridge, a road or a work is a relation in
          "Empty values mean that the source gives none.",
          "Condition marks and numbers of bridges are not comparable between countries.",
          "Traffic on links is modelled; counts are in counts, each with quantity, period and method."]
+def fold(s):
+    """Text without accents and in lower case, with a plain apostrophe, so that Liege finds Liège."""
+    if s is None: return None
+    s = unicodedata.normalize("NFD", str(s)).replace("\u2019", "'")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
 _con = None
 
 
@@ -26,7 +33,7 @@ def con():
         if not os.path.isfile(DB) or os.path.getsize(DB) == 0:
             raise ValueError("data file not found: %s. Build it with build_db.py." % DB)
         _con = sqlite3.connect("file:%s?mode=ro" % DB.replace("%", "%25").replace("?", "%3f").replace("#", "%23"), uri=True, check_same_thread=False)
-        _con.create_function("has_road", 2, has_road); _con.create_function("dist_m", 4, dist); _con.execute("PRAGMA query_only=ON"); _con.execute("PRAGMA cache_size=-200000")
+        _con.create_function("has_road", 2, has_road); _con.create_function("dist_m", 4, dist); _con.create_function("fold", 1, fold); _con.execute("PRAGMA query_only=ON"); _con.execute("PRAGMA cache_size=-200000")
     return _con
 
 
@@ -208,7 +215,7 @@ def t_describe_table(a):
 def t_find_bridges(a):
     w, v = area(a)
     for k in ("name", "municipality", "owner", "structure_group"):
-        if a.get(k): w.append("%s LIKE ?" % k); v.append("%" + str(a[k]) + "%")
+        if a.get(k): w.append("fold(%s) LIKE ?" % k); v.append("%" + fold(a[k]) + "%")
     if a.get("road"): w.append("has_road(coalesce(road_numbers,'')||'; '||coalesce(carries,'')||'; '||coalesce(crosses,''), ?)=1"); v.append(",".join(road(a["road"])))
     if a.get("restricted"): w.append("(restriction IS NOT NULL OR mass_limit_sign_t IS NOT NULL OR height_limit_sign_m IS NOT NULL)")
     for k, op in (("built_before", "<"), ("built_from", ">=")):
@@ -436,7 +443,7 @@ def handle(q):
     if not isinstance(p, dict): return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "params must be an object"}}
     if method == "initialize":
         v = p.get("protocolVersion")
-        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.1.0"},
+        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.1.1"},
                      "instructions": "Open road safety data for Belgium, the Netherlands and Germany. Start with about. " + " ".join(RULES) + " Name the holders of the sources in every answer."})
     if method == "tools/list": return good({"tools": TOOLS})
     if method == "ping": return good({})
