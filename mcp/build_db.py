@@ -96,7 +96,7 @@ def main():
         db.execute("INSERT OR REPLACE INTO _tables VALUES (?,?,?,?)", (name, n, ",".join(sorted({f[-10:-8] for f in files})), ",".join(os.path.relpath(f, a.data).replace(os.sep, "/") for f in files)))
         db.commit(); print("%-18s %9d rows  %5.1f s" % (name, n, time.time() - t), flush=True)
     if not only or "_about" in only:
-        for t, f in (("sources", "CATALOGUE.csv"), ("regions", "data/regions.csv"), ("region_groups", "data/region_groups.csv")):
+        for t, f in (("sources", "CATALOGUE.csv"), ("regions", "data/regions.csv"), ("region_groups", "data/region_groups.csv"), ("bridge_codes", "clusters/bridge_codes_1.4_to_1.5.csv")):
             p = os.path.join(a.data, f)
             if not os.path.exists(p): continue
             r = list(csv.reader(open(p, encoding="utf-8"))); num = [all(re.fullmatch(r"-?\d+(\.\d+)?", x[i]) or x[i] == "" for x in r[1:]) and any(x[i] for x in r[1:]) for i in range(len(r[0]))]

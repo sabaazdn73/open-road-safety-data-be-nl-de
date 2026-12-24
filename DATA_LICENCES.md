@@ -4,7 +4,7 @@ The files of this dataset hold records of the sources below. Each source keeps i
 
 The joins, the cluster identifiers and the fields added in this dataset are under CC BY 4.0: name "Open road safety data for Belgium, the Netherlands and Germany", the version and the address of the repository.
 
-All records were read from the sources on or before 24 December 2026. Fields were renamed, values were translated into English where the dictionary says so, coordinates were converted to WGS 84, and lines and outlines were simplified by up to 5 m.
+All records were read from the sources on or before 24 December 2026. Fields were renamed, values were translated into English where the dictionary says so, coordinates were converted to WGS 84, and lines and outlines were simplified by up to 5 m (detour lines by up to 8 m, standard detour routes of motorways by up to 15 m).
 
 | Source | Holder to name | Licence | Address |
 |---|---|---|---|

@@ -11,12 +11,13 @@ import json, math, os, re, sqlite3, subprocess, sys, time, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB = os.environ.get("ROAD_DATA_DB") or os.path.join(HERE, "road_data.sqlite")
 PLACED = ("Only records with coordinates are in a circle: 11% of the Belgian crashes have none. 18% of the Dutch crashes are placed only on a street or in a municipality "
-          "(field location_level).")
+          "and 27% on the middle of a road segment, and 1,315 Belgian crashes of 2022 and 2025 on one point for their whole municipality (field location_level).")
 MAX_ROWS, SECONDS, MAX_BYTES = 200, 25, 1000000
 RULES = ["A link between a crash and a bridge, a road or a work is a relation in space, not a cause.",
          "Empty values mean that the source gives none.",
          "Condition marks and numbers of bridges are not comparable between countries.",
-         "Traffic on links is modelled; counts are in counts, each with quantity, period and method."]
+         "Traffic on links is modelled and holds one direction; its heavy traffic is two to four times the counts on main roads. Counts are in counts, each with quantity, period and method.",
+         "In works, the closure narrowed lanes means that no lane was closed."]
 def fold(s):
     """Text without accents and in lower case, with a plain apostrophe, so that Liege finds Liège."""
     if s is None: return None
@@ -235,6 +236,9 @@ def t_find_bridges(a):
 
 def t_get_bridge(a):
     cid = str(a.get("cluster_id") or "").upper(); b = one("SELECT * FROM bridge_clusters WHERE cluster_id=?", (cid,))
+    if not b and one("SELECT name FROM sqlite_master WHERE name=?", ("bridge_codes",)):
+        o = one("SELECT * FROM bridge_codes WHERE old_code=?", (cid,))
+        if o and o.get("new_code"): raise ValueError("the code %s of version 1.4.0 is no longer used. The bridge is now %s." % (cid, o["new_code"]))
     if not b: raise ValueError("no bridge with cluster_id %s. Use find_bridges first." % cid)
     key = {"bridges": "bridge_id", "works": "work_id", "crashes": "crash_id", "count_sites": "site_id", "links": "link_id", "limit_signs": "sign_id", "pavement_surface": "surface_id", "detours": "detour_id",
            "dangerous_points": "point_id", "safety_measures": "measure_id"}
@@ -291,7 +295,7 @@ def t_find_works(a):
     w, v = area(a)
     if a.get("road"): r = road(a["road"]); w.append("road IN (%s)" % ",".join("?" * len(r))); v += r
     for k in ("kind", "closure", "owner", "description"):
-        if a.get(k): w.append('"%s" LIKE ?' % k); v.append("%" + str(a[k]) + "%")
+        if a.get(k): x = str(a[k]); e = k == "closure" and x.lower() == "lanes"; w.append('"%s"%s' % (k, "=?" if e else " LIKE ?")); v.append("lanes" if e else "%" + x + "%")
     for k, c in (("active_from", """("end">=? OR "end" IS NULL AND status='under way')"""), ("active_to", "start<=?")):
         if a.get(k):
             if not re.fullmatch(r"\d{4}(-\d\d(-\d\d)?)?", str(a[k])): raise ValueError("%s is a date: 2024-05-31" % k)
@@ -303,7 +307,7 @@ def t_find_works(a):
         c = " AND ".join(w); n, src = found("works", w, v)
         got = rows("SELECT * FROM works WHERE %s ORDER BY start DESC LIMIT %d" % (c, how_many(a)), v)
     got = got[:how_many(a)]
-    return {"found": n, "shown": len(got), "works": got, "sources": src, "note": "The periods of one works site share site_key. Works of the Netherlands are a snapshot of one day. Works under way without an end count as active; planned works without dates are not found by date."}
+    return {"found": n, "shown": len(got), "works": got, "sources": src, "note": "The periods of one works site share site_key. The closure narrowed lanes means that no lane was closed. Works of the Netherlands are a snapshot of one day. Works under way without an end count as active; planned works without dates are not found by date."}
 
 
 def t_traffic_counts(a):
@@ -314,9 +318,9 @@ def t_traffic_counts(a):
     elif w: n = found("count_sites", w, v)[0]; s = rows("SELECT * FROM count_sites WHERE %s ORDER BY last_year DESC, site_id LIMIT %d" % (" AND ".join(w), how_many(a, 5)), v)
     else: raise ValueError("give site_id, road, region, or lon and lat")
     for x in s:
-        x["per_year"] = rows("SELECT year, quantity, period, directions, method, count(*) AS n_values, round(avg(value)) AS mean, min(value) AS lowest, max(value) AS highest FROM counts WHERE site_id=? AND year>? "
+        x["per_year"] = rows("SELECT year, quantity, period, directions, method, count(*) AS n_values, round(avg(value)) AS mean, min(value) AS lowest, max(value) AS highest" + (", min(value_plausible) AS value_plausible" if "value_plausible" in cols("counts") else "") + " FROM counts WHERE site_id=? AND year>? "
                              "GROUP BY year, quantity, period, directions, method ORDER BY year DESC, quantity", (x["site_id"], (x.get("last_year") or 9999) - num(a, "years", 1, 40, 5)))
-    return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count."}
+    return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count. value_plausible is no where a loop gave a volume that the road cannot carry or that its other years contradict, and doubtful where the two directions differ too much, a month is almost empty or the length of the vehicles was not measured."}
 
 
 def t_road_attributes(a):
@@ -443,7 +447,7 @@ def handle(q):
     if not isinstance(p, dict): return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "params must be an object"}}
     if method == "initialize":
         v = p.get("protocolVersion")
-        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.1.1"},
+        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.2.0"},
                      "instructions": "Open road safety data for Belgium, the Netherlands and Germany. Start with about. " + " ".join(RULES) + " Name the holders of the sources in every answer."})
     if method == "tools/list": return good({"tools": TOOLS})
     if method == "ping": return good({})

@@ -1,0 +1,876 @@
+old_code,new_code,reason,still_used
+BR-BE-000251,BR-BE-000254,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-000493,BR-BE-000474,joined: records of one bridge,no
+BR-BE-000495,BR-BE-000261,joined: records of one bridge,no
+BR-BE-000539,BR-BE-000541,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-001101,BR-BE-001102,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-002253,BR-BE-012001,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-002279,BR-BE-002247,joined: records of one bridge,no
+BR-BE-002291,BR-BE-012002,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-002636,BR-BE-012003,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-003022,BR-BE-002525,joined: records of one bridge,no
+BR-BE-003023,BR-BE-002465,joined: records of one bridge,no
+BR-BE-003058,BR-BE-012004,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-003101,BR-BE-012005,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-003787,BR-BE-012006,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-003828,BR-BE-003451,joined: records of one bridge,no
+BR-BE-003829,BR-BE-003711,joined: records of one bridge,no
+BR-BE-004200,BR-BE-004201,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-004360,BR-BE-004136,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-005042,BR-BE-012007,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-BE-005356,BR-BE-005294,joined: records of one bridge,no
+BR-DE-011796,BR-DE-042001,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-014313,BR-DE-042002,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-016889,BR-DE-042003,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-018175,BR-DE-042004,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-030350,BR-DE-042005,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-032136,BR-DE-042006,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-032915,BR-DE-042007,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-037575,BR-DE-042009,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-037829,BR-DE-042008,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-DE-038783,BR-DE-042010,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000019,BR-NL-008001,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000129,BR-NL-008003,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000134,BR-NL-008002,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000359,BR-NL-000358,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-000360,BR-NL-000358,joined: same structure code,no
+BR-NL-000361,BR-NL-000358,joined: deck or part of the same structure,no
+BR-NL-000378,BR-NL-008005,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000380,BR-NL-008006,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000385,BR-NL-000369,joined: deck or part of the same structure,no
+BR-NL-000389,BR-NL-000375,joined: deck or part of the same structure,no
+BR-NL-000402,BR-NL-000375,joined: deck or part of the same structure,no
+BR-NL-000407,BR-NL-000406,joined: deck or part of the same structure,no
+BR-NL-000411,BR-NL-000404,joined: deck or part of the same structure,no
+BR-NL-000413,BR-NL-000358,joined: same structure code,no
+BR-NL-000415,BR-NL-000405,joined: deck or part of the same structure,no
+BR-NL-000416,BR-NL-000414,joined: deck or part of the same structure,no
+BR-NL-000418,BR-NL-000412,joined: deck or part of the same structure,no
+BR-NL-000419,BR-NL-000408,joined: deck or part of the same structure,no
+BR-NL-000420,BR-NL-000412,joined: deck or part of the same structure,no
+BR-NL-000421,BR-NL-000356,joined: deck or part of the same structure,no
+BR-NL-000422,BR-NL-000358,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_kerngis_structures",yes
+BR-NL-000423,BR-NL-000403,joined: deck or part of the same structure,no
+BR-NL-000427,BR-NL-000414,joined: deck or part of the same structure,no
+BR-NL-000430,BR-NL-000410,joined: same structure code,no
+BR-NL-000431,BR-NL-000414,joined: deck or part of the same structure,no
+BR-NL-000432,BR-NL-000410,joined: same structure code,no
+BR-NL-000444,BR-NL-008004,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000444,BR-NL-008007,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000777,BR-NL-008009,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000785,BR-NL-008010,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000792,BR-NL-000770,joined: deck or part of the same structure,no
+BR-NL-000796,BR-NL-008011,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000799,BR-NL-000778,joined: same structure code,no
+BR-NL-000802,BR-NL-000787,joined: same structure code,no
+BR-NL-000804,BR-NL-008008,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000807,BR-NL-000788,joined: deck or part of the same structure,no
+BR-NL-000825,BR-NL-000772,joined: deck or part of the same structure,no
+BR-NL-000830,BR-NL-000787,joined: same structure code,no
+BR-NL-000831,BR-NL-000797,joined: deck or part of the same structure,no
+BR-NL-000836,BR-NL-000797,joined: deck or part of the same structure,no
+BR-NL-000966,BR-NL-008012,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000966,BR-NL-008013,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-000975,BR-NL-000955,joined: same structure code,no
+BR-NL-000994,BR-NL-000955,joined: same structure code,no
+BR-NL-001000,BR-NL-000991,joined: same structure code,no
+BR-NL-001002,BR-NL-000967,joined: same structure code,no
+BR-NL-001006,BR-NL-001001,joined: deck or part of the same structure,no
+BR-NL-001012,BR-NL-000978,joined: same structure code,no
+BR-NL-001014,BR-NL-000978,joined: same structure code,no
+BR-NL-001340,BR-NL-008016,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_state_of_infrastructure",yes
+BR-NL-001345,BR-NL-008014,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-001345,BR-NL-008015,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-001363,BR-NL-008018,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-001365,BR-NL-008017,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-001368,BR-NL-001360,joined: same structure code,no
+BR-NL-001380,BR-NL-001366,joined: same structure code,no
+BR-NL-001381,BR-NL-001357,joined: same structure code,no
+BR-NL-001389,BR-NL-001357,joined: same structure code,no
+BR-NL-001390,BR-NL-001366,joined: same structure code,no
+BR-NL-001758,BR-NL-001752,joined: same structure code,no
+BR-NL-001764,BR-NL-001752,joined: same structure code,no
+BR-NL-001860,BR-NL-001859,joined: deck or part of the same structure,no
+BR-NL-001862,BR-NL-001861,joined: same structure code,no
+BR-NL-001866,BR-NL-008021,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-001868,BR-NL-001867,joined: deck or part of the same structure,no
+BR-NL-001942,BR-NL-002000,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-001942,BR-NL-008022,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-001955,BR-NL-001937,joined: deck or part of the same structure,no
+BR-NL-001959,BR-NL-001956,joined: deck or part of the same structure,no
+BR-NL-001963,BR-NL-001953,joined: deck or part of the same structure,no
+BR-NL-001968,BR-NL-001960,joined: deck or part of the same structure,no
+BR-NL-001973,BR-NL-001952,joined: deck or part of the same structure,no
+BR-NL-001988,BR-NL-001927,joined: deck or part of the same structure,no
+BR-NL-001998,BR-NL-001948,joined: deck or part of the same structure,no
+BR-NL-001999,BR-NL-001939,joined: deck or part of the same structure,no
+BR-NL-002001,BR-NL-001950,joined: deck or part of the same structure,no
+BR-NL-002002,BR-NL-001964,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-002007,BR-NL-001985,joined: deck or part of the same structure,no
+BR-NL-002104,BR-NL-002101,joined: same structure code,no
+BR-NL-002105,BR-NL-002102,joined: deck or part of the same structure,no
+BR-NL-002109,BR-NL-002106,joined: deck or part of the same structure,no
+BR-NL-002119,BR-NL-002107,joined: same structure code,no
+BR-NL-002120,BR-NL-002111,joined: deck or part of the same structure,no
+BR-NL-002122,BR-NL-002110,joined: records of one bridge,no
+BR-NL-002137,BR-NL-008024,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-002147,BR-NL-002146,joined: deck or part of the same structure,no
+BR-NL-002154,BR-NL-002148,joined: deck or part of the same structure,no
+BR-NL-002170,BR-NL-008023,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-002170,BR-NL-008025,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-002209,BR-NL-002179,joined: deck or part of the same structure,no
+BR-NL-002216,BR-NL-002186,joined: deck or part of the same structure,no
+BR-NL-002225,BR-NL-002172,joined: deck or part of the same structure,no
+BR-NL-002234,BR-NL-002195,joined: same structure code,no
+BR-NL-002235,BR-NL-002193,joined: deck or part of the same structure,no
+BR-NL-002238,BR-NL-002201,joined: deck or part of the same structure,no
+BR-NL-002239,BR-NL-002145,joined: deck or part of the same structure,no
+BR-NL-002243,BR-NL-002171,joined: same structure code,no
+BR-NL-002249,BR-NL-002185,joined: deck or part of the same structure,no
+BR-NL-002250,BR-NL-002246,joined: deck or part of the same structure,no
+BR-NL-002252,BR-NL-002219,joined: deck or part of the same structure,no
+BR-NL-002255,BR-NL-002242,joined: deck or part of the same structure,no
+BR-NL-002268,BR-NL-002210,joined: deck or part of the same structure,no
+BR-NL-002269,BR-NL-002215,joined: same structure code,no
+BR-NL-002272,BR-NL-002182,joined: deck or part of the same structure,no
+BR-NL-002273,BR-NL-002186,joined: deck or part of the same structure,no
+BR-NL-002283,BR-NL-002218,joined: deck or part of the same structure,no
+BR-NL-002286,BR-NL-002189,joined: deck or part of the same structure,no
+BR-NL-002287,BR-NL-002201,joined: deck or part of the same structure,no
+BR-NL-002289,BR-NL-002159,joined: deck or part of the same structure,no
+BR-NL-002292,BR-NL-002240,joined: deck or part of the same structure,no
+BR-NL-002301,BR-NL-002284,joined: deck or part of the same structure,no
+BR-NL-002340,BR-NL-002338,joined: deck or part of the same structure,no
+BR-NL-002350,BR-NL-002349,joined: deck or part of the same structure,no
+BR-NL-002395,BR-NL-002378,joined: deck or part of the same structure,no
+BR-NL-002411,BR-NL-002346,joined: deck or part of the same structure,no
+BR-NL-002417,BR-NL-002368,joined: deck or part of the same structure,no
+BR-NL-002421,BR-NL-002345,joined: records of one bridge,no
+BR-NL-002428,BR-NL-002391,joined: deck or part of the same structure,no
+BR-NL-002439,BR-NL-002387,joined: deck or part of the same structure,no
+BR-NL-002451,BR-NL-002373,joined: deck or part of the same structure,no
+BR-NL-002463,BR-NL-002375,joined: deck or part of the same structure,no
+BR-NL-002472,BR-NL-002358,joined: deck or part of the same structure,no
+BR-NL-002478,BR-NL-002458,joined: deck or part of the same structure,no
+BR-NL-002484,BR-NL-002365,joined: deck or part of the same structure,no
+BR-NL-002485,BR-NL-002376,joined: deck or part of the same structure,no
+BR-NL-002486,BR-NL-002433,joined: deck or part of the same structure,no
+BR-NL-002489,BR-NL-002465,joined: deck or part of the same structure,no
+BR-NL-002494,BR-NL-002427,joined: deck or part of the same structure,no
+BR-NL-002497,BR-NL-002487,joined: deck or part of the same structure,no
+BR-NL-002498,BR-NL-002461,joined: deck or part of the same structure,no
+BR-NL-002500,BR-NL-002469,joined: same structure code,no
+BR-NL-002501,BR-NL-002495,joined: deck or part of the same structure,no
+BR-NL-002504,BR-NL-002386,joined: deck or part of the same structure,no
+BR-NL-002506,BR-NL-002482,joined: deck or part of the same structure,no
+BR-NL-002508,BR-NL-002404,joined: deck or part of the same structure,no
+BR-NL-002509,BR-NL-002467,joined: deck or part of the same structure,no
+BR-NL-002511,BR-NL-002457,joined: deck or part of the same structure,no
+BR-NL-002517,BR-NL-002515,joined: deck or part of the same structure,no
+BR-NL-002522,BR-NL-002515,joined: deck or part of the same structure,no
+BR-NL-002529,BR-NL-002527,joined: deck or part of the same structure,no
+BR-NL-002530,BR-NL-002524,joined: deck or part of the same structure,no
+BR-NL-002532,BR-NL-002518,joined: deck or part of the same structure,no
+BR-NL-002533,BR-NL-002523,joined: deck or part of the same structure,no
+BR-NL-002535,BR-NL-002534,joined: deck or part of the same structure,no
+BR-NL-002536,BR-NL-002525,joined: deck or part of the same structure,no
+BR-NL-002537,BR-NL-002515,joined: deck or part of the same structure,no
+BR-NL-002538,BR-NL-002528,joined: deck or part of the same structure,no
+BR-NL-002545,BR-NL-002539,joined: deck or part of the same structure,no
+BR-NL-002574,BR-NL-008027,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-002574,BR-NL-008028,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_state_of_infrastructure",yes
+BR-NL-002574,BR-NL-008029,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-002574,BR-NL-008030,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-002578,BR-NL-002575,joined: same structure code,no
+BR-NL-002585,BR-NL-002577,joined: deck or part of the same structure,no
+BR-NL-002593,BR-NL-002569,joined: deck or part of the same structure,no
+BR-NL-002599,BR-NL-002590,joined: deck or part of the same structure,no
+BR-NL-002601,BR-NL-002579,joined: deck or part of the same structure,no
+BR-NL-002602,BR-NL-002568,joined: deck or part of the same structure,no
+BR-NL-002617,BR-NL-002608,joined: deck or part of the same structure,no
+BR-NL-002620,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-002621,BR-NL-002619,joined: deck or part of the same structure,no
+BR-NL-002627,BR-NL-002625,joined: deck or part of the same structure,no
+BR-NL-002628,BR-NL-002626,joined: deck or part of the same structure,no
+BR-NL-002629,BR-NL-002625,joined: deck or part of the same structure,no
+BR-NL-002635,BR-NL-002625,joined: deck or part of the same structure,no
+BR-NL-002642,BR-NL-008026,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-002646,BR-NL-002606,joined: records of one bridge,no
+BR-NL-002655,BR-NL-002619,joined: same structure code,no
+BR-NL-002689,BR-NL-002685,joined: deck or part of the same structure,no
+BR-NL-002698,BR-NL-002662,joined: deck or part of the same structure,no
+BR-NL-002703,BR-NL-002691,joined: deck or part of the same structure,no
+BR-NL-002772,BR-NL-002748,joined: deck or part of the same structure,no
+BR-NL-002793,BR-NL-002738,joined: deck or part of the same structure,no
+BR-NL-002795,BR-NL-002785,joined: deck or part of the same structure,no
+BR-NL-002800,BR-NL-002797,joined: deck or part of the same structure,no
+BR-NL-002804,BR-NL-002761,joined: deck or part of the same structure,no
+BR-NL-002825,BR-NL-002762,joined: same structure code,no
+BR-NL-002829,BR-NL-002789,joined: deck or part of the same structure,no
+BR-NL-002832,BR-NL-008032,"a record moved to the new code, the old code stays with the other records: rws_state_of_infrastructure",yes
+BR-NL-002833,BR-NL-002801,joined: deck or part of the same structure,no
+BR-NL-002839,BR-NL-002760,joined: deck or part of the same structure,no
+BR-NL-002841,BR-NL-002815,joined: same structure code,no
+BR-NL-002843,BR-NL-002760,joined: same structure code,no
+BR-NL-002846,BR-NL-002749,joined: same structure code,no
+BR-NL-002848,BR-NL-002802,joined: deck or part of the same structure,no
+BR-NL-002849,BR-NL-002752,joined: deck or part of the same structure,no
+BR-NL-002850,BR-NL-002760,joined: same structure code,no
+BR-NL-002852,BR-NL-002790,joined: deck or part of the same structure,no
+BR-NL-002853,BR-NL-002767,joined: deck or part of the same structure,no
+BR-NL-002854,BR-NL-002786,joined: same structure code,no
+BR-NL-002862,BR-NL-002823,joined: deck or part of the same structure,no
+BR-NL-002863,BR-NL-002782,joined: deck or part of the same structure,no
+BR-NL-002870,BR-NL-002844,joined: deck or part of the same structure,no
+BR-NL-002871,BR-NL-002868,joined: deck or part of the same structure,no
+BR-NL-002873,BR-NL-002766,joined: deck or part of the same structure,no
+BR-NL-002878,BR-NL-002876,joined: deck or part of the same structure,no
+BR-NL-002879,BR-NL-002877,joined: deck or part of the same structure,no
+BR-NL-002880,BR-NL-002877,joined: same structure code,no
+BR-NL-002881,BR-NL-002877,joined: same structure code,no
+BR-NL-002892,BR-NL-002752,joined: records of one bridge,no
+BR-NL-002900,BR-NL-008031,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-002908,BR-NL-002760,joined: same structure code,no
+BR-NL-002909,BR-NL-002760,joined: same structure code,no
+BR-NL-002933,BR-NL-008034,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-002965,BR-NL-002960,joined: deck or part of the same structure,no
+BR-NL-002973,BR-NL-002963,joined: deck or part of the same structure,no
+BR-NL-002976,BR-NL-002964,joined: deck or part of the same structure,no
+BR-NL-002980,BR-NL-008033,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-002991,BR-NL-002963,joined: deck or part of the same structure,no
+BR-NL-002997,BR-NL-002951,joined: deck or part of the same structure,no
+BR-NL-003106,BR-NL-008035,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003179,BR-NL-003187,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003180,BR-NL-008039,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003190,BR-NL-003175,joined: same structure code,no
+BR-NL-003211,BR-NL-008036,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003212,BR-NL-008037,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003215,BR-NL-003197,joined: deck or part of the same structure,no
+BR-NL-003217,BR-NL-008038,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003308,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-003314,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-003316,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-003321,BR-NL-003320,joined: same structure code,no
+BR-NL-003330,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-003337,BR-NL-003311,joined: same structure code,no
+BR-NL-003338,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-003341,BR-NL-003339,joined: deck or part of the same structure,no
+BR-NL-003342,BR-NL-003328,joined: deck or part of the same structure,no
+BR-NL-003348,BR-NL-003331,joined: deck or part of the same structure,no
+BR-NL-003353,BR-NL-003310,joined: deck or part of the same structure,no
+BR-NL-003359,BR-NL-003317,joined: records of one bridge,no
+BR-NL-003366,BR-NL-003363,joined: same structure code,no
+BR-NL-003368,BR-NL-003363,joined: same structure code,no
+BR-NL-003369,BR-NL-003363,joined: deck or part of the same structure,no
+BR-NL-003371,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-003372,BR-NL-008040,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-003373,BR-NL-003363,joined: deck or part of the same structure,no
+BR-NL-003374,BR-NL-003362,joined: same structure code,no
+BR-NL-003426,BR-NL-003420,joined: same structure code,no
+BR-NL-003428,BR-NL-003422,joined: deck or part of the same structure,no
+BR-NL-003429,BR-NL-003424,joined: deck or part of the same structure,no
+BR-NL-003430,BR-NL-003427,joined: deck or part of the same structure,no
+BR-NL-003431,BR-NL-003421,joined: deck or part of the same structure,no
+BR-NL-003454,BR-NL-003448,joined: deck or part of the same structure,no
+BR-NL-003458,BR-NL-003455,joined: deck or part of the same structure,no
+BR-NL-003463,BR-NL-003453,joined: deck or part of the same structure,no
+BR-NL-003472,BR-NL-003438,joined: deck or part of the same structure,no
+BR-NL-003473,BR-NL-003434,joined: deck or part of the same structure,no
+BR-NL-003519,BR-NL-008041,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-003526,BR-NL-003521,joined: deck or part of the same structure,no
+BR-NL-003534,BR-NL-003522,joined: deck or part of the same structure,no
+BR-NL-003607,BR-NL-003603,joined: deck or part of the same structure,no
+BR-NL-003651,BR-NL-003620,joined: deck or part of the same structure,no
+BR-NL-003652,BR-NL-003605,joined: deck or part of the same structure,no
+BR-NL-003664,BR-NL-003645,joined: deck or part of the same structure,no
+BR-NL-003681,BR-NL-003622,joined: deck or part of the same structure,no
+BR-NL-003688,BR-NL-003620,joined: deck or part of the same structure,no
+BR-NL-003691,BR-NL-008043,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-003714,BR-NL-003602,joined: deck or part of the same structure,no
+BR-NL-003725,BR-NL-003620,joined: deck or part of the same structure,no
+BR-NL-003730,BR-NL-003683,joined: deck or part of the same structure,no
+BR-NL-003741,BR-NL-003642,joined: deck or part of the same structure,no
+BR-NL-003748,BR-NL-003706,joined: deck or part of the same structure,no
+BR-NL-003755,BR-NL-003604,joined: records of one bridge,no
+BR-NL-003762,BR-NL-003617,joined: deck or part of the same structure,no
+BR-NL-003766,BR-NL-003610,joined: deck or part of the same structure,no
+BR-NL-003772,BR-NL-003660,joined: deck or part of the same structure,no
+BR-NL-003773,BR-NL-003723,joined: deck or part of the same structure,no
+BR-NL-003775,BR-NL-003753,joined: deck or part of the same structure,no
+BR-NL-003778,BR-NL-003609,joined: deck or part of the same structure,no
+BR-NL-003780,BR-NL-003602,joined: deck or part of the same structure,no
+BR-NL-003781,BR-NL-008048,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003785,BR-NL-008045,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003785,BR-NL-008047,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003799,BR-NL-003632,joined: deck or part of the same structure,no
+BR-NL-003809,BR-NL-003695,joined: deck or part of the same structure,no
+BR-NL-003811,BR-NL-003636,joined: same structure code,no
+BR-NL-003817,BR-NL-003788,joined: deck or part of the same structure,no
+BR-NL-003818,BR-NL-003754,joined: deck or part of the same structure,no
+BR-NL-003820,BR-NL-003807,joined: deck or part of the same structure,no
+BR-NL-003823,BR-NL-003722,joined: deck or part of the same structure,no
+BR-NL-003831,BR-NL-003770,joined: deck or part of the same structure,no
+BR-NL-003840,BR-NL-003626,joined: deck or part of the same structure,no
+BR-NL-003843,BR-NL-003734,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003854,BR-NL-003707,joined: deck or part of the same structure,no
+BR-NL-003860,BR-NL-003835,joined: deck or part of the same structure,no
+BR-NL-003868,BR-NL-003787,joined: deck or part of the same structure,no
+BR-NL-003885,BR-NL-003783,joined: deck or part of the same structure,no
+BR-NL-003887,BR-NL-008044,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003887,BR-NL-008046,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-003891,BR-NL-003694,joined: deck or part of the same structure,no
+BR-NL-003901,BR-NL-003645,joined: deck or part of the same structure,no
+BR-NL-003902,BR-NL-003744,joined: deck or part of the same structure,no
+BR-NL-003913,BR-NL-003679,joined: deck or part of the same structure,no
+BR-NL-003918,BR-NL-003654,joined: deck or part of the same structure,no
+BR-NL-003920,BR-NL-003604,joined: records of one bridge,no
+BR-NL-003921,BR-NL-003740,joined: deck or part of the same structure,no
+BR-NL-003923,BR-NL-003852,joined: deck or part of the same structure,no
+BR-NL-003929,BR-NL-003632,joined: deck or part of the same structure,no
+BR-NL-003930,BR-NL-008049,"a record moved to the new code, the old code stays with the other records: rws_state_of_infrastructure",yes
+BR-NL-003934,BR-NL-003660,joined: deck or part of the same structure,no
+BR-NL-003938,BR-NL-003796,joined: deck or part of the same structure,no
+BR-NL-003939,BR-NL-003845,joined: deck or part of the same structure,no
+BR-NL-003943,BR-NL-003626,joined: deck or part of the same structure,no
+BR-NL-003945,BR-NL-003908,joined: deck or part of the same structure,no
+BR-NL-003952,BR-NL-003871,joined: deck or part of the same structure,no
+BR-NL-003953,BR-NL-003605,joined: deck or part of the same structure,no
+BR-NL-004007,BR-NL-003622,joined: records of one bridge,no
+BR-NL-004502,BR-NL-004490,joined: deck or part of the same structure,no
+BR-NL-004510,BR-NL-004508,joined: deck or part of the same structure,no
+BR-NL-004520,BR-NL-004515,joined: deck or part of the same structure,no
+BR-NL-004522,BR-NL-004519,joined: deck or part of the same structure,no
+BR-NL-004525,BR-NL-004504,joined: deck or part of the same structure,no
+BR-NL-004536,BR-NL-004503,joined: deck or part of the same structure,no
+BR-NL-004537,BR-NL-004492,joined: same structure code,no
+BR-NL-004552,BR-NL-004505,joined: deck or part of the same structure,no
+BR-NL-004554,BR-NL-004521,joined: deck or part of the same structure,no
+BR-NL-004560,BR-NL-004507,joined: deck or part of the same structure,no
+BR-NL-004562,BR-NL-004533,joined: deck or part of the same structure,no
+BR-NL-004564,BR-NL-004542,joined: deck or part of the same structure,no
+BR-NL-004565,BR-NL-004509,joined: deck or part of the same structure,no
+BR-NL-004566,BR-NL-004535,joined: deck or part of the same structure,no
+BR-NL-004570,BR-NL-004527,joined: deck or part of the same structure,no
+BR-NL-004576,BR-NL-004545,joined: deck or part of the same structure,no
+BR-NL-004577,BR-NL-004575,joined: deck or part of the same structure,no
+BR-NL-004578,BR-NL-004567,joined: deck or part of the same structure,no
+BR-NL-004587,BR-NL-008055,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-004592,BR-NL-008054,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-004617,BR-NL-008056,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-004625,BR-NL-008058,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-004664,BR-NL-004616,joined: deck or part of the same structure,no
+BR-NL-004699,BR-NL-004616,joined: deck or part of the same structure,no
+BR-NL-004703,BR-NL-004691,joined: deck or part of the same structure,no
+BR-NL-004706,BR-NL-008057,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-004722,BR-NL-004685,joined: deck or part of the same structure,no
+BR-NL-004732,BR-NL-004706,joined: deck or part of the same structure,no
+BR-NL-004736,BR-NL-004682,joined: deck or part of the same structure,no
+BR-NL-004765,BR-NL-004710,joined: same structure code,no
+BR-NL-004768,BR-NL-004691,joined: deck or part of the same structure,no
+BR-NL-004771,BR-NL-004745,joined: records of one bridge,no
+BR-NL-004772,BR-NL-004750,joined: deck or part of the same structure,no
+BR-NL-004809,BR-NL-004719,joined: deck or part of the same structure,no
+BR-NL-004843,BR-NL-004637,joined: same structure code,no
+BR-NL-004885,BR-NL-004717,joined: deck or part of the same structure,no
+BR-NL-004888,BR-NL-004733,joined: deck or part of the same structure,no
+BR-NL-004894,BR-NL-004700,joined: deck or part of the same structure,no
+BR-NL-004898,BR-NL-004749,joined: deck or part of the same structure,no
+BR-NL-004900,BR-NL-004639,joined: deck or part of the same structure,no
+BR-NL-004903,BR-NL-004808,joined: deck or part of the same structure,no
+BR-NL-004908,BR-NL-004833,joined: deck or part of the same structure,no
+BR-NL-004915,BR-NL-004891,joined: deck or part of the same structure,no
+BR-NL-004921,BR-NL-004750,joined: deck or part of the same structure,no
+BR-NL-004922,BR-NL-004837,joined: deck or part of the same structure,no
+BR-NL-004932,BR-NL-004913,joined: records of one bridge,no
+BR-NL-004938,BR-NL-004695,joined: deck or part of the same structure,no
+BR-NL-004953,BR-NL-004685,joined: deck or part of the same structure,no
+BR-NL-004955,BR-NL-004636,joined: deck or part of the same structure,no
+BR-NL-004962,BR-NL-004636,joined: deck or part of the same structure,no
+BR-NL-004969,BR-NL-004726,joined: deck or part of the same structure,no
+BR-NL-004975,BR-NL-004682,joined: deck or part of the same structure,no
+BR-NL-004996,BR-NL-004994,joined: deck or part of the same structure,no
+BR-NL-005001,BR-NL-004993,joined: deck or part of the same structure,no
+BR-NL-005002,BR-NL-005000,joined: deck or part of the same structure,no
+BR-NL-005003,BR-NL-004997,joined: deck or part of the same structure,no
+BR-NL-005032,BR-NL-004726,joined: records of one bridge,no
+BR-NL-005238,BR-NL-005237,joined: deck or part of the same structure,no
+BR-NL-005252,BR-NL-005239,joined: deck or part of the same structure,no
+BR-NL-005259,BR-NL-005258,joined: same structure code,no
+BR-NL-005266,BR-NL-005239,joined: deck or part of the same structure,no
+BR-NL-005277,BR-NL-005247,joined: deck or part of the same structure,no
+BR-NL-005286,BR-NL-005255,joined: same structure code,no
+BR-NL-005290,BR-NL-005258,joined: deck or part of the same structure,no
+BR-NL-005295,BR-NL-005287,joined: deck or part of the same structure,no
+BR-NL-005297,BR-NL-005247,joined: same structure code,no
+BR-NL-005301,BR-NL-005255,joined: same structure code,no
+BR-NL-005310,BR-NL-005296,joined: deck or part of the same structure,no
+BR-NL-005313,BR-NL-005271,joined: same structure code,no
+BR-NL-005320,BR-NL-005302,joined: same structure code,no
+BR-NL-005323,BR-NL-005317,joined: same structure code,no
+BR-NL-005326,BR-NL-005258,joined: deck or part of the same structure,no
+BR-NL-005329,BR-NL-005285,joined: deck or part of the same structure,no
+BR-NL-005332,BR-NL-005293,joined: deck or part of the same structure,no
+BR-NL-005335,BR-NL-005285,joined: deck or part of the same structure,no
+BR-NL-005336,BR-NL-005247,joined: deck or part of the same structure,no
+BR-NL-005337,BR-NL-005247,joined: deck or part of the same structure,no
+BR-NL-005340,BR-NL-005285,joined: deck or part of the same structure,no
+BR-NL-005345,BR-NL-005285,joined: deck or part of the same structure,no
+BR-NL-005346,BR-NL-005265,joined: same structure code,no
+BR-NL-005360,BR-NL-005282,joined: same structure code,no
+BR-NL-005362,BR-NL-005293,joined: deck or part of the same structure,no
+BR-NL-005367,BR-NL-005239,joined: deck or part of the same structure,no
+BR-NL-005368,BR-NL-005256,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-005369,BR-NL-005288,joined: same structure code,no
+BR-NL-005374,BR-NL-005317,joined: same structure code,no
+BR-NL-005376,BR-NL-005302,joined: same structure code,no
+BR-NL-005379,BR-NL-005278,joined: same structure code,no
+BR-NL-005381,BR-NL-005285,joined: same structure code,no
+BR-NL-005383,BR-NL-005285,joined: same structure code,no
+BR-NL-005384,BR-NL-005282,joined: same structure code,no
+BR-NL-005385,BR-NL-005322,joined: same structure code,no
+BR-NL-005388,BR-NL-005285,joined: deck or part of the same structure,no
+BR-NL-005389,BR-NL-005285,joined: deck or part of the same structure,no
+BR-NL-005391,BR-NL-005302,joined: same structure code,no
+BR-NL-005438,BR-NL-005437,joined: same structure code,no
+BR-NL-005439,BR-NL-005435,joined: deck or part of the same structure,no
+BR-NL-005441,BR-NL-005424,joined: deck or part of the same structure,no
+BR-NL-005448,BR-NL-005424,joined: deck or part of the same structure,no
+BR-NL-005457,BR-NL-005428,joined: same structure code,no
+BR-NL-005464,BR-NL-005446,joined: deck or part of the same structure,no
+BR-NL-005468,BR-NL-005461,joined: deck or part of the same structure,no
+BR-NL-005482,BR-NL-005481,joined: deck or part of the same structure,no
+BR-NL-005483,BR-NL-008060,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-005498,BR-NL-005497,joined: deck or part of the same structure,no
+BR-NL-005501,BR-NL-005488,joined: deck or part of the same structure,no
+BR-NL-005506,BR-NL-005504,joined: deck or part of the same structure,no
+BR-NL-005511,BR-NL-005484,joined: deck or part of the same structure,no
+BR-NL-005512,BR-NL-005497,joined: deck or part of the same structure,no
+BR-NL-005514,BR-NL-005497,joined: deck or part of the same structure,no
+BR-NL-005519,BR-NL-005507,joined: deck or part of the same structure,no
+BR-NL-005525,BR-NL-005510,joined: deck or part of the same structure,no
+BR-NL-005526,BR-NL-005524,joined: deck or part of the same structure,no
+BR-NL-005529,BR-NL-005488,joined: same structure code,no
+BR-NL-005530,BR-NL-008061,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-005533,BR-NL-005532,joined: deck or part of the same structure,no
+BR-NL-005535,BR-NL-005510,joined: deck or part of the same structure,no
+BR-NL-005537,BR-NL-008059,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-005539,BR-NL-005508,joined: deck or part of the same structure,no
+BR-NL-005540,BR-NL-005500,joined: deck or part of the same structure,no
+BR-NL-005542,BR-NL-005488,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-005543,BR-NL-005510,joined: deck or part of the same structure,no
+BR-NL-005544,BR-NL-005484,joined: deck or part of the same structure,no
+BR-NL-005548,BR-NL-005545,joined: deck or part of the same structure,no
+BR-NL-005549,BR-NL-005488,joined: same structure code,no
+BR-NL-005551,BR-NL-005504,joined: deck or part of the same structure,no
+BR-NL-005554,BR-NL-005521,joined: deck or part of the same structure,no
+BR-NL-005558,BR-NL-005546,joined: deck or part of the same structure,no
+BR-NL-005559,BR-NL-005504,joined: deck or part of the same structure,no
+BR-NL-005560,BR-NL-005483,joined: deck or part of the same structure,no
+BR-NL-005561,BR-NL-005508,joined: deck or part of the same structure,no
+BR-NL-005562,BR-NL-005488,joined: same structure code,no
+BR-NL-005676,BR-NL-005649,joined: same structure code,no
+BR-NL-005680,BR-NL-005674,joined: deck or part of the same structure,no
+BR-NL-005689,BR-NL-005655,joined: deck or part of the same structure,no
+BR-NL-005690,BR-NL-005651,joined: same structure code,no
+BR-NL-005697,BR-NL-005643,joined: deck or part of the same structure,no
+BR-NL-005698,BR-NL-005650,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-005702,BR-NL-005672,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_kerngis_structures; rws_state_of_infrastructure",yes
+BR-NL-005706,BR-NL-005679,joined: deck or part of the same structure,no
+BR-NL-005707,BR-NL-005701,joined: deck or part of the same structure,no
+BR-NL-005709,BR-NL-005692,joined: same structure code,no
+BR-NL-005712,BR-NL-005681,joined: deck or part of the same structure,no
+BR-NL-005715,BR-NL-005646,joined: deck or part of the same structure,no
+BR-NL-005717,BR-NL-005651,joined: same structure code,no
+BR-NL-005718,BR-NL-005708,joined: deck or part of the same structure,no
+BR-NL-005721,BR-NL-005651,joined: same structure code,no
+BR-NL-005722,BR-NL-005660,joined: deck or part of the same structure,no
+BR-NL-005723,BR-NL-005692,joined: same structure code,no
+BR-NL-005726,BR-NL-005696,joined: deck or part of the same structure,no
+BR-NL-005727,BR-NL-005695,joined: same structure code,no
+BR-NL-005732,BR-NL-005674,joined: deck or part of the same structure,no
+BR-NL-005736,BR-NL-005670,joined: deck or part of the same structure,no
+BR-NL-005741,BR-NL-005657,joined: same structure code,no
+BR-NL-005742,BR-NL-005665,joined: deck or part of the same structure,no
+BR-NL-005744,BR-NL-008063,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-005746,BR-NL-008062,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-005749,BR-NL-005672,joined: same structure code,no
+BR-NL-005750,BR-NL-005672,joined: same structure code,no
+BR-NL-005751,BR-NL-005672,joined: same structure code,no
+BR-NL-005752,BR-NL-005672,joined: same structure code,no
+BR-NL-005759,BR-NL-005724,joined: records of one bridge,no
+BR-NL-005792,BR-NL-005791,joined: same structure code,no
+BR-NL-005833,BR-NL-005819,joined: same structure code,no
+BR-NL-005836,BR-NL-005824,joined: same structure code,no
+BR-NL-005846,BR-NL-005839,joined: deck or part of the same structure,no
+BR-NL-005858,BR-NL-005857,joined: same structure code,no
+BR-NL-005865,BR-NL-005811,joined: same structure code,no
+BR-NL-005867,BR-NL-005796,joined: same structure code,no
+BR-NL-005868,BR-NL-008064,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-005870,BR-NL-005805,joined: deck or part of the same structure,no
+BR-NL-005871,BR-NL-005803,joined: deck or part of the same structure,no
+BR-NL-005872,BR-NL-005805,joined: deck or part of the same structure,no
+BR-NL-005873,BR-NL-005850,joined: same structure code,no
+BR-NL-005874,BR-NL-005803,joined: deck or part of the same structure,no
+BR-NL-005878,BR-NL-005819,joined: same structure code,no
+BR-NL-005950,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-005951,BR-NL-006204,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-005952,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-005955,BR-NL-005953,joined: deck or part of the same structure,no
+BR-NL-005995,BR-NL-005976,joined: same structure code,no
+BR-NL-006004,BR-NL-006000,joined: deck or part of the same structure,no
+BR-NL-006010,BR-NL-006007,joined: same structure code,no
+BR-NL-006014,BR-NL-006002,joined: deck or part of the same structure,no
+BR-NL-006020,BR-NL-005986,joined: deck or part of the same structure,no
+BR-NL-006022,BR-NL-006013,joined: deck or part of the same structure,no
+BR-NL-006025,BR-NL-005972,joined: same structure code,no
+BR-NL-006027,BR-NL-008065,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-006027,BR-NL-008066,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-006029,BR-NL-006016,joined: records of one bridge,no
+BR-NL-006031,BR-NL-005959,joined: deck or part of the same structure,no
+BR-NL-006035,BR-NL-006002,joined: deck or part of the same structure,no
+BR-NL-006036,BR-NL-005976,joined: same structure code,no
+BR-NL-006037,BR-NL-005963,joined: deck or part of the same structure,no
+BR-NL-006041,BR-NL-005972,joined: same structure code,no
+BR-NL-006044,BR-NL-005964,joined: deck or part of the same structure,no
+BR-NL-006046,BR-NL-006002,joined: deck or part of the same structure,no
+BR-NL-006048,BR-NL-006007,joined: same structure code,no
+BR-NL-006050,BR-NL-005961,joined: deck or part of the same structure,no
+BR-NL-006054,BR-NL-006007,joined: same structure code,no
+BR-NL-006057,BR-NL-005958,joined: same structure code,no
+BR-NL-006060,BR-NL-005978,joined: deck or part of the same structure,no
+BR-NL-006076,BR-NL-006021,joined: deck or part of the same structure,no
+BR-NL-006077,BR-NL-005992,joined: deck or part of the same structure,no
+BR-NL-006079,BR-NL-006021,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-006081,BR-NL-006007,joined: same structure code,no
+BR-NL-006084,BR-NL-006073,joined: same structure code,no
+BR-NL-006085,BR-NL-006021,joined: deck or part of the same structure,no
+BR-NL-006093,BR-NL-005953,joined: deck or part of the same structure,no
+BR-NL-006097,BR-NL-006063,joined: deck or part of the same structure,no
+BR-NL-006101,BR-NL-005999,joined: deck or part of the same structure,no
+BR-NL-006106,BR-NL-005999,joined: same structure code,no
+BR-NL-006108,BR-NL-006016,joined: deck or part of the same structure,no
+BR-NL-006111,BR-NL-005999,joined: deck or part of the same structure,no
+BR-NL-006117,BR-NL-006016,joined: deck or part of the same structure,no
+BR-NL-006120,BR-NL-006102,joined: deck or part of the same structure,no
+BR-NL-006126,BR-NL-006016,joined: deck or part of the same structure,no
+BR-NL-006131,BR-NL-006102,joined: deck or part of the same structure,no
+BR-NL-006138,BR-NL-006103,joined: deck or part of the same structure,no
+BR-NL-006150,BR-NL-008096,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-006152,BR-NL-006104,joined: deck or part of the same structure,no
+BR-NL-006155,BR-NL-006211,"a record moved to the new code, the old code stays with the other records: rws_state_of_infrastructure",yes
+BR-NL-006159,BR-NL-008097,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-006162,BR-NL-006158,joined: deck or part of the same structure,no
+BR-NL-006165,BR-NL-005951,joined: records of one bridge,no
+BR-NL-006172,BR-NL-006170,joined: same structure code,no
+BR-NL-006174,BR-NL-006104,joined: records of one bridge,no
+BR-NL-006189,BR-NL-006155,joined: same structure code,no
+BR-NL-006193,BR-NL-006104,joined: same structure code,no
+BR-NL-006195,BR-NL-006180,joined: deck or part of the same structure,no
+BR-NL-006197,BR-NL-006158,joined: deck or part of the same structure,no
+BR-NL-006199,BR-NL-006104,joined: deck or part of the same structure,no
+BR-NL-006212,BR-NL-006104,joined: same structure code,no
+BR-NL-006215,BR-NL-006166,joined: deck or part of the same structure,no
+BR-NL-006222,BR-NL-006099,joined: deck or part of the same structure,no
+BR-NL-006224,BR-NL-006154,joined: deck or part of the same structure,no
+BR-NL-006228,BR-NL-006175,joined: deck or part of the same structure,no
+BR-NL-006232,BR-NL-006159,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_kerngis_structures",yes
+BR-NL-006238,BR-NL-006104,joined: deck or part of the same structure,no
+BR-NL-006241,BR-NL-006176,joined: deck or part of the same structure,no
+BR-NL-006247,BR-NL-006244,joined: deck or part of the same structure,no
+BR-NL-006248,BR-NL-006104,joined: same structure code,no
+BR-NL-006252,BR-NL-006151,joined: deck or part of the same structure,no
+BR-NL-006258,BR-NL-006164,joined: deck or part of the same structure,no
+BR-NL-006263,BR-NL-005427,joined: deck or part of the same structure,no
+BR-NL-006268,BR-NL-006200,joined: deck or part of the same structure,no
+BR-NL-006269,BR-NL-006011,joined: deck or part of the same structure,no
+BR-NL-006271,BR-NL-006218,joined: deck or part of the same structure,no
+BR-NL-006277,BR-NL-006164,joined: deck or part of the same structure,no
+BR-NL-006278,BR-NL-006176,joined: deck or part of the same structure,no
+BR-NL-006281,BR-NL-006151,joined: deck or part of the same structure,no
+BR-NL-006282,BR-NL-006146,joined: deck or part of the same structure,no
+BR-NL-006300,BR-NL-006104,joined: same structure code,no
+BR-NL-006301,BR-NL-006151,joined: deck or part of the same structure,no
+BR-NL-006305,BR-NL-006265,joined: deck or part of the same structure,no
+BR-NL-006306,BR-NL-006218,joined: deck or part of the same structure,no
+BR-NL-006314,BR-NL-006273,joined: deck or part of the same structure,no
+BR-NL-006315,BR-NL-006273,joined: deck or part of the same structure,no
+BR-NL-006316,BR-NL-006243,joined: deck or part of the same structure,no
+BR-NL-006317,BR-NL-006290,joined: deck or part of the same structure,no
+BR-NL-006320,BR-NL-006273,joined: deck or part of the same structure,no
+BR-NL-006321,BR-NL-006196,joined: same structure code,no
+BR-NL-006322,BR-NL-006151,joined: deck or part of the same structure,no
+BR-NL-006325,BR-NL-006262,joined: deck or part of the same structure,no
+BR-NL-006327,BR-NL-006176,joined: deck or part of the same structure,no
+BR-NL-006336,BR-NL-006171,joined: same structure code,no
+BR-NL-006338,BR-NL-006230,joined: deck or part of the same structure,no
+BR-NL-006340,BR-NL-006161,joined: deck or part of the same structure,no
+BR-NL-006341,BR-NL-006156,joined: deck or part of the same structure,no
+BR-NL-006345,BR-NL-006203,joined: deck or part of the same structure,no
+BR-NL-006346,BR-NL-006177,joined: deck or part of the same structure,no
+BR-NL-006390,BR-NL-006290,joined: records of one bridge,no
+BR-NL-006405,BR-NL-005965,joined: records of one bridge,no
+BR-NL-006421,BR-NL-006007,joined: records of one bridge,no
+BR-NL-006495,BR-NL-006494,joined: deck or part of the same structure,no
+BR-NL-006499,BR-NL-006497,joined: deck or part of the same structure,no
+BR-NL-006515,BR-NL-006496,joined: deck or part of the same structure,no
+BR-NL-006529,BR-NL-006501,joined: deck or part of the same structure,no
+BR-NL-006537,BR-NL-006527,joined: deck or part of the same structure,no
+BR-NL-006545,BR-NL-006536,joined: same structure code,no
+BR-NL-006554,BR-NL-006526,joined: deck or part of the same structure,no
+BR-NL-006555,BR-NL-006492,joined: deck or part of the same structure,no
+BR-NL-006564,BR-NL-006544,joined: same structure code,no
+BR-NL-006567,BR-NL-006559,joined: deck or part of the same structure,no
+BR-NL-006569,BR-NL-006541,joined: deck or part of the same structure,no
+BR-NL-006571,BR-NL-006563,joined: deck or part of the same structure,no
+BR-NL-006574,BR-NL-006509,joined: deck or part of the same structure,no
+BR-NL-006581,BR-NL-006516,joined: deck or part of the same structure,no
+BR-NL-006582,BR-NL-006565,joined: deck or part of the same structure,no
+BR-NL-006583,BR-NL-006506,joined: deck or part of the same structure,no
+BR-NL-006584,BR-NL-006512,joined: deck or part of the same structure,no
+BR-NL-006586,BR-NL-006525,joined: deck or part of the same structure,no
+BR-NL-006592,BR-NL-006516,joined: deck or part of the same structure,no
+BR-NL-006598,BR-NL-006576,joined: deck or part of the same structure,no
+BR-NL-006605,BR-NL-006498,joined: deck or part of the same structure,no
+BR-NL-006611,BR-NL-006610,joined: deck or part of the same structure,no
+BR-NL-006612,BR-NL-006599,joined: deck or part of the same structure,no
+BR-NL-006621,BR-NL-006539,joined: deck or part of the same structure,no
+BR-NL-006624,BR-NL-006578,joined: deck or part of the same structure,no
+BR-NL-006625,BR-NL-006563,joined: deck or part of the same structure,no
+BR-NL-006626,BR-NL-006607,joined: same structure code,no
+BR-NL-006629,BR-NL-006493,joined: deck or part of the same structure,no
+BR-NL-006644,BR-NL-006613,joined: same structure code,no
+BR-NL-006646,BR-NL-006609,joined: deck or part of the same structure,no
+BR-NL-006648,BR-NL-006630,joined: deck or part of the same structure,no
+BR-NL-006650,BR-NL-006575,joined: deck or part of the same structure,no
+BR-NL-006661,BR-NL-006653,joined: deck or part of the same structure,no
+BR-NL-006664,BR-NL-006558,joined: deck or part of the same structure,no
+BR-NL-006667,BR-NL-006493,joined: deck or part of the same structure,no
+BR-NL-006668,BR-NL-006496,joined: deck or part of the same structure,no
+BR-NL-006676,BR-NL-006493,joined: deck or part of the same structure,no
+BR-NL-006678,BR-NL-006550,joined: deck or part of the same structure,no
+BR-NL-006681,BR-NL-006607,joined: same structure code,no
+BR-NL-006682,BR-NL-006517,joined: deck or part of the same structure,no
+BR-NL-006683,BR-NL-006656,joined: deck or part of the same structure,no
+BR-NL-006685,BR-NL-006679,joined: deck or part of the same structure,no
+BR-NL-006687,BR-NL-006560,joined: deck or part of the same structure,no
+BR-NL-006689,BR-NL-006577,joined: deck or part of the same structure,no
+BR-NL-006691,BR-NL-006599,joined: deck or part of the same structure,no
+BR-NL-006693,BR-NL-006536,joined: same structure code,no
+BR-NL-006696,BR-NL-006670,joined: deck or part of the same structure,no
+BR-NL-006698,BR-NL-006613,joined: same structure code,no
+BR-NL-006699,BR-NL-006551,joined: deck or part of the same structure,no
+BR-NL-006703,BR-NL-006669,joined: deck or part of the same structure,no
+BR-NL-006704,BR-NL-006663,joined: deck or part of the same structure,no
+BR-NL-006705,BR-NL-006532,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-006708,BR-NL-006514,joined: deck or part of the same structure,no
+BR-NL-006709,BR-NL-006591,joined: deck or part of the same structure,no
+BR-NL-006717,BR-NL-006671,joined: deck or part of the same structure,no
+BR-NL-006718,BR-NL-006496,joined: deck or part of the same structure,no
+BR-NL-006721,BR-NL-006665,joined: deck or part of the same structure,no
+BR-NL-006725,BR-NL-006722,joined: deck or part of the same structure,no
+BR-NL-006726,BR-NL-006645,joined: deck or part of the same structure,no
+BR-NL-006727,BR-NL-006714,joined: deck or part of the same structure,no
+BR-NL-006730,BR-NL-006528,joined: deck or part of the same structure,no
+BR-NL-006732,BR-NL-006642,joined: deck or part of the same structure,no
+BR-NL-006733,BR-NL-006572,joined: deck or part of the same structure,no
+BR-NL-006734,BR-NL-006728,joined: deck or part of the same structure,no
+BR-NL-006740,BR-NL-006738,joined: deck or part of the same structure,no
+BR-NL-006742,BR-NL-006634,joined: deck or part of the same structure,no
+BR-NL-006743,BR-NL-006677,joined: deck or part of the same structure,no
+BR-NL-006744,BR-NL-006654,joined: deck or part of the same structure,no
+BR-NL-006745,BR-NL-006500,joined: deck or part of the same structure,no
+BR-NL-006750,BR-NL-006531,joined: deck or part of the same structure,no
+BR-NL-006752,BR-NL-006647,joined: deck or part of the same structure,no
+BR-NL-006754,BR-NL-006680,joined: deck or part of the same structure,no
+BR-NL-006792,BR-NL-006755,joined: records of one bridge,no
+BR-NL-006837,BR-NL-006831,joined: deck or part of the same structure,no
+BR-NL-006840,BR-NL-006836,joined: deck or part of the same structure,no
+BR-NL-006844,BR-NL-006842,joined: deck or part of the same structure,no
+BR-NL-006854,BR-NL-006829,joined: deck or part of the same structure,no
+BR-NL-006863,BR-NL-006829,joined: same structure code,no
+BR-NL-006871,BR-NL-006827,joined: deck or part of the same structure,no
+BR-NL-006872,BR-NL-006834,joined: deck or part of the same structure,no
+BR-NL-006873,BR-NL-006851,joined: deck or part of the same structure,no
+BR-NL-006877,BR-NL-006831,joined: deck or part of the same structure,no
+BR-NL-006879,BR-NL-006846,joined: deck or part of the same structure,no
+BR-NL-006882,BR-NL-006848,joined: deck or part of the same structure,no
+BR-NL-006883,BR-NL-006827,joined: deck or part of the same structure,no
+BR-NL-006885,BR-NL-006842,joined: deck or part of the same structure,no
+BR-NL-006888,BR-NL-006829,joined: deck or part of the same structure,no
+BR-NL-006898,BR-NL-006826,joined: deck or part of the same structure,no
+BR-NL-006899,BR-NL-006895,joined: same structure code,no
+BR-NL-006903,BR-NL-006818,joined: deck or part of the same structure,no
+BR-NL-006904,BR-NL-006809,joined: deck or part of the same structure,no
+BR-NL-006905,BR-NL-006893,joined: deck or part of the same structure,no
+BR-NL-006910,BR-NL-006866,joined: deck or part of the same structure,no
+BR-NL-006911,BR-NL-006842,joined: deck or part of the same structure,no
+BR-NL-006914,BR-NL-006825,joined: deck or part of the same structure,no
+BR-NL-006918,BR-NL-006845,joined: deck or part of the same structure,no
+BR-NL-006920,BR-NL-006906,joined: deck or part of the same structure,no
+BR-NL-006921,BR-NL-006832,joined: deck or part of the same structure,no
+BR-NL-006924,BR-NL-006906,joined: deck or part of the same structure,no
+BR-NL-006925,BR-NL-006852,joined: deck or part of the same structure,no
+BR-NL-006926,BR-NL-006880,joined: same structure code,no
+BR-NL-006927,BR-NL-006834,joined: deck or part of the same structure,no
+BR-NL-006930,BR-NL-006891,joined: deck or part of the same structure,no
+BR-NL-006933,BR-NL-006827,joined: deck or part of the same structure,no
+BR-NL-006937,BR-NL-006890,joined: deck or part of the same structure,no
+BR-NL-006940,BR-NL-006851,joined: deck or part of the same structure,no
+BR-NL-006941,BR-NL-008099,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_state_of_infrastructure",yes
+BR-NL-006943,BR-NL-006923,joined: deck or part of the same structure,no
+BR-NL-006944,BR-NL-008098,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges; rws_state_of_infrastructure",yes
+BR-NL-006946,BR-NL-006891,joined: deck or part of the same structure,no
+BR-NL-006947,BR-NL-006895,joined: same structure code,no
+BR-NL-006949,BR-NL-006845,joined: deck or part of the same structure,no
+BR-NL-006951,BR-NL-006906,joined: deck or part of the same structure,no
+BR-NL-006952,BR-NL-006931,joined: deck or part of the same structure,no
+BR-NL-006953,BR-NL-006825,joined: deck or part of the same structure,no
+BR-NL-006954,BR-NL-006834,joined: deck or part of the same structure,no
+BR-NL-006958,BR-NL-006941,joined: deck or part of the same structure,no
+BR-NL-006961,BR-NL-006944,joined: deck or part of the same structure,no
+BR-NL-006963,BR-NL-006891,joined: deck or part of the same structure,no
+BR-NL-006965,BR-NL-006804,joined: deck or part of the same structure,no
+BR-NL-006966,BR-NL-006831,joined: deck or part of the same structure,no
+BR-NL-006967,BR-NL-006900,joined: deck or part of the same structure,no
+BR-NL-006969,BR-NL-006851,joined: deck or part of the same structure,no
+BR-NL-006970,BR-NL-006845,joined: deck or part of the same structure,no
+BR-NL-006971,BR-NL-006960,joined: deck or part of the same structure,no
+BR-NL-006974,BR-NL-006864,joined: deck or part of the same structure,no
+BR-NL-007042,BR-NL-007041,joined: deck or part of the same structure,no
+BR-NL-007043,BR-NL-007039,joined: deck or part of the same structure,no
+BR-NL-007045,BR-NL-007038,joined: deck or part of the same structure,no
+BR-NL-007053,BR-NL-007040,joined: deck or part of the same structure,no
+BR-NL-007054,BR-NL-007027,joined: same structure code,no
+BR-NL-007056,BR-NL-007041,joined: deck or part of the same structure,no
+BR-NL-007058,BR-NL-006764,joined: records of one bridge,no
+BR-NL-007062,BR-NL-007044,joined: deck or part of the same structure,no
+BR-NL-007063,BR-NL-007031,joined: deck or part of the same structure,no
+BR-NL-007071,BR-NL-007057,joined: records of one bridge,no
+BR-NL-007076,BR-NL-007072,joined: deck or part of the same structure,no
+BR-NL-007080,BR-NL-007057,joined: same structure code,no
+BR-NL-007082,BR-NL-007057,joined: same structure code,no
+BR-NL-007084,BR-NL-007083,joined: deck or part of the same structure,no
+BR-NL-007086,BR-NL-007060,joined: deck or part of the same structure,no
+BR-NL-007087,BR-NL-007041,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures; rws_state_of_infrastructure",yes
+BR-NL-007090,BR-NL-007068,joined: deck or part of the same structure,no
+BR-NL-007091,BR-NL-007052,joined: deck or part of the same structure,no
+BR-NL-007092,BR-NL-007061,joined: deck or part of the same structure,no
+BR-NL-007095,BR-NL-007079,joined: deck or part of the same structure,no
+BR-NL-007097,BR-NL-007046,joined: deck or part of the same structure,no
+BR-NL-007099,BR-NL-007046,joined: deck or part of the same structure,no
+BR-NL-007100,BR-NL-007096,joined: deck or part of the same structure,no
+BR-NL-007101,BR-NL-007047,joined: deck or part of the same structure,no
+BR-NL-007102,BR-NL-007044,joined: deck or part of the same structure,no
+BR-NL-007103,BR-NL-007064,joined: deck or part of the same structure,no
+BR-NL-007104,BR-NL-007046,joined: deck or part of the same structure,no
+BR-NL-007105,BR-NL-005657,joined: same structure code,no
+BR-NL-007152,BR-NL-007150,joined: deck or part of the same structure,no
+BR-NL-007186,BR-NL-007166,joined: deck or part of the same structure,no
+BR-NL-007187,BR-NL-007162,joined: deck or part of the same structure,no
+BR-NL-007189,BR-NL-007182,joined: deck or part of the same structure,no
+BR-NL-007192,BR-NL-007155,joined: deck or part of the same structure,no
+BR-NL-007196,BR-NL-007165,joined: deck or part of the same structure,no
+BR-NL-007199,BR-NL-007185,joined: deck or part of the same structure,no
+BR-NL-007207,BR-NL-007183,joined: same structure code,no
+BR-NL-007213,BR-NL-007174,joined: deck or part of the same structure,no
+BR-NL-007214,BR-NL-007208,joined: deck or part of the same structure,no
+BR-NL-007225,BR-NL-007183,joined: deck or part of the same structure,no
+BR-NL-007226,BR-NL-008100,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-007229,BR-NL-007157,joined: deck or part of the same structure,no
+BR-NL-007231,BR-NL-007175,joined: deck or part of the same structure,no
+BR-NL-007235,BR-NL-007206,joined: deck or part of the same structure,no
+BR-NL-007244,BR-NL-007238,joined: deck or part of the same structure,no
+BR-NL-007245,BR-NL-007163,joined: deck or part of the same structure,no
+BR-NL-007247,BR-NL-007240,joined: deck or part of the same structure,no
+BR-NL-007249,BR-NL-007195,joined: deck or part of the same structure,no
+BR-NL-007259,BR-NL-007200,joined: deck or part of the same structure,no
+BR-NL-007262,BR-NL-007218,joined: deck or part of the same structure,no
+BR-NL-007264,BR-NL-007182,joined: deck or part of the same structure,no
+BR-NL-007265,BR-NL-007227,joined: deck or part of the same structure,no
+BR-NL-007272,BR-NL-007242,joined: deck or part of the same structure,no
+BR-NL-007274,BR-NL-007172,joined: deck or part of the same structure,no
+BR-NL-007276,BR-NL-007243,joined: deck or part of the same structure,no
+BR-NL-007283,BR-NL-007273,joined: deck or part of the same structure,no
+BR-NL-007284,BR-NL-007184,joined: deck or part of the same structure,no
+BR-NL-007286,BR-NL-007271,joined: deck or part of the same structure,no
+BR-NL-007289,BR-NL-007222,joined: deck or part of the same structure,no
+BR-NL-007291,BR-NL-007224,joined: deck or part of the same structure,no
+BR-NL-007293,BR-NL-007219,joined: deck or part of the same structure,no
+BR-NL-007297,BR-NL-007201,joined: deck or part of the same structure,no
+BR-NL-007301,BR-NL-007220,joined: deck or part of the same structure,no
+BR-NL-007305,BR-NL-007260,joined: deck or part of the same structure,no
+BR-NL-007306,BR-NL-007173,joined: deck or part of the same structure,no
+BR-NL-007309,BR-NL-007178,joined: deck or part of the same structure,no
+BR-NL-007311,BR-NL-007222,joined: deck or part of the same structure,no
+BR-NL-007312,BR-NL-007237,joined: deck or part of the same structure,no
+BR-NL-007313,BR-NL-007202,joined: deck or part of the same structure,no
+BR-NL-007314,BR-NL-007159,joined: deck or part of the same structure,no
+BR-NL-007315,BR-NL-007190,joined: deck or part of the same structure,no
+BR-NL-007316,BR-NL-007182,joined: deck or part of the same structure,no
+BR-NL-007320,BR-NL-007310,joined: deck or part of the same structure,no
+BR-NL-007322,BR-NL-007180,joined: deck or part of the same structure,no
+BR-NL-007324,BR-NL-007238,joined: deck or part of the same structure,no
+BR-NL-007325,BR-NL-007238,joined: deck or part of the same structure,no
+BR-NL-007327,BR-NL-007230,joined: deck or part of the same structure,no
+BR-NL-007328,BR-NL-007228,joined: deck or part of the same structure,no
+BR-NL-007329,BR-NL-007201,joined: deck or part of the same structure,no
+BR-NL-007330,BR-NL-007212,joined: deck or part of the same structure,no
+BR-NL-007332,BR-NL-007221,joined: deck or part of the same structure,no
+BR-NL-007333,BR-NL-007198,joined: deck or part of the same structure,no
+BR-NL-007336,BR-NL-007256,joined: deck or part of the same structure,no
+BR-NL-007353,BR-NL-002876,joined: records of one bridge,no
+BR-NL-007355,BR-NL-007184,joined: records of one bridge,no
+BR-NL-007385,BR-NL-008101,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-007385,BR-NL-008103,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-007399,BR-NL-007398,joined: deck or part of the same structure,no
+BR-NL-007402,BR-NL-007386,joined: deck or part of the same structure,no
+BR-NL-007417,BR-NL-007395,joined: deck or part of the same structure,no
+BR-NL-007419,BR-NL-007389,joined: same structure code,no
+BR-NL-007422,BR-NL-007390,joined: deck or part of the same structure,no
+BR-NL-007425,BR-NL-007400,joined: deck or part of the same structure,no
+BR-NL-007432,BR-NL-007395,joined: deck or part of the same structure,no
+BR-NL-007444,BR-NL-007431,joined: deck or part of the same structure,no
+BR-NL-007446,BR-NL-007407,joined: deck or part of the same structure,no
+BR-NL-007450,BR-NL-007427,joined: deck or part of the same structure,no
+BR-NL-007453,BR-NL-007420,joined: deck or part of the same structure,no
+BR-NL-007455,BR-NL-008102,"a record moved to the new code, the old code stays with the other records: rws_kerngis_structures",yes
+BR-NL-007462,BR-NL-007443,joined: deck or part of the same structure,no
+BR-NL-007464,BR-NL-007377,joined: deck or part of the same structure,no
+BR-NL-007468,BR-NL-007435,joined: deck or part of the same structure,no
+BR-NL-007469,BR-NL-007382,joined: deck or part of the same structure,no
+BR-NL-007475,BR-NL-007445,joined: deck or part of the same structure,no
+BR-NL-007476,BR-NL-007424,joined: deck or part of the same structure,no
+BR-NL-007480,BR-NL-007395,joined: deck or part of the same structure,no
+BR-NL-007486,BR-NL-007420,joined: deck or part of the same structure,no
+BR-NL-007487,BR-NL-007412,joined: deck or part of the same structure,no
+BR-NL-007488,BR-NL-007388,joined: deck or part of the same structure,no
+BR-NL-007489,BR-NL-007433,joined: deck or part of the same structure,no
+BR-NL-007490,BR-NL-007478,joined: deck or part of the same structure,no
+BR-NL-007501,BR-NL-008104,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-007528,BR-NL-007522,joined: deck or part of the same structure,no
+BR-NL-007560,BR-NL-007513,joined: deck or part of the same structure,no
+BR-NL-007572,BR-NL-007536,joined: same structure code,no
+BR-NL-007582,BR-NL-007536,joined: same structure code,no
+BR-NL-007599,BR-NL-007516,joined: records of one bridge,no
+BR-NL-007606,BR-NL-008105,"a record moved to the new code, the old code stays with the other records: rws_fis_bridges",yes
+BR-NL-007611,BR-NL-007516,joined: records of one bridge,no
+BR-NL-007631,,"the cluster held only piers, abutments or a noise barrier, now in the table structures",no
+BR-NL-007640,BR-NL-007637,joined: deck or part of the same structure,no
+BR-NL-007661,BR-NL-007653,joined: records of one bridge,no
+BR-NL-007662,BR-NL-007660,joined: deck or part of the same structure,no
+BR-NL-007694,BR-NL-007654,joined: deck or part of the same structure,no
+BR-NL-007695,BR-NL-007679,joined: deck or part of the same structure,no
+BR-NL-007698,BR-NL-007653,joined: same structure code,no
+BR-NL-007716,BR-NL-007679,joined: same structure code,no
+BR-NL-007717,BR-NL-007691,joined: same structure code,no
+BR-NL-007722,BR-NL-007667,joined: same structure code,no
+BR-NL-007731,BR-NL-007706,joined: deck or part of the same structure,no
+BR-NL-007739,BR-NL-007675,joined: same structure code,no
+BR-NL-007743,BR-NL-007709,joined: deck or part of the same structure,no
+BR-NL-007745,BR-NL-007705,joined: deck or part of the same structure,no
+BR-NL-007746,BR-NL-007629,joined: same structure code,no
+BR-NL-007753,BR-NL-007736,joined: deck or part of the same structure,no
+BR-NL-007755,BR-NL-007709,joined: deck or part of the same structure,no
+BR-NL-007772,BR-NL-007634,joined: records of one bridge,no
+BR-NL-007784,BR-NL-007634,joined: records of one bridge,no
+BR-NL-007797,BR-NL-007675,joined: same structure code,no

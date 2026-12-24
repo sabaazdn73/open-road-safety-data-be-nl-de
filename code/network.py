@@ -28,9 +28,9 @@ k = links.sort_values('id').duplicated(['lon', 'lat', 'length', 'category']); pr
 print('links', len(links), 'unique ids', links.id.nunique(), 'tiles', len(parts), flush=True)
 
 # 2. nearest link of each crash
-cr = pd.read_parquet(f'{OUT}data/crashes/{cc}.parquet', columns=['lon', 'lat', 'location_level']); n = len(cr)
+cr = pd.read_parquet(f'{OUT}data/crashes/{cc}.parquet', columns=['lon', 'lat', 'location_level', 'place_segment_length_m']); n = len(cr)
 lid = np.full(n, -1, 'int64'); dist = np.full(n, np.nan, 'float32')
-lon, lat = cr.lon.values, cr.lat.values; ok = np.isfinite(lon) & ~cr.location_level.astype(str).isin(['street', 'municipality']).values;      # a crash placed only on a street or a municipality gets no link
+lon, lat = cr.lon.values, cr.lat.values; ok = np.isfinite(lon) & ~cr.location_level.astype(str).isin(['street', 'municipality']).values & ~(cr.place_segment_length_m > 200).fillna(False).values.astype(bool)      # a crash placed only on a street or a municipality gets no link, nor one on the middle of a segment longer than 200 m, whose place can be more than 100 m away
 tx, ty = np.floor(lon), np.floor(lat)
 for (a, b), files in sorted(parts.items()):
     k = np.flatnonzero(ok & (tx == a) & (ty == b))
@@ -51,13 +51,15 @@ shutil.rmtree(TMP)
 lid = pd.Series(lid).replace(first).values if len(first) < 5000 else pd.Series(lid).map(lambda v: first.get(v, v)).values
 print('crashes with a link', int((lid >= 0).sum()), 'of', n, flush=True)
 full = pd.read_parquet(f'{OUT}data/crashes/{cc}.parquet'); full['link_id'] = pd.array(np.where(lid >= 0, lid, 0), 'Int64'); full.loc[lid < 0, 'link_id'] = pd.NA; full['link_distance_m'] = dist
+end = ['road_users_known', 'obstacle', 'lighting', 'accident_type', 'place_segment_length_m', 'location_note', 'place_outside_municipality']; full = full[[k for k in full if k not in end] + end]      # fields of version 1.5.0 stay behind those of 1.4.0
 pq.write_table(pa.Table.from_pandas(full, preserve_index=False), f'{OUT}data/crashes/{cc}.parquet', compression='zstd', row_group_size=50000)
 s = full[lid >= 0]; sev = s.severity.astype(str)
 c = pd.DataFrame(dict(id=s.link_id.astype('int64'), crashes_injury=(sev != 'damage only').astype('int32'), crashes_fatal=(sev == 'fatal').astype('int32'), crashes_damage_only=(sev == 'damage only').astype('int32'),
-                      crashes_pedestrian_or_bicycle=(((s.pedestrian == 1) | (s.bicycle == 1)) & (sev != 'damage only')).astype('int32'))).groupby('id').sum()
+                      crashes_pedestrian_or_bicycle=((s.pedestrian.eq(1).fillna(False) | s.bicycle.eq(1).fillna(False)).astype(bool) & (sev != 'damage only')).astype('int32'))).groupby('id').sum()
 del full, s
 links = links.join(c, on='id')
 for k in c.columns: links[k] = links[k].fillna(0).astype('int32')
+if cc != 'NL': links['crashes_damage_only'] = pd.array([pd.NA] * len(links), dtype='Int32')      # the sources of Belgium and Germany hold no such crashes
 links = links.rename(columns={'id': 'link_id', 'length': 'length_m', 'LV_ADT': 'light_per_day', 'HV_ADT': 'heavy_per_day', 'category': 'osm_category', 'maxspeed': 'speed_limit'})
 for k in ('bridge', 'tunnel'): links[k] = links[k].map({'T': 'yes', 'F': 'no'}).astype('category')
 links['osm_category'] = links.osm_category.astype('category'); links['country'] = cc; links['nuts3'] = nuts3(links.lon.values, links.lat.values, cc)
