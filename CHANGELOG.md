@@ -1,5 +1,75 @@
 # Changes
 
+## 1.5.0, 24 December 2026
+
+A corrected version. All tables were compared with their source files again, by subject: bridges and structures, works and pavement, crashes and traffic. The keys of the records are the same, and most rows are the same; the changes are listed here. Users of version 1.4.0 should read the points on closures of works, places of Dutch crashes, modelled traffic, dates of laying and bridge codes.
+
+Crashes, traffic and road segments
+- crashes NL: names of Súdwest-Fryslân and Noardeast-Fryslân were stored with broken letters (6,397 rows).
+- crashes BE and NL: the fields for road users are empty instead of 0 where the source gives no type (31,856 and 294,163 rows). A crash that the source calls one with a pedestrian now has pedestrian = 1 (133 and 5,081 rows). New field road_users_known.
+- crashes BE: road_works is empty instead of 0 where the obstacle is not recorded or unknown (31,524 rows).
+- crashes BE: 1,315 crashes of 2022 and 2025 on points that stand for a whole municipality have the level municipality; 633 lost their link and 65 their road number. New field location_note, new file compiled/default_points_statbel.csv.
+- crashes NL: the level exact is split into junction (268,986), hectometre post (356,764) and middle of road segment (328,484). The old levels junction and hectometre, where the source chose one of several, are now called junction, one of several (64,355) and hectometre post, one of several (728). New field place_segment_length_m. 112,720 crashes on the middle of a segment longer than 200 m no longer have a link.
+- crashes: new fields obstacle and lighting (Belgium), weather filled for the Netherlands (788,406 rows), accident_type (Germany), place_outside_municipality (Flanders, 435 rows with yes).
+- links: crash numbers follow the crashes (145 links in Belgium, 33,440 in the Netherlands). Injury crashes on links: Belgium 270,174 to 269,541, Netherlands 159,607 to 136,065. Germany is unchanged.
+- counts: 27 volumes of heavy vehicles that were 0 on roads with more than 1,000 vehicles per day are left out (24 in Germany, 3 in the Netherlands). New field value_plausible in counts (43 rows with no and 353 doubtful) and counts_hourly (249 and 216).
+- counts NL: 30 points of Zuid-Holland with 386 yearly values were missing, because their number stands in another column of the source. They are added.
+- count_sites: new fields moved_m (163), note (46) and same_counter_as (482 places). The road number 9999 of three places in Zeeland is empty.
+- road_segments BE: the length of 27,439 Flemish segments was too long, mostly by a factor of two; the sum falls from 73,205 to 66,840 km. For 24 segments the longest part is another one, so the limit, its basis and the place change with it. The length of the Walloon rows is that of the line.
+- road_segments BE: separate_carriageways follows the Wegenregister (77,082 rows; all motorways of Flanders now have yes, and 47,530 cells are empty because the Wegenregister gives no type of road for them).
+- road_segments NL: 198 night limits that belonged to another part of the segment than max_speed are removed.
+- road_segments: new fields speed_plausible, width_plausible and limits_plausible. Limits and lanes are whole numbers, and so are the scores of cycle_path_condition, the limits of transport_routes, year_built of structures and days_counted of counts_hourly.
+- cycle_paths: 23 cells with the fill values 99.99 and 9.99 are empty.
+- roads BE: length_km leaves out ramps and link roads (R1: 16.66 instead of 30.32 km), new field length_with_ramps_km, crash rates follow (320 roads), speed_limit_main of 29 roads and volume_median of 18 roads change. roads DE: no rows for A 0 and B 0.
+- code: counts.py stopped with an error, because a comment hid the join with the counting places. network.py, harmonise.py and common.py keep whole numbers with empty cells as whole numbers.
+- Modelled traffic: the values are unchanged, but the documents now say that they hold one direction and overstate heavy vehicles. New file compiled/modelled_traffic_against_counts.csv.
+
+Bridges and structures
+- bridges NL: 96 outlines of KernGIS that shared an empty or repeated identifier were missing, among them the Maasdeltatunnel and the viaducts of the A24. They are added. Two exact second copies stay out.
+- bridges NL: 150 outlines of parts moved to the table structures: piers, abutments, foundations, pile caps, walls, kerbs, stairs, lift towers and noise barriers.
+- bridges DE: the csv file of BASt of March 2026 is a second source. The mark changes for 4,644 parts, the load index for 268, the state of service for 160, year of construction for 33, material for 83, length for 32, area for 80 and width for 898 (846 were empty). 232 parts that stand only in this file are added without a place.
+- bridges: structure_kind follows the source more closely: 175 records of Belgium, 716 of the Netherlands and 3,929 of Germany change (rail bridge, foot or cycle bridge, pipe culvert, noise barrier, wildlife crossing).
+- bridges DE: 1,414 roads that run beside the structure moved from carries to the new field runs_beside. 31 texts in crosses lost a prefix. design is filled for 3,503 more parts and follows the csv file for 352 others.
+- bridges NL: restriction (5), increased_inspection (8), deferred_works (11) and planned_works (36) are read from all maps of the state of the infrastructure. 22 placeholder names are empty.
+- bridges: new fields structure_code, load_index_source, runs_beside, movable, position_doubtful, source_status and record_note.
+- limit_signs: new field last_seen (Netherlands, 15,934 rows).
+- structures NL: 58 lengths corrected, among them 30,392 m for a viaduct of 95 m. nearest_bridge_cluster follows the new clusters (811 rows, 147 of them now empty).
+- bridge_closures: two ends filled from the works table, with a note. dates_complete of two bridges is now yes.
+- Bridge clusters NL: 7,142 instead of 7,797. Records are joined by the structure code of Rijkswaterstaat and by the distance to the outline. Decks of one complex are one bridge. 760 codes are not used any more, 105 are new.
+- Bridge clusters BE and DE: rail, foot and cycle bridges are not joined with the road bridge beside them, and records are attached by the outline. Belgium 5,738 clusters (8 codes not used any more, 7 new), Germany 41,509 (10 new).
+- Bridge clusters DE: load_index is that of the worst part (635 clusters change). 37 parts without a place are attached by their structure number. Length, width, year of construction, type, material and state of service are those of the longest part and not of the first one.
+- Bridge clusters: new field complex_id. structure_number is filled for the Netherlands (3,365 clusters). New file clusters/bridge_codes_1.4_to_1.5.csv; its field still_used tells whether the old code is still in use.
+
+Works, detours and pavement
+- works, GIPOD: closure is narrowed lanes, not lanes, for 379,904 records whose only effect is narrower lanes. AWV: 1,118 records changed to narrowed lanes (510 from no carriageway lane, 608 from unknown), 331 from full carriageway to closed except local traffic, and 144 with alternating traffic to lanes.
+- works, Netherlands: closure reads the vehicles and the carriageway of the feed, and the warning text where the feed names no measure. 2,345 of 9,231 records changed: 482 to cycle path closed, 35 to closed to goods vehicles, 245 to slip road closed, 596 to one direction closed, 362 from unknown to full carriageway, 625 from unknown to lanes. New field closure_basis.
+- works, AWV: length_m counted lines that lie on each other twice after they were simplified. 3,567 lengths changed, 2,126 of them by more than 5% and 10 m; 1,702 km less in all. The lines in wkt changed for 7,122 records.
+- works, GIPOD: 299 records without dates have the status no dates (planned before), and 135 records whose start lies before the year 2000 in the source have the status under way (planned before). The owner is given for all 701,824 records.
+- works, Wallonia: August written without its accent was read as an unknown month (four starts and two ends), and En cours (going on) as an end on 31 December 2018 (six ends, now empty). The four works with another start moved in the order of the rows.
+- works: new fields lanes_open, detour_for, status_source, kind_from_text and periods.
+- works, GIPOD: 89 points moved by about 1 m.
+- works_sites: new fields closure_strongest, spread_m and same_as_site. closures names narrowed lanes (343,294 sites). The owner is given for all sites. The old sites and their codes are the same; 48 sites are new.
+- detours: new fields work_id and works_cancelled. The text None became an empty cell in road_users (50 lines).
+- pavement_surface, Belgium: laid is empty for 13,007 of 13,054 sections, because it was the date of the record or of a survey. New fields record_date and laid_precision.
+- pavement_surface, Netherlands: surface filled for 12,340 areas of the state roads and 136 areas of Zuid-Holland, and corrected for 157 areas of Zuid-Holland (asphalt with gravel, printed concrete, printed asphalt, porous and open asphalt).
+- pavement_works: 32 rows changed class (31 of 14 sites from local repair to renewal, one from renewal to local repair). A rule on the words gives the class, and the list in compiled/ has the same classes.
+
+Personal data
+- works BE: the descriptions of AWV held names of contact persons, telephone numbers, e-mail addresses and logins. They are taken out by rule and read [removed] (344 rows, and 2 rows of the table pavement_works). Please use this version and not an earlier one.
+
+Empty instead of 0
+- links and bridge clusters of Belgium and Germany: the fields for crashes with damage only are empty, because the sources hold no such crashes. roads DE: works_current and works_structure are empty, because the list of current works is not in the files.
+- counts DE: days_counted is empty instead of 0 for 1,197 values of BASt.
+- Download of the map: the fields for road users are empty where the source gives no type.
+
+Documents and code
+- New file LIMITS.md with all limits by subject; the README holds the ten most important ones.
+- 213 checks instead of 184.
+- The map shows Dutch works with one direction closed, and no longer shows closures for cyclists only, for heavy vehicles only or on slip roads as a closed carriageway.
+- Map: road numbers of Flanders on the cards are written as on the signs (A0020 is A2), and the zones of Brussels name their own source.
+- MCP server 1.2.0: answers with the new code when an old bridge code is asked, gives value_plausible, and keeps narrowed lanes apart from closed lanes. The skill has the same rules.
+- New scripts outlines.py, persons.py and modelled_against_counts.py; the meanings of new and changed fields are in code/meanings.tsv.
+
 ## 1.4.0, 24 December 2026
 
 The open sources that the README listed as known and not used yet are now in the files. 25 sources were added. The tables of version 1.3.0 keep their rows and keys; three of them got rows of new sources.

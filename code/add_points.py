@@ -24,13 +24,16 @@ put('dangerous_points', 'BE', pd.concat(L, ignore_index=True), {'brussels_zaca'}
 def cls(s):
     t = str(s).lower().replace('asf. ', '')
     if s != s or t in ('', 'nan', 'zonnepanelen', 'molgoot'): return None
-    if 'zoab' in t or 'zoeab' in t: return 'porous asphalt (ZOAB)'
+    if 'grindasfalt' in t or 'met klinker print' in t: return 'asphalt'      # an asphalt with gravel and an asphalt with a pattern, no gravel and no bricks
+    if 'print in beton' in t: return 'cement concrete (CEBE)'      # poured concrete with a pattern of bricks
+    if 'zoab' in t or 'zoeab' in t or re.match(r'pa ?\d', t): return 'porous asphalt (ZOAB)'
+    if re.match('open asfaltbeton', t): return 'open asphalt concrete (OAB)'
     if t.startswith('sma') or 'sma-nl' in t: return 'stone mastic asphalt (SMA)'
     if 'dicht asfaltbeton' in t: return 'dense asphalt concrete (DAB)'
     if re.match(r'ac ?\d', t): return 'asphalt concrete (AC)'
     if re.search(r'dunne|micro|deciville|zsa|nobelpave|redufalt|bruitville|konwe|topfalt|dubofalt|sealpave|combinatie|geluidsred', t): return 'thin surface layer'
     if 'cementbeton' in t: return 'cement concrete (CEBE)'
-    if re.search(r'klinker|tegel|straatsten|element|basalton|kl keiformaat|perron|grasbeton|giro|bermverharding|vloerplaat|drainsteen|30x30', t): return 'block or stone paving'
+    if re.search(r'klinker|tegel|straatsten|element|basalton|kl \w+formaat|keien|sierbestrating|perron|grasbeton|giro|bermverharding|vloerplaat|drainsteen|30x30', t): return 'block or stone paving'
     if re.search(r'zand|grind|puin|gravel|schelpen', t): return 'unbound'
     if re.search(r'asfalt|bitum|rubberpave|oppervlak|asphalt', t) or str(s).startswith('asf.'): return 'asphalt'
     return None
@@ -40,4 +43,4 @@ q = pd.read_csv(ADD + 'ABS_W_VERHARDING.csv'); g = shapely.from_wkt(q.SHAPE); c 
 A = pd.DataFrame(dict(surface_id='NL-ZH' + q.FID.str.split('.').str[-1], surface=q.Deklaag.map(cls), source_code=txt(q.Deklaag), laid=y.where((y >= 1950) & (y <= 2026)).map(lambda v: None if v != v else str(int(v))), road=q.Traject, road_part=q.Onderdeeltype.map(part), manager='Provincie Zuid-Holland', source_id='zuid_holland_surface', lon=lon, lat=lat, area_m2=pd.to_numeric(q.Oppervlakte, errors='coerce')))
 q = pd.read_csv(ADD + 'Assetdata_Verhardingen.csv'); s_ = [k for k in q if q[k].astype(str).str.match(r'^(MULTI)?(POLYGON|LINESTRING|POINT)').any()][0]; g = shapely.from_wkt(q[s_]); c = shapely.centroid(g); lon, lat = to_wgs(shapely.get_x(c), shapely.get_y(c), RD); n = q.OMSCHRIJVING.str.split(';')
 B = pd.DataFrame(dict(surface_id='NL-UT' + q.OBJECTID.astype(str), surface=q.VERHARDINGSOORT.map(cls), source_code=txt(q.VERHARDINGSOORT), road_part=q.OMSCHRIJVING.map(part), manager='Provincie Utrecht', source_id='utrecht_surface', lon=lon, lat=lat, area_m2=np.round(shapely.area(g), 1))); B['area_m2'] = B.area_m2.where(B.area_m2 > 0)
-d = pd.concat([A, B], ignore_index=True); print(d.groupby('source_id').surface.value_counts(dropna=False).to_dict()); print(d.road_part.value_counts().to_dict(), 'year known', int(d.laid.notna().sum())); put('pavement_surface', 'NL', d, {'zuid_holland_surface', 'utrecht_surface'})
+d = pd.concat([A, B], ignore_index=True); d['laid_precision'] = np.where(d.laid.notna(), 'year', None); print(d.groupby('source_id').surface.value_counts(dropna=False).to_dict()); print(d.road_part.value_counts().to_dict(), 'year known', int(d.laid.notna().sum())); put('pavement_surface', 'NL', d, {'zuid_holland_surface', 'utrecht_surface'})

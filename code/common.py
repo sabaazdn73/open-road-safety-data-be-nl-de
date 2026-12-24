@@ -4,7 +4,7 @@ import numpy as np, pandas as pd, geopandas as gpd, shapely
 import pyarrow as pa, pyarrow.parquet as pq
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get('OUT', os.path.dirname(HERE)).rstrip('/') + '/'                 # the folder of the dataset
-RAW = os.environ.get('RAW', OUT + 'raw').rstrip('/') + '/'                               # the folder of the source files, see docs/SOURCE_FILES.md
+RAW = os.environ.get('RAW', OUT + 'raw').rstrip('/') + '/'                               # the folder of the source files, see SOURCE_FILES.md
 # Sources that are read only when their files are there and they are not named here. The release leaves them out: their terms do not permit redistribution or do not state it.
 EXCLUDE = set(filter(None, os.environ.get('EXCLUDE', 'wallonia_bdoa,autobahn_api,straatvinken').replace(' ', '').split(',')))
 def use(source_id): return source_id not in EXCLUDE
@@ -50,7 +50,7 @@ def save(df, table, country, sort=('nuts3',)):
         if df[k].dtype == object or pd.api.types.is_string_dtype(df[k].dtype):
             e = df[k].astype(object).map(lambda v: isinstance(v, str) and not v.strip())
             if e.any(): df[k] = df[k].where(~e)
-    t = pa.Table.from_pandas(df, preserve_index=False); t = t.cast(pa.schema([pa.field(f.name, pa.string() if f.type == pa.large_string() else f.type) for f in t.schema]))      # the same text type with every version of pandas
+    t = pa.Table.from_pandas(df, preserve_index=False); t = t.cast(pa.schema([pa.field(f.name, pa.string() if f.type == pa.large_string() else f.type) for f in t.schema], metadata=t.schema.metadata))      # the same text type with every version of pandas; the note of pandas stays, so that whole numbers with empty cells are read as whole numbers
     pq.write_table(t, f'{d}/{country}.parquet', compression='zstd', row_group_size=50000)
     print(table, country, df.shape, round(os.path.getsize(f'{d}/{country}.parquet') / 1e6, 1), 'MB', flush=True)
 

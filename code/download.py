@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Fetch tables of the dataset by address into data/ and clusters/, for use without a clone of the repository.
 
-  python download.py                       all files (about 376 MB)
+  python download.py                       all files (about 380 MB)
   python download.py crashes works         only these tables
   python download.py --country BE          only one country
   python download.py --clusters            only the cluster files

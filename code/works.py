@@ -1,15 +1,17 @@
 # Works on roads and bridges, one row per work, road and period.
 # Usage: python works.py        (GIPOD is added by gipod.py)
 from common import *
+from persons import scrub
 import csv, xml.etree.ElementTree as ET, datetime as dt
 csv.field_size_limit(10**9)
-COLS = ['work_id', 'country', 'nuts3', 'road', 'place', 'kind', 'action', 'source_type', 'description', 'owner', 'start', 'end', 'date_precision', 'status', 'closure', 'detour', 'mobile', 'site_key', 'gipod_id', 'structure_key', 'length_m', 'source_id', 'lon', 'lat', 'wkt']
+COLS = ['work_id', 'country', 'nuts3', 'road', 'place', 'kind', 'action', 'source_type', 'description', 'owner', 'start', 'end', 'date_precision', 'status', 'closure', 'detour', 'mobile', 'site_key', 'gipod_id', 'structure_key', 'length_m', 'source_id', 'lon', 'lat', 'wkt', 'closure_basis', 'lanes_open', 'detour_for', 'status_source', 'kind_from_text', 'periods']
 def fin(d, cc):
     d['country'] = cc; d['nuts3'] = nuts3(pd.to_numeric(d.lon), pd.to_numeric(d.lat), cc)
     for k in COLS:
         if k not in d: d[k] = None
     for k, e in (('action', ['']), ('source_type', ['']), ('description', ['', '0']), ('structure_key', ['', 'Néant'])): d[k] = d[k].where(~d[k].isin(e))      # an empty text or a placeholder of the source is an empty cell
     d['gipod_id'] = d.gipod_id.map(lambda v: (';'.join(x for x in str(v).split(';') if x != '-1') or None) if v is not None and v == v else None)      # -1 stands for no number
+    for k in ('lanes_open', 'periods'): d[k] = pd.to_numeric(d[k]).astype('Int32')
     return d[COLS]
 from pyproj import Transformer
 T = Transformer.from_crs(L72, WGS, always_xy=True)
@@ -24,6 +26,23 @@ def mid(g):
     if not ls: return shapely.get_point(shapely.get_geometry(g, 0), 0) if g.geom_type.startswith('Multi') else g.representative_point()
     m = max(ls, key=lambda l: l.length); return m.interpolate(m.length / 2)
 
+# Class of the object that the words of a record name. The type of AWV is often 'Andere' or a list of every object of the contract, and the feed of NDW has few types.
+# A class is given only when the words point to one class: words for the pavement with a cycle path or a footpath and no carriageway mean the path, markings and temporary signs count only when nothing else is named.
+OBJ = r'(?:brug|bruggen|viaduct|viaducten|tunnel|tunnels|duiker|duikers|kunstwerk|kunstwerken|onderdoorgang|ecoduct|\w*(?:fiets|voetgangers|spoor|weg|schelde|kanaal|bevrijdings|kennedy|liefkenshoek|beveren|rupel|leonard|tijsmans)(?:brug|bruggen|tunnel|tunnels))'
+TK = dict(st=re.compile(r'brugdek|brug(?:gen)?voeg|voegovergang|brug(?:gen)?[ -]?(?:inspecti|onderhoud|herstel|renovati|leuning)|tunnel[ -]?(?:onderhoud|reinig|sluiting|afsluiting|wasbeurt|inspecti)|wasbeurt \w*tunnel|(?:herstel\w*|renovati?e\w*|vervang\w*|vernieuw\w*|onderhoud\w*|inspecti\w*|reinig\w*|afbraak|sloop|slopen|bouw|bouwen|aanleg|conserver\w*|nieuwe|renoveren|herbouw)[ :-]+(?:van |aan |in |de |het |een |nieuwe |periodiek |oude )*' + OBJ + r'\b'),
+          pv=re.compile(r'asfalt(?!weg|straat|centrale)|\bkws\b|toplaag|toplagen|deklaag|deklagen|wegdek(?!sens)|punch-?\s?out|betonpla(?:at|ten)|betonverhard|overlaging|slemlaag|bestrijking|voegvulling|kasseien|(?:rijweg|rijbaan|wegverharding|verharding|rijvak)\w*\W+(?:\w+\W+){0,2}(?:herstel|vernieuw|verzak)|(?:herstel\w*|vernieuw\w*|verzak\w*|renovatie)\W+(?:\w+\W+){0,3}(?:rijweg|rijbaan|wegverharding|verharding|rijvak)\b'),
+          cy=re.compile(r'fietspad|fietspaden|fietssnelweg|fiets- ?en voetpad|fietsstro'), ft=re.compile(r'voetpad|voetpaden|trottoir|stoep'), cw=re.compile(r'rijweg|rijbaan|rijvak|rijstro|wegdek|wegenis|heraanleg|herinricht|kruispunt|rotonde|bushalte|parkeer|n-wegen|toplaag|oversteek|oversteken|middeneiland|structureel onderhoud|bocht|afslag|zijstraat|gietasfalt|zuiger|slikker|ontsluiting|geleider|riolering'), nx=re.compile(r'(?:uitgezonderd|naast|langs|thv|t\.?h\.?v\.?|ter hoogte van|tussen|voor|vegen) (?:het |de )?(?:\w+ )?fietspad|huren van|vluchtheuvel|ladingverlies'),
+          eq=re.compile(r'vangrail|geleiderail|geleideconstructi|afschermende constructi|obstakelbeveilig|camera|\banpr|\blussen\b|herslijp|detectielus|verlicht|lichtmast|led ?ombouw|son2led|relighting|\bmaai|snoei|\bbomen|\bbermen\b|straatkolk|\w*kolken\b|\bgracht(?:en)?\b|\bvri\b|verkeerslicht|flitspa|portiek|portaal|seinbrug|geluids(?:scherm|wand|werend)|\bmiv\b|\brvms\b|zwerfvuil|hoogspanningscabine|trajectcontrole|wegkant'), wk=re.compile(r'markering|belijning|verkeersborden|bebakening|(?:verticale|horizontale|vaste) signalisatie'))
+def text_kind(t, kind):
+    t = (t or '').lower(); h = {k: bool(v.search(t)) for k, v in TK.items()}
+    if h['pv'] and (h['cy'] or h['ft']) and not h['cw']: h['pv'] = False
+    if h['nx'] or h['pv'] and re.search('parkeer|parking', t): return None
+    if h['cy'] and h['cw'] or h['eq'] and not h['pv'] and re.search('kruispunt|heraanleg|herinricht', t) and re.search('aanpass|aanleg|herinricht', t): return None      # together with the carriageway, a junction or a crossing: no single class
+    n = [c for k, c in (('st', 'structure'), ('pv', 'pavement'), ('eq', 'road equipment and roadside'), ('cy', 'cycle path')) if h[k]] or (['road equipment and roadside'] if h['wk'] and not h['ft'] else [])
+    k = n[0] if len(n) == 1 else None
+    if k == kind or (k, kind) == ('cycle path', 'structure') or (k, kind) == ('pavement', 'cycle path') and not h['cw']: return None      # no other class: the path can be the bridge, and asphalt can be that of the path
+    return k
+
 # 1. Flanders, regional roads and motorways (AWV) ---------------------------------------------------------------
 ACT = [('(Her)aanleg', 'construction or renewal'), ('Structureel onderhoud', 'structural maintenance'), ('Herstelling', 'repair'), ('Opmetingen en inspecties', 'measurement or inspection'), ('Reiniging', 'cleaning')]
 ST = {'Uitgevoerd': 'executed', 'InUitvoering': 'under way', 'ConcreetGepland': 'planned', 'ConcreetVoorUitvoering': 'planned', 'NietConcreetGepland': 'planned', 'InOpmaak': 'planned'}
@@ -31,7 +50,7 @@ groups = {}
 for f in sorted(glob.glob(NEW + 'be_awv_flanders/Werf_Innames_part*.csv')):
     for x in csv.DictReader(open(f, encoding='utf-8')):
         if x['Status'] not in ST: continue
-        groups.setdefault((x['Werf_ID'], x['Ident8'].upper()[:5], x['Inname_van_datum'][:16], x['Inname_tot_datum'][:16], x['Status']), []).append((x['Type'], x['Omschrijving'], x['Afdeling'], x['Innametypes'], x['Milderende_maatregelen'], x['GIPOD_ID'], shapely.to_wkb(shapely.simplify(shapely.from_wkt(x['geometry']), 2)) if x['geometry'] else None))
+        groups.setdefault((x['Werf_ID'], x['Ident8'].upper()[:5], x['Inname_van_datum'][:16], x['Inname_tot_datum'][:16], x['Status']), []).append((x['Type'], x['Omschrijving'], x['Afdeling'], x['Innametypes'], x['Milderende_maatregelen'], x['GIPOD_ID'], shapely.to_wkb(shapely.from_wkt(x['geometry'])) if x['geometry'] else None))
 print('AWV groups', len(groups), flush=True)
 R = []
 for (w, rd, a, b, s), v in groups.items():
@@ -41,22 +60,36 @@ for (w, rd, a, b, s), v in groups.items():
     cw = bool(re.search('Rijbaan (incl|excl)', obj))
     kind = 'pavement and structure' if cw and sw else 'structure' if sw else 'pavement' if cw else 'cycle path' if 'Fietspaden' in obj else 'road equipment and roadside' if re.search('Signalisatie|VRI|Wegverlichting|constructies|Bermen|Bomen|grachten|kolken|Seinbruggen|Lussen', obj) else 'other'
     clo = 'full carriageway' if 'Volledige rijbaan' in occ else 'lanes' if any(re.fullmatch(r'(Rijstrook )?\d+(,\d+)*', o) for o in occ) else 'no carriageway lane' if occ - {'Mobiele werf'} else 'unknown'
-    gs = [shapely.from_wkb(r[6]) for r in v if r[6]]; g = shapely.union_all(gs) if len(gs) > 1 else gs[0] if gs else None
-    if g is not None and not g.is_empty: p = mid(g); px, py, wkt_, ln = p.x, p.y, to_line(g), g.length
+    # narrowed lanes: the record names what is occupied, no lane is among it, and the only effect that it states for traffic is that the lanes are narrower
+    if clo == 'no carriageway lane' and 'versmald' in mea and not re.search(r'Alternerend|tijdelijke lichten|bypass|Omleiding|Doorgang: \d+ rijstroken(?! versmald)', mea): clo = 'narrowed lanes'
+    cb = None
+    if clo == 'full carriageway' and 'Plaatselijk verkeer toegelaten' in mea: clo = 'closed except local traffic'
+    elif clo in ('no carriageway lane', 'unknown') and 'Alternerend' in mea: clo, cb = 'lanes', 'measure only: alternating traffic'      # traffic of both directions shares one lane, and no occupied lane is named
+    elif clo == 'unknown' and 'versmald' in mea and not re.search(r'tijdelijke lichten|bypass|Omleiding|Doorgang: \d+ rijstroken(?! versmald)', mea): clo, cb = 'narrowed lanes', 'measure only: narrowed lanes'
+    lo = [int(n) for n in re.findall(r'Doorgang: (\d+) rijstroken', mea)]; om = ' '.join(q for r in v for q in r[4].split(';') if q.strip().startswith('Omleiding'))
+    dfor = [n for n, h in (('all road users', 'alle' in om), ('motor vehicles', '<3,5t' in om or re.search(r'\w/\w', om)), ('goods vehicles', re.search(r'>\d', om) and '<3,5t' not in om), ('cyclists', 'fietsers' in om), ('pedestrians', 'voetgangers' in om)) if h]
+    gr = [shapely.from_wkb(r[6]) for r in v if r[6]]; gs = [shapely.simplify(q, 2) for q in gr]; g = shapely.union_all(gs) if len(gs) > 1 else gs[0] if gs else None
+    if g is not None and not g.is_empty:
+        p = mid(g); px, py = p.x, p.y                      # the point of a record stays where it was in the versions before 1.5.0
+        u_ = shapely.union_all(gr)
+        if len(gr) > 1 or shapely.length(u_) < .99 * shapely.length(gr[0]): g = shapely.simplify(u_, 2)      # lines that lie on each other are one line only before they are simplified; simplified first, they were counted twice in the length. The line of one record can lie on itself
+        wkt_, ln = to_line(g), g.length
     else: px = py = np.nan; wkt_ = ln = None
-    R.append((w, rd or None, kind, next((e for n, e in ACT if t.startswith(n)), None), t, v[0][1], 'Agentschap Wegen en Verkeer, ' + v[0][2], a.replace('T', ' ') or None, b.replace('T', ' ') or None, ST[s], clo, 'yes' if 'Omleiding' in mea else 'not recorded', 'yes' if 'Mobiel' in t or 'Mobiele werf' in occ else 'no', ';'.join(sorted({r[5] for r in v if r[5]})) or None, ln, px, py, wkt_))
+    R.append((w, rd or None, kind, next((e for n, e in ACT if t.startswith(n)), None), t, v[0][1], 'Agentschap Wegen en Verkeer, ' + v[0][2], a.replace('T', ' ') or None, b.replace('T', ' ') or None, ST[s], clo, 'yes' if 'Omleiding' in mea else 'not recorded', 'yes' if 'Mobiel' in t or 'Mobiele werf' in occ else 'no', ';'.join(sorted({r[5] for r in v if r[5]})) or None, ln, px, py, wkt_, min(lo) if lo else None, '; '.join(dfor) or None, s, text_kind(v[0][1], kind), cb))
 del groups
-d = pd.DataFrame(R, columns='site road kind action source_type description owner start end status closure detour mobile gipod_id length_m x y wkt'.split()); del R
+d = pd.DataFrame(R, columns='site road kind action source_type description owner start end status closure detour mobile gipod_id length_m x y wkt lanes_open detour_for status_source kind_from_text closure_basis'.split()); del R
 d['lon'], d['lat'] = to_wgs(d.x, d.y, L72); d['length_m'] = pd.to_numeric(d.length_m).round(0); d['date_precision'] = np.where(d.start.notna(), 'minute, reserved period', None); d['site_key'] = 'AWV-' + d.site
 d = d.sort_values(['site', 'start', 'road'], na_position='last').reset_index(drop=True); d['work_id'] = 'BE-A' + d.site + '-' + (d.groupby('site').cumcount() + 1).astype(str); d['source_id'] = 'awv_works'
+d['description'] = d.description.map(scrub)      # names, telephone numbers and logins of persons
 parts = [fin(d, 'BE')]; del d
 # 2. Wallonia, projects on regional roads and motorways, 2010 to 2018 --------------------------------------------
 MO = {m: i + 1 for i, m in enumerate('janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split())}
 KD = {'PMS - Raclage/Pose 2 couches': ('pavement', 'milling and two new layers'), 'PMS - Raclage/Pose 1 couche': ('pavement', 'milling and one new layer'), 'PMS - Enduisage': ('pavement', 'surface dressing'), 'Réhabilitation lourde': ('pavement', 'heavy rehabilitation'), 'Sécurisation': ('safety measure', 'safety improvement'), "Ouvrage d'art": ('structure', 'works on a structure'), 'Nouvelle voirie': ('other', 'new road')}
 import calendar
+MO['aout'] = 8                                             # written without its accent in six cells; 'Aout Septembre' is a range, of which an end takes the last month
 def ym(y, m, last):
-    y = str(y or '').strip(); k = MO.get(str(m or '').strip().lower())
-    if not y.isdigit(): return None, None
+    y = str(y or '').strip(); m = str(m or '').strip().lower(); k = [MO[w] for w in m.split() if w in MO]; k = k[-1 if last else 0] if k else None
+    if not y.isdigit() or m == 'en cours': return None, None      # 'En cours' (going on) is not an end
     if not k: return y + ('-12-31' if last else '-01-01'), 'year'
     return f'{y}-{k:02d}-' + (f'{calendar.monthrange(int(y), k)[1]:02d}' if last else '01'), 'month'
 W = json.load(open(NEW + 'be_wallonia/be_wallonia_structures_and_projects_2026-12-22.json'))['layers']; R = []
@@ -74,6 +107,29 @@ BE = pd.concat(parts, ignore_index=True); del parts; assert BE.work_id.is_unique
 save(BE, 'works', 'BE', ('nuts3', 'start')); print(BE.groupby(['source_id', 'kind']).size().to_string()); print(BE.closure.value_counts().to_dict(), 'no place', int(BE.lon.isna().sum())); del BE
 
 # 4. Netherlands, planned and current works (NDW, snapshot) -------------------------------------------------------
+# The effect on traffic comes from the management records of the feed, with the vehicles and the carriageway to which they apply. Only where they name none it is read from the warning text.
+CARS, SLIP = {'car', 'van', 'carWithTrailer', 'motorcycle', 'motorscooter', 'anyVehicle'}, {'entrySlipRoad', 'exitSlipRoad', 'connectingCarriageway'}
+def nl_closure(M, warn):
+    full = [m for m in M if m[0] & {'roadClosed', 'carriagewayClosures'}]; one = 'dicht in een richting' in warn and 'dicht in beide richtingen' not in warn
+    cars = [m for m in full if not m[1] or m[1] & CARS]
+    if cars: return ('slip road closed', 'management record') if all(m[2] and m[2] <= SLIP for m in cars) else ('one direction closed', 'management record and warning text') if one else ('full carriageway', 'management record')
+    if any(m[1] & {'lorry', 'bus', 'constructionOrMaintenanceVehicle'} for m in full): return 'closed to goods vehicles', 'management record'
+    k = {t for m in M for t in m[0]}
+    if k & {'laneClosures', 'lanesDeviated'}: return 'lanes', 'management record'
+    if 'narrowLanes' in k: return 'narrowed lanes', 'management record'
+    if full: return 'cycle path closed', 'management record'      # cyclists and mopeds, in some records also agricultural vehicles
+    t = ' '.join(warn.split())
+    if 'eg dicht in beide richtingen' in t: return 'full carriageway', 'warning text'
+    if 'eg dicht in een richting' in t: return 'one direction closed', 'warning text'
+    for z in re.split(r'[.,|](?:\s|$)', t):                   # the sentence that says what is closed; the next ones name the detour
+        a = re.search(r'\b(?:dicht|afgesloten|afsluiting van)\b', z, re.I); b = re.search(r'\b(?:toerit|afrit|oprit|verbindingsweg|verbindingsboog)\b', z, re.I)
+        if not a or re.search(r'parallelbaan|rijstro|buis|voetpad|fietspad|trottoir|parkeer|ventweg|gedeelte|bouwweg', z, re.I) or not re.search(r'\b[AN]\d{1,3}(?:\b|HR)', z, re.I) and not re.fullmatch(r'De toerit is afgesloten', z.strip()): continue
+        if b and (b.start() < a.start() or 'fgesloten' in z[:12] or 'fsluiting' in z[:12]): return 'slip road closed', 'warning text'
+        if a.group().lower() != 'afsluiting van': return 'one direction closed' if re.search(r'\brichting\b|\blinks\b|\brechts\b|\bvanuit\b', z, re.I) else 'full carriageway', 'warning text'
+    if 'Verminderd aantal rijstroken' in t: return 'lanes', 'warning text'
+    return 'unknown', None
+VEH = lambda v: 'all road users' if not v else 'motor vehicles' if v & CARS else 'goods vehicles' if v & {'lorry', 'bus', 'agriculturalVehicle', 'constructionOrMaintenanceVehicle'} else 'cyclists'
+ORD = ['all road users', 'motor vehicles', 'goods vehicles', 'cyclists']
 ns = {'sit': 'http://datex2.eu/schema/3/situation', 'com': 'http://datex2.eu/schema/3/common', 'loc': 'http://datex2.eu/schema/3/locationReferencing'}
 XT = '{http://www.w3.org/2001/XMLSchema-instance}type'; R = []; loc = lambda t: t.split('}')[1]
 for ev, s in ET.iterparse(gzip.open(NEW + 'nl_ndw/planningsfeed_wegwerkzaamheden_en_evenementen.xml.gz')):
@@ -83,17 +139,22 @@ for ev, s in ET.iterparse(gzip.open(NEW + 'nl_ndw/planningsfeed_wegwerkzaamheden
         m = main[0]; TX = lambda r, p: next((e.text for e in r.iterfind(p, ns) if e.text), None)
         com_ = [e.text for e in m.iterfind('sit:generalPublicComment/sit:comment/com:values/com:value', ns)]
         la, lo = TX(m, './/loc:latitude'), TX(m, './/loc:longitude')
-        mg = {e.text for r in rec for e in r.iter() if loc(e.tag) == 'roadOrCarriagewayOrLaneManagementType' and e.text}
-        rr = any(r.get(XT, '').endswith('ReroutingManagement') for r in rec)
+        tx = lambda r, n: {e.text.strip() for e in r.iter() if loc(e.tag) == n and e.text and e.text.strip()}
+        M = [(tx(r, 'roadOrCarriagewayOrLaneManagementType'), tx(r, 'vehicleType'), tx(r, 'carriageway')) for r in rec if r.get(XT, '').endswith('RoadOrCarriagewayOrLaneManagement')]; mg = {t for q in M for t in q[0]}
+        warn = ' | '.join(e.text for g in m.iterfind('sit:generalPublicComment', ns) if g.findtext('sit:commentType', '', ns) == 'warning' for e in g.iterfind('sit:comment/com:values/com:value', ns) if e.text)
+        rr = [VEH(tx(r, 'vehicleType')) for r in rec if r.get(XT, '').endswith('ReroutingManagement')]
         ty = next((e.text for e in m.iter() if loc(e.tag) in ('roadMaintenanceType', 'constructionWorkType') and e.text), None); sub = next((e.text for e in m.iter() if loc(e.tag) == 'subjectTypeOfWorks' and e.text), None)
         cl = next((e.text for e in m.iter() if loc(e.tag) == 'roadworkHindranceClass' and e.text), None)
-        R.append((s.get('id'), TX(m, 'sit:source/com:sourceName/com:values/com:value'), TX(m, './/com:overallStartTime'), TX(m, './/com:overallEndTime'), TX(m, 'sit:cause/sit:causeDescription/com:values/com:value'), com_[0] if com_ else None, ty, sub, ';'.join(sorted(mg)), rr, cl, float(lo) if lo else np.nan, float(la) if la else np.nan, TX(m, './/loc:roadNumber') or TX(m, './/loc:roadName')))
+        R.append((s.get('id'), TX(m, 'sit:source/com:sourceName/com:values/com:value'), TX(m, './/com:overallStartTime'), TX(m, './/com:overallEndTime'), TX(m, 'sit:cause/sit:causeDescription/com:values/com:value'), com_[0] if com_ else None, ty, sub, ';'.join(sorted(mg)), '; '.join(k for k in ORD if k in rr), cl, float(lo) if lo else np.nan, float(la) if la else np.nan, TX(m, './/loc:roadNumber') or TX(m, './/loc:roadName'), *nl_closure(M, warn), ';'.join(sorted(tx(m, 'roadworkStatus'))), len(m.findall('.//com:validPeriod', ns)), warn))
     s.clear()
-q = pd.DataFrame(R, columns='id owner start end cause text type subject management reroute hindrance lon lat road'.split()); print('NDW', len(q), q.type.value_counts().head(12).to_dict(), q.subject.value_counts().head(12).to_dict(), q.management.value_counts().head(12).to_dict())
+q = pd.DataFrame(R, columns='id owner start end cause text type subject management reroute hindrance lon lat road closure closure_basis feed_status periods warn'.split()); print('NDW', len(q), q.type.value_counts().head(12).to_dict(), q.subject.value_counts().head(12).to_dict(), q.management.value_counts().head(12).to_dict())
 br = q.text.fillna('').str.contains(r'brug|viaduct|kunstwerk|duiker|tunnel', case=False) & ~q.text.fillna('').str.contains(r'brugge\b|bruggenlaan|brugstraat|brugweg', case=False) | q.subject.fillna('').str.contains('bridge', case=False)
 pv = q.type.fillna('').str.contains('resurfac|asphalt|pavement|roadSurface', case=False) | q.text.fillna('').str.contains('asfalt|deklaag|verharding|freez|frees', case=False) | q.subject.fillna('').str.contains('surface', case=False)
 d = pd.DataFrame(dict(work_id='NL-' + q.id, road=q.road, kind=np.select([br & pv, br, pv], ['pavement and structure', 'structure', 'pavement'], 'other'), action=q.type, source_type=q.cause, description=q.text, owner=q.owner, start=q.start.str[:16].str.replace('T', ' '), end=q.end.str[:16].str.replace('T', ' '), date_precision='minute, UTC',
-    status=np.where(q.end.notna() & (q.end.str[:10] < '2026-12-22'), 'period over', np.where(q.start.str[:10] > '2026-12-22', 'planned', 'under way')), closure=np.where(q.management.str.contains('roadClosed|carriagewayClosures'), 'full carriageway', np.where(q.management.str.contains('lane', case=False), 'lanes', 'unknown')), detour=np.where(q.reroute, 'yes', 'not recorded'), site_key=q.id, source_id='ndw_planned_works', lon=q.lon, lat=q.lat))
+    status=np.where(q.end.notna() & (q.end.str[:10] < '2026-12-22'), 'period over', np.where(q.start.str[:10] > '2026-12-22', 'planned', 'under way')), closure=q.closure, detour=np.where(q.reroute != '', 'yes', 'not recorded'), site_key=q.id, source_id='ndw_planned_works', lon=q.lon, lat=q.lat,
+    closure_basis=q.closure_basis, detour_for=q.reroute.replace('', None), status_source=q.feed_status, periods=pd.array(q.periods.where(q.periods > 0), dtype='Int32')))
+d['kind_from_text'] = [text_kind(c, k) for c, k in zip(q.cause.fillna(''), d.kind)]      # from the cause only: the description holds names of streets, and the warnings tell who is hindered, not what is done
+for k in ('description', 'source_type'): d[k] = d[k].str.replace(r'(project van) [A-Z]\w+ [A-Z]\w+', r'\1 [removed]', regex=True)      # a person
 NL = fin(d, 'NL').drop_duplicates('work_id'); save(NL, 'works', 'NL', ('nuts3', 'start')); print(NL.kind.value_counts().to_dict(), NL.closure.value_counts().to_dict())
 
 # 5. Germany, current and announced works on motorways (Autobahn API, snapshot) -----------------------------------
@@ -103,10 +164,16 @@ if use('autobahn_api'):
     for x in A:
         t = x['description']; bg = next((D(l) for l in t if l.startswith('Beginn')), None); en = next((D(l) for l in t if l.startswith('Ende')), None); full = next((D(l) for l in t if 'Gesamtma' in l), None)
         ln = next((float(m[1].replace(',', '.')) for l in t for m in [re.search(r'Länge: ([\d,\.]+) ?km', l)] if m), None)
-        R.append((x['identifier'], x['road'], x['title'], x['display_type'], bg or (x.get('startTimestamp') or '')[:16].replace('T', ' ') or None, full or en, x['isBlocked'], x['future'], ln * 1000 if ln else None, x['coordinate']['long'], x['coordinate']['lat']))
-    q = pd.DataFrame(R, columns='id road title dtype start end blocked future length lon lat'.split()); print('Autobahn', len(q), q.dtype.value_counts().to_dict())
-    br = q.title.str.contains(r'brücke|\bBW\b|Bauwerk|BWs\b|Tunnel|Überführung|Unterführung|Durchlass', case=False); pv = q.title.str.contains(r'Fahrbahn|Deckenern|Decke\b|Asphalt|Beton|Belag|Grunderneuerung|DE\b', case=False)
+        # short works and most closures have no line 'Beginn' but a list of periods: '05.01.27 20:00 bis zum 06.01.27 05:00 Uhr' or '23.12.26 von 07:00 bis 16:00 Uhr'
+        per = [(f'20{a[2]}-{a[1]}-{a[0]} {a[3]}', f'20{a[6]}-{a[5]}-{a[4]} {a[7]}') for l in t for a in re.findall(r'(\d\d)\.(\d\d)\.(\d\d) (\d\d:\d\d) bis zum (\d\d)\.(\d\d)\.(\d\d) (\d\d:\d\d)', l)] + [(f'20{a[2]}-{a[1]}-{a[0]} {a[3]}', f'20{a[2]}-{a[1]}-{a[0]} {a[4]}') for l in t for a in re.findall(r'(\d\d)\.(\d\d)\.(\d\d) von (\d\d:\d\d) bis (\d\d:\d\d)', l)]
+        if per: bg, en = bg or min(p[0] for p in per), en or max(p[1] for p in per)
+        # the end is that of the present phase; the end of the whole project is a field of its own
+        R.append((x['identifier'], x['road'], x['title'], x['display_type'], bg or (x.get('startTimestamp') or '')[:16].replace('T', ' ') or None, en or full, full, len(per) or None, next((l.strip() for l in reversed(t) if l.strip()), ''), x['isBlocked'], x['future'], ln * 1000 if ln else None, x['coordinate']['long'], x['coordinate']['lat']))
+    q = pd.DataFrame(R, columns='id road title dtype start end project_end periods text blocked future length lon lat'.split()); print('Autobahn', len(q), q.dtype.value_counts().to_dict())
+    tt = q.title + ' | ' + q.text                             # the title is often the name of the section only; the last line of the text says what is done
+    br = tt.str.contains(r'(?<!zeichen)(?<!schilder)brück|\bBW ?\w*\d|\bBW\b|Bauwerk|\bTB\b|tunnel|Überführung|Unterführung|Durchlass|Durchläss|Fahrbahnüberg', case=False)
+    pv = tt.str.contains(r'(?<!neben der )(?<!neben )(?<!richtungs)Fahrbahn(?!absenk|verbreit|überg|teiler|markier)|Deckenern|Deckensan|Deckschicht|Decke\b|Asphalt(?!misch)|Beton(?!schutz|gleit)|Belag|Grunderneuerung|Grundhaft|Oberbau', case=False) | tt.str.contains(r'\bDE\b')
     d = pd.DataFrame(dict(work_id=['DE-' + str(i) for i in q.id.str.replace('--vi-', '-', regex=False)], road=q.road, kind=np.select([br & pv, br, pv], ['pavement and structure', 'structure', 'pavement'], 'other'), source_type=q.dtype, description=q.title, owner='Die Autobahn GmbH des Bundes', start=q.start, end=q.end, date_precision='minute', status=np.where(q.future, 'planned', 'under way'),
-        closure=q.dtype.map({'CLOSURE_ENTRY_EXIT': 'slip road closed', 'CLOSURE': 'full carriageway', 'CLOSURE_LOAD_VZ_3_5': 'closed to vehicles over 3.5 t', 'CLOSURE_LOAD_VZ_16': 'closed to vehicles over 16 t'}).fillna('unknown'), detour='not recorded', site_key=q.id.str.split('--').str[0], length_m=q.length, source_id='autobahn_api', lon=pd.to_numeric(q.lon), lat=pd.to_numeric(q.lat)))
-    DE = fin(d, 'DE').drop_duplicates('work_id'); save(DE, 'works', 'DE', ('nuts3', 'start')); print(DE.kind.value_counts().to_dict(), DE.closure.value_counts().to_dict())
+        closure=q.dtype.map({'CLOSURE_ENTRY_EXIT': 'slip road closed', 'CLOSURE': 'full carriageway', 'CLOSURE_LOAD_VZ_3_5': 'closed to vehicles over 3.5 t', 'CLOSURE_LOAD_VZ_16': 'closed to vehicles over 16 t'}).fillna('unknown'), detour='not recorded', site_key=q.id.str.split('--').str[0], length_m=q.length, source_id='autobahn_api', lon=pd.to_numeric(q.lon), lat=pd.to_numeric(q.lat), periods=pd.array(pd.to_numeric(q.periods), dtype='Int32'), status_source=np.where(q.future, 'future', 'current')))
+    DE = fin(d, 'DE'); DE['project_end'] = q.project_end.values; DE = DE.drop_duplicates('work_id'); save(DE, 'works', 'DE', ('nuts3', 'start')); print(DE.kind.value_counts().to_dict(), DE.closure.value_counts().to_dict())
 else: save(NL.iloc[:0], 'works', 'DE', ('nuts3', 'start'))        # an empty table with the same fields

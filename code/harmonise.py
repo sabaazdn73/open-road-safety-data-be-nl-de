@@ -1,9 +1,10 @@
 # Gives every table the same fields, in the same order and with the same types, in each country. Runs after all tables and clusters are written.
-# Usage: python harmonise.py
+# Usage: python harmonise.py [table ...]      without names: all tables and clusters
 # A field that a country does not have is empty there. Text with few different values is stored as a dictionary, other text as a string, whole numbers as integers that can be empty.
 from common import *
-def kind(s):
+def kind(s, a=None):
     if s.isna().all(): return ('empty', 0)
+    if a is not None and pa.types.is_integer(a): return ('int', a.bit_width, int(np.abs(s.dropna().astype('int64')).max()))      # whole numbers with empty cells are read as floats when the file has no note of pandas
     t = str(s.dtype)
     if t == 'category': return ('cat', 0)
     if t in ('object', 'string', 'str'): return ('str', 0)
@@ -27,9 +28,10 @@ def arrow(s, t):
     if t == 'float64': return pa.array(s.astype('float64'), pa.float64())
     if t == 'boolean': return pa.array(s.astype('boolean'), pa.bool_())
 def run(files, rows=50000):
-    d = {f: pd.read_parquet(f) for f in files}; cols = []
+    d = {f: pd.read_parquet(f) for f in files}; A_ = {f: {x.name: x.type for x in pq.read_schema(f)} for f in files}; cols = []
     for q in sorted(d.values(), key=lambda q: -q.shape[1]): cols += [k for k in q.columns if k not in cols]
-    T = {k: target([kind(q[k]) for q in d.values() if k in q]) for k in cols}; bad = [k for k, t in T.items() if t is None]
+    late = ('length_with_ramps_km', 'complex_id'); cols = [k for k in cols if k not in late] + [k for k in cols if k in late]      # fields of version 1.5.0 stay behind those of 1.4.0
+    T = {k: target([kind(q[k], A_[f][k]) for f, q in d.items() if k in q]) for k in cols}; bad = [k for k, t in T.items() if t is None]
     for f, q in d.items():
         n = len(q); A = []
         for k in cols:
@@ -41,5 +43,6 @@ def run(files, rows=50000):
     return len(cols), bad
 G = [[f'{OUT}data/{t}/{c}.parquet' for c in ('BE', 'NL', 'DE') if os.path.exists(f'{OUT}data/{t}/{c}.parquet')] for t in sorted(os.listdir(OUT + 'data')) if os.path.isdir(OUT + 'data/' + t)]
 G += [[f'{OUT}clusters/{k}_{c}.parquet' for c in ('BE', 'NL', 'DE')] for k in ('bridges', 'bridge_members', 'roads')]
+if sys.argv[1:]: G = [g for g in G if os.path.basename(os.path.dirname(g[0])) in sys.argv[1:] or os.path.basename(g[0])[:-11] in sys.argv[1:]]
 for g in G:
     n, bad = run(g, 100000 if 'bridge_members' in g[0] else 50000); print(os.path.basename(os.path.dirname(g[0])) if '/data/' in g[0] else os.path.basename(g[0])[:-11], len(g), 'files', n, 'fields', ('; mixed kinds: ' + ', '.join(bad)) if bad else '', flush=True)

@@ -1,6 +1,6 @@
 # Checks
 
-Run on 24 December 2026. 184 of 184 checks have the expected value.
+Run on 24 December 2026. 213 of 213 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -8,8 +8,8 @@ Run on 24 December 2026. 184 of 184 checks have the expected value.
 | Netherlands, crashes of 2022 as in the web service of Rijkswaterstaat | 122036 | 122036 | yes |
 | Netherlands, crashes of 2023 as in the web service of Rijkswaterstaat | 134005 | 134005 | yes |
 | Netherlands, crashes of 2024 as in the web service of Rijkswaterstaat | 126380 | 126380 | yes |
-| Germany, bridge parts as in the file of BASt | 52553 | 52553 | yes |
-| Germany, parts per class of the condition mark as counted from the class field of the source | [3672, 8636, 25823, 12152, 2065, 205] | [3672, 8636, 25823, 12152, 2065, 205] | yes |
+| Germany, bridge parts as in the files of BASt (52,625 of the csv file of March 2026 and 160 that stand only in the older layer) | 52785 | 52785 | yes |
+| Germany, parts per class of the condition mark as in the files of the source | [3590, 8527, 26052, 12298, 2108, 210] | [3590, 8527, 26052, 12298, 2108, 210] | yes |
 | Belgium, limit signs of AWV: 14,144 rows of the server without 46 rows that it gives twice; signs C21 to C29 of Brussels | [14098, 481] | [14098, 481] | yes |
 | bridges BE, keys that occur twice | 0 | 0 | yes |
 | bridges NL, keys that occur twice | 0 | 0 | yes |
@@ -46,20 +46,20 @@ Run on 24 December 2026. 184 of 184 checks have the expected value.
 | crashes BE, link that is not in links | 0 | 0 | yes |
 | bridge clusters BE, members without a cluster | 0 | 0 | yes |
 | bridge clusters BE, records that are not in their table | 0 | 0 | yes |
-| bridges BE, records with coordinates in exactly one cluster | 6388 | 6388 | yes |
-| bridge clusters BE, sum of crashes equals the list of members | 20178 | 20178 | yes |
+| bridges BE, records in more than one cluster, records with coordinates in no cluster, and records without coordinates in a cluster (Germany: 37 parts that follow their structure number) | [0, 0, 0] | [0, 0, 0] | yes |
+| bridge clusters BE, sum of crashes equals the list of members | 20173 | 20173 | yes |
 | counts NL, values without a counting place | 0 | 0 | yes |
 | crashes NL, link that is not in links | 0 | 0 | yes |
 | bridge clusters NL, members without a cluster | 0 | 0 | yes |
 | bridge clusters NL, records that are not in their table | 0 | 0 | yes |
-| bridges NL, records with coordinates in exactly one cluster | 9605 | 9605 | yes |
-| bridge clusters NL, sum of crashes equals the list of members | 186051 | 186051 | yes |
+| bridges NL, records in more than one cluster, records with coordinates in no cluster, and records without coordinates in a cluster (Germany: 37 parts that follow their structure number) | [0, 0, 0] | [0, 0, 0] | yes |
+| bridge clusters NL, sum of crashes equals the list of members | 146083 | 146083 | yes |
 | counts DE, values without a counting place | 0 | 0 | yes |
 | crashes DE, link that is not in links | 0 | 0 | yes |
 | bridge clusters DE, members without a cluster | 0 | 0 | yes |
 | bridge clusters DE, records that are not in their table | 0 | 0 | yes |
-| bridges DE, records with coordinates in exactly one cluster | 53753 | 53753 | yes |
-| bridge clusters DE, sum of crashes equals the list of members | 134840 | 134840 | yes |
+| bridges DE, records in more than one cluster, records with coordinates in no cluster, and records without coordinates in a cluster (Germany: 37 parts that follow their structure number) | [0, 0, 37] | [0, 0, 37] | yes |
+| bridge clusters DE, sum of crashes equals the list of members | 134865 | 134865 | yes |
 | bridges BE, places outside the box of the country | 0 | 0 | yes |
 | bridges NL, places outside the box of the country | 0 | 0 | yes |
 | bridges DE, places outside the box of the country | 0 | 0 | yes |
@@ -110,36 +110,36 @@ Run on 24 December 2026. 184 of 184 checks have the expected value.
 | transport_routes, fields or types that differ between the countries | 0 | 0 | yes |
 | works, fields or types that differ between the countries | 0 | 0 | yes |
 | bridge clusters, fields or types that differ between the countries | 0 | 0 | yes |
-| regions.csv, sum of bridges equals the rows of the tables with a region | 69746 | 69746 | yes |
+| regions.csv, sum of bridges equals the rows of the tables with a region | 69692 | 69692 | yes |
 | regions.csv, sum of works equals the rows of the tables with a region | 760157 | 760157 | yes |
 | regions.csv, sum of crashes equals the rows of the tables with a region | 3783471 | 3783471 | yes |
-| regions.csv, sum of count_sites equals the rows of the tables with a region | 22753 | 22753 | yes |
+| regions.csv, sum of count_sites equals the rows of the tables with a region | 22783 | 22783 | yes |
 | regions.csv, sum of limit_signs equals the rows of the tables with a region | 30513 | 30513 | yes |
 | regions.csv, sum of pavement_surface equals the rows of the tables with a region | 215683 | 215683 | yes |
 | regions.csv, sum of road_segments equals the rows of the tables with a region | 2239071 | 2239071 | yes |
 | regions.csv, sum of transport_routes equals the rows of the tables with a region | 111043 | 111043 | yes |
 | regions.csv, sum of cycle_paths equals the rows of the tables with a region | 60229 | 60229 | yes |
 | regions.csv, sum of road_features equals the rows of the tables with a region | 64013 | 64013 | yes |
-| regions.csv, sum of structures equals the rows of the tables with a region | 8563 | 8563 | yes |
-| regions.csv, sum of bridges and other structures equals the cluster files | 55035 | 55035 | yes |
+| regions.csv, sum of structures equals the rows of the tables with a region | 8713 | 8713 | yes |
+| regions.csv, sum of bridges and other structures equals the cluster files | 54389 | 54389 | yes |
 | bridge clusters BE, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
 | bridge clusters BE, clusters without a structure group | 0 | 0 | yes |
 | bridge clusters NL, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
 | bridge clusters NL, clusters without a structure group | 0 | 0 | yes |
 | bridge clusters DE, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
 | bridge clusters DE, clusters without a structure group | 0 | 0 | yes |
-| works BE, records of AWV with lanes closed and with the full carriageway closed, as recounted from the source file | [20534, 12772] | [20534, 12772] | yes |
+| works BE, records of AWV with lanes closed and with the full carriageway closed, as recounted from the source file | [20678, 12441] | [20678, 12441] | yes |
 | bridge clusters BE, member records that are missing from their table | 0 | 0 | yes |
 | bridge clusters NL, member records that are missing from their table | 0 | 0 | yes |
 | bridge clusters DE, member records that are missing from their table | 0 | 0 | yes |
 | crashes BE, hours outside 0 to 23 (the source writes 99 for an unknown hour) | 0 | 0 | yes |
-| bridges DE, parts of the file of BASt whose width differs more than 31% from area / length | 0 | 0 | yes |
+| bridges DE, parts whose width differs more than 31% from area / length (values of the source, see README) | 820 | 820 | yes |
 | bridges DE, years of the last inspection after 2026 | 0 | 0 | yes |
 | works BE, records with coordinates that lie in no region (18 such points outside Belgium or off the coast are removed) | 0 | 0 | yes |
 | works BE, periods that end after 2035 (3,347 of them in 2099, a placeholder of the source) | 3418 | 3418 | yes |
-| region_groups.csv, totals of level 0 equal the totals of regions.csv | [69746, 760157, 3783471, 4357080] | [69746, 760157, 3783471, 4357080] | yes |
-| region_groups.csv, totals of level 1 equal the totals of regions.csv | [69746, 760157, 3783471, 4357080] | [69746, 760157, 3783471, 4357080] | yes |
-| region_groups.csv, totals of level 2 equal the totals of regions.csv | [69746, 760157, 3783471, 4357080] | [69746, 760157, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 0 equal the totals of regions.csv | [69692, 760157, 3783471, 4357080] | [69692, 760157, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 1 equal the totals of regions.csv | [69692, 760157, 3783471, 4357080] | [69692, 760157, 3783471, 4357080] | yes |
+| region_groups.csv, totals of level 2 equal the totals of regions.csv | [69692, 760157, 3783471, 4357080] | [69692, 760157, 3783471, 4357080] | yes |
 | regions.csv, names of the upper levels that differ from region_groups.csv | 0 | 0 | yes |
 | count_sites BE, permanent loops of AWV with coordinates | 1025 | 1025 | yes |
 | counts_hourly BE, rows without a counting place | 0 | 0 | yes |
@@ -156,15 +156,15 @@ Run on 24 December 2026. 184 of 184 checks have the expected value.
 | limit_signs, dates of placing after 22 December 2026 | 0 | 0 | yes |
 | bridge clusters BE, limits of signs that differ from the lowest plausible sign within 100 m | 0 | 0 | yes |
 | bridge clusters NL, limits of signs that differ from the lowest plausible sign within 100 m | 0 | 0 | yes |
-| road clusters NL, national roads not written with three digits, and provincial roads with counting places | [0, 229] | [0, 229] | yes |
+| road clusters NL, national roads not written with three digits, and provincial roads with counting places | [0, 231] | [0, 231] | yes |
 | road clusters BE, roads of 0.5 km or longer without a crash rate | 0 | 0 | yes |
-| regions.csv, bridges restricted or closed against the bridge clusters | 2954 | 2954 | yes |
+| regions.csv, bridges restricted or closed against the bridge clusters | 2949 | 2949 | yes |
 | regions.csv, safety measures against the table | 888 | 888 | yes |
 | bridge clusters DE, clusters with parts of BASt and no structure number, and clusters whose last inspection is older than that of a part | [0, 0] | [0, 0] | yes |
 | works, periods that are over and have another status than period over (GIPOD and the Netherlands) | [0, 0] | [0, 0] | yes |
 | works BE, numbers of GIPOD that hold the placeholder -1 | 0 | 0 | yes |
 | works BE (GIPOD), points more than 100 m and more than 1 km from their own outline (long or curved outlines, whose centre lies outside them) | [2664, 255] | [2664, 255] | yes |
-| works sites BE, sites and their codes (the codes do not change between versions) | [603084, 1] | [603084, 1] | yes |
+| works sites BE, sites and their codes (the codes do not change between versions) | [603132, 1] | [603132, 1] | yes |
 | bridges, sizes of zero (length, width, area) | 0 | 0 | yes |
 | bridges DE, values of strengthening in German | 0 | 0 | yes |
 | counts BE, means over 0 days | [0, 0] | [0, 0] | yes |
@@ -187,19 +187,50 @@ Run on 24 December 2026. 184 of 184 checks have the expected value.
 | bridge clusters BE, clusters whose field sources differs from the sources of their records | 0 | 0 | yes |
 | bridge clusters NL, clusters whose field sources differs from the sources of their records | 0 | 0 | yes |
 | bridge clusters DE, clusters whose field sources differs from the sources of their records | 0 | 0 | yes |
+| crashes NL, names of municipalities with broken letters | 0 | 0 | yes |
+| crashes BE and NL, rows where car is empty although the road users are known, or the reverse | [0, 0] | [0, 0] | yes |
+| crashes BE, crashes on points that stand for a whole municipality, and those of them with a link or a road | [1315, 0] | [1315, 0] | yes |
+| compiled/default_points_statbel.csv, points and sum of their crashes | [144, 1315] | [144, 1315] | yes |
+| crashes NL, crashes on a junction, a hectometre post and the middle of a road segment (together the level exact of BRON, 954,234) | [268986, 356764, 328484] | [268986, 356764, 328484] | yes |
+| crashes NL, crashes with the length of their road segment, and those on a segment longer than 200 m with a link | [328484, 0] | [328484, 0] | yes |
+| counts BE and counts_hourly BE, rows of loops that counted wrongly | [43, 249] | [43, 249] | yes |
+| road_segments BE, motorways of Flanders without separate carriageways | 0 | 0 | yes |
+| road_segments, rows marked as not plausible (speed, width, limits) | [1415, 1547, 18] | [1415, 1547, 18] | yes |
+| road clusters BE, roads longer without ramps than with them | 0 | 0 | yes |
+| road clusters DE, rows without a number (A 0, B 0) | 0 | 0 | yes |
+| bridges NL, outlines of KernGIS: 5,764 of the kinds that are read are 5,612 in bridges, 150 in structures and 2 exact copies | [5612, 150] | [5612, 150] | yes |
+| bridge codes of version 1.4.0 that are neither a cluster nor in the list of old codes, new codes of that list that are no cluster, and codes no longer used per country | [0, 0, 8, 760, 0] | [0, 0, 8, 760, 0] | yes |
+| bridge clusters BE, complex_id that is no cluster or belongs to another complex | 0 | 0 | yes |
+| bridge clusters NL, complex_id that is no cluster or belongs to another complex | 0 | 0 | yes |
+| bridge clusters DE, complex_id that is no cluster or belongs to another complex | 0 | 0 | yes |
+| bridge clusters NL, clusters with structure codes of two complexes | 0 | 0 | yes |
+| bridge clusters DE, clusters whose load index is not the worst of their parts | 0 | 0 | yes |
+| works BE, records of GIPOD with narrowed lanes, and records where the closure and the effect in the source disagree | [379904, 0] | [379904, 0] | yes |
+| works BE, records of AWV with narrowed lanes | 1118 | 1118 | yes |
+| descriptions of works of AWV and of pavement works that still hold a name, a telephone number, an e-mail address or a login by the rule of persons.py | [0, 0] | [0, 0] | yes |
+| counts, volumes marked as not plausible and as doubtful (BE, NL, DE), and hourly means | [[43, 346], [0, 7], [0, 0], [249, 216]] | [[43, 346], [0, 7], [0, 0], [249, 216]] | yes |
+| works BE, records of GIPOD without dates, with the status no dates, and without an owner | [299, 299, 0] | [299, 299, 0] | yes |
+| works NL, records per closure | [4193, 2922, 758, 596, 482, 245, 35] | [4193, 2922, 758, 596, 482, 245, 35] | yes |
+| works, records with a detour that do not say for whom, and records whose kind from the text repeats the kind | [0, 0] | [0, 0] | yes |
+| detours BE, lines of works sites without a period, lines of cancelled works, and lines whose period belongs to another site | [1708, 1708, 0] | [1708, 1708, 0] | yes |
+| pavement_surface, dates of laying in Belgium, and dates known to the day and to the year in the Netherlands | [47, 73531, 34917] | [47, 73531, 34917] | yes |
+| works sites BE, sites with narrowed lanes only, sites that repeat another one, and sites with places more than 1 km apart | [338794, 1108, 2558] | [338794, 1108, 2558] | yes |
+| pavement_works BE, rows per class (renewal, local repair) | [374, 299] | [374, 299] | yes |
 | all tables, sources without a row in CATALOGUE.csv | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
 
+Crashes of Belgium on points that stand for a whole municipality are not counted as located.
+
 | Year | BE | NL | DE |
 |---|---|---|---|
-| 2016 |  | 100.0% of 124,992 |  |
-| 2017 | 84.7% of 38,025 | 100.0% of 123,930 | 100.0% of 195,229 |
-| 2018 | 83.2% of 38,453 | 100.0% of 128,225 | 100.0% of 211,868 |
-| 2019 | 82.8% of 37,719 | 100.0% of 134,617 | 100.0% of 268,370 |
-| 2020 | 81.0% of 30,251 | 100.0% of 103,578 | 100.0% of 237,994 |
+| 2016 |  | 97.6% of 124,992 |  |
+| 2017 | 84.7% of 38,025 | 98.3% of 123,930 | 100.0% of 195,229 |
+| 2018 | 83.2% of 38,453 | 97.0% of 128,225 | 100.0% of 211,868 |
+| 2019 | 82.8% of 37,719 | 99.8% of 134,617 | 100.0% of 268,370 |
+| 2020 | 81.0% of 30,251 | 99.1% of 103,578 | 100.0% of 237,994 |
 | 2021 | 81.7% of 34,660 | 100.0% of 114,219 | 100.0% of 238,826 |
-| 2022 | 95.3% of 37,650 | 100.0% of 122,036 | 100.0% of 256,492 |
+| 2022 | 93.5% of 37,650 | 99.9% of 122,036 | 100.0% of 256,492 |
 | 2023 | 96.8% of 36,858 | 100.0% of 134,005 | 100.0% of 269,048 |
-| 2024 | 94.1% of 35,932 | 100.0% of 126,380 | 100.0% of 268,519 |
-| 2025 | 98.0% of 36,967 | 100.0% of 125,621 | 100.0% of 273,007 |
+| 2024 | 94.1% of 35,932 | 99.9% of 126,380 | 100.0% of 268,519 |
+| 2025 | 96.3% of 36,967 | 99.7% of 125,621 | 100.0% of 273,007 |

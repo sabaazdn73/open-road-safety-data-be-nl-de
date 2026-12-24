@@ -2,7 +2,7 @@
 # Usage: python add_counts.py (after counts.py, or on the published files)
 from common import *
 S, C = {k: [] for k in ('NL', 'DE')}, {k: [] for k in ('NL', 'DE')}
-VC = ['site_id', 'year', 'month', 'day', 'quantity', 'value', 'period', 'directions', 'method', 'days_counted', 'note']
+VC = ['site_id', 'year', 'month', 'day', 'quantity', 'value', 'period', 'directions', 'method', 'days_counted', 'note', 'value_plausible']; NS = ['moved_m', 'note', 'same_counter_as']      # fields of count_sites since version 1.5.0
 NEW_ = {'bast_counts', 'utrecht_counts', 'flevoland_counts', 'overijssel_counts', 'zeeland_counts'}
 def site(cc, **k): S[cc].append(pd.DataFrame(k))
 def cnt(cc, **k): C[cc].append(pd.DataFrame(k).reindex(columns=VC))
@@ -12,9 +12,12 @@ def mids(w, crs):
     g = shapely.force_2d(shapely.from_wkt(w)); m = shapely.line_interpolate_point(shapely.line_merge(g), .5, normalized=True); m = np.where(shapely.is_empty(m) | shapely.is_missing(m), shapely.centroid(g), m); return to_wgs(shapely.get_x(m), shapely.get_y(m), crs)
 # Germany: permanent counters on motorways and federal roads, 2003 to 2025. DTV_Kfz_MobisSo_Q: all days, both directions; DTV_SV_MobisSo_Q: heavy vehicles; vT_MobisSo: days counted in full; Anmerkungen: remarks of BASt
 q = pd.read_csv(ADD + 'Zeitreihe.csv', sep=';', encoding='latin1', dtype=str); q['Jahr'] = q.Jahr.str.strip().astype(int); num = lambda s: pd.to_numeric(s.str.replace('.', '', regex=False).str.replace(',', '.', regex=False), errors='coerce'); q['id'] = 'DE-B' + q.DZ_Nr; q = q.sort_values(['id', 'Jahr'])
-u = q.drop_duplicates('id', keep='last'); site('DE', site_id=u.id.values, name=u.DZ_Name.str.strip().values, road=(u.Str_Kl + u.Str_Nr + u.Str_Zus.fillna('')).values, direction='both', lon=num(u.Koor_WGS84_E).round(6).values, lat=num(u.Koor_WGS84_N).round(6).values, source_id='bast_counts')
+u = q.drop_duplicates('id', keep='last')
+q['rd'] = q.Str_Kl + q.Str_Nr + q.Str_Zus.fillna(''); q['e_'], q['n_'] = num(q.Koor_UTM32_E), num(q.Koor_UTM32_N); far = lambda g: max((np.hypot(a - c, b - d) for a, b in g for c, d in g), default=0.)
+mv = q[q.e_.notna()].drop_duplicates(['id', 'e_', 'n_']).groupby('id')[['e_', 'n_']].apply(lambda g: far(list(g.itertuples(index=False, name=None)))).round(0); mv = mv.where(mv > 200); er = q.groupby('id').rd.agg(lambda s: ', '.join(k for k in dict.fromkeys(s) if k != s.iloc[-1]))      # the place and the road are those of the last year; a counter can have moved
+site('DE', site_id=u.id.values, name=u.DZ_Name.str.strip().values, road=(u.Str_Kl + u.Str_Nr + u.Str_Zus.fillna('')).values, direction='both', lon=num(u.Koor_WGS84_E).round(6).values, lat=num(u.Koor_WGS84_N).round(6).values, source_id='bast_counts', moved_m=u.id.map(mv).values, note=u.id.map(er).map(lambda v: f'road number in earlier years: {v}' if v else None).values)
 for col, lab in (('DTV_Kfz_MobisSo_Q', 'motor vehicles per day'), ('DTV_SV_MobisSo_Q', 'heavy vehicles per day')):
-    v = num(q[col]); m = v > 0; cnt('DE', site_id=q.id[m], year=q.Jahr[m], quantity=lab, value=v[m], period='mean of all days of the year', directions='both', method='permanent counter', days_counted=num(q.vT_MobisSo)[m], note=q.Anmerkungen[m].str.strip())
+    v = num(q[col]); m = v > 0; cnt('DE', site_id=q.id[m], year=q.Jahr[m], quantity=lab, value=v[m], period='mean of all days of the year', directions='both', method='permanent counter', days_counted=num(q.vT_MobisSo)[m].where(lambda x: x > 0), note=q.Anmerkungen[m].str.strip())
 # Netherlands: Utrecht 2022. The source gives the mean hour of a working day; its record says that the value of a day is this mean times 24
 q = pd.read_csv(ADD + 'Intensiteiten_beide_richtingen_weekdag.csv'); g = [c for c in q if q[c].astype(str).str.match(r'^(MULTI)?LINESTRING').any()][0]; lon, lat = mids(q[g], RD); q['id'] = 'NL-U' + q.OBJECTID.astype(str)
 site('NL', site_id=q.id.values, name=(q.STT_NAAM.fillna('') + ', ' + q.VAN_ZIJWEG.fillna('') + ' to ' + q.NAAR_ZIJWEG.fillna('')).str.strip(', ').values, road=q.WEGNR.values, direction='both', lon=lon, lat=lat, source_id='utrecht_counts')
@@ -30,11 +33,12 @@ site('NL', site_id=q.id.values, name=q.WEGVAK.values, road=q.WEGNR.values, direc
 for k in range(1, 6):
     for col, lab, per in (('WEEK', 'motor vehicles per day', 'mean of all days of the week'), ('VRACHT', 'heavy vehicles per day', 'mean of the working days of the year')): v = pd.to_numeric(q[f'{col}{k}'], errors='coerce'); m = v > 0; cnt('NL', site_id=q.id[m], year=2026 - k, quantity=lab, value=v[m], period=per, directions='both', method='observed', note=f'year number {k} of the source, read as {2026 - k}: with this order the change from year to year follows the counts of Flevoland and Zeeland')
 # Zeeland: points for 2010 to 2022, lines for 2023 to 2025. The totals of the lines are given in hundredths: divided by 100 they equal the values of the points of the same place and year
-q = pd.read_csv(ADD + 'geocst_vrkteljarvpn.csv'); q = q[q.jaar <= 2022].drop_duplicates(['id', 'jaar']); p = shapely.from_wkt(q['shape']); q['lon'], q['lat'] = to_wgs(shapely.get_x(p), shapely.get_y(p), RD); q['sid'] = 'NL-S' + q.id.astype('category').cat.codes.astype(str); u = q.drop_duplicates('sid', keep='first')
-site('NL', site_id=u.sid.values, name=u.straatnaam.values, road=u.wegnr.values, direction='both', lon=u.lon.values, lat=u.lat.values, source_id='zeeland_counts')
+q = pd.read_csv(ADD + 'geocst_vrkteljarvpn.csv'); late = q[q.jaar >= 2023]; q = q[q.jaar <= 2022].drop_duplicates(['id', 'jaar']); p = shapely.from_wkt(q['shape']); q['lon'], q['lat'] = to_wgs(shapely.get_x(p), shapely.get_y(p), RD); q['sid'] = 'NL-S' + q.id.astype('category').cat.codes.astype(str); u = q.drop_duplicates('sid', keep='first'); pid = dict(zip(u.id, u.sid)); no9 = lambda s: s.astype(str).where(s.astype(str) != '9999')      # 9999 stands for a road without a number
+site('NL', site_id=u.sid.values, name=u.straatnaam.values, road=no9(u.wegnr).values, direction='both', lon=u.lon.values, lat=u.lat.values, source_id='zeeland_counts')
 cnt('NL', site_id=q.sid, year=q.jaar, quantity='motor vehicles per day', value=q.gem_frq_weekdgn.round(0), period='mean of all days of the week', directions='both', method='observed')
 q = pd.read_csv(ADD + 'geocst_vrktellinjarvln.csv'); q = q[q.voertuig_type == 'motorvoertuigen'].drop_duplicates(['wegvak_id', 'jaar']); lon, lat = mids(q['shape'], RD); q['lon'], q['lat'] = lon, lat; q['sid'] = 'NL-SL' + q.wegvak_id.astype(str); u = q.drop_duplicates('sid')
-site('NL', site_id=u.sid.values, name=u.straatnaam.values, road=u.wegnr.values, direction='both', lon=u.lon.values, lat=u.lat.values, source_id='zeeland_counts')
+hm_ = lambda s: pd.to_numeric(s.astype(str).str.replace(',', '.').str.extract(r'([0-9.]+)')[0], errors='coerce').round(2); e = q.assign(h=hm_(q.hm)).merge(late.assign(h=hm_(late.hm)), left_on=['wegnr', 'h', 'jaar'], right_on=['wegnr', 'h', 'jaar'], suffixes=('', '_p')); e = e[(e.weekdag_totaal / 100 / e.gem_frq_weekdgn - 1).abs() < .005]; e['p'] = e.id_p.map(pid); e = e[e.p.notna()].drop_duplicates('sid').drop_duplicates('p'); SAME = {**dict(zip(e.sid, e.p)), **dict(zip(e.p, e.sid))}; print('Zeeland, points and sections of one counter', len(e))      # the file of the points gives the same volume for the same road, hectometre and year
+site('NL', site_id=u.sid.values, name=u.straatnaam.values, road=no9(u.wegnr).values, direction='both', lon=u.lon.values, lat=u.lat.values, source_id='zeeland_counts')
 for v, lab in ((q.weekdag_totaal, 'motor vehicles per day'), (q.weekdag_560_1220 + q.weekdag_groter_1220, 'vehicles longer than 5.6 m per day')): cnt('NL', site_id=q.sid, year=q.jaar, quantity=lab, value=(v / 100).round(0), period='mean of all days of the week', directions='both', method='observed', note=np.where(q.jaar == 2023, 'the values of 2023 are low against 2022 and 2024 on part of the sections, compare before use', None))
 for c in S:
     o = pd.read_parquet(f'{OUT}data/count_sites/{c}.parquet'); s = pd.concat(S[c], ignore_index=True); s = s[np.isfinite(s.lon) & np.isfinite(s.lat)]
@@ -43,7 +47,11 @@ for c in S:
     v = pd.concat(C[c], ignore_index=True); v = v[v.value.notna() & v.site_id.isin(s.site_id)].merge(s[['site_id', 'nuts3', 'source_id']], on='site_id'); assert not v.duplicated(['site_id', 'year', 'quantity']).any(), c
     s = s.merge(v.groupby('site_id').agg(first_year=('year', 'min'), last_year=('year', 'max'), values=('value', 'size')).reset_index(), on='site_id', how='inner')
     o = o[~o.source_id.astype(str).isin(NEW_)]; p = pd.read_parquet(f'{OUT}data/counts/{c}.parquet'); p = p[~p.source_id.astype(str).isin(NEW_)]; print(c, 'before', len(o), len(p), 'added', len(s), len(v), s.source_id.value_counts().to_dict())
-    j = lambda a, b: pd.concat([a.astype({k: object for k in a if str(a[k].dtype) == 'category'}), b.reindex(columns=list(a.columns) + [k for k in b if k not in a and k in VC])], ignore_index=True)
-    s = j(o, s); v = j(p, v); v['year'] = v.year.astype('int16')
+    j = lambda a, b: pd.concat([a.astype({k: object for k in a if str(a[k].dtype) == 'category'}), b.reindex(columns=list(a.columns) + [k for k in b if k not in a and k in VC + NS])], ignore_index=True)
+    s = j(o, s); v = j(p, v); v['year'] = v.year.astype('int16'); s['same_counter_as'] = s.site_id.map(SAME)
+    if c == 'DE':      # the census of North Rhine-Westphalia took over counters of BASt: same road, within 2 km, and the same volumes of all and of heavy vehicles in 2021
+        w = v[(v.year == 2021) & v.quantity.isin(['motor vehicles per day', 'heavy vehicles per day'])].pivot_table(index='site_id', columns='quantity', values='value').dropna(); z = s[s.site_id.isin(w.index)].copy(); z['m'], z['h'] = (z.site_id.map(w[k]) for k in ('motor vehicles per day', 'heavy vehicles per day')); e = z[z.source_id == 'bast_counts'].merge(z[z.source_id == 'nrw_census_2021'], on=['road', 'm', 'h'], suffixes=('', '_n'))
+        e['d'] = np.hypot((e.lon - e.lon_n) * 70500, (e.lat - e.lat_n) * 111200); e = e[e.d < 2000].sort_values('d'); s['same_counter_as'] = s.site_id.map({**dict(zip(e.site_id[::-1], e.site_id_n[::-1])), **dict(zip(e.site_id_n[::-1], e.site_id[::-1]))}); print('counters of BASt that are also in the census', e.site_id.nunique(), 'sections', e.site_id_n.nunique())
+    s = s.reindex(columns=[k for k in s if k not in NS] + NS); v = v.reindex(columns=[k for k in v if k != 'value_plausible'] + ['value_plausible'])
     for k in ('month', 'days_counted'): v[k] = pd.to_numeric(v[k]).round().astype('Int32')
     save(s, 'count_sites', c); save(v, 'counts', c, ('nuts3', 'site_id', 'year'))

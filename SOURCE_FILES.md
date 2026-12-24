@@ -83,3 +83,20 @@ These files are in raw/added_2026_12/. The addresses are those from which the fi
 The steps add_counts.py and add_points.py read a table, take out the rows of their own sources and add them again, so they can run on the published files without the older source files.
 
 The rebuild from the source files was run on one machine. It has not been repeated on a second machine yet.
+
+## Files read in addition since version 1.5.0
+
+| Script | File under raw/ | Note |
+|---|---|---|
+| bridges.py | added_2026_12/Brueckenstatistik-csv.csv | https://www.bast.de/fokusbruecken (Brückenstatistik, csv file, "Stand: März 2026", 52,625 parts, CC BY 4.0, downloaded on 24 December 2026) |
+| outlines.py | raw_be_nl_de/nl_rws/kunstwerken_vlakken.csv | read by bridges.py, clusters_bridges.py and add_network.py |
+| outlines.py | raw_be_nl_de/be_grb/be_flanders_grb_bridges_and_municipalities_2026-12-22.json | read by clusters_bridges.py |
+| clusters_bridges.py | compiled/bridge_codes_1.4.0.parquet | part of this dataset: the cluster code of each bridge record in version 1.4.0. The script needs it to keep the codes |
+| crashes.py | nilu_adt_2026/belgium.parquet | distance of a point to the nearest road, for the points that stand for a municipality |
+| crashes.py | raw_be_nl_de/be_grb/be_flanders_grb_bridges_and_municipalities_2026-12-22.json | outlines of the municipalities of Flanders |
+| crashes.py | raw_be_nl_de/nl_bron/01-01-2016_31-12-2025.zip, also Netwerkgegevens/lijnlocaties.txt | length of the road segments |
+| add_roads.py | wegenregister/Wegenregister_Wegsegment_WFS_2026-12-16.geojson.gz | class and category of the segments |
+| modelled_against_counts.py | nilu_adt_2026/belgium.parquet and netherlands.parquet | |
+| other_tables.py | raw_be_nl_de/be_awv_flanders/Werf_Innames_part*.csv | key of the works period of each detour line |
+
+All tables of version 1.5.0 were computed again from the source files, the road links of the three countries included. other_tables.py reads data/works/BE.parquet, so it runs after works.py.
