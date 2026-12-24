@@ -1,3 +1,5 @@
+<img src="docs/logo.svg" alt="Arch bridge on pavement layers drawn as a data matrix" width="96">
+
 # Open road safety data for Belgium, the Netherlands and Germany
 
 Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 58 sources, in tables with the same fields in each country and joined per bridge, per road and per region. The dataset is meant for researchers and engineers who work on roads, road safety, pavements and bridges.
