@@ -1,0 +1,14 @@
+{
+  "name": "open-road-safety-data",
+  "description": "Open road safety data of Belgium, the Netherlands and Germany",
+  "owner": {
+    "name": "Saba Azadegan"
+  },
+  "plugins": [
+    {
+      "name": "open-road-safety-data-be-nl-de",
+      "source": "./",
+      "description": "Look up open records of bridges, road works, crashes, traffic counts, speed limits and pavements in Belgium, the Netherlands and Germany, with the source of every record."
+    }
+  ]
+}

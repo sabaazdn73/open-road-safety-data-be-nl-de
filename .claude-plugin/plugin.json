@@ -1,0 +1,14 @@
+{
+  "name": "open-road-safety-data-be-nl-de",
+  "displayName": "Open Road Safety Data: BE, NL, DE",
+  "version": "1.4.0",
+  "description": "Look up open records of bridges, road works, injury crashes, traffic counts, speed limits, road width, pavement surface and heavy transport routes in Belgium, the Netherlands and Germany, with the source and licence of every record.",
+  "author": {
+    "name": "Saba Azadegan",
+    "url": "https://github.com/sabaazdn73"
+  },
+  "homepage": "https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/",
+  "repository": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
+  "license": "MIT",
+  "keywords": ["road safety", "bridges", "crashes", "road works", "traffic counts", "pavement", "speed limits", "Belgium", "Netherlands", "Germany", "open data"]
+}
