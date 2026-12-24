@@ -109,6 +109,11 @@ ck('structures, nearest bridge clusters that do not exist', sum(int((~P('structu
 k_ = P('count_sites', 'DE', columns=['source_id']); ck('count_sites DE, permanent counters of BASt with a value (the file names 2,523 counters)', int((k_.source_id == 'bast_counts').sum()), 2430)
 v_ = P('counts', 'DE', columns=['site_id', 'year', 'quantity', 'value', 'source_id']); v_ = v_[v_.source_id == 'bast_counts'].pivot_table(index=['site_id', 'year'], columns='quantity', values='value', observed=True); ck('counts DE, years of a counter of BASt with more heavy vehicles than motor vehicles', int((v_['heavy vehicles per day'] > v_['motor vehicles per day']).sum()), 0)
 k_ = P('count_sites', 'NL', columns=['source_id']).source_id.astype(str).value_counts(); ck('count_sites NL, places of Utrecht, Flevoland, Overijssel and Zeeland with a value', [int(k_[x_]) for x_ in ('utrecht_counts', 'flevoland_counts', 'overijssel_counts', 'zeeland_counts')], [380, 190, 238, 288])
+for x_ in CC:
+    m_ = pd.read_parquet(f'{OUT}clusters/bridge_members_{x_}.parquet', columns=['cluster_id', 'table', 'record_id']); m_['table'] = m_.table.astype(str); m_['s'] = m_.table.map({'links': 'nilu_adt', 'crashes': {'BE': 'statbel_crashes', 'NL': 'bron', 'DE': 'unfallatlas'}[x_]}).astype(object)
+    for t_, k_ in KEYS.items():
+        if t_ not in ('links', 'crashes') and has(t_, x_): q_ = m_.table == t_; m_.loc[q_, 's'] = m_.record_id[q_].astype(str).map(P(t_, x_, columns=[k_, 'source_id']).drop_duplicates(k_).set_index(k_).source_id.astype(str)).values
+    g_ = m_[['cluster_id', 's']].drop_duplicates().sort_values(['cluster_id', 's']).groupby('cluster_id').s.agg('; '.join); h_ = pd.read_parquet(f'{OUT}clusters/bridges_{x_}.parquet', columns=['cluster_id', 'sources']).set_index('cluster_id').sources; ck(f'bridge clusters {x_}, clusters whose field sources differs from the sources of their records', int((g_.reindex(h_.index).values != h_.values).sum()), 0)
 c_ = pd.read_csv(OUT + 'CATALOGUE.csv', keep_default_na=False); ids_ = set()
 for f_ in glob.glob(OUT + 'data/*/*.parquet'):
     if 'source_id' in pq.read_schema(f_).names: ids_ |= set(pd.read_parquet(f_, columns=['source_id']).source_id.astype(str).unique())

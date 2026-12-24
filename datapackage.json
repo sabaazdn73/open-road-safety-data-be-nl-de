@@ -5003,8 +5003,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_BE.parquet",
-   "bytes": 320983,
-   "hash": "sha256:156ad64ca4076924ae85c4f6657aa96d2bfad908b3087f10d720df76ab87de42"
+   "bytes": 321007,
+   "hash": "sha256:97c3c11078d97f3a026983e5839001e94794d5f7fb43163de5ed00ac73661178"
   },
   {
    "name": "clusters_bridges_nl",
@@ -5355,8 +5355,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_NL.parquet",
-   "bytes": 443613,
-   "hash": "sha256:66711c0c669144c143daf18701da3f953d1c87e5ae81145ace98738e2136f4cc"
+   "bytes": 443878,
+   "hash": "sha256:cca8efb4a744522ff54da753c51207b160cbdc9fac84f3fa3807e0705127821f"
   },
   {
    "name": "clusters_bridges_de",

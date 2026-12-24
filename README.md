@@ -375,7 +375,7 @@ GitHub keeps every earlier state of the files in the history of the repository.
 
 ## Checks
 
-[CHECKS.md](CHECKS.md) lists 181 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
+[CHECKS.md](CHECKS.md) lists 184 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
 
 ## Limits
 
