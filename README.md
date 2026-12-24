@@ -2,7 +2,7 @@
 
 This plugin adds one skill to Claude. With it Claude can look up open road data of Belgium, the Netherlands and Germany and name the source of every number: bridges, road works, injury crashes, traffic counts, speed limits, road width, pavement surface, cycle paths, mass and height limits, and routes for exceptional transport.
 
-The data come from the public dataset [open-road-safety-data-be-nl-de](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de): 58 open sources in tables with the same fields in each country. The dataset is archived at Zenodo with the DOI [10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485), and a [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) shows the records.
+The data come from the public dataset [open-road-safety-data-be-nl-de](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de): open sources in tables with the same fields in each country. The dataset is archived at Zenodo with the DOI [10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485), and a [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) shows the records.
 
 ## What you can ask
 
@@ -13,7 +13,8 @@ The data come from the public dataset [open-road-safety-data-be-nl-de](https://g
 
 ## What the plugin does and does not do
 
-- It holds instructions and tables in text form. It has no program, no hook and no server.
+- It holds instructions in text form. It has no program, no hook and no server.
+- The descriptions of the tables, fields and sources are not in the plugin. Claude reads them from the public dataset, where they are published beside the data (datapackage.json and CATALOGUE.csv), so they always fit the version of the data.
 - Claude writes and runs a short piece of Python that is printed in the skill. It fetches Parquet files from raw.githubusercontent.com, compares each file with its published SHA-256 value and reads it. Files are between 0.01 and 87 MB.
 - It needs no account and no key. It reads no file of yours and sends no data of yours. The only requests are those for the files of the dataset, to GitHub.
 - It only reads. It changes nothing.
@@ -29,17 +30,17 @@ The plugin collects, stores and sends no personal data. The full text is in [PRI
 - "The files cannot be reached": allow network access to raw.githubusercontent.com for code that Claude runs.
 - "No module named pyarrow": the environment has no reader for Parquet files; ask Claude to add the Python libraries pandas and pyarrow.
 - "Differs from files.json": a new version is being published; try again later.
-- "No file": the table does not exist for this country; [tables.md](skills/open-road-safety-data/references/tables.md) lists what exists.
+- "No file": the table does not exist for this country; ask Claude which tables exist.
 
 ## Limits
 
 - The answers hold what the sources hold. An empty value means that the source gives none.
 - A link between a crash and a bridge, a road or a work is a relation in space and not a cause.
 - The lists of bridges differ in coverage between the countries, and the marks of condition have different scales.
-- The data were read on 22 and 24 December 2026. They are not live.
+- The data are not live. Each version has a date, which Claude names in the answer.
 
 ## Licence and contact
 
-The text and code of the plugin have the MIT licence. The data keep the terms of their sources, which are listed with holder, licence and address in [sources.md](skills/open-road-safety-data/references/sources.md).
+The text and code of the plugin have the MIT licence. The data keep the terms of their sources, which are listed with holder, licence and address in the [catalogue of the dataset](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CATALOGUE.csv).
 
 Maintained by Saba Azadegan, independent researcher. Errors and questions: [issues of the dataset](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/issues).
