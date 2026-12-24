@@ -14,7 +14,7 @@ Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pave
 
 Version 1.4.0. The tables of version 1.3.0 hold data as of 22 December 2026; the 25 sources added with version 1.4.0 were read on 24 December 2026.
 
-Archived at Zenodo. DOI of all versions, which always leads to the latest one: https://doi.org/10.5281/zenodo.25568485. DOI of version 1.3.0: https://doi.org/10.5281/zenodo.25578436.
+Archived at Zenodo. DOI of all versions, which always leads to the latest one: https://doi.org/10.5281/zenodo.25568485. DOI of version 1.4.0: https://doi.org/10.5281/zenodo.25608013.
 
 ## Why this dataset exists
 
