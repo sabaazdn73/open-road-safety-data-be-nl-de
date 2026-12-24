@@ -9,6 +9,7 @@ license: MIT (code). The data keep the terms of their sources.
 The dataset joins 58 public sources in Parquet files with the same fields in each country. The files are on GitHub and at Zenodo. The script in this folder fetches the files that a question needs, checks their SHA-256 value, keeps them in a cache and prints the answer. No account and no key are needed.
 
 - Repository, limits and fields: https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+- Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
 - DOI: https://doi.org/10.5281/zenodo.25568485
 - Maintained by Saba Azadegan, independent researcher
 
