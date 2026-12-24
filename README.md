@@ -20,15 +20,6 @@ The data come from the public dataset [open-road-safety-data-be-nl-de](https://g
 
 Claude must be able to run code and to reach raw.githubusercontent.com. In a chat, code execution and network access are set in the settings of Claude.
 
-## Install
-
-From the plugin directory of Claude, or in Claude Code from this branch:
-
-```
-/plugin marketplace add sabaazdn73/open-road-safety-data-be-nl-de@claude-plugin
-/plugin install open-road-safety-data-be-nl-de@open-road-safety-data
-```
-
 ## Privacy
 
 The plugin collects, stores and sends no personal data. The full text is in [PRIVACY.md](PRIVACY.md).
@@ -36,7 +27,7 @@ The plugin collects, stores and sends no personal data. The full text is in [PRI
 ## If something does not work
 
 - "The files cannot be reached": allow network access to raw.githubusercontent.com for code that Claude runs.
-- "No module named pyarrow": let Claude install pandas and pyarrow with pip.
+- "No module named pyarrow": the environment has no reader for Parquet files; ask Claude to add the Python libraries pandas and pyarrow.
 - "Differs from files.json": a new version is being published; try again later.
 - "No file": the table does not exist for this country; [tables.md](skills/open-road-safety-data/references/tables.md) lists what exists.
 
