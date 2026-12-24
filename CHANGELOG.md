@@ -25,6 +25,7 @@ Changed
 - Bridge clusters: the identifiers are the same. The nearest count changes for 5,518 German and 325 Dutch structures; 10,994 German structures have a count within 1 km (6,104 before). The surface at a structure is taken from the carriageway only.
 
 - Bridge clusters: the field sources names the source of each linked record. Before, one source was named for all signs, zones or surfaces of a country (13 clusters of Belgium and 149 of the Netherlands).
+- MCP server 1.1.1: find_bridges finds names and municipalities without their accents.
 - README: how to use the dataset with different assistants, by address, as a skill or as an MCP server. The branch claude-plugin holds the skill as a plugin without program files.
 
 Left out, with the reason in the README: the restrictions of RDW, the sections of Noord-Brabant, the page of Gelderland, the works and live counts of Brussels, the speed limits of AWV of 2018, and layers of the Weggegevens that repeat other tables.

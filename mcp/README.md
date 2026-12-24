@@ -69,9 +69,9 @@ python3 server.py --cli crash_counts '{"region": "BE22", "by": ["year", "severit
 - A link between a crash and a bridge, a road or a work is a relation in space, not a cause.
 - Outlines of works and detours (field wkt) are not in the SQLite file. They are in the Parquet files.
 - A circle holds only records with coordinates: 11% of the Belgian crashes have none, and 18% of the Dutch crashes are placed only on a street or in a municipality.
-- A name that fits several regions is refused with the list of codes. A municipality is not a region: use municipality in find_bridges, or near.
+- A name that fits several regions is refused with the list of codes. A municipality is not a region: use municipality in find_bridges, or near. Accents and capitals do not matter in find_bridges: Damwald finds Damwâld.
 - The licences of the sources apply to the answers too. The answers name the holders of the sources behind the records that were found; for an answer of sql, look them up with the tool sources.
 
 ## Checks
 
-`python3 test_server.py` starts the server, compares its answers with the Parquet files and tries wrong input (70 checks, needs pandas). `python3 pack.py` writes the bundle after a change of server.py or manifest.json.
+`python3 test_server.py` starts the server, compares its answers with the Parquet files and tries wrong input (72 checks, needs pandas). `python3 pack.py` writes the bundle after a change of server.py or manifest.json.
