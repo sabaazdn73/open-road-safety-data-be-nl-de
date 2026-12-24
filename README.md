@@ -1,4 +1,4 @@
-<img src="docs/logo.svg" alt="Arch bridge on pavement layers drawn as a data matrix" width="96">
+<img src="docs/banner.png" alt="Logo of the dataset: an arch bridge on pavement layers drawn as a data matrix. Open road safety data: Belgium, the Netherlands, Germany" width="100%">
 
 # Open road safety data for Belgium, the Netherlands and Germany
 
@@ -9,7 +9,7 @@ Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pave
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
 - Files: 48 Parquet files in [data/](data) and [clusters/](clusters), about 376 MB, listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
-- For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json), a [skill](skill/open-road-safety-data/SKILL.md) and an [MCP server](mcp/README.md) that looks up bridges, works, crashes, counts and road attributes by place, road or region
+- For AI agents: [use it with Claude, Codex, ChatGPT, Gemini, Cursor, GitHub Copilot and others](#with-your-own-assistant-or-agent). Files for agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [files.json](files.json), [datapackage.json](datapackage.json)
 - To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md)
 
 Version 1.4.0. The tables of version 1.3.0 hold data as of 22 December 2026; the 25 sources added with version 1.4.0 were read on 24 December 2026.
@@ -350,16 +350,85 @@ extract.py writes CSV, Parquet or GeoPackage (option --format) and adds the list
 
 ### With your own assistant or agent
 
-Four ways, from the least to the most set-up. None needs an account or a key for the data.
+Three ways, from the least to the most set-up. None needs an account or a key for the data.
 
-| Way | For | What to do |
+| Way | Use it when | Needs |
 |---|---|---|
-| By address | any agent that can open a web address and run Python or SQL | Give it this repository and ask it to read [AGENTS.md](AGENTS.md) first (or [llms.txt](llms.txt)). It takes the address of a file from [files.json](files.json) and the meaning of the fields from [datapackage.json](datapackage.json) |
-| As a skill | agents that load skills (a folder with a SKILL.md) | Copy the folder [skill/open-road-safety-data](skill/open-road-safety-data) into the skills folder of the agent. Its script fetches the files that a question needs, checks them and names the sources |
-| As a server | assistants that connect to servers of the Model Context Protocol, also without internet | [mcp/](mcp/README.md): a read-only server on your own computer with 12 tools over one SQLite file of about 2.7 GB. It answers questions such as the crashes per year in a province, the works or the speed limits on a road, or everything recorded around a bridge. Python 3.8 or later, no other package |
-| As a copy | your own pipeline | Clone the repository, or fetch single tables with `python code/download.py`, and write to your own files. Every record keeps its source_id, so your results can name their sources |
+| 1. By address | you want an answer now | an agent that can open web addresses and run Python or SQL |
+| 2. As a skill | you ask such questions often | an agent that loads skills (a folder with a SKILL.md) and can run Python |
+| 3. As a server | you want fast answers, also without internet | an assistant that connects to servers of the Model Context Protocol (MCP), Python 3.8, 3 GB of disk |
 
-A question to start with: "Read AGENTS.md of https://github.com/sabaazdn73/open-road-safety-data-be-nl-de. How many injury crashes per year were there in the province of Limburg in Belgium, and which sources do the numbers come from?"
+#### 1. By address, for any agent
+
+Give the agent this text and add your question:
+
+```
+Read https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/AGENTS.md first.
+Take the file addresses from files.json and the meaning of the fields from datapackage.json in the same repository.
+How many injury crashes per year were there in the province of Limburg in Belgium, and which sources do the numbers come from?
+```
+
+A chat that cannot open web addresses can read a file that you attach: take the table from [files.json](files.json), or the data of a place from the [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) (CSV files in one ZIP file).
+
+#### 2. As a skill
+
+The branch [claude-plugin](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin) holds the skill in 0.1 MB: instructions, the list of the tables, the fields and the sources. It is text only and works with any agent that follows the open format of skills.
+
+| Agent | What to do |
+|---|---|
+| Claude Code | `/plugin marketplace add sabaazdn73/open-road-safety-data-be-nl-de@claude-plugin`, then `/plugin install open-road-safety-data-be-nl-de@open-road-safety-data` |
+| Codex, Gemini CLI | the three lines below: both read the folder `~/.agents/skills` |
+| GitHub Copilot in VS Code | the same lines with `~/.copilot/skills` |
+| Cursor | the same lines with `.cursor/skills` in the folder of your project |
+| Other agents | copy the folder `skills/open-road-safety-data` of the branch into the skills folder of the agent |
+
+```
+git clone --depth 1 --branch claude-plugin https://github.com/sabaazdn73/open-road-safety-data-be-nl-de road-skill
+mkdir -p ~/.agents/skills
+cp -r road-skill/skills/open-road-safety-data ~/.agents/skills/
+```
+
+The folder [skill/open-road-safety-data](skill/open-road-safety-data) of the branch main has the same skill with a command-line script instead of code to copy.
+
+#### 3. As an MCP server
+
+The server in [mcp/](mcp/README.md) runs on your computer, only reads, and has 12 tools. Make its data file once, and again after a new version:
+
+```
+git clone --depth 1 https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
+cd open-road-safety-data-be-nl-de/mcp
+pip install pyarrow
+python3 build_db.py
+```
+
+Then connect it. Replace `/path/to` by the folder of the clone.
+
+| Assistant | What to do |
+|---|---|
+| Claude, desktop app | open [open-road-safety-data.mcpb](mcp/open-road-safety-data.mcpb), install it and choose the file road_data.sqlite |
+| Claude Code | `claude mcp add --scope user open-road-safety-data -- python3 /path/to/mcp/server.py` |
+| Codex and the ChatGPT desktop app | `codex mcp add open-road-safety-data -- python3 /path/to/mcp/server.py` |
+| Gemini CLI | `gemini mcp add --scope user open-road-safety-data python3 /path/to/mcp/server.py` |
+| Cursor | the block below in `~/.cursor/mcp.json`, or in `.cursor/mcp.json` of a project |
+| GitHub Copilot in VS Code | the block below in `.mcp.json` of the workspace, or in `~/.copilot/mcp-config.json` |
+| Other assistants | the block below in their file for MCP servers |
+
+```json
+{
+  "mcpServers": {
+    "open-road-safety-data": {
+      "command": "python3",
+      "args": ["/path/to/mcp/server.py"]
+    }
+  }
+}
+```
+
+On Windows the command is `python`.
+
+#### In your own code
+
+Clone the repository, or fetch single tables with `python code/download.py`. The field source_id tells the source of a record, so your results can name it. For crashes and links the source is the same for a whole country and stands in [CATALOGUE.csv](CATALOGUE.csv).
 
 ### Where the files are stored
 
