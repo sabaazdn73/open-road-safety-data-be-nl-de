@@ -22,7 +22,7 @@
 - [DATA_DICTIONARY.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_DICTIONARY.md): meaning of every field, share of filled cells per country
 - [CATALOGUE.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/CATALOGUE.csv): sources, holders, periods, licences, addresses
 - [DATA_LICENCES.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_LICENCES.md): terms and attribution of each source
-- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 181 checks of the files
+- [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): 184 checks of the files
 - [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md): read-only tools for an assistant (find_bridges, get_bridge, near, crash_counts, find_works, traffic_counts, road_attributes, region_profile, sources, sql), run on your own computer
 - [Skill](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/skill/open-road-safety-data/SKILL.md): a folder for agents that load skills, with a script that fetches and queries single files
 - [code/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/code): download.py, extract.py, and the scripts that made the files

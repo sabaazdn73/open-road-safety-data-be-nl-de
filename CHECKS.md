@@ -1,6 +1,6 @@
 # Checks
 
-Run on 24 December 2026. 181 of 181 checks have the expected value.
+Run on 24 December 2026. 184 of 184 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -184,6 +184,9 @@ Run on 24 December 2026. 181 of 181 checks have the expected value.
 | count_sites DE, permanent counters of BASt with a value (the file names 2,523 counters) | 2430 | 2430 | yes |
 | counts DE, years of a counter of BASt with more heavy vehicles than motor vehicles | 0 | 0 | yes |
 | count_sites NL, places of Utrecht, Flevoland, Overijssel and Zeeland with a value | [380, 190, 238, 288] | [380, 190, 238, 288] | yes |
+| bridge clusters BE, clusters whose field sources differs from the sources of their records | 0 | 0 | yes |
+| bridge clusters NL, clusters whose field sources differs from the sources of their records | 0 | 0 | yes |
+| bridge clusters DE, clusters whose field sources differs from the sources of their records | 0 | 0 | yes |
 | all tables, sources without a row in CATALOGUE.csv | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
