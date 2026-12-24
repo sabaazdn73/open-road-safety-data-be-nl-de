@@ -138,6 +138,7 @@ works_sites	closure_strongest	Largest effect among the periods, in the order ful
 works_sites	spread_m	Largest distance between the points of the periods in metres, 0 for one period. Above 1,000 m (2,551 sites) the site is a contract with several places, and lon and lat stand for the first one only
 works_sites	same_as_site	site_key of an earlier site with exactly the same periods, closures and outlines (1,108 sites). Leave these rows out when you count sites
 bridges_{c}	surface_laid	Year in which that layer was laid. Belgium: known for very few sections since version 1.5.0
+works	project_end	Autobahn API only, which is not in the public files: end of the whole project where the source names it. The field end is the end of the present phase
 works	description	Description in the source language. Names of persons, telephone numbers, e-mail addresses and logins are taken out by rule and read [removed]
 works	place	Place in words. Filled only with the source autobahn_api, which is not in the files
 pavement_works	description	Description in the source language, without names of persons and logins
