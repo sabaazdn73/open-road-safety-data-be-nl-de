@@ -1167,12 +1167,12 @@
      {
       "name": "location_level",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Precision of the place"
+      "description": "Precision of the place: coordinates or none (Belgium and Germany); exact, hectometre, junction, street or municipality (Netherlands)"
      },
      {
       "name": "road",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Road number of the source"
+      "description": "Road number. Belgium: regional road or motorway of Flanders whose axis lies within 30 m, added in this dataset; Netherlands: number of the source"
      },
      {
       "name": "road_manager_kind",
@@ -1359,12 +1359,12 @@
      {
       "name": "location_level",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Precision of the place"
+      "description": "Precision of the place: coordinates or none (Belgium and Germany); exact, hectometre, junction, street or municipality (Netherlands)"
      },
      {
       "name": "road",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Road number of the source"
+      "description": "Road number. Belgium: regional road or motorway of Flanders whose axis lies within 30 m, added in this dataset; Netherlands: number of the source"
      },
      {
       "name": "road_manager_kind",
@@ -1551,12 +1551,12 @@
      {
       "name": "location_level",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Precision of the place"
+      "description": "Precision of the place: coordinates or none (Belgium and Germany); exact, hectometre, junction, street or municipality (Netherlands)"
      },
      {
       "name": "road",
       "type": "dictionary<values=string, indices=int32, ordered=0>",
-      "description": "Road number of the source"
+      "description": "Road number. Belgium: regional road or motorway of Flanders whose axis lies within 30 m, added in this dataset; Netherlands: number of the source"
      },
      {
       "name": "road_manager_kind",
@@ -3358,6 +3358,1750 @@
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/links/DE.parquet",
    "bytes": 87219525,
    "hash": "sha256:6d6c476a24d444de5750c160c0318c88ae87a5028d240dea42e46cc41bd41d5d"
+  },
+  {
+   "name": "clusters_bridges_be",
+   "path": "clusters/bridges_BE.parquet",
+   "format": "parquet",
+   "description": "One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface.",
+   "rows": 5739,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: BR-<country>-<number>"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "structure_group",
+      "type": "string",
+      "description": "bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, or other structure"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "carries",
+      "type": "string",
+      "description": "Road on the structure"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "roads_at_bridge",
+      "type": "string",
+      "description": "Flanders: street names that meet the outline of the bridge in plan, over or under it"
+     },
+     {
+      "name": "road_numbers",
+      "type": "string",
+      "description": "Flanders: numbers of regional roads and motorways that meet the outline"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Structural type, source language for Wallonia and Germany"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "year_built",
+      "type": "int16",
+      "description": "Year of construction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+     },
+     {
+      "name": "load_index",
+      "type": "string",
+      "description": "Germany: Traglastindex I to V, V is the largest gap to the required load level"
+     },
+     {
+      "name": "service_state",
+      "type": "string",
+      "description": "State of service"
+     },
+     {
+      "name": "restriction",
+      "type": "string",
+      "description": "Restriction for traffic"
+     },
+     {
+      "name": "strengthening",
+      "type": "string",
+      "description": "Germany: state of recalculation and strengthening"
+     },
+     {
+      "name": "increased_inspection",
+      "type": "string",
+      "description": "Netherlands: yes when the structure is under increased inspection"
+     },
+     {
+      "name": "deferred_works",
+      "type": "string",
+      "description": "Netherlands: yes when works are deferred"
+     },
+     {
+      "name": "planned_works",
+      "type": "string",
+      "description": "Planned works"
+     },
+     {
+      "name": "last_inspection",
+      "type": "int16",
+      "description": "Newest year of a main inspection among the parts"
+     },
+     {
+      "name": "condition_value",
+      "type": "double",
+      "description": "Worst condition mark among the parts. Only comparable within one scale"
+     },
+     {
+      "name": "condition_text",
+      "type": "string",
+      "description": "Condition in words"
+     },
+     {
+      "name": "condition_scale",
+      "type": "string",
+      "description": "Scale of the mark"
+     },
+     {
+      "name": "parts",
+      "type": "int64",
+      "description": "Number of records of the table bridges in this cluster"
+     },
+     {
+      "name": "structure_number",
+      "type": "string",
+      "description": "Germany: structure number shared by the parts"
+     },
+     {
+      "name": "parts_elsewhere",
+      "type": "string",
+      "description": "yes when parts with the same structure number lie in another cluster, because they are more than 150 m from their common centre"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude of the centre point, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude of the centre point, WGS 84"
+     },
+     {
+      "name": "bridge_links",
+      "type": "double",
+      "description": "Road links of the traffic model that are marked as a bridge and lie within 40 m"
+     },
+     {
+      "name": "crashes_injury_on_bridge_links",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons on these links"
+     },
+     {
+      "name": "model_link_id",
+      "type": "string",
+      "description": "The link among them with most modelled traffic"
+     },
+     {
+      "name": "model_osm_category",
+      "type": "string",
+      "description": "Road class of that link in OpenStreetMap"
+     },
+     {
+      "name": "model_light_per_day",
+      "type": "int64",
+      "description": "Modelled light vehicles per day on that link"
+     },
+     {
+      "name": "model_heavy_per_day",
+      "type": "int64",
+      "description": "Modelled heavy vehicles per day on that link"
+     },
+     {
+      "name": "crashes_injury_100m",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons within 100 m of the centre point. Dutch crashes placed only on a street or a municipality are not counted"
+     },
+     {
+      "name": "crashes_fatal_100m",
+      "type": "int32",
+      "description": "Fatal crashes among them"
+     },
+     {
+      "name": "crashes_damage_only_100m",
+      "type": "int32",
+      "description": "Netherlands: crashes with damage only within 100 m"
+     },
+     {
+      "name": "nearest_count_site",
+      "type": "string",
+      "description": "Nearest counting place with a volume per day, within 1 km. It can lie on another road"
+     },
+     {
+      "name": "nearest_count_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "nearest_count_vehicles_per_day",
+      "type": "double",
+      "description": "Latest volume per day at that place, in the directions given in nearest_count_directions"
+     },
+     {
+      "name": "nearest_count_year",
+      "type": "int16",
+      "description": "Year of that volume"
+     },
+     {
+      "name": "nearest_count_directions",
+      "type": "string",
+      "description": "one or both directions"
+     },
+     {
+      "name": "nearest_short_count_site",
+      "type": "string",
+      "description": "Nearest place with a count of one hour or twelve hours, within 300 m"
+     },
+     {
+      "name": "nearest_short_count_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "nearest_short_count_value",
+      "type": "double",
+      "description": "Latest value of the short count"
+     },
+     {
+      "name": "nearest_short_count_quantity",
+      "type": "string",
+      "description": "What the short count counted"
+     },
+     {
+      "name": "nearest_short_count_year",
+      "type": "int16",
+      "description": "Year of the short count"
+     },
+     {
+      "name": "mass_limit_sign_t",
+      "type": "double",
+      "description": "Lowest plausible limit of the total mass on a sign within 100 m, in tonnes. The sign can belong to another road"
+     },
+     {
+      "name": "height_limit_sign_m",
+      "type": "double",
+      "description": "Lowest plausible limit of the height on a sign within 100 m, in metres. The sign can belong to another road"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "Surface layer within 30 m, first the one recorded on the structure"
+     },
+     {
+      "name": "surface_laid",
+      "type": "int16",
+      "description": "Year in which that layer was laid"
+     },
+     {
+      "name": "works",
+      "type": "int32",
+      "description": "Works linked to the structure"
+     },
+     {
+      "name": "works_on_structure",
+      "type": "int32",
+      "description": "Works among them whose record names a structure"
+     },
+     {
+      "name": "works_full_closure",
+      "type": "int32",
+      "description": "Works among them with a closed carriageway"
+     },
+     {
+      "name": "last_works_on_structure",
+      "type": "string",
+      "description": "Latest start of works on the structure, up to 22 December 2026"
+     },
+     {
+      "name": "detour_lines",
+      "type": "double",
+      "description": "Detour lines of the sites of the works on the structure"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Sources with a record in the cluster, keys of CATALOGUE.csv"
+     },
+     {
+      "name": "n_sources",
+      "type": "int64",
+      "description": "Number of these sources"
+     },
+     {
+      "name": "themes",
+      "type": "string",
+      "description": "Themes with a record in the cluster"
+     },
+     {
+      "name": "n_themes",
+      "type": "int64",
+      "description": "Number of these themes"
+     },
+     {
+      "name": "n_records",
+      "type": "int64",
+      "description": "Number of records in the cluster"
+     },
+     {
+      "name": "crashes_marked_on_bridge",
+      "type": "int32",
+      "description": "Netherlands: crashes within 100 m for which the police recorded bridge or viaduct"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_BE.parquet",
+   "bytes": 320662,
+   "hash": "sha256:883d4305ce52d932b17404fa577e906213babef693cc0220a7287fcfc9466e87"
+  },
+  {
+   "name": "clusters_bridges_nl",
+   "path": "clusters/bridges_NL.parquet",
+   "format": "parquet",
+   "description": "One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface.",
+   "rows": 7797,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: BR-<country>-<number>"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "structure_group",
+      "type": "string",
+      "description": "bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, or other structure"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "carries",
+      "type": "string",
+      "description": "Road on the structure"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "roads_at_bridge",
+      "type": "string",
+      "description": "Flanders: street names that meet the outline of the bridge in plan, over or under it"
+     },
+     {
+      "name": "road_numbers",
+      "type": "string",
+      "description": "Flanders: numbers of regional roads and motorways that meet the outline"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Structural type, source language for Wallonia and Germany"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "year_built",
+      "type": "int16",
+      "description": "Year of construction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+     },
+     {
+      "name": "load_index",
+      "type": "string",
+      "description": "Germany: Traglastindex I to V, V is the largest gap to the required load level"
+     },
+     {
+      "name": "service_state",
+      "type": "string",
+      "description": "State of service"
+     },
+     {
+      "name": "restriction",
+      "type": "string",
+      "description": "Restriction for traffic"
+     },
+     {
+      "name": "strengthening",
+      "type": "string",
+      "description": "Germany: state of recalculation and strengthening"
+     },
+     {
+      "name": "increased_inspection",
+      "type": "string",
+      "description": "Netherlands: yes when the structure is under increased inspection"
+     },
+     {
+      "name": "deferred_works",
+      "type": "string",
+      "description": "Netherlands: yes when works are deferred"
+     },
+     {
+      "name": "planned_works",
+      "type": "string",
+      "description": "Planned works"
+     },
+     {
+      "name": "last_inspection",
+      "type": "int16",
+      "description": "Newest year of a main inspection among the parts"
+     },
+     {
+      "name": "condition_value",
+      "type": "double",
+      "description": "Worst condition mark among the parts. Only comparable within one scale"
+     },
+     {
+      "name": "condition_text",
+      "type": "string",
+      "description": "Condition in words"
+     },
+     {
+      "name": "condition_scale",
+      "type": "string",
+      "description": "Scale of the mark"
+     },
+     {
+      "name": "parts",
+      "type": "int64",
+      "description": "Number of records of the table bridges in this cluster"
+     },
+     {
+      "name": "structure_number",
+      "type": "string",
+      "description": "Germany: structure number shared by the parts"
+     },
+     {
+      "name": "parts_elsewhere",
+      "type": "string",
+      "description": "yes when parts with the same structure number lie in another cluster, because they are more than 150 m from their common centre"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude of the centre point, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude of the centre point, WGS 84"
+     },
+     {
+      "name": "bridge_links",
+      "type": "double",
+      "description": "Road links of the traffic model that are marked as a bridge and lie within 40 m"
+     },
+     {
+      "name": "crashes_injury_on_bridge_links",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons on these links"
+     },
+     {
+      "name": "model_link_id",
+      "type": "string",
+      "description": "The link among them with most modelled traffic"
+     },
+     {
+      "name": "model_osm_category",
+      "type": "string",
+      "description": "Road class of that link in OpenStreetMap"
+     },
+     {
+      "name": "model_light_per_day",
+      "type": "int64",
+      "description": "Modelled light vehicles per day on that link"
+     },
+     {
+      "name": "model_heavy_per_day",
+      "type": "int64",
+      "description": "Modelled heavy vehicles per day on that link"
+     },
+     {
+      "name": "crashes_injury_100m",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons within 100 m of the centre point. Dutch crashes placed only on a street or a municipality are not counted"
+     },
+     {
+      "name": "crashes_fatal_100m",
+      "type": "int32",
+      "description": "Fatal crashes among them"
+     },
+     {
+      "name": "crashes_damage_only_100m",
+      "type": "int32",
+      "description": "Netherlands: crashes with damage only within 100 m"
+     },
+     {
+      "name": "nearest_count_site",
+      "type": "string",
+      "description": "Nearest counting place with a volume per day, within 1 km. It can lie on another road"
+     },
+     {
+      "name": "nearest_count_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "nearest_count_vehicles_per_day",
+      "type": "double",
+      "description": "Latest volume per day at that place, in the directions given in nearest_count_directions"
+     },
+     {
+      "name": "nearest_count_year",
+      "type": "int16",
+      "description": "Year of that volume"
+     },
+     {
+      "name": "nearest_count_directions",
+      "type": "string",
+      "description": "one or both directions"
+     },
+     {
+      "name": "nearest_short_count_site",
+      "type": "string",
+      "description": "Nearest place with a count of one hour or twelve hours, within 300 m"
+     },
+     {
+      "name": "nearest_short_count_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "nearest_short_count_value",
+      "type": "double",
+      "description": "Latest value of the short count"
+     },
+     {
+      "name": "nearest_short_count_quantity",
+      "type": "string",
+      "description": "What the short count counted"
+     },
+     {
+      "name": "nearest_short_count_year",
+      "type": "int16",
+      "description": "Year of the short count"
+     },
+     {
+      "name": "mass_limit_sign_t",
+      "type": "double",
+      "description": "Lowest plausible limit of the total mass on a sign within 100 m, in tonnes. The sign can belong to another road"
+     },
+     {
+      "name": "height_limit_sign_m",
+      "type": "double",
+      "description": "Lowest plausible limit of the height on a sign within 100 m, in metres. The sign can belong to another road"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "Surface layer within 30 m, first the one recorded on the structure"
+     },
+     {
+      "name": "surface_laid",
+      "type": "int16",
+      "description": "Year in which that layer was laid"
+     },
+     {
+      "name": "works",
+      "type": "int32",
+      "description": "Works linked to the structure"
+     },
+     {
+      "name": "works_on_structure",
+      "type": "int32",
+      "description": "Works among them whose record names a structure"
+     },
+     {
+      "name": "works_full_closure",
+      "type": "int32",
+      "description": "Works among them with a closed carriageway"
+     },
+     {
+      "name": "last_works_on_structure",
+      "type": "string",
+      "description": "Latest start of works on the structure, up to 22 December 2026"
+     },
+     {
+      "name": "detour_lines",
+      "type": "double",
+      "description": "Detour lines of the sites of the works on the structure"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Sources with a record in the cluster, keys of CATALOGUE.csv"
+     },
+     {
+      "name": "n_sources",
+      "type": "int64",
+      "description": "Number of these sources"
+     },
+     {
+      "name": "themes",
+      "type": "string",
+      "description": "Themes with a record in the cluster"
+     },
+     {
+      "name": "n_themes",
+      "type": "int64",
+      "description": "Number of these themes"
+     },
+     {
+      "name": "n_records",
+      "type": "int64",
+      "description": "Number of records in the cluster"
+     },
+     {
+      "name": "crashes_marked_on_bridge",
+      "type": "int32",
+      "description": "Netherlands: crashes within 100 m for which the police recorded bridge or viaduct"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_NL.parquet",
+   "bytes": 438198,
+   "hash": "sha256:d391393dec5a210a58f6481d455543f0f87a813d6f6920c01eb3768b1c79cfa4"
+  },
+  {
+   "name": "clusters_bridges_de",
+   "path": "clusters/bridges_DE.parquet",
+   "format": "parquet",
+   "description": "One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface.",
+   "rows": 41499,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: BR-<country>-<number>"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "structure_group",
+      "type": "string",
+      "description": "bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, or other structure"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source language"
+     },
+     {
+      "name": "structure_kind",
+      "type": "string",
+      "description": "Kind of structure"
+     },
+     {
+      "name": "carries",
+      "type": "string",
+      "description": "Road on the structure"
+     },
+     {
+      "name": "crosses",
+      "type": "string",
+      "description": "Road, water or railway under the structure"
+     },
+     {
+      "name": "roads_at_bridge",
+      "type": "string",
+      "description": "Flanders: street names that meet the outline of the bridge in plan, over or under it"
+     },
+     {
+      "name": "road_numbers",
+      "type": "string",
+      "description": "Flanders: numbers of regional roads and motorways that meet the outline"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner or manager"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Structural type, source language for Wallonia and Germany"
+     },
+     {
+      "name": "material",
+      "type": "string",
+      "description": "Main material"
+     },
+     {
+      "name": "year_built",
+      "type": "int16",
+      "description": "Year of construction"
+     },
+     {
+      "name": "length_m",
+      "type": "double",
+      "description": "Length in metres"
+     },
+     {
+      "name": "width_m",
+      "type": "double",
+      "description": "Width in metres. Germany: restored from a file without decimal signs, see README, Limits"
+     },
+     {
+      "name": "load_index",
+      "type": "string",
+      "description": "Germany: Traglastindex I to V, V is the largest gap to the required load level"
+     },
+     {
+      "name": "service_state",
+      "type": "string",
+      "description": "State of service"
+     },
+     {
+      "name": "restriction",
+      "type": "string",
+      "description": "Restriction for traffic"
+     },
+     {
+      "name": "strengthening",
+      "type": "string",
+      "description": "Germany: state of recalculation and strengthening"
+     },
+     {
+      "name": "increased_inspection",
+      "type": "string",
+      "description": "Netherlands: yes when the structure is under increased inspection"
+     },
+     {
+      "name": "deferred_works",
+      "type": "string",
+      "description": "Netherlands: yes when works are deferred"
+     },
+     {
+      "name": "planned_works",
+      "type": "string",
+      "description": "Planned works"
+     },
+     {
+      "name": "last_inspection",
+      "type": "int16",
+      "description": "Newest year of a main inspection among the parts"
+     },
+     {
+      "name": "condition_value",
+      "type": "double",
+      "description": "Worst condition mark among the parts. Only comparable within one scale"
+     },
+     {
+      "name": "condition_text",
+      "type": "string",
+      "description": "Condition in words"
+     },
+     {
+      "name": "condition_scale",
+      "type": "string",
+      "description": "Scale of the mark"
+     },
+     {
+      "name": "parts",
+      "type": "int64",
+      "description": "Number of records of the table bridges in this cluster"
+     },
+     {
+      "name": "structure_number",
+      "type": "string",
+      "description": "Germany: structure number shared by the parts"
+     },
+     {
+      "name": "parts_elsewhere",
+      "type": "string",
+      "description": "yes when parts with the same structure number lie in another cluster, because they are more than 150 m from their common centre"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude of the centre point, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude of the centre point, WGS 84"
+     },
+     {
+      "name": "bridge_links",
+      "type": "double",
+      "description": "Road links of the traffic model that are marked as a bridge and lie within 40 m"
+     },
+     {
+      "name": "crashes_injury_on_bridge_links",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons on these links"
+     },
+     {
+      "name": "model_link_id",
+      "type": "string",
+      "description": "The link among them with most modelled traffic"
+     },
+     {
+      "name": "model_osm_category",
+      "type": "string",
+      "description": "Road class of that link in OpenStreetMap"
+     },
+     {
+      "name": "model_light_per_day",
+      "type": "int64",
+      "description": "Modelled light vehicles per day on that link"
+     },
+     {
+      "name": "model_heavy_per_day",
+      "type": "int64",
+      "description": "Modelled heavy vehicles per day on that link"
+     },
+     {
+      "name": "crashes_injury_100m",
+      "type": "int32",
+      "description": "Crashes with injured or killed persons within 100 m of the centre point. Dutch crashes placed only on a street or a municipality are not counted"
+     },
+     {
+      "name": "crashes_fatal_100m",
+      "type": "int32",
+      "description": "Fatal crashes among them"
+     },
+     {
+      "name": "crashes_damage_only_100m",
+      "type": "int32",
+      "description": "Netherlands: crashes with damage only within 100 m"
+     },
+     {
+      "name": "nearest_count_site",
+      "type": "string",
+      "description": "Nearest counting place with a volume per day, within 1 km. It can lie on another road"
+     },
+     {
+      "name": "nearest_count_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "nearest_count_vehicles_per_day",
+      "type": "double",
+      "description": "Latest volume per day at that place, in the directions given in nearest_count_directions"
+     },
+     {
+      "name": "nearest_count_year",
+      "type": "int16",
+      "description": "Year of that volume"
+     },
+     {
+      "name": "nearest_count_directions",
+      "type": "string",
+      "description": "one or both directions"
+     },
+     {
+      "name": "nearest_short_count_site",
+      "type": "string",
+      "description": "Nearest place with a count of one hour or twelve hours, within 300 m"
+     },
+     {
+      "name": "nearest_short_count_m",
+      "type": "double",
+      "description": "Distance to it in metres"
+     },
+     {
+      "name": "nearest_short_count_value",
+      "type": "double",
+      "description": "Latest value of the short count"
+     },
+     {
+      "name": "nearest_short_count_quantity",
+      "type": "string",
+      "description": "What the short count counted"
+     },
+     {
+      "name": "nearest_short_count_year",
+      "type": "int16",
+      "description": "Year of the short count"
+     },
+     {
+      "name": "mass_limit_sign_t",
+      "type": "double",
+      "description": "Lowest plausible limit of the total mass on a sign within 100 m, in tonnes. The sign can belong to another road"
+     },
+     {
+      "name": "height_limit_sign_m",
+      "type": "double",
+      "description": "Lowest plausible limit of the height on a sign within 100 m, in metres. The sign can belong to another road"
+     },
+     {
+      "name": "surface",
+      "type": "string",
+      "description": "Surface layer within 30 m, first the one recorded on the structure"
+     },
+     {
+      "name": "surface_laid",
+      "type": "int16",
+      "description": "Year in which that layer was laid"
+     },
+     {
+      "name": "works",
+      "type": "int32",
+      "description": "Works linked to the structure"
+     },
+     {
+      "name": "works_on_structure",
+      "type": "int32",
+      "description": "Works among them whose record names a structure"
+     },
+     {
+      "name": "works_full_closure",
+      "type": "int32",
+      "description": "Works among them with a closed carriageway"
+     },
+     {
+      "name": "last_works_on_structure",
+      "type": "string",
+      "description": "Latest start of works on the structure, up to 22 December 2026"
+     },
+     {
+      "name": "detour_lines",
+      "type": "double",
+      "description": "Detour lines of the sites of the works on the structure"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Sources with a record in the cluster, keys of CATALOGUE.csv"
+     },
+     {
+      "name": "n_sources",
+      "type": "int64",
+      "description": "Number of these sources"
+     },
+     {
+      "name": "themes",
+      "type": "string",
+      "description": "Themes with a record in the cluster"
+     },
+     {
+      "name": "n_themes",
+      "type": "int64",
+      "description": "Number of these themes"
+     },
+     {
+      "name": "n_records",
+      "type": "int64",
+      "description": "Number of records in the cluster"
+     },
+     {
+      "name": "crashes_marked_on_bridge",
+      "type": "int32",
+      "description": "Netherlands: crashes within 100 m for which the police recorded bridge or viaduct"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_DE.parquet",
+   "bytes": 2888372,
+   "hash": "sha256:5ec838d18304f1fcfd8008961fc0b62de07e9e694860666f6e9bfc6e86e543de"
+  },
+  {
+   "name": "clusters_bridge_members_be",
+   "path": "clusters/bridge_members_BE.parquet",
+   "format": "parquet",
+   "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
+   "rows": 124054,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key of the bridge"
+     },
+     {
+      "name": "theme",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Theme of the record"
+     },
+     {
+      "name": "table",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Table of the record"
+     },
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Key of the record in that table. The keys of links are numbers that repeat between countries: use the file links of the same country"
+     },
+     {
+      "name": "relation",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Rule of the join, see README, Clusters"
+     },
+     {
+      "name": "distance_m",
+      "type": "double",
+      "description": "Distance in metres. Empty for detours, which are joined by the works site"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_BE.parquet",
+   "bytes": 779895,
+   "hash": "sha256:0025666337d5084348b0c888633e0c9fb14c8a4776c8bfa00d210a84823d0599"
+  },
+  {
+   "name": "clusters_bridge_members_nl",
+   "path": "clusters/bridge_members_NL.parquet",
+   "format": "parquet",
+   "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
+   "rows": 246753,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key of the bridge"
+     },
+     {
+      "name": "theme",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Theme of the record"
+     },
+     {
+      "name": "table",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Table of the record"
+     },
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Key of the record in that table. The keys of links are numbers that repeat between countries: use the file links of the same country"
+     },
+     {
+      "name": "relation",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Rule of the join, see README, Clusters"
+     },
+     {
+      "name": "distance_m",
+      "type": "double",
+      "description": "Distance in metres. Empty for detours, which are joined by the works site"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_NL.parquet",
+   "bytes": 1636543,
+   "hash": "sha256:6bc4e05aa252742101b8f88a44ce52ce841bd70118fcc237ae9622c9f3d24a21"
+  },
+  {
+   "name": "clusters_bridge_members_de",
+   "path": "clusters/bridge_members_DE.parquet",
+   "format": "parquet",
+   "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
+   "rows": 235290,
+   "schema": {
+    "primaryKey": null,
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key of the bridge"
+     },
+     {
+      "name": "theme",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Theme of the record"
+     },
+     {
+      "name": "table",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Table of the record"
+     },
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Key of the record in that table. The keys of links are numbers that repeat between countries: use the file links of the same country"
+     },
+     {
+      "name": "relation",
+      "type": "dictionary<values=string, indices=int32, ordered=0>",
+      "description": "Rule of the join, see README, Clusters"
+     },
+     {
+      "name": "distance_m",
+      "type": "double",
+      "description": "Distance in metres. Empty for detours, which are joined by the works site"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_DE.parquet",
+   "bytes": 2015906,
+   "hash": "sha256:8c2150a313ef71a8ca2dbf955ec47057531056c7cdb614599ac7b427e0256610"
+  },
+  {
+   "name": "clusters_works_sites_be",
+   "path": "clusters/works_sites_BE.parquet",
+   "format": "parquet",
+   "description": "One row per works site in Belgium, with all periods, sources, closures and detour lines.",
+   "rows": 603084,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: WS-BE-<number>"
+     },
+     {
+      "name": "site_key",
+      "type": "string",
+      "description": "Key of the site in the table works"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number of the first record"
+     },
+     {
+      "name": "kinds",
+      "type": "string",
+      "description": "Kinds of the works"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner of the first record"
+     },
+     {
+      "name": "start",
+      "type": "string",
+      "description": "Start of the first period"
+     },
+     {
+      "name": "end",
+      "type": "string",
+      "description": "End of the last period"
+     },
+     {
+      "name": "periods",
+      "type": "int64",
+      "description": "Number of periods with a closed carriageway or closed lanes"
+     },
+     {
+      "name": "days_max",
+      "type": "double",
+      "description": "Length of the longest period in days"
+     },
+     {
+      "name": "closures",
+      "type": "string",
+      "description": "Closures of the periods"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Sources of the periods, keys of CATALOGUE.csv"
+     },
+     {
+      "name": "lon",
+      "type": "double",
+      "description": "Longitude of the first record, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "double",
+      "description": "Latitude of the first record, WGS 84"
+     },
+     {
+      "name": "detour_lines",
+      "type": "int64",
+      "description": "Detour lines of the site in the table detours"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/works_sites_BE.parquet",
+   "bytes": 17949762,
+   "hash": "sha256:6b011557ddcf71945f2d9ed25f6cf4d3b6d7c95a76c062fda0259b4a78b69d3c"
+  },
+  {
+   "name": "clusters_roads_be",
+   "path": "clusters/roads_BE.parquet",
+   "format": "parquet",
+   "description": "One row per numbered road.",
+   "rows": 822,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: RD-<country>-<road>"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number. Netherlands: national or provincial, then the number"
+     },
+     {
+      "name": "length_km",
+      "type": "double",
+      "description": "Length of the road in the register of AWV, the longer of the two directions"
+     },
+     {
+      "name": "crashes_injury",
+      "type": "int64",
+      "description": "Crashes with injured or killed persons on the road. Belgium: crashes within 30 m of the axis of the road; Netherlands: road number recorded by the source"
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "int64",
+      "description": "Fatal crashes among them"
+     },
+     {
+      "name": "crashes_wet",
+      "type": "int64",
+      "description": "Injury crashes on a wet surface"
+     },
+     {
+      "name": "works_pavement",
+      "type": "int64",
+      "description": "Works on the pavement, executed or under way"
+     },
+     {
+      "name": "works_structure",
+      "type": "int64",
+      "description": "Works on structures. Belgium: executed or under way; Germany: in the list of current works"
+     },
+     {
+      "name": "works_full_closure",
+      "type": "int64",
+      "description": "Works with a closed carriageway, executed or under way"
+     },
+     {
+      "name": "last_pavement_renewal",
+      "type": "string",
+      "description": "Latest start of a construction, renewal or structural maintenance of the pavement, up to 22 December 2026"
+     },
+     {
+      "name": "bridges",
+      "type": "int64",
+      "description": "Bridges on, over or under the road. Germany: bridges that carry the road, parts of one structure counted once"
+     },
+     {
+      "name": "count_sites",
+      "type": "int64",
+      "description": "Counting places with a volume per day"
+     },
+     {
+      "name": "volume_median",
+      "type": "double",
+      "description": "Median over the counting places of the latest volume per day in both directions. A count of one direction is doubled"
+     },
+     {
+      "name": "volume_last_year",
+      "type": "double",
+      "description": "Latest year among these volumes"
+     },
+     {
+      "name": "asphalt_share_2019",
+      "type": "double",
+      "description": "Share of asphalt in the length with a known surface, archive of 2019"
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "Road number as written on signs"
+     },
+     {
+      "name": "crashes_per_km_year",
+      "type": "double",
+      "description": "crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer"
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "int64",
+      "description": "Netherlands: crashes with damage only"
+     },
+     {
+      "name": "crashes_marked_on_bridge",
+      "type": "int64",
+      "description": "Netherlands: crashes for which the police recorded bridge or viaduct"
+     },
+     {
+      "name": "crashes_marked_road_works",
+      "type": "int64",
+      "description": "Netherlands: crashes for which road works were recorded"
+     },
+     {
+      "name": "crashes_on_porous_asphalt",
+      "type": "int64",
+      "description": "Netherlands: crashes for which the police recorded porous asphalt"
+     },
+     {
+      "name": "bridges_condition_3_0_or_worse",
+      "type": "int64",
+      "description": "Germany: bridges with a condition mark of 3.0 or worse"
+     },
+     {
+      "name": "bridges_load_index_4_or_5",
+      "type": "int64",
+      "description": "Germany: bridges with Traglastindex IV or V"
+     },
+     {
+      "name": "bridges_restricted",
+      "type": "int64",
+      "description": "Germany: bridges with a recorded restriction"
+     },
+     {
+      "name": "mean_condition",
+      "type": "double",
+      "description": "Germany: mean of the condition marks"
+     },
+     {
+      "name": "works_current",
+      "type": "int64",
+      "description": "Germany: works in the list of current works"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_BE.parquet",
+   "bytes": 39875,
+   "hash": "sha256:faa58faacf7a0c6175cb5e86d85c5a4fbaf997765dc590d656f9b80996577971"
+  },
+  {
+   "name": "clusters_roads_nl",
+   "path": "clusters/roads_NL.parquet",
+   "format": "parquet",
+   "description": "One row per numbered road.",
+   "rows": 584,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: RD-<country>-<road>"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number. Netherlands: national or provincial, then the number"
+     },
+     {
+      "name": "length_km",
+      "type": "double",
+      "description": "Length of the road in the register of AWV, the longer of the two directions"
+     },
+     {
+      "name": "crashes_injury",
+      "type": "int64",
+      "description": "Crashes with injured or killed persons on the road. Belgium: crashes within 30 m of the axis of the road; Netherlands: road number recorded by the source"
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "int64",
+      "description": "Fatal crashes among them"
+     },
+     {
+      "name": "crashes_wet",
+      "type": "int64",
+      "description": "Injury crashes on a wet surface"
+     },
+     {
+      "name": "works_pavement",
+      "type": "int64",
+      "description": "Works on the pavement, executed or under way"
+     },
+     {
+      "name": "works_structure",
+      "type": "int64",
+      "description": "Works on structures. Belgium: executed or under way; Germany: in the list of current works"
+     },
+     {
+      "name": "works_full_closure",
+      "type": "int64",
+      "description": "Works with a closed carriageway, executed or under way"
+     },
+     {
+      "name": "last_pavement_renewal",
+      "type": "string",
+      "description": "Latest start of a construction, renewal or structural maintenance of the pavement, up to 22 December 2026"
+     },
+     {
+      "name": "bridges",
+      "type": "int64",
+      "description": "Bridges on, over or under the road. Germany: bridges that carry the road, parts of one structure counted once"
+     },
+     {
+      "name": "count_sites",
+      "type": "int64",
+      "description": "Counting places with a volume per day"
+     },
+     {
+      "name": "volume_median",
+      "type": "double",
+      "description": "Median over the counting places of the latest volume per day in both directions. A count of one direction is doubled"
+     },
+     {
+      "name": "volume_last_year",
+      "type": "double",
+      "description": "Latest year among these volumes"
+     },
+     {
+      "name": "asphalt_share_2019",
+      "type": "double",
+      "description": "Share of asphalt in the length with a known surface, archive of 2019"
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "Road number as written on signs"
+     },
+     {
+      "name": "crashes_per_km_year",
+      "type": "double",
+      "description": "crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer"
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "int64",
+      "description": "Netherlands: crashes with damage only"
+     },
+     {
+      "name": "crashes_marked_on_bridge",
+      "type": "int64",
+      "description": "Netherlands: crashes for which the police recorded bridge or viaduct"
+     },
+     {
+      "name": "crashes_marked_road_works",
+      "type": "int64",
+      "description": "Netherlands: crashes for which road works were recorded"
+     },
+     {
+      "name": "crashes_on_porous_asphalt",
+      "type": "int64",
+      "description": "Netherlands: crashes for which the police recorded porous asphalt"
+     },
+     {
+      "name": "bridges_condition_3_0_or_worse",
+      "type": "int64",
+      "description": "Germany: bridges with a condition mark of 3.0 or worse"
+     },
+     {
+      "name": "bridges_load_index_4_or_5",
+      "type": "int64",
+      "description": "Germany: bridges with Traglastindex IV or V"
+     },
+     {
+      "name": "bridges_restricted",
+      "type": "int64",
+      "description": "Germany: bridges with a recorded restriction"
+     },
+     {
+      "name": "mean_condition",
+      "type": "double",
+      "description": "Germany: mean of the condition marks"
+     },
+     {
+      "name": "works_current",
+      "type": "int64",
+      "description": "Germany: works in the list of current works"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_NL.parquet",
+   "bytes": 26694,
+   "hash": "sha256:45391603e8b050bc76b4ad26c9c1549ec4f1ef706776829764e8865f5e4fc2d7"
+  },
+  {
+   "name": "clusters_roads_de",
+   "path": "clusters/roads_DE.parquet",
+   "format": "parquet",
+   "description": "One row per numbered road.",
+   "rows": 512,
+   "schema": {
+    "primaryKey": [
+     "cluster_id"
+    ],
+    "fields": [
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Key: RD-<country>-<road>"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number. Netherlands: national or provincial, then the number"
+     },
+     {
+      "name": "length_km",
+      "type": "double",
+      "description": "Length of the road in the register of AWV, the longer of the two directions"
+     },
+     {
+      "name": "crashes_injury",
+      "type": "int64",
+      "description": "Crashes with injured or killed persons on the road. Belgium: crashes within 30 m of the axis of the road; Netherlands: road number recorded by the source"
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "int64",
+      "description": "Fatal crashes among them"
+     },
+     {
+      "name": "crashes_wet",
+      "type": "int64",
+      "description": "Injury crashes on a wet surface"
+     },
+     {
+      "name": "works_pavement",
+      "type": "int64",
+      "description": "Works on the pavement, executed or under way"
+     },
+     {
+      "name": "works_structure",
+      "type": "int64",
+      "description": "Works on structures. Belgium: executed or under way; Germany: in the list of current works"
+     },
+     {
+      "name": "works_full_closure",
+      "type": "int64",
+      "description": "Works with a closed carriageway, executed or under way"
+     },
+     {
+      "name": "last_pavement_renewal",
+      "type": "string",
+      "description": "Latest start of a construction, renewal or structural maintenance of the pavement, up to 22 December 2026"
+     },
+     {
+      "name": "bridges",
+      "type": "int64",
+      "description": "Bridges on, over or under the road. Germany: bridges that carry the road, parts of one structure counted once"
+     },
+     {
+      "name": "count_sites",
+      "type": "int64",
+      "description": "Counting places with a volume per day"
+     },
+     {
+      "name": "volume_median",
+      "type": "double",
+      "description": "Median over the counting places of the latest volume per day in both directions. A count of one direction is doubled"
+     },
+     {
+      "name": "volume_last_year",
+      "type": "double",
+      "description": "Latest year among these volumes"
+     },
+     {
+      "name": "asphalt_share_2019",
+      "type": "double",
+      "description": "Share of asphalt in the length with a known surface, archive of 2019"
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "Road number as written on signs"
+     },
+     {
+      "name": "crashes_per_km_year",
+      "type": "double",
+      "description": "crashes_injury per kilometre and year, 2017 to 2025, for roads of 0.5 km or longer"
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "int64",
+      "description": "Netherlands: crashes with damage only"
+     },
+     {
+      "name": "crashes_marked_on_bridge",
+      "type": "int64",
+      "description": "Netherlands: crashes for which the police recorded bridge or viaduct"
+     },
+     {
+      "name": "crashes_marked_road_works",
+      "type": "int64",
+      "description": "Netherlands: crashes for which road works were recorded"
+     },
+     {
+      "name": "crashes_on_porous_asphalt",
+      "type": "int64",
+      "description": "Netherlands: crashes for which the police recorded porous asphalt"
+     },
+     {
+      "name": "bridges_condition_3_0_or_worse",
+      "type": "int64",
+      "description": "Germany: bridges with a condition mark of 3.0 or worse"
+     },
+     {
+      "name": "bridges_load_index_4_or_5",
+      "type": "int64",
+      "description": "Germany: bridges with Traglastindex IV or V"
+     },
+     {
+      "name": "bridges_restricted",
+      "type": "int64",
+      "description": "Germany: bridges with a recorded restriction"
+     },
+     {
+      "name": "mean_condition",
+      "type": "double",
+      "description": "Germany: mean of the condition marks"
+     },
+     {
+      "name": "works_current",
+      "type": "int64",
+      "description": "Germany: works in the list of current works"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_DE.parquet",
+   "bytes": 24212,
+   "hash": "sha256:fb6ba01c35ae85436cfb4f1d6a78b4ffc55d38d7fe48d0f5b044003c92fa9131"
   }
  ],
  "licenses": [

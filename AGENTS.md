@@ -4,7 +4,7 @@ Guidance for AI agents that read or use this repository.
 
 ## What this repository is
 
-A dataset, not a model. Open records of bridges, road works, crashes, traffic counts, road links, limit signs, pavement surface, detours and dangerous points for Belgium (BE), the Netherlands (NL) and Germany (DE), from 30 public sources, with the same fields in each country. The files are Parquet. Data as of 22 December 2026, version 1.0.0.
+A dataset, not a model. Open records of bridges, road works, crashes, traffic counts, road links, limit signs, pavement surface, detours and dangerous points for Belgium (BE), the Netherlands (NL) and Germany (DE), from 33 public sources, with the same fields in each country. The files are Parquet. Data as of 22 December 2026, version 1.3.0.
 
 ## Where things are
 
@@ -19,6 +19,7 @@ A dataset, not a model. Open records of bridges, road works, crashes, traffic co
 | How to add a source or report an error | CONTRIBUTING.md |
 | What changed in each version | CHANGELOG.md |
 | Code that made the files | code/ (start with refresh.py, common.py) |
+| Look-up tools for an assistant (MCP server, read only, runs locally) | mcp/README.md |
 | Map | docs/index.html, served at https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ |
 
 ## Reading the data
@@ -35,7 +36,7 @@ pd.read_parquet(base + "data/crashes/BE.parquet")              # data/<table>/<c
 
 Tables: bridges, works, crashes, count_sites, counts, links, limit_signs, pavement_surface, detours, dangerous_points, safety_measures. Clusters: bridges_<country>, bridge_members_<country>, roads_<country> and works_sites_BE. Not every table exists for every country: check files.json.
 
-For the data of one place use `python code/extract.py` (region, circle, rectangle, bridge or road number). It needs the files on disk.
+If you are connected to the server in mcp/, use its tools (about first). For the data of one place use `python code/extract.py` (region, circle, rectangle, bridge or road number). It needs the files on disk.
 
 ## Keys and joins
 

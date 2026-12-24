@@ -7,7 +7,7 @@ Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pave
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
 - Files: 38 Parquet files in [data/](data) and [clusters/](clusters), about 314 MB, listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
-- For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json)
+- For AI agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [datapackage.json](datapackage.json), [files.json](files.json), and an [MCP server](mcp/README.md) that looks up bridges, works, crashes and counts by place, road or region
 - To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md)
 
 Version 1.3.0, data as of 22 December 2026.
@@ -308,6 +308,10 @@ python code/extract.py --road N0020 --out n2                           # one roa
 Without git: `python code/download.py crashes works --country BE` fetches single tables by address (the script and files.json are enough).
 
 extract.py writes CSV, Parquet or GeoPackage (option --format) and adds the list of the sources used, with their licences.
+
+### Through an assistant
+
+The folder [mcp/](mcp/README.md) holds a small read-only server for the Model Context Protocol. It runs on your own computer, reads one SQLite file that build_db.py makes from the Parquet files, and answers questions such as the crashes per year in a province, the works on a road or everything recorded around a bridge. It needs Python 3.8 or later and no other package.
 
 ### Where the files are stored
 
