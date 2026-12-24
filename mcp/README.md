@@ -4,7 +4,7 @@ A small server that lets an assistant look up records of this dataset: bridges w
 
 ## Make the data file
 
-The server reads one SQLite file, about 2 GB. Make it once from the Parquet files, and again after a new version of the data. This step needs pyarrow and takes one to three minutes.
+The server reads one SQLite file, about 2.7 GB. Make it once from the Parquet files, and again after a new version of the data. This step needs pyarrow and takes one to three minutes.
 
 ```
 git clone https://github.com/sabaazdn73/open-road-safety-data-be-nl-de.git
@@ -44,6 +44,7 @@ If the data file is in another place, add `"env": {"ROAD_DATA_DB": "/path/to/roa
 | crash_counts | Number of crashes in a region or a circle, by up to three fields |
 | find_works | Road works by place, road, kind, closure or date |
 | traffic_counts | Counting places with their values per year |
+| road_attributes | Speed limits, width, lanes, limits, transport networks, cycle paths, barriers, junctions and structures of a road, a region or a circle |
 | region_profile | Totals of a region and of its regions of NUTS level 3 |
 | sources | Holder, licence, period and address of each source |
 | sql | One read-only SELECT for other questions; stops after 25 seconds |
@@ -65,4 +66,4 @@ python3 server.py --cli crash_counts '{"region": "BE22", "by": ["year", "severit
 
 ## Checks
 
-`python3 test_server.py` starts the server, compares its answers with the Parquet files and tries wrong input (59 checks, needs pandas). `python3 pack.py` writes the bundle after a change of server.py or manifest.json.
+`python3 test_server.py` starts the server, compares its answers with the Parquet files and tries wrong input (70 checks, needs pandas). `python3 pack.py` writes the bundle after a change of server.py or manifest.json.

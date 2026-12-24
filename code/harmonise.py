@@ -8,15 +8,15 @@ def kind(s):
     if t == 'category': return ('cat', 0)
     if t in ('object', 'string', 'str'): return ('str', 0)
     if t == 'bool' or t == 'boolean': return ('bool', 0)
-    if t.lower().startswith(('int', 'uint')): return ('int', int(re.sub(r'\D', '', t)))
-    if t.startswith('float'): return ('float', 64)
+    if t.lower().startswith(('int', 'uint')): return ('int', int(re.sub(r'\D', '', t)), int(np.abs(s.dropna().astype('int64')).max()))
+    if t.startswith('float'): v = s.dropna(); return ('whole', 64, int(np.abs(v).max())) if (v == np.floor(v)).all() and np.abs(v).max() < 2 ** 53 else ('float', 64)      # whole numbers that were read as floats because of empty cells
     return ('other', 0)
 def target(ks):
     ks = [k for k in ks if k[0] != 'empty']; n = {k[0] for k in ks}
     if not ks or 'cat' in n and n <= {'cat', 'str'}: return 'cat' if ks else 'str'
     if n == {'str'}: return 'str'
-    if n == {'int'}: return 'Int%d' % max(k[1] for k in ks)
-    if n <= {'int', 'float'}: return 'float64'
+    if n <= {'int', 'whole'} and 'int' in n: top = max(k[2] for k in ks); return 'Int%d' % min([k[1] for k in ks if k[0] == 'int' and top < 2 ** (k[1] - 1)] or [64])      # the smallest type of a country that holds all values
+    if n <= {'int', 'whole', 'float'}: return 'float64'
     if n == {'bool'}: return 'boolean'
     return None                                             # mixed kinds: left as they are and reported
 def arrow(s, t):

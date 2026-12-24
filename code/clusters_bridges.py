@@ -100,7 +100,8 @@ r = radius(get('limit_signs'), 'sign_id', 'limit_signs', 'restriction', 100)
 if r:
     q, d = r; q['lim'], q['v'], q['ok'] = d.limit.values[q.i], d.value.values[q.i], d.value_plausible.values[q.i] == 'yes'; z = q[(q.lim == 'total mass') & q.ok]; out['mass_limit_sign_t'] = z.groupby('c').v.min(); z = q[(q.lim == 'height') & q.ok]; out['height_limit_sign_m'] = z.groupby('c').v.min()      # the lowest plausible value within 100 m
 radius(get('dangerous_points'), 'point_id', 'dangerous_points', 'hazard list', 200); radius(get('safety_measures'), 'measure_id', 'safety_measures', 'safety measure', 200)
-r = radius(get('pavement_surface'), 'surface_id', 'pavement_surface', 'pavement', 30)
+sf = get('pavement_surface'); sf = sf[sf.road_part.isna() | sf.road_part.isin(['carriageway', 'junction', 'roundabout', 'slip road'])].reset_index(drop=True) if sf is not None and 'road_part' in sf else sf      # a cycle path or a verge does not stand for the road on the bridge
+r = radius(sf, 'surface_id', 'pavement_surface', 'pavement', 30)
 if r:
     q, d = r; q['s'] = d.surface.values[q.i]; q['y'] = pd.to_numeric(d.laid.str[:4], errors='coerce').values[q.i]; q['o'] = (d.on_structure == 'yes').values[q.i] if 'on_structure' in d else False
     g = q.sort_values(['c', 'o', 'd'], ascending=[True, False, True]).drop_duplicates('c').set_index('c'); out['surface'] = g.s; out['surface_laid'] = g.y.astype('Int16')

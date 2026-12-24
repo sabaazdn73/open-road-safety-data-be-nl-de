@@ -1,5 +1,31 @@
 # Changes
 
+## 1.4.0, 24 December 2026
+
+The open sources that the README listed as known and not used yet are now in the files. 25 sources were added. The tables of version 1.3.0 keep their rows and keys; three of them got rows of new sources.
+
+Added
+- Table road_segments: 1,676,590 segments of the Netherlands (speed limit, class, width, lanes, built-up area, narrowings, medians, guard rails, limits of mass, axle load, height and length; WKD of Rijkswaterstaat) and 562,481 of Belgium (speed limits of all roads of Flanders as derived by AWV, regional roads of Wallonia, segments of Brussels).
+- Table transport_routes: 111,043 segments of the networks for exceptional transport, cranes and long goods vehicles in Flanders and Wallonia.
+- Tables cycle_paths (60,229 sections) and cycle_path_condition (136,062 sections with an evenness class or a layout score) along the regional roads of Flanders.
+- Table road_features: safety barriers, medians, section speed control, junctions, interchanges, pedestrian crossings, hard shoulders, emergency bays and overtaking bans.
+- Table structures: structures from the lists of Rijkswaterstaat (in and over the national roads), Zuid-Holland, Utrecht and the tunnels of Brussels, with the nearest bridge cluster.
+- Table reference_points: kilometre posts of Flanders and Wallonia.
+- counts and count_sites: 2,430 permanent counters of BASt on German motorways and federal roads (2003 to 2025), and the provincial roads of Utrecht, Flevoland, Overijssel and Zeeland. New field note with the remarks of the source.
+- pavement_surface: provincial roads of Zuid-Holland and Utrecht. New field road_part.
+- limit_signs: signs C21 to C29 of Brussels. dangerous_points: crash concentration zones of Brussels.
+- Road clusters: main speed limit, median width (Netherlands), length and width of cycle paths, length of safety barriers and length in the 120 t network (Flanders).
+- regions.csv and region_groups.csv: numbers of road segments, transport routes, cycle paths, road features and structures.
+- MCP server 1.1.0: tool road_attributes.
+- skill/open-road-safety-data: a skill for agents, with a script that fetches the files a question needs, checks them and names the sources.
+- .zenodo.json: the archive is described as a dataset.
+- SOURCE_FILES.md: the exact address of each file of this version.
+
+Changed
+- Bridge clusters: the identifiers are the same. The nearest count changes for 5,518 German and 325 Dutch structures; 10,994 German structures have a count within 1 km (6,104 before). The surface at a structure is taken from the carriageway only.
+
+Left out, with the reason in the README: the restrictions of RDW, the sections of Noord-Brabant, the page of Gelderland, the works and live counts of Brussels, the speed limits of AWV of 2018, and layers of the Weggegevens that repeat other tables.
+
 ## After 1.3.0, 24 December 2026
 
 No data file changed.

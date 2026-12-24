@@ -47,4 +47,39 @@ The scripts in code/ read the source files from the folder raw/ (or the folder n
 | works.py | raw_be_nl_de/nl_ndw/planningsfeed_wegwerkzaamheden_en_evenementen.xml.gz |
 | works.py | raw_be_nl_de/de_autobahn/de_autobahn_works_closures_2026-12-22.json |
 
+## Files of version 1.4.0
+
+These files are in raw/added_2026_12/. The addresses are those from which the files were downloaded on 24 December 2026.
+
+| Script | File under raw/added_2026_12/ | Address |
+|---|---|---|
+| add_counts.py | Zeitreihe.csv | https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/Daten/2025_1/Jawe2025.csv?view=renderTcDataExportCSVAlleJahre (the site can show a check for people; the meaning of the fields is in the PDF on https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/zaehl_node.html) |
+| add_counts.py | Intensiteiten_beide_richtingen_weekdag.csv | https://services.geodata-utrecht.nl/geoserver/v01_1_mobiliteit/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=v01_1_mobiliteit:Intensiteiten_beide_richtingen_weekdag |
+| add_counts.py | verkeersintensiteit_etmaal_weekdag.csv, telpunten.csv | the two download links on https://data.overheid.nl/dataset/49261-verkeersintensiteiten-provinciale-wegen-flevoland |
+| add_counts.py | B22_Verkeersintensiteit_op_provinciale_wegen.csv | https://services.geodataoverijssel.nl/geoserver/B22_wegen/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=B22_wegen:B22_Verkeersintensiteit_op_provinciale_wegen |
+| add_counts.py | geocst_vrkteljarvpn.csv, geocst_vrktellinjarvln.csv | https://opengeodata.zeeland.nl/geoserver/Infra/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=Infra: followed by the name of the file |
+| add_points.py | traffic_signs.csv | https://data.mobility.brussels/geoserver/bm_equipment/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=bm_equipment:traffic_signs |
+| add_points.py | zaca_2020_2021.csv, zaca_2024.csv | https://data.mobility.brussels/geoserver/bm_security/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=bm_security: followed by the name of the file |
+| add_points.py | ABS_W_VERHARDING.csv | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=verkeer:ABS_W_VERHARDING |
+| add_points.py | Assetdata_Verhardingen.csv | https://services.geodata-utrecht.nl/geoserver/v01_2_1_Wegen_Assets/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=v01_2_1_Wegen_Assets:Assetdata_Verhardingen |
+| add_roads.py | wkd/Snelheden.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/Maximum%20snelheden/01-12-2026.zip |
+| add_roads.py | wkd/WKD_WEG_CATV2.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/Wegcategorisering/01-12-2026.zip |
+| add_roads.py | wkd/WKD_WEGBRDTV2.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/Wegbreedte/01-12-2025.zip |
+| add_roads.py | wkd/WKD_KOM_BORDEN.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/Komgrenzen/01-12-2026.zip |
+| add_roads.py | wkd/WKD_RIJ_DG_STR.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/Rijstroken/01-01-2026.zip |
+| add_roads.py | wkd/WKD_LASTBPV2.gpkg, WKD_ASLASTBPV2.gpkg, WKD_HOOGTEBPV2.gpkg, WKD_LENGTEBPV2.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/ folders Lastbeperkingen, Aslastbeperkingen, Hoogtebeperkingen and Lengtebeperkingen, 01-12-2026.zip |
+| add_roads.py | wkd/WKD_WEGVRSMLV2.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/Wegversmallingen/01-12-2026.zip |
+| add_roads.py | wkd/WKD_MBERMBRV2.gpkg, wkd/WKD_GLDRAILSv2.gpkg | https://downloads.rijkswaterstaatdata.nl/wkd/geogegevens/Geopackage/ folders Middenbermbreedte and Geleiderails, 01-01-2026.zip |
+| add_roads.py | brr_segments_speed.csv | https://data.mobility.brussels/geoserver/bm_network/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=bm_network:brr_segments_speed |
+| add_roads.py, add_network.py | awv_speed_cycle_refs_2026-12-24.json | layers awv:Afgeleide_snelheidsregimes, awv:Fietspaden and awv:Referentiepunten of https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs, read in slices of at most 50,000 rows and kept as the fields that the scripts name |
+| add_network.py | awv_layers_2026-12-24.json | layers Uitzonderlijk_vervoer_klasse_autosnelwegen, _90t, _120t, _kraan_108t, LZV_trajecten, Middenbermen, Afschermende_constructies and Trajectcontroles of the same service |
+| add_network.py | be_cycle_path_condition_2021.json | layers of the record https://metadata.vlaanderen.be/srv/api/records/5174b07f-5567-4bff-a2ea-325c2b310575 |
+| add_roads.py, add_network.py | wallonia_network_2026-12-24.json | layers 4 to 6 and 2 of https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/RES_ROUTIER_REGIONAL/MapServer, and the services RES_ROUTIER_REGIONAL_THEMATIQUE (4, 8, 11, 14, 17 to 20) and RES_ROUTIER_REGIONAL_PMQ (2, 4, 5, 7) beside it |
+| add_network.py | weggeg_2026-12-24.json | layers kunstinweg_kenmerk, kunstoverweg_kenmerk, inhaalverboden_kenmerk and kantstroken_kenmerk of https://geo.rijkswaterstaat.nl/services/ogc/gdr/weggeg/ows |
+| add_network.py | ABS_W_KUNSTWERKEN.csv, ABS_W_GELEIDERAIL.csv | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=verkeer: followed by the name of the file |
+| add_network.py | Assetdata_Kunstwerken.csv | https://services.geodata-utrecht.nl/geoserver/v01_2_1_Wegen_Assets/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=v01_2_1_Wegen_Assets:Assetdata_Kunstwerken |
+| add_network.py | Tunnelsections.csv | https://data.mobility.brussels/geoserver/bm_network/wfs?service=WFS&version=2.0.0&request=GetFeature&outputFormat=csv&typeNames=bm_network:Tunnelsections |
+
+The steps add_counts.py and add_points.py read a table, take out the rows of their own sources and add them again, so they can run on the published files without the older source files.
+
 The rebuild from the source files was run on one machine. It has not been repeated on a second machine yet.

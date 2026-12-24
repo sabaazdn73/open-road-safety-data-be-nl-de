@@ -26,7 +26,7 @@ def con():
         if not os.path.isfile(DB) or os.path.getsize(DB) == 0:
             raise ValueError("data file not found: %s. Build it with build_db.py." % DB)
         _con = sqlite3.connect("file:%s?mode=ro" % DB.replace("%", "%25").replace("?", "%3f").replace("#", "%23"), uri=True, check_same_thread=False)
-        _con.create_function("has_road", 2, has_road); _con.execute("PRAGMA query_only=ON"); _con.execute("PRAGMA cache_size=-200000")
+        _con.create_function("has_road", 2, has_road); _con.create_function("dist_m", 4, dist); _con.execute("PRAGMA query_only=ON"); _con.execute("PRAGMA cache_size=-200000")
     return _con
 
 
@@ -244,7 +244,7 @@ def t_get_bridge(a):
 
 
 def t_near(a):
-    lon, lat, m = point(a); want = a.get("tables") or ["bridge_clusters", "works", "crashes", "count_sites", "limit_signs", "dangerous_points", "detours", "pavement_surface", "links"]
+    lon, lat, m = point(a); want = a.get("tables") or ["bridge_clusters", "works", "crashes", "count_sites", "limit_signs", "dangerous_points", "detours", "pavement_surface", "links", "road_segments", "structures", "road_features"]; want = [t for t in want if a.get("tables") or t in tables()]
     if isinstance(want, str): want = [x.strip() for x in want.split(",")]
     out, src = {}, []
     for t in want:
@@ -312,6 +312,42 @@ def t_traffic_counts(a):
     return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count."}
 
 
+def t_road_attributes(a):
+    """Lengths and numbers per value, over the segments of a road, a region or a circle."""
+    if not (a.get("road") or a.get("region") or a.get("lon") is not None): raise ValueError("give road, region, or lon and lat")
+    w, v = area(a); have, out, src = tables(), {}, []
+    if a.get("lon") is not None:
+        lon, lat, m = point(a); dy = m / 111000.0; dx = dy / max(0.2, math.cos(math.radians(lat))); gx = range(math.floor((lon - dx) * 100), math.floor((lon + dx) * 100) + 1)
+        w += ["gx IN (%s) AND gy BETWEEN ? AND ? AND dist_m(lon, lat, ?, ?)<=?" % ",".join(map(str, gx))]; v += [math.floor((lat - dy) * 100), math.floor((lat + dy) * 100), lon, lat, m]
+    rw, rv = "", []
+    if a.get("road"):
+        c = road(a["road"]); q = ",".join("?" * len(c)); n = re.fullmatch(r"[AN](\d{1,3})", c[0]); rw = "(road IN (%s) OR substr(road,1,5) IN (%s)%s)"; rv = c + c
+        dutch = [("%03d" % int(n.group(1)), "state road %d" % int(n.group(1)))] if n else []
+    def cond(t):
+        x, y = list(w), list(v)
+        if a.get("road"):
+            if t == "transport_routes": x.append("(road IN (%s) OR segment_id IN (SELECT segment_id FROM road_segments WHERE road IN (%s) OR substr(road,1,5) IN (%s)))" % (q, q, q)); y += c * 3
+            else:
+                e = " OR (country='NL' AND road=?%s)" % (" AND manager_type='state'" if t == "road_segments" else "") if dutch and t in ("road_segments", "road_features", "structures") else ""
+                x.append(rw % (q, q, e)); y += rv + ([dutch[0][0 if t == "road_segments" else 1]] if e else [])
+        return " AND ".join(x), y
+    def group(t, field, extra=""):
+        x, y = cond(t); return rows('SELECT "%s" AS value, count(*) AS n, round(sum(length_m)/1000, 1) AS km FROM "%s" WHERE %s%s GROUP BY 1 ORDER BY n DESC LIMIT 40' % (field, t, x, extra), y)
+    def total(t):
+        x, y = cond(t); src.append(credit(rows('SELECT DISTINCT source_id FROM "%s" WHERE %s' % (t, x), y))); return one('SELECT count(*) AS n FROM "%s" WHERE %s' % (t, x), y).get("n", 0)
+    if "road_segments" in have and total("road_segments"):
+        x, y = cond("road_segments"); s = one("SELECT count(*) AS segments, round(sum(length_m)/1000, 1) AS km, round(avg(width_m), 1) AS mean_width_m, min(limit_total_mass_t) AS lowest_mass_limit_t, min(limit_axle_load_t) AS lowest_axle_load_t, min(limit_height_m) AS lowest_height_m FROM road_segments WHERE " + x, y)
+        out["road_segments"] = {**s, "by_speed_limit": group("road_segments", "max_speed"), "by_lanes": group("road_segments", "lanes", " AND lanes IS NOT NULL"), "by_class": group("road_segments", "road_class", " AND road_class IS NOT NULL")}
+        if a.get("lon") is not None: out["road_segments"]["nearest"] = rows("SELECT *, round(dist_m(lon, lat, ?, ?), 1) AS distance_m FROM road_segments WHERE %s ORDER BY distance_m LIMIT %d" % (x, how_many(a, 5)), [lon, lat] + y)
+    if "transport_routes" in have and total("transport_routes"):
+        x, y = cond("transport_routes"); out["transport_routes"] = rows("SELECT network, route_status, max_mass_t, max_height_m, max_length_m, max_width_m, count(*) AS n, round(sum(length_m)/1000, 1) AS km, sum(extra_restriction IS NOT NULL) AS with_further_restriction FROM transport_routes WHERE %s GROUP BY 1, 2, 3, 4, 5, 6 ORDER BY n DESC" % x, y)
+    if "cycle_paths" in have and total("cycle_paths"): out["cycle_paths"] = group("cycle_paths", "path_type")
+    if "cycle_path_condition" in have and total("cycle_path_condition"): out["cycle_path_evenness_1_is_best"] = group("cycle_path_condition", "evenness_class", " AND measure='evenness'"); out["cycle_path_layout_score_1_is_best"] = group("cycle_path_condition", "layout_score", " AND measure='layout'")
+    if "road_features" in have and total("road_features"): out["road_features"] = group("road_features", "kind")
+    if "structures" in have and total("structures"): out["structures"] = group("structures", "structure_kind")
+    return {"found": bool(out), **out, "sources": join(src), "note": "km adds the lengths of all segments, so a road with two carriageways counts twice. Speed limits: Flanders, Brussels (part) and the Netherlands. Germany has no such records in the files."}
+
+
 def t_region_profile(a):
     if not a.get("region"): raise ValueError("region is needed: a name or a NUTS code")
     code = region(a["region"]); r = rows("SELECT * FROM regions WHERE nuts3 LIKE ? ORDER BY nuts3", (code + "%",))
@@ -365,6 +401,7 @@ SPEC = [
     ("find_works", "Road works by place, road, kind, closure or date.", {**PLACE, "road": S("N80, A2"), "kind": S("pavement, structure, road equipment ..."), "closure": S("Part of the closure field"), "owner": S("Owner"), "description": S("Word in the description"),
      "active_from": S("Works that end on or after this date, 2024-01-01"), "active_to": S("Works that start on or before this date"), **LIMIT}, []),
     ("traffic_counts", "Counting places with their values per year.", {"site_id": S("Counting place"), "road": S("N80, A2"), **PLACE, "years": {"type": "integer", "description": "Number of latest years, default 5"}, **LIMIT}, []),
+    ("road_attributes", "Speed limits, width, lanes, mass and height limits, networks for exceptional transport, cycle paths and their condition, barriers, junctions and structures of a road, a region or a circle.", {"road": S("N80, A2"), **PLACE, **LIMIT}, []),
     ("region_profile", "Totals of a region or a group of regions: structures, works, crashes, counting places.", {"region": PLACE["region"], "limit": {"type": "integer", "description": "Regions of level 3 to list, default 50"}}, ["region"]),
     ("sources", "Sources with holder, licence, period, address and tables.", {"country": S("BE, NL or DE"), "table": S("Table name"), "word": S("Word in title or holder")}, []),
     ("sql", "One read-only SELECT (SQLite) for a question that the other tools do not answer. Look at describe_table first. Stops after %d seconds." % SECONDS, {"query": S("SELECT ..."), **LIMIT}, ["query"]),
@@ -399,7 +436,7 @@ def handle(q):
     if not isinstance(p, dict): return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "params must be an object"}}
     if method == "initialize":
         v = p.get("protocolVersion")
-        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.0.0"},
+        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.1.0"},
                      "instructions": "Open road safety data for Belgium, the Netherlands and Germany. Start with about. " + " ".join(RULES) + " Name the holders of the sources in every answer."})
     if method == "tools/list": return good({"tools": TOOLS})
     if method == "ping": return good({})

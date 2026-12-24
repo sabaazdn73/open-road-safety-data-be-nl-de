@@ -4,7 +4,7 @@ Guidance for AI agents that read or use this repository.
 
 ## What this repository is
 
-A dataset, not a model. Open records of bridges, road works, crashes, traffic counts, road links, limit signs, pavement surface, detours and dangerous points for Belgium (BE), the Netherlands (NL) and Germany (DE), from 33 public sources, with the same fields in each country. The files are Parquet. Data as of 22 December 2026, version 1.3.0.
+A dataset, not a model. Open records of bridges, road works, crashes, traffic counts, road links, speed limits and other attributes of road segments, limit signs, networks for exceptional transport, cycle paths, pavement surface, detours and dangerous points for Belgium (BE), the Netherlands (NL) and Germany (DE), from 58 public sources, with the same fields in each country. The files are Parquet. Data as of 22 December 2026, and 24 December 2026 for the sources added with version 1.4.0. Version 1.4.0.
 
 ## Where things are
 
@@ -20,6 +20,7 @@ A dataset, not a model. Open records of bridges, road works, crashes, traffic co
 | What changed in each version | CHANGELOG.md |
 | Code that made the files | code/ (start with refresh.py, common.py) |
 | Look-up tools for an assistant (MCP server, read only, runs locally) | mcp/README.md |
+| Skill with a script that fetches and queries single files | skill/open-road-safety-data/SKILL.md |
 | Map | docs/index.html, served at https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ |
 
 ## Reading the data
@@ -34,7 +35,7 @@ pd.read_parquet(base + "clusters/bridge_members_BE.parquet")   # every record th
 pd.read_parquet(base + "data/crashes/BE.parquet")              # data/<table>/<country>.parquet
 ```
 
-Tables: bridges, works, crashes, count_sites, counts, links, limit_signs, pavement_surface, detours, dangerous_points, safety_measures. Clusters: bridges_<country>, bridge_members_<country>, roads_<country> and works_sites_BE. Not every table exists for every country: check files.json.
+Tables: bridges, works, crashes, count_sites, counts, links, limit_signs, pavement_surface, detours, dangerous_points, safety_measures, bridge_closures, pavement_works, road_segments, transport_routes, cycle_paths, cycle_path_condition, road_features, structures, reference_points. Clusters: bridges_<country>, bridge_members_<country>, roads_<country> and works_sites_BE. Not every table exists for every country: check files.json.
 
 If you are connected to the server in mcp/, use its tools (about first). For the data of one place use `python code/extract.py` (region, circle, rectangle, bridge or road number). It needs the files on disk.
 
@@ -42,10 +43,11 @@ If you are connected to the server in mcp/, use its tools (about first). For the
 
 - Every record: country, nuts3 (region, NUTS 2024 level 3), lon, lat (WGS 84), source_id (key of CATALOGUE.csv), source_key (identifier in the source).
 - Larger areas are prefixes of nuts3: BE22 is the province of Limburg in Belgium (BE223, BE224 and BE225), NL42 is the province of Limburg in the Netherlands, BE2 is Flanders. Resolve a name with `python code/extract.py --find <word>` or with data/region_groups.csv, and ask the user when a name fits several regions. A municipality is not a region: use --near or --bbox.
-- Table keys: bridge_id, work_id, crash_id, site_id, link_id, sign_id, surface_id, detour_id, point_id, measure_id.
+- Table keys: bridge_id, work_id, crash_id, site_id, link_id, sign_id, surface_id, detour_id, point_id, measure_id, segment_id, route_id, path_id, section_id, feature_id, structure_id.
+- transport_routes.segment_id points to road_segments.segment_id (Flanders). structures.nearest_bridge_cluster points to the bridge clusters. link_id (traffic model) and segment_id (road register) are different networks and do not join by number, only by place.
 - Bridge cluster: cluster_id (BR-<country>-<number>). bridge_members links a cluster to records of any table: fields table, record_id, relation, distance_m, theme.
 - crashes.link_id points to links.link_id. counts.site_id points to count_sites.site_id. works.site_key groups the periods of one works site; clusters/works_sites_BE.parquet has one row per site_key.
-- Road numbers of Belgium have five characters: N2 is N0020, N80 is N0800, A13 is A0130.
+- Road numbers of Belgium have five characters: N2 is N0020, N80 is N0800, A13 is A0130. In road_segments, cycle_paths, road_features and reference_points they have three more (N0800001, N0800002 for the two directions): compare the first five. In road_segments the Dutch state roads have three digits (002 is A2).
 
 ## Rules when you answer with these data
 
@@ -56,13 +58,15 @@ If you are connected to the server in mcp/, use its tools (about first). For the
 5. The Dutch crash table holds all registered crashes, also with damage only, and has no month or day. Filter on severity before comparing with Belgium or Germany.
 6. Traffic on links is modelled. Counts are in counts, with the quantity, the period and the method in each row.
 7. Name the holders of the sources you used (DATA_LICENCES.md). Keep the field source_id in any table you pass on.
-8. State the date of the data: 22 December 2026. Works of the Netherlands are a snapshot of that day.
+8. State the date of the data: 22 December 2026, or 24 December 2026 for road_segments, transport_routes, cycle_paths, road_features, structures and reference_points. Works of the Netherlands are a snapshot of that day.
 9. If a value is missing, say that the source gives none. Do not fill it in.
 10. width_m of German bridges is restored from a file without decimal signs (README, Limits). Say so when you use it.
+11. Do not add the rows of structures to those of bridges: one structure can be in both.
+12. In cycle_path_condition class 1 is the best.
 
 ## Changing this repository
 
-- Do not add records of a source without a licence that permits redistribution. Five sources are known to the code and left out of the files for this reason (column in_release of CATALOGUE.csv).
+- Do not add records of a source without a licence that permits redistribution. Three sources are known to the code and left out of the files for this reason (column in_release of CATALOGUE.csv).
 - Do not add personal data. The crash tables hold no names, no plates and no exact dates.
 - A new source needs a row in CATALOGUE.csv, its fields in code/describe.py and a check in code/checks.py. CONTRIBUTING.md gives the steps and the conditions for a source.
 - Note every change of the files in CHANGELOG.md and raise the version in datapackage.json, README.md and CITATION.cff.

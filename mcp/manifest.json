@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "open-road-safety-data",
   "display_name": "Open road safety data: Belgium, the Netherlands, Germany",
-  "version": "1.0.0",
-  "description": "Bridges, road works, crashes, traffic counts and road links from open sources, read only.",
-  "long_description": "Looks up records of the open road safety dataset: bridges and other structures with their linked records, road works, crashes, traffic counts, signs, detours and modelled traffic, by region, road number or distance from a point. Runs on this computer and reads one SQLite file that build_db.py makes from the dataset. Nothing is sent anywhere by the server.",
+  "version": "1.1.0",
+  "description": "Bridges, road works, crashes, traffic counts, speed limits and road links from open sources, read only.",
+  "long_description": "Looks up records of the open road safety dataset: bridges and other structures with their linked records, road works, crashes, traffic counts, signs, detours, speed limits, transport routes, cycle paths and modelled traffic, by region, road number or distance from a point. Runs on this computer and reads one SQLite file that build_db.py makes from the dataset. Nothing is sent anywhere by the server.",
   "author": {
     "name": "Saba Azadegan",
     "url": "https://github.com/sabaazdn73"
@@ -66,6 +66,10 @@
       "description": "Counting places with their values per year."
     },
     {
+      "name": "road_attributes",
+      "description": "Speed limits, width, lanes, mass and height limits, networks for exceptional transport, cycle paths and their condition, barriers, junctions and structures of a road, a region or a circle."
+    },
+    {
       "name": "region_profile",
       "description": "Totals of a region or a group of regions: structures, works, crashes, counting places."
     },
@@ -83,7 +87,9 @@
     "bridges",
     "road works",
     "crashes",
-    "traffic counts"
+    "traffic counts",
+    "speed limits",
+    "pavement"
   ],
   "license": "MIT",
   "user_config": {

@@ -74,6 +74,11 @@ d = table("crashes", "NL"); lon, lat = 5.69, 50.85
 check("crashes marked on a bridge in a circle", tool("crash_counts", lon=lon, lat=lat, radius_m=3000, where={"on_bridge": True})["total"], int(((metres(d, lon, lat) <= 3000) & (d.on_bridge == 1)).sum()))
 w = table("works", "NL"); day = "2026-12-22"
 check("Dutch works on one day, with those without an end", tool("find_works", country="NL", active_from=day, active_to=day)["found"], int(((w.start <= day + "~") & ((w.end >= day) | (w.end.isna() & (w.status == "under way")))).sum()))
+q = table("road_segments", "BE"); q = q[q.road.astype(str).str[:5] == "N0800"]; g = tool("road_attributes", road="N80", country="BE")
+check("speed limits on N80", {r["value"]: r["n"] for r in g["road_segments"]["by_speed_limit"] if "value" in r}, {int(k): v for k, v in q.max_speed.value_counts().items()})
+y = table("cycle_paths", "BE"); check("cycle path sections on N80", sum(r["n"] for r in g["cycle_paths"]), int((y.road.astype(str).str[:5] == "N0800").sum()))
+q = table("road_segments", "NL"); check("segments of the state road A2", tool("road_attributes", road="A2", country="NL")["road_segments"]["segments"], int(((q.road == "002") & (q.manager_type == "state")).sum()))
+check("segments within 800 m of a point", tool("road_attributes", lon=5.69, lat=50.85, radius_m=800)["road_segments"]["segments"], int((metres(q, 5.69, 50.85) <= 800).sum()) + int((metres(table("road_segments", "BE"), 5.69, 50.85) <= 800).sum()))
 s = tool("traffic_counts", lon=5.70, lat=50.85, radius_m=20000, region="BE22", limit=200)["sites"]
 check("counting places keep to the region", {x["nuts3"][:4] for x in s}, {"BE22"})
 check("sources of all works found, not only of those shown", len(tool("find_works", region="BE22", limit=1)["sources"]), table("works", "BE")[lambda x: x.nuts3.astype(str).str.startswith("BE22")].source_id.nunique())
