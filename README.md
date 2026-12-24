@@ -10,6 +10,7 @@ Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pave
 - Files: 48 Parquet files in [data/](data) and [clusters/](clusters), about 376 MB, listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
 - For AI agents: [use it with Claude, Codex, ChatGPT, Gemini, Cursor, GitHub Copilot and others](#with-your-own-assistant-or-agent). Files for agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [files.json](files.json), [datapackage.json](datapackage.json)
+- In Claude: the plugin [Open Road Safety Data: BE, NL, DE](#2-as-a-skill) is listed in the plugin directory since 24 December 2026, for Claude Code, Cowork and the Claude apps
 - To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md)
 
 Version 1.4.0. The tables of version 1.3.0 hold data as of 22 December 2026; the 25 sources added with version 1.4.0 were read on 24 December 2026.
@@ -372,11 +373,14 @@ A chat that cannot open web addresses can read a file that you attach: take the 
 
 #### 2. As a skill
 
-The branch [claude-plugin](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin) holds the skill in 0.1 MB: instructions, the list of the tables, the fields and the sources. It is text only and works with any agent that follows the open format of skills.
+The branch [claude-plugin](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin) holds the skill in 0.1 MB: instructions, the list of the tables, the fields and the sources. It is text only and works with any agent that follows the open format of skills. The same branch is the plugin that is listed in the plugin directory of Claude since 24 December 2026:
+
+<img src="docs/claude-directory.png" alt="Page of the plugin Open Road Safety Data: BE, NL, DE in the directory of Claude: published, listed in Claude Code, Cowork and the Claude apps" width="700">
 
 | Agent | What to do |
 |---|---|
-| Claude Code | `/plugin marketplace add sabaazdn73/open-road-safety-data-be-nl-de@claude-plugin`, then `/plugin install open-road-safety-data-be-nl-de@open-road-safety-data` |
+| Claude apps, Cowork, Claude Code | open the plugin directory, search for Open Road Safety Data and install the plugin |
+| Claude Code, from this repository | `/plugin marketplace add sabaazdn73/open-road-safety-data-be-nl-de@claude-plugin`, then `/plugin install open-road-safety-data-be-nl-de@open-road-safety-data` |
 | Codex, Gemini CLI | the three lines below: both read the folder `~/.agents/skills` |
 | GitHub Copilot in VS Code | the same lines with `~/.copilot/skills` |
 | Cursor | the same lines with `.cursor/skills` in the folder of your project |

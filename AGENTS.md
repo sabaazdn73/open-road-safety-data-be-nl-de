@@ -21,7 +21,7 @@ A dataset, not a model. Open records of bridges, road works, crashes, traffic co
 | Code that made the files | code/ (start with refresh.py, common.py) |
 | Look-up tools for an assistant (MCP server, read only, runs locally) | mcp/README.md |
 | Skill with a script that fetches and queries single files | skill/open-road-safety-data/SKILL.md |
-| The same skill as a small plugin, text only | branch claude-plugin |
+| The same skill as a small plugin, text only; listed in the plugin directory of Claude | branch claude-plugin |
 | Set-up for Claude, Codex, Gemini CLI, Cursor, GitHub Copilot and others | README.md, section With your own assistant or agent |
 | Map | docs/index.html, served at https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ |
 
