@@ -1,0 +1,107 @@
+{
+  "manifest_version": "0.3",
+  "name": "open-road-safety-data",
+  "display_name": "Open road safety data: Belgium, the Netherlands, Germany",
+  "version": "1.0.0",
+  "description": "Bridges, road works, crashes, traffic counts and road links from open sources, read only.",
+  "long_description": "Looks up records of the open road safety dataset: bridges and other structures with their linked records, road works, crashes, traffic counts, signs, detours and modelled traffic, by region, road number or distance from a point. Runs on this computer and reads one SQLite file that build_db.py makes from the dataset. Nothing is sent anywhere by the server.",
+  "author": {
+    "name": "Saba Azadegan",
+    "url": "https://github.com/sabaazdn73"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de"
+  },
+  "documentation": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md",
+  "server": {
+    "type": "python",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "python3",
+      "args": [
+        "${__dirname}/server.py"
+      ],
+      "env": {
+        "ROAD_DATA_DB": "${user_config.database}"
+      },
+      "platform_overrides": {
+        "win32": {
+          "command": "python"
+        }
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "about",
+      "description": "What the data hold: version, date, tables with rows and countries, rules for use, how to cite."
+    },
+    {
+      "name": "describe_table",
+      "description": "Fields of one table with their meaning and an example."
+    },
+    {
+      "name": "find_bridges",
+      "description": "Bridges, tunnels and other structures by place, name, municipality, road, owner, year or restriction. One row per structure, joined from all sources."
+    },
+    {
+      "name": "get_bridge",
+      "description": "One bridge with every linked record: works, crashes within 100 m, counts, signs, detours, pavement, modelled traffic."
+    },
+    {
+      "name": "near",
+      "description": "Everything around a point: number and nearest records per table."
+    },
+    {
+      "name": "crash_counts",
+      "description": "Number of crashes in a region or a circle, by up to three fields (year, severity, surface, light, weather, road_type, speed_limit, on_bridge ...)."
+    },
+    {
+      "name": "find_works",
+      "description": "Road works by place, road, kind, closure or date."
+    },
+    {
+      "name": "traffic_counts",
+      "description": "Counting places with their values per year."
+    },
+    {
+      "name": "region_profile",
+      "description": "Totals of a region or a group of regions: structures, works, crashes, counting places."
+    },
+    {
+      "name": "sources",
+      "description": "Sources with holder, licence, period, address and tables."
+    },
+    {
+      "name": "sql",
+      "description": "One read-only SELECT (SQLite) for a question that the other tools do not answer. Look at describe_table first. Stops after 25 seconds."
+    }
+  ],
+  "keywords": [
+    "road safety",
+    "bridges",
+    "road works",
+    "crashes",
+    "traffic counts"
+  ],
+  "license": "MIT",
+  "user_config": {
+    "database": {
+      "type": "file",
+      "title": "Data file",
+      "description": "road_data.sqlite, made by build_db.py",
+      "required": true
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "python": ">=3.8"
+    }
+  }
+}

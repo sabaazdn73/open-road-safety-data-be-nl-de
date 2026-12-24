@@ -1,5 +1,16 @@
 # Changes
 
+## After 1.3.0, 24 December 2026
+
+No data file changed.
+
+Added
+- mcp/: a server for the Model Context Protocol with 11 read-only tools over the tables and clusters, the script that makes its SQLite file from the Parquet files, a bundle for the Claude desktop app and 59 checks.
+- DATA_DICTIONARY.md and datapackage.json: the meaning, type and share of filled cells of every field of the cluster files (bridges, bridge_members, works_sites, roads).
+
+Corrected
+- DATA_DICTIONARY.md: the field road of the Belgian crashes is the regional road or motorway within 30 m, added in this dataset, and not a number of the source. The classes of location_level are named.
+
 ## Code corrections after 1.3.0, 23 December 2026
 
 The steps from clusters_bridges.py to checks.py were run on the published files of version 1.3.0. They give the published files back. Two statements in the code were corrected. No data file changed.
