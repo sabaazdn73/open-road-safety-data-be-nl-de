@@ -21,6 +21,8 @@ A dataset, not a model. Open records of bridges, road works, crashes, traffic co
 | Code that made the files | code/ (start with refresh.py, common.py) |
 | Look-up tools for an assistant (MCP server, read only, runs locally) | mcp/README.md |
 | Skill with a script that fetches and queries single files | skill/open-road-safety-data/SKILL.md |
+| The same skill as a small plugin, text only | branch claude-plugin |
+| Set-up for Claude, Codex, Gemini CLI, Cursor, GitHub Copilot and others | README.md, section With your own assistant or agent |
 | Map | docs/index.html, served at https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ |
 
 ## Reading the data
@@ -41,7 +43,7 @@ If you are connected to the server in mcp/, use its tools (about first). For the
 
 ## Keys and joins
 
-- Every record: country, nuts3 (region, NUTS 2024 level 3), lon, lat (WGS 84), source_id (key of CATALOGUE.csv), source_key (identifier in the source).
+- Records of data/: country, nuts3 (region, NUTS 2024 level 3), lon, lat (WGS 84) and source_id (key of CATALOGUE.csv). crashes and links have no source_id, because each country has one source: statbel_crashes (BE), bron (NL) and unfallatlas (DE) for crashes, nilu_adt for links. counts and counts_hourly take their place from count_sites. bridges also has source_key, the identifier in the source.
 - Larger areas are prefixes of nuts3: BE22 is the province of Limburg in Belgium (BE223, BE224 and BE225), NL42 is the province of Limburg in the Netherlands, BE2 is Flanders. Resolve a name with `python code/extract.py --find <word>` or with data/region_groups.csv, and ask the user when a name fits several regions. A municipality is not a region: use --near or --bbox.
 - Table keys: bridge_id, work_id, crash_id, site_id, link_id, sign_id, surface_id, detour_id, point_id, measure_id, segment_id, route_id, path_id, section_id, feature_id, structure_id.
 - transport_routes.segment_id points to road_segments.segment_id (Flanders). structures.nearest_bridge_cluster points to the bridge clusters. link_id (traffic model) and segment_id (road register) are different networks and do not join by number, only by place.

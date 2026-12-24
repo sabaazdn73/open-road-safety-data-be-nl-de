@@ -17,7 +17,15 @@ python3 build_db.py
 
 Claude desktop app: open [open-road-safety-data.mcpb](open-road-safety-data.mcpb), install it, and choose the file road_data.sqlite that you made.
 
-Any other client that starts local servers:
+Claude Code, Codex (its settings are shared with the ChatGPT desktop app) and Gemini CLI, each with one command:
+
+```
+claude mcp add --scope user open-road-safety-data -- python3 /path/to/mcp/server.py
+codex mcp add open-road-safety-data -- python3 /path/to/mcp/server.py
+gemini mcp add --scope user open-road-safety-data python3 /path/to/mcp/server.py
+```
+
+Any other client that starts local servers (Cursor: `~/.cursor/mcp.json`; GitHub Copilot in VS Code: `.mcp.json` of the workspace or `~/.copilot/mcp-config.json`):
 
 ```json
 {
