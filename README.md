@@ -33,7 +33,7 @@ From the plugin directory of Claude, or in Claude Code from this branch:
 
 ## Privacy
 
-The plugin collects, stores and sends no personal data. The maintainer receives nothing from it. GitHub sees the requests for the files, as for any visit of a public page; the [privacy statement of GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) applies to them. The dataset holds no names, no number plates and no exact dates of crashes.
+The plugin collects, stores and sends no personal data. The full text is in [PRIVACY.md](PRIVACY.md).
 
 ## If something does not work
 

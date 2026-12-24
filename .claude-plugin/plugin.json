@@ -10,5 +10,20 @@
   "homepage": "https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/",
   "repository": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
   "license": "MIT",
-  "keywords": ["road safety", "bridges", "crashes", "road works", "traffic counts", "pavement", "speed limits", "Belgium", "Netherlands", "Germany", "open data"]
+  "keywords": [
+    "road safety",
+    "bridges",
+    "crashes",
+    "road works",
+    "traffic counts",
+    "pavement",
+    "speed limits",
+    "Belgium",
+    "Netherlands",
+    "Germany",
+    "open data"
+  ],
+  "documentationUrl": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/claude-plugin/README.md",
+  "supportUrl": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/issues",
+  "privacyPolicyUrl": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/claude-plugin/PRIVACY.md"
 }
