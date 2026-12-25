@@ -108,3 +108,15 @@ The rebuild from the source files was run on one machine. It has not been repeat
 | add_inweva.py | added_2026_12/inweva/INWEVA_2012.zip to INWEVA_2025.zip | https://downloads.rijkswaterstaatdata.nl/inweva/ (14 files, 868 MB, CC0, downloaded on 24 December 2026). All 14 files are needed; refresh.py --get rws_inweva fetches the newest one only |
 
 All tables of versions 1.5.0 and 1.6.0 were computed again from the source files, the road links of the three countries included. other_tables.py reads data/works/BE.parquet, so it runs after works.py.
+
+## Files read in addition since version 1.7.0
+
+| Script | File under raw/ | Address |
+|---|---|---|
+| add_ramps.py | raw_be_nl_de/be_verkeerscentrum_ramps/verkeerscentrum_segments_ramps_2012_2026.json.gz | https://indicatoren.verkeerscentrum.be, indicator Verkeersvolume, all days, 0 to 24 h, road categories 1, 2 and 3, vehicle classes 6 and 7, one request per month (read on 25 December 2026) |
+| add_ramps.py | raw_be_nl_de/be_awv_telposten_2018/telposten.geojson and 57 files publicatie_*.csv.gz | layer awv:Telposten of https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs. The field Publicatie of each post gives the address of its count file (read on 25 December 2026) |
+| add_volumes.py | raw_be_nl_de/be_major_roads_noise_2021/hh_belangrijke_wegen_2021.zip, unpacked | https://dataplatform.omgeving.vlaanderen.be/public/mercatornet/hh_belangrijke_wegen_2021 (geopackage, published on 24 August 2026, read on 25 December 2026) |
+| add_volumes.py | raw_be_nl_de/be_wallonia_traffic/344_2443_Rapport_Trafic_2024_avec_ID_Segments.xlsx and 348_Trafic_2025.xlsx | the two workbooks on https://trafiroutes.wallonie.be/trafiroutes/ficheinfo/59/ (read on 25 December 2026) |
+| add_condition.py | compiled/bridge_condition_flanders.csv | part of this dataset, read from https://docs.vlaamsparlement.be/files/pfile?id=1548371 (classes of April 2020) and https://docs.vlaamsparlement.be/files/pfile?id=2323964 (classes 4 and 5 of April 2026) |
+
+The tables of version 1.6.0 were not computed again for version 1.7.0. count_sites and counts of Belgium were extended, and every count of version 1.6.0 was compared with the new file: none changed. In count_sites the fields values, first_year and last_year follow the longer series of eight places.

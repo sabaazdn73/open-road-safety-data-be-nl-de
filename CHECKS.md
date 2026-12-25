@@ -1,6 +1,6 @@
 # Checks
 
-Run on 25 December 2026. 218 of 218 checks have the expected value.
+Run on 25 December 2026. 233 of 233 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -89,6 +89,7 @@ Run on 25 December 2026. 218 of 218 checks have the expected value.
 | reference_points BE, places outside the box of the country | 0 | 0 | yes |
 | works BE, periods that end before they start (nine projects of Wallonia have such dates in the source) | [9, 0] | [9, 0] | yes |
 | bridge_closures, fields or types that differ between the countries | 0 | 0 | yes |
+| bridge_condition, fields or types that differ between the countries | 0 | 0 | yes |
 | bridges, fields or types that differ between the countries | 0 | 0 | yes |
 | count_sites, fields or types that differ between the countries | 0 | 0 | yes |
 | counts, fields or types that differ between the countries | 0 | 0 | yes |
@@ -106,6 +107,7 @@ Run on 25 December 2026. 218 of 218 checks have the expected value.
 | road_features, fields or types that differ between the countries | 0 | 0 | yes |
 | road_segments, fields or types that differ between the countries | 0 | 0 | yes |
 | safety_measures, fields or types that differ between the countries | 0 | 0 | yes |
+| section_volumes, fields or types that differ between the countries | 0 | 0 | yes |
 | structures, fields or types that differ between the countries | 0 | 0 | yes |
 | transport_routes, fields or types that differ between the countries | 0 | 0 | yes |
 | works, fields or types that differ between the countries | 0 | 0 | yes |
@@ -113,7 +115,7 @@ Run on 25 December 2026. 218 of 218 checks have the expected value.
 | regions.csv, sum of bridges equals the rows of the tables with a region | 69694 | 69694 | yes |
 | regions.csv, sum of works equals the rows of the tables with a region | 762083 | 762083 | yes |
 | regions.csv, sum of crashes equals the rows of the tables with a region | 3783471 | 3783471 | yes |
-| regions.csv, sum of count_sites equals the rows of the tables with a region | 25995 | 25995 | yes |
+| regions.csv, sum of count_sites equals the rows of the tables with a region | 27463 | 27463 | yes |
 | regions.csv, sum of limit_signs equals the rows of the tables with a region | 30513 | 30513 | yes |
 | regions.csv, sum of pavement_surface equals the rows of the tables with a region | 212441 | 212441 | yes |
 | regions.csv, sum of road_segments equals the rows of the tables with a region | 2239071 | 2239071 | yes |
@@ -193,7 +195,7 @@ Run on 25 December 2026. 218 of 218 checks have the expected value.
 | compiled/default_points_statbel.csv, points and sum of their crashes | [144, 1315] | [144, 1315] | yes |
 | crashes NL, crashes on a junction, a hectometre post and the middle of a road segment (together the level exact of BRON, 954,234) | [268986, 356764, 328484] | [268986, 356764, 328484] | yes |
 | crashes NL, crashes with the length of their road segment, and those on a segment longer than 200 m with a link | [328484, 0] | [328484, 0] | yes |
-| counts BE and counts_hourly BE, rows of loops that counted wrongly | [43, 249] | [43, 249] | yes |
+| counts BE and counts_hourly BE, rows of loops that counted wrongly | [44, 249] | [44, 249] | yes |
 | road_segments BE, motorways of Flanders without separate carriageways | 0 | 0 | yes |
 | road_segments, rows marked as not plausible (speed, width, limits) | [1418, 1547, 18] | [1418, 1547, 18] | yes |
 | road clusters BE, roads longer without ramps than with them | 0 | 0 | yes |
@@ -208,7 +210,7 @@ Run on 25 December 2026. 218 of 218 checks have the expected value.
 | works BE, records of GIPOD with narrowed lanes, and records where the closure and the effect in the source disagree | [379904, 0] | [379904, 0] | yes |
 | works BE, records of AWV with narrowed lanes | 1118 | 1118 | yes |
 | descriptions of works of AWV and of pavement works that still hold a name, a telephone number, an e-mail address or a login by the rule of persons.py | [0, 0] | [0, 0] | yes |
-| counts, volumes marked as not plausible and as doubtful (BE, NL, DE), and hourly means | [[43, 346], [0, 92], [0, 0], [249, 216]] | [[43, 346], [0, 92], [0, 0], [249, 216]] | yes |
+| counts, volumes marked as not plausible and as doubtful (BE, NL, DE), and hourly means | [[44, 1705], [0, 92], [0, 0], [249, 216]] | [[44, 1705], [0, 92], [0, 0], [249, 216]] | yes |
 | works BE, records of GIPOD without dates, with the status no dates, and without an owner | [299, 299, 0] | [299, 299, 0] | yes |
 | works NL, records per closure | [4196, 2913, 758, 600, 482, 247, 35] | [4196, 2913, 758, 600, 482, 247, 35] | yes |
 | works, records with a detour that do not say for whom, and records whose kind from the text repeats the kind | [0, 0] | [0, 0] | yes |
@@ -222,6 +224,19 @@ Run on 25 December 2026. 218 of 218 checks have the expected value.
 | counts NL, sections of national roads that ended before 2025 without a note, or later ones with this note | 0 | 0 | yes |
 | bridge clusters NL, clusters whose nearest counting place is a section that ended before 2025 | 0 | 0 | yes |
 | all tables, road numbers with a space at an end | 0 | 0 | yes |
+| count_sites BE, places of the Verkeerscentrum on main carriageways, interchanges and ramps | [1064, 431, 980] | [1064, 431, 980] | yes |
+| count_sites BE, posts of awv_telposten: all, permanent loops that are in awv_loops too, and posts for a part of the lanes | [57, 18, 22] | [57, 18, 22] | yes |
+| counts BE, years of a permanent loop in both sources of AWV, and those in which the two means differ by more than 10% | [38, 0] | [38, 0] | yes |
+| counts BE, volumes per day of interchanges and ramps, and those of 2026 | [221197, 14699] | [221197, 14699] | yes |
+| bridge clusters BE, clusters whose nearest counting place is a ramp, an interchange or a part of the lanes | 0 | 0 | yes |
+| section_volumes BE, sections, keys that occur twice, volumes under 3 million vehicles per year, and km of main carriageways of A, N and R roads | [9164, 0, 0, 812, 2972, 313] | [9164, 0, 0, 812, 2972, 313] | yes |
+| section_volumes BE, sections marked as one direction, and those without a note | [26, 0] | [26, 0] | yes |
+| bridge_condition BE, structures per class of 2020 (1 to 4) and of 2026 (4 and 5) | [924, 1036, 547, 47, 204, 28] | [924, 1036, 547, 47, 204, 28] | yes |
+| bridge_condition BE, keys that occur twice, linked structures, bridges linked twice, and links to a bridge that does not exist or lies elsewhere | [0, 201, 0, 0] | [0, 201, 0, 0] | yes |
+| bridge_condition BE, structures whose region lies in another province than the source says | 0 | 0 | yes |
+| noncommercial, sections of Wallonia in 2024 and 2025, rows per month, months without a yearly row, and rows whose light and heavy vehicles do not add up | [11940, 12005, 144060, 0, 0] | [11940, 12005, 144060, 0, 0] | yes |
+| noncommercial, sections of 2025 with empty months, and yearly volumes that differ from the mean of their months | [72, 0, 0] | [72, 0, 0] | yes |
+| all tables and bridge clusters, records of the source for non-commercial use | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
 

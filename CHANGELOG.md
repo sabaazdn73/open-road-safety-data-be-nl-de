@@ -1,5 +1,26 @@
 # Changes
 
+## 1.7.0, 25 December 2026
+
+New data for Belgium from four sources and one that is extended. The records and codes of version 1.6.0 are the same; in count_sites the number of values changes for eight places whose series got longer.
+
+Traffic
+- count_sites and counts BE: 431 places on interchanges and 980 on ramps of the Flemish motorways, with the vehicles per day and the long vehicles per month from 2013 to November 2026 (Verkeerscentrum). Eight main carriageways get 774 earlier or missing months.
+- count_sites and counts BE: 57 posts of AWV on regional roads with counts from 2013 to 2018, among them the N80 and the N722 at Sint-Truiden (source awv_telposten).
+- count_sites has a new field road_part: main carriageway, interchange, ramp, or a part of the lanes. The bridge clusters, the road clusters and the map use only places on a main carriageway and places without this field, as before; the totals per region count all places.
+- New table section_volumes: 9,164 sections of the main roads of Flanders with one yearly volume, reference year 2021. LIMITS.md says how it compares with the counts.
+- New folder noncommercial: the volumes on about 12,000 road sections of Wallonia, per year for 2024 and 2025 and per month for 2025. The source permits a use that is neither commercial nor advertising, so these two files are kept apart from all others.
+
+Bridges
+- New table bridge_condition: 2,657 structures of the Flemish administration, 2,561 of them with a condition class, from two lists given to the Flemish Parliament in 2020 and 2026. 201 structures are linked to a bridge.
+
+Clusters
+- Three bridge clusters have another nearest counting place, and five road clusters more counting places, from the posts of AWV.
+
+Tools
+- extract.py, download.py and the MCP server know the new files. The server puts ramps and interchanges behind the main carriageways and shows the condition class of a linked bridge.
+- New scripts: add_ramps.py, add_volumes.py, add_condition.py. 15 new checks.
+
 ## 1.6.0, 25 December 2026
 
 New data, and corrections after every table was compared with its source files again, by subject. The keys of the records and the codes of bridges and works sites are kept.

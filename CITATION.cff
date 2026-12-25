@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and cite the original sources listed in DATA_LICENCES.md."
 type: dataset
 title: "Open road safety data for Belgium, the Netherlands and Germany"
-abstract: "Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 58 sources, in tables with the same fields in each country and joined per bridge, per road and per region."
+abstract: "Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 62 sources, in tables with the same fields in each country and joined per bridge, per road and per region."
 authors:
   - family-names: Azadegan
     given-names: Saba
     orcid: "https://orcid.org/0009-0004-9006-4469"
-version: 1.6.0
+version: 1.7.0
 date-released: 2026-12-25
 repository-code: "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de"
 url: "https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/"
