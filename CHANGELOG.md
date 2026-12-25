@@ -39,7 +39,7 @@ Roads, pavement and signs
 All tables
 - nuts3: the region is read from the exact outline and not from a simplified one. It changes for records within about 40 m of a border, for example for 200 of 3.8 million crashes.
 - LIMITS.md and DATA_DICTIONARY.md say more on German crashes by state, crashes on default points, advance signs, wrong kilometre posts and the second arcs of the modelled traffic.
-- The number of traffic counts that are marked as doubtful in the Netherlands is 53.
+- counts NL: 92 values are marked as doubtful in the field value_plausible, 85 of INWEVA and 7 of Zuid-Holland (7 in version 1.5.0).
 
 The checks are 218. New file compiled/bridge_codes_1.5.0.parquet, with which bridges that were new in version 1.5.0 keep their code. Map: a region comes into view at the right scale after a search for a town.
 
