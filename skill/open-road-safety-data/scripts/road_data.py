@@ -58,7 +58,7 @@ def main():
     a = p.parse_args()
     if a.cmd == 'tables':
         k = {}
-        for f in index().values(): t, c = re.match(r'(?:data/(\w+)/(\w\w)|clusters/(\w+)_(\w\w))\.parquet', f['path']).group(1, 2) if f['path'].startswith('data') else re.match(r'clusters/(\w+)_(\w\w)\.parquet', f['path']).groups(); k.setdefault(('' if f['path'].startswith('data') else 'clusters: ') + t, []).append('%s %s rows %.1f MB' % (c, format(f['rows'], ','), f['bytes'] / 1e6))
+        for f in (x for x in index().values() if not x['path'].startswith('noncommercial')): t, c = re.match(r'(?:data/(\w+)/(\w\w)|clusters/(\w+)_(\w\w))\.parquet', f['path']).group(1, 2) if f['path'].startswith('data') else re.match(r'clusters/(\w+)_(\w\w)\.parquet', f['path']).groups(); k.setdefault(('' if f['path'].startswith('data') else 'clusters: ') + t, []).append('%s %s rows %.1f MB' % (c, format(f['rows'], ','), f['bytes'] / 1e6))
         for t, v in k.items(): print('%-30s %s' % (t, '; '.join(v)))
         print(re.search(r'Version \d[^\n]*', get('README.md').decode('utf-8')).group(0))
     elif a.cmd == 'fields':
