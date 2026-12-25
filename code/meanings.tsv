@@ -166,3 +166,4 @@ pavement_surface	(description of the table)	Add: Zuid-Holland lists the binder a
 safety_measures	lon	Longitude, WGS 84. The point is the centre of the parts of the measure, or the nearest place of a part where the centre lies more than 100 m from all of them
 crashes	road_manager_kind	Kind of road manager. Netherlands: other stands for the code T of the source
 counts	note	Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway
+works	project_end	Autobahn API only, which is not in the public files: end of the whole project where the source names it. The field end is the end of the present phase

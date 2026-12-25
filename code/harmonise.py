@@ -3,7 +3,7 @@
 # A field that a country does not have is empty there. Text with few different values is stored as a dictionary, other text as a string, whole numbers as integers that can be empty.
 from common import *
 def kind(s, a=None):
-    if s.isna().all(): return ('empty', 0)
+    if s.isna().all(): return ('empty', a.bit_width if a is not None and pa.types.is_integer(a) else 0)
     if a is not None and pa.types.is_integer(a): return ('int', a.bit_width, int(np.abs(s.dropna().astype('int64')).max()))      # whole numbers with empty cells are read as floats when the file has no note of pandas
     t = str(s.dtype)
     if t == 'category': return ('cat', 0)
@@ -13,7 +13,8 @@ def kind(s, a=None):
     if t.startswith('float'): v = s.dropna(); return ('whole', 64, int(np.abs(v).max())) if (v == np.floor(v)).all() and np.abs(v).max() < 2 ** 53 else ('float', 64)      # whole numbers that were read as floats because of empty cells
     return ('other', 0)
 def target(ks):
-    ks = [k for k in ks if k[0] != 'empty']; n = {k[0] for k in ks}
+    e = max([k[1] for k in ks if k[0] == 'empty'], default=0); ks = [k for k in ks if k[0] != 'empty']; n = {k[0] for k in ks}
+    if not ks and e: return 'Int%d' % e                       # empty in every country, but a whole number
     if not ks or 'cat' in n and n <= {'cat', 'str'}: return 'cat' if ks else 'str'
     if n == {'str'}: return 'str'
     if n <= {'int', 'whole'} and 'int' in n: top = max(k[2] for k in ks); return 'Int%d' % min([k[1] for k in ks if k[0] == 'int' and top < 2 ** (k[1] - 1)] or [64])      # the smallest type of a country that holds all values

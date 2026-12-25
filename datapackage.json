@@ -6580,7 +6580,7 @@
      },
      {
       "name": "works_current",
-      "type": "string",
+      "type": "integer",
       "description": "Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them"
      },
      {
@@ -6591,8 +6591,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_BE.parquet",
-   "bytes": 50563,
-   "hash": "sha256:1a083f40127aceb7c3ce93f1f78ff3a9db2e359e0c1e71f5e4101bd714591be0"
+   "bytes": 50566,
+   "hash": "sha256:a3bc6fbbbeb3c1a7cf965f1907891c2643878c3f80a6733e4ad364bff5833fe5"
   },
   {
    "name": "clusters_roads_nl",
@@ -6767,7 +6767,7 @@
      },
      {
       "name": "works_current",
-      "type": "string",
+      "type": "integer",
       "description": "Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them"
      },
      {
@@ -6778,8 +6778,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_NL.parquet",
-   "bytes": 32544,
-   "hash": "sha256:54cdd4c832f32e9ea18f816797d546d114b88f882c26c545448429975005e3b2"
+   "bytes": 32547,
+   "hash": "sha256:59d024a90bbe21f1ef9821329bc9fa10d75b3ac9b2e6adaa7516349e540f612e"
   },
   {
    "name": "clusters_roads_de",
@@ -6954,7 +6954,7 @@
      },
      {
       "name": "works_current",
-      "type": "string",
+      "type": "integer",
       "description": "Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them"
      },
      {
@@ -6965,8 +6965,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_DE.parquet",
-   "bytes": 29604,
-   "hash": "sha256:dc60d871a4658c5182dc8c543787a7e37605f69fdb54bcb75001279ed8df8fcc"
+   "bytes": 29607,
+   "hash": "sha256:78c496e4a150b459c675f5ac794b9e7b167192881bfb51acbaacbeec3885668d"
   }
  ],
  "licenses": [
