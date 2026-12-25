@@ -39,7 +39,7 @@ q['priority'] = pd.to_numeric(q.priority, errors='coerce'); save(reg(q.drop(colu
 # 3. Small safety measures of Flanders ---------------------------------------------------------------------------
 L = []
 for f, t in (('dynamische_lijst_gevaarlijke_punten', 'dangerous point'), ('schoolroutes', 'school route')):
-    q = pd.read_csv(NEW + f'be_awv_flanders/KleineVerkeersveiligheidsingrepen_{f}.csv', dtype=str); g = shapely.from_wkt(q.geometry); c = shapely.centroid(g); lon, lat = to_wgs(shapely.get_x(c), shapely.get_y(c), L72)
+    q = pd.read_csv(NEW + f'be_awv_flanders/KleineVerkeersveiligheidsingrepen_{f}.csv', dtype=str); g = shapely.from_wkt(q.geometry); c = shapely.centroid(g); c = np.where(shapely.distance(g, c) > 100, shapely.get_point(shapely.shortest_line(g, c), 0), c); lon, lat = to_wgs(shapely.get_x(c), shapely.get_y(c), L72)
     L.append(pd.DataFrame(dict(measure_id='BE-' + q.Ingreepnummer, programme=t, status=q.Status.map({'Beëindigd': 'finished', 'Binnenkort': 'soon'}), list_years=q.Jaartal_dynamische_lijst, measures_nl=q['Ingreep_categorieën'], source_id='awv_small_measures', lon=lon, lat=lat)))
 d = pd.concat(L).drop_duplicates('measure_id'); save(reg(d.reset_index(drop=True), 'BE'), 'safety_measures', 'BE')
 # 4. Surface layer of roads --------------------------------------------------------------------------------------
@@ -74,6 +74,6 @@ wid = pd.Series([w.get(k) for k in zip('AWV-' + W.Werf_ID, W.Ident8.str.upper().
 a = pd.DataFrame(dict(detour_id=['BE-D%05d' % (i + 1) for i in range(len(q))], kind='detour of a works site', site_key='AWV-' + q.Werf_ID.astype(str).str.split('.').str[0], road_users=q.Type_wegge.map(lambda s: '; '.join(U.get(x, x) for x in s.split(',')) if isinstance(s, str) and s.strip() else None), length_m=np.round(shapely.length(g), 0), source_id='awv_local_detours', lon=lon, lat=lat, wkt=[wkt84(x) for x in g], work_id=wid, works_cancelled=np.where(off, 'yes', 'no')))
 q = pd.read_csv(NEW + 'be_awv_flanders/Standaardomleidingen.csv', dtype=str); q['g'] = shapely.from_wkt(q.geometry); R = []
 for (k, l, r), v in q.groupby(['Code', 'Letter', 'Route'], dropna=False, sort=False):
-    u = shapely.line_merge(shapely.union_all(v.g.values)); c = shapely.centroid(u); R.append((f'BE-R{k}-{l}-{len(R)}', 'standard detour route of a motorway', None, None, None if pd.isna(v.Van.iloc[0]) and pd.isna(v.Naar.iloc[0]) else f"{r}: {v.Van.iloc[0]} to {v.Naar.iloc[0]}", round(u.length), 'awv_standard_detours', c.x, c.y, wkt84(u, 15)))
+    u = shapely.line_merge(shapely.union_all(v.g.values)); c = shapely.centroid(u); R.append((f'BE-R{k}-{l}-{len(R)}', 'standard detour route of a motorway', None, None, None if pd.isna(v.Van.iloc[0]) and pd.isna(v.Naar.iloc[0]) else f"{r}: {v.Van.fillna('unknown').iloc[0]} to {v.Naar.fillna('unknown').iloc[0]}", round(u.length), 'awv_standard_detours', c.x, c.y, wkt84(u, 15)))
 b = pd.DataFrame(R, columns='detour_id kind site_key road_users route length_m source_id x y wkt'.split()); b['lon'], b['lat'] = to_wgs(b.x, b.y, L72)
 d = pd.concat([a, b.drop(columns=['x', 'y'])], ignore_index=True)[['detour_id', 'kind', 'site_key', 'route', 'road_users', 'length_m', 'source_id', 'lon', 'lat', 'wkt', 'work_id', 'works_cancelled']]; save(reg(d, 'BE'), 'detours', 'BE'); print(d.kind.value_counts().to_dict())

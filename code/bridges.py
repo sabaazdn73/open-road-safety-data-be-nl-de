@@ -1,4 +1,4 @@
-# Bridges and other structures: one row per record of a source. Records of the same structure are joined later in clusters.py.
+# Bridges and other structures: one row per record of a source. Records of the same structure are joined later in clusters_bridges.py.
 # Usage: python bridges.py
 from common import *
 from outlines import kerngis, CODE
@@ -27,6 +27,7 @@ def centre(r):
 _q = pd.DataFrame(json.load(open(glob.glob(NEW + 'nl_rws/nl_rws_state_of_infrastructure_and_bridges_*.json')[0]))['bridges_fis']['rows']); _q = _q[~((_q.lon.round(4) == 10.1) & (_q.lat.round(4) == 52.1))].reset_index(drop=True)
 _c = np.full(len(_q), None, object)
 for cc_ in ('NL', 'BE', 'DE'): _m = np.array([v is None for v in _c]); _z = nuts3(_q.lon[_m], _q.lat[_m], cc_, tol_km=0.2); _c[np.flatnonzero(_m)[[v is not None for v in _z]]] = cc_
+_c[_q.id.isin([2303, 4235]).values] = 'NL'      # Zeelandbrug: its two points stand in the Oosterschelde, outside the regions
 def waterway(cc):
     q = _q[_c == cc].reset_index(drop=True)
     k = crossing(q['name'], q.note); return pd.DataFrame(dict(bridge_id=cc + '-FIS' + q.id.astype(str), name=txt(q['name']), municipality=txt(q.city) if cc == 'NL' else None, structure_kind=np.where(k != '', k, np.where(q.canopen == 'Yes', 'movable bridge over a waterway', 'bridge over a waterway')), movable=q.canopen.map({'Yes': 'yes', 'No': 'no'}), crosses='waterway', length_m=q.length, width_m=q.width, service_state=q.condition.map({'CONSTRUCTED': None, 'UNDER_CONSTRUCTION': 'under construction', 'PLANNED_CONSTRUCTION': 'planned', 'RUINED': 'ruined'}), source_id='rws_fis_bridges', source_key=q.id.astype(str), lon=q.lon, lat=q.lat))
@@ -40,8 +41,9 @@ ra = pd.read_csv(NEW + 'be_grb/roads_at_bridges.csv', dtype={'oidn': str}).set_i
 RC = {'europese hoofdweg': 'European main road', 'vlaamse hoofdweg': 'Flemish main road', 'regionale weg': 'regional road', 'interlokale weg': 'interlocal road', 'lokale ontsluitingsweg': 'local distributor road', 'lokale erftoegangsweg': 'local access road', 'lokale weg': 'local road'}
 for k_, c_ in (('roads_at_bridge', 'roads_at_bridge'), ('road_numbers', 'road_numbers'), ('road_manager', 'road_manager')): g[k_] = g.source_key.map(ra[c_])
 g['road_class'] = g.source_key.map(ra.road_class).map(RC); g['structure_kind'] = np.where(g.road_class.notna(), 'bridge at a road', 'bridge (kind not given)')
-mun = gpd.GeoDataFrame.from_features(j['municipalities']['features'], crs=L72); mun['geometry'] = mun.geometry.simplify(5)
+mun = gpd.GeoDataFrame.from_features(j['municipalities']['features'], crs=L72)
 s = gpd.sjoin(gpd.GeoDataFrame(geometry=gpd.points_from_xy(xya[:, 0], xya[:, 1]), crs=L72), mun[['NAAM', 'geometry']], how='left', predicate='within'); g['municipality'] = s[~s.index.duplicated()].NAAM.values
+e = g.municipality.isna().values; s = gpd.sjoin_nearest(gpd.GeoDataFrame(geometry=gpd.points_from_xy(xya[e, 0], xya[e, 1]), crs=L72), mun[['NAAM', 'geometry']], how='left', max_distance=5); g.loc[e, 'municipality'] = s[~s.index.duplicated()].NAAM.values      # a centre up to 5 m outside the outline of Flanders
 m = json.load(open(NEW + 'be_mow/be_mow_points_bridges_2026-12-22.json'))['layers']
 q = pd.DataFrame([x['p'] | dict(x=x['g']['coordinates'][0], y=x['g']['coordinates'][1]) for x in m['ato:overbruggen_beweegbare_bruggen']]); lon, lat = to_wgs(q.x, q.y, L72)
 mv = pd.DataFrame(dict(bridge_id='BE-M' + q.id__d_v_w_.astype(str), name=q.naam__kunstwerk, municipality=q.gemeente, structure_kind='movable road bridge', movable='yes', crosses='canal ' + q.waterweg, owner='De Vlaamse Waterweg', design=q.type_brug.map({'Ophaalbrug': 'bascule bridge', 'Draaibrug': 'swing bridge', 'Hefbrug': 'lift bridge'}).fillna(q.type_brug),
@@ -133,6 +135,9 @@ for i in pd.Series(np.flatnonzero(ok_)).groupby(q.bwnr.values[ok_]).agg(list):
     for _ in i: g_ = np.where(D_, g_[None], len(i)).min(1)
     z_ = np.bincount(g_, minlength=len(i))
     if (z_ > 0).sum() > 1: far[i] = (z_[g_] < z_.max()) if (z_ == z_.max()).sum() == 1 else True
+# The first four digits of a structure number are the sheet of the map 1:25,000 (row and column, 6' by 10'). A place more than 25 km from its sheet is doubtful too.
+sh_ = q.bwnr.astype(str).str.extract(r'^(\d\d)(\d\d)\d{3}$').astype(float); lo_, la_ = to_wgs(q.X, q.Y, UTM); w_, n_ = 17 / 3 + sh_[1] / 6, 56 - sh_[0] / 10
+off = np.hypot(np.maximum(np.maximum(w_ - lo_, lo_ - w_ - 1 / 6), 0) * 111.3 * np.cos(np.radians(51)), np.maximum(np.maximum(la_ - n_, n_ - .1 - la_), 0) * 111.2); off = off.where(sh_[0].between(9, 87) & sh_[1].between(1, 56)).values; print('far from their map sheet', q.k[off > 25].tolist()); far |= off > 25
 de = pd.DataFrame(dict(bridge_id='DE-' + q.k, name=name, municipality=txt(q.ort), structure_kind=kind, carries=up.where(~beside & up.ne('')).str.replace(r'^\*?O:\s*', '', regex=True), runs_beside=up.where(beside).str.replace(r'^\*?EO?:\s*', '', regex=True), crosses=un.where(un.ne('')).str.replace(r'^\*?E?U:\s*', '', regex=True), owner=txt(q.amt), design=typ, material=q.baustoffklasse.map(M), year_built=yb.where((yb > 1500) & (yb <= 2026)),
     length_m=q.laenge, width_m=wd, area_m2=q.flaeche, structure_code=q.bwnr, load_index_source=ti, position_doubtful=np.where(far, 'yes', None), record_note=np.select([q.src.eq('left_only'), q.src.eq('right_only')], ['not in the file of BASt of March 2026: mark, size and state of the older layer', 'only in the file of BASt of March 2026: no place and no name'], None), condition_value=zn, condition_scale=np.where(zn.notna(), 'Zustandsnote, 1.0 very good to 4.0 insufficient', None), last_inspection=lp, load_index=ti.where(ti.isin(['I', 'II', 'III', 'IV', 'V'])),
     service_state=txt(q.teil_bw_stadium).map(lambda v: 'in service, renewal under way' if isinstance(v, str) and v.startswith('BW unter Verkehr, Erneuerung') else T.get(v, v)), restriction=np.where(q.sperrung_sv == 'ja', 'restriction for heavy traffic (field Sperrung SV; the source does not define it further)', None), strengthening=txt(q.status_der_nr).map(lambda v: N.get(v, v)), source_id='bast_bridges', source_key=q.k, group_key='DE-' + q.bwnr, lon=lon, lat=lat))

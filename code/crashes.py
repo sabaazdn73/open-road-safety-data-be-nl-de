@@ -58,7 +58,7 @@ if cc == 'BE':
     d['place_outside_municipality'] = o; print('more than 500 m outside the municipality', int((o == 'yes').sum()))
 if cc == 'NL':
     z = zipfile.ZipFile(NEW + 'nl_bron/01-01-2016_31-12-2025.zip'); P = '01-01-2026_31-12-2025/'
-    use = ['VKL_NUMMER', 'JAAR_VKL', 'AP3_CODE', 'AOL_ID', 'NIVEAUKOP', 'WSE_ID', 'BEBKOM', 'MAXSNELHD', 'WVG_ID', 'WDK_ID', 'LGD_ID', 'WGD_CODE_1', 'BZD_ID_IF1', 'BZD_ID_IF2', 'BZD_ID_IF3', 'BZD_ID_TA1', 'BZD_ID_TA2', 'BZD_ID_TA3', 'WGD_CODE_2', 'FK_VELD5', 'GME_ID', 'GME_NAAM', 'DIENSTCODE', 'WVK_ID']
+    use = ['VKL_NUMMER', 'JAAR_VKL', 'AP3_CODE', 'AOL_ID', 'NIVEAUKOP', 'WSE_ID', 'BEBKOM', 'MAXSNELHD', 'WVG_ID', 'WDK_ID', 'LGD_ID', 'WVL_ID', 'WGD_CODE_1', 'BZD_ID_IF1', 'BZD_ID_IF2', 'BZD_ID_IF3', 'BZD_ID_TA1', 'BZD_ID_TA2', 'BZD_ID_TA3', 'WGD_CODE_2', 'FK_VELD5', 'GME_ID', 'GME_NAAM', 'DIENSTCODE', 'WVK_ID']
     pl = pd.read_csv(z.open(P + 'Netwerkgegevens/puntlocaties.txt'), dtype={'FK_VELD5': str}); pl = pl.drop_duplicates('FK_VELD5')
     pl = pl[~pl.FK_VELD5.str.startswith('XXX')].set_index('FK_VELD5')
     A_ = 'Ongevallengegevens/ongevallen.txt'; e = pd.read_csv(z.open(P + A_), usecols=['NIVEAUKOP', 'FK_VELD5'], dtype=str, keep_default_na=False); e = set(e.FK_VELD5[e.NIVEAUKOP.eq('E') & e.FK_VELD5.str.startswith('WVK')].str[3:].astype('int64'))      # segments on whose middle a crash is placed
@@ -81,11 +81,11 @@ if cc == 'NL':
         rd = wv.reindex(c.WVK_ID); code = lambda k, *cols: c[list(cols)].isin([k]).any(axis=1).astype('int8')
         k_ = c.FK_VELD5.str[:3]; mid = c.NIVEAUKOP.eq('E') & k_.eq('WVK'); w1, w2 = c.WGD_CODE_1.map(wx), c.WGD_CODE_2.map(wx)
         L.append(small(known(pd.DataFrame(dict(crash_id='NL' + c.VKL_NUMMER, municipality_code='GM' + c.GME_ID.str.zfill(4), municipality=c.GME_NAAM, year=c.JAAR_VKL.astype('int16'), severity=c.AP3_CODE.map({'DOD': 'fatal', 'LET': 'injury, severity not published', 'UMS': 'damage only'}), **fl,
-            junction=c.WSE_ID.map({'1': 'no', '2': 'no', '3': 'yes', '4': 'yes', '5': 'yes', '6': 'no', '7': 'no', '8': 'no'}), collision=c.AOL_ID.map(coll), light=c.LGD_ID.map({'1': 'day', '2': 'dark', '3': 'twilight'}),
+            junction=c.WSE_ID.map({'1': 'no', '2': 'no', '3': 'yes', '4': 'yes', '5': 'yes', '6': 'no', '7': 'no', '8': 'no'}), collision=c.AOL_ID.map(coll), light=c.LGD_ID.map({'1': 'day', '2': 'dark', '3': 'twilight'}), lighting=c.WVL_ID.map({'1': 'street lights on', '2': 'street lights off', '3': 'no street lights'}),
             surface=c.WDK_ID.map({'1': 'dry', '2': 'wet', '3': 'ice or snow'}), pavement=c.WVG_ID.map({'1': 'porous asphalt', '2': 'other asphalt', '3': 'concrete', '4': 'bricks', '5': 'unpaved', '6': 'gravel tiles', '7': 'wooden tiles'}),
             built_up=c.BEBKOM.map({'BI': 'yes', 'BU': 'no'}), road_type=np.where(c.DIENSTCODE != '', 'national road', None), speed_limit=pd.to_numeric(c.MAXSNELHD, errors='coerce').astype('Int16'),
             on_bridge=code('200', 'BZD_ID_IF1', 'BZD_ID_IF2', 'BZD_ID_IF3'), in_tunnel=code('280', 'BZD_ID_IF1', 'BZD_ID_IF2', 'BZD_ID_IF3'), road_works=code('330', 'BZD_ID_TA1', 'BZD_ID_TA2', 'BZD_ID_TA3'), temporary_closure=code('320', 'BZD_ID_TA1', 'BZD_ID_TA2', 'BZD_ID_TA3'),
-            location_level=c.NIVEAUKOP.map(lev).where(c.NIVEAUKOP.ne('E'), k_.map(ex)), weather=w1.where(w2.isna(), w1 + '; ' + w2.fillna('')), place_segment_length_m=pd.to_numeric(c.FK_VELD5.str[3:].where(mid), errors='coerce').map(seg), road=rd.WEGNUMMER.replace('', None).values, road_manager_kind=rd.WEGBEHSRT.map({'R': 'national', 'P': 'province', 'G': 'municipality', 'W': 'water board'}).values, lon=lon, lat=lat)), np.isin(key, some), np.isin(key, some) & ~np.isin(key, open_), c.AOL_ID.eq('1'))))
+            location_level=c.NIVEAUKOP.map(lev).where(c.NIVEAUKOP.ne('E'), k_.map(ex)), weather=w1.where(w2.isna(), w1 + '; ' + w2.fillna('')), place_segment_length_m=pd.to_numeric(c.FK_VELD5.str[3:].where(mid), errors='coerce').map(seg), road=rd.WEGNUMMER.replace('', None).values, road_manager_kind=rd.WEGBEHSRT.map({'R': 'national', 'P': 'province', 'G': 'municipality', 'W': 'water board', 'T': 'other'}).values, lon=lon, lat=lat)), np.isin(key, some), np.isin(key, some) & ~np.isin(key, open_), c.AOL_ID.eq('1'))))
     del pl, sets, wv
     d = pd.concat([q.astype({k: object for k in q.columns if str(q[k].dtype) == 'category'}) for q in L], ignore_index=True); del L; d = small(d)
 if cc == 'DE':

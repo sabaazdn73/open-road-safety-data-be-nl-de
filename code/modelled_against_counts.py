@@ -8,7 +8,7 @@ K = ['motorway', 'trunk', 'primary', 'secondary', 'tertiary']; m_ = lambda lon, 
 def newest(cc, q): v = load('counts', cc); v = v[v.quantity.astype(str).isin(q) & ~v.value_plausible.astype(object).isin(['no', 'doubtful'])].sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); f = np.where(v.directions.astype(str) == 'both', 2, 1); return pd.Series(v.value.values / f, index=v.site_id.values)
 HV = ['heavy vehicles per day', 'vehicles longer than 6.9 m per day', 'vehicles longer than 5.6 m per day']
 for cc, la in (('BE', 50.8), ('NL', 52.2), ('DE', 51.0)):
-    s = load('count_sites', cc); s['v'], s['h'] = s.site_id.map(newest(cc, ['motor vehicles per day'])), s.site_id.map(newest(cc, HV)); s = s[s.v > 50].reset_index(drop=True); P = shapely.points(m_(s.lon.values, s.lat.values, la))
+    s = in_network(load('count_sites', cc)).copy(); s['v'], s['h'] = s.site_id.map(newest(cc, ['motor vehicles per day'])), s.site_id.map(newest(cc, HV)); s = s[s.v > 50].reset_index(drop=True); P = shapely.points(m_(s.lon.values, s.lat.values, la))
     if cc == 'DE':
         l = pd.read_parquet(OUT + 'data/links/DE.parquet', columns=['osm_category', 'light_per_day', 'heavy_per_day', 'lon', 'lat']); l = l[l.osm_category.isin(K)].reset_index(drop=True); G = shapely.points(m_(l.lon.values, l.lat.values, la)); let = s.road.fillna('').str[0]
         jobs = [(let == 'A', ['motorway'], 300), (let == 'B', ['trunk', 'primary'], 300), (let == 'L', ['primary', 'secondary'], 100), (let == 'K', ['secondary', 'tertiary'], 100)]

@@ -36,7 +36,7 @@ All records were read from the sources on or before 24 December 2026. Fields wer
 | Toplagen | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
 | Traffic indicators, volume per segment and month | Bron: Vlaams Verkeerscentrum | Gratis Open Data Licentie Vlaanderen | https://indicatoren.verkeerscentrum.be |
 | Telraam LDES | Telraam | CC0 | https://ldes.telraam-api.net/measurements/by-time |
-| INWEVA 2025 | Rijkswaterstaat | CC0 | https://data.overheid.nl/dataset/84377-inweva-weekdagen-2025 |
+| INWEVA 2012 to 2025 | Rijkswaterstaat | CC0 | https://downloads.rijkswaterstaatdata.nl/inweva/ |
 | Traffic volumes on provincial roads | Provincie Zuid-Holland | public domain | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs |
 | Straßenverkehrszählung 2021 | Straßen.NRW | Data licence Germany Zero 2.0 | https://www.strassen.nrw.de/de/periodische-verkehrszaehlungen.html |
 | Automatic traffic counts, series 2003 to 2025 | Bundesanstalt für Straßen- und Verkehrswesen | CC BY 4.0 | https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/zaehl_node.html |

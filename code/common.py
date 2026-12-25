@@ -21,18 +21,17 @@ def regions():
     return _reg
 
 def nuts3(lon, lat, country, tol_km=6):
-    """NUTS 3 code (2024) of each point. Points just outside the border (coast, simplified border) get the nearest region within tol_km."""
+    """NUTS 3 code (2024) of each point. Points just outside the border (coast, border) get the nearest region within tol_km."""
     r = regions(); r = r[r.country == country].reset_index(drop=True)
     lon, lat = np.asarray(lon, float), np.asarray(lat, float)
     out = np.full(len(lon), None, object); ok = np.isfinite(lon) & np.isfinite(lat)
     idx = np.flatnonzero(ok); geo = r.geometry.values; code = r.nuts3.values
-    tree = shapely.STRtree(shapely.simplify(np.asarray(geo), 0.0005))
     for i in range(0, len(idx), 200000):
         k = idx[i:i + 200000]; p = shapely.points(lon[k], lat[k])
-        a, b = tree.query(p, predicate='within'); out[k[a]] = code[b]
+        b, a = shapely.STRtree(p).query(np.asarray(geo), predicate='contains'); out[k[a]] = code[b]
         m = np.array([v is None for v in out[k]])
         if m.any():
-            q = tree.query_nearest(p[m], max_distance=tol_km / 80, all_matches=False); out[k[np.flatnonzero(m)[q[0]]]] = code[q[1]]
+            q = shapely.STRtree(np.asarray(geo)).query_nearest(p[m], max_distance=tol_km / 80, all_matches=False); out[k[np.flatnonzero(m)[q[0]]]] = code[q[1]]
     return out
 
 def to_wgs(x, y, crs):
@@ -53,6 +52,10 @@ def save(df, table, country, sort=('nuts3',)):
     t = pa.Table.from_pandas(df, preserve_index=False); t = t.cast(pa.schema([pa.field(f.name, pa.string() if f.type == pa.large_string() else f.type) for f in t.schema], metadata=t.schema.metadata))      # the same text type with every version of pandas; the note of pandas stays, so that whole numbers with empty cells are read as whole numbers
     pq.write_table(t, f'{d}/{country}.parquet', compression='zstd', row_group_size=50000)
     print(table, country, df.shape, round(os.path.getsize(f'{d}/{country}.parquet') / 1e6, 1), 'MB', flush=True)
+
+def in_network(s):
+    """The counting places without those of INWEVA that ended before the newest year: the sections of the national roads were renumbered and cut anew, so an old section lies on a newer one."""
+    i = s.source_id.astype(str).eq('rws_inweva'); return s[~(i & s.last_year.lt(s.last_year[i].max()))]
 
 def load(table, country=None, columns=None):
     c = [country] if country else [x for x in ('BE', 'NL', 'DE') if os.path.exists(f'{OUT}data/{table}/{x}.parquet')]

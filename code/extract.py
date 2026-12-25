@@ -84,6 +84,6 @@ def main():
         elif a.format == 'gpkg' and 'lon' in d and d.lon.notna().any(): import geopandas as gpd; gpd.GeoDataFrame(d.drop(columns='wkt', errors='ignore'), geometry=gpd.GeoSeries.from_wkt(d.wkt).where(d.wkt.notna(), gpd.points_from_xy(d.lon.astype(float), d.lat.astype(float))) if 'wkt' in d else gpd.points_from_xy(d.lon.astype(float), d.lat.astype(float)), crs=4326).to_file(f'{a.out}/extract.gpkg', layer=t)
         else: d.to_csv(f'{a.out}/{t}.csv', index=False)
         print(f'{t:18s}{len(d):>9,}')
-    c = pd.read_csv(f'{HERE}/CATALOGUE.csv'); crash = {'BE': 'statbel_crashes', 'NL': 'bron', 'DE': 'unfallatlas'}; used |= {crash[x[:2]] for x in out['crashes'].crash_id.astype(str).str[:2].unique()} if 'crashes' in out else set(); used |= {'nilu_adt'} if 'links' in out else set(); used |= {'nuts'}
+    c = pd.read_csv(f'{HERE}/CATALOGUE.csv'); crash = {'BE': 'statbel_crashes', 'NL': 'bron', 'DE': 'unfallatlas'}; used |= {crash[x[:2]] for x in out['crashes'].crash_id.astype(str).str[:2].unique()} if 'crashes' in out else set(); used |= {'nilu_adt'} if 'links' in out else set(); used |= {'nuts'} | ({'wegenregister'} if any(t in out and (out[t].country == 'BE').any() for t in ('bridges', 'road_segments')) else set())
     c[c.source_id.isin(used)][['source_id', 'title', 'holder', 'period', 'licence', 'address']].to_csv(f'{a.out}/sources.csv', index=False); print('sources.csv lists the holders and licences to cite')
 if __name__ == '__main__': main()

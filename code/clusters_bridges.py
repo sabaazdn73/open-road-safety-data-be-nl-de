@@ -120,14 +120,18 @@ for idx in pd.Series(np.arange(n)).groupby(pd.factorize(key)[0]).agg(list) if cc
             if l_ > 0: key[i_] = f'{key[i_]}#{l_ + 1}'
 print('identifier groups split by distance', nsplit)
 u = pd.factorize(key)[0]; m = u.max() + 1
-# Codes. A cluster keeps the lowest code that its records had in version 1.4.0 and that no other cluster has taken; of two clusters with records of one old code the one with the outline or most of the records keeps it. New clusters of version 1.5.0 get numbers from 12,001 (Belgium), 8,001 (Netherlands) and 42,001 (Germany). No code is used again for another bridge.
+# Codes. A cluster keeps the lowest code that its records had in version 1.4.0 and that no other cluster has taken; of two clusters with records of one old code the one with the outline or most of the records keeps it. New clusters of version 1.5.0 get numbers from 12,001 (Belgium), 8,001 (Netherlands) and 42,001 (Germany) and keep them; later ones follow. No code is used again for another bridge.
 old = pd.read_parquet(OUT + 'compiled/bridge_codes_1.4.0.parquet'); old = old[old.cluster_id.str[3:5] == cc].set_index('record_id').cluster_id; oc = b.bridge_id.map(old).values; main = ~np.isin(src, ['rws_fis_bridges', 'rws_state_of_infrastructure', 'vr_2021_condition', 'mow_fixed_bridges', 'mow_movable_bridges'])
 z = pd.DataFrame(dict(u=u, oc=oc, main=main))[pd.notna(oc)].groupby(['oc', 'u']).main.agg(['sum', 'size']).reset_index().sort_values(['oc', 'sum', 'size', 'u'], ascending=[True, False, False, True]); cid = np.full(m, None, object)
 for k, g_ in z.groupby('oc', sort=True).u:
     for x in g_:
         if cid[x] is None: cid[x] = k; break
 priv = (pd.Series(src == "wallonia_bdoa").groupby(u).min()).values; new_ = [x for x in range(m) if cid[x] is None]; top = {'BE': 12000, 'NL': 8000, 'DE': 42000}[cc]; assert old.str[6:].astype(int).max() <= top; new_.sort(key=lambda x: priv[x])
-for i, x in enumerate(new_): cid[x] = f'BR-{cc}-{top + i + 1:06d}'
+o5 = pd.read_parquet(OUT + 'compiled/bridge_codes_1.5.0.parquet'); o5 = o5[o5.cluster_id.str[3:5] == cc].set_index('record_id').cluster_id; c5 = pd.Series(b.bridge_id.map(o5).values).groupby(u).min(); taken = set()
+for x in new_:
+    if isinstance(c5[x], str) and c5[x] not in taken: cid[x] = c5[x]; taken.add(c5[x])
+rest = [x for x in new_ if cid[x] is None]; top = max([top] + o5.str[6:].astype(int).tolist())
+for i, x in enumerate(rest): cid[x] = f'BR-{cc}-{top + i + 1:06d}'
 o_ = np.argsort(cid.astype(str), kind='stable'); inv = np.empty(m, int); inv[o_] = np.arange(m); u = inv[u]; cid = cid[o_].astype(str); kg0 = pd.Series(b.group_key.astype(object).values); split = kg0.groupby(u).first().map(pd.Series(u).groupby(kg0.values).nunique()).values > 1 if cc == 'DE' else np.zeros(m, bool)
 C = np.column_stack([pd.Series(P[:, k]).groupby(u).mean().values for k in (0, 1)])
 t_ = pd.DataFrame(dict(old_code=oc, new_code=cid[u], rel=rel, src=src))[pd.notna(oc)]; t_ = t_[t_.old_code != t_.new_code]; live = set(cid); g_ = t_.groupby(['old_code', 'new_code'], sort=True); W_ = {'same structure code': 'same structure code', 'deck or part of the same structure, within 15 m': 'deck or part of the same structure'}
@@ -158,6 +162,10 @@ complex_id = cid[[croot(i) for i in range(m)]]
 # Parts of the German file without a place belong to the cluster of their structure number (the one with most parts)
 ul = pd.read_parquet(f'{OUT}data/bridges/{cc}.parquet'); ul = ul[ul.lon.isna() & ul.group_key.notna()]; q = pd.DataFrame(dict(k=b.group_key, u=u)).dropna().value_counts().reset_index().drop_duplicates('k').set_index('k').u if cc == 'DE' else pd.Series(dtype=int); ul = ul[ul.group_key.isin(q.index)]
 if len(ul): b = pd.concat([b, ul], ignore_index=True); u = np.r_[u, ul.group_key.map(q).values.astype(int)]; rel = np.r_[rel, ['same identifier'] * len(ul)]; dist = np.r_[dist, np.full(len(ul), np.nan)]; print('parts without a place attached by their number', len(ul))
+if cc == 'NL':      # outlines joined by a code or as a deck: the distance is that to the nearest other outline of the cluster
+    mates = pd.Series(range(len(ok))).groupby(u[ok]).agg(list)
+    for k, i in enumerate(ok):
+        if rel[i] in ('same structure code', 'deck or part of the same structure, within 15 m'): z_ = [x for x in mates[u[i]] if x != k]; dist[i] = shapely.distance(G[k], G[z_]).min() if z_ else dist[i]
 M = [pd.DataFrame(dict(c=u, theme='structure', table='bridges', record_id=b.bridge_id, relation=rel, distance_m=dist))]
 def radius(d, idc, table, theme, r, knn=None, mask=None):
     if d is None or not len(d): return None
@@ -175,7 +183,7 @@ def radius(d, idc, table, theme, r, knn=None, mask=None):
 l = pd.read_parquet(f'{OUT}data/links/{cc}.parquet', columns=['link_id', 'osm_category', 'light_per_day', 'heavy_per_day', 'bridge', 'length_m', 'crashes_injury', 'lon', 'lat']); l = l[l.bridge == 'yes'].reset_index(drop=True); l['link_id'] = l.link_id.astype(str)
 r = radius(l, 'link_id', 'links', 'modelled traffic', 40); out = pd.DataFrame(index=np.arange(m))
 if r:
-    q, d = r; q['t'] = (d.light_per_day + d.heavy_per_day).values[q.i]; out['bridge_links'] = q.groupby('c').size(); out['crashes_injury_on_bridge_links'] = pd.Series(d.crashes_injury.values[q.i]).groupby(q.c.values).sum()      # crashes whose nearest road link, within 30 m, is a link on this bridge
+    q, d = r; q['t'] = (d.light_per_day + d.heavy_per_day).values[q.i]; out['bridge_links'] = q.groupby('c').size(); out['crashes_injury_on_bridge_links'] = pd.Series(d.crashes_injury.values[q.i]).groupby(q.c.values).sum(); out['crashes_injury_on_bridge_links'] = out.crashes_injury_on_bridge_links.astype('Int32')      # crashes whose nearest road link, within 30 m, is a link on this bridge
     q = q.sort_values(['c', 't', 'd'], ascending=[True, False, True]); g = q.drop_duplicates('c').set_index('c')      # the link with most traffic stands for the road
     for k in ('link_id', 'osm_category', 'light_per_day', 'heavy_per_day'): out['model_' + k] = pd.Series(d[k].astype(object if k in ('link_id', 'osm_category') else 'Int64').values[g.i], index=g.index)
 # 3. crashes -----------------------------------------------------------------------------------------------------
@@ -192,7 +200,7 @@ if r:
     if cc != 'NL': out['crashes_damage_only_100m'] = pd.array([pd.NA] * len(out), dtype='Int32')      # the sources of Belgium and Germany hold no crashes with damage only
 del c, r
 # 4. counting places ---------------------------------------------------------------------------------------------
-s = get('count_sites'); va = pd.read_parquet(f'{OUT}data/counts/{cc}.parquet'); va = va[~va.value_plausible.astype(object).isin(['no', 'doubtful'])] if 'value_plausible' in va else va; v = va[va.quantity == 'motor vehicles per day'].sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last').set_index('site_id')
+s = in_network(get('count_sites')).reset_index(drop=True); va = pd.read_parquet(f'{OUT}data/counts/{cc}.parquet'); va = va[~va.value_plausible.astype(object).isin(['no', 'doubtful'])] if 'value_plausible' in va else va; v = va[va.quantity == 'motor vehicles per day'].sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last').set_index('site_id')
 r = radius(s[s.site_id.isin(v.index)].reset_index(drop=True), 'site_id', 'count_sites', 'traffic count', 1000, knn=3)      # places with a volume per day
 if r:
     q, d = r; q['site'] = d.site_id.astype(str).values[q.i]; q['w'] = q.d.round(1); q = q[q.site.isin(v.index)].sort_values(['c', 'w', 'site']).drop_duplicates('c').set_index('c')

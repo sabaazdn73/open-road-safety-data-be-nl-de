@@ -8,3 +8,5 @@ shapely>=2.0
 pyproj
 pyogrio
 xlrd
+openpyxl
+scipy

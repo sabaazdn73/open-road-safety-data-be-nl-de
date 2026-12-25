@@ -22,7 +22,7 @@ The dataset covers Belgium, the Netherlands and Germany. Sources of other countr
 
 Do not attach large data files to an issue. Give the address of the source. The Parquet files in data/ and clusters/ are written by the scripts in code/ and are not edited by hand, so that every value can be traced to its source.
 
-For a single wrong value, the issue should hold: the table, the key of the record (for example bridge_id or crash_id), the field, the value in the dataset, the value you expect, and a page that shows it. If the source itself is wrong, the value stays as the source gives it and the case is noted under Limits in the README.
+For a single wrong value, the issue should hold: the table, the key of the record (for example bridge_id or crash_id), the field, the value in the dataset, the value you expect, and a page that shows it. If the source itself is wrong, the value stays as the source gives it and the case is noted under LIMITS.md.
 
 ## Pull requests
 
@@ -31,7 +31,7 @@ A pull request for a new source holds:
 1. A script in code/ that reads the files of the source and writes rows with the fields of an existing table (DATA_DICTIONARY.md). Use the helpers in code/common.py: every record gets country, nuts3, lon, lat, source_id and source_key.
 2. A row in CATALOGUE.csv: holder, period, coverage, licence, address, how often it changes.
 3. The attribution line of the holder in DATA_LICENCES.md.
-4. The meaning of each new field in code/describe.py.
+4. The meaning of each new field in code/meanings.tsv.
 5. At least one check in code/checks.py that compares a total of the new rows with a number published by the holder.
 6. A line in CHANGELOG.md.
 

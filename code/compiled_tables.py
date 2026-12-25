@@ -12,7 +12,7 @@ assert d.closure_id.is_unique and (d.bridge_cluster != '').all(); d.insert(1, 'c
 p = pd.read_csv(OUT + 'compiled/pavement_works_limburg.csv', dtype=str)
 # The first reading put the same words in two classes. A renovation of the pavement is a renewal; a renewal whose text gives patches of less than 100 m2 in all is a local repair. The list keeps the class of the table
 t_ = p.description.fillna('').str.lower(); m2 = t_.map(lambda s: sum(float(x.replace(',', '.')) * float(y.replace(',', '.')) for x, y in re.findall(r'(\d+(?:[.,]\d+)?)\s*m?\s*x\s*(\d+(?:[.,]\d+)?)\s*m\b', s))); old = p.works_class
-new = old.mask(old.eq('local repair') & t_.str.contains(r'\bren(?:ov|av)|asfaltrenovatie') & t_.str.contains('verhard|wegvak|asfalt|wegdek|rijweg'), 'renewal').mask(old.eq('renewal') & (m2 > 0) & (m2 < 100), 'local repair')
+new = old.mask(old.eq('local repair') & t_.str.contains(r'\bren(?:ov|av)|asfaltrenovatie|\breconstructie rijweg') & t_.str.contains('verhard|wegvak|asfalt|wegdek|rijweg'), 'renewal').mask(old.eq('renewal') & (m2 > 0) & (m2 < 100), 'local repair')
 p['works_class'] = new; txt_ = p.description.map(scrub)
 if (new != old).any() or (txt_.fillna('') != p.description.fillna('')).any(): p['description'] = txt_; p.to_csv(OUT + 'compiled/pavement_works_limburg.csv', index=False)
 print('pavement works, classes changed', int((new != old).sum()))
