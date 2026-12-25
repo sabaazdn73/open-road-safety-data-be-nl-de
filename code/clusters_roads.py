@@ -5,11 +5,12 @@ def lab(r): return re.sub(r'^([ABNRE])0*(\d+?)(\d)$', lambda m: m[1] + str(int(m
 def cnt(s, name): return s.value_counts().rename(name)
 R = []
 def last(cc):
-    v = load('counts', cc); v = v[(v.quantity == 'motor vehicles per day') & ~v.value_plausible.astype(object).isin(['no', 'doubtful'])].sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); s = load('count_sites', cc)[['site_id', 'road']].merge(v[['site_id', 'value', 'year', 'directions']], on='site_id'); s['two'] = np.where(s.directions.astype(str) == 'one', 2 * s.value, s.value); return s[s.road.fillna('') != '']
+    v = load('counts', cc); v = v[(v.quantity == 'motor vehicles per day') & ~v.value_plausible.astype(object).isin(['no', 'doubtful'])].sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); s = in_network(load('count_sites', cc))[['site_id', 'road']].merge(v[['site_id', 'value', 'year', 'directions']], on='site_id'); s['two'] = np.where(s.directions.astype(str) == 'one', 2 * s.value, s.value); return s[s.road.fillna('') != '']
 def fin(d, cc):
     d = d.copy(); d.index.name = 'road'; d = d.reset_index(); d = d[d.road.notna() & (d.road != '')]; d.insert(0, 'cluster_id', 'RD-' + cc + '-' + d.road.astype(str)); d.insert(1, 'country', cc)
     for k in d.columns:
-        if k.startswith(('crashes', 'works', 'bridges', 'count_sites')) and k != 'crashes_per_km_year': d[k] = d[k].fillna(0).astype('int64')
+        if k.startswith(('crashes', 'works', 'bridges', 'count_sites')) and k != 'crashes_per_km_year': d[k] = d[k].fillna(0).astype('int64') if d[k].notna().any() else pd.array([pd.NA] * len(d), dtype='Int64')      # all empty: the table is not in the files
+        if k == 'volume_last_year': d[k] = d[k].astype('Int16')
     d.to_parquet(f'{OUT}clusters/roads_{cc}.parquet', index=False, compression='zstd'); print(cc, len(d)); return d
 # Belgium, regional roads and motorways of Flanders
 a = pd.read_csv(RAW + 'map/be_awv_beheersegmenten.csv'); a['r'] = a.Ident8.str.upper().str[:5]; a['L'] = shapely.length(shapely.force_2d(shapely.from_wkt(a.geometry))); a['dir'] = a.Ident8.str[-1]; ramps = a.groupby(['r', 'dir']).L.sum().unstack().max(axis=1) / 1000; ln = (a[a.Ident8.str[5:].isin(['001', '002'])].groupby(['r', 'dir']).L.sum().unstack().max(axis=1) / 1000).reindex(ramps.index)      # 001 and 002 are the two directions of the road itself; 011, 021 and so on are its ramps and link roads

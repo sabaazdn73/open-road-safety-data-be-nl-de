@@ -40,7 +40,7 @@ Add `--out file.csv` to `get` to save all rows that were found. Files are fetche
 | Bridges, one row per structure with the best value of every source | clusters: `bridges` with `--clusters` |
 | Works, closures, detours | works, detours, bridge_closures, pavement_works |
 | Crashes | crashes |
-| Traffic | counts and count_sites (counted), links (modelled) |
+| Traffic | counts and count_sites (counts, see the field method), links (modelled) |
 | Speed limit, width, lanes, limits of mass and size of a road | road_segments, limit_signs |
 | Routes for heavy vehicles | transport_routes |
 | Cycle paths and their condition | cycle_paths, cycle_path_condition |
@@ -56,7 +56,7 @@ Road numbers of Flanders have five characters (N80 is N0800, A13 is A0130); in r
 1. A relation between a crash and a bridge, a road or a work is a relation in space. Do not present it as a cause.
 2. The Dutch crash table holds all registered crashes, also with damage only. Filter on severity before a comparison with Belgium or Germany.
 3. Do not compare condition marks or numbers of bridges between countries: the scales and the coverage differ.
-4. Traffic on links is modelled and holds one direction, and its heavy traffic is two to four times the counts on main roads. Traffic in counts was counted; name the year, the period and the directions of each value, and leave out rows whose value_plausible is no or doubtful.
+4. Traffic on links is modelled and holds one direction, and its heavy traffic is two to four times the counts on main roads. Most values in counts were counted; those of the Dutch national roads are partly derived or modelled, as the field method says. Name the year, the period and the directions of each value, and leave out rows whose value_plausible is no or doubtful.
 5. In works, the closure narrowed lanes means that no lane was closed. Leave it out when you count closures.
 6. An empty value means that the source gives none. Do not fill it in.
 7. Name the holders and licences of the sources of the records you used (field source_id, command `sources`; crashes come from statbel_crashes, bron and unfallatlas, links from nilu_adt) and the date of the data that `tables` prints.

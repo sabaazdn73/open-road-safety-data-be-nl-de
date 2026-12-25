@@ -4,7 +4,7 @@ Every table has one Parquet file per country in data/<table>/. Empty cells mean 
 
 ## bridges
 
-One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, noise barrier, wildlife crossing). Records of the same bridge have the same cluster in clusters/. 796 parts of the German files have no coordinates. 37 of them are attached to the cluster of their structure number; the other 759 are in no cluster. Rows: BE 6,388, NL 9,551, DE 54,549. Key: bridge_id.
+One row per record of a source: a bridge, a part of a bridge or another structure (tunnel, underpass, culvert, noise barrier, wildlife crossing). Records of the same bridge have the same cluster in clusters/. 796 parts of the German files have no coordinates. 37 of them are attached to the cluster of their structure number; the other 759 are in no cluster. Rows: BE 6,388, NL 9,553, DE 54,549. Key: bridge_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
@@ -44,10 +44,10 @@ One row per record of a source: a bridge, a part of a bridge or another structur
 | lon | Longitude, WGS 84 | 100% | 100% | 99% |
 | lat | Latitude, WGS 84 | 100% | 100% | 99% |
 | structure_code | Code of the structure at its owner. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer), shared by the parts. Empty where the source has none | 0% | 57% | 97% |
-| load_index_source | Germany: the text of the source in the field of the Traglastindex. Beside I to V it has kZN (1,700 parts), GR (807), * (376) and >GR (89). The files do not explain these codes. GR stands mostly at foot and cycle bridges | 0% | 0% | 94% |
+| load_index_source | Germany: the text of the source in the field of the Traglastindex. Beside I to V it has kZN (1,700 parts), GR (807), * (376) and >GR (89). The sign - of the source (about 1,470 parts) is left empty. The files do not explain these codes. GR stands mostly at foot and cycle bridges | 0% | 0% | 94% |
 | runs_beside | Germany: road that runs beside the structure. The source marks it with the prefix E, so the structure does not carry it | 0% | 0% | 3% |
 | movable | yes when the source describes a movable bridge, no when it describes a fixed one. Empty when the source does not say. It keeps this property for rail, foot and cycle bridges | 13% | 41% | 3% |
-| position_doubtful | Germany: yes when the place of the part in the source is too far from the other parts of its structure number: more than 500 m and more than the lengths of the parts can explain (35 parts of 18 numbers) | 0% | 0% | 0% |
+| position_doubtful | Germany: yes when the place of the part in the source is too far from the other parts of its structure number: more than 500 m and more than the lengths of the parts can explain (35 parts of 18 numbers), or when it lies more than 25 km from the sheet of the map 1:25,000 that the first four digits of the number name (4 parts) | 0% | 0% | 0% |
 | source_status | Netherlands, state of the infrastructure: "finished" and the date where the source marks the measure as finished. The source keeps these structures on its maps, so the fields on deferred works and inspection can be out of date for them (6 records) | 0% | 0% | 0% |
 | record_note | Remark on the record: no identifier in the source, identifier used more than once, or a German part that stands in only one of the two files of BASt | 0% | 1% | 1% |
 
@@ -59,15 +59,15 @@ One row per work, road and period. Rows: BE 752,876, NL 9,231, DE 0. Key: work_i
 |---|---|---|---|---|
 | work_id | Key | 100% | 100% |  |
 | country | BE, NL or DE | 100% | 100% |  |
-| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 93% |  |
-| road | Road number of the source | 6% | 0% |  |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |  |
+| road | Road number of the source. Empty for GIPOD, and for the Netherlands, where the feed names roads on its detour records only | 6% | 0% |  |
 | place | Place in words. Filled only with the source autobahn_api, which is not in the files | 0% | 0% |  |
 | kind | Kind of the object, from the type that the source gives. For AWV the type is often Andere (other) or a list of every object of the contract. Records of GIPOD have the value event (42,932 events on the road) or other, because the file read from the event stream holds no text. safety measure: projects of Wallonia for the safety of a road. In the Netherlands 1,051 of the 1,082 records with the cause Herinrichting / onderhoud van Weg (redesign or maintenance of a road) have the value other. See kind_from_text | 100% | 100% |  |
 | action | Kind of works | 100% | 100% |  |
 | source_type | Type in the source language | 100% | 95% |  |
 | description | Description in the source language. Names of persons, telephone numbers, e-mail addresses and logins are taken out by rule and read [removed] | 7% | 95% |  |
 | owner | Owner or manager. GIPOD: the organisation that registered the record | 100% | 100% |  |
-| start | Start of the period. AWV: local time. GIPOD and the Netherlands: UTC, 60 minutes earlier than local time in winter and 120 minutes in summer. A GIPOD period from midnight therefore starts at 22:00 or 23:00 of the day before (114,583 records). A GIPOD start before the year 2000 is left out (180 records) | 100% | 100% |  |
+| start | Start of the period. AWV: local time. GIPOD and the Netherlands: UTC, 60 minutes earlier than local time in winter and 120 minutes in summer. A GIPOD period from midnight therefore starts at 22:00 or 23:00 of the day before (114,583 records). A GIPOD start before the year 2000 is left out (180 records). 1,689 records of AWV have no dates | 100% | 100% |  |
 | end | End of the period, in the time of the field start. Empty for six works of Wallonia that the source gives as going on | 100% | 100% |  |
 | date_precision | Meaning and precision of start and end. Values with minute hold local time for AWV and UTC for GIPOD and the Netherlands | 100% | 100% |  |
 | status | State of the works. AWV: the state of the whole site, not of the period: executed (Uitgevoerd), under way (InUitvoering) or planned. Planned joins four states: InOpmaak (being drawn up), NietConcreetGepland (no firm date), ConcreetGepland and ConcreetVoorUitvoering (firm date). On 24 December 2026 the period was over in 1,561 of the 2,954 planned and in 2,302 of the 2,628 under way records of AWV: compare end with the date of use. Cancelled works of AWV (23,777 source records of 6,394 sites) are not in the table. GIPOD and the Netherlands: computed from the dates on 22 December 2026; period over when the end lies before that day, no dates when a GIPOD record has neither start nor end. Wallonia: listed as project, because the source gives no state | 100% | 100% |  |
@@ -77,10 +77,10 @@ One row per work, road and period. Rows: BE 752,876, NL 9,231, DE 0. Key: work_i
 | site_key | Works with the same value belong to one site | 100% | 100% |  |
 | gipod_id | Number in GIPOD. AWV gives the number of the parent record. No such number is the number of a GIPOD record in this table, but 3,696 of them are the parent of GIPOD records, and these GIPOD records have the site_key of AWV | 99% | 0% |  |
 | structure_key | Number of the structure in the source. Wallonia: number in the regional bridge database, which is not in these files | 0% | 0% |  |
-| length_m | Length in metres. Parts that lie on each other in several source records are counted once. Two carriageways count as two lines | 7% | 0% |  |
+| length_m | Length in metres. Parts that lie on each other in several source records are counted once. Two carriageways count as two lines. 0 or empty where the source gives a line of length zero (records of AWV that mark a point) | 7% | 0% |  |
 | source_id | Key of CATALOGUE.csv | 100% | 100% |  |
-| lon | Longitude, WGS 84 | 100% | 93% |  |
-| lat | Latitude, WGS 84 | 100% | 93% |  |
+| lon | Longitude, WGS 84 | 100% | 100% |  |
+| lat | Latitude, WGS 84 | 100% | 100% |  |
 | wkt | Line or outline in WGS 84, simplified by up to 5 m | 99% | 0% |  |
 | closure_basis | Netherlands: where the closure was read: management record (the feed names the measure, the vehicles and the carriageway), warning text (only the text for road users says it) or both. AWV: measure only, where the record names no part of the road and the class comes from the measure (alternating traffic or narrowed lanes). Empty when the closure is unknown and for the other sources | 0% | 68% |  |
 | lanes_open | AWV: number of lanes that stay open for traffic as the source states it, the lowest number when a row joins several source records. Also given for 2,317 records with a closed carriageway, for example when traffic uses the other carriageway. The source does not say whether the number is per direction | 3% | 0% |  |
@@ -112,7 +112,7 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 | goods_vehicle | 1 when a goods vehicle was involved, 0 when none is among the known road users, empty when no type of road user is known. Belgium (first two road users only) and the Netherlands: vans included. Germany: goods vehicles as defined by the source (over 3.5 t), not given for 2017 | 90% | 76% | 91% |
 | junction | At a junction | 100% | 65% | 0% |
 | collision | Type of collision, classes of the source. Netherlands: unknown for 507,497 crashes, most of them with damage only | 100% | 100% | 100% |
-| light | Light: day, twilight or dark. The state of the street lights in Belgium is in the field lighting | 97% | 100% | 100% |
+| light | Light: day, twilight or dark. The state of the street lights is in the field lighting | 97% | 100% | 100% |
 | surface | State of the road surface, or type of the surface layer | 100% | 65% | 100% |
 | pavement | Netherlands: type of pavement recorded by the police | 0% | 64% | 0% |
 | weather | Belgium: weather, classes of the source. Netherlands: dry, rain, fog, snow or hail, strong gusts; a second class follows after a semicolon | 100% | 64% | 0% |
@@ -125,61 +125,61 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 | temporary_closure | Netherlands: 1 when a temporary closure was recorded | 0% | 100% | 0% |
 | location_level | What the point stands for. Belgium: coordinates, municipality (a point that the source uses for the whole municipality, see location_note) or none. Germany: coordinates; the file of the source holds only crashes with a place. Netherlands: junction, hectometre post or middle of road segment (these three are the level exact of BRON and were called exact up to version 1.4.0); junction, one of several and hectometre post, one of several (the source could not tell which one and chose one); street and municipality (a road segment or a junction in that street or municipality chosen by the source). The manual of BRON gives an accuracy of 200 m for roads with hectometre posts and no place within a road segment | 100% | 100% | 100% |
 | road | Road number. Belgium: regional road or motorway of Flanders whose axis lies within 30 m, added in this dataset; Netherlands: number of the source | 32% | 36% | 0% |
-| road_manager_kind | Kind of road manager | 32% | 73% | 0% |
+| road_manager_kind | Kind of road manager. Netherlands: other stands for the code T of the source | 32% | 73% | 0% |
 | lon | Longitude, WGS 84 | 89% | 100% | 100% |
 | lat | Latitude, WGS 84 | 89% | 100% | 100% |
 | link_id | Key of links: the nearest link within 30 m. Empty for crashes placed only on a street or a municipality, and for Dutch crashes on the middle of a segment longer than 200 m | 83% | 67% | 95% |
 | link_distance_m | Distance to that link in metres | 83% | 67% | 95% |
 | road_users_known | Whether the source gives the type of the road users: all, some (at least one is unknown) or none. For the shares of road users leave out the crashes with none: 31,856 in Belgium (all with injury) and 294,163 in the Netherlands (4,484 of them with injury) | 100% | 100% | 100% |
 | obstacle | Belgium: the obstacle that was hit, or none. Empty when the source does not record it or gives it as unknown | 90% | 0% | 0% |
-| lighting | Belgium: street lights on, street lights off or no street lights, for crashes in the dark | 23% | 0% | 0% |
-| accident_type | Germany: type of accident (UTYP1), the conflict that led to the crash. It differs from collision, which is the kind of the first contact | 0% | 0% | 100% |
+| lighting | Street lights on, street lights off or no street lights. Belgium: for crashes in the dark only. Netherlands: for crashes at any time of the day, given by the source for 65% of them. Germany: not in the source | 23% | 65% | 0% |
+| accident_type | Germany: type of accident (UTYP1), the conflict that led to the crash. It differs from collision, which is the kind of the first contact. The column PLST of the files of 2023 to 2025 is not in this table | 0% | 0% | 100% |
 | place_segment_length_m | Netherlands: length of the road segment on whose middle the crash is placed, in metres. The crash can have happened up to half this length from the point | 0% | 27% | 0% |
 | location_note | Belgium: remark on a point that is not the place of the crash | 0% | 0% | 0% |
 | place_outside_municipality | Flanders: yes when the point lies more than 500 m outside the municipality of the record, no otherwise. Empty where there are no coordinates, and for Wallonia and Brussels, whose outlines were not at hand | 56% | 0% | 0% |
 
 ## count_sites
 
-One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 3,936, NL 5,507, DE 13,340. Key: site_id.
+One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 3,936, NL 8,719, DE 13,340. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
-| site_id | Key | 100% | 100% | 100% |
+| site_id | Key. Sections of INWEVA: NL-I and the number of the section in 2025, or NL-I, the last year of the section and its number in the file of that year. One key joins the years of a section, by the links that the source gives between its yearly networks where at least 80% of the lines agree, and otherwise by side, length (within 10%) and line (90% in common) | 100% | 100% | 100% |
 | country | BE, NL or DE | 100% | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
-| name | Name in the source language | 53% | 96% | 18% |
-| road | Road number of the source. In Zeeland also numbers of water boards and municipalities (4190, 5057) | 53% | 95% | 98% |
+| name | Name in the source language | 53% | 97% | 18% |
+| road | Road number of the source. In Zeeland also numbers of water boards and municipalities (4190, 5057). INWEVA: up to 2023 the files give the number without A or N. The letter comes from the road of 2024 or 2025 on the same line, or from the number where only one road has it today; elsewhere the number stands alone | 53% | 97% | 98% |
 | direction | Direction in the source | 100% | 100% | 100% |
-| lon | Longitude, WGS 84. Counters of BASt: place of the last year | 100% | 100% | 100% |
+| lon | Longitude, WGS 84. Counters of BASt and sections of INWEVA: place of the last year | 100% | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% | 100% |
 | first_year | First year with a value | 100% | 100% | 100% |
 | last_year | Last year with a value | 100% | 100% | 100% |
 | values | Number of values | 100% | 100% | 100% |
 | moved_m | Counters of BASt that stood at another place in part of their years: largest distance between two places of the series in metres, given above 200 m. Compare the years before and after with care | 0% | 0% | 1% |
-| note | Remark on the counting place, for example the road numbers of earlier years | 0% | 0% | 0% |
+| note | Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is | 0% | 37% | 0% |
 | same_counter_as | Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Do not add the two | 0% | 1% | 3% |
 
 ## counts
 
-Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 332,075, NL 21,421, DE 86,646. Key: site_id.
+Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 332,075, NL 129,287, DE 86,646. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key | 100% | 100% | 100% |
 | year | Year | 100% | 100% | 100% |
-| month | Month | 98% | 2% | 1% |
-| day | Date for counts of one day | 1% | 2% | 1% |
-| quantity | What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam | 100% | 100% | 100% |
+| month | Month | 98% | 0% | 1% |
+| day | Date for counts of one day | 1% | 0% | 1% |
+| quantity | What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam | 100% | 100% | 100% |
 | value | Number | 100% | 100% | 100% |
 | period | Time to which the value refers. The means of AWV for 2016 rest on at most 307 days | 100% | 100% | 100% |
 | directions | one or both | 100% | 100% | 100% |
-| method | How the value was obtained | 100% | 100% | 100% |
-| days_counted | Number of days in the value. Empty when the source gives none or 0 days for a mean, which holds for 1,197 values of BASt. 241 yearly means of BASt rest on 1 to 29 days | 3% | 2% | 74% |
+| method | How the value was obtained. INWEVA gives it for each section and year, apart for all vehicles and for the classes of length: observed, derived from other counters, model, or corrected, all by the road manager. 2024 and 2025: from the quality figure of the source, 90 and more observed, 80 to 90 derived, below 80 model (mainly floating car data). 24 values of 2013 have a code that the source does not explain | 100% | 100% | 100% |
+| days_counted | Number of days in the value. Empty when the source gives none or 0 days for a mean, which holds for 1,197 values of BASt. 241 yearly means of BASt rest on 1 to 29 days | 3% | 0% | 74% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% | 100% |
-| note | Remark on the value: remarks of the source (for example works at the counting place) and how the value was read | 0% | 28% | 21% |
-| value_plausible | no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum and Zuid-Holland. Loops of AWV, no: the loop counted wrongly in that year. Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day. Zuid-Holland, doubtful: the total is not the sum of the two directions. Empty: not tested | 99% | 0% | 0% |
+| note | Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway | 0% | 5% | 21% |
+| value_plausible | no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year. Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested | 99% | 89% | 0% |
 
 ## counts_hourly
 
@@ -222,7 +222,7 @@ Hourly means of the loops of AWV, one direction, 2008 to 2016. Rows: BE 29,244. 
 
 ## limit_signs
 
-Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23). Rows: BE 14,579, NL 15,934. Key: sign_id.
+Signs that limit mass, axle load, height, width or length, and in Belgium signs that prohibit goods vehicles (C23). Netherlands: about 1,190 signs carry a distance in their text, such as VOOR(500 m). They announce a limit that applies that far ahead and not at the place of the sign. 350 signs name an exemption (UIT). The direction of a sign and the road name of the source are not in the table. Rows: BE 14,579, NL 15,934. Key: sign_id.
 
 | Field | Meaning | BE | NL |
 |---|---|---|---|
@@ -276,12 +276,12 @@ Small safety measures of AWV. Measures of the programme of dangerous points name
 | list_years | Years in which the place was on the list | 40% |
 | measures_nl | Measures, in Dutch | 100% |
 | source_id | Key of CATALOGUE.csv | 100% |
-| lon | Longitude, WGS 84 | 100% |
+| lon | Longitude, WGS 84. The point is the centre of the parts of the measure, or the nearest place of a part where the centre lies more than 100 m from all of them | 100% |
 | lat | Latitude, WGS 84 | 100% |
 
 ## pavement_surface
 
-Surface layer of roads. Rows: BE 23,236, NL 192,452. Key: surface_id.
+Surface layer of roads. Zuid-Holland lists the binder and base courses of some places beside the surface layer; they are left out where the same outline has a surface layer, and 25 without one are kept. The source of the Dutch state roads also names later surface treatments (3,103 areas), which are not in this table. Rows: BE 23,236, NL 189,210. Key: surface_id.
 
 | Field | Meaning | BE | NL |
 |---|---|---|---|
@@ -291,15 +291,15 @@ Surface layer of roads. Rows: BE 23,236, NL 192,452. Key: surface_id.
 | surface | Type of the surface layer. State roads of the Netherlands: from the code of the source. The source publishes no list of its codes. Read are ZOAB and ZOEAB (porous asphalt), SMA, DAB, OAB, CEBE, ACSURF, ACBIND and ACBASE (asphalt concrete), DIV-BI, STAB, GAB and EAB (asphalt), DGD, COMBID and ZSA (thin surface layer) and BSS (block or stone paving). 43,468 areas have another code or none and an empty surface; the most frequent codes are TV, DIV-BE, GS, CGV, SKS, BBN and OGV | 100% | 76% |
 | source_code | Code of the source | 57% | 98% |
 | laid | Date of laying, or the year alone. Belgium: only 47 sections, because the date in the source is the day on which the record was made or the section was surveyed in the other rows. See laid_precision and record_date | 0% | 56% |
-| road | Road number of the source | 100% | 19% |
+| road | Road number of the source | 100% | 17% |
 | length_m | Length in metres | 100% | 0% |
 | manager | Manager | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% |
 | lon | Longitude, WGS 84 | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% |
-| on_structure | yes when the layer lies on a structure | 0% | 63% |
-| area_m2 | Area in square metres | 0% | 100% |
-| road_part | Part of the road to which the surface belongs (provinces of Zuid-Holland and Utrecht) | 0% | 37% |
+| on_structure | yes when the layer lies on a structure | 0% | 64% |
+| area_m2 | Area in square metres. State roads of the Netherlands: whole square metres as in the source, 0 for 4,801 areas of less than 1 m2 | 0% | 100% |
+| road_part | Part of the road to which the surface belongs (provinces of Zuid-Holland and Utrecht). Utrecht: from the first part of the description, or from the material where there is no description | 0% | 36% |
 | record_date | Belgium: day on which the record was made in the register of the agency. It says nothing about the age of the pavement | 100% | 0% |
 | laid_precision | day or year. State roads of the Netherlands: year for the 13,844 dates on 1 January. 13,049 more dates fall on the first day of another month, about six times as many as on an average day, so many of them are known to the month only | 0% | 56% |
 
@@ -338,7 +338,7 @@ Dated closures and restrictions of bridges in Flanders, compiled from the pages 
 | crosses | Road, water or railway under the structure | 100% |
 | owner | Owner or manager | 100% |
 | type | closure, restriction, or announced or unknown | 100% |
-| start | Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time | 80% |
+| start | Start of the closure or restriction (date) | 80% |
 | end | End of the closure. Empty when it is not known. Two ends are those of the works period in the table works, see date_note | 80% |
 | date_note | Note on the dates | 40% |
 | dates_complete | yes when start and end are both known to the day from the pages named in sources. no when one is missing or rests on a works record, see date_note | 100% |
@@ -355,7 +355,7 @@ Dated closures and restrictions of bridges in Flanders, compiled from the pages 
 
 ## pavement_works
 
-Pavement works of AWV in the province of Limburg: 839 executed periods of 354 sites whose Dutch description names works on the pavement. The class is a reading of the type and the description, not a field of the source. A row is a period of works on a road section. The list holds fewer sites than the works of kind pavement in the table works (785 sites in Limburg), which follow the type of AWV alone. The same sites are in works under site_key. The list is compiled/pavement_works_limburg.csv. Rows: BE 839. Key: pavement_work_id.
+Pavement works of AWV in the province of Limburg: 839 executed periods of 354 sites whose Dutch description names works on the pavement. The class is a reading of the type and the description, not a field of the source. A row is a period of works on a road section. The list holds fewer sites than the works of kind pavement in the table works (806 sites in Limburg), which follow the type of AWV alone. The same sites are in works under site_key. The list is compiled/pavement_works_limburg.csv. Rows: BE 839. Key: pavement_work_id.
 
 | Field | Meaning | BE |
 |---|---|---|
@@ -368,7 +368,7 @@ Pavement works of AWV in the province of Limburg: 839 executed periods of 354 si
 | works_class | Class of the works: renewal; local repair; combined with redesign or cycle path works; small block or concrete works, place on road not stated; asphalt works, kind not stated. A renovation of the pavement counts as renewal, and patches of less than 100 square metres in all count as local repair. In a sample of 129 sites, read before the last correction, 120 were in the right class (one reader) | 100% |
 | source_type | Type in the source language | 100% |
 | description | Description in the source language, without names of persons and logins | 100% |
-| start | Start of the period. GIPOD records: 60 or 120 minutes earlier than the AWV record of the same works, the difference between UTC and local time | 98% |
+| start | Start of the period, local time | 98% |
 | end | End of the period | 98% |
 | days | Days from start to end | 98% |
 | full_carriageway_closed | yes when the whole carriageway was taken | 87% |
@@ -420,22 +420,22 @@ One row per road segment with its speed limit, width, lanes and restrictions. Ne
 | country | BE, NL or DE | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
 | municipality | Municipality | 0% | 100% |
-| road | Road number of the source. Netherlands: state roads have a number of three digits (002 is A2) | 13% | 4% |
+| road | Road number of the source. Netherlands: state roads have a number of three digits (002 is A2). 27,079 Flemish segments carry two or more road numbers, of which one is given. The source of Brussels names R0 and E411 on 92 segments in another field, which is not taken | 13% | 4% |
 | street | Name of the street or of the road | 1% | 100% |
 | road_class | Class of the road. Netherlands: from the WKD, with 325,773 cycle paths, moped paths and footpaths, which a length of roads should leave out; Flanders: only motorways, without their ramps and link roads, and residential yards | 3% | 94% |
 | manager_type | Kind of the manager | 5% | 100% |
 | manager | Manager of the road | 3% | 100% |
-| max_speed | Speed limit in km/h. For a segment with several limits, the limit of the longest part; where two limits hold for the same length (the source gives them by direction of travel), the higher one (42,426 segments of Flanders). See max_speed_lowest and max_speed_highest. Netherlands: empty for 381,030 segments, mostly cycle paths and footpaths, where the source says that a limit does not apply | 95% | 77% |
+| max_speed | Speed limit in km/h. For a segment with several limits, the limit of the longest part; where two limits hold for the same length (the source gives them by direction of travel), the higher one (about 42,500 segments of Flanders). See max_speed_lowest and max_speed_highest. Netherlands: empty for 381,030 segments, mostly cycle paths and footpaths, where the source says that a limit does not apply | 95% | 77% |
 | max_speed_lowest | Lowest limit on the segment | 95% | 77% |
-| max_speed_highest | Highest limit on the segment | 95% | 77% |
-| max_speed_night | Netherlands: limit from 19 to 6 h where it differs, for the same part of the segment as max_speed | 0% | 0% |
+| max_speed_highest | Highest limit on the segment. Netherlands: day limits only; the night limit in max_speed_night can be higher | 95% | 77% |
+| max_speed_night | Netherlands: limit from 19 to 6 h where it differs, on most of the length that has the limit max_speed | 0% | 0% |
 | speed_basis | Netherlands: reliability that the source gives for the limit (100% or 50%). Flanders: the traffic sign from which AWV derives the limit | 95% | 77% |
 | built_up_area | yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that | 94% | 100% |
-| lanes | Number of lanes, both directions of the segment together | 4% | 14% |
-| width_m | Width in metres | 0% | 69% |
+| lanes | Number of lanes, both directions of the segment together. Netherlands: where a segment has several values, that of the longest single part | 4% | 14% |
+| width_m | Width in metres. Netherlands: where a segment has several values, that of the longest single part | 0% | 69% |
 | width_quality | Reliability of the width as given by the source | 0% | 69% |
 | narrowest_width_m | Width at a narrowing with a traffic sign | 0% | 0% |
-| median_width_m | Width of the median or traffic island beside the segment | 0% | 1% |
+| median_width_m | Width of the median or traffic island beside the segment. Where a segment has several values, that of the longest single part | 0% | 1% |
 | guard_rail | Place of a guard rail on the segment: outer verge, median, or both | 0% | 1% |
 | limit_total_mass_t | Lowest limit of the total mass on a sign of the segment (C21), in tonnes | 0% | 0% |
 | limit_axle_load_t | Lowest limit of the axle load (C20), in tonnes | 0% | 0% |
@@ -447,7 +447,7 @@ One row per road segment with its speed limit, width, lanes and restrictions. Ne
 | source_id | Key of CATALOGUE.csv | 100% | 100% |
 | lon | Longitude of the middle of the segment or of its longest part, WGS 84. Wallonia: the middle of a whole road, so a search by place can miss it | 100% | 100% |
 | lat | Latitude of the middle of the segment or of its longest part, WGS 84 | 100% | 100% |
-| speed_plausible | no when the limit cannot be right for the road. Flanders: 90 km/h or more on a local access road of the Wegenregister without a road number, or in a built-up area, or 100 km/h or more on a parallel road, service or frontage road, entrance of a parking place, single carriageway, slip road at grade or roundabout (1,407 segments; the limit of a motorway runs into some streets). Netherlands: 90 km/h or more on a street, yard, path or unpaved road (8). Empty: no limit, or no class to test it with | 89% | 75% |
+| speed_plausible | no when the limit cannot be right for the road. Flanders: 90 km/h or more on a local access road of the Wegenregister without a road number, or in a built-up area, or 100 km/h or more on a parallel road, service or frontage road, entrance of a parking place, single carriageway, slip road at grade or roundabout (1,410 segments; the limit of a motorway runs into some streets). Netherlands: 90 km/h or more on a street, yard, path or unpaved road (8). Empty: no limit, or no class to test it with | 89% | 75% |
 | width_plausible | Netherlands: no when a road for motor vehicles is narrower than 2 m in the source (1,547 segments). Not tested for cycle paths, footpaths and segments without a class | 0% | 58% |
 | limits_plausible | Netherlands: no when a limit of mass, axle load, height or length lies outside the usual range of the table limit_signs (18 segments), for example a total mass of 180 t. Empty when there is no limit | 0% | 0% |
 
@@ -468,7 +468,7 @@ Road segments of the networks for exceptional transport, cranes and long goods v
 | max_width_m | Largest width allowed on the network | 88% |
 | extra_restriction | What is restricted further on this segment | 1% |
 | remark | Text of the source on the further restriction, in the source language | 2% |
-| road | Road number of the source | 26% |
+| road | Road number of the source, where it gives one | 26% |
 | street | Name of the street or of the road | 75% |
 | municipality | Municipality | 21% |
 | road_type | Type of the road | 89% |
@@ -534,7 +534,7 @@ Survey of the cycle paths along the regional roads of Flanders: evenness per sec
 
 ## road_features
 
-Objects and marks along the road: safety barriers, medians, section speed control, junctions, interchanges, gore areas, pedestrian crossings, hard shoulders, edge strips, emergency bays, parking bays, bus stops, rush-hour lanes, overtaking bans. Rows: BE 45,100, NL 18,913. Key: feature_id.
+Objects and marks along the road: safety barriers, medians, section speed control, junctions, interchanges, gore areas, pedestrian crossings, hard shoulders, edge strips, emergency bays, parking bays, bus stops, rush-hour lanes, overtaking bans. 151 edge strips of the Netherlands that the source marks as without designation are left out. Rows: BE 45,100, NL 18,913. Key: feature_id.
 
 | Field | Meaning | BE | NL |
 |---|---|---|---|
@@ -574,7 +574,7 @@ Entries from the lists of road authorities, kept apart from the table bridges. A
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% |
 | name | Name in the source language | 100% | 95% |
 | structure_kind | Kind of structure of the source. pier, abutment, foundation, pile cap, wall, kerb, stairs, lift tower and noise barrier: outlines of KernGIS that up to version 1.4.0 stood in the table bridges | 100% | 100% |
-| position | In the road or over the road; for a tunnel the part of the tunnel | 71% | 84% |
+| position | In the road or over the road; for a tunnel the part of the tunnel | 100% | 84% |
 | road | Road number of the source. State roads of the Netherlands: state road and the number | 0% | 94% |
 | from_km | Start on the kilometre scale of the road | 0% | 84% |
 | to_km | End on the kilometre scale of the road | 0% | 40% |
@@ -600,8 +600,8 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | point_id | Key | 100% |
 | country | BE, NL or DE | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
-| road | Road number of the source | 100% |
-| km | Kilometre on the post. Two posts are wrong in the source: km 472.0 of A0140002, which lies at km 47.2, and km 15.6 of N0700001, which lies 14 km from its neighbours | 100% |
+| road | Road number of the source, written as in road_segments and road_features | 100% |
+| km | Kilometre on the post. At least five posts are wrong in the source: km 472.0 of A0140002 (lies at km 47.2), km 15.6 of N0700001 (14 km from its neighbours), km 21.1 of N0360001 (BE-RF32504, 1.1 km), km 3.0 of N0600002 (BE-RF41595, more than 2 km) and km 0 of N973 (BE-RW93222, 48 km) | 100% |
 | source_id | Key of CATALOGUE.csv | 100% |
 | lon | Longitude, WGS 84 | 100% |
 | lat | Latitude, WGS 84 | 100% |
@@ -610,9 +610,9 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 
 | File | Content | Rows |
 |---|---|---|
-| bridges_<country>.parquet | One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface. | BE 5,738, NL 7,142, DE 41,509 |
-| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 123,878, NL 199,811, DE 242,146 |
-| works_sites_BE.parquet | One row per works site in Belgium with a period that closes a carriageway, a direction or lanes, or (GIPOD) narrows lanes, and that ends in 2017 or later. Left out: events on the road, sites that start after 2026, and records of AWV that only narrow lanes. 338,794 of the 603,132 sites have narrowed lanes only: no lane is closed there. Leave them out with closure_strongest. 726 sites hold only planned works (190 of AWV, 536 of GIPOD). | BE 603,132 |
+| bridges_<country>.parquet | One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface. | BE 5,738, NL 7,144, DE 41,509 |
+| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 123,964, NL 199,906, DE 242,146 |
+| works_sites_BE.parquet | One row per works site in Belgium with a period that closes a carriageway, a direction or lanes, or (GIPOD) narrows lanes, and that ends in 2017 or later. Left out: events on the road, sites that start after 2026, and records of AWV that only narrow lanes. 338,729 of the 603,498 sites have narrowed lanes only: no lane is closed there. Leave them out with closure_strongest. 730 sites hold only planned works (194 of AWV, 536 of GIPOD). | BE 603,498 |
 | roads_<country>.parquet | One row per numbered road. | BE 822, NL 584, DE 510 |
 
 ### bridges_<country>
@@ -623,7 +623,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | country | BE, NL or DE | 100% | 100% | 100% |
 | structure_group | bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, or other structure. A pipe culvert of the German statistics is counted as a bridge, as the source does. Other structure in Germany: clusters that hold only noise barriers (47) | 100% | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
-| municipality | Municipality | 95% | 51% | 96% |
+| municipality | Municipality | 96% | 51% | 96% |
 | name | Name in the source language | 14% | 93% | 100% |
 | structure_kind | Kind of structure, from the first source in the order of the README. A noise barrier beside a bridge does not name the bridge | 100% | 100% | 100% |
 | carries | Road on the structure | 0% | 0% | 94% |
@@ -673,7 +673,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | nearest_short_count_year | Year of the short count | 6% | 1% | 0% |
 | mass_limit_sign_t | Lowest plausible limit of the total mass on a sign within 100 m, in tonnes. The sign can belong to another road, or announce a limit further on (Netherlands: plates with a distance) | 8% | 5% | 0% |
 | height_limit_sign_m | Lowest plausible limit of the height on a sign within 100 m, in metres. The sign can belong to another road, or announce a limit further on (Netherlands: plates with a distance) | 8% | 6% | 0% |
-| surface | Surface layer within 30 m, first the one recorded on the structure | 7% | 41% | 0% |
+| surface | Surface layer within 30 m, first the one recorded on the structure | 7% | 40% | 0% |
 | surface_laid | Year in which that layer was laid. Belgium: known for very few sections since version 1.5.0 | 0% | 36% | 0% |
 | works | Works linked to the structure. Works lines longer than 1,500 m (works on a structure) or 5,000 m (other works) are not linked, and works on road equipment and roadsides only when the carriageway is closed | 100% | 100% | 0% |
 | works_on_structure | Works among them whose record names a structure | 100% | 100% | 0% |
@@ -697,7 +697,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | table | Table of the record | 100% | 100% | 100% |
 | record_id | Key of the record in that table. The keys of links are numbers that repeat between countries: use the file links of the same country | 100% | 100% | 100% |
 | relation | Rule of the join, see README, Clusters | 100% | 100% | 100% |
-| distance_m | Distance in metres: to the outline of the bridge where the relation names the outline, a code or a deck, otherwise to the centre point. Empty for detours, which are joined by the works site, and for parts without coordinates | 80% | 100% | 100% |
+| distance_m | Distance in metres. 0 for the own record and for German parts with the same identifier (not measured). Dutch outlines joined by a code or as a deck: to the nearest other outline of the cluster. Records attached by their point: to the outline or to the record that the relation names. All others: to the centre point of the cluster. Empty for detours, which are joined by the works site, and for parts without coordinates | 80% | 100% | 100% |
 
 ### works_sites_<country>
 
@@ -720,7 +720,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | lat | Latitude of the first record, WGS 84. See spread_m | 100% |
 | detour_lines | Detour lines of the site in the table detours | 100% |
 | closure_strongest | Largest effect among the periods, in the order full carriageway, closed except local traffic, one direction closed, lanes, narrowed lanes | 100% |
-| spread_m | Largest distance between the points of the periods in metres, 0 for one period. Above 1,000 m (2,551 sites) the site is a contract with several places, and lon and lat stand for the first one only | 100% |
+| spread_m | Largest distance between the points of the periods in metres, 0 for one period. Above 1,000 m (2,592 sites) the site is a contract with several places, and lon and lat stand for the first one only | 100% |
 | same_as_site | site_key of an earlier site with exactly the same periods, closures and outlines (1,108 sites). Leave these rows out when you count sites | 0% |
 
 ### roads_<country>
@@ -735,7 +735,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | crashes_fatal | Fatal crashes among them | 100% | 100% | 0% |
 | crashes_wet | Injury crashes on a wet surface | 100% | 100% | 0% |
 | works_pavement | Works on the pavement, executed or under way | 100% | 0% | 0% |
-| works_structure | Works on structures. Belgium: executed or under way; Germany: in the list of current works | 100% | 0% | 100% |
+| works_structure | Works on structures. Belgium: executed or under way; Germany: in the list of current works | 100% | 0% | 0% |
 | works_full_closure | Works with a closed carriageway, executed or under way | 100% | 0% | 0% |
 | last_pavement_renewal | Latest start of a construction, renewal or structural maintenance of the pavement, up to 22 December 2026 | 66% | 0% | 0% |
 | bridges | Bridges on, over or under the road. Germany: bridges that carry the road, parts of one structure counted once | 100% | 0% | 100% |
@@ -759,7 +759,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | bridges_load_index_4_or_5 | Germany: bridges with Traglastindex IV or V | 0% | 0% | 100% |
 | bridges_restricted | Germany: bridges with a recorded restriction | 0% | 0% | 100% |
 | mean_condition | Germany: mean of the condition marks | 0% | 0% | 100% |
-| works_current | Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them | 0% | 0% | 100% |
+| works_current | Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them | 0% | 0% | 0% |
 | length_with_ramps_km | The same with the ramps and link roads that carry the number. Up to version 1.4.0 this was length_km | 100% | 0% | 0% |
 
 ## regions

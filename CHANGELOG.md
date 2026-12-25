@@ -1,5 +1,50 @@
 # Changes
 
+## 1.6.0, 25 December 2026
+
+New data, and corrections after every table was compared with its source files again, by subject. The keys of the records and the codes of bridges and works sites are kept.
+
+Traffic
+- counts and count_sites NL: the volumes of the national roads (INWEVA of Rijkswaterstaat) are given for each year from 2012 to 2025 instead of 2025 only: 107,863 new values, and 3,212 counting places that are not in the network of 2025. 2,474 of the 3,840 sections of 2025 have all 14 years. The years are joined by the links that the source gives between its networks and by the lines of the sections. LIMITS.md names the breaks in the series.
+- counts NL: the method of a volume follows the codes of the source, apart for all and for heavy vehicles. Three volumes of 0 heavy vehicles that version 1.5.0 left out are back, with a note.
+- The volumes of 2025 are the same. The place of a section is now the middle of its line; half of the 3,840 points move by less than 6 m and 1% by more than 250 m.
+- New script code/add_inweva.py. The road clusters, the bridge clusters and the map use the sections of 2025, as before.
+
+Crashes
+- crashes NL: the field lighting holds the state of the street lights (802,588 crashes), and road_manager_kind is other instead of empty for 1,907 crashes.
+
+Bridges and structures
+- bridges NL: the two records of the Zeelandbrug were missing, because their points stand in the water outside the regions. They are added.
+- bridges DE: four parts whose place lies 31 to 39 km from the map sheet of their number are marked in position_doubtful.
+- bridges BE: the municipality is read from the exact outline (77 rows change, 18 of them were empty).
+- clusters: distance_m of Dutch outlines joined by a code or as a deck is that to the nearest other outline. The works fields of the German road clusters are empty instead of 0, because the files hold no works of Germany.
+- structures: the position of 56 tunnel sections of Brussels is given, and the length of three Dutch structures follows the line.
+
+Works
+- works NL: 637 works of Rijkswaterstaat had no place, because the feed gives a line and no point for them. They have one now. Nine closures are read from the warning text.
+- works BE: 1,289 records of AWV had no place, because the source gives a point as a line of length zero. They have one now. works_sites has 366 more sites, with new codes, and 179 older sites have more periods.
+- works BE: the point of 554 records of GIPOD with an outline that crosses itself is moved into the outline.
+- works BE and pavement_works: names of persons were left in descriptions of AWV, and a telephone number in one. They are taken out (133 rows change).
+- detours: four routes read "nan" for an unknown end. pavement_works: one site is a renewal and not a local repair.
+
+Roads, pavement and signs
+- road_segments BE: the speed limit of 279 Flemish segments is that of the longest part, as the dictionary says. Parts were counted more than once. The place and the fields that belong to the limit change with it.
+- road_segments NL: 106 night limits that hold for a small part of the segment are removed, and speed_basis is corrected in 15 rows.
+- reference_points BE: the kilometre posts of Wallonia have the road number of the other tables (N550 instead of N550000; 9,081 rows).
+- transport_routes BE: 127 street names moved from road to street.
+- pavement_surface NL: 3,242 binder and base courses of Zuid-Holland that lie under a listed surface layer are left out. road_part is corrected or filled for 3,091 areas of Utrecht.
+- limit_signs BE: three heights of Brussels are empty, because the code and the text of the sign contradict each other. The texts of the signs of Brussels have no padding any more.
+- road_features: eight states of section speed control, three materials and six lengths. safety_measures: 11 points.
+
+All tables
+- nuts3: the region is read from the exact outline and not from a simplified one. It changes for records within about 40 m of a border, for example for 200 of 3.8 million crashes.
+- LIMITS.md and DATA_DICTIONARY.md say more on German crashes by state, crashes on default points, advance signs, wrong kilometre posts and the second arcs of the modelled traffic.
+- The number of traffic counts that are marked as doubtful in the Netherlands is 53.
+
+The checks are 218. New file compiled/bridge_codes_1.5.0.parquet, with which bridges that were new in version 1.5.0 keep their code. Map: a region comes into view at the right scale after a search for a town.
+
+MCP server 1.2.1: the tool traffic_counts gives sections of national roads that ended after the present ones.
+
 ## 1.5.0, 24 December 2026
 
 A corrected version. All tables were compared with their source files again, by subject: bridges and structures, works and pavement, crashes and traffic. The keys of the records are the same, and most rows are the same; the changes are listed here. Users of version 1.4.0 should read the points on closures of works, places of Dutch crashes, modelled traffic, dates of laying and bridge codes.

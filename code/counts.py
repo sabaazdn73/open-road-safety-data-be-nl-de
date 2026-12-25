@@ -63,14 +63,11 @@ lo, la = np.array([mid[k].x for k in w.index]), np.array([mid[k].y for k in w.in
 for c in ('BE', 'NL', 'DE'):
     m = cc == c; i = (c + '-T' + pd.Series(w.index[m])).values; site(c, site_id=i, name='', road='', direction='both', lon=lo[m].round(6), lat=la[m].round(6), source_id='telraam')
     for lab, v in (('motor vehicles in 12 hours', w.car[m] + w.heavy[m]), ('heavy vehicles in 12 hours', w.heavy[m])): cnt(c, site_id=i, year=2026, month=10, day='2026-10-13', quantity=lab, value=v.round(0).values, period='7:00 to 19:00 on one Tuesday', directions='both', method='observed by sensor', days_counted=1)
-# Netherlands: INWEVA 2025 and Zuid-Holland 2010 to 2025
+# Netherlands: Zuid-Holland 2010 to 2025 (the national roads are in add_inweva.py)
 def midline(l):
     l = l if isinstance(l[0][0], (int, float)) else max(l, key=len)
     return shapely.LineString(l).interpolate(.5, normalized=True) if len(l) > 1 else shapely.Point(l[0])
-q = json.load(open(RAW + 'map/nl_inweva_2025_weekday_mean.json')); q = pd.DataFrame(q['rows'], columns=q['fields']); p = [midline(x) for x in q.line]
-site('NL', site_id=('NL-I' + q.id.astype(str)).values, name=q.name, road=q.road, direction=q.side.fillna('') + ' ' + q.type.fillna(''), lon=[a.x for a in p], lat=[a.y for a in p], source_id='rws_inweva')
 unknown0 = lambda v, all_: v.where(~(v.eq(0) & (all_ > 1000)))      # no heavy vehicle on a road with more than 1,000 vehicles per day: the source uses 0 for not known
-for col, lab in (('all_day_vehicles', 'motor vehicles per day'), ('heavy', 'heavy vehicles per day')): cnt('NL', site_id='NL-I' + q.id.astype(str), year=2025, quantity=lab, value=unknown0(q[col], q.all_day_vehicles), period='mean of all days of the year', directions='one', method='published by the road manager from counts and estimates')
 q = pd.read_csv(RAW + 'map/nl_zuid_holland_meetvakken_2010_2025.csv', dtype=str); zm = {r[0]: midline(r[5]) for r in json.load(open(RAW + 'map/zh_map.json'))}; k_ = q.Meetpunt.where(q.Meetpunt.isin(zm) & ~q.Meetpunt.duplicated()); q['key'] = k_.where(k_.notna(), q.Meetpunt_tekst.where(~q.Meetpunt_tekst.isin(k_.dropna()))); q = q[q.key.notna() & q.Meetpunt_tekst.isin(zm)].drop_duplicates('key')      # the line belongs to Meetpunt_tekst; the key stays Meetpunt where the versions before 1.5.0 had it
 site('NL', site_id=('NL-Z' + q.key).values, name=q.Wegvak_hmp_oplopend.values, road=q.Wegnummer.values, direction='both', lon=[zm[k].x for k in q.Meetpunt_tekst], lat=[zm[k].y for k in q.Meetpunt_tekst], source_id='zuid_holland_counts')
 for y in range(2010, 2026):

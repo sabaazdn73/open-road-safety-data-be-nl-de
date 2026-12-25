@@ -314,13 +314,13 @@ def t_traffic_counts(a):
     w, v = area(a)
     if a.get("road"): r = road(a["road"]); w.append("road IN (%s)" % ",".join("?" * len(r))); v += r
     if a.get("site_id"): w.append("site_id=?"); v.append(str(a["site_id"]))
-    if a.get("lon") is not None: s = circle("count_sites", *point(a, default=1000), "".join(" AND " + x for x in w), v); n = len(s); s = s[:how_many(a, 5)]
+    if a.get("lon") is not None: s = circle("count_sites", *point(a, default=1000), "".join(" AND " + x for x in w), v); n = len(s); s.sort(key=lambda x: str(x.get("note") or "").startswith("not in the network")); s = s[:how_many(a, 5)]      # sections of national roads that ended come last
     elif w: n = found("count_sites", w, v)[0]; s = rows("SELECT * FROM count_sites WHERE %s ORDER BY last_year DESC, site_id LIMIT %d" % (" AND ".join(w), how_many(a, 5)), v)
     else: raise ValueError("give site_id, road, region, or lon and lat")
     for x in s:
         x["per_year"] = rows("SELECT year, quantity, period, directions, method, count(*) AS n_values, round(avg(value)) AS mean, min(value) AS lowest, max(value) AS highest" + (", min(value_plausible) AS value_plausible" if "value_plausible" in cols("counts") else "") + " FROM counts WHERE site_id=? AND year>? "
                              "GROUP BY year, quantity, period, directions, method ORDER BY year DESC, quantity", (x["site_id"], (x.get("last_year") or 9999) - num(a, "years", 1, 40, 5)))
-    return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count. value_plausible is no where a loop gave a volume that the road cannot carry or that its other years contradict, and doubtful where the two directions differ too much, a month is almost empty or the length of the vehicles was not measured."}
+    return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count. value_plausible is no where a loop gave a volume that the road cannot carry or that its other years contradict, and doubtful where the two directions differ too much, a month is almost empty, the length of the vehicles was not measured, or a volume stands alone against the other years of its place. Volumes of Dutch national roads are not always counted: see method, and note for sections that ended."}
 
 
 def t_road_attributes(a):
@@ -447,7 +447,7 @@ def handle(q):
     if not isinstance(p, dict): return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "params must be an object"}}
     if method == "initialize":
         v = p.get("protocolVersion")
-        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.2.0"},
+        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.2.1"},
                      "instructions": "Open road safety data for Belgium, the Netherlands and Germany. Start with about. " + " ".join(RULES) + " Name the holders of the sources in every answer."})
     if method == "tools/list": return good({"tools": TOOLS})
     if method == "ping": return good({})

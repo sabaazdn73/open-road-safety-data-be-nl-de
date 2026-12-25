@@ -7,8 +7,8 @@ authors:
   - family-names: Azadegan
     given-names: Saba
     orcid: "https://orcid.org/0009-0004-9006-4469"
-version: 1.5.0
-date-released: 2026-12-24
+version: 1.6.0
+date-released: 2026-12-25
 repository-code: "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de"
 url: "https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/"
 license: CC-BY-4.0

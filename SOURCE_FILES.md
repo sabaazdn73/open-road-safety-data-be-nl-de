@@ -21,7 +21,6 @@ The scripts in code/ read the source files from the folder raw/ (or the folder n
 | counts.py | verkeerscentrum_2013_2026/raw/verkeerscentrum_volume_segments_month_2013_2026.json |
 | counts.py | straatvinken_2019_2026/raw/*.xls |
 | counts.py | map/telraam_be_nl_de_2026-10.json |
-| counts.py | map/nl_inweva_2025_weekday_mean.json |
 | counts.py | map/nl_zuid_holland_meetvakken_2010_2025.csv |
 | counts.py | map/zh_map.json |
 | counts.py | map/nrw_map.json |
@@ -97,6 +96,15 @@ The rebuild from the source files was run on one machine. It has not been repeat
 | crashes.py | raw_be_nl_de/nl_bron/01-01-2016_31-12-2025.zip, also Netwerkgegevens/lijnlocaties.txt | length of the road segments |
 | add_roads.py | wegenregister/Wegenregister_Wegsegment_WFS_2026-12-16.geojson.gz | class and category of the segments |
 | modelled_against_counts.py | nilu_adt_2026/belgium.parquet and netherlands.parquet | |
+| network.py | nilu_adt_2026/belgium.parquet, netherlands.parquet and germany.parquet | |
+| other_tables.py | raw_be_nl_de/be_awv_flanders/KleineVerkeersveiligheidsingrepen_*.csv | |
 | other_tables.py | raw_be_nl_de/be_awv_flanders/Werf_Innames_part*.csv | key of the works period of each detour line |
 
-All tables of version 1.5.0 were computed again from the source files, the road links of the three countries included. other_tables.py reads data/works/BE.parquet, so it runs after works.py.
+## Files read in addition since version 1.6.0
+
+| Script | File under raw/ | Address |
+|---|---|---|
+| clusters_bridges.py | compiled/bridge_codes_1.5.0.parquet | part of this dataset: the codes that were new in version 1.5.0 |
+| add_inweva.py | added_2026_12/inweva/INWEVA_2012.zip to INWEVA_2025.zip | https://downloads.rijkswaterstaatdata.nl/inweva/ (14 files, 868 MB, CC0, downloaded on 24 December 2026). All 14 files are needed; refresh.py --get rws_inweva fetches the newest one only |
+
+All tables of versions 1.5.0 and 1.6.0 were computed again from the source files, the road links of the three countries included. other_tables.py reads data/works/BE.parquet, so it runs after works.py.
