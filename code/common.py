@@ -54,8 +54,10 @@ def save(df, table, country, sort=('nuts3',)):
     print(table, country, df.shape, round(os.path.getsize(f'{d}/{country}.parquet') / 1e6, 1), 'MB', flush=True)
 
 def in_network(s):
-    """The counting places without those of INWEVA that ended before the newest year: the sections of the national roads were renumbered and cut anew, so an old section lies on a newer one."""
-    i = s.source_id.astype(str).eq('rws_inweva'); return s[~(i & s.last_year.lt(s.last_year[i].max()))]
+    """The counting places that stand for a road where they lie. Left out: the sections of INWEVA that ended before the newest year (the national roads were renumbered and cut anew, so an old section lies on a newer one); in Belgium the interchanges, the on and off ramps and the posts for a part of the lanes, and the posts of awv_telposten that are a loop of awv_loops."""
+    i = s.source_id.astype(str).eq('rws_inweva'); s = s[~(i & s.last_year.lt(s.last_year[i].max()))]
+    if 'road_part' in s: s = s[~s.road_part.isin(['interchange', 'on or off ramp', 'ramp or link road', 'lanes at a junction']) & ~(s.source_id.astype(str).eq('awv_telposten') & s.same_counter_as.notna())]
+    return s
 
 def load(table, country=None, columns=None):
     c = [country] if country else [x for x in ('BE', 'NL', 'DE') if os.path.exists(f'{OUT}data/{table}/{x}.parquet')]

@@ -1,7 +1,7 @@
 {
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
- "version": "1.6.0",
+ "version": "1.7.0",
  "created": "2026-12-25",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
  "contributors": [
@@ -1894,7 +1894,7 @@
    "path": "data/count_sites/BE.parquet",
    "format": "parquet",
    "description": "One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values.",
-   "rows": 3936,
+   "rows": 5404,
    "schema": {
     "primaryKey": [
      "site_id"
@@ -1968,18 +1968,23 @@
      {
       "name": "note",
       "type": "string",
-      "description": "Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is"
+      "description": "Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is. Posts of awv_telposten: tells when several posts stand at one kilometre, and when the place is that of the other carriageway"
      },
      {
       "name": "same_counter_as",
       "type": "string",
-      "description": "Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Do not add the two"
+      "description": "Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Belgium: a post of awv_telposten that is a permanent loop of awv_loops, read from another file of AWV; in the 38 years that both files give, the means agree within 10%. Do not add the two"
+     },
+     {
+      "name": "road_part",
+      "type": "string",
+      "description": "Belgium: the part of the road that is counted. main carriageway, interchange (link between two motorways) and on or off ramp (Verkeerscentrum, by the road category of the source); ramp or link road and lanes at a junction (posts of awv_telposten, by the road code and by the number of posts at one kilometre). Empty for awv_loops and telraam, and for the other countries. The clusters and the map use only places on a main carriageway and places without this field"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/BE.parquet",
-   "bytes": 125033,
-   "hash": "sha256:8684130c14483c605c77e4eceb6d1b7b80f42e7604265bef45d4fcc84b325c08"
+   "bytes": 191535,
+   "hash": "sha256:d25a3fccc19b97a93aae7387e53f0642abf2012373b3be52c3111de4ca67defd"
   },
   {
    "name": "count_sites_nl",
@@ -2060,18 +2065,23 @@
      {
       "name": "note",
       "type": "string",
-      "description": "Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is"
+      "description": "Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is. Posts of awv_telposten: tells when several posts stand at one kilometre, and when the place is that of the other carriageway"
      },
      {
       "name": "same_counter_as",
       "type": "string",
-      "description": "Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Do not add the two"
+      "description": "Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Belgium: a post of awv_telposten that is a permanent loop of awv_loops, read from another file of AWV; in the 38 years that both files give, the means agree within 10%. Do not add the two"
+     },
+     {
+      "name": "road_part",
+      "type": "string",
+      "description": "Belgium: the part of the road that is counted. main carriageway, interchange (link between two motorways) and on or off ramp (Verkeerscentrum, by the road category of the source); ramp or link road and lanes at a junction (posts of awv_telposten, by the road code and by the number of posts at one kilometre). Empty for awv_loops and telraam, and for the other countries. The clusters and the map use only places on a main carriageway and places without this field"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/NL.parquet",
-   "bytes": 315242,
-   "hash": "sha256:d24ea64386d0aefea4c8f913ddb075d629c5fd4350b3dba6248f8f5cc3405ced"
+   "bytes": 315745,
+   "hash": "sha256:0a1836809b0eadec4adf8bedb7e0677ccdb489cd586d3e489b4b7e2db2997889"
   },
   {
    "name": "count_sites_de",
@@ -2152,25 +2162,30 @@
      {
       "name": "note",
       "type": "string",
-      "description": "Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is"
+      "description": "Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is. Posts of awv_telposten: tells when several posts stand at one kilometre, and when the place is that of the other carriageway"
      },
      {
       "name": "same_counter_as",
       "type": "string",
-      "description": "Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Do not add the two"
+      "description": "Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Belgium: a post of awv_telposten that is a permanent loop of awv_loops, read from another file of AWV; in the 38 years that both files give, the means agree within 10%. Do not add the two"
+     },
+     {
+      "name": "road_part",
+      "type": "string",
+      "description": "Belgium: the part of the road that is counted. main carriageway, interchange (link between two motorways) and on or off ramp (Verkeerscentrum, by the road category of the source); ramp or link road and lanes at a junction (posts of awv_telposten, by the road code and by the number of posts at one kilometre). Empty for awv_loops and telraam, and for the other countries. The clusters and the map use only places on a main carriageway and places without this field"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/DE.parquet",
-   "bytes": 370456,
-   "hash": "sha256:7ca6b7d994936c45c30476702c374c6698efa7ed6edf5eea0bc60ce860f90ff4"
+   "bytes": 370959,
+   "hash": "sha256:6c8c222ab487b35dab45cbe53d6d577a1dc3a8e28794b680430ffe2e0e8a62df"
   },
   {
    "name": "counts_be",
    "path": "data/counts/BE.parquet",
    "format": "parquet",
    "description": "Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together.",
-   "rows": 332075,
+   "rows": 776133,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -2197,7 +2212,7 @@
      {
       "name": "quantity",
       "type": "string",
-      "description": "What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam"
+      "description": "What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum, interchanges and ramps included), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam"
      },
      {
       "name": "value",
@@ -2207,12 +2222,12 @@
      {
       "name": "period",
       "type": "string",
-      "description": "Time to which the value refers. The means of AWV for 2016 rest on at most 307 days"
+      "description": "Time to which the value refers. The means of AWV for 2016 rest on at most 307 days. Mean of the days counted in the year: the posts of awv_telposten, 6 to 15 days for the posts of 2017 and 2018, up to a year for the permanent loops (field days_counted)"
      },
      {
       "name": "directions",
       "type": "string",
-      "description": "one or both"
+      "description": "one or both. part of one direction: a post of awv_telposten that counts a part of the lanes at a junction"
      },
      {
       "name": "method",
@@ -2237,18 +2252,18 @@
      {
       "name": "note",
       "type": "string",
-      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway"
+      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway. Verkeerscentrum: tells for eleven segments in which months the source lists them in another category (interchange or ramp) than road_part"
      },
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year. Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested"
+      "description": "no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested"
      }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/BE.parquet",
-   "bytes": 1210046,
-   "hash": "sha256:8871325e660172600ab64d67ff2d8a7b1f069dbd0b3c3fa71370ff12bb0b8104"
+   "bytes": 2459015,
+   "hash": "sha256:d64526cb1bb07883c4c47b6a03a19bf40c6e12ae927b66e9366ab41c817cbaa6"
   },
   {
    "name": "counts_nl",
@@ -2282,7 +2297,7 @@
      {
       "name": "quantity",
       "type": "string",
-      "description": "What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam"
+      "description": "What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum, interchanges and ramps included), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam"
      },
      {
       "name": "value",
@@ -2292,12 +2307,12 @@
      {
       "name": "period",
       "type": "string",
-      "description": "Time to which the value refers. The means of AWV for 2016 rest on at most 307 days"
+      "description": "Time to which the value refers. The means of AWV for 2016 rest on at most 307 days. Mean of the days counted in the year: the posts of awv_telposten, 6 to 15 days for the posts of 2017 and 2018, up to a year for the permanent loops (field days_counted)"
      },
      {
       "name": "directions",
       "type": "string",
-      "description": "one or both"
+      "description": "one or both. part of one direction: a post of awv_telposten that counts a part of the lanes at a junction"
      },
      {
       "name": "method",
@@ -2322,12 +2337,12 @@
      {
       "name": "note",
       "type": "string",
-      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway"
+      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway. Verkeerscentrum: tells for eleven segments in which months the source lists them in another category (interchange or ramp) than road_part"
      },
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year. Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested"
+      "description": "no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested"
      }
     ]
    },
@@ -2367,7 +2382,7 @@
      {
       "name": "quantity",
       "type": "string",
-      "description": "What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam"
+      "description": "What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum, interchanges and ramps included), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam"
      },
      {
       "name": "value",
@@ -2377,12 +2392,12 @@
      {
       "name": "period",
       "type": "string",
-      "description": "Time to which the value refers. The means of AWV for 2016 rest on at most 307 days"
+      "description": "Time to which the value refers. The means of AWV for 2016 rest on at most 307 days. Mean of the days counted in the year: the posts of awv_telposten, 6 to 15 days for the posts of 2017 and 2018, up to a year for the permanent loops (field days_counted)"
      },
      {
       "name": "directions",
       "type": "string",
-      "description": "one or both"
+      "description": "one or both. part of one direction: a post of awv_telposten that counts a part of the lanes at a junction"
      },
      {
       "name": "method",
@@ -2407,12 +2422,12 @@
      {
       "name": "note",
       "type": "string",
-      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway"
+      "description": "Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway. Verkeerscentrum: tells for eleven segments in which months the source lists them in another category (interchange or ramp) than road_part"
      },
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year. Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested"
+      "description": "no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested"
      }
     ]
    },
@@ -3788,6 +3803,240 @@
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/links/DE.parquet",
    "bytes": 87215675,
    "hash": "sha256:a71659c5e31e69d2175f26e8e0b703f060fc0d501f7699d512680efd4a2f711a"
+  },
+  {
+   "name": "section_volumes_be",
+   "path": "data/section_volumes/BE.parquet",
+   "format": "parquet",
+   "description": "One row per section of the main roads of Flanders (more than 3 million vehicles per year) with one yearly volume. The sections of Wallonia are in noncommercial/, because the terms of their source differ.",
+   "rows": 9164,
+   "schema": {
+    "primaryKey": [
+     "volume_id"
+    ],
+    "fields": [
+     {
+      "name": "volume_id",
+      "type": "string",
+      "description": "Key: BE-M, the number of the section in the source and the year"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv"
+     },
+     {
+      "name": "section_key",
+      "type": "string",
+      "description": "Identifier of the section in the source"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number: the first five characters of the code of the source (N0800 is the N80)"
+     },
+     {
+      "name": "road_code",
+      "type": "string",
+      "description": "Road number of the source in full: number, index, kind of carriageway and direction (N0800001)"
+     },
+     {
+      "name": "road_part",
+      "type": "string",
+      "description": "main carriageway, or ramp or link road (the last three characters of the code are neither 001 nor 002)"
+     },
+     {
+      "name": "directions",
+      "type": "string",
+      "description": "both for the main carriageways: the line is drawn once and the value holds the two directions, as the comparison with the loops shows. one for 26 sections where the loops show that the value is that of one direction. Empty for ramps and link roads: the source does not state it and it was not tested"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Reference year of the source. The values agree with the counts of 2019 and not with those of 2021, see LIMITS.md"
+     },
+     {
+      "name": "length_m",
+      "type": "number",
+      "description": "Length of the line in metres"
+     },
+     {
+      "name": "vehicles_per_day",
+      "type": "number",
+      "description": "Vehicles per year of the source divided by 365, all vehicle classes together"
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "How the value was obtained, as far as the source says it"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Tells where the value is that of one direction"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the middle of the line, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the middle of the line, WGS 84"
+     },
+     {
+      "name": "wkt",
+      "type": "string",
+      "description": "Line in WGS 84, simplified by up to 2 m"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/section_volumes/BE.parquet",
+   "bytes": 611577,
+   "hash": "sha256:36dd08fe0743e6c3312cb3e365a1916f6f0329ecb6bd1956fbd93251d919b59d"
+  },
+  {
+   "name": "bridge_condition_be",
+   "path": "data/bridge_condition/BE.parquet",
+   "format": "parquet",
+   "description": "One row per structure of the Flemish administration in two lists that were given to the Flemish Parliament: the class of the last main inspection in April 2020, and the structures in poor or very poor condition in April 2026. The list is compiled/bridge_condition_flanders.csv.",
+   "rows": 2657,
+   "schema": {
+    "primaryKey": [
+     "condition_id"
+    ],
+    "fields": [
+     {
+      "name": "condition_id",
+      "type": "string",
+      "description": "Key: BE-C and the number of the structure"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3: that of the linked bridge, otherwise that of the municipality. Empty for 122 structures whose municipality is not in the other tables or lies in two regions"
+     },
+     {
+      "name": "province",
+      "type": "string",
+      "description": "Province in the source"
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality in the source, with the names of 2020. Some rows add the part of the municipality"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name in the source, in Dutch"
+     },
+     {
+      "name": "structure_number",
+      "type": "string",
+      "description": "Identification number in the source"
+     },
+     {
+      "name": "old_number",
+      "type": "string",
+      "description": "Older number of the structure"
+     },
+     {
+      "name": "road_above",
+      "type": "string",
+      "description": "Number of the road on the structure (A, B, N, R: numbered road; G: municipal road; W: waterway; S: railway; other letters as in the source)"
+     },
+     {
+      "name": "road_below",
+      "type": "string",
+      "description": "Number of the road, waterway or railway under the structure"
+     },
+     {
+      "name": "manager",
+      "type": "string",
+      "description": "Manager. Several names: each manages a part"
+     },
+     {
+      "name": "condition_class_2020",
+      "type": "integer",
+      "description": "Class of the last main inspection in the list of 9 April 2020: 1 good, 2 acceptable, 3 moderate, 4 very poor. Where two managers have a class, the worse one. Empty when the list gives no class"
+     },
+     {
+      "name": "previous_inspection",
+      "type": "string",
+      "description": "Date of the main inspection before the last one, in the list of 2020"
+     },
+     {
+      "name": "latest_inspection",
+      "type": "string",
+      "description": "Date of the last main inspection in the list of 2020"
+     },
+     {
+      "name": "condition_class_2026",
+      "type": "integer",
+      "description": "4 poor or 5 very poor on 28 April 2026. The list of 2026 names only these two classes, on a scale of five that differs from that of 2020. Empty: the structure is not on that list"
+     },
+     {
+      "name": "works_2026",
+      "type": "string",
+      "description": "Works planned in the list of 2026, translated. A question mark is that of the source, also where it stands alone"
+     },
+     {
+      "name": "works_2026_timing",
+      "type": "string",
+      "description": "Year of the works in the list of 2026"
+     },
+     {
+      "name": "cluster_id",
+      "type": "string",
+      "description": "Bridge in clusters/bridges_BE.parquet, only where exactly one bridge fits"
+     },
+     {
+      "name": "link",
+      "type": "string",
+      "description": "How the bridge was found: number of the structure, or both road numbers and the municipality"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the centre of the linked bridge, WGS 84. The lists give no coordinates"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the centre of the linked bridge, WGS 84"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     },
+     {
+      "name": "source_key",
+      "type": "string",
+      "description": "Number of the structure in the source (vnr)"
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridge_condition/BE.parquet",
+   "bytes": 124023,
+   "hash": "sha256:63f84451e312e4261300347e85561de0c720e9827e643ebf1ada08c1129efe99"
   },
   {
    "name": "road_segments_be",
@@ -5443,8 +5692,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_BE.parquet",
-   "bytes": 333435,
-   "hash": "sha256:748189243d18a77de6ce7dcba4ebc1a3bfab0e527b17f9cd08c2983026eb0c8b"
+   "bytes": 333533,
+   "hash": "sha256:e66fd48b11f3ea6166a7baacd5384b398c93de8697e4797dbab3fc950a42eda6"
   },
   {
    "name": "clusters_bridges_nl",
@@ -6165,7 +6414,7 @@
    "path": "clusters/bridge_members_BE.parquet",
    "format": "parquet",
    "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
-   "rows": 123964,
+   "rows": 123966,
    "schema": {
     "primaryKey": null,
     "fields": [
@@ -6202,8 +6451,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_BE.parquet",
-   "bytes": 783784,
-   "hash": "sha256:298fc48a4061d4f87acdba0597e2fc2f1fe461f533d89bf7814c61acc76c4ecb"
+   "bytes": 782958,
+   "hash": "sha256:597104db44408958cc461fe6900ab8fe81d68600456982a953ee6cdeab121b49"
   },
   {
    "name": "clusters_bridge_members_nl",
@@ -6591,8 +6840,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_BE.parquet",
-   "bytes": 50566,
-   "hash": "sha256:a3bc6fbbbeb3c1a7cf965f1907891c2643878c3f80a6733e4ad364bff5833fe5"
+   "bytes": 50605,
+   "hash": "sha256:fe79ac3e736b822e796ecd261db5c0160dcfda927b77cca7021b01a7e6605fef"
   },
   {
    "name": "clusters_roads_nl",
@@ -6967,12 +7216,201 @@
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_DE.parquet",
    "bytes": 29607,
    "hash": "sha256:78c496e4a150b459c675f5ac794b9e7b167192881bfb51acbaacbeec3885668d"
+  },
+  {
+   "name": "wallonia_section_volumes",
+   "path": "noncommercial/wallonia_section_volumes.parquet",
+   "format": "parquet",
+   "description": "One row per section, direction and year (2024, 2025) of the regional roads and motorways of Wallonia, with the vehicles per day. Only for use that is neither commercial nor advertising.",
+   "rows": 23945,
+   "schema": {
+    "primaryKey": [
+     "volume_id"
+    ],
+    "fields": [
+     {
+      "name": "volume_id",
+      "type": "string",
+      "description": "Key: BE-W, the number of the section in the source and the year. 14 sections of 2024 have no number in the source and carry x and a running number"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "BE, NL or DE"
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Statistical region, NUTS 2024 level 3. Empty for the sections without a place"
+     },
+     {
+      "name": "section_key",
+      "type": "string",
+      "description": "Number of the section in the source"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number as the kilometre posts write it (N63)"
+     },
+     {
+      "name": "road_code",
+      "type": "string",
+      "description": "Road number of the source (N063000)"
+     },
+     {
+      "name": "direction",
+      "type": "string",
+      "description": "Direction of travel on the kilometre scale of the road"
+     },
+     {
+      "name": "directions",
+      "type": "string",
+      "description": "one: each direction is a section of its own"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year"
+     },
+     {
+      "name": "from_km",
+      "type": "number",
+      "description": "Start on the kilometre scale of the road"
+     },
+     {
+      "name": "to_km",
+      "type": "number",
+      "description": "End on the kilometre scale of the road"
+     },
+     {
+      "name": "length_m",
+      "type": "number",
+      "description": "Length in metres. 2024: difference of the two kilometres"
+     },
+     {
+      "name": "vehicles_per_day",
+      "type": "number",
+      "description": "Vehicles per day, light and heavy together, mean of all days"
+     },
+     {
+      "name": "light_per_day",
+      "type": "number",
+      "description": "Light vehicles per day (VL)"
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "number",
+      "description": "Heavy vehicles per day (PL)"
+     },
+     {
+      "name": "toll_trucks_per_day",
+      "type": "number",
+      "description": "Vehicles with the box of the truck toll per day (OBU). The source does not say whether they are a part of the heavy vehicles. 2025 only"
+     },
+     {
+      "name": "months_with_value",
+      "type": "integer",
+      "description": "2025: number of months with a value, over which the yearly mean is taken"
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "How the value was obtained, as far as the source says it"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the middle of the section, set between the kilometre posts of the table reference_points, WGS 84"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the middle of the section, WGS 84"
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Key of CATALOGUE.csv"
+     }
+    ]
+   },
+   "licenses": [
+    {
+     "name": "other-nc",
+     "title": "Terms of Trafiroutes, Service public de Wallonie: free use with the source named, neither commercial nor advertising",
+     "path": "https://trafiroutes.wallonie.be/"
+    }
+   ],
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/noncommercial/wallonia_section_volumes.parquet",
+   "bytes": 784547,
+   "hash": "sha256:e0ba49bbdb180c320cd684b969674b82707ef0f0a82e0b414d2df7050fd8d201"
+  },
+  {
+   "name": "wallonia_section_volumes_month_2025",
+   "path": "noncommercial/wallonia_section_volumes_month_2025.parquet",
+   "format": "parquet",
+   "description": "The same sections per month of 2025. Only for use that is neither commercial nor advertising.",
+   "rows": 144060,
+   "schema": {
+    "primaryKey": [
+     "volume_id",
+     "month"
+    ],
+    "fields": [
+     {
+      "name": "volume_id",
+      "type": "string",
+      "description": "Key: BE-W, the number of the section in the source and the year. 14 sections of 2024 have no number in the source and carry x and a running number"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year"
+     },
+     {
+      "name": "month",
+      "type": "integer",
+      "description": "Month"
+     },
+     {
+      "name": "light_per_day",
+      "type": "number",
+      "description": "Light vehicles per day (VL)"
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "number",
+      "description": "Heavy vehicles per day (PL)"
+     },
+     {
+      "name": "toll_trucks_per_day",
+      "type": "number",
+      "description": "Vehicles with the box of the truck toll per day (OBU). The source does not say whether they are a part of the heavy vehicles. 2025 only"
+     },
+     {
+      "name": "vehicles_per_day",
+      "type": "number",
+      "description": "Vehicles per day, light and heavy together, mean of all days"
+     }
+    ]
+   },
+   "licenses": [
+    {
+     "name": "other-nc",
+     "title": "Terms of Trafiroutes, Service public de Wallonie: free use with the source named, neither commercial nor advertising",
+     "path": "https://trafiroutes.wallonie.be/"
+    }
+   ],
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/noncommercial/wallonia_section_volumes_month_2025.parquet",
+   "bytes": 1775715,
+   "hash": "sha256:726e54d01b9713ec7a82707f3de718d09e540b899413d74df67f7c9016972355"
   }
  ],
  "licenses": [
   {
    "name": "CC-BY-4.0",
-   "title": "Creative Commons Attribution 4.0, for the joins and the fields added in this dataset. Every source keeps its own terms, see CATALOGUE.csv and DATA_LICENCES.md"
+   "title": "Creative Commons Attribution 4.0, for the joins and the fields added in this dataset. Every source keeps its own terms, see CATALOGUE.csv and DATA_LICENCES.md. The files in noncommercial/ are only for use that is neither commercial nor advertising"
   }
  ],
  "description": "Open records of bridges, road works, crashes, traffic counts, road links, limit signs, dangerous points, detours and pavement surface for Belgium, the Netherlands and Germany, in tables with the same fields per country and joined per bridge, road and region."

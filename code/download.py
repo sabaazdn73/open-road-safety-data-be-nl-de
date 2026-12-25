@@ -5,6 +5,7 @@
   python download.py crashes works         only these tables
   python download.py --country BE          only one country
   python download.py --clusters            only the cluster files
+  python download.py noncommercial         the volumes on the roads of Wallonia, only for use that is neither commercial nor advertising
 The files and their SHA-256 values are listed in files.json. A file that is already there with the right size is not fetched again.
 Needs Python 3.8 or later, no packages.
 """
@@ -15,7 +16,8 @@ def main():
     p.add_argument('tables', nargs='*'); p.add_argument('--country', choices=['BE', 'NL', 'DE']); p.add_argument('--clusters', action='store_true'); a = p.parse_args()
     files = json.load(open(os.path.join(HERE, 'files.json'), encoding='utf-8')); bad = []
     for f in files:
-        part = f['path'].split('/'); table = part[1] if part[0] == 'data' else 'clusters'
+        part = f['path'].split('/'); table = part[1] if part[0] == 'data' else part[0]
+        if part[0] == 'noncommercial' and 'noncommercial' not in a.tables: continue      # other terms, so only when asked for
         if a.clusters and part[0] != 'clusters': continue
         if a.tables and table not in a.tables: continue
         if a.country and a.country not in part[-1]: continue

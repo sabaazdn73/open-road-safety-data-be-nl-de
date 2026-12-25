@@ -140,15 +140,15 @@ One row per crash. Belgium and Germany: crashes with injured or killed persons. 
 
 ## count_sites
 
-One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 3,936, NL 8,719, DE 13,340. Key: site_id.
+One row per counting place. A census section of North Rhine-Westphalia that the source gives in several parts has one row per part, with the suffix -2 to -9 and the same values. Rows: BE 5,404, NL 8,719, DE 13,340. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key. Sections of INWEVA: NL-I and the number of the section in 2025, or NL-I, the last year of the section and its number in the file of that year. One key joins the years of a section, by the links that the source gives between its yearly networks where at least 80% of the lines agree, and otherwise by side, length (within 10%) and line (90% in common) | 100% | 100% | 100% |
 | country | BE, NL or DE | 100% | 100% | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
-| name | Name in the source language | 53% | 97% | 18% |
-| road | Road number of the source. In Zeeland also numbers of water boards and municipalities (4190, 5057). INWEVA: up to 2023 the files give the number without A or N. The letter comes from the road of 2024 or 2025 on the same line, or from the number where only one road has it today; elsewhere the number stands alone | 53% | 97% | 98% |
+| name | Name in the source language | 65% | 97% | 18% |
+| road | Road number of the source. In Zeeland also numbers of water boards and municipalities (4190, 5057). INWEVA: up to 2023 the files give the number without A or N. The letter comes from the road of 2024 or 2025 on the same line, or from the number where only one road has it today; elsewhere the number stands alone | 56% | 97% | 98% |
 | direction | Direction in the source | 100% | 100% | 100% |
 | lon | Longitude, WGS 84. Counters of BASt and sections of INWEVA: place of the last year | 100% | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% | 100% |
@@ -157,29 +157,30 @@ One row per counting place. A census section of North Rhine-Westphalia that the 
 | last_year | Last year with a value | 100% | 100% | 100% |
 | values | Number of values | 100% | 100% | 100% |
 | moved_m | Counters of BASt that stood at another place in part of their years: largest distance between two places of the series in metres, given above 200 m. Compare the years before and after with care | 0% | 0% | 1% |
-| note | Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is | 0% | 37% | 0% |
-| same_counter_as | Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Do not add the two | 0% | 1% | 3% |
+| note | Remark on the counting place, for example the road numbers of earlier years. INWEVA: tells that a section is not in the network of 2025, and of which year its place is. Posts of awv_telposten: tells when several posts stand at one kilometre, and when the place is that of the other carriageway | 1% | 37% | 0% |
+| same_counter_as | Another counting place of this table with the same measurements. Germany: a section of the census of North Rhine-Westphalia and a counter of BASt on the same road, within 2 km, with the same volumes of all and of heavy vehicles in 2021. Zeeland: a point (values to 2022) and a section (values from 2023) of the same road and hectometre, whose volumes in the two files of the province agree within 0.5%. Belgium: a post of awv_telposten that is a permanent loop of awv_loops, read from another file of AWV; in the 38 years that both files give, the means agree within 10%. Do not add the two | 0% | 1% | 3% |
+| road_part | Belgium: the part of the road that is counted. main carriageway, interchange (link between two motorways) and on or off ramp (Verkeerscentrum, by the road category of the source); ramp or link road and lanes at a junction (posts of awv_telposten, by the road code and by the number of posts at one kilometre). Empty for awv_loops and telraam, and for the other countries. The clusters and the map use only places on a main carriageway and places without this field | 47% | 0% | 0% |
 
 ## counts
 
-Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 332,075, NL 129,287, DE 86,646. Key: site_id.
+Traffic counts in long form: one row per counting place, year, month or day, and quantity. The key of a row is these fields together. Rows: BE 776,133, NL 129,287, DE 86,646. Key: site_id.
 
 | Field | Meaning | BE | NL | DE |
 |---|---|---|---|---|
 | site_id | Key | 100% | 100% | 100% |
 | year | Year | 100% | 100% | 100% |
-| month | Month | 98% | 0% | 1% |
-| day | Date for counts of one day | 1% | 0% | 1% |
-| quantity | What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam | 100% | 100% | 100% |
+| month | Month | 99% | 0% | 1% |
+| day | Date for counts of one day | 0% | 0% | 1% |
+| quantity | What was counted. Heavy differs per source: vehicles longer than 6.9 m (Verkeerscentrum, interchanges and ramps included), longer than 5.6 m (Flevoland, Zeeland, which includes long vans), the classes middle and heavy (Utrecht), goods vehicles on working days (Overijssel, whose total is a mean of all days), the classes middle and heavy together (INWEVA), heavy traffic of BASt and the census (counters of type 2: vehicles like lorries), class heavy of Telraam | 100% | 100% | 100% |
 | value | Number | 100% | 100% | 100% |
-| period | Time to which the value refers. The means of AWV for 2016 rest on at most 307 days | 100% | 100% | 100% |
-| directions | one or both | 100% | 100% | 100% |
+| period | Time to which the value refers. The means of AWV for 2016 rest on at most 307 days. Mean of the days counted in the year: the posts of awv_telposten, 6 to 15 days for the posts of 2017 and 2018, up to a year for the permanent loops (field days_counted) | 100% | 100% | 100% |
+| directions | one or both. part of one direction: a post of awv_telposten that counts a part of the lanes at a junction | 100% | 100% | 100% |
 | method | How the value was obtained. INWEVA gives it for each section and year, apart for all vehicles and for the classes of length: observed, derived from other counters, model, or corrected, all by the road manager. 2024 and 2025: from the quality figure of the source, 90 and more observed, 80 to 90 derived, below 80 model (mainly floating car data). 24 values of 2013 have a code that the source does not explain | 100% | 100% | 100% |
-| days_counted | Number of days in the value. Empty when the source gives none or 0 days for a mean, which holds for 1,197 values of BASt. 241 yearly means of BASt rest on 1 to 29 days | 3% | 0% | 74% |
+| days_counted | Number of days in the value. Empty when the source gives none or 0 days for a mean, which holds for 1,197 values of BASt. 241 yearly means of BASt rest on 1 to 29 days | 1% | 0% | 74% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv | 100% | 100% | 100% |
-| note | Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway | 0% | 5% | 21% |
-| value_plausible | no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year. Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested | 99% | 89% | 0% |
+| note | Remark on the value: remarks of the source (for example works at the counting place) and how the value was read. INWEVA: tells where 0 heavy vehicles were counted on a main carriageway because they use the parallel carriageway. Verkeerscentrum: tells for eleven segments in which months the source lists them in another category (interchange or ramp) than road_part | 0% | 5% | 21% |
+| value_plausible | no and doubtful are given for loops of AWV, and doubtful also for the Verkeerscentrum, Zuid-Holland and INWEVA. Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also 47 values of no or almost no heavy vehicles on busy sections, which the years before and after contradict or which nothing confirms. Empty: not tested | 100% | 89% | 0% |
 
 ## counts_hourly
 
@@ -410,6 +411,60 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | lon | Longitude, WGS 84 | 100% | 100% | 100% |
 | lat | Latitude, WGS 84 | 100% | 100% | 100% |
 
+## section_volumes
+
+One row per section of the main roads of Flanders (more than 3 million vehicles per year) with one yearly volume. The sections of Wallonia are in noncommercial/, because the terms of their source differ. Rows: BE 9,164. Key: volume_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| volume_id | Key: BE-M, the number of the section in the source and the year | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv | 100% |
+| section_key | Identifier of the section in the source | 100% |
+| road | Road number: the first five characters of the code of the source (N0800 is the N80) | 100% |
+| road_code | Road number of the source in full: number, index, kind of carriageway and direction (N0800001) | 100% |
+| road_part | main carriageway, or ramp or link road (the last three characters of the code are neither 001 nor 002) | 100% |
+| directions | both for the main carriageways: the line is drawn once and the value holds the two directions, as the comparison with the loops shows. one for 26 sections where the loops show that the value is that of one direction. Empty for ramps and link roads: the source does not state it and it was not tested | 91% |
+| year | Reference year of the source. The values agree with the counts of 2019 and not with those of 2021, see LIMITS.md | 100% |
+| length_m | Length of the line in metres | 100% |
+| vehicles_per_day | Vehicles per year of the source divided by 365, all vehicle classes together | 100% |
+| method | How the value was obtained, as far as the source says it | 100% |
+| note | Tells where the value is that of one direction | 0% |
+| lon | Longitude of the middle of the line, WGS 84 | 100% |
+| lat | Latitude of the middle of the line, WGS 84 | 100% |
+| wkt | Line in WGS 84, simplified by up to 2 m | 100% |
+| source_id | Key of CATALOGUE.csv | 100% |
+
+## bridge_condition
+
+One row per structure of the Flemish administration in two lists that were given to the Flemish Parliament: the class of the last main inspection in April 2020, and the structures in poor or very poor condition in April 2026. The list is compiled/bridge_condition_flanders.csv. Rows: BE 2,657. Key: condition_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| condition_id | Key: BE-C and the number of the structure | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3: that of the linked bridge, otherwise that of the municipality. Empty for 122 structures whose municipality is not in the other tables or lies in two regions | 95% |
+| province | Province in the source | 100% |
+| municipality | Municipality in the source, with the names of 2020. Some rows add the part of the municipality | 100% |
+| name | Name in the source, in Dutch | 100% |
+| structure_number | Identification number in the source | 100% |
+| old_number | Older number of the structure | 53% |
+| road_above | Number of the road on the structure (A, B, N, R: numbered road; G: municipal road; W: waterway; S: railway; other letters as in the source) | 99% |
+| road_below | Number of the road, waterway or railway under the structure | 99% |
+| manager | Manager. Several names: each manages a part | 99% |
+| condition_class_2020 | Class of the last main inspection in the list of 9 April 2020: 1 good, 2 acceptable, 3 moderate, 4 very poor. Where two managers have a class, the worse one. Empty when the list gives no class | 96% |
+| previous_inspection | Date of the main inspection before the last one, in the list of 2020 | 95% |
+| latest_inspection | Date of the last main inspection in the list of 2020 | 98% |
+| condition_class_2026 | 4 poor or 5 very poor on 28 April 2026. The list of 2026 names only these two classes, on a scale of five that differs from that of 2020. Empty: the structure is not on that list | 9% |
+| works_2026 | Works planned in the list of 2026, translated. A question mark is that of the source, also where it stands alone | 8% |
+| works_2026_timing | Year of the works in the list of 2026 | 7% |
+| cluster_id | Bridge in clusters/bridges_BE.parquet, only where exactly one bridge fits | 8% |
+| link | How the bridge was found: number of the structure, or both road numbers and the municipality | 8% |
+| lon | Longitude of the centre of the linked bridge, WGS 84. The lists give no coordinates | 8% |
+| lat | Latitude of the centre of the linked bridge, WGS 84 | 8% |
+| source_id | Key of CATALOGUE.csv | 100% |
+| source_key | Number of the structure in the source (vnr) | 100% |
+
 ## road_segments
 
 One row per road segment with its speed limit, width, lanes and restrictions. Netherlands: all segments of the national road database with the characteristics of the WKD. Flanders: the speed regimes that AWV derives every day. Wallonia: the regional roads, without a speed limit. Brussels: the segments of Brussels Mobility. Rows: BE 562,481, NL 1,676,590. Key: segment_id.
@@ -611,7 +666,7 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | File | Content | Rows |
 |---|---|---|
 | bridges_<country>.parquet | One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface. | BE 5,738, NL 7,144, DE 41,509 |
-| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 123,964, NL 199,906, DE 242,146 |
+| bridge_members_<country>.parquet | Every record that belongs to a bridge, with theme, table, key, rule and distance. | BE 123,966, NL 199,906, DE 242,146 |
 | works_sites_BE.parquet | One row per works site in Belgium with a period that closes a carriageway, a direction or lanes, or (GIPOD) narrows lanes, and that ends in 2017 or later. Left out: events on the road, sites that start after 2026, and records of AWV that only narrow lanes. 338,729 of the 603,498 sites have narrowed lanes only: no lane is closed there. Leave them out with closure_strongest. 730 sites hold only planned works (194 of AWV, 536 of GIPOD). | BE 603,498 |
 | roads_<country>.parquet | One row per numbered road. | BE 822, NL 584, DE 510 |
 
@@ -761,6 +816,52 @@ Kilometre posts of the regional roads of Flanders and Wallonia. Rows: BE 93,644.
 | mean_condition | Germany: mean of the condition marks | 0% | 0% | 100% |
 | works_current | Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them | 0% | 0% | 0% |
 | length_with_ramps_km | The same with the ramps and link roads that carry the number. Up to version 1.4.0 this was length_km | 100% | 0% | 0% |
+
+## noncommercial
+
+Files of a source that permits the use of its figures only when the use is neither commercial nor advertising (noncommercial/README.md). They are in no other table and in no cluster.
+
+### wallonia_section_volumes
+
+One row per section, direction and year (2024, 2025) of the regional roads and motorways of Wallonia, with the vehicles per day. Rows: 23,945. Key: volume_id.
+
+| Field | Meaning | BE |
+|---|---|---|
+| volume_id | Key: BE-W, the number of the section in the source and the year. 14 sections of 2024 have no number in the source and carry x and a running number | 100% |
+| country | BE, NL or DE | 100% |
+| nuts3 | Statistical region, NUTS 2024 level 3. Empty for the sections without a place | 82% |
+| section_key | Number of the section in the source | 100% |
+| road | Road number as the kilometre posts write it (N63) | 100% |
+| road_code | Road number of the source (N063000) | 100% |
+| direction | Direction of travel on the kilometre scale of the road | 100% |
+| directions | one: each direction is a section of its own | 100% |
+| year | Year | 100% |
+| from_km | Start on the kilometre scale of the road | 100% |
+| to_km | End on the kilometre scale of the road | 100% |
+| length_m | Length in metres. 2024: difference of the two kilometres | 100% |
+| vehicles_per_day | Vehicles per day, light and heavy together, mean of all days | 100% |
+| light_per_day | Light vehicles per day (VL) | 100% |
+| heavy_per_day | Heavy vehicles per day (PL) | 100% |
+| toll_trucks_per_day | Vehicles with the box of the truck toll per day (OBU). The source does not say whether they are a part of the heavy vehicles. 2025 only | 50% |
+| months_with_value | 2025: number of months with a value, over which the yearly mean is taken | 50% |
+| method | How the value was obtained, as far as the source says it | 100% |
+| lon | Longitude of the middle of the section, set between the kilometre posts of the table reference_points, WGS 84 | 82% |
+| lat | Latitude of the middle of the section, WGS 84 | 82% |
+| source_id | Key of CATALOGUE.csv | 100% |
+
+### wallonia_section_volumes_month_2025
+
+The same sections per month of 2025. Rows: 144,060. Key: volume_id, month.
+
+| Field | Meaning | BE |
+|---|---|---|
+| volume_id | Key: BE-W, the number of the section in the source and the year. 14 sections of 2024 have no number in the source and carry x and a running number | 100% |
+| year | Year | 100% |
+| month | Month | 100% |
+| light_per_day | Light vehicles per day (VL) | 100% |
+| heavy_per_day | Heavy vehicles per day (PL) | 100% |
+| toll_trucks_per_day | Vehicles with the box of the truck toll per day (OBU). The source does not say whether they are a part of the heavy vehicles. 2025 only | 100% |
+| vehicles_per_day | Vehicles per day, light and heavy together, mean of all days | 100% |
 
 ## regions
 

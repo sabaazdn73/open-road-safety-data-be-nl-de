@@ -1,8 +1,8 @@
 country,road_class,places,median_ratio,lower_quartile,upper_quartile,share_outside_factor_2,places_with_heavy,median_ratio_heavy,heavy_share_model,heavy_share_counts,count_sources
 BE,motorway,1141,1.25,0.96,1.63,0.18,858,2.71,0.33,0.14,awv_loops; verkeerscentrum
-BE,trunk,291,1.19,0.91,1.59,0.17,203,2.71,0.27,0.1,awv_loops; verkeerscentrum
-BE,primary,466,1.1,0.77,1.55,0.23,0,,,,awv_loops
-BE,secondary,170,1.0,0.56,1.71,0.38,0,,,,awv_loops
+BE,trunk,293,1.18,0.9,1.59,0.17,203,2.71,0.27,0.1,awv_loops; awv_telposten; verkeerscentrum
+BE,primary,471,1.1,0.77,1.56,0.23,0,,,,awv_loops; awv_telposten
+BE,secondary,175,1.01,0.56,1.71,0.37,0,,,,awv_loops; awv_telposten
 DE,motorway,1685,0.95,0.71,1.3,0.15,1663,2.85,0.39,0.13,bast_counts; nrw_census_2021
 DE,trunk,295,1.01,0.71,1.51,0.23,292,4.1,0.3,0.07,bast_counts; nrw_census_2021
 DE,primary,1959,1.18,0.69,1.8,0.37,1954,4.15,0.26,0.06,bast_counts; nrw_census_2021

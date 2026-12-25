@@ -4,7 +4,7 @@ The files of this dataset hold records of the sources below. Each source keeps i
 
 The joins, the cluster identifiers and the fields added in this dataset are under CC BY 4.0: name "Open road safety data for Belgium, the Netherlands and Germany", the version and the address of the repository.
 
-All records were read from the sources on or before 24 December 2026. Fields were renamed, values were translated into English where the dictionary says so, coordinates were converted to WGS 84, and lines and outlines were simplified by up to 5 m (detour lines by up to 8 m, standard detour routes of motorways by up to 15 m).
+All records were read from the sources on or before 25 December 2026. Fields were renamed, values were translated into English where the dictionary says so, coordinates were converted to WGS 84, and lines and outlines were simplified by up to 5 m (detour lines by up to 8 m, standard detour routes of motorways by up to 15 m).
 
 | Source | Holder to name | Licence | Address |
 |---|---|---|---|
@@ -16,6 +16,7 @@ All records were read from the sources on or before 24 December 2026. Fields wer
 | Beweegbare bruggen | Bron: Departement Mobiliteit en Openbare Werken | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs |
 | Vaste bruggen | Bron: Departement Mobiliteit en Openbare Werken | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs |
 | List of 41 structures with condition class, annex to the note VR 2021 1607 DOC.0913 | Vlaamse Regering | no licence line on the document | https://themis.vlaanderen.be/files/60ec984fd129f6000c000c86/download |
+| Annexes to the answers on written questions 615 (2019-2020) and 1222 (2025-2026) on the condition of bridges | Bron: Vlaams Parlement | Gratis Open Data Licentie Vlaanderen | https://docs.vlaamsparlement.be/files/pfile?id=1548371 and https://docs.vlaamsparlement.be/files/pfile?id=2323964 |
 | KernGIS droog, structures | Rijkswaterstaat | CC0 | https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows |
 | Fairway information, bridges | Rijkswaterstaat | CC0 | https://geo.rijkswaterstaat.nl/services/ogc/gdr/fis_vnds/ows |
 | Staat van de Infrastructuur Rijkswaterstaat | Rijkswaterstaat | CC0 | https://geo.rijkswaterstaat.nl/services/ogc/gdr/staatvandeinfrastructuur_rws/ows |
@@ -35,6 +36,9 @@ All records were read from the sources on or before 24 December 2026. Fields wer
 | KernGIS droog, surface layer | Rijkswaterstaat | CC0 | https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows |
 | Toplagen | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
 | Traffic indicators, volume per segment and month | Bron: Vlaams Verkeerscentrum | Gratis Open Data Licentie Vlaanderen | https://indicatoren.verkeerscentrum.be |
+| Telposten | Bron: Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs |
+| Belangrijke wegen met meer dan 3 miljoen voertuigpassages per jaar in kader van RL 2002/49/EG, referentiejaar 2021 | Bron: Departement Omgeving, Agentschap Wegen en Verkeer | Modellicentie voor gratis hergebruik Vlaanderen v1.0 | https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/aee99a80-8c38-5e4a-86e7-99d1fd4d4454 |
+| Données de comptage par section de route, 2024 and 2025 (only in the folder noncommercial) | Service public de Wallonie, Mobilité et Infrastructures, Trafiroutes | free use with the source named, for a use that is neither commercial nor advertising | https://trafiroutes.wallonie.be/trafiroutes/ficheinfo/59/ |
 | Telraam LDES | Telraam | CC0 | https://ldes.telraam-api.net/measurements/by-time |
 | INWEVA 2012 to 2025 | Rijkswaterstaat | CC0 | https://downloads.rijkswaterstaatdata.nl/inweva/ |
 | Traffic volumes on provincial roads | Provincie Zuid-Holland | public domain | https://geodata.zuid-holland.nl/geoserver/verkeer/wfs |
@@ -75,6 +79,9 @@ All records were read from the sources on or before 24 December 2026. Fields wer
 - Modellicentie voor gratis hergebruik (Flanders) and Gratis Open Data Licentie Vlaanderen: reuse for any lawful purpose, including copying, passing on, publishing, adapting and commercial use, with the source named: "Bron: <holder>" and where possible the date or year of the data (articles 3 and 4 of the licence, read on 22 December 2026). The licence of each layer is in the Flemish metadata catalogue, https://metadata.vlaanderen.be
 - Open data of Agentschap Wegen en Verkeer (Gebruiksrecht Open Data Agentschap Wegen en Verkeer): datasets, defined as a data file or a report, may be copied, published, passed on, adapted and used commercially. Name "Agentschap Wegen en Verkeer" and the date of the last update, and give no impression of an official status. Terms: https://wegenenverkeer.be/gebruiksrecht (read on 22 December 2026). The open data page of the agency (https://wegenenverkeer.be/open-data) names its documents page as the place of its datasets; the files "Waarden telposten" are on that page.
 - List of July 2021 (Vlaamse Regering): the document carries no licence line. It is an annex to a note to the Flemish Government, published on Themis, the portal of the decisions of the Flemish Government. Name the Flemish Government and the number of the document, VR 2021 1607 DOC.0913.
+
+- Vlaams Parlement: the data of the parliament are free to reuse under the Gratis Open Data Licentie Vlaanderen, with the parliament named as source. Terms: https://www.vlaamsparlement.be/nl/parlementair-werk/dossiers/dossiers/open-data (read on 25 December 2026).
+- Trafiroutes (Service public de Wallonie): the site permits the free use of its figures with the source named, when the use is neither commercial nor advertising (page Mentions légales, read on 25 December 2026). This holds for the two files in [noncommercial/](noncommercial/README.md) and for no other file. If your work is commercial, leave that folder out or ask the holder.
 
 This list is a summary for convenience. The text of each licence on the page of the holder is what counts.
 

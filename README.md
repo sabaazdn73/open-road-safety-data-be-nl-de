@@ -2,18 +2,18 @@
 
 # Open road safety data for Belgium, the Netherlands and Germany
 
-Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 58 sources, in tables with the same fields in each country and joined per bridge, per road and per region. The dataset is meant for researchers and engineers who work on roads, road safety, pavements and bridges.
+Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 62 sources, in tables with the same fields in each country and joined per bridge, per road and per region. The dataset is meant for researchers and engineers who work on roads, road safety, pavements and bridges.
 
 Keywords: road safety, injury crashes, bridges, bridge condition, pavement, pavement works, road works, work zones, lane closures, detours, traffic counts, traffic volume, speed limits, exceptional transport, cycle paths, road network, Flanders, Wallonia, Brussels, Belgium, the Netherlands, Germany, North Rhine-Westphalia.
 
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
-- Files: 48 Parquet files in [data/](data) and [clusters/](clusters), about 380 MB, listed in [files.json](files.json)
+- Files: 50 Parquet files in [data/](data) and [clusters/](clusters), about 380 MB, and two in [noncommercial/](noncommercial/README.md) with other terms, all listed in [files.json](files.json)
 - Fields: [DATA_DICTIONARY.md](DATA_DICTIONARY.md). Sources and licences: [CATALOGUE.csv](CATALOGUE.csv). Checks: [CHECKS.md](CHECKS.md)
 - For AI agents: [use it with Claude, Codex, ChatGPT, Gemini, Cursor, GitHub Copilot and others](#with-your-own-assistant-or-agent). Files for agents: [AGENTS.md](AGENTS.md), [llms.txt](llms.txt), [files.json](files.json), [datapackage.json](datapackage.json)
 - In Claude: the plugin [Open Road Safety Data: BE, NL, DE](#2-as-a-skill) is listed in the plugin directory since 24 December 2026, for Claude Code, Cowork and the Claude apps
 - To add a source or report an error: [CONTRIBUTING.md](CONTRIBUTING.md). Changes per version: [CHANGELOG.md](CHANGELOG.md). Limits: [LIMITS.md](LIMITS.md)
 
-Version 1.6.0. New: the volumes of the Dutch national roads for 2012 to 2024 beside those of 2025. All tables were compared with their source files again. What changed: [CHANGELOG.md](CHANGELOG.md). The tables of version 1.3.0 hold data as of 22 December 2026; the 25 sources added with version 1.4.0 were read on 24 December 2026.
+Version 1.7.0. New for Belgium: the volumes of the interchanges, on ramps and off ramps of the Flemish motorways per month from 2013; one yearly volume for 9,164 sections of the main roads of Flanders; counts on regional roads up to 2018; the condition class of 2,561 bridges and other structures of the Flemish administration; and, for non-commercial use only, the volumes on 12,000 road sections of Wallonia. What changed: [CHANGELOG.md](CHANGELOG.md). The tables of version 1.3.0 hold data as of 22 December 2026; the 25 sources added with version 1.4.0 were read on 24 December 2026, the four added with version 1.7.0 on 25 December 2026.
 
 Archived at Zenodo. DOI of all versions, which always leads to the latest one: https://doi.org/10.5281/zenodo.25568485. The page behind this DOI lists the DOI of each version. The files of earlier versions are not open any more; please use the latest version.
 
@@ -32,13 +32,16 @@ The dataset contains records and joins in space. It contains no safety analysis 
 | Bridges (one group per bridge) | 5,738 | 6,419 | 41,462 |
 | Other structures (tunnels, underpasses, wildlife crossings; Germany: noise barriers) | none, see the tunnels in the table structures | 725 | 47 |
 | Bridges with a condition mark | 44 | 0 | 39,890 |
+| Structures with a condition class in two lists of the administration, beside the marks above | 2,561 | none | none |
 | Records of bridges and parts of bridges | 6,388 | 9,553 | 54,549 |
 | Crashes | 326,515 | 1,237,603 | 2,219,353 |
 | of these, injury crashes with a location | 288,547 | 208,503 | 2,219,353 |
 | Records of works and events | 752,876 | 9,231 | none |
-| Counting places | 3,936 | 8,719 | 13,340 |
-| Count values | 332,075 | 129,287 | 86,646 |
+| Counting places | 5,404 | 8,719 | 13,340 |
+| Count values | 776,133 | 129,287 | 86,646 |
 | Hourly means of permanent loops | 29,244 | none | none |
+| Sections of main roads with one yearly volume | 9,164 | none | none |
+| Road sections with a yearly volume in 2024 and 2025, non-commercial use only | about 12,000 | none | none |
 | Road segments with attributes (speed limit, width, lanes, limits) | 562,481 | 1,676,590 | none |
 | Signs that limit mass or size | 14,579 | 15,934 | none found |
 | Road links with modelled traffic | 390,889 | 675,706 | 3,290,486 |
@@ -55,16 +58,17 @@ The dataset contains records and joins in space. It contains no safety analysis 
 
 The numbers of bridges cannot be compared between countries, see [Limits](#limits). Another 1,315 Belgian crashes have only a point that stands for a whole municipality. Of the records of works in Belgium, 381,022 only narrow a lane.
 
-Periods: crashes of Belgium 2017 to 2025, of the Netherlands 2016 to 2025, of Germany 2017 to 2025, without North Rhine-Westphalia for 2017 and 2018, Berlin for 2017, Thuringia for 2017 and 2018 and Mecklenburg-Vorpommern for 2017 to 2019. Works of Flanders from 2009 (AWV; two records start earlier) and from January 2021 (GIPOD) to December 2026. Works of the Netherlands: the records of 22 December 2026 only. Counts of the German permanent counters: 2003 to 2025. Volumes of the Dutch national roads: 2012 to 2025. The Dutch counting places include 3,212 sections of national roads that are not in the network of 2025 any more.
+Periods: crashes of Belgium 2017 to 2025, of the Netherlands 2016 to 2025, of Germany 2017 to 2025, without North Rhine-Westphalia for 2017 and 2018, Berlin for 2017, Thuringia for 2017 and 2018 and Mecklenburg-Vorpommern for 2017 to 2019. Works of Flanders from 2009 (AWV; two records start earlier) and from January 2021 (GIPOD) to December 2026. Works of the Netherlands: the records of 22 December 2026 only. Counts of the German permanent counters: 2003 to 2025. Volumes of the Dutch national roads: 2012 to 2025. Volumes of the Flemish motorways, ramps and interchanges: 2013 to November 2026, per month. The Belgian counting places include 431 places on interchanges, 980 on ramps and 27 posts for a ramp or a part of the lanes; the clusters do not use these and the map does not draw them (field road_part). The Dutch counting places include 3,212 sections of national roads that are not in the network of 2025 any more.
 
 ## How the data are organised
 
 ```
-58 open sources (CATALOGUE.csv)
+62 sources (CATALOGUE.csv)
         |  code/bridges.py, crashes.py, works.py, gipod.py, counts.py, network.py, other_tables.py,
-        |  add_roads.py, add_points.py, add_counts.py, add_inweva.py, add_network.py; outlines.py reads the outlines of bridges
+        |  add_roads.py, add_points.py, add_counts.py, add_ramps.py, add_inweva.py, add_network.py, add_volumes.py, add_condition.py;
+        |  outlines.py reads the outlines of bridges
         v
-21 tables, one Parquet file per table and country        data/<table>/<BE|NL|DE>.parquet
+23 tables, one Parquet file per table and country        data/<table>/<BE|NL|DE>.parquet
    same fields, same order and same types in each country (code/harmonise.py)
    every record has: country, region (NUTS 2024 level 3), longitude, latitude; all tables but crashes and links: source_id; bridges: source_key
         |  code/clusters_bridges.py, works_sites.py, clusters_roads.py
@@ -78,6 +82,8 @@ clusters: all records that belong to one object           clusters/
         |  code/regions.py, map_packs.py
         v
 regions: data/regions.csv (records per region)   and   the map in docs/
+
+noncommercial/: volumes on the regional roads of Wallonia. Other terms, so in no table, cluster or map
 ```
 
 ### Tables
@@ -90,7 +96,9 @@ regions: data/regions.csv (records per region)   and   the map in docs/
 | count_sites | a counting place | site_id |
 | counts | a count value in long form (place, year, month or day, quantity) | site_id |
 | counts_hourly | a mean per hour of the day and day type at a permanent loop of AWV, 2008 to 2016 | site_id |
+| section_volumes | a section of a main road of Flanders with one yearly volume (both directions together on a main carriageway, see the field directions), reference year 2021 | volume_id |
 | links | a road link with modelled traffic and the number of crashes on it | link_id |
+| bridge_condition | a structure of the Flemish administration with its condition class of 2020 and, if poor or very poor, of 2026 | condition_id |
 | limit_signs | a sign that limits mass, axle load, height, width or length | sign_id |
 | pavement_surface | a section with one surface layer | surface_id |
 | detours | a detour line in Flanders | detour_id |
@@ -120,7 +128,8 @@ All fields, with the share of filled cells per country, are in [DATA_DICTIONARY.
 - Dated closures of bridges: the table bridge_closures. Each row names the pages it was taken from, the bridge record and the cluster. Additions are welcome through an issue or a pull request on compiled/bridge_closures_flanders.csv.
 - Pavement works by class: the table pavement_works (Limburg). Classes: renewal 376, local repair 297, combined with redesign or cycle path works 94, small block or concrete works 61, asphalt works of unknown kind 11.
 - Road safety: injury crashes (crashes), the official lists of dangerous points of Flanders and of crash concentration zones of Brussels (dangerous_points) and the small safety measures of AWV (safety_measures).
-- Traffic: counting places and counts (count_sites, counts, counts_hourly) and the modelled traffic per road link (links).
+- Traffic: counting places and counts (count_sites, counts, counts_hourly), one yearly volume per section of the main roads of Flanders (section_volumes) and the modelled traffic per road link (links). For Wallonia: [noncommercial/](noncommercial/README.md).
+- Condition of bridges in Flanders: the table bridge_condition. It has 2,657 structures, 2,561 of them with a class, and no damage per element. 201 structures are linked to a bridge of the clusters; the lists give no coordinates.
 
 `python code/extract.py --region BE22 --out limburg` writes all of these tables for one region.
 
@@ -179,7 +188,7 @@ Every record has the code of its statistical region of NUTS 2024, level 3 (field
 | 2 | 10 provinces and the Brussels region | 12 provinces | 38 government regions | BE22 Prov. Limburg (BE), NL42 Limburg (NL) |
 | 3 | 44 arrondissements | 40 COROP regions | 400 districts | BE224 Arr. Hasselt |
 
-- [data/regions.csv](data/regions.csv): the 484 regions of level 3, with name, the codes and names of levels 2 and 1, bounding box, area and the number of records of each table.
+- [data/regions.csv](data/regions.csv): the 484 regions of level 3, with name, the codes and names of levels 2 and 1, bounding box, area and the number of records of the main tables.
 - [data/region_groups.csv](data/region_groups.csv): the 87 areas of levels 0, 1 and 2 with the same totals, and a column search_words with English and other common names (Flanders, Bavaria). These words help to find a region. They are not official names.
 - Names are those of the table of Eurostat (GISCO, NUTS 2024). All 484 names of level 3 were compared with this table on 22 December 2026 and are equal.
 - Two provinces are called Limburg: BE22 in Belgium and NL42 in the Netherlands. The city of Hasselt lies in the arrondissement BE224. A municipality is not a region of this dataset; use the search by point or by rectangle for a single town.
@@ -197,6 +206,7 @@ Every record has the code of its statistical region of NUTS 2024, level 3 (field
 | Bridges and other structures | BE | [Beweegbare bruggen](https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs) | Departement Mobiliteit en Openbare Werken | snapshot | Modellicentie gratis hergebruik v1.0 |
 | Bridges and other structures | BE | [Vaste bruggen](https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs) | Departement Mobiliteit en Openbare Werken | snapshot | Modellicentie gratis hergebruik v1.0 |
 | Bridges | BE | [List of 41 structures with condition class, annex to the note VR 2021 1607 DOC.0913](https://themis.vlaanderen.be/files/60ec984fd129f6000c000c86/download) | Vlaamse Regering | July 2021 | no licence line on the document, see DATA_LICENCES.md |
+| Condition of bridges | BE | Annexes to the answers on written questions [615 (2019-2020)](https://docs.vlaamsparlement.be/files/pfile?id=1548371) and [1222 (2025-2026)](https://docs.vlaamsparlement.be/files/pfile?id=2323964) | Vlaams Parlement | April 2020 and April 2026 | Gratis Open Data Licentie Vlaanderen |
 | Bridges and other structures | NL | [KernGIS droog, structures](https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows) | Rijkswaterstaat | snapshot, December 2026 | CC0 |
 | Bridges and other structures | BE NL DE | [Fairway information, bridges](https://geo.rijkswaterstaat.nl/services/ogc/gdr/fis_vnds/ows) | Rijkswaterstaat | snapshot, December 2026 | CC0 |
 | Bridges and other structures | NL | [Staat van de Infrastructuur Rijkswaterstaat](https://geo.rijkswaterstaat.nl/services/ogc/gdr/staatvandeinfrastructuur_rws/ows) | Rijkswaterstaat | version of 3 August 2026 | CC0 |
@@ -215,7 +225,10 @@ Every record has the code of its statistical region of NUTS 2024, level 3 (field
 | Bridge closures | BE | [Dated closures and restrictions of bridges in Flanders](compiled/bridge_closures_flanders.csv) | This dataset, from the pages of the bridge owners named in each row | 2019 to 2027 | CC BY 4.0 for the compilation |
 | Pavement surface | NL | [KernGIS droog, surface layer](https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows) | Rijkswaterstaat | snapshot, December 2026 | CC0 |
 | Pavement surface | BE | [Toplagen](https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs) | Agentschap Wegen en Verkeer | historical archive of 2019 | Modellicentie gratis hergebruik v1.0 |
-| Traffic counts | BE | [Traffic indicators, volume per segment and month](https://indicatoren.verkeerscentrum.be) | Vlaams Verkeerscentrum | 2013 to November 2026 | Gratis Open Data Licentie Vlaanderen |
+| Traffic counts | BE | [Traffic indicators, volume per segment and month, with interchanges and ramps](https://indicatoren.verkeerscentrum.be) | Vlaams Verkeerscentrum | 2013 to November 2026 | Gratis Open Data Licentie Vlaanderen |
+| Traffic counts | BE | [Telposten](https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs) | Agentschap Wegen en Verkeer | 2013 to 2018 | Modellicentie gratis hergebruik v1.0 |
+| Volumes per section | BE | [Belangrijke wegen met meer dan 3 miljoen voertuigpassages per jaar](https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/aee99a80-8c38-5e4a-86e7-99d1fd4d4454) | Departement Omgeving, Agentschap Wegen en Verkeer | reference year 2021 | Modellicentie gratis hergebruik v1.0 |
+| Volumes per section, in noncommercial/ | BE | [Données de comptage par section de route](https://trafiroutes.wallonie.be/trafiroutes/ficheinfo/59/) | Service public de Wallonie, Trafiroutes | 2024 and 2025 | free use with the source named, neither commercial nor advertising |
 | Traffic counts | BE NL DE | [Telraam LDES](https://ldes.telraam-api.net/measurements/by-time) | Telraam | 13 October 2026 | CC0 |
 | Traffic counts | NL | [INWEVA 2012 to 2025](https://downloads.rijkswaterstaatdata.nl/inweva/) | Rijkswaterstaat | 2012 to 2025 | CC0 |
 | Traffic counts | NL | [Traffic volumes on provincial roads](https://geodata.zuid-holland.nl/geoserver/verkeer/wfs) | Provincie Zuid-Holland | 2010 to 2025 | public domain |
@@ -264,6 +277,8 @@ A source that states no terms is not free to republish: without a licence the ho
 
 Consequences: no regional bridges of Wallonia (only bridges over waterways), no works for Germany, and no counts by residents on municipal streets.
 
+One source permits the use of its figures only when the use is neither commercial nor advertising: the volumes on the roads of Wallonia. They are in the folder [noncommercial/](noncommercial/README.md) and in no other file, so that everything outside this folder can be used under its own open licence.
+
 ### Data behind a sign-in or a request
 
 These data exist and are not open files. The address shows where to ask or sign in.
@@ -273,7 +288,8 @@ These data exist and are not open files. The address shows where to ask or sign 
 | Traffic counts after 2016 on motorways, regional roads, local roads and cycle paths, per quarter of an hour, hour and day and per road segment (Vlaams Dataportaal Verkeersgegevens) | Vlaams Verkeerscentrum | https://wegenenverkeer.vlaanderen.be/dataportaalverkeersgegevens/ (described on https://www.verkeerscentrum.be/data) | sign-in with a Belgian digital key, for example itsme |
 | Exact date of a Belgian injury crash | Statbel | https://statbel.fgov.be | request for microdata; the open files give year, month, weekday and hour |
 | Pavement condition per road section in Flanders (rutting, skid resistance, evenness, visual class) | Agentschap Wegen en Verkeer | https://wegenenverkeer.be/wegen/wegennet/staat-van-de-wegen | request to the agency; the open reports give shares per province and road class |
-| Inspection findings and condition per bridge in Flanders | Agentschap Wegen en Verkeer, De Vlaamse Waterweg | https://wegenenverkeer.be | request to the owner; open are the list of July 2021 and the rating of the movable bridges |
+| Inspection findings and damage per element of a bridge in Flanders | Agentschap Wegen en Verkeer, De Vlaamse Waterweg | https://wegenenverkeer.be | request to the owner; the class per structure is in bridge_condition |
+| Vehicles per day on every road segment of the Netherlands with a value in the monitoring of air quality, 2009 to 2025, municipal and provincial roads included | RIVM | https://www.cimlk.nl | a download form with an e-mail address; the site states no licence, so the data are not republished here |
 | Pavement condition of the German federal trunk roads (ZEB) | Bundesanstalt für Straßenwesen | https://www.bast.de/EN/Highway_Construction/Subjects/zeb.html | provided through the IT ZEB server of BASt; no open download was found on 23 December 2026 |
 
 ### Open sources that were read and left out
@@ -319,7 +335,7 @@ The tables of this dataset hold a selection of fields. The services below give t
 
 ### On the map
 
-https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ shows the bridges in five classes, works with a closure or on a structure, pavement works with a closure, injury crashes, counting places, limit signs, the dangerous points of the official lists of Flanders and Brussels, the small safety measures of AWV, the 15 bridges of Flanders with dated closures and the pavement works of Limburg by class. Counting places are coloured by vehicles per day in both directions (under 5,000, 5,000 to 15,000, 15,000 to 40,000, 40,000 and more); places with a count of one hour or 12 hours are grey. The search box finds towns and regions of every level by name (Limburg, Hasselt, Flanders, Bayern). "Data of a region" and "Data around a point" save all tables of that place as CSV files in one ZIP file; a region can be an arrondissement, a district or a province. Countries, states and the three Belgian regions show their totals and are too large for one download on the map. The card of a bridge saves everything the map holds about it as an Excel file or a GeoJSON file.
+https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/ shows the bridges in five classes, works with a closure or on a structure, pavement works with a closure, injury crashes, counting places, limit signs, the dangerous points of the official lists of Flanders and Brussels, the small safety measures of AWV, the 15 bridges of Flanders with dated closures and the pavement works of Limburg by class. Counting places are coloured by vehicles per day in both directions (under 5,000, 5,000 to 15,000, 15,000 to 40,000, 40,000 and more); places with a count of one hour or 12 hours are grey. The search box finds towns and regions of every level by name (Limburg, Hasselt, Flanders, Bayern). "Data of a region" and "Data around a point" save the records that the map holds for that place as CSV files in one ZIP file (extract.py gives all tables); a region can be an arrondissement, a district or a province. Countries, states and the three Belgian regions show their totals and are too large for one download on the map. The card of a bridge saves everything the map holds about it as an Excel file or a GeoJSON file.
 
 ### One file by address
 
@@ -452,13 +468,14 @@ The files are stored in this repository on GitHub, and each version is archived 
 | What | Where | Size |
 |---|---|---|
 | Tables and clusters | data/ and clusters/ of the branch main, as Parquet files. Address of a file: https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/ followed by its path | about 380 MB, largest file 87 MB |
+| Volumes of Wallonia, non-commercial use | noncommercial/ | 2.6 MB |
 | Regions | data/regions.csv and data/region_groups.csv | below 0.1 MB |
 | Map | docs/, served by GitHub Pages | about 78 MB, loaded per region |
 
 
 ## Checks
 
-[CHECKS.md](CHECKS.md) lists 218 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
+[CHECKS.md](CHECKS.md) lists 233 checks, all with the expected value: totals against the sources, unique keys, references between tables and from the clusters to the tables, places inside the country, equal fields and types in the three countries, and the sums of regions.csv and region_groups.csv. The share of crashes with coordinates is given per year and country.
 
 ## Limits
 
@@ -466,11 +483,11 @@ The full list, by subject, is in [LIMITS.md](LIMITS.md). The most important poin
 
 1. A relation between a crash and a bridge, a road or a work is a relation in space. It is not evidence of a cause.
 2. The bridge lists differ in coverage: all bridges of the reference map in Flanders, bridges over waterways in Wallonia and Brussels, national roads and waterways in the Netherlands, federal roads in Germany. Numbers of bridges cannot be compared between countries.
-3. Condition marks have different scales in the sources, and most bridges outside Germany have none.
+3. Condition marks have different scales in the sources. The classes of the Flemish structures have four steps in 2020 and five in 2026, and most of these structures have no link to a bridge of the clusters yet.
 4. A part of the crashes has no exact place: 17% of the Belgian crashes of 2017 to 2021 and 5% from 2022 have no coordinates of their own, and the Dutch file places a crash on a junction, a hectometre post or the middle of a road segment (field location_level).
 5. The classes of severity are not harmonised between the countries, and the Dutch file gives neither the severity of injuries nor the month.
 6. Traffic per road link is modelled, holds one direction, and overstates heavy vehicles on main roads by a factor of two to four. Use the counts where there is one. Volumes of the Dutch national roads are counted for 63% only (field method), and their series has breaks in 2016, 2020 and 2024.
-7. The open counts on the regional roads of Flanders are of 2008 to 2016, older than most crashes and works.
+7. The open counts on the regional roads of Flanders are of 2008 to 2018, older than most crashes and works. The table section_volumes adds one yearly volume for the main roads, at the level of 2019; it cannot show a change over time.
 8. A period of works is the time for which space was reserved. It is not proof of a continuous closure. More than half of the GIPOD records only narrow a lane (closure is narrowed lanes).
 9. The open sources give no pavement condition per road section, and no date of laying for Flanders.
 10. A record can belong to several clusters. Do not add a cluster field over clusters.
@@ -493,12 +510,13 @@ Some sources show a check for people or need a new link each year. They are list
 
 - Code: MIT ([LICENSE](LICENSE)).
 - Joins, cluster identifiers and fields added in this dataset: CC BY 4.0.
+- The files in [noncommercial/](noncommercial/README.md) are only for use that is neither commercial nor advertising. This is the condition of their source, and it holds for these two files only.
 - Every source keeps its own terms. [DATA_LICENCES.md](DATA_LICENCES.md) gives the attribution line of each holder. Keep these lines when you reuse the files.
 - Region outlines on the map: (c) EuroGeographics for the administrative boundaries. They are not part of the files.
 
 ## How to refer to this dataset
 
-Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.6.0. Zenodo. https://doi.org/10.5281/zenodo.25568485
+Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 1.7.0. Zenodo. https://doi.org/10.5281/zenodo.25568485
 
 GitHub shows this reference under "Cite this repository" ([CITATION.cff](CITATION.cff)).
 
