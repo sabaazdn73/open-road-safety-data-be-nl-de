@@ -5,8 +5,11 @@ import base64
 D = sys.argv[1]; os.makedirs(D, exist_ok=True); CC = ('BE', 'NL', 'DE')
 def num(v, d=0): return [None if pd.isna(x) else (round(float(x), d) if d else int(round(float(x)))) for x in v]
 class Dic:                                                            # texts that come back often are stored once per file
-    def __init__(s): s.i = {}
-    def __call__(s, v): return [None if (x is None or x != x or str(x) in ('', 'None', '<NA>')) else s.i.setdefault(str(x), len(s.i)) for x in v]
+    def __init__(s, order=()): s.i = {t: k for k, t in enumerate(order)}; s.n = {}
+    def __call__(s, v):
+        v = [None if (x is None or x != x or str(x) in ('', 'None', '<NA>')) else str(x) for x in v]
+        for x in v: s.n[x] = s.n.get(x, 0) + 1
+        return [None if x is None else s.i.setdefault(x, len(s.i)) for x in v]
 reg = pd.read_csv(OUT + 'data/regions.csv').sort_values('nuts3'); N2 = sorted(reg.nuts3.str[:4].unique())
 both = lambda t, cs=CC: pd.concat([pd.read_parquet(f'{OUT}data/{t}/{c}.parquet') for c in cs if os.path.exists(f'{OUT}data/{t}/{c}.parquet')], ignore_index=True)
 # bridges, with a class for the colour: 0 closed, out of service or restricted, 1 low condition mark, 2 works on the structure recorded, 3 other bridge, 4 other structure
@@ -36,11 +39,16 @@ for k in ('days', 'detour_lines', 'section_length_m'): Q[k] = Q[k].astype('float
 KT, QT = 'name place crosses owner type start end date_note reason condition detour_route bridge_cluster note pages source_id'.split(), 'site_key road works_class source_type description start end full_carriageway_closed carriageway_occupation measures reference_points quality_note source_id'.split()
 tot = 0; ranges, over, closures = {}, bytearray(), []
 for n in N2:
-    dic = Dic(); w = W[W.n2 == n]; wi = {i: j for j, i in enumerate(w.work_id)}; b = H[H.n2 == n]; mm = {}
-    for c, r in zip(*[mem[mem.record_id.isin(wi)][k] for k in ('cluster_id', 'record_id')]): mm.setdefault(c, []).append(wi[r])
-    br = rows(b, 'cluster_id', BT, BN, dic); [r.extend([k, sorted(set(mm.get(r[0], [])))]) for r, k in zip(br, b.k.tolist())]
-    s, g, z, y = (q[q.n2 == n] for q in (S, G, Z, Y))
-    P = dict(b=br, w=rows(w, 'work_id', WT, [], dic), s=rows(s, 'site_id', ST, [('value', 0), ('year', 0)], dic), g=rows(g, 'sign_id', GT, [('value', 2)], dic), z=rows(z, 'point_id', ZT, [('list_year', 0), ('priority', 1)], dic), y=rows(y, 'measure_id', YT, [], dic), k=rows(K[K.n2 == n], 'closure_id', KT, [], dic), q=rows(Q[Q.n2 == n], 'pavement_work_id', QT, [('days', 0), ('detour_lines', 0), ('section_length_m', 0)], dic)); P['t'] = list(dic.i)
+    order = ()
+    while True:      # a file of more than 3.8 MB is made again with the short numbers for the texts that come back most often
+        dic = Dic(order)
+        w = W[W.n2 == n]; wi = {i: j for j, i in enumerate(w.work_id)}; b = H[H.n2 == n]; mm = {}
+        for c, r in zip(*[mem[mem.record_id.isin(wi)][k] for k in ('cluster_id', 'record_id')]): mm.setdefault(c, []).append(wi[r])
+        br = rows(b, 'cluster_id', BT, BN, dic); [r.extend([k, sorted(set(mm.get(r[0], [])))]) for r, k in zip(br, b.k.tolist())]
+        s, g, z, y = (q[q.n2 == n] for q in (S, G, Z, Y))
+        P = dict(b=br, w=rows(w, 'work_id', WT, [], dic), s=rows(s, 'site_id', ST, [('value', 0), ('year', 0)], dic), g=rows(g, 'sign_id', GT, [('value', 2)], dic), z=rows(z, 'point_id', ZT, [('list_year', 0), ('priority', 1)], dic), y=rows(y, 'measure_id', YT, [], dic), k=rows(K[K.n2 == n], 'closure_id', KT, [], dic), q=rows(Q[Q.n2 == n], 'pavement_work_id', QT, [('days', 0), ('detour_lines', 0), ('section_length_m', 0)], dic)); P['t'] = list(dic.i)
+        if order or len(json.dumps(P, ensure_ascii=False, separators=(',', ':')).encode()) <= 3.8e6: break
+        order = sorted((x for x in dic.n if x is not None), key=lambda x: -dic.n[x])
     closures += [[n, i, r[2], r[3]] for i, r in enumerate(P['k'])]      # the few bridges with dated closures are in the overview, so that they show at every zoom
     f = f'{D}/{n}.json'; json.dump(P, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); tot += os.path.getsize(f)
     c = C[C.n2 == n]; x0, y0 = float(np.floor(c.lon.min() * 100) / 100), float(np.floor(c.lat.min() * 100) / 100); a = np.round((c.lon.values - x0) * 1e5).astype('u4'); e = np.round((c.lat.values - y0) * 1e5).astype('u4'); i = lambda k, fill=0: pd.to_numeric(c[k], errors='coerce').fillna(fill).astype('u4').values

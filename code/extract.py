@@ -15,8 +15,8 @@ Needs pandas and pyarrow. gpkg also needs geopandas.
 import argparse, os, re, sys, glob, unicodedata
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TABLES = ['bridges', 'works', 'crashes', 'count_sites', 'counts', 'counts_hourly', 'limit_signs', 'dangerous_points', 'safety_measures', 'pavement_surface', 'detours', 'links', 'bridge_closures', 'pavement_works', 'road_segments', 'transport_routes', 'cycle_paths', 'cycle_path_condition', 'road_features', 'structures', 'reference_points']
-KEY = dict(bridges='bridge_id', works='work_id', crashes='crash_id', count_sites='site_id', limit_signs='sign_id', dangerous_points='point_id', safety_measures='measure_id', pavement_surface='surface_id', detours='detour_id', links='link_id', bridge_closures='closure_id', pavement_works='pavement_work_id', road_segments='segment_id', transport_routes='route_id', cycle_paths='path_id', cycle_path_condition='section_id', road_features='feature_id', structures='structure_id', reference_points='point_id')
+TABLES = ['bridges', 'works', 'crashes', 'count_sites', 'counts', 'counts_hourly', 'limit_signs', 'dangerous_points', 'safety_measures', 'pavement_surface', 'detours', 'links', 'bridge_closures', 'pavement_works', 'road_segments', 'transport_routes', 'cycle_paths', 'cycle_path_condition', 'road_features', 'structures', 'reference_points', 'section_volumes', 'bridge_condition']
+KEY = dict(bridges='bridge_id', works='work_id', crashes='crash_id', count_sites='site_id', limit_signs='sign_id', dangerous_points='point_id', safety_measures='measure_id', pavement_surface='surface_id', detours='detour_id', links='link_id', bridge_closures='closure_id', pavement_works='pavement_work_id', road_segments='segment_id', transport_routes='route_id', cycle_paths='path_id', cycle_path_condition='section_id', road_features='feature_id', structures='structure_id', reference_points='point_id', section_volumes='volume_id', bridge_condition='condition_id')
 def read(table, cc, filters=None): return pd.read_parquet(f'{HERE}/data/{table}/{cc}.parquet', filters=filters)
 def km(lon, lat, x, y): return 111.32 * np.hypot((lon - x) * np.cos(np.radians(y)), lat - y)
 def norm(s): return ''.join(c for c in unicodedata.normalize('NFD', str(s).lower()) if not unicodedata.combining(c)).strip()
@@ -53,6 +53,7 @@ def main():
         m = pd.read_parquet(f'{HERE}/clusters/bridge_members_{cc}.parquet', filters=[('cluster_id', '==', a.bridge)]); out['bridge'], out['members'] = h.T.reset_index().set_axis(['field', 'value'], axis=1).astype(str), m
         for t, q in m.groupby('table', observed=True):
             ids = q.drop_duplicates('record_id').set_index('record_id'); d = read(t, cc, None if t == 'links' else [(KEY[t], 'in', list(ids.index))]); k = d[KEY[t]].astype(str); d = d[k.isin(ids.index)].copy(); d.insert(0, 'distance_to_bridge_m', k[k.isin(ids.index)].map(ids.distance_m).values); out[t] = d.sort_values('distance_to_bridge_m')
+        if cc == 'BE' and os.path.exists(f'{HERE}/data/bridge_condition/BE.parquet'): d = read('bridge_condition', cc); d = d[d.cluster_id == a.bridge]; out.update({'bridge_condition': d} if len(d) else {})
         if 'count_sites' in out: out['counts'] = read('counts', cc, [('site_id', 'in', list(out['count_sites'].site_id))])
     else:
         ccs = [a.country] if a.country else sorted({r[:2] for r in a.region}) if a.region else ['BE', 'NL', 'DE']; flt = [('nuts3', 'in', a.region)] if a.region else None
@@ -65,6 +66,7 @@ def main():
                 f = f'{HERE}/data/{t}/{cc}.parquet'
                 if not os.path.exists(f): continue
                 col = pq.ParquetFile(f).schema_arrow.names
+                if a.road and t == 'bridge_condition' and re.fullmatch(r'[ABNRT]\d{3}0', a.road): d = read(t, cc); L.append(d[(d.road_above == a.road[:4]) | (d.road_below == a.road[:4])]); continue      # the lists of the parliament write N080 for the N80
                 if a.road:
                     if 'road' in col: d = read(t, cc); r_ = d.road.astype(str); L.append(d[(r_ == a.road) | (r_.str.fullmatch(re.escape(a.road) + r'\d{3}') if re.fullmatch(r'[A-Z]\d{4}', a.road) else False)])      # the register of Flanders adds three digits for the direction
                     continue
