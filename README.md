@@ -523,3 +523,5 @@ GitHub shows this reference under "Cite this repository" ([CITATION.cff](CITATIO
 ## Contact
 
 Saba Azadegan, independent researcher. Questions, errors and sources that should be added: please open an issue in this repository. [CONTRIBUTING.md](CONTRIBUTING.md) says what an issue or a pull request should hold.
+
+AI was used as an assistant in preparing this dataset.
