@@ -1,12 +1,12 @@
 #!/usr/bin/env python
 """Fetch tables of the dataset by address into data/ and clusters/, for use without a clone of the repository.
 
-  python download.py                       all files (about 400 MB)
+  python download.py                       all files (about 510 MB)
   python download.py --list                the tables with their countries and sizes
   python download.py crashes works         only these tables
   python download.py --country BE          only one country
   python download.py --clusters            only the cluster files; one of them by name: bridge_clusters, bridge_members, road_clusters, works_sites
-  python download.py --tag v1.8.0          the files of one version, for work that others must be able to repeat. Without it: the newest version
+  python download.py --tag v2.0.0          the files of one version, for work that others must be able to repeat. Without it: the newest version
   python download.py noncommercial         the volumes on the roads of Wallonia, only for use that is neither commercial nor advertising
 The files and their SHA-256 values are listed in files.json, which is fetched when it is not there. A file that is already there with the right size is not fetched again.
 The small files that extract.py needs (regions, catalogue, citation, meanings of the fields and values) are always fetched. Needs Python 3.8 or later, no packages.

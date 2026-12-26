@@ -11,7 +11,6 @@ The dataset joins 61 public sources in Parquet files with the same fields in eac
 - Repository, limits and fields: https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
 - DOI: https://doi.org/10.5281/zenodo.25568485
-- Maintained by Saba Azadegan, independent researcher
 
 ## Set up
 
@@ -43,6 +42,8 @@ Add `--out file.csv` to `get` to save all rows that were found. Files are fetche
 | Works, closures, detours | works, detours, bridge_closures, pavement_works |
 | Crashes | crashes; crash_segments for the road segment or junction |
 | Traffic | traffic_per_year (one volume per place and year; read directions and attention), street_counts (streets in 2026, with V85), traffic_loads (axle passages, Germany), counts and count_sites (counts, see the fields method and road_part), section_volumes (one yearly volume for the main roads of Flanders), links (modelled) |
+| Crashes and traffic of a main road per year | road_section_years with road_sections (take no_overlap = yes, read basis and method) |
+| Junctions and their crashes | road_junctions (Flanders, Brussels, Netherlands) |
 | Condition of bridges | clusters `bridges` (field condition_value; Germany and 44 bridges in Belgium), bridge_condition (classes of 2,649 structures in Flanders; in the clusters condition_class_2020, condition_class_2022 and condition_class_2026) |
 | Speed limit, width, lanes, limits of mass and size of a road | road_segments, limit_signs, road_stretches and traffic_signs (Netherlands) |
 | Routes for heavy vehicles | transport_routes |

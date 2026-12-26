@@ -7,7 +7,7 @@ Another road and year: python 2_volume_of_a_road.py BE N80 2023 (country, road, 
 import os, sys
 import pandas as pd
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')      # the files of this clone, when they are there. Else by address, with the tag of the version, so that the numbers stay the same
-BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/')
+BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/')
 YEAR = int(sys.argv[3]) if sys.argv[3:] else 2025
 ROADS = [('BE', 'A13', 'E313, number A13'), ('NL', '2', 'A2')]      # the spelling of road_label: the number alone in the Netherlands
 if sys.argv[2:]: ROADS = [(sys.argv[1], sys.argv[2].lstrip('AN') if sys.argv[1] == 'NL' else sys.argv[2], sys.argv[2])]
@@ -34,4 +34,4 @@ for country, road, label in ROADS:
     print(v[['name', 'direction', 'quantity', 'directions', 'vehicles_per_day', 'method']].sort_values(['name', 'quantity']).head(6).to_string(index=False))
 print('\nAll values are of one direction: add the two directions of a place for the volume of the road. Heavy is defined in a\n'
       'different way: longer than 6.9 m in Flanders, the length classes middle and heavy in the Netherlands.')
-print('Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 1.8.0')
+print('Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 2.0.0')

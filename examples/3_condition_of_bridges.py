@@ -6,7 +6,7 @@ Other regions: python 3_condition_of_bridges.py DEA5 BE24 (codes of NUTS 2024; t
 import os, sys
 import pandas as pd
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')      # the files of this clone, when they are there. Else by address, with the tag of the version, so that the numbers stay the same
-BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/')
+BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/')
 SCALE_2020 = 'class of April 2020, 1 good, 2 acceptable, 3 moderate, 4 very poor'
 SCALE_2026 = 'class of April 2026, only 4 poor and 5 very poor are named'
 
@@ -31,4 +31,4 @@ for field, scale in (('condition_class_2020', SCALE_2020), ('condition_class_202
     print(f'  {scale}: ' + ', '.join(f'{int(v)}: {n}' for v, n in c[field].value_counts().sort_index().items()) + f', none given: {c[field].isna().sum()}')
 worst = c[c.condition_class_2026.notna()].sort_values(['condition_class_2026', 'structure_number'], ascending=[False, True])
 print(worst[['structure_number', 'name', 'municipality', 'condition_class_2020', 'condition_class_2026', 'latest_inspection', 'cluster_id']].head(5).to_string(index=False))
-print('Sources: BASt, CC BY 4.0; Vlaams Parlement and Departement MOW, see DATA_LICENCES.md. Dataset version 1.8.0')
+print('Sources: BASt, CC BY 4.0; Vlaams Parlement and Departement MOW, see DATA_LICENCES.md. Dataset version 2.0.0')

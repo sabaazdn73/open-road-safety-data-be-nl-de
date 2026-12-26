@@ -4,9 +4,20 @@ Crashes,crashes,NL,1237603,2016,2025,year of the crash,a registered crash. Belgi
 Crashes,crashes,DE,2219353,2017,2025,year of the crash,a registered crash. Belgium and Germany: injury crashes; Netherlands: damage only as well,data/crashes/DE.parquet
 Crashes,crash_segments,BE,247727,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)",a crash with its road segment and junction,data/crash_segments/BE.parquet
 Crashes,crash_segments,NL,944152,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)",a crash with its road segment and junction,data/crash_segments/NL.parquet
+Crashes,road_section_years,BE,68049,2017,2025,year of the crashes,"a section of a main road and a year, with its volume and its crashes; years without a crash included",data/road_section_years/BE.parquet
+Crashes,road_section_years,NL,47200,2016,2025,year of the crashes,"a section of a main road and a year, with its volume and its crashes; years without a crash included",data/road_section_years/NL.parquet
+Crashes,road_section_years,DE,20961,2017,2025,year of the crashes,"a section of a main road and a year, with its volume and its crashes; years without a crash included",data/road_section_years/DE.parquet
+Crashes,road_junctions,BE,239517,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)","a junction with its legs, roads, speed limits and crashes; junctions without a crash included",data/road_junctions/BE.parquet
+Crashes,road_junctions,NL,474446,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)","a junction with its legs, roads, speed limits and crashes; junctions without a crash included",data/road_junctions/NL.parquet
 Crashes,dangerous_points,BE,2853,2018,2025,year of the list,a place on an official list of dangerous points,data/dangerous_points/BE.parquet
 Roads,road_segments,BE,645288,,,state of December 2026,"a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/BE.parquet
 Roads,road_segments,NL,1676590,,,state of December 2026,"a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/NL.parquet
+Roads,road_sections,BE,7561,,,state of December 2026,"a section of a main road with one traffic volume: length, speed limit, lanes, width",data/road_sections/BE.parquet
+Roads,road_sections,NL,4720,,,state of December 2026,"a section of a main road with one traffic volume: length, speed limit, lanes, width",data/road_sections/NL.parquet
+Roads,road_sections,DE,2329,,,state of December 2026,"a section of a main road with one traffic volume: length, speed limit, lanes, width",data/road_sections/DE.parquet
+Roads,road_section_segments,BE,39078,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/BE.parquet
+Roads,road_section_segments,NL,13113,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/NL.parquet
+Roads,road_section_segments,DE,16287,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/DE.parquet
 Roads,road_stretches,NL,28442,,,state of December 2026,"a stretch of a state road with one number of lanes, speed limit or surface",data/road_stretches/NL.parquet
 Roads,traffic_signs,NL,1002674,,,state of December 2026,"a traffic sign on priority, speed, crossing, warning and others",data/traffic_signs/NL.parquet
 Roads,limit_signs,BE,14579,,,state of December 2026,"a sign that limits mass, axle load, height, width or length",data/limit_signs/BE.parquet
@@ -29,9 +40,9 @@ Traffic,counts,NL,252736,2010,2026,year of the count,"one count value: place, pe
 Traffic,counts,DE,86646,2003,2026,year of the count,"one count value: place, period, quantity",data/counts/DE.parquet
 Traffic,counts_hourly,BE,35084,2007,2016,year of the count,a mean volume per hour of the day,data/counts_hourly/BE.parquet
 Traffic,counts_hourly,NL,17354,2025,2025,year of the count,a mean volume per hour of the day,data/counts_hourly/NL.parquet
-Traffic,street_counts,BE,1598,,,April to October 2026,"a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/BE.parquet
-Traffic,street_counts,NL,214,,,April to October 2026,"a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/NL.parquet
-Traffic,street_counts,DE,288,,,April to October 2026,"a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/DE.parquet
+Traffic,street_counts,BE,1598,,,"19 days, April to September 2026","a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/BE.parquet
+Traffic,street_counts,NL,214,,,"19 days, April to September 2026","a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/NL.parquet
+Traffic,street_counts,DE,288,,,"19 days, April to September 2026","a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/DE.parquet
 Traffic,section_volumes,BE,9164,,,level of 2019,a section of a main road with one yearly volume,data/section_volumes/BE.parquet
 Traffic,section_volume_segments,BE,49266,,,level of 2019,a road segment along such a section,data/section_volume_segments/BE.parquet
 Traffic,count_site_segments,BE,3906,,,state of December 2026,a counting place and a road segment to which it belongs,data/count_site_segments/BE.parquet

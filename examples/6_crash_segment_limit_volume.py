@@ -10,7 +10,7 @@ Other places: python 6_crash_segment_limit_volume.py BE22 --road N80 --year 2024
 import argparse, os
 import pandas as pd
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')      # the files of this clone, when they are there. Else by address, with the tag of the version, so that the numbers stay the same
-BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/')
+BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/')
 p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument('region', nargs='?', default='BE2'); p.add_argument('--road'); p.add_argument('--year', type=int); p.add_argument('--out'); a = p.parse_args(); cc = a.region[:2]
 read = lambda t, columns, **k: pd.read_parquet(f'{BASE}data/{t}/{cc}.parquet', columns=columns, **k)
 def step(d, text):
@@ -39,5 +39,5 @@ for k in (c, v): k['road_label'] = k.road_label.astype(object)
 c = step(c.merge(v[['segment_id', 'year', 'road_label', 'site_id', 'vehicles_per_day_both']], on=['segment_id', 'year', 'road_label'], validate='m:1'), 'with a volume of the same road and year')
 print('\nFirst rows\n'); print(c.sort_values('crash_id').head(5)[['crash_id', 'year', 'road_label', 'severity', 'segment_id', 'max_speed', 'site_id', 'vehicles_per_day_both']].to_string(index=False))
 print('\nThe last rows are no random part of the crashes: junctions seldom have a certain segment, and counting places stand on main roads.\nA rate needs the segments and years without a crash too: take them from road_segments and traffic_per_year, not from this table.')
-print('Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 1.8.0')
+print('Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 2.0.0')
 if a.out: c.to_csv(a.out, index=False, encoding='utf-8-sig'); print('written:', a.out)

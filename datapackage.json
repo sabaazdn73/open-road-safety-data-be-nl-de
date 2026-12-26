@@ -3,17 +3,9 @@
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
  "description": "Open records of bridges, road works, crashes, traffic counts, road links, limit signs, dangerous points, detours and pavement surface for Belgium, the Netherlands and Germany, in tables with the same fields per country and joined per bridge, road and region. Added properties of a field: unit; filled, the share of filled cells in the file; stored, the type in the Parquet file; separator, for a cell with several values. Dates are stored as text. An empty cell is null in Parquet and has no characters in the CSV form.",
- "version": "1.8.0",
+ "version": "2.0.0",
  "created": "2026-12-26T00:00:00Z",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
- "contributors": [
-  {
-   "title": "Saba Azadegan",
-   "roles": [
-    "maintainer"
-   ]
-  }
- ],
  "resources": [
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -3412,8 +3404,8 @@
      {
       "name": "kind_from_text",
       "type": "string",
-      "description": "Class read from the words of the record, where they name another class than kind: pavement, structure, road equipment and roadside, or cycle path. AWV: from description; Netherlands: from source_type. Empty when the words name no class, several classes or the class in kind. In a sample of 60 records, not used to write the rule, 57 were right (one reader)",
-      "filled": 0.007,
+      "description": "Class read from the words of the record, where they name another class than kind: pavement, structure, road equipment and roadside, or cycle path. AWV: from description; Netherlands: from source_type. Empty when the words name no class, several classes or the class in kind. kind_from_text_method says how the class was found: in samples that were not used to make the methods, 57 of 60 classes of the word lists and 146 of 148 of the text model were right",
+      "filled": 0.008,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -3757,6 +3749,19 @@
       "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road, and where that is empty from road_by_place. Empty where the source gives no road or something else than a number",
       "filled": 0.168,
       "stored": "dictionary"
+     },
+     {
+      "name": "kind_from_text_method",
+      "type": "string",
+      "description": "How kind_from_text was found. word list: fixed words for each class. text model: a linear support vector machine that learned from 14,311 records of AWV with a known class; used only for the class road equipment and roadside, for records of kind other in which the word lists find no class and this class leads the second by 1.0 or more. See METHODS.md",
+      "filled": 0.008,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "text model",
+        "word list"
+       ]
+      }
      }
     ],
     "missingValues": [
@@ -3813,8 +3818,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/works/BE.parquet",
-   "bytes": 66228768,
-   "hash": "sha256:f0962fdd88c6ce8968ac54423210df8ed0df320d3b5dd2e9dd3856b1546670cb"
+   "bytes": 66253423,
+   "hash": "sha256:78fdfff7ff86c549d2232b33a7b755613d916647c3d027c61ac4343fa40d2a94"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -4208,7 +4213,7 @@
      {
       "name": "kind_from_text",
       "type": "string",
-      "description": "Class read from the words of the record, where they name another class than kind: pavement, structure, road equipment and roadside, or cycle path. AWV: from description; Netherlands: from source_type. Empty when the words name no class, several classes or the class in kind. In a sample of 60 records, not used to write the rule, 57 were right (one reader)",
+      "description": "Class read from the words of the record, where they name another class than kind: pavement, structure, road equipment and roadside, or cycle path. AWV: from description; Netherlands: from source_type. Empty when the words name no class, several classes or the class in kind. kind_from_text_method says how the class was found: in samples that were not used to make the methods, 57 of 60 classes of the word lists and 146 of 148 of the text model were right",
       "filled": 0.028,
       "stored": "string",
       "constraints": {
@@ -4559,6 +4564,19 @@
       "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road, and where that is empty from road_by_place. Empty where the source gives no road or something else than a number",
       "filled": 0.155,
       "stored": "dictionary"
+     },
+     {
+      "name": "kind_from_text_method",
+      "type": "string",
+      "description": "How kind_from_text was found. word list: fixed words for each class. text model: a linear support vector machine that learned from 14,311 records of AWV with a known class; used only for the class road equipment and roadside, for records of kind other in which the word lists find no class and this class leads the second by 1.0 or more. See METHODS.md",
+      "filled": 0.028,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "text model",
+        "word list"
+       ]
+      }
      }
     ],
     "missingValues": [
@@ -4604,8 +4622,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/works/NL.parquet",
-   "bytes": 1292518,
-   "hash": "sha256:c17ce29f082c7f939b06ddca9a26282668285a895e41c222a804e2d78c80e31b"
+   "bytes": 1293788,
+   "hash": "sha256:e07b2e9127442f2cdb56f3b9a48799329773daed41c51a23667e6e8035de7684"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -4975,7 +4993,7 @@
      {
       "name": "kind_from_text",
       "type": "string",
-      "description": "Class read from the words of the record, where they name another class than kind: pavement, structure, road equipment and roadside, or cycle path. AWV: from description; Netherlands: from source_type. Empty when the words name no class, several classes or the class in kind. In a sample of 60 records, not used to write the rule, 57 were right (one reader)",
+      "description": "Class read from the words of the record, where they name another class than kind: pavement, structure, road equipment and roadside, or cycle path. AWV: from description; Netherlands: from source_type. Empty when the words name no class, several classes or the class in kind. kind_from_text_method says how the class was found: in samples that were not used to make the methods, 57 of 60 classes of the word lists and 146 of 148 of the text model were right",
       "filled": 0,
       "stored": "string",
       "constraints": {
@@ -5320,6 +5338,19 @@
       "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road, and where that is empty from road_by_place. Empty where the source gives no road or something else than a number",
       "filled": 0,
       "stored": "dictionary"
+     },
+     {
+      "name": "kind_from_text_method",
+      "type": "string",
+      "description": "How kind_from_text was found. word list: fixed words for each class. text model: a linear support vector machine that learned from 14,311 records of AWV with a known class; used only for the class road equipment and roadside, for records of kind other in which the word lists find no class and this class leads the second by 1.0 or more. See METHODS.md",
+      "filled": 0,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "text model",
+        "word list"
+       ]
+      }
      }
     ],
     "missingValues": [
@@ -5330,8 +5361,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/works/DE.parquet",
-   "bytes": 26735,
-   "hash": "sha256:3b0c00b3d61cd09664822be4d06326e905b49df23daa06db17c2a1f2236073b3"
+   "bytes": 27256,
+   "hash": "sha256:c396022cab5769992b8e114941765e863ac5a1cb77d6b8a97a842b9d4807ac89"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -16802,6 +16833,55 @@
       "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number",
       "filled": 0.826,
       "stored": "dictionary"
+     },
+     {
+      "name": "jump_ratio",
+      "type": "number",
+      "description": "The volume divided by what the years beside it lead to expect: the geometric mean of the ratios to the year before and the year after, without the change that all places of the source share in that year. 1.00 is as expected. The years beside it are the nearest ones that the place has; the first and the last year have only one (jump_years). Empty for places with fewer than five years, for volumes of 100 vehicles per day or less, and for volumes marked doubtful or no",
+      "unit": "number",
+      "filled": 0.972,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "jump_check",
+      "type": "string",
+      "description": "Whether the volume differs from the years beside it, after the change that all places of the source share in that year is taken out. one method: at least 25% above both years, or at least 20% below both (a factor of 1.25). two methods: an isolation forest flags it too. The first and the last volume of a place are compared with one year only (jump_years), where a lasting change of the level cannot be told from an error. A jump can be an error of the source, and it can be real: works, a new road, or an opening during the year. Test of the methods: METHODS.md",
+      "filled": 0.972,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no jump",
+        "one method",
+        "two methods"
+       ]
+      }
+     },
+     {
+      "name": "jump_years",
+      "type": "integer",
+      "description": "Number of years with which the volume is compared in jump_ratio and jump_check: 2, or 1 for the first and the last volume of the place",
+      "unit": "number",
+      "filled": 0.972,
+      "stored": "int8",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "jump_nearby",
+      "type": "string",
+      "description": "For a jump: yes when one of the three nearest other counting places of the same source, road and directions, at most 5 km away, has a change of the same sign and at least half the size in the same years. The opposite direction, a second name of the same counter and places within 50 m are not used. The change can then be real, or one error that the source passes to several sections: 621 of the 907 rows with yes are volumes of INWEVA that were not observed (field method). no: such a place has these years and not this change. Empty: no jump, or no such place",
+      "filled": 0.007,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
      }
     ],
     "missingValues": [
@@ -16870,8 +16950,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/traffic_per_year/BE.parquet",
-   "bytes": 439635,
-   "hash": "sha256:9f505c86a8a8d6fb6b7319b236653601e3b1660ec67471c394edcf5172ff31ba"
+   "bytes": 495140,
+   "hash": "sha256:4bf76659d4f1e6463d270b640a92772e054e1cbc8a826dc03d67d04f27c5b7e1"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -17303,6 +17383,55 @@
       "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number",
       "filled": 0.995,
       "stored": "dictionary"
+     },
+     {
+      "name": "jump_ratio",
+      "type": "number",
+      "description": "The volume divided by what the years beside it lead to expect: the geometric mean of the ratios to the year before and the year after, without the change that all places of the source share in that year. 1.00 is as expected. The years beside it are the nearest ones that the place has; the first and the last year have only one (jump_years). Empty for places with fewer than five years, for volumes of 100 vehicles per day or less, and for volumes marked doubtful or no",
+      "unit": "number",
+      "filled": 0.901,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "jump_check",
+      "type": "string",
+      "description": "Whether the volume differs from the years beside it, after the change that all places of the source share in that year is taken out. one method: at least 25% above both years, or at least 20% below both (a factor of 1.25). two methods: an isolation forest flags it too. The first and the last volume of a place are compared with one year only (jump_years), where a lasting change of the level cannot be told from an error. A jump can be an error of the source, and it can be real: works, a new road, or an opening during the year. Test of the methods: METHODS.md",
+      "filled": 0.901,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no jump",
+        "one method",
+        "two methods"
+       ]
+      }
+     },
+     {
+      "name": "jump_years",
+      "type": "integer",
+      "description": "Number of years with which the volume is compared in jump_ratio and jump_check: 2, or 1 for the first and the last volume of the place",
+      "unit": "number",
+      "filled": 0.901,
+      "stored": "int8",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "jump_nearby",
+      "type": "string",
+      "description": "For a jump: yes when one of the three nearest other counting places of the same source, road and directions, at most 5 km away, has a change of the same sign and at least half the size in the same years. The opposite direction, a second name of the same counter and places within 50 m are not used. The change can then be real, or one error that the source passes to several sections: 621 of the 907 rows with yes are volumes of INWEVA that were not observed (field method). no: such a place has these years and not this change. Empty: no jump, or no such place",
+      "filled": 0.02,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
      }
     ],
     "missingValues": [
@@ -17371,8 +17500,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/traffic_per_year/NL.parquet",
-   "bytes": 1267344,
-   "hash": "sha256:ab9367ef851cd227b6522f816b3284727b3ba1215881ba431e656b27aaf4bdd7"
+   "bytes": 1460346,
+   "hash": "sha256:91ca52728e464d56f2dc6a4f6838c7c66082518bb3a4e6f3c79104e47025ba0d"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -17795,6 +17924,55 @@
       "constraints": {
        "required": true
       }
+     },
+     {
+      "name": "jump_ratio",
+      "type": "number",
+      "description": "The volume divided by what the years beside it lead to expect: the geometric mean of the ratios to the year before and the year after, without the change that all places of the source share in that year. 1.00 is as expected. The years beside it are the nearest ones that the place has; the first and the last year have only one (jump_years). Empty for places with fewer than five years, for volumes of 100 vehicles per day or less, and for volumes marked doubtful or no",
+      "unit": "number",
+      "filled": 0.742,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "jump_check",
+      "type": "string",
+      "description": "Whether the volume differs from the years beside it, after the change that all places of the source share in that year is taken out. one method: at least 25% above both years, or at least 20% below both (a factor of 1.25). two methods: an isolation forest flags it too. The first and the last volume of a place are compared with one year only (jump_years), where a lasting change of the level cannot be told from an error. A jump can be an error of the source, and it can be real: works, a new road, or an opening during the year. Test of the methods: METHODS.md",
+      "filled": 0.742,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no jump",
+        "one method",
+        "two methods"
+       ]
+      }
+     },
+     {
+      "name": "jump_years",
+      "type": "integer",
+      "description": "Number of years with which the volume is compared in jump_ratio and jump_check: 2, or 1 for the first and the last volume of the place",
+      "unit": "number",
+      "filled": 0.742,
+      "stored": "int8",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "jump_nearby",
+      "type": "string",
+      "description": "For a jump: yes when one of the three nearest other counting places of the same source, road and directions, at most 5 km away, has a change of the same sign and at least half the size in the same years. The opposite direction, a second name of the same counter and places within 50 m are not used. The change can then be real, or one error that the source passes to several sections: 621 of the 907 rows with yes are volumes of INWEVA that were not observed (field method). no: such a place has these years and not this change. Empty: no jump, or no such place",
+      "filled": 0.001,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
      }
     ],
     "missingValues": [
@@ -17852,8 +18030,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/traffic_per_year/DE.parquet",
-   "bytes": 988881,
-   "hash": "sha256:d534e122c2ea9192f8090cfa8dd87f26a40df62a76e69ece871599c2e8b89e04"
+   "bytes": 1035440,
+   "hash": "sha256:d05c428a797a469161eb4e2e726a18451fecde2ccb3457ecc982ea95af593d06"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -18398,8 +18576,8 @@
      {
       "name": "junction_group",
       "type": "string",
-      "description": "Netherlands: number that the source gives to the nodes of one intersection together (code K), or the node itself where it stands alone. 125,261 nodes with crashes are 92,317 intersections; half of the groups with several nodes are smaller than 17 m, 99% smaller than 84 m",
-      "filled": 0,
+      "description": "Netherlands: number that the source gives to the nodes of one intersection together (code K), or the node itself where it stands alone. 125,261 nodes with crashes are 92,317 intersections; half of the groups with several nodes are smaller than 17 m, 99% smaller than 84 m. Belgium: nodes joined by a line of at most 20 m or by a line of a roundabout, made in this dataset. The key of road_junctions in both countries",
+      "filled": 0.299,
       "stored": "string"
      }
     ],
@@ -18443,11 +18621,25 @@
        ]
       }
      }
+    ],
+    "relationsNotComplete": [
+     {
+      "fields": [
+       "junction_group"
+      ],
+      "reference": {
+       "resource": "road_junctions_be",
+       "fields": [
+        "junction_id"
+       ]
+      },
+      "rowsWithoutMatch": 147
+     }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/crash_segments/BE.parquet",
-   "bytes": 2402956,
-   "hash": "sha256:c5c9a2688db5a3665a26a0d6261e3e9bb9150f09d301c13e6c8bfd1c91a19a5f"
+   "bytes": 2668853,
+   "hash": "sha256:5e8be3f68ce30e86c8da6432ae7a52778ecf8f862dde10230db5f06dfc94bf22"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -18581,7 +18773,7 @@
      {
       "name": "junction_group",
       "type": "string",
-      "description": "Netherlands: number that the source gives to the nodes of one intersection together (code K), or the node itself where it stands alone. 125,261 nodes with crashes are 92,317 intersections; half of the groups with several nodes are smaller than 17 m, 99% smaller than 84 m",
+      "description": "Netherlands: number that the source gives to the nodes of one intersection together (code K), or the node itself where it stands alone. 125,261 nodes with crashes are 92,317 intersections; half of the groups with several nodes are smaller than 17 m, 99% smaller than 84 m. Belgium: nodes joined by a line of at most 20 m or by a line of a roundabout, made in this dataset. The key of road_junctions in both countries",
       "filled": 0.285,
       "stored": "string"
      }
@@ -18625,6 +18817,20 @@
         "segment_id"
        ]
       }
+     }
+    ],
+    "relationsNotComplete": [
+     {
+      "fields": [
+       "junction_group"
+      ],
+      "reference": {
+       "resource": "road_junctions_nl",
+       "fields": [
+        "junction_id"
+       ]
+      },
+      "rowsWithoutMatch": 30948
      }
     ]
    },
@@ -22237,6 +22443,20 @@
        ]
       }
      }
+    ],
+    "relationsNotComplete": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_be",
+       "fields": [
+        "section_id"
+       ]
+      },
+      "rowsWithoutMatch": 136062
+     }
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/cycle_path_condition/BE.parquet",
@@ -24196,6 +24416,3342 @@
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridge_outlines/NL.parquet",
    "bytes": 1200227,
    "hash": "sha256:9bb6de1e2f3ac9f29779321b2c6aea494af718911889d0673d7058b2af532e95"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_junctions_be",
+   "type": "table",
+   "path": "data/road_junctions/BE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A place where three or more roads for motor vehicles meet, with its legs, roads, speed limits and crashes. Flanders, Brussels and the Netherlands. Junctions without a crash are in the table. Crashes per year: join crashes to crash_segments by crash_id and take junction_group.",
+   "rows": 239517,
+   "sources": [
+    {
+     "title": "Road segments of Brussels",
+     "path": "https://data.mobility.brussels/geoserver/bm_network/wfs"
+    },
+    {
+     "title": "Wegenregister",
+     "path": "https://geo.api.vlaanderen.be/Wegenregister/wfs"
+    }
+   ],
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "junction_id",
+      "type": "string",
+      "description": "Key, equal to junction_group of crash_segments. Netherlands: the number that the source gives to the nodes of one junction together, or the node itself. Belgium: made in this dataset, nodes joined by a line of at most 20 m or by a line of a roundabout are one junction (methods/result_junctions.csv)",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the junction",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality of a road at the junction",
+      "filled": 0.959,
+      "stored": "string"
+     },
+     {
+      "name": "legs",
+      "type": "integer",
+      "description": "Roads that leave the junction. Two lines of one direction each with less than 30 degrees between them count as one leg (the two carriageways of a road). Flanders: a line of a motorway or of a road with separate carriageways counts as a line of one direction",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lines_out",
+      "type": "integer",
+      "description": "Lines of the road network that leave the junction, before carriageways are put together",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "nodes",
+      "type": "integer",
+      "description": "Nodes of the road network in the junction",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "roundabout",
+      "type": "string",
+      "description": "yes when a line of a roundabout touches or lies in the junction. Netherlands: the source numbers most entries of a roundabout as junctions of their own; roundabout_group holds them together",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "roundabout_group",
+      "type": "string",
+      "description": "Junctions that are connected by the lines of one roundabout have the same value here: the lowest junction_id among them. Empty without a roundabout. Take them together before roundabouts are counted",
+      "filled": 0.007,
+      "stored": "string"
+     },
+     {
+      "name": "roads",
+      "type": "string",
+      "description": "Numbers of the roads at the junction, as in road_label, separated by a semicolon. Empty where no road has a number",
+      "filled": 0.134,
+      "stored": "string"
+     },
+     {
+      "name": "highest_manager",
+      "type": "string",
+      "description": "Highest road authority among the legs: state, region, province, municipality or other",
+      "filled": 0.999,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "municipality or other",
+        "province",
+        "region",
+        "state"
+       ]
+      }
+     },
+     {
+      "name": "max_speed_highest",
+      "type": "number",
+      "description": "Highest speed limit of the legs in km/h",
+      "unit": "km/h",
+      "filled": 0.904,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed_lowest",
+      "type": "number",
+      "description": "Lowest speed limit of the legs in km/h",
+      "unit": "km/h",
+      "filled": 0.904,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "built_up_area",
+      "type": "string",
+      "description": "Whether the legs lie inside a built-up area: yes, no, partly. Legs without a value are left out, and it is empty when no leg has one",
+      "filled": 0.898,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "partly",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "first_year",
+      "type": "integer",
+      "description": "First year of the crashes",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "last_year",
+      "type": "integer",
+      "description": "Last year of the crashes",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes at the junction from first_year to last_year. Netherlands: crashes that the source places on a node of the junction. Belgium: crashes that the police recorded at a junction, at the nearest node within 10 m. 0 means no such crash",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "integer",
+      "description": "Of these, crashes with a person killed",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_serious",
+      "type": "integer",
+      "description": "Of these, with a person seriously injured and nobody killed. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_slight",
+      "type": "integer",
+      "description": "Of these, with slight injuries only. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "integer",
+      "description": "Netherlands: crashes with damage only",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_pedestrian_or_bicycle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a pedestrian or a cyclist",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Source of the road network",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the middle of the nodes (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 2,
+       "maximum": 16
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the same point (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 47,
+       "maximum": 56
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "junction_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "catalogue",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_junctions/BE.parquet",
+   "bytes": 6114207,
+   "hash": "sha256:5f254fbd23409ea34798ccaadf2f5fb885a576b612c3259e4654d763dffb6abd"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_junctions_nl",
+   "type": "table",
+   "path": "data/road_junctions/NL.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A place where three or more roads for motor vehicles meet, with its legs, roads, speed limits and crashes. Flanders, Brussels and the Netherlands. Junctions without a crash are in the table. Crashes per year: join crashes to crash_segments by crash_id and take junction_group.",
+   "rows": 474446,
+   "sources": [
+    {
+     "title": "Wegkenmerkendatabase (WKD) on the national road database",
+     "path": "https://downloads.rijkswaterstaatdata.nl/wkd/"
+    }
+   ],
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "junction_id",
+      "type": "string",
+      "description": "Key, equal to junction_group of crash_segments. Netherlands: the number that the source gives to the nodes of one junction together, or the node itself. Belgium: made in this dataset, nodes joined by a line of at most 20 m or by a line of a roundabout are one junction (methods/result_junctions.csv)",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the junction",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality of a road at the junction",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "legs",
+      "type": "integer",
+      "description": "Roads that leave the junction. Two lines of one direction each with less than 30 degrees between them count as one leg (the two carriageways of a road). Flanders: a line of a motorway or of a road with separate carriageways counts as a line of one direction",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lines_out",
+      "type": "integer",
+      "description": "Lines of the road network that leave the junction, before carriageways are put together",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "nodes",
+      "type": "integer",
+      "description": "Nodes of the road network in the junction",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "roundabout",
+      "type": "string",
+      "description": "yes when a line of a roundabout touches or lies in the junction. Netherlands: the source numbers most entries of a roundabout as junctions of their own; roundabout_group holds them together",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "roundabout_group",
+      "type": "string",
+      "description": "Junctions that are connected by the lines of one roundabout have the same value here: the lowest junction_id among them. Empty without a roundabout. Take them together before roundabouts are counted",
+      "filled": 0.024,
+      "stored": "string"
+     },
+     {
+      "name": "roads",
+      "type": "string",
+      "description": "Numbers of the roads at the junction, as in road_label, separated by a semicolon. Empty where no road has a number",
+      "filled": 0.037,
+      "stored": "string"
+     },
+     {
+      "name": "highest_manager",
+      "type": "string",
+      "description": "Highest road authority among the legs: state, region, province, municipality or other",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "municipality or other",
+        "province",
+        "region",
+        "state"
+       ]
+      }
+     },
+     {
+      "name": "max_speed_highest",
+      "type": "number",
+      "description": "Highest speed limit of the legs in km/h",
+      "unit": "km/h",
+      "filled": 0.998,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed_lowest",
+      "type": "number",
+      "description": "Lowest speed limit of the legs in km/h",
+      "unit": "km/h",
+      "filled": 0.998,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "built_up_area",
+      "type": "string",
+      "description": "Whether the legs lie inside a built-up area: yes, no, partly. Legs without a value are left out, and it is empty when no leg has one",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "no",
+        "partly",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "first_year",
+      "type": "integer",
+      "description": "First year of the crashes",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "last_year",
+      "type": "integer",
+      "description": "Last year of the crashes",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes at the junction from first_year to last_year. Netherlands: crashes that the source places on a node of the junction. Belgium: crashes that the police recorded at a junction, at the nearest node within 10 m. 0 means no such crash",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "integer",
+      "description": "Of these, crashes with a person killed",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_serious",
+      "type": "integer",
+      "description": "Of these, with a person seriously injured and nobody killed. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_slight",
+      "type": "integer",
+      "description": "Of these, with slight injuries only. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "integer",
+      "description": "Netherlands: crashes with damage only",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_pedestrian_or_bicycle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a pedestrian or a cyclist",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Source of the road network",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the middle of the nodes (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 2,
+       "maximum": 16
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the same point (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 47,
+       "maximum": 56
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "junction_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "catalogue",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_junctions/NL.parquet",
+   "bytes": 11064656,
+   "hash": "sha256:db4a6e649232772657cdc498d058eeb111298e438b3ab2ccb2f52dd226791c7b"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_section_segments_be",
+   "type": "table",
+   "path": "data/road_section_segments/BE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "The road segments of each section of road_sections; for Germany the links of the network of the modelled traffic. One row per section and segment.",
+   "rows": 39078,
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key together with segment_id or link_id. The section in road_sections",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "segment_id",
+      "type": "string",
+      "description": "Segment in road_segments (Belgium, Netherlands)",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "link_id",
+      "type": "integer",
+      "description": "Link of the modelled network (Germany), as in the field link_id of crashes. Links of ramps and minor roads are not used",
+      "filled": 0,
+      "stored": "int64"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "uniqueKeys": [
+     [
+      "section_id",
+      "segment_id",
+      "link_id"
+     ]
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_be",
+       "fields": [
+        "section_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "segment_id"
+      ],
+      "reference": {
+       "resource": "road_segments_be",
+       "fields": [
+        "segment_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_segments/BE.parquet",
+   "bytes": 275464,
+   "hash": "sha256:3913e8d81deb3db4f1f59033865a8f0aa5e8d3e8dd5fd8a2220b902affbe60fa"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_section_segments_nl",
+   "type": "table",
+   "path": "data/road_section_segments/NL.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "The road segments of each section of road_sections; for Germany the links of the network of the modelled traffic. One row per section and segment.",
+   "rows": 13113,
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key together with segment_id or link_id. The section in road_sections",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "segment_id",
+      "type": "string",
+      "description": "Segment in road_segments (Belgium, Netherlands)",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "link_id",
+      "type": "integer",
+      "description": "Link of the modelled network (Germany), as in the field link_id of crashes. Links of ramps and minor roads are not used",
+      "filled": 0,
+      "stored": "int64"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "uniqueKeys": [
+     [
+      "section_id",
+      "segment_id",
+      "link_id"
+     ]
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_nl",
+       "fields": [
+        "section_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "segment_id"
+      ],
+      "reference": {
+       "resource": "road_segments_nl",
+       "fields": [
+        "segment_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_segments/NL.parquet",
+   "bytes": 112456,
+   "hash": "sha256:b7ca08ffd25985c318c1d81254085cc6fa6d623fad8aeb155409a215f259e4bd"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_section_segments_de",
+   "type": "table",
+   "path": "data/road_section_segments/DE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "The road segments of each section of road_sections; for Germany the links of the network of the modelled traffic. One row per section and segment.",
+   "rows": 16287,
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key together with segment_id or link_id. The section in road_sections",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "segment_id",
+      "type": "string",
+      "description": "Segment in road_segments (Belgium, Netherlands)",
+      "filled": 0,
+      "stored": "string"
+     },
+     {
+      "name": "link_id",
+      "type": "integer",
+      "description": "Link of the modelled network (Germany), as in the field link_id of crashes. Links of ramps and minor roads are not used",
+      "filled": 1,
+      "stored": "int64",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "uniqueKeys": [
+     [
+      "section_id",
+      "segment_id",
+      "link_id"
+     ]
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_de",
+       "fields": [
+        "section_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "link_id"
+      ],
+      "reference": {
+       "resource": "links_de",
+       "fields": [
+        "link_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_segments/DE.parquet",
+   "bytes": 80714,
+   "hash": "sha256:1ed87164bedd689a4fb9eb53bb8ab35b1391bfbe2e534b83d11e0d05f50cfe98"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_section_years_be",
+   "type": "table",
+   "path": "data/road_section_years/BE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A section of road_sections and a year, with the volume and the crashes of that year. Every section has a row for every year of the crash file, so a year without a crash has the value 0. An empty volume means that the source gives none for that year. Counts of crashes and volumes only, no model.",
+   "rows": 68049,
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key together with year. The section in road_sections",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "vehicles_per_day",
+      "type": "number",
+      "description": "Motor vehicles per day in the directions of the section, from traffic_per_year. For two counting places on one line the sum of both",
+      "unit": "vehicles per day",
+      "filled": 0.117,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "number",
+      "description": "Heavy vehicles per day in the same directions. The definition differs between the countries, and some Dutch values hold for working days: see heavy_definition, heavy_basis and attention in traffic_per_year",
+      "unit": "vehicles per day",
+      "filled": 0.117,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "million_vehicle_km",
+      "type": "number",
+      "description": "Vehicle kilometres on the section in the year, in millions: vehicles per day x days of the year x length",
+      "unit": "million vehicle kilometres",
+      "filled": 0.117,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "How the volume was obtained, as in traffic_per_year; empty where a section with two counting places has no volume of both. Choose observed volumes (and permanent counters) for research on changes over time",
+      "filled": 0.117,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "corrected by the road manager",
+        "derived from other counters by the road manager",
+        "model of the road manager",
+        "observed",
+        "observed, calculated by the source",
+        "permanent counter",
+        "published by the source",
+        "the two directions differ"
+       ]
+      }
+     },
+     {
+      "name": "series",
+      "type": "string",
+      "description": "Netherlands, state roads: the group of years that can be compared. The source changed its network or method in 2016, 2020 and 2024",
+      "filled": 0,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "2016 to 2019",
+        "2020 to 2023",
+        "2024 and later"
+       ]
+      }
+     },
+     {
+      "name": "months_used",
+      "type": "number",
+      "description": "Verkeerscentrum: number of months in the volume",
+      "unit": "month",
+      "filled": 0.117,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 12
+      }
+     },
+     {
+      "name": "value_plausible",
+      "type": "string",
+      "description": "yes, doubtful, no, or empty when not tested, as in traffic_per_year. For two counting places the worse of the two",
+      "filled": 0.117,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "doubtful",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "heavy_plausible",
+      "type": "string",
+      "description": "The same for the heavy vehicles",
+      "filled": 0.117,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "doubtful",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "jump_check",
+      "type": "string",
+      "description": "Whether the volume differs from the years beside it, as in traffic_per_year",
+      "filled": 0.117,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no jump",
+        "one method",
+        "two methods"
+       ]
+      }
+     },
+     {
+      "name": "jump_nearby",
+      "type": "string",
+      "description": "For a jump: whether a nearby counting place has the same change, as in traffic_per_year",
+      "filled": 0.001,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes, fatal ones included. Belgium: crashes whose nearest road segment belongs to the section, also those at junctions (injury_at_junction). Netherlands: crashes whose segment belongs to the section; crashes that the source places on a junction have no segment and are not in it. Germany: crashes whose link belongs to it (field link_id of crashes, at most 30 m). Empty where the crash file of a German state does not hold the year",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "integer",
+      "description": "Of these, crashes with a person killed",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_serious",
+      "type": "integer",
+      "description": "Of these, crashes with a person seriously injured and nobody killed. Empty for the Netherlands, whose file does not give it",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_slight",
+      "type": "integer",
+      "description": "Of these, crashes with slight injuries only. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "integer",
+      "description": "Netherlands: crashes with damage only",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_one_vehicle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with one vehicle and no other road user: collision with an object, off the road, or a fall. From the class collision of each source, so the definition differs a little between the countries",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_rear_end",
+      "type": "integer",
+      "description": "Of the injury crashes, rear-end collisions. Belgium: with chain collisions. Germany: collision with a vehicle that moves ahead or waits",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_type_unknown",
+      "type": "integer",
+      "description": "Of the injury crashes, those whose type of collision the source does not give or calls other",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_lorry",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a lorry. Empty for Germany in 2017, when the source did not give it",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_pedestrian_or_bicycle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a pedestrian or a cyclist",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_segment_certain",
+      "type": "integer",
+      "description": "Belgium and the Netherlands: of the injury crashes, those whose segment is certain (field certain of crash_segments)",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_at_junction",
+      "type": "integer",
+      "description": "Belgium: of the injury crashes, those that the police recorded at a junction and that lie within 10 m of a node (junction_id in crash_segments). Nearly all of them are also in road_junctions, so do not add the two tables. Leave them out before a comparison with the Dutch sections, which hold no crash at a junction",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "section_id",
+     "year"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_be",
+       "fields": [
+        "section_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_years/BE.parquet",
+   "bytes": 295647,
+   "hash": "sha256:b83b690fa40a5e804350d06861e30dcc2ef4d1bb0c40ec4aa139e5819e8dcd3e"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_section_years_nl",
+   "type": "table",
+   "path": "data/road_section_years/NL.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A section of road_sections and a year, with the volume and the crashes of that year. Every section has a row for every year of the crash file, so a year without a crash has the value 0. An empty volume means that the source gives none for that year. Counts of crashes and volumes only, no model.",
+   "rows": 47200,
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key together with year. The section in road_sections",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "vehicles_per_day",
+      "type": "number",
+      "description": "Motor vehicles per day in the directions of the section, from traffic_per_year. For two counting places on one line the sum of both",
+      "unit": "vehicles per day",
+      "filled": 0.777,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "number",
+      "description": "Heavy vehicles per day in the same directions. The definition differs between the countries, and some Dutch values hold for working days: see heavy_definition, heavy_basis and attention in traffic_per_year",
+      "unit": "vehicles per day",
+      "filled": 0.71,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "million_vehicle_km",
+      "type": "number",
+      "description": "Vehicle kilometres on the section in the year, in millions: vehicles per day x days of the year x length",
+      "unit": "million vehicle kilometres",
+      "filled": 0.777,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "How the volume was obtained, as in traffic_per_year; empty where a section with two counting places has no volume of both. Choose observed volumes (and permanent counters) for research on changes over time",
+      "filled": 0.777,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "corrected by the road manager",
+        "derived from other counters by the road manager",
+        "model of the road manager",
+        "observed",
+        "observed, calculated by the source",
+        "permanent counter",
+        "published by the source",
+        "the two directions differ"
+       ]
+      }
+     },
+     {
+      "name": "series",
+      "type": "string",
+      "description": "Netherlands, state roads: the group of years that can be compared. The source changed its network or method in 2016, 2020 and 2024",
+      "filled": 0.653,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "2016 to 2019",
+        "2020 to 2023",
+        "2024 and later"
+       ]
+      }
+     },
+     {
+      "name": "months_used",
+      "type": "number",
+      "description": "Verkeerscentrum: number of months in the volume",
+      "unit": "month",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 12
+      }
+     },
+     {
+      "name": "value_plausible",
+      "type": "string",
+      "description": "yes, doubtful, no, or empty when not tested, as in traffic_per_year. For two counting places the worse of the two",
+      "filled": 0.711,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "doubtful",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "heavy_plausible",
+      "type": "string",
+      "description": "The same for the heavy vehicles",
+      "filled": 0.701,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "doubtful",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "jump_check",
+      "type": "string",
+      "description": "Whether the volume differs from the years beside it, as in traffic_per_year",
+      "filled": 0.739,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no jump",
+        "one method",
+        "two methods"
+       ]
+      }
+     },
+     {
+      "name": "jump_nearby",
+      "type": "string",
+      "description": "For a jump: whether a nearby counting place has the same change, as in traffic_per_year",
+      "filled": 0.005,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes, fatal ones included. Belgium: crashes whose nearest road segment belongs to the section, also those at junctions (injury_at_junction). Netherlands: crashes whose segment belongs to the section; crashes that the source places on a junction have no segment and are not in it. Germany: crashes whose link belongs to it (field link_id of crashes, at most 30 m). Empty where the crash file of a German state does not hold the year",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "integer",
+      "description": "Of these, crashes with a person killed",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_serious",
+      "type": "integer",
+      "description": "Of these, crashes with a person seriously injured and nobody killed. Empty for the Netherlands, whose file does not give it",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_slight",
+      "type": "integer",
+      "description": "Of these, crashes with slight injuries only. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "integer",
+      "description": "Netherlands: crashes with damage only",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_one_vehicle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with one vehicle and no other road user: collision with an object, off the road, or a fall. From the class collision of each source, so the definition differs a little between the countries",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_rear_end",
+      "type": "integer",
+      "description": "Of the injury crashes, rear-end collisions. Belgium: with chain collisions. Germany: collision with a vehicle that moves ahead or waits",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_type_unknown",
+      "type": "integer",
+      "description": "Of the injury crashes, those whose type of collision the source does not give or calls other",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_lorry",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a lorry. Empty for Germany in 2017, when the source did not give it",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_pedestrian_or_bicycle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a pedestrian or a cyclist",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_segment_certain",
+      "type": "integer",
+      "description": "Belgium and the Netherlands: of the injury crashes, those whose segment is certain (field certain of crash_segments)",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_at_junction",
+      "type": "integer",
+      "description": "Belgium: of the injury crashes, those that the police recorded at a junction and that lie within 10 m of a node (junction_id in crash_segments). Nearly all of them are also in road_junctions, so do not add the two tables. Leave them out before a comparison with the Dutch sections, which hold no crash at a junction",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "section_id",
+     "year"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_nl",
+       "fields": [
+        "section_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_years/NL.parquet",
+   "bytes": 520688,
+   "hash": "sha256:2a8cf660cb86aabebe24773fa68f22d2d1105f8765bc63ec16c87c3b153dd3a1"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_section_years_de",
+   "type": "table",
+   "path": "data/road_section_years/DE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A section of road_sections and a year, with the volume and the crashes of that year. Every section has a row for every year of the crash file, so a year without a crash has the value 0. An empty volume means that the source gives none for that year. Counts of crashes and volumes only, no model.",
+   "rows": 20961,
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key together with year. The section in road_sections",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region of the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 1900,
+       "maximum": 2100
+      }
+     },
+     {
+      "name": "vehicles_per_day",
+      "type": "number",
+      "description": "Motor vehicles per day in the directions of the section, from traffic_per_year. For two counting places on one line the sum of both",
+      "unit": "vehicles per day",
+      "filled": 0.667,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "heavy_per_day",
+      "type": "number",
+      "description": "Heavy vehicles per day in the same directions. The definition differs between the countries, and some Dutch values hold for working days: see heavy_definition, heavy_basis and attention in traffic_per_year",
+      "unit": "vehicles per day",
+      "filled": 0.631,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "million_vehicle_km",
+      "type": "number",
+      "description": "Vehicle kilometres on the section in the year, in millions: vehicles per day x days of the year x length",
+      "unit": "million vehicle kilometres",
+      "filled": 0.667,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "How the volume was obtained, as in traffic_per_year; empty where a section with two counting places has no volume of both. Choose observed volumes (and permanent counters) for research on changes over time",
+      "filled": 0.667,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "corrected by the road manager",
+        "derived from other counters by the road manager",
+        "model of the road manager",
+        "observed",
+        "observed, calculated by the source",
+        "permanent counter",
+        "published by the source",
+        "the two directions differ"
+       ]
+      }
+     },
+     {
+      "name": "series",
+      "type": "string",
+      "description": "Netherlands, state roads: the group of years that can be compared. The source changed its network or method in 2016, 2020 and 2024",
+      "filled": 0,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "2016 to 2019",
+        "2020 to 2023",
+        "2024 and later"
+       ]
+      }
+     },
+     {
+      "name": "months_used",
+      "type": "number",
+      "description": "Verkeerscentrum: number of months in the volume",
+      "unit": "month",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 12
+      }
+     },
+     {
+      "name": "value_plausible",
+      "type": "string",
+      "description": "yes, doubtful, no, or empty when not tested, as in traffic_per_year. For two counting places the worse of the two",
+      "filled": 0.655,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "doubtful",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "heavy_plausible",
+      "type": "string",
+      "description": "The same for the heavy vehicles",
+      "filled": 0.62,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "doubtful",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "jump_check",
+      "type": "string",
+      "description": "Whether the volume differs from the years beside it, as in traffic_per_year",
+      "filled": 0.645,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no jump",
+        "one method",
+        "two methods"
+       ]
+      }
+     },
+     {
+      "name": "jump_nearby",
+      "type": "string",
+      "description": "For a jump: whether a nearby counting place has the same change, as in traffic_per_year",
+      "filled": 0.001,
+      "stored": "string",
+      "constraints": {
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes, fatal ones included. Belgium: crashes whose nearest road segment belongs to the section, also those at junctions (injury_at_junction). Netherlands: crashes whose segment belongs to the section; crashes that the source places on a junction have no segment and are not in it. Germany: crashes whose link belongs to it (field link_id of crashes, at most 30 m). Empty where the crash file of a German state does not hold the year",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_fatal",
+      "type": "integer",
+      "description": "Of these, crashes with a person killed",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_serious",
+      "type": "integer",
+      "description": "Of these, crashes with a person seriously injured and nobody killed. Empty for the Netherlands, whose file does not give it",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_slight",
+      "type": "integer",
+      "description": "Of these, crashes with slight injuries only. Empty for the Netherlands",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "crashes_damage_only",
+      "type": "integer",
+      "description": "Netherlands: crashes with damage only",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_one_vehicle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with one vehicle and no other road user: collision with an object, off the road, or a fall. From the class collision of each source, so the definition differs a little between the countries",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_rear_end",
+      "type": "integer",
+      "description": "Of the injury crashes, rear-end collisions. Belgium: with chain collisions. Germany: collision with a vehicle that moves ahead or waits",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_type_unknown",
+      "type": "integer",
+      "description": "Of the injury crashes, those whose type of collision the source does not give or calls other",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_lorry",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a lorry. Empty for Germany in 2017, when the source did not give it",
+      "unit": "crashes",
+      "filled": 0.854,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_pedestrian_or_bicycle",
+      "type": "integer",
+      "description": "Of the injury crashes, those with a pedestrian or a cyclist",
+      "unit": "crashes",
+      "filled": 0.933,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_segment_certain",
+      "type": "integer",
+      "description": "Belgium and the Netherlands: of the injury crashes, those whose segment is certain (field certain of crash_segments)",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "injury_at_junction",
+      "type": "integer",
+      "description": "Belgium: of the injury crashes, those that the police recorded at a junction and that lie within 10 m of a node (junction_id in crash_segments). Nearly all of them are also in road_junctions, so do not add the two tables. Leave them out before a comparison with the Dutch sections, which hold no crash at a junction",
+      "unit": "crashes",
+      "filled": 0,
+      "stored": "int32",
+      "constraints": {
+       "minimum": 0
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "section_id",
+     "year"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "section_id"
+      ],
+      "reference": {
+       "resource": "road_sections_de",
+       "fields": [
+        "section_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_years/DE.parquet",
+   "bytes": 306659,
+   "hash": "sha256:9aba4915b11df3b003acde5c0d5b2d335e3ed7bd7f18014d2fbeff27cde5616b"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_sections_be",
+   "type": "table",
+   "path": "data/road_sections/BE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A section of a main road with one traffic volume, for research on crashes and traffic. Facts of the other tables side by side and no model. Its years are in road_section_years, its road segments (Germany: links) in road_section_segments. How the extent is known is in basis. Take no_overlap = yes when crashes are added over sections.",
+   "rows": 7561,
+   "sources": [
+    {
+     "title": "Belangrijke wegen met meer dan 3 miljoen voertuigpassages per jaar, reference year 2021",
+     "path": "https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/aee99a80-8c38-5e4a-86e7-99d1fd4d4454"
+    },
+    {
+     "title": "Traffic indicators, volume per segment and month",
+     "path": "https://indicatoren.verkeerscentrum.be"
+    }
+   ],
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key. The counting place (site_id), or the section of the noise maps (volume_id of section_volumes) for the regional roads of Flanders. Dutch sections with two counting places, one per direction, have the lower of the two keys",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region (NUTS 2024, level 3) of the counting place or the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality of the counting place or the section, where the source table has it (Flanders)",
+      "filled": 0.999,
+      "stored": "string"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number as in count_sites or section_volumes",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "road_label",
+      "type": "string",
+      "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "road_kind",
+      "type": "string",
+      "description": "Kind of road. Netherlands: motorway for a number that starts with A, state road, no motorway for the other roads of the state. Belgium: motorway for the network of the Verkeerscentrum, which holds a few main roads that are no motorway by law",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "federal road",
+        "motorway",
+        "provincial road",
+        "regional road",
+        "state road, no motorway"
+       ]
+      }
+     },
+     {
+      "name": "directions",
+      "type": "string",
+      "description": "Directions of travel that the section and its volume hold: one or both",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "both",
+        "one"
+       ]
+      }
+     },
+     {
+      "name": "carriageways",
+      "type": "integer",
+      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int8",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "How the extent of the section is known. The four ways differ in reliability: methods/result_sections.csv",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "drawn by the source",
+        "list of the source",
+        "volume of 2019",
+        "walked from the counter"
+       ]
+      }
+     },
+     {
+      "name": "ends",
+      "type": "string",
+      "description": "For a walked section: why the walk ended on its sides (junction, distance, end of the road), all reasons, separated by a semicolon. The distance counts from the end of the segment of the counting place",
+      "filled": 0,
+      "stored": "string",
+      "separator": "; "
+     },
+     {
+      "name": "length_m",
+      "type": "number",
+      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
+      "unit": "m",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "parts",
+      "type": "integer",
+      "description": "Number of road segments (Germany: links) in the section",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed",
+      "type": "number",
+      "description": "Speed limit in km/h that holds on the longest part of the section with a known limit. Germany: the limit in OpenStreetMap, empty where the map gives no number, as on motorways without a general limit",
+      "unit": "km/h",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed_known",
+      "type": "number",
+      "description": "Share of the length with a known speed limit (0 to 1)",
+      "unit": "share, 0 to 1",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "lanes",
+      "type": "number",
+      "description": "Number of lanes that holds on the longest part, as in road_segments. Empty for Germany",
+      "unit": "number",
+      "filled": 0.941,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lanes_known",
+      "type": "number",
+      "description": "Share of the length with a known number of lanes (0 to 1)",
+      "unit": "share, 0 to 1",
+      "filled": 0.941,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "width_m",
+      "type": "number",
+      "description": "Mean width of the carriageway in metres over the parts with a width, weighted by length",
+      "unit": "m",
+      "filled": 0.933,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "built_up_share",
+      "type": "number",
+      "description": "Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value",
+      "unit": "share, 0 to 1",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "volume_2019",
+      "type": "number",
+      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections",
+      "unit": "vehicles per day",
+      "filled": 0.881,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "years_with_volume",
+      "type": "integer",
+      "description": "Number of years of road_section_years with a volume. 0 for the regional roads of Flanders, which have volume_2019 instead, and for 111 sections in Germany and one in Belgium whose counters have no volume in these years",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes on the section in all years of road_section_years together",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Counting place of the volume",
+      "filled": 0.119,
+      "stored": "string"
+     },
+     {
+      "name": "site_id_2",
+      "type": "string",
+      "description": "Netherlands: second counting place, for the other direction of the same line",
+      "filled": 0,
+      "stored": "string"
+     },
+     {
+      "name": "no_overlap",
+      "type": "string",
+      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Source of the volume. The crashes come from the source of the table crashes",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the counting place or the middle of the section (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 2,
+       "maximum": 16
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the same point (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 47,
+       "maximum": 56
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "section_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "site_id"
+      ],
+      "reference": {
+       "resource": "count_sites_be",
+       "fields": [
+        "site_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "catalogue",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_sections/BE.parquet",
+   "bytes": 306814,
+   "hash": "sha256:ccfbf4d09e504eb44c3af47a4b5843e47fa691f6b98d10e694697a6f918a6f1b"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_sections_nl",
+   "type": "table",
+   "path": "data/road_sections/NL.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A section of a main road with one traffic volume, for research on crashes and traffic. Facts of the other tables side by side and no model. Its years are in road_section_years, its road segments (Germany: links) in road_section_segments. How the extent is known is in basis. Take no_overlap = yes when crashes are added over sections.",
+   "rows": 4720,
+   "sources": [
+    {
+     "title": "Verkeersintensiteiten provinciale wegen Flevoland",
+     "path": "https://data.overheid.nl/dataset/49261-verkeersintensiteiten-provinciale-wegen-flevoland"
+    },
+    {
+     "title": "Verkeersintensiteit op provinciale wegen (B22)",
+     "path": "https://services.geodataoverijssel.nl/geoserver/B22_wegen/wfs"
+    },
+    {
+     "title": "INWEVA 2012 to 2025",
+     "path": "https://downloads.rijkswaterstaatdata.nl/inweva/"
+    },
+    {
+     "title": "Verkeersintensiteiten, both directions, working day",
+     "path": "https://services.geodata-utrecht.nl/geoserver/v01_1_mobiliteit/wfs"
+    },
+    {
+     "title": "Verkeerstellingen, points and road sections",
+     "path": "https://opengeodata.zeeland.nl/geoserver/Infra/wfs"
+    },
+    {
+     "title": "Traffic volumes on provincial roads",
+     "path": "https://geodata.zuid-holland.nl/geoserver/verkeer/wfs"
+    }
+   ],
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key. The counting place (site_id), or the section of the noise maps (volume_id of section_volumes) for the regional roads of Flanders. Dutch sections with two counting places, one per direction, have the lower of the two keys",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region (NUTS 2024, level 3) of the counting place or the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality of the counting place or the section, where the source table has it (Flanders)",
+      "filled": 0,
+      "stored": "string"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number as in count_sites or section_volumes",
+      "filled": 0.999,
+      "stored": "string"
+     },
+     {
+      "name": "road_label",
+      "type": "string",
+      "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number",
+      "filled": 0.999,
+      "stored": "string"
+     },
+     {
+      "name": "road_kind",
+      "type": "string",
+      "description": "Kind of road. Netherlands: motorway for a number that starts with A, state road, no motorway for the other roads of the state. Belgium: motorway for the network of the Verkeerscentrum, which holds a few main roads that are no motorway by law",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "federal road",
+        "motorway",
+        "provincial road",
+        "regional road",
+        "state road, no motorway"
+       ]
+      }
+     },
+     {
+      "name": "directions",
+      "type": "string",
+      "description": "Directions of travel that the section and its volume hold: one or both",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "both",
+        "one"
+       ]
+      }
+     },
+     {
+      "name": "carriageways",
+      "type": "integer",
+      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int8",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "How the extent of the section is known. The four ways differ in reliability: methods/result_sections.csv",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "drawn by the source",
+        "list of the source",
+        "volume of 2019",
+        "walked from the counter"
+       ]
+      }
+     },
+     {
+      "name": "ends",
+      "type": "string",
+      "description": "For a walked section: why the walk ended on its sides (junction, distance, end of the road), all reasons, separated by a semicolon. The distance counts from the end of the segment of the counting place",
+      "filled": 0.245,
+      "stored": "string",
+      "separator": "; "
+     },
+     {
+      "name": "length_m",
+      "type": "number",
+      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
+      "unit": "m",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "parts",
+      "type": "integer",
+      "description": "Number of road segments (Germany: links) in the section",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed",
+      "type": "number",
+      "description": "Speed limit in km/h that holds on the longest part of the section with a known limit. Germany: the limit in OpenStreetMap, empty where the map gives no number, as on motorways without a general limit",
+      "unit": "km/h",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed_known",
+      "type": "number",
+      "description": "Share of the length with a known speed limit (0 to 1)",
+      "unit": "share, 0 to 1",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "lanes",
+      "type": "number",
+      "description": "Number of lanes that holds on the longest part, as in road_segments. Empty for Germany",
+      "unit": "number",
+      "filled": 0.978,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lanes_known",
+      "type": "number",
+      "description": "Share of the length with a known number of lanes (0 to 1)",
+      "unit": "share, 0 to 1",
+      "filled": 0.978,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "width_m",
+      "type": "number",
+      "description": "Mean width of the carriageway in metres over the parts with a width, weighted by length",
+      "unit": "m",
+      "filled": 0.956,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "built_up_share",
+      "type": "number",
+      "description": "Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value",
+      "unit": "share, 0 to 1",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "volume_2019",
+      "type": "number",
+      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections",
+      "unit": "vehicles per day",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "years_with_volume",
+      "type": "integer",
+      "description": "Number of years of road_section_years with a volume. 0 for the regional roads of Flanders, which have volume_2019 instead, and for 111 sections in Germany and one in Belgium whose counters have no volume in these years",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes on the section in all years of road_section_years together",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Counting place of the volume",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "site_id_2",
+      "type": "string",
+      "description": "Netherlands: second counting place, for the other direction of the same line",
+      "filled": 0.053,
+      "stored": "string"
+     },
+     {
+      "name": "no_overlap",
+      "type": "string",
+      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Source of the volume. The crashes come from the source of the table crashes",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the counting place or the middle of the section (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 2,
+       "maximum": 16
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the same point (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 47,
+       "maximum": 56
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "section_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "site_id"
+      ],
+      "reference": {
+       "resource": "count_sites_nl",
+       "fields": [
+        "site_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "site_id_2"
+      ],
+      "reference": {
+       "resource": "count_sites_nl",
+       "fields": [
+        "site_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "catalogue",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_sections/NL.parquet",
+   "bytes": 212144,
+   "hash": "sha256:46612fed8b1df33c6a6aa77d77e2840364fdfcd3f0a432d7a6439f6766f4a3e1"
+  },
+  {
+   "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
+   "name": "road_sections_de",
+   "type": "table",
+   "path": "data/road_sections/DE.parquet",
+   "format": "parquet",
+   "mediatype": "application/vnd.apache.parquet",
+   "description": "A section of a main road with one traffic volume, for research on crashes and traffic. Facts of the other tables side by side and no model. Its years are in road_section_years, its road segments (Germany: links) in road_section_segments. How the extent is known is in basis. Take no_overlap = yes when crashes are added over sections.",
+   "rows": 2329,
+   "sources": [
+    {
+     "title": "Automatic traffic counts, series 2003 to 2025",
+     "path": "https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/zaehl_node.html"
+    }
+   ],
+   "schema": {
+    "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+    "fields": [
+     {
+      "name": "section_id",
+      "type": "string",
+      "description": "Key. The counting place (site_id), or the section of the noise maps (volume_id of section_volumes) for the regional roads of Flanders. Dutch sections with two counting places, one per direction, have the lower of the two keys",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "unique": true
+      }
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country: BE, NL, DE",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "BE",
+        "NL",
+        "DE"
+       ]
+      }
+     },
+     {
+      "name": "nuts3",
+      "type": "string",
+      "description": "Region (NUTS 2024, level 3) of the counting place or the section",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality of the counting place or the section, where the source table has it (Flanders)",
+      "filled": 0,
+      "stored": "string"
+     },
+     {
+      "name": "road",
+      "type": "string",
+      "description": "Road number as in count_sites or section_volumes",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "road_label",
+      "type": "string",
+      "description": "One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "road_kind",
+      "type": "string",
+      "description": "Kind of road. Netherlands: motorway for a number that starts with A, state road, no motorway for the other roads of the state. Belgium: motorway for the network of the Verkeerscentrum, which holds a few main roads that are no motorway by law",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "federal road",
+        "motorway",
+        "provincial road",
+        "regional road",
+        "state road, no motorway"
+       ]
+      }
+     },
+     {
+      "name": "directions",
+      "type": "string",
+      "description": "Directions of travel that the section and its volume hold: one or both",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "both",
+        "one"
+       ]
+      }
+     },
+     {
+      "name": "carriageways",
+      "type": "integer",
+      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int8",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "How the extent of the section is known. The four ways differ in reliability: methods/result_sections.csv",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "drawn by the source",
+        "list of the source",
+        "volume of 2019",
+        "walked from the counter"
+       ]
+      }
+     },
+     {
+      "name": "ends",
+      "type": "string",
+      "description": "For a walked section: why the walk ended on its sides (junction, distance, end of the road), all reasons, separated by a semicolon. The distance counts from the end of the segment of the counting place",
+      "filled": 1,
+      "stored": "string",
+      "separator": "; ",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "length_m",
+      "type": "number",
+      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
+      "unit": "m",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "parts",
+      "type": "integer",
+      "description": "Number of road segments (Germany: links) in the section",
+      "unit": "number",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed",
+      "type": "number",
+      "description": "Speed limit in km/h that holds on the longest part of the section with a known limit. Germany: the limit in OpenStreetMap, empty where the map gives no number, as on motorways without a general limit",
+      "unit": "km/h",
+      "filled": 0.62,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "max_speed_known",
+      "type": "number",
+      "description": "Share of the length with a known speed limit (0 to 1)",
+      "unit": "share, 0 to 1",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "lanes",
+      "type": "number",
+      "description": "Number of lanes that holds on the longest part, as in road_segments. Empty for Germany",
+      "unit": "number",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lanes_known",
+      "type": "number",
+      "description": "Share of the length with a known number of lanes (0 to 1)",
+      "unit": "share, 0 to 1",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "width_m",
+      "type": "number",
+      "description": "Mean width of the carriageway in metres over the parts with a width, weighted by length",
+      "unit": "m",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "built_up_share",
+      "type": "number",
+      "description": "Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value",
+      "unit": "share, 0 to 1",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0,
+       "maximum": 1
+      }
+     },
+     {
+      "name": "volume_2019",
+      "type": "number",
+      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections",
+      "unit": "vehicles per day",
+      "filled": 0,
+      "stored": "double",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "years_with_volume",
+      "type": "integer",
+      "description": "Number of years of road_section_years with a volume. 0 for the regional roads of Flanders, which have volume_2019 instead, and for 111 sections in Germany and one in Belgium whose counters have no volume in these years",
+      "filled": 1,
+      "stored": "int16",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "crashes_injury",
+      "type": "integer",
+      "description": "Injury crashes on the section in all years of road_section_years together",
+      "unit": "crashes",
+      "filled": 1,
+      "stored": "int32",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "site_id",
+      "type": "string",
+      "description": "Counting place of the volume",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "site_id_2",
+      "type": "string",
+      "description": "Netherlands: second counting place, for the other direction of the same line",
+      "filled": 0,
+      "stored": "string"
+     },
+     {
+      "name": "no_overlap",
+      "type": "string",
+      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "no",
+        "yes"
+       ]
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Source of the volume. The crashes come from the source of the table crashes",
+      "filled": 1,
+      "stored": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude of the counting place or the middle of the section (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 2,
+       "maximum": 16
+      }
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude of the same point (WGS 84)",
+      "unit": "degree (WGS 84)",
+      "filled": 1,
+      "stored": "double",
+      "constraints": {
+       "required": true,
+       "minimum": 47,
+       "maximum": 56
+      }
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "section_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "nuts3"
+      ],
+      "reference": {
+       "resource": "regions",
+       "fields": [
+        "nuts3"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "site_id"
+      ],
+      "reference": {
+       "resource": "count_sites_de",
+       "fields": [
+        "site_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "catalogue",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   },
+   "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_sections/DE.parquet",
+   "bytes": 103386,
+   "hash": "sha256:697c1b4e9c64cd462e986d26edb85ede3ae75854a32d2a6a5aee44943dd76d07"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -33606,7 +37162,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The values of all fields with a fixed list of values, with their meaning.",
-   "rows": 1955,
+   "rows": 2007,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -33650,7 +37206,7 @@
       "name": "rows_BE",
       "type": "integer",
       "description": "Rows of Belgium with this value. Empty when the table has no file for Belgium",
-      "filled": 0.911,
+      "filled": 0.913,
       "constraints": {
        "minimum": 0
       }
@@ -33659,7 +37215,7 @@
       "name": "rows_NL",
       "type": "integer",
       "description": "Rows of the Netherlands with this value",
-      "filled": 0.862,
+      "filled": 0.866,
       "constraints": {
        "minimum": 0
       }
@@ -33668,7 +37224,7 @@
       "name": "rows_DE",
       "type": "integer",
       "description": "Rows of Germany with this value",
-      "filled": 0.575,
+      "filled": 0.582,
       "constraints": {
        "minimum": 0
       }
@@ -33684,8 +37240,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/code_lists.csv",
-   "bytes": 182441,
-   "hash": "sha256:53eb41c95fc1253b3f47b07e9f50cefc08b2a6d7df663fa2957c7ca3786701d1"
+   "bytes": 188056,
+   "hash": "sha256:6d29e1ea94e1309bcf54e430e751eff255f06bedfd23c8bbbfd5a473151e3eea"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -33696,7 +37252,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Origin, reliability and known errors of each field.",
-   "rows": 1219,
+   "rows": 1294,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -33767,7 +37323,7 @@
       "name": "coverage_note",
       "type": "string",
       "description": "What the field covers",
-      "filled": 0.451
+      "filled": 0.43
      }
     ],
     "missingValues": [
@@ -33781,8 +37337,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/FIELD_QUALITY.csv",
-   "bytes": 265197,
-   "hash": "sha256:bb04214a1d7c738d6f211457ca47e7ae0e69cb486f58faac60c625063f77fe40"
+   "bytes": 278216,
+   "hash": "sha256:5c0318919b18778769311d4ab422db808ab9d80a2a8a71d9f4dccb4342535456"
   }
  ],
  "licenses": [

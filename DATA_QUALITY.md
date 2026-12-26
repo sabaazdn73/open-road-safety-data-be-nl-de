@@ -1,18 +1,18 @@
 # Quality of the data
 
-What was measured on the files of version 1.8.0. The order is that of the elements of quality of ISO 19157, the standard for the quality of geographic data. This is a report of the maintainer and not a certificate of a third party. The results are written by code/quality_report.py; one row per measure, table and country is in [compiled/data_quality.csv](compiled/data_quality.csv). What a user has to know before a figure is used is in [LIMITS.md](LIMITS.md), and the same per field in [FIELD_QUALITY.csv](FIELD_QUALITY.csv).
+What was measured on the files of version 2.0.0. The order is that of the elements of quality of ISO 19157, the standard for the quality of geographic data. This is a report of the maintainer and not a certificate of a third party. The results are written by code/quality_report.py; one row per measure, table and country is in [compiled/data_quality.csv](compiled/data_quality.csv). What a user has to know before a figure is used is in [LIMITS.md](LIMITS.md), and the same per field in [FIELD_QUALITY.csv](FIELD_QUALITY.csv).
 
 ## Result in short
 
 | Element | Measure | Result |
 |---|---|---|
-| Completeness, commission | rows whose key occurs more than once in its file | 0 of 17,229,722 |
+| Completeness, commission | rows whose key occurs more than once in its file | 0 of 18,162,983 |
 | Completeness, omission | injury crashes against the official totals | Belgium 100.0% (2017 to 2025), Germany 88.5% to 92.4% (2020 to 2025) |
-| Logical consistency, concept | tables with the same fields in the same order in each country | 21 of 21 |
-| Logical consistency, domain | filled cells outside their list of values, limits or form, in the fields that have such a rule | 0 of 251,602,824 |
-| Logical consistency, format | blank text, spaces at the ends, control characters, letters that the source lost | 85 of 346,871,268 |
-| Logical consistency, relations | references between tables without a target, over all 186 relations | 10,577 of 32,623,209, all in the 7 relations of the table below |
-| Logical consistency, topology | places outside the rectangle around the country | 0 of 13,988,122 |
+| Logical consistency, concept | tables with the same fields in the same order in each country | 25 of 25 |
+| Logical consistency, domain | filled cells outside their list of values, limits or form, in the fields that have such a rule | 0 of 266,842,416 |
+| Logical consistency, format | blank text, spaces at the ends, control characters, letters that the source lost | 85 of 365,678,617 |
+| Logical consistency, relations | references between tables without a target, over all 218 relations | 177,734 of 35,045,643, all in the 10 relations of the table below |
+| Logical consistency, topology | places outside the rectangle around the country | 0 of 14,716,695 |
 | Positional accuracy | distances between two files | see the table below |
 | Thematic accuracy | the same quantity in two files | see the table below |
 | Temporal quality | works with a period that cannot be right or used | 3,752 of 762,107, marked |
@@ -30,7 +30,10 @@ Each of these rows is usable without the relation.
 | street_counts | BE | site_id | count_sites_be | 41 | 1,598 |
 | street_counts | NL | site_id | count_sites_nl | 5 | 214 |
 | street_counts | DE | site_id | count_sites_de | 6 | 288 |
+| crash_segments | BE | junction_group | road_junctions_be | 147 | 74,183 |
+| crash_segments | NL | junction_group | road_junctions_nl | 30,948 | 268,986 |
 | transport_routes | BE | segment_id | road_segments_be | 8,214 | 67,974 |
+| cycle_path_condition | BE | section_id | road_sections_be | 136,062 | 136,062 |
 | clusters/bridge_segments | BE | segment_id | road_segments_be | 2,309 | 11,728 |
 
 - transport_routes: the source names segments of another state of the road register. The records keep their line, network and limits.
@@ -102,8 +105,8 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | traffic_per_year | NL | 128,223 | 100.0% | 0 | 0 | 0 in 5 |
 | traffic_per_year | DE | 43,490 | 100.0% | 0 | 0 | 0 in 4 |
 | traffic_loads | DE | 32,908 | by join | 0 | 0 | 0 in 3 |
-| crash_segments | BE | 247,727 | by join | 0 | 0 | 0 in 3 |
-| crash_segments | NL | 944,152 | by join | 0 | 0 | 0 in 3 |
+| crash_segments | BE | 247,727 | by join | 0 | 0 | 147 in 4 |
+| crash_segments | NL | 944,152 | by join | 0 | 0 | 30,948 in 4 |
 | count_site_segments | BE | 3,906 | by join | 0 | 0 | 0 in 3 |
 | count_site_segments | NL | 21,671 | by join | 0 | 0 | 0 in 3 |
 | road_stretches | NL | 28,442 | 100.0% | 0 | 0 | 0 in 3 |
@@ -112,7 +115,7 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | road_segments | NL | 1,676,590 | 100.0% | 0 | 0 | 0 in 2 |
 | transport_routes | BE | 111,043 | 100.0% | 0 | 0 | 8,214 in 3 |
 | cycle_paths | BE | 60,229 | 100.0% | 0 | 0 | 0 in 2 |
-| cycle_path_condition | BE | 136,062 | 100.0% | 0 | 0 | 0 in 2 |
+| cycle_path_condition | BE | 136,062 | 100.0% | 0 | 0 | 136,062 in 3 |
 | road_features | BE | 45,100 | 100.0% | 0 | 0 | 0 in 2 |
 | road_features | NL | 18,913 | 100.0% | 0 | 0 | 0 in 2 |
 | structures | BE | 191 | 100.0% | 0 | 0 | 0 in 2 |
@@ -120,6 +123,17 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | reference_points | BE | 93,644 | 100.0% | 0 | 0 | 0 in 2 |
 | bridge_outlines | BE | 5,495 | 100.0% | 0 | 0 | 0 in 4 |
 | bridge_outlines | NL | 5,612 | 100.0% | 0 | 0 | 0 in 4 |
+| road_junctions | BE | 239,517 | 100.0% | 0 | 0 | 0 in 2 |
+| road_junctions | NL | 474,446 | 100.0% | 0 | 0 | 0 in 2 |
+| road_section_segments | BE | 39,078 | by join | 0 | 0 | 0 in 3 |
+| road_section_segments | NL | 13,113 | by join | 0 | 0 | 0 in 3 |
+| road_section_segments | DE | 16,287 | by join | 0 | 0 | 0 in 3 |
+| road_section_years | BE | 68,049 | by join | 0 | 0 | 0 in 2 |
+| road_section_years | NL | 47,200 | by join | 0 | 0 | 0 in 2 |
+| road_section_years | DE | 20,961 | by join | 0 | 0 | 0 in 2 |
+| road_sections | BE | 7,561 | 100.0% | 0 | 0 | 0 in 3 |
+| road_sections | NL | 4,720 | 100.0% | 0 | 0 | 0 in 4 |
+| road_sections | DE | 2,329 | 100.0% | 0 | 0 | 0 in 3 |
 | section_volume_segments | BE | 49,266 | by join | 0 | 0 | 0 in 3 |
 | clusters/bridges | BE | 5,738 | 100.0% | 0 | 0 | 0 in 4 |
 | clusters/bridges | NL | 7,144 | 100.0% | 0 | 0 | 0 in 4 |
@@ -163,7 +177,7 @@ Netherlands, crashes: the source places a crash on an object of the road network
 | traffic volume, Netherlands | volume of a place against its own year before, within 25% | 112,450 | 90.9% | a real change counts as a difference as well |
 | traffic volume, Germany | volume of a place against its own year before, within 25% | 29,309 | 98.0% | a real change counts as a difference as well |
 
-[FIELD_QUALITY.csv](FIELD_QUALITY.csv) gives the evidence per field. Its 1,219 rows have these levels: registered 656, derived 408, indicative 90, confirmed 65. The levels are explained in [RESEARCH_USE.md](RESEARCH_USE.md#reliability-of-a-field).
+[FIELD_QUALITY.csv](FIELD_QUALITY.csv) gives the evidence per field. Its 1,294 rows have these levels: registered 675, derived 462, indicative 92, confirmed 65. The levels are explained in [RESEARCH_USE.md](RESEARCH_USE.md#reliability-of-a-field).
 
 Values that look wrong are marked and not changed. Filter on these fields first:
 
@@ -194,6 +208,10 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 | road_segments | NL | speed_plausible | no 8 | 1,676,590 |
 | road_segments | NL | width_plausible | no 1,547 | 1,676,590 |
 | road_segments | NL | limits_plausible | no 18 | 1,676,590 |
+| road_section_years | NL | value_plausible | doubtful 68 | 47,200 |
+| road_section_years | NL | heavy_plausible | doubtful 77 | 47,200 |
+| road_section_years | DE | value_plausible | doubtful 5 | 20,961 |
+| road_section_years | DE | heavy_plausible | doubtful 5 | 20,961 |
 | clusters/bridges | DE | position_doubtful | yes 35 | 41,509 |
 
 ## Time

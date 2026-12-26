@@ -1,0 +1,6 @@
+country,cls,true,found,sd,cover95,corrected,sd_corrected,cover95_corrected
+DE,motorway,1.0,0.8825,0.1171,0.8033,1.0096,0.134,0.9133
+DE,motorway,0.5,0.4281,0.1169,0.8933,0.492,0.1342,0.9233
+BE,motorway,1.0,0.8894,0.1786,0.8433,1.0084,0.2087,0.8833
+DE,"outside, one carriageway",1.0,0.9423,0.1227,0.8933,1.0043,0.1315,0.9367
+NL,motorway,1.0,0.7454,0.4247,0.8667,1.0004,0.573,0.92

@@ -7,7 +7,7 @@ Other regions: python 1_compare_injury_crashes.py BE21 NL41 (codes of NUTS 2024,
 import os, sys
 import pandas as pd
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')      # the files of this clone, when they are there. Else by address, with the tag of the version, so that the numbers stay the same
-BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/')
+BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/')
 REGIONS = {'BE22': 'Limburg (BE)', 'NL42': 'Limburg (NL)'}
 if sys.argv[1:]: g = pd.read_csv(BASE + 'data/region_groups.csv').set_index('code').name; REGIONS = {k: f'{g.get(k, k)} ({k})' for k in sys.argv[1:]}
 
@@ -32,4 +32,4 @@ for k, d in data.items():
           f'crashes with known road users (unknown in {100 - 100 * len(known) / n:.0f}%); no coordinates: {(d.location_level.astype(str) == "none").sum()}')
 print('\nRead with care: the files do not explain why the number of injury crashes per fatal crash differs this much between them.\n'
       'Do not read a difference in injury crashes between the two countries as a difference in safety.')
-print('Sources: Statbel, CC BY 4.0; Rijkswaterstaat (BRON), CC0. Dataset: https://doi.org/10.5281/zenodo.25568485, version 1.8.0')
+print('Sources: Statbel, CC BY 4.0; Rijkswaterstaat (BRON), CC0. Dataset: https://doi.org/10.5281/zenodo.25568485, version 2.0.0')

@@ -11,7 +11,8 @@ Contents: [From the sources to the tables](#from-the-sources-to-the-tables), [Ta
         |  code/bridges.py, crashes.py, works.py, gipod.py, counts.py, network.py, other_tables.py, add_reference_points.py,
         |  add_roads.py, add_points.py, add_counts.py, add_ramps.py, add_inweva.py, add_network.py, add_volumes.py, add_condition.py,
         |  add_works.py, add_detours.py, add_surface.py, add_places.py, add_bridge_places.py, add_crash_fields.py, add_loops.py, add_directions.py,
-        |  add_traffic.py, add_street_counts.py, add_segment_fields.py, add_stretches.py, add_signs.py, add_bridge_values.py, add_links.py, add_labels.py;
+        |  add_traffic.py, add_street_counts.py, add_segment_fields.py, add_stretches.py, add_signs.py, add_bridge_values.py, add_links.py, add_labels.py,
+        |  add_screening.py (methods that METHODS.md compares and tests);
         |  outlines.py reads the outlines of bridges
         v
 32 tables, one Parquet file per table and country        data/<table>/<BE|NL|DE>.parquet
@@ -53,6 +54,10 @@ noncommercial/: volumes on the regional roads of Wallonia. Other terms, so in no
 | street_counts | a sensor of Telraam: volumes from 7:00 to 19:00 per kind of day and the V85 of the cars, 19 days in 2026 | site_id |
 | links | a road link with modelled traffic and the number of crashes on it | link_id |
 | crash_segments | a crash with its road segment and junction, the rule of the join and whether it is certain | crash_id |
+| road_sections | a section of a main road with one volume: length, speed limit, lanes, width, how its extent is known | section_id |
+| road_section_years | such a section and a year: volume and crashes, years without a crash included | section_id and year |
+| road_section_segments | a road segment (Germany: a link of the modelled network) of such a section | section_id and segment_id or link_id |
+| road_junctions | a junction with three or more legs: roads, speed limits, roundabout, crashes | junction_id |
 | count_site_segments | a counting place and a road segment to which it belongs | site_id and segment_id |
 | bridge_outlines | the outline of a bridge as a line in WGS 84 | bridge_id |
 | bridge_condition | a structure of the Flemish administration with its condition class of 2020, for West Flanders of 2022 and, if poor or very poor, of 2026, and the action of the list of priorities of 2025 | condition_id |

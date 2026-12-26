@@ -9,10 +9,10 @@ Contents: [The same files](#1-the-same-files), [What the rebuild needs](#2-what-
 The address with `main` always gives the newest version. For work that others must be able to repeat, put the tag of the version in its place:
 
 ```
-https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/clusters/bridges_BE.parquet
+https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/clusters/bridges_BE.parquet
 ```
 
-`python code/download.py --tag v1.8.0` fetches all Parquet files of one version and compares each with its SHA-256 value in files.json. Each version is also archived at Zenodo (https://doi.org/10.5281/zenodo.25568485). An extract made with code/extract.py holds a file about.txt with the version and the request.
+`python code/download.py --tag v2.0.0` fetches all Parquet files of one version and compares each with its SHA-256 value in files.json. Each version is also archived at Zenodo (https://doi.org/10.5281/zenodo.25568485). An extract made with code/extract.py holds a file about.txt with the version and the request.
 
 The folder [examples/](examples) has six short scripts with the output that they gave, and one for R that was not run. In a clone they read its files, elsewhere the files by address with the tag. With a clone: `BASE=/path/to/clone/ python examples/1_compare_injury_crashes.py`. `python tests/test_examples.py` runs all of them on the files of the clone and compares the output.
 
@@ -91,6 +91,8 @@ Version 1.7.0 was built again on 25 December 2026 in a new environment with newe
 **A checksum is no test of a rebuild.** Each Parquet file stores the version of pandas that wrote it. With the newer pandas no file had the published SHA-256 value, although the values were equal. With pandas 3.0.5 all 22 files that were tested had it. Use tests/compare_build.py.
 
 The rebuild has been done on one machine. A repeat on another operating system is not known.
+
+Version 2.0.0 has the tables of version 1.8.0 with three more steps, run on the published tables of version 1.8.0. add_screening.py adds fields to traffic_per_year and works (13 seconds, 1.5 GB). add_sections.py writes road_sections, road_section_years and road_section_segments, and add_junctions.py writes road_junctions and fills junction_group of crash_segments for Belgium. Both need the lines of the road networks (SOURCE_FILES.md).
 
 ## 5. Small test
 

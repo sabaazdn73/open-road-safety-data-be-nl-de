@@ -1,5 +1,29 @@
 # Changes
 
+## 2.0.0, 26 December 2026
+
+This version adds no source and changes no value of a source. It joins the traffic, the crashes and the features of the main roads per section and year, adds a table of junctions, describes and tests the methods for cleaning, joining and classification, adds a database in SQL, and gives the documents a short start page. No table, field or key of version 1.8.0 is removed.
+
+New tables
+- road_sections, road_section_years and road_section_segments: 14,610 sections of main roads in the three countries with length, speed limit, lanes and width (where the source gives them), and for every year the volume and the crashes by severity and type, years without a crash included.
+- road_junctions: 713,963 junctions of Flanders, Brussels and the Netherlands with legs, roads, speed limits, roundabout and crashes, junctions without a crash included.
+- crash_segments, Belgium: junction_group is filled, the key of road_junctions.
+
+Documents
+- README.md is a start page. Its parts are pages of their own in guide/: get-the-data.md, tables.md, which-table.md, before-you-use.md and about.md.
+
+New documents and tools
+- METHODS.md and methods/: for four tasks (wrong traffic volumes, records of the same bridge, road segment of a crash, class of road works) several methods from the literature are tested on the data with a known answer. The scripts, the results and the samples are there. The tests use the data of Belgium for all four tasks. The rules for sections and junctions are tested as well.
+- sql/: views on all tables, 4,015 rules made from datapackage.json, 16 rules on the meaning of the values, and ten questions with their answers, for DuckDB.
+- analysis/volume_and_crashes: a study made with the tables. It asks whether the injury crashes of a road change with its own traffic volume as the comparison between roads suggests. Data rules, code, results, checks and limits are given. It is not peer reviewed.
+
+New fields
+- traffic_per_year: jump_ratio, jump_check, jump_years and jump_nearby. 3,334 of 185,850 volumes differ by a factor of 1.25 or more from the years beside them, and 1,035 of these are flagged by a second method. For 907 a counting place nearby has the same change. value_plausible is unchanged.
+- works: kind_from_text_method.
+
+Changed
+- works, Belgium: kind_from_text has the class road equipment and roadside for 989 more records of AWV of kind other, found by a text model. The classes that the word lists gave before are unchanged.
+
 ## 1.8.0, 26 December 2026
 
 This version adds no new source and leaves one out. The files of the sources were read again with other code, to find errors and facts that the sources hold and the tables did not show. All records and keys of version 1.7.0 are kept, apart from the 27 records of the list that is left out, and the codes of the bridges are the same. The corrected fields are named below.

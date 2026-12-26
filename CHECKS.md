@@ -1,6 +1,6 @@
 # Checks
 
-Run on 26 December 2026. 453 of 453 checks have the expected value.
+Run on 26 December 2026. 485 of 485 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -121,6 +121,10 @@ Run on 26 December 2026. 453 of 453 checks have the expected value.
 | pavement_works, fields or types that differ between the countries | 0 | 0 | yes |
 | reference_points, fields or types that differ between the countries | 0 | 0 | yes |
 | road_features, fields or types that differ between the countries | 0 | 0 | yes |
+| road_junctions, fields or types that differ between the countries | 0 | 0 | yes |
+| road_section_segments, fields or types that differ between the countries | 0 | 0 | yes |
+| road_section_years, fields or types that differ between the countries | 0 | 0 | yes |
+| road_sections, fields or types that differ between the countries | 0 | 0 | yes |
 | road_segments, fields or types that differ between the countries | 0 | 0 | yes |
 | road_stretches, fields or types that differ between the countries | 0 | 0 | yes |
 | safety_measures, fields or types that differ between the countries | 0 | 0 | yes |
@@ -339,6 +343,8 @@ Run on 26 December 2026. 453 of 453 checks have the expected value.
 | works, periods marked in period_doubtful, BE and NL | [3728, 24] | [3728, 24] | yes |
 | works BE, periods without a mark that end before they start or in the year 2099 | 0 | 0 | yes |
 | works NL, kinds of works that are still a word of the feed | 0 | 0 | yes |
+| works, classes from the text by word list and by text model (Belgium), by word list (Netherlands), and rows with a class and no method or the reverse | [5357, 989, 262, 0] | [5357, 989, 262, 0] | yes |
+| works BE, classes of the text model that are another class than road equipment and roadside, or stand beside a kind other than other | [0, 0] | [0, 0] | yes |
 | crashes, rows with the field lorry in Belgium, the Netherlands and Germany | [294659, 943440, 2024124] | [294659, 943440, 2024124] | yes |
 | crashes with a lorry in Belgium, the Netherlands and Germany | [13875, 50448, 92813] | [13875, 50448, 92813] | yes |
 | crashes with a van in Belgium, the Netherlands and Germany (Germany gives none) | [26206, 135957, 0] | [26206, 135957, 0] | yes |
@@ -368,6 +374,9 @@ Run on 26 December 2026. 453 of 453 checks have the expected value.
 | traffic_loads DE, counters and years, and rows where the two directions differ from the volume of traffic_per_year by more than 0.5% | [32908, 0] | [32908, 0] | yes |
 | traffic_loads DE, rows with classes of lorries and axle passages | [30357, 30357] | [30357, 30357] | yes |
 | section_volumes BE, sections at the level of 2019, and ramps without a tested level | [8345, 819] | [8345, 819] | yes |
+| traffic_per_year, volumes judged against the years beside them, named by one and by two methods, with the same change at a place nearby | [185850, 2299, 1035, 907] | [185850, 2299, 1035, 907] | yes |
+| traffic_per_year, volumes and jumps at the first or last year of a place | [30188, 1822] | [30188, 1822] | yes |
+| traffic_per_year, jumps below a factor of 1.25, jump_nearby without a jump, and marked volumes that were judged | [0, 0, 0] | [0, 0, 0] | yes |
 | traffic_per_year, places and years with more heavy vehicles than vehicles that are not marked as doubtful | 0 | 0 | yes |
 | traffic_loads DE, counters without classes (type 1) with a volume of heavy vehicles | 0 | 0 | yes |
 | crashes BE, 2017 to 2024, years with another number of injury crashes than Statbel publishes | 0 | 0 | yes |
@@ -457,6 +466,29 @@ Run on 26 December 2026. 453 of 453 checks have the expected value.
 | ready/bridges_DE.xlsx, bridges that differ from clusters/bridges_DE.parquet | 0 | 0 | yes |
 | ready/, files of 25 MB or more | 0 | 0 | yes |
 | docs/index.html, the shares of crashes on the links of a bridge are those of the files | 1 | 1 | yes |
+| road_sections, rows in Belgium, the Netherlands and Germany | [7561, 4720, 2329] | [7561, 4720, 2329] | yes |
+| road_section_years, sections without a row for every year of the crash file | [0, 0, 0] | [0, 0, 0] | yes |
+| road_section_years BE, rows whose injury, fatal, pedestrian or bicycle crashes differ from a count of crash_id in SQL | 0 | 0 | yes |
+| road_section_years BE, single counting places whose volume differs from traffic_per_year | 0 | 0 | yes |
+| road_section_years BE, rows whose vehicle kilometres are not volume x days x length | 0 | 0 | yes |
+| road_section_segments BE, segments that lie in more than one section with no_overlap = yes | 0 | 0 | yes |
+| road_section_years NL, rows whose injury, fatal, pedestrian or bicycle crashes differ from a count of crash_id in SQL | 0 | 0 | yes |
+| road_section_years NL, single counting places whose volume differs from traffic_per_year | 0 | 0 | yes |
+| road_section_years NL, rows whose vehicle kilometres are not volume x days x length | 0 | 0 | yes |
+| road_section_segments NL, segments that lie in more than one section with no_overlap = yes | 0 | 0 | yes |
+| road_section_years DE, rows whose injury, fatal, pedestrian or bicycle crashes differ from a count of crash_id in SQL | 0 | 0 | yes |
+| road_section_years DE, single counting places whose volume differs from traffic_per_year | 0 | 0 | yes |
+| road_section_years DE, rows whose vehicle kilometres are not volume x days x length | 0 | 0 | yes |
+| road_section_segments DE, segments that lie in more than one section with no_overlap = yes | 0 | 0 | yes |
+| road_section_years, single sections: sum of fatal, serious and slight crashes differs from the injury crashes (Belgium, Germany) | [0, 0] | [0, 0] | yes |
+| road_section_years, two counting places on one line: volume differs from the sum of both | 0 | 0 | yes |
+| road_section_years, injury crashes in rows with a volume, no_overlap = yes | [11201, 11575, 47122] | [11201, 11575, 47122] | yes |
+| road_junctions, rows, and rows with fewer than three legs | [[239517, 0], [474446, 0]] | [[239517, 0], [474446, 0]] | yes |
+| road_junctions BE, junctions whose injury or fatal crashes differ from a count in SQL | 0 | 0 | yes |
+| road_junctions NL, junctions whose injury or fatal crashes differ from a count in SQL | 0 | 0 | yes |
+| crash_segments BE, crashes with a node and no junction number | 166 | 166 | yes |
+| road_sections, sections without a length, or with one that is not the length of its segments (one carriageway, Netherlands) | [0, 0, 0, 0] | [0, 0, 0, 0] | yes |
+| road_section_years BE, rows whose crashes at a junction differ from a count in SQL | 0 | 0 | yes |
 
 ## Share of crashes with coordinates
 

@@ -1235,3 +1235,34 @@ action	sweeping	Netherlands: sweeping of the road
 action	tree and vegetation cutting	Netherlands: cutting of trees and plants
 action	works beside the road	Netherlands: works in the roadside
 action	overhead works	Netherlands: works above the road
+jump_check	no jump	Within a factor of 1.25 of at least one of the years beside it, or between them
+jump_check	one method	At least 25% above, or at least 20% below, the years beside it
+jump_check	two methods	The same, and flagged by an isolation forest as well
+jump_nearby	yes	One of the three nearest counting places on the same road has the same change in the same years
+jump_nearby	no	Such a place has the same years and not this change
+kind_from_text_method	word list	Class found by fixed words
+kind_from_text_method	text model	Class found by a model that learned from records with a known class
+road_kind	motorway	A motorway
+road_kind	state road, no motorway	Netherlands: a road of the state whose number does not start with A
+road_kind	provincial road	Netherlands: a road counted by a province
+road_kind	regional road	Flanders: a numbered road of the region that is no motorway
+road_kind	federal road	Germany: a federal road (Bundesstrasse)
+basis	list of the source	Netherlands, state roads: INWEVA names the road segments of the section
+basis	drawn by the source	Flanders, motorways: the segments along which the Verkeerscentrum draws the section
+basis	volume of 2019	Flanders, regional roads: the sections of the noise maps, with one volume at the level of 2019
+basis	walked from the counter	Germany, and roads of Dutch provinces: from the counting place along the same road to the first junction with a road of the class tertiary or higher or a ramp (Germany), or with another numbered road (Netherlands), at most 5 km (Netherlands 1 km) each way. Minor junctions in between can change the volume
+ends	junction	The walk ended at a junction
+ends	distance	The walk ended at the largest distance
+ends	end of the road	The road ended, or its number
+no_overlap	yes	Shares no road segment with another section that has yes
+no_overlap	no	A part of the section also lies in a section that has yes
+roundabout	yes	A line of a roundabout touches or lies in the junction
+roundabout	no	No line of a roundabout
+highest_manager	state	Road of the state
+highest_manager	region	Road of the region
+highest_manager	province	Road of the province
+highest_manager	municipality or other	Road of a municipality or another authority
+road_junctions.built_up_area	yes	All legs lie in a built-up area
+road_junctions.built_up_area	partly	Some of the legs lie in a built-up area
+road_junctions.built_up_area	no	No leg lies in a built-up area
+road_section_years.method	the two directions differ	Two counting places on one line whose volumes were obtained in different ways: see traffic_per_year

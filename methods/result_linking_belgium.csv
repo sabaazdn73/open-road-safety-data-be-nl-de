@@ -1,0 +1,4 @@
+method,records,joined,joined_to_an_outline_with_a_road_number,right,right_share
+"nearest centre point, at most 75 m",81,0.8765432098765432,71,70,0.9859154929577465
+"nearest outline at most 25 m, else nearest centre point",81,0.9135802469135802,74,72,0.972972972972973
+rules used in the dataset,81,0.9135802469135802,74,72,0.972972972972973

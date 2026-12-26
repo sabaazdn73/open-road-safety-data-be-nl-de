@@ -17,4 +17,4 @@ max_speed
 100              93.0       141              8.40              54               6
 
 The table counts records. It says nothing about the safety of a speed limit: traffic volume, junctions and the layout differ between these roads.
-Sources: Rijkswaterstaat (BRON, WKD), CC0. Dataset version 1.8.0
+Sources: Rijkswaterstaat (BRON, WKD), CC0. Dataset version 2.0.0

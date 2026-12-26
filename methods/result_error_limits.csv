@@ -1,0 +1,201 @@
+run,factor,errors,flagged,precision,recall,false_per_1000,f1,part,years_beside,rows,country
+0,1.15,1715,8530,0.18992,0.94461,37.52681,0.31625,"rule on the years beside it, by its factor",,,
+0,1.25,1715,5172,0.30298,0.9137,19.57803,0.45506,"rule on the years beside it, by its factor",,,
+0,1.5,1715,2997,0.49316,0.86181,8.24938,0.62733,"rule on the years beside it, by its factor",,,
+0,1.6,1715,2642,0.54618,0.8414,6.51153,0.66238,"rule on the years beside it, by its factor",,,
+0,2.0,1715,1409,0.61533,0.50554,2.94349,0.55506,"rule on the years beside it, by its factor",,,
+1,1.15,1716,8538,0.1915,0.9528,37.489,0.3189,"rule on the years beside it, by its factor",,,
+1,1.25,1716,5161,0.30517,0.91783,19.47495,0.45805,"rule on the years beside it, by its factor",,,
+1,1.5,1716,2982,0.49463,0.85956,8.18426,0.62793,"rule on the years beside it, by its factor",,,
+1,1.6,1716,2638,0.54814,0.84266,6.47355,0.66422,"rule on the years beside it, by its factor",,,
+1,2.0,1716,1396,0.61605,0.50117,2.91092,0.5527,"rule on the years beside it, by its factor",,,
+2,1.15,1717,8498,0.19169,0.94875,37.30456,0.31894,"rule on the years beside it, by its factor",,,
+2,1.25,1717,5170,0.3058,0.92079,19.49135,0.45913,"rule on the years beside it, by its factor",,,
+2,1.5,1717,3001,0.4965,0.86779,8.20602,0.63162,"rule on the years beside it, by its factor",,,
+2,1.6,1717,2642,0.55148,0.84857,6.43557,0.6685,"rule on the years beside it, by its factor",,,
+2,2.0,1717,1395,0.6172,0.50146,2.90008,0.55334,"rule on the years beside it, by its factor",,,
+3,1.15,1736,8570,0.1923,0.94931,37.59627,0.31981,"rule on the years beside it, by its factor",,,
+3,1.25,1736,5196,0.306,0.9159,19.58569,0.45874,"rule on the years beside it, by its factor",,,
+3,1.5,1736,2997,0.49583,0.85599,8.20687,0.62793,"rule on the years beside it, by its factor",,,
+3,1.6,1736,2643,0.55089,0.83871,6.44709,0.66499,"rule on the years beside it, by its factor",,,
+3,2.0,1736,1434,0.62971,0.52016,2.88408,0.56972,"rule on the years beside it, by its factor",,,
+4,1.15,1717,8463,0.19154,0.94409,37.15792,0.31847,"rule on the years beside it, by its factor",,,
+4,1.25,1717,5130,0.30526,0.91206,19.35557,0.45743,"rule on the years beside it, by its factor",,,
+4,1.5,1717,2977,0.49614,0.86022,8.14629,0.62931,"rule on the years beside it, by its factor",,,
+4,1.6,1717,2621,0.55055,0.84042,6.39755,0.66528,"rule on the years beside it, by its factor",,,
+4,2.0,1717,1435,0.62369,0.52126,2.93266,0.56789,"rule on the years beside it, by its factor",,,
+5,1.15,1704,8521,0.19035,0.95188,37.46484,0.31726,"rule on the years beside it, by its factor",,,
+5,1.25,1704,5168,0.30418,0.92254,19.52798,0.45751,"rule on the years beside it, by its factor",,,
+5,1.5,1704,2985,0.49447,0.8662,8.19458,0.62956,"rule on the years beside it, by its factor",,,
+5,1.6,1704,2632,0.55015,0.84977,6.42968,0.6679,"rule on the years beside it, by its factor",,,
+5,2.0,1704,1437,0.62839,0.52993,2.89987,0.57498,"rule on the years beside it, by its factor",,,
+6,1.15,1729,8562,0.19341,0.95778,37.50794,0.32183,"rule on the years beside it, by its factor",,,
+6,1.25,1729,5181,0.30805,0.92308,19.47089,0.46194,"rule on the years beside it, by its factor",,,
+6,1.5,1729,3001,0.49783,0.86408,8.18483,0.63171,"rule on the years beside it, by its factor",,,
+6,1.6,1729,2640,0.55417,0.84615,6.39254,0.66972,"rule on the years beside it, by its factor",,,
+6,2.0,1729,1450,0.62828,0.52689,2.92742,0.57314,"rule on the years beside it, by its factor",,,
+7,1.15,1722,8522,0.19209,0.95064,37.39247,0.3196,"rule on the years beside it, by its factor",,,
+7,1.25,1722,5164,0.30655,0.91928,19.44843,0.45977,"rule on the years beside it, by its factor",,,
+7,1.5,1722,2991,0.49448,0.85889,8.21168,0.62763,"rule on the years beside it, by its factor",,,
+7,1.6,1722,2640,0.54773,0.83972,6.48462,0.663,"rule on the years beside it, by its factor",,,
+7,2.0,1722,1431,0.62683,0.52091,2.90016,0.56898,"rule on the years beside it, by its factor",,,
+8,1.15,1718,8539,0.1937,0.96275,37.39165,0.32251,"rule on the years beside it, by its factor",,,
+8,1.25,1718,5183,0.30889,0.9319,19.45344,0.46399,"rule on the years beside it, by its factor",,,
+8,1.5,1718,3010,0.49568,0.86845,8.24409,0.63113,"rule on the years beside it, by its factor",,,
+8,1.6,1718,2660,0.55038,0.85215,6.49534,0.6688,"rule on the years beside it, by its factor",,,
+8,2.0,1718,1445,0.61661,0.51863,3.00871,0.56339,"rule on the years beside it, by its factor",,,
+9,1.15,1720,8569,0.19057,0.94942,37.66904,0.31743,"rule on the years beside it, by its factor",,,
+9,1.25,1720,5208,0.30511,0.92384,19.65459,0.45872,"rule on the years beside it, by its factor",,,
+9,1.5,1720,3033,0.49027,0.86453,8.39624,0.62571,"rule on the years beside it, by its factor",,,
+9,1.6,1720,2686,0.54393,0.84942,6.65291,0.66319,"rule on the years beside it, by its factor",,,
+9,2.0,1720,1464,0.61749,0.52558,3.04133,0.56784,"rule on the years beside it, by its factor",,,
+10,1.15,1721,8512,0.19232,0.95119,37.33795,0.31995,"rule on the years beside it, by its factor",,,
+10,1.25,1721,5148,0.30458,0.9111,19.44289,0.45654,"rule on the years beside it, by its factor",,,
+10,1.5,1721,2977,0.49647,0.8588,8.14103,0.6292,"rule on the years beside it, by its factor",,,
+10,1.6,1721,2624,0.55183,0.84137,6.38683,0.66651,"rule on the years beside it, by its factor",,,
+10,2.0,1721,1404,0.63105,0.51482,2.81325,0.56704,"rule on the years beside it, by its factor",,,
+11,1.15,1697,8477,0.19016,0.94991,37.27878,0.31689,"rule on the years beside it, by its factor",,,
+11,1.25,1697,5127,0.30505,0.92163,19.34804,0.45838,"rule on the years beside it, by its factor",,,
+11,1.5,1697,2956,0.4956,0.86329,8.09653,0.6297,"rule on the years beside it, by its factor",,,
+11,1.6,1697,2605,0.54933,0.84325,6.37513,0.66527,"rule on the years beside it, by its factor",,,
+11,2.0,1697,1421,0.6221,0.52092,2.91605,0.56703,"rule on the years beside it, by its factor",,,
+12,1.15,1721,8487,0.19218,0.9477,37.23476,0.31955,"rule on the years beside it, by its factor",,,
+12,1.25,1721,5118,0.30696,0.91284,19.26367,0.45942,"rule on the years beside it, by its factor",,,
+12,1.5,1721,2955,0.49915,0.85706,8.03784,0.63088,"rule on the years beside it, by its factor",,,
+12,1.6,1721,2606,0.55487,0.84021,6.29993,0.66836,"rule on the years beside it, by its factor",,,
+12,2.0,1721,1406,0.62589,0.51133,2.85669,0.56284,"rule on the years beside it, by its factor",,,
+13,1.15,1746,8557,0.19271,0.94444,37.52227,0.3201,"rule on the years beside it, by its factor",,,
+13,1.25,1746,5209,0.30793,0.91867,19.58132,0.46125,"rule on the years beside it, by its factor",,,
+13,1.5,1746,3036,0.49736,0.86483,8.28879,0.63153,"rule on the years beside it, by its factor",,,
+13,1.6,1746,2677,0.55099,0.84479,6.52892,0.66697,"rule on the years beside it, by its factor",,,
+13,2.0,1746,1488,0.62366,0.5315,3.04176,0.5739,"rule on the years beside it, by its factor",,,
+14,1.15,1737,8569,0.19302,0.95222,37.55846,0.32098,"rule on the years beside it, by its factor",,,
+14,1.25,1737,5219,0.30638,0.92055,19.66184,0.45975,"rule on the years beside it, by its factor",,,
+14,1.5,1737,3030,0.4934,0.86068,8.33727,0.62723,"rule on the years beside it, by its factor",,,
+14,1.6,1737,2670,0.54831,0.84283,6.55033,0.6644,"rule on the years beside it, by its factor",,,
+14,2.0,1737,1468,0.62057,0.52447,3.02532,0.56849,"rule on the years beside it, by its factor",,,
+15,1.15,1736,8611,0.19313,0.95795,37.73749,0.32145,"rule on the years beside it, by its factor",,,
+15,1.25,1736,5250,0.3061,0.92569,19.78665,0.46006,"rule on the years beside it, by its factor",,,
+15,1.5,1736,3063,0.49265,0.86924,8.44042,0.62888,"rule on the years beside it, by its factor",,,
+15,1.6,1736,2692,0.54643,0.84735,6.63176,0.66441,"rule on the years beside it, by its factor",,,
+15,2.0,1736,1480,0.61486,0.52419,3.09591,0.56592,"rule on the years beside it, by its factor",,,
+16,1.15,1717,8556,0.19109,0.95224,37.58696,0.31831,"rule on the years beside it, by its factor",,,
+16,1.25,1717,5197,0.30383,0.91963,19.64884,0.45675,"rule on the years beside it, by its factor",,,
+16,1.5,1717,2996,0.48899,0.85323,8.31464,0.62168,"rule on the years beside it, by its factor",,,
+16,1.6,1717,2652,0.54374,0.83984,6.57134,0.66011,"rule on the years beside it, by its factor",,,
+16,2.0,1717,1426,0.61431,0.51019,2.98697,0.55743,"rule on the years beside it, by its factor",,,
+17,1.15,1717,8507,0.19208,0.95166,37.32628,0.31964,"rule on the years beside it, by its factor",,,
+17,1.25,1717,5164,0.30596,0.92021,19.46419,0.45924,"rule on the years beside it, by its factor",,,
+17,1.5,1717,2970,0.4963,0.85847,8.12456,0.62897,"rule on the years beside it, by its factor",,,
+17,1.6,1717,2599,0.55214,0.83576,6.32152,0.66497,"rule on the years beside it, by its factor",,,
+17,2.0,1717,1424,0.6257,0.51893,2.89465,0.56734,"rule on the years beside it, by its factor",,,
+18,1.15,1733,8511,0.19316,0.94864,37.29694,0.32097,"rule on the years beside it, by its factor",,,
+18,1.25,1733,5174,0.30518,0.91114,19.52563,0.45722,"rule on the years beside it, by its factor",,,
+18,1.5,1733,2977,0.49849,0.85632,8.10897,0.63015,"rule on the years beside it, by its factor",,,
+18,1.6,1733,2611,0.55458,0.83555,6.31664,0.66667,"rule on the years beside it, by its factor",,,
+18,2.0,1733,1400,0.61929,0.50029,2.8949,0.55346,"rule on the years beside it, by its factor",,,
+19,1.15,1730,8541,0.19319,0.95376,37.42668,0.32129,"rule on the years beside it, by its factor",,,
+19,1.25,1730,5195,0.30549,0.91734,19.59592,0.45834,"rule on the years beside it, by its factor",,,
+19,1.5,1730,3042,0.49277,0.86647,8.3804,0.62825,"rule on the years beside it, by its factor",,,
+19,1.6,1730,2685,0.54674,0.84855,6.60982,0.66501,"rule on the years beside it, by its factor",,,
+19,2.0,1730,1456,0.61676,0.51908,3.03063,0.56372,"rule on the years beside it, by its factor",,,
+0,,1458,1347,0.8441,0.77984,1.36183,0.8107,"method in use, by the number of years beside the volume",2.0,155662.0,
+0,,257,222,0.65315,0.5642,2.57258,0.60543,"method in use, by the number of years beside the volume",1.0,30188.0,
+1,,1443,1320,0.84621,0.77408,1.31631,0.80854,"method in use, by the number of years beside the volume",2.0,155662.0,
+1,,273,220,0.65,0.52381,2.57396,0.58012,"method in use, by the number of years beside the volume",1.0,30188.0,
+2,,1428,1321,0.84254,0.77941,1.3486,0.80975,"method in use, by the number of years beside the volume",2.0,155662.0,
+2,,289,228,0.69298,0.54671,2.34122,0.61122,"method in use, by the number of years beside the volume",1.0,30188.0,
+3,,1438,1323,0.84958,0.78164,1.29033,0.8142,"method in use, by the number of years beside the volume",2.0,155662.0,
+3,,298,237,0.69198,0.55034,2.44229,0.61308,"method in use, by the number of years beside the volume",1.0,30188.0,
+4,,1460,1328,0.84187,0.76575,1.36185,0.80201,"method in use, by the number of years beside the volume",2.0,155662.0,
+4,,257,212,0.61321,0.50584,2.73963,0.55437,"method in use, by the number of years beside the volume",1.0,30188.0,
+5,,1424,1317,0.84814,0.78441,1.2967,0.81503,"method in use, by the number of years beside the volume",2.0,155662.0,
+5,,280,227,0.63877,0.51786,2.74174,0.57199,"method in use, by the number of years beside the volume",1.0,30188.0,
+6,,1444,1342,0.85246,0.79224,1.2839,0.82125,"method in use, by the number of years beside the volume",2.0,155662.0,
+6,,285,209,0.66029,0.48421,2.37434,0.5587,"method in use, by the number of years beside the volume",1.0,30188.0,
+7,,1423,1304,0.84509,0.77442,1.30966,0.80821,"method in use, by the number of years beside the volume",2.0,155662.0,
+7,,299,245,0.66122,0.54181,2.77694,0.59559,"method in use, by the number of years beside the volume",1.0,30188.0,
+8,,1461,1325,0.86113,0.78097,1.19325,0.8191,"method in use, by the number of years beside the volume",2.0,155662.0,
+8,,257,216,0.65278,0.54864,2.50576,0.59619,"method in use, by the number of years beside the volume",1.0,30188.0,
+9,,1421,1299,0.83988,0.76777,1.34854,0.80221,"method in use, by the number of years beside the volume",2.0,155662.0,
+9,,299,254,0.69685,0.59197,2.5762,0.64014,"method in use, by the number of years beside the volume",1.0,30188.0,
+10,,1434,1317,0.85042,0.78103,1.27733,0.81425,"method in use, by the number of years beside the volume",2.0,155662.0,
+10,,287,248,0.67339,0.58188,2.70894,0.6243,"method in use, by the number of years beside the volume",1.0,30188.0,
+11,,1402,1317,0.84131,0.7903,1.35486,0.81501,"method in use, by the number of years beside the volume",2.0,155662.0,
+11,,295,238,0.66387,0.53559,2.67621,0.59287,"method in use, by the number of years beside the volume",1.0,30188.0,
+12,,1444,1280,0.85312,0.75623,1.21905,0.80176,"method in use, by the number of years beside the volume",2.0,155662.0,
+12,,277,227,0.63436,0.51986,2.7749,0.57143,"method in use, by the number of years beside the volume",1.0,30188.0,
+13,,1475,1313,0.86215,0.76746,1.1739,0.81205,"method in use, by the number of years beside the volume",2.0,155662.0,
+13,,271,213,0.6385,0.50185,2.57379,0.56198,"method in use, by the number of years beside the volume",1.0,30188.0,
+14,,1452,1321,0.85087,0.7741,1.27748,0.81067,"method in use, by the number of years beside the volume",2.0,155662.0,
+14,,285,228,0.65789,0.52632,2.60843,0.5848,"method in use, by the number of years beside the volume",1.0,30188.0,
+15,,1456,1322,0.85477,0.7761,1.24509,0.81353,"method in use, by the number of years beside the volume",2.0,155662.0,
+15,,280,219,0.6484,0.50714,2.57456,0.56914,"method in use, by the number of years beside the volume",1.0,30188.0,
+16,,1441,1303,0.85111,0.7696,1.25794,0.80831,"method in use, by the number of years beside the volume",2.0,155662.0,
+16,,276,226,0.66814,0.5471,2.50735,0.60159,"method in use, by the number of years beside the volume",1.0,30188.0,
+17,,1434,1317,0.85345,0.78382,1.25139,0.81716,"method in use, by the number of years beside the volume",2.0,155662.0,
+17,,283,214,0.64486,0.48763,2.54138,0.55533,"method in use, by the number of years beside the volume",1.0,30188.0,
+18,,1446,1300,0.84692,0.76141,1.2904,0.80189,"method in use, by the number of years beside the volume",2.0,155662.0,
+18,,287,238,0.65546,0.54355,2.74238,0.59429,"method in use, by the number of years beside the volume",1.0,30188.0,
+19,,1455,1306,0.86064,0.77251,1.18023,0.8142,"method in use, by the number of years beside the volume",2.0,155662.0,
+19,,275,223,0.60987,0.49455,2.90843,0.54618,"method in use, by the number of years beside the volume",1.0,30188.0,
+0,,327,304,0.83553,0.77676,1.3238,0.80507,"method in use, by country",,38097.0,BE
+0,,1111,1040,0.78269,0.73267,1.97566,0.75686,"method in use, by country",,115503.0,NL
+0,,277,225,0.95111,0.77256,0.34404,0.85259,"method in use, by country",,32250.0,DE
+1,,345,307,0.83388,0.74203,1.35092,0.78528,"method in use, by country",,38097.0,BE
+1,,1075,993,0.77845,0.71907,1.92261,0.74758,"method in use, by country",,115503.0,NL
+1,,296,240,0.9625,0.78041,0.28165,0.86194,"method in use, by country",,32250.0,DE
+2,,347,318,0.84277,0.77233,1.3245,0.80602,"method in use, by country",,38097.0,BE
+2,,1079,996,0.77811,0.71826,1.93141,0.74699,"method in use, by country",,115503.0,NL
+2,,291,235,0.97021,0.78351,0.21903,0.86692,"method in use, by country",,32250.0,DE
+3,,384,353,0.85269,0.78385,1.37883,0.81682,"method in use, by country",,38097.0,BE
+3,,1062,981,0.78491,0.72505,1.84374,0.75379,"method in use, by country",,115503.0,NL
+3,,290,226,0.96018,0.74828,0.2816,0.84109,"method in use, by country",,32250.0,DE
+4,,356,335,0.83881,0.78933,1.4308,0.81331,"method in use, by country",,38097.0,BE
+4,,1055,967,0.76525,0.70142,1.98343,0.73195,"method in use, by country",,115503.0,NL
+4,,306,238,0.95378,0.74183,0.34435,0.83456,"method in use, by country",,32250.0,DE
+5,,372,327,0.85321,0.75,1.27237,0.79828,"method in use, by country",,38097.0,BE
+5,,1052,988,0.77024,0.72338,1.98338,0.74608,"method in use, by country",,115503.0,NL
+5,,280,229,0.96943,0.79286,0.21896,0.8723,"method in use, by country",,32250.0,DE
+6,,356,325,0.84308,0.76966,1.35132,0.8047,"method in use, by country",,38097.0,BE
+6,,1074,982,0.78921,0.7216,1.80898,0.75389,"method in use, by country",,115503.0,NL
+6,,299,244,0.95492,0.77926,0.34428,0.8582,"method in use, by country",,32250.0,DE
+7,,340,328,0.84451,0.81471,1.35074,0.82934,"method in use, by country",,38097.0,BE
+7,,1080,990,0.77374,0.70926,1.95765,0.7401,"method in use, by country",,115503.0,NL
+7,,302,231,0.95671,0.73179,0.31301,0.82927,"method in use, by country",,32250.0,DE
+8,,340,321,0.84112,0.79412,1.35074,0.81694,"method in use, by country",,38097.0,BE
+8,,1083,993,0.7996,0.73315,1.73921,0.76493,"method in use, by country",,115503.0,NL
+8,,295,227,0.96035,0.73898,0.28165,0.83525,"method in use, by country",,32250.0,DE
+9,,345,312,0.82692,0.74783,1.43039,0.78539,"method in use, by country",,38097.0,BE
+9,,1088,1007,0.78153,0.72335,1.92282,0.75131,"method in use, by country",,115503.0,NL
+9,,287,234,0.95299,0.777,0.34415,0.85605,"method in use, by country",,32250.0,DE
+10,,349,316,0.83861,0.75931,1.35106,0.79699,"method in use, by country",,38097.0,BE
+10,,1042,983,0.77823,0.73417,1.90458,0.75556,"method in use, by country",,115503.0,NL
+10,,330,266,0.96617,0.77879,0.28195,0.86242,"method in use, by country",,32250.0,DE
+11,,373,327,0.82569,0.72386,1.51097,0.77143,"method in use, by country",,38097.0,BE
+11,,1022,988,0.7753,0.74951,1.93919,0.76219,"method in use, by country",,115503.0,NL
+11,,302,240,0.95833,0.76159,0.31301,0.84871,"method in use, by country",,32250.0,DE
+12,,360,326,0.83129,0.75278,1.45746,0.79009,"method in use, by country",,38097.0,BE
+12,,1084,962,0.78586,0.69742,1.8004,0.739,"method in use, by country",,115503.0,NL
+12,,277,219,0.95434,0.75451,0.31276,0.84274,"method in use, by country",,32250.0,DE
+13,,359,330,0.84848,0.77994,1.32492,0.81277,"method in use, by country",,38097.0,BE
+13,,1082,958,0.79123,0.70055,1.74793,0.74314,"method in use, by country",,115503.0,NL
+13,,305,238,0.96639,0.7541,0.25043,0.84715,"method in use, by country",,32250.0,DE
+14,,368,333,0.84384,0.76359,1.37825,0.80171,"method in use, by country",,38097.0,BE
+14,,1079,990,0.78485,0.72011,1.8615,0.75109,"method in use, by country",,115503.0,NL
+14,,290,226,0.95575,0.74483,0.31289,0.83721,"method in use, by country",,32250.0,DE
+15,,343,319,0.83386,0.77551,1.40382,0.80363,"method in use, by country",,38097.0,BE
+15,,1078,973,0.78931,0.71243,1.79157,0.7489,"method in use, by country",,115503.0,NL
+15,,315,249,0.95582,0.75556,0.34445,0.84397,"method in use, by country",,32250.0,DE
+16,,356,321,0.84424,0.76124,1.32482,0.80059,"method in use, by country",,38097.0,BE
+16,,1055,966,0.78054,0.71469,1.85237,0.74617,"method in use, by country",,115503.0,NL
+16,,306,242,0.97107,0.76797,0.21913,0.85766,"method in use, by country",,32250.0,DE
+17,,356,327,0.83792,0.76966,1.40431,0.80234,"method in use, by country",,38097.0,BE
+17,,1062,966,0.78778,0.71657,1.79132,0.75049,"method in use, by country",,115503.0,NL
+17,,299,238,0.95378,0.7592,0.34428,0.84544,"method in use, by country",,32250.0,DE
+18,,360,339,0.84956,0.8,1.35146,0.82403,"method in use, by country",,38097.0,BE
+18,,1069,961,0.77419,0.69598,1.89629,0.733,"method in use, by country",,115503.0,NL
+18,,304,238,0.94538,0.74013,0.40694,0.83026,"method in use, by country",,32250.0,DE
+19,,333,310,0.83548,0.77778,1.35049,0.8056,"method in use, by country",,38097.0,BE
+19,,1113,995,0.79095,0.7071,1.81834,0.74668,"method in use, by country",,115503.0,NL
+19,,284,224,0.95536,0.75352,0.31283,0.84252,"method in use, by country",,32250.0,DE

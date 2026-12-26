@@ -26,4 +26,4 @@ structure_number                                         name   municipality  co
      0.002.011.1                            ECO-BRUG-B23-N730           Genk                     2                     4        2016-03-21 BR-BE-001659
      0.002.012.1                                     BRUG-B22           Genk                     2                     4        2018-01-09 BR-BE-001660
      0.002.013.1 Brug B21 in verkeersknooppunt N75-Europalaan           Genk                     2                     4        2018-01-09 BR-BE-001658
-Sources: BASt, CC BY 4.0; Vlaams Parlement and Departement MOW, see DATA_LICENCES.md. Dataset version 1.8.0
+Sources: BASt, CC BY 4.0; Vlaams Parlement and Departement MOW, see DATA_LICENCES.md. Dataset version 2.0.0

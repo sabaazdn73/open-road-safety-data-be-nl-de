@@ -1,0 +1,21 @@
+country,cls,counting_error_percent,reliability,same,se
+BE,motorway,0.0,1.0,-0.2016,0.2052
+BE,motorway,1.1,0.9723,-0.2074,0.211
+BE,motorway,1.95,0.9131,-0.2208,0.2247
+BE,motorway,3.0,0.7942,-0.2539,0.2583
+NL,motorway,0.0,1.0,1.3255,0.6244
+NL,motorway,1.1,0.8922,1.4857,0.6999
+NL,motorway,1.95,0.6612,2.0048,0.9444
+NL,motorway,3.0,0.1981,6.6922,3.1525
+DE,motorway,0.0,1.0,0.7163,0.2027
+DE,motorway,1.1,0.9534,0.7513,0.2126
+DE,motorway,1.95,0.8536,0.8392,0.2375
+DE,motorway,3.0,0.6534,1.0963,0.3103
+DE,"outside, separate carriageways",0.0,1.0,0.2022,0.3985
+DE,"outside, separate carriageways",1.1,0.9576,0.2111,0.4162
+DE,"outside, separate carriageways",1.95,0.8669,0.2333,0.4597
+DE,"outside, separate carriageways",3.0,0.6849,0.2952,0.5819
+DE,"outside, one carriageway",0.0,1.0,0.9495,0.1558
+DE,"outside, one carriageway",1.1,0.9791,0.9697,0.1591
+DE,"outside, one carriageway",1.95,0.9344,1.0161,0.1667
+DE,"outside, one carriageway",3.0,0.8447,1.124,0.1844

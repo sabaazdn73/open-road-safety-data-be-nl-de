@@ -33,4 +33,4 @@ A2 Li (HR) Abcoude - Knooppunt Holendrecht     Li HR motor vehicles per day     
 
 All values are of one direction: add the two directions of a place for the volume of the road. Heavy is defined in a
 different way: longer than 6.9 m in Flanders, the length classes middle and heavy in the Netherlands.
-Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 1.8.0
+Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 2.0.0

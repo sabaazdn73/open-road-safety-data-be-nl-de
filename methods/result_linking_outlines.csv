@@ -1,0 +1,4 @@
+method,records,joined,right_when_joined,right_of_all
+"nearest centre point, at most 75 m",135,0.9481481481481482,1.0,0.9481481481481482
+"nearest outline at most 25 m, else nearest centre point",135,0.9925925925925926,0.9925373134328358,0.9851851851851852
+"the same, an outline with the same name first (used in the dataset)",135,0.9925925925925926,0.9925373134328358,0.9851851851851852

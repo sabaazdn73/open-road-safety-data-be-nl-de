@@ -1,0 +1,41 @@
+country,shift_m,method,crashes,answered,right_when_answered,right_of_all
+NL,0,"nearest line, at most 25 m",100000,1.0,0.99905,0.99905
+NL,0,"nearest line, only where no other line is near (used in the dataset)",100000,0.76621,0.9999,0.76613
+NL,0,"probability from the distances, at least 0.95",100000,0.6539,0.99988,0.65382
+NL,0,"nearest line of the same road or street, at most 25 m",100000,1.0,0.99923,0.99923
+NL,2,"nearest line, at most 25 m",100000,1.0,0.98958,0.98958
+NL,2,"nearest line, only where no other line is near (used in the dataset)",100000,0.69951,0.99989,0.69943
+NL,2,"probability from the distances, at least 0.95",100000,0.64265,0.99991,0.64259
+NL,2,"nearest line of the same road or street, at most 25 m",100000,1.0,0.99495,0.99495
+NL,5,"nearest line, at most 25 m",100000,1.0,0.92553,0.92553
+NL,5,"nearest line, only where no other line is near (used in the dataset)",100000,0.60201,0.9999,0.60195
+NL,5,"probability from the distances, at least 0.95",100000,0.60557,0.99992,0.60552
+NL,5,"nearest line of the same road or street, at most 25 m",100000,1.0,0.95321,0.95321
+NL,10,"nearest line, at most 25 m",100000,0.99999,0.7563,0.75629
+NL,10,"nearest line, only where no other line is near (used in the dataset)",100000,0.4918,0.99982,0.49171
+NL,10,"probability from the distances, at least 0.95",100000,0.53875,0.99991,0.5387
+NL,10,"nearest line of the same road or street, at most 25 m",100000,0.99999,0.81919,0.81918
+NL,20,"nearest line, at most 25 m",100000,0.99996,0.56205,0.56203
+NL,20,"nearest line, only where no other line is near (used in the dataset)",100000,0.31347,0.52528,0.16466
+NL,20,"probability from the distances, at least 0.95",100000,0.64588,0.68454,0.44213
+NL,20,"nearest line of the same road or street, at most 25 m",100000,0.99996,0.67642,0.67639
+BE,0,"nearest line, at most 25 m",60126,1.0,1.0,1.0
+BE,0,"nearest line, only where no other line is near (used in the dataset)",60126,0.79124,1.0,0.79124
+BE,0,"probability from the distances, at least 0.95",60126,0.71693,1.0,0.71693
+BE,0,"nearest line of the same road or street, at most 25 m",60126,0.99504,1.0,0.99504
+BE,2,"nearest line, at most 25 m",60126,1.0,0.9853,0.9853
+BE,2,"nearest line, only where no other line is near (used in the dataset)",60126,0.75576,1.0,0.75576
+BE,2,"probability from the distances, at least 0.95",60126,0.70924,1.0,0.70924
+BE,2,"nearest line of the same road or street, at most 25 m",60126,0.99504,0.99223,0.98731
+BE,5,"nearest line, at most 25 m",60126,1.0,0.94531,0.94531
+BE,5,"nearest line, only where no other line is near (used in the dataset)",60126,0.69514,1.0,0.69514
+BE,5,"probability from the distances, at least 0.95",60126,0.69266,1.0,0.69266
+BE,5,"nearest line of the same road or street, at most 25 m",60126,0.99504,0.96243,0.95766
+BE,10,"nearest line, at most 25 m",60126,1.0,0.85452,0.85452
+BE,10,"nearest line, only where no other line is near (used in the dataset)",60126,0.61201,1.0,0.61201
+BE,10,"probability from the distances, at least 0.95",60126,0.66564,1.0,0.66564
+BE,10,"nearest line of the same road or street, at most 25 m",60126,0.99504,0.89711,0.89266
+BE,20,"nearest line, at most 25 m",60126,1.0,0.71151,0.71151
+BE,20,"nearest line, only where no other line is near (used in the dataset)",60126,0.28201,0.72228,0.20369
+BE,20,"probability from the distances, at least 0.95",60126,0.70961,0.84871,0.60225
+BE,20,"nearest line of the same road or street, at most 25 m",60126,0.99504,0.81069,0.80667

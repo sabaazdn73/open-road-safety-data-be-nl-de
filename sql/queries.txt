@@ -1,0 +1,148 @@
+1. How many injury crashes and deadly crashes does each country have per year? From 2020, the first year with all German states. The registers are not equally complete (LIMITS.md; compiled/official_totals.csv has the official totals where they exist), so neither column compares the safety of the countries.
+
+year  country  injury_crashes  fatal_crashes
+2020  BE       30251           468
+2020  DE       237994          2371
+2020  NL       17043           496
+2021  BE       34660           487
+2021  DE       238826          2290
+2021  NL       18449           486
+2022  BE       37650           510
+2022  DE       256492          2402
+2022  NL       22885           615
+2023  BE       36858           475
+2023  DE       269048          2529
+2023  NL       23795           579
+2024  BE       35932           442
+2024  DE       268519          2458
+2024  NL       25416           541
+2025  BE       36967           440
+2025  DE       273007          2477
+2025  NL       26901           586
+
+2. How much traffic did the N80 in Belgian Limburg carry in the last year of each counting place, and how good is each value? The places with one or two weeks of counting have one year here, and then no jump_check.
+
+site_id       year  directions             vehicles_per_day  heavy_per_day  basis         days_counted  attention                                        jump_ratio  jump_check
+BE-PSX009201  2018  part of one direction  13,717                           days counted  7             one or two weeks of counting; part of the lanes
+BE-PSX009207  2018  one                    12,922                           days counted  7             one or two weeks of counting
+BE-PSX009199  2018  one                    11,272                           days counted  7             one or two weeks of counting
+BE-PSX009208  2018  one                    11,062                           days counted  7             one or two weeks of counting
+BE-PSX009202  2018  part of one direction  4,352                            days counted  7             one or two weeks of counting; part of the lanes
+BE-A70042     2016  one                    12,074                           all days      294                                                            1.026       no jump
+BE-A70041     2016  one                    9,824                            all days      260                                                            0.841       no jump
+
+3. How did traffic change from year to year at the same places of the main carriageway? The median of the ratio, for places with both years. Left out: ramps and interchanges, a second name of the same counter, volumes of 100 or less or marked in value_plausible, volumes that both methods of METHODS.md flag and no place nearby confirms, and pairs of years between which the source changed its method (field series; for INWEVA 2020 and 2024).
+
+source_id        year  places  change_percent
+bast_counts      2019  1212    0.3
+bast_counts      2020  1282    -14.1
+bast_counts      2021  1318    2.5
+bast_counts      2022  1359    4.6
+bast_counts      2023  1301    3.7
+bast_counts      2024  1210    0.9
+bast_counts      2025  1142    1.1
+rws_inweva       2019  4268    1
+rws_inweva       2021  4131    5.2
+rws_inweva       2022  4141    8.3
+rws_inweva       2023  4206    3.6
+rws_inweva       2025  3713    1.3
+verkeerscentrum  2019  1022    0.6
+verkeerscentrum  2020  1039    -20.6
+verkeerscentrum  2021  1043    11.6
+verkeerscentrum  2022  1032    8.3
+verkeerscentrum  2023  1031    2.7
+verkeerscentrum  2024  1019    0.8
+verkeerscentrum  2025  1012    1.4
+
+4. When were the bridges built? Bridges with a known year of construction, without tunnels, underpasses, wildlife crossings and noise barriers. The lists differ: Germany has the federal roads, the Netherlands the state roads. For Belgium only the 17 movable bridges have a year.
+
+built           be  nl    de
+before 1945     0   38    1669
+1945 to 1964    9   177   3864
+1965 to 1984    5   1034  15112
+1985 to 2004    3   558   12173
+2005 and later  0   697   7067
+
+5. How many heavy vehicles use the German bridges of each load index? Only bridges with a counting place on the road that runs over the bridge, at most 2 km away, and counts with one definition of heavy: vehicles over 3.5 t. Motorways and federal roads stand apart, because their share differs per class. In the load index of BASt V is the largest gap to the required load level; I alone does not show a strong bridge. The counts hold both directions, and one counting place can serve several bridges.
+
+road          load_index  bridges  median_heavy_per_day  mean_age
+federal road  I           369      690                   24
+federal road  II          969      668                   49
+federal road  III         331      1,289                 59
+federal road  IV          58       1,937.5               64
+federal road  V           54       1,152                 64
+motorway      I           515      9,745                 20
+motorway      II          674      8,279                 36
+motorway      III         1190     6,827                 51
+motorway      IV          276      6,620                 56
+motorway      V           165      6,621                 63
+
+6. At how many sites did the Agency for Roads and Traffic work on structures (bridges, tunnels and others) per year, and at how many was a full main carriageway closed? Without inspections, cleaning and planned works. A site counts in each year in which one of its periods starts.
+
+year  sites  with_a_closed_main_carriageway
+2015  93     64
+2016  132    68
+2017  146    76
+2018  143    79
+2019  149    82
+2020  170    91
+2021  213    99
+2022  194    73
+2023  146    45
+2024  115    47
+2025  131    54
+2026  140    56
+
+7. How old are the surface layers of the main carriageways of the Dutch state roads, by the traffic of the same road segment? One row per class of volume, weighted by area. Only segments with a volume of 2024 (the highest one, where a segment has several) and surfaces with a date.
+
+vehicles_per_day_one_direction  segments  million_m2  mean_age_years
+1: under 20,000                 1845      14.21       11.4
+2: 20,000 to 40,000             1830      22.08       10.5
+3: 40,000 to 60,000             679       10.44       10.5
+4: 60,000 and more              361       6.18        11.2
+
+8. How much road, traffic and how many injury crashes do the sections of main roads hold per year? Only sections that share no segment with another one (no_overlap) and years with an observed volume. The number of sections changes with the counting places of each year. The countries register crashes differently, so the numbers do not compare their safety.
+
+country  road_kind                year  sections  km     million_vehicle_km  injury_crashes  fatal_crashes  sections_without_a_crash
+BE       motorway                 2020  888       1,667  17,048              865             26             508
+BE       motorway                 2022  881       1,656  20,518              1272            39             434
+BE       motorway                 2025  873       1,640  21,247              1234            28             452
+DE       federal road             2020  746       2,768  9,028               1833            31             194
+DE       federal road             2022  757       2,808  9,550               2005            52             179
+DE       federal road             2025  620       2,347  7,961               1686            33             147
+DE       motorway                 2020  850       2,688  47,200              2960            72             154
+DE       motorway                 2022  852       2,698  50,927              3277            54             134
+DE       motorway                 2025  754       2,443  50,844              3459            45             95
+NL       motorway                 2020  1740      2,771  30,779              383             20             1446
+NL       motorway                 2022  1799      2,828  36,231              794             33             1312
+NL       motorway                 2025  1773      3,295  42,239              1059            32             1181
+NL       provincial road          2020  167       343    771                 16              3              153
+NL       provincial road          2022  360       645    1,692               30              3              330
+NL       provincial road          2025  334       613    1,772               46              9              291
+NL       state road, no motorway  2020  249       455    1,786               30              3              223
+NL       state road, no motorway  2022  293       509    2,319               70              8              241
+NL       state road, no motorway  2025  381       578    3,008               150             4              277
+
+9. How are the junctions and their injury crashes spread over the number of legs, with and without a roundabout? Belgium is Flanders and Brussels. Most junctions join quiet streets, and the table holds no volumes, so the numbers do not show which form is safer.
+
+country  legs       roundabout  junctions  injury_crashes  junctions_without_a_crash
+BE       3          no          192082     28294           176956
+BE       4          no          39527      33492           28332
+BE       5 or more  no          6224       10158           3815
+BE       3          yes         394        205             309
+BE       4          yes         771        962             457
+BE       5 or more  yes         519        925             272
+NL       3          no          366748     24338           350166
+NL       4          no          81424      21915           69965
+NL       5 or more  no          14773      10488           10669
+NL       3          yes         7122       2294            5849
+NL       4          yes         1998       3176            1056
+NL       5 or more  yes         2381       4000            1162
+
+10. Which sources and licences stand behind the traffic volumes of a region? The answer belongs beside every number that is taken from the dataset.
+
+source_id        title                                             holder                       licence                                                                                                                  volumes  first_year  last_year
+rws_inweva       INWEVA 2012 to 2025                               Rijkswaterstaat              CC0                                                                                                                      7866     2012        2025
+verkeerscentrum  Traffic indicators, volume per segment and month  Vlaams Verkeerscentrum       Gratis Open Data Licentie Vlaanderen                                                                                     2927     2013        2026
+awv_loops        Waarden telposten                                 Agentschap Wegen en Verkeer  Gebruiksrecht Open Data Agentschap Wegen en Verkeer (https://wegenenverkeer.be/gebruiksrecht, read on 22 December 2026)  571      2007        2016
+awv_telposten    Telposten, traffic counts at 57 posts             Agentschap Wegen en Verkeer  Modellicentie voor gratis hergebruik Vlaanderen v1.0                                                                     11       2018        2018

@@ -1,0 +1,235 @@
+sample,work_id,class_of_the_model,lead_over_second_class,judged
+1: all classes,BE-A54668-1,pavement,1.131,the text names no class
+1: all classes,BE-A55665-1,pavement,2.301,right
+1: all classes,BE-A11819-1,pavement,1.065,the text names no class
+1: all classes,BE-A10809-1,structure,1.826,right
+1: all classes,BE-A55633-1,pavement,1.694,right
+1: all classes,BE-A51101-1,road equipment and roadside,2.29,right
+1: all classes,BE-A49795-1,road equipment and roadside,2.222,right
+1: all classes,BE-A37338-1,pavement,2.835,the text names no class
+1: all classes,BE-A51117-1,road equipment and roadside,1.683,right
+1: all classes,BE-A50993-1,pavement,1.352,right
+1: all classes,BE-A10874-1,pavement,1.442,the text names no class
+1: all classes,BE-A16435-1,pavement,1.416,another class
+1: all classes,BE-A56806-1,road equipment and roadside,1.569,right
+1: all classes,BE-A43020-1,road equipment and roadside,1.949,right
+1: all classes,BE-A45600-1,road equipment and roadside,1.194,right
+1: all classes,BE-A42043-1,pavement,1.079,another class
+1: all classes,BE-A56151-1,road equipment and roadside,1.077,right
+1: all classes,BE-A50063-1,road equipment and roadside,1.043,right
+1: all classes,BE-A36468-1,pavement,1.933,right
+1: all classes,BE-A12233-1,structure,2.528,right
+1: all classes,BE-A48809-1,pavement,2.07,right
+1: all classes,BE-A15131-1,pavement,1.411,right
+1: all classes,BE-A50985-1,road equipment and roadside,1.265,right
+1: all classes,BE-A11843-1,road equipment and roadside,1.149,right
+1: all classes,BE-A47690-1,road equipment and roadside,1.794,right
+1: all classes,BE-A12544-2,structure,3.194,right
+1: all classes,BE-A54756-1,road equipment and roadside,2.111,right
+1: all classes,BE-A12446-1,pavement,2.007,another class
+1: all classes,BE-A53228-1,pavement,1.173,another class
+1: all classes,BE-A14244-1,pavement,2.132,another class
+1: all classes,BE-A47673-1,road equipment and roadside,1.989,right
+1: all classes,BE-A13994-1,road equipment and roadside,1.594,right
+1: all classes,BE-A55410-1,cycle path,1.094,right
+1: all classes,BE-A55716-1,pavement,2.235,right
+1: all classes,BE-A54944-1,road equipment and roadside,1.647,right
+1: all classes,BE-A46299-1,road equipment and roadside,2.394,right
+1: all classes,BE-A55049-1,road equipment and roadside,1.03,right
+1: all classes,BE-A52103-1,pavement,1.255,right
+1: all classes,BE-A7089-1,pavement,1.947,right
+1: all classes,BE-A51474-1,road equipment and roadside,1.26,right
+1: all classes,BE-A50340-1,pavement,1.656,another class
+1: all classes,BE-A39603-1,road equipment and roadside,2.283,right
+1: all classes,BE-A56259-1,pavement,1.871,right
+1: all classes,BE-A6995-1,pavement,1.095,the text names no class
+1: all classes,BE-A18596-1,road equipment and roadside,1.71,right
+1: all classes,BE-A54971-1,pavement,1.082,right
+1: all classes,BE-A55956-1,pavement,1.339,right
+1: all classes,BE-A51766-1,pavement,1.169,the text names no class
+1: all classes,BE-A42148-1,road equipment and roadside,1.859,right
+1: all classes,BE-A54998-1,road equipment and roadside,1.657,right
+1: all classes,BE-A49473-1,road equipment and roadside,1.338,right
+1: all classes,BE-A53814-1,road equipment and roadside,1.35,right
+1: all classes,BE-A50128-1,pavement,1.106,right
+1: all classes,BE-A51572-1,road equipment and roadside,1.831,right
+1: all classes,BE-A30007-1,pavement,1.184,the text names no class
+1: all classes,BE-A11870-1,pavement,2.271,right
+1: all classes,BE-A53412-1,road equipment and roadside,2.188,right
+1: all classes,BE-A51967-1,pavement,1.35,right
+1: all classes,BE-A13176-1,road equipment and roadside,1.625,right
+1: all classes,BE-A55797-1,road equipment and roadside,2.284,right
+1: all classes,BE-A45431-1,road equipment and roadside,1.024,right
+1: all classes,BE-A54946-1,road equipment and roadside,1.682,right
+1: all classes,BE-A50947-1,road equipment and roadside,2.18,right
+1: all classes,BE-A54932-1,pavement,1.538,right
+1: all classes,BE-A48537-1,road equipment and roadside,1.324,right
+1: all classes,BE-A14927-1,structure,1.553,the text names no class
+1: all classes,BE-A12294-1,road equipment and roadside,2.755,right
+1: all classes,BE-A11528-1,pavement,1.004,the text names no class
+1: all classes,BE-A13482-1,pavement,1.635,the text names no class
+1: all classes,BE-A44576-1,road equipment and roadside,1.155,right
+1: all classes,BE-A56813-1,pavement,1.291,right
+1: all classes,BE-A54820-1,road equipment and roadside,1.478,right
+1: all classes,BE-A45044-1,road equipment and roadside,1.096,right
+1: all classes,BE-A53501-1,road equipment and roadside,2.835,right
+1: all classes,BE-A11362-1,pavement,1.284,the text names no class
+1: all classes,BE-A56601-1,pavement,1.272,right
+1: all classes,BE-A52542-1,pavement,2.029,right
+1: all classes,BE-A15105-1,structure,1.925,right
+1: all classes,BE-A51725-1,road equipment and roadside,1.476,right
+1: all classes,BE-A12498-1,road equipment and roadside,3.816,right
+1: all classes,BE-A44848-1,cycle path,1.255,another class
+1: all classes,BE-A56291-1,road equipment and roadside,1.148,right
+1: all classes,BE-A11880-1,pavement,2.171,right
+1: all classes,BE-A56885-1,road equipment and roadside,1.172,right
+1: all classes,BE-A17900-1,pavement,1.124,right
+1: all classes,BE-A52917-1,road equipment and roadside,2.07,right
+1: all classes,BE-A47890-1,pavement,2.05,right
+1: all classes,BE-A50405-1,road equipment and roadside,2.179,right
+1: all classes,BE-A54131-1,road equipment and roadside,1.276,right
+1: all classes,BE-A53647-1,cycle path,1.476,another class
+1: all classes,BE-A34511-1,pavement,1.21,another class
+1: all classes,BE-A55952-1,pavement,1.908,right
+1: all classes,BE-A46001-1,pavement,1.528,the text names no class
+1: all classes,BE-A13625-1,structure,1.075,right
+1: all classes,BE-A53356-1,road equipment and roadside,1.092,right
+1: all classes,BE-A51924-1,road equipment and roadside,1.553,right
+1: all classes,BE-A55366-1,cycle path,1.231,right
+1: all classes,BE-A45207-1,road equipment and roadside,1.485,right
+1: all classes,BE-A53209-1,pavement,1.727,right
+1: all classes,BE-A48726-1,road equipment and roadside,1.299,right
+2: road equipment and roadside,BE-A14116-1,road equipment and roadside,1.233,right
+2: road equipment and roadside,BE-A31438-1,road equipment and roadside,1.386,right
+2: road equipment and roadside,BE-A52262-1,road equipment and roadside,1.306,right
+2: road equipment and roadside,BE-A55200-1,road equipment and roadside,1.353,another class
+2: road equipment and roadside,BE-A42276-1,road equipment and roadside,1.155,right
+2: road equipment and roadside,BE-A52271-1,road equipment and roadside,2.124,right
+2: road equipment and roadside,BE-A7353-1,road equipment and roadside,1.256,right
+2: road equipment and roadside,BE-A7151-1,road equipment and roadside,1.463,right
+2: road equipment and roadside,BE-A53422-1,road equipment and roadside,1.171,right
+2: road equipment and roadside,BE-A42149-1,road equipment and roadside,3.549,right
+2: road equipment and roadside,BE-A50095-1,road equipment and roadside,1.564,right
+2: road equipment and roadside,BE-A53687-1,road equipment and roadside,2.486,right
+2: road equipment and roadside,BE-A52260-1,road equipment and roadside,2.181,right
+2: road equipment and roadside,BE-A42273-1,road equipment and roadside,1.02,right
+2: road equipment and roadside,BE-A54218-1,road equipment and roadside,2.64,right
+2: road equipment and roadside,BE-A44757-1,road equipment and roadside,2.045,right
+2: road equipment and roadside,BE-A54879-1,road equipment and roadside,1.296,right
+2: road equipment and roadside,BE-A33133-1,road equipment and roadside,2.369,right
+2: road equipment and roadside,BE-A54399-1,road equipment and roadside,1.214,right
+2: road equipment and roadside,BE-A50689-1,road equipment and roadside,2.965,right
+2: road equipment and roadside,BE-A50181-1,road equipment and roadside,2.449,right
+2: road equipment and roadside,BE-A55099-2,road equipment and roadside,2.416,right
+2: road equipment and roadside,BE-A42278-4,road equipment and roadside,1.204,right
+2: road equipment and roadside,BE-A51429-1,road equipment and roadside,2.239,right
+2: road equipment and roadside,BE-A45987-1,road equipment and roadside,1.09,right
+2: road equipment and roadside,BE-A51226-1,road equipment and roadside,1.562,right
+2: road equipment and roadside,BE-A41093-1,road equipment and roadside,2.08,right
+2: road equipment and roadside,BE-A13823-1,road equipment and roadside,1.01,right
+2: road equipment and roadside,BE-A10434-1,road equipment and roadside,1.342,right
+2: road equipment and roadside,BE-A54181-1,road equipment and roadside,2.251,right
+2: road equipment and roadside,BE-A42102-1,road equipment and roadside,1.953,right
+2: road equipment and roadside,BE-A53413-1,road equipment and roadside,2.101,right
+2: road equipment and roadside,BE-A52287-1,road equipment and roadside,1.502,right
+2: road equipment and roadside,BE-A16760-1,road equipment and roadside,1.539,right
+2: road equipment and roadside,BE-A54540-1,road equipment and roadside,1.618,right
+2: road equipment and roadside,BE-A51773-1,road equipment and roadside,2.04,right
+2: road equipment and roadside,BE-A56199-1,road equipment and roadside,1.366,right
+2: road equipment and roadside,BE-A50295-1,road equipment and roadside,2.005,right
+2: road equipment and roadside,BE-A49710-1,road equipment and roadside,2.151,right
+2: road equipment and roadside,BE-A54535-1,road equipment and roadside,2.185,right
+2: road equipment and roadside,BE-A50257-1,road equipment and roadside,1.564,right
+2: road equipment and roadside,BE-A54143-1,road equipment and roadside,1.631,right
+2: road equipment and roadside,BE-A54280-1,road equipment and roadside,2.153,right
+2: road equipment and roadside,BE-A46308-1,road equipment and roadside,2.308,right
+2: road equipment and roadside,BE-A49737-1,road equipment and roadside,1.22,right
+2: road equipment and roadside,BE-A51312-1,road equipment and roadside,2.311,right
+2: road equipment and roadside,BE-A52272-1,road equipment and roadside,2.265,right
+2: road equipment and roadside,BE-A49380-1,road equipment and roadside,1.048,right
+2: road equipment and roadside,BE-A49471-1,road equipment and roadside,1.081,right
+2: road equipment and roadside,BE-A50529-1,road equipment and roadside,1.843,right
+2: road equipment and roadside,BE-A31824-1,road equipment and roadside,1.054,right
+2: road equipment and roadside,BE-A44175-1,road equipment and roadside,1.579,right
+2: road equipment and roadside,BE-A42856-1,road equipment and roadside,2.637,right
+2: road equipment and roadside,BE-A56244-1,road equipment and roadside,2.517,right
+2: road equipment and roadside,BE-A50989-1,road equipment and roadside,2.562,right
+2: road equipment and roadside,BE-A42279-1,road equipment and roadside,1.414,right
+2: road equipment and roadside,BE-A14872-1,road equipment and roadside,1.538,right
+2: road equipment and roadside,BE-A15532-1,road equipment and roadside,1.314,right
+2: road equipment and roadside,BE-A40041-1,road equipment and roadside,1.743,right
+2: road equipment and roadside,BE-A42122-1,road equipment and roadside,2.242,right
+2: road equipment and roadside,BE-A49738-1,road equipment and roadside,1.345,right
+2: road equipment and roadside,BE-A54817-1,road equipment and roadside,1.579,right
+2: road equipment and roadside,BE-A45281-1,road equipment and roadside,1.257,right
+2: road equipment and roadside,BE-A39266-1,road equipment and roadside,1.098,right
+2: road equipment and roadside,BE-A13558-1,road equipment and roadside,1.164,right
+2: road equipment and roadside,BE-A49472-1,road equipment and roadside,1.322,right
+2: road equipment and roadside,BE-A33755-1,road equipment and roadside,1.978,right
+2: road equipment and roadside,BE-A48183-1,road equipment and roadside,1.14,right
+2: road equipment and roadside,BE-A53558-1,road equipment and roadside,2.22,right
+2: road equipment and roadside,BE-A53346-1,road equipment and roadside,2.816,right
+2: road equipment and roadside,BE-A34006-1,road equipment and roadside,1.295,right
+2: road equipment and roadside,BE-A42494-1,road equipment and roadside,1.385,right
+2: road equipment and roadside,BE-A18054-1,road equipment and roadside,1.34,right
+2: road equipment and roadside,BE-A50995-1,road equipment and roadside,1.665,right
+2: road equipment and roadside,BE-A40766-1,road equipment and roadside,1.509,right
+2: road equipment and roadside,BE-A42955-1,road equipment and roadside,1.216,right
+2: road equipment and roadside,BE-A43951-1,road equipment and roadside,1.918,right
+2: road equipment and roadside,BE-A55625-1,road equipment and roadside,1.377,right
+2: road equipment and roadside,BE-A55284-1,road equipment and roadside,1.659,right
+2: road equipment and roadside,BE-A32189-1,road equipment and roadside,1.809,right
+2: road equipment and roadside,BE-A51142-1,road equipment and roadside,1.879,right
+2: road equipment and roadside,BE-A55052-1,road equipment and roadside,1.138,right
+2: road equipment and roadside,BE-A54289-1,road equipment and roadside,2.465,right
+2: road equipment and roadside,BE-A52721-1,road equipment and roadside,1.426,another class
+2: road equipment and roadside,BE-A39593-1,road equipment and roadside,1.277,right
+2: road equipment and roadside,BE-A51431-1,road equipment and roadside,1.747,right
+2: road equipment and roadside,BE-A52737-1,road equipment and roadside,1.398,right
+2: road equipment and roadside,BE-A40643-1,road equipment and roadside,1.366,right
+2: road equipment and roadside,BE-A13077-1,road equipment and roadside,1.886,right
+2: road equipment and roadside,BE-A43782-1,road equipment and roadside,1.721,right
+2: road equipment and roadside,BE-A51825-1,road equipment and roadside,1.37,right
+2: road equipment and roadside,BE-A54947-1,road equipment and roadside,1.006,right
+2: road equipment and roadside,BE-A18686-1,road equipment and roadside,1.489,right
+2: road equipment and roadside,BE-A43194-1,road equipment and roadside,1.156,right
+2: road equipment and roadside,BE-A51750-1,road equipment and roadside,1.937,right
+2: road equipment and roadside,BE-A39627-1,road equipment and roadside,1.584,right
+2: road equipment and roadside,BE-A12013-1,road equipment and roadside,1.503,right
+2: road equipment and roadside,BE-A50690-1,road equipment and roadside,1.74,right
+2: road equipment and roadside,BE-A40761-1,road equipment and roadside,2.741,right
+2: road equipment and roadside,BE-A12472-1,road equipment and roadside,1.129,right
+3: structure,BE-A12642-1,structure,2.812,right
+3: structure,BE-A15787-1,structure,1.538,right
+3: structure,BE-A53825-1,structure,1.671,the text names no class
+3: structure,BE-A7014-5,structure,1.538,the text names no class
+3: structure,BE-A7013-1,structure,1.88,the text names no class
+3: structure,BE-A14111-2,structure,1.742,right
+3: structure,BE-A12184-1,structure,2.428,right
+3: structure,BE-A14776-1,structure,1.2,right
+3: structure,BE-A12558-1,structure,2.711,right
+3: structure,BE-A12871-1,structure,1.343,the text names no class
+3: structure,BE-A12915-1,structure,2.727,right
+3: structure,BE-A13300-1,structure,1.369,right
+3: structure,BE-A14468-1,structure,1.775,right
+3: structure,BE-A15014-1,structure,2.335,right
+3: structure,BE-A56614-1,structure,1.041,right
+3: structure,BE-A10206-1,structure,1.343,the text names no class
+3: structure,BE-A41746-2,structure,2.26,right
+3: structure,BE-A50177-1,structure,2.366,right
+3: structure,BE-A31500-1,structure,2.194,right
+3: structure,BE-A35225-1,structure,1.023,right
+3: structure,BE-A40282-1,structure,2.281,right
+3: structure,BE-A12278-1,structure,1.19,the text names no class
+3: structure,BE-A13229-1,structure,3.025,right
+3: structure,BE-A15565-1,structure,1.379,right
+3: structure,BE-A16546-1,structure,2.294,right
+3: structure,BE-A10259-1,structure,1.84,the text names no class
+3: structure,BE-A12201-1,structure,1.43,the text names no class
+3: structure,BE-A49076-1,structure,1.33,right
+3: structure,BE-A54508-1,structure,1.141,right
+3: structure,BE-A15665-1,structure,1.037,right
+3: structure,BE-A15676-1,structure,1.934,right
+3: structure,BE-A12250-1,structure,2.519,right
+3: structure,BE-A15470-1,structure,2.83,right
+3: structure,BE-A15125-1,structure,1.014,right

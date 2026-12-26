@@ -1,0 +1,8 @@
+country,cls,sections,inside_band
+BE,motorway,882,0.257
+NL,motorway,3503,0.719
+NL,"outside, separate carriageways",336,0.997
+NL,"outside, one carriageway",324,0.997
+DE,motorway,1039,0.519
+DE,"outside, separate carriageways",144,0.993
+DE,"outside, one carriageway",652,0.998

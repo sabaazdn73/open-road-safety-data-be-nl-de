@@ -200,8 +200,8 @@ def join(lists):
 
 def t_about(a):
     ab = {r["key"]: r.get("value") for r in rows("SELECT * FROM _about")}
-    return {**{k: v for k, v in ab.items() if v}, "maintainer": "Saba Azadegan, independent researcher", "tables": [{"name": r["name"], "rows": r["rows"], "countries": r["countries"]} for r in tables().values()],
-            "rules": RULES, "cite": "Azadegan, S. (2026). %s, version %s. Zenodo. https://doi.org/10.5281/zenodo.25568485" % (ab.get("title"), ab.get("version"))}
+    return {**{k: v for k, v in ab.items() if v}, "tables": [{"name": r["name"], "rows": r["rows"], "countries": r["countries"]} for r in tables().values()],
+            "rules": RULES, "cite": "%s, version %s. Zenodo, 2026. https://doi.org/10.5281/zenodo.25568485" % (ab.get("title"), ab.get("version"))}
 
 
 def t_describe_table(a):

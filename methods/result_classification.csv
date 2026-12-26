@@ -1,0 +1,6 @@
+method,answered,right_when_answered,right_of_all,macro_f1,f1: pavement,f1: structure,f1: road equipment and roadside,f1: cycle path
+word lists,0.4535,0.92789,0.4208,0.57927,0.59205,0.60385,0.54869,0.57251
+"clustering of the texts (k-means), each cluster named by its most frequent class",1.0,0.71644,0.71644,0.66918,0.74824,0.76329,0.67378,0.49142
+TF-IDF and linear support vector machine,1.0,0.87157,0.87157,0.83602,0.87734,0.91133,0.87809,0.67732
+"the same, only where the class leads by 1.0 or more",0.70463,0.95805,0.67508,0.74668,0.78795,0.84181,0.80729,0.54967
+word lists and support vector machine agree,0.43582,0.94741,0.4129,0.57324,0.58911,0.60107,0.54476,0.55803

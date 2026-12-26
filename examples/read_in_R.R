@@ -1,11 +1,11 @@
 # The files in R: a table of one region, a join of two tables, and dates and classes in the right form.
 # Needs the packages arrow and dplyr: install.packages(c("arrow", "dplyr"))
 # Usage: Rscript examples/read_in_R.R          from the folder of the clone. Without a clone the files are read by address.
-# This script was written for R 4 and was not run when version 1.8.0 was made: R was not at hand. Report an error on the page of the repository.
+# This script was written for R 4 and was not run when version 2.0.0 was made: R was not at hand. Report an error on the page of the repository.
 library(arrow)
 library(dplyr)
 
-base <- if (dir.exists("data")) "" else "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/"
+base <- if (dir.exists("data")) "" else "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/"
 read_table <- function(path, columns = NULL) {
   file <- paste0(base, path)
   if (base != "") { local <- tempfile(fileext = ".parquet"); download.file(file, local, mode = "wb"); file <- local }

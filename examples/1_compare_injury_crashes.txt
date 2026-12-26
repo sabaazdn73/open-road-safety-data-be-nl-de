@@ -19,4 +19,4 @@ Limburg (NL): 18 injury crashes per fatal crash; a bicycle in 39% of the crashes
 
 Read with care: the files do not explain why the number of injury crashes per fatal crash differs this much between them.
 Do not read a difference in injury crashes between the two countries as a difference in safety.
-Sources: Statbel, CC BY 4.0; Rijkswaterstaat (BRON), CC0. Dataset: https://doi.org/10.5281/zenodo.25568485, version 1.8.0
+Sources: Statbel, CC BY 4.0; Rijkswaterstaat (BRON), CC0. Dataset: https://doi.org/10.5281/zenodo.25568485, version 2.0.0

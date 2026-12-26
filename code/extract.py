@@ -26,7 +26,7 @@ import argparse, datetime, glob, importlib.util, json, os, re, sys, unicodedata
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); CC = ('BE', 'NL', 'DE')
 ROAD_FIELDS = ('road', 'road_by_place', 'road_numbers', 'carries', 'crosses', 'road_above', 'road_below', 'road_on', 'road_under')      # fields that can hold the number of a road
-LINKS = {'site_id': 'count_sites', 'crash_id': 'crashes', 'cluster_id': 'bridge_clusters', 'volume_id': 'section_volumes'}   # tables without a place follow the rows of another table by this key
+LINKS = {'site_id': 'count_sites', 'crash_id': 'crashes', 'cluster_id': 'bridge_clusters', 'volume_id': 'section_volumes', 'section_id': 'road_sections'}   # tables without a place follow the rows of another table by this key
 CLUSTER_FIELDS = ('cluster_id', 'nearest_bridge_cluster', 'bridge_cluster')                                            # fields of a table that name a bridge cluster
 YEAR_FIELDS = ('year', 'list_year', 'survey_year')
 
@@ -328,7 +328,7 @@ def main():
             """The key by which a table takes its place from another one, when it has none of its own"""
             if whole or a.road and set(ROAD_FIELDS) & set(n) or not a.road and 'lon' in n: return None
             for k, o in LINKS.items():
-                if k in n and o in F and t != o and not (k == 'cluster_id' and t == 'road_clusters') and (a.road or not a.region or 'nuts3' not in n or k in ('site_id', 'crash_id') and a.year and not set(YEAR_FIELDS) & set(n)): return k
+                if k in n and o in F and t != o and not (k == 'cluster_id' and t == 'road_clusters') and not (k == 'section_id' and 'lon' in n) and (a.road or not a.region or 'nuts3' not in n or k in ('site_id', 'crash_id') and a.year and not set(YEAR_FIELDS) & set(n)): return k
         needed = {LINKS[k] for w in want for f in F[w].values() for k in [follows(w, fields(f))] if k} | ({'road_segments'} if a.road else set())
         for t in order:
             L, why = [], {}

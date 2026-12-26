@@ -6,7 +6,7 @@ Another province: python 4_crashes_on_road_segments.py NL41 (code of NUTS 2024, 
 import os, sys
 import pandas as pd
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')      # the files of this clone, when they are there. Else by address, with the tag of the version, so that the numbers stay the same
-BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v1.8.0/')
+BASE = os.environ.get('BASE') or (HERE if os.path.isdir(HERE + 'data') else 'https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/')
 REGION = sys.argv[1] if sys.argv[1:] else 'NL22'; NAME = pd.read_csv(BASE + 'data/region_groups.csv').set_index('code').name.get(REGION, REGION)
 
 r = pd.read_parquet(BASE + 'data/road_segments/NL.parquet', columns=['segment_id', 'nuts3', 'manager_type', 'max_speed', 'lanes', 'width_m', 'length_m'], filters=[('manager_type', '==', 'province')])
@@ -25,4 +25,4 @@ t = pd.DataFrame({'km of road': r.groupby('max_speed').km.sum().round(1), 'segme
                   'injury crashes': j.groupby('max_speed').size(), 'of these fatal': j[j.severity.astype(str) == 'fatal'].groupby('max_speed').size()})
 print('Provincial roads by speed limit (km/h)\n'); print(t.fillna({'injury crashes': 0, 'of these fatal': 0}).astype({'injury crashes': int, 'of these fatal': int}).to_string())
 print('\nThe table counts records. It says nothing about the safety of a speed limit: traffic volume, junctions and the layout differ between these roads.')
-print('Sources: Rijkswaterstaat (BRON, WKD), CC0. Dataset version 1.8.0')
+print('Sources: Rijkswaterstaat (BRON, WKD), CC0. Dataset version 2.0.0')

@@ -1,0 +1,6 @@
+# for the tests of METHODS.md and the SQL of sql/, in addition to requirements.txt
+duckdb>=1.4
+splink>=4
+rapidfuzz
+isotree
+# versions with which the results were made: scikit-learn 1.9.1, duckdb 2.0.1, splink 5.0.0, rapidfuzz 4.0.1, isotree 0.6.1.post10

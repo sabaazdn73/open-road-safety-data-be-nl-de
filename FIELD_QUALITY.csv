@@ -243,7 +243,7 @@ counts_hourly,h23,BE,as given by the source,registered,"35,084 rows equal the so
 counts_hourly,h23,NL,as given by the source,registered,"17,354 rows; t24 is within 1% of the yearly volume for 89% of the sections and within 5% for all with more than 500 vehicles per day",Hours of a volume that was not observed are not observed either (method in counts),"INWEVA 2025, 8,677 sections, one direction; 18 with missing or contradicting hours left out. days_counted empty"
 counts_hourly,value_plausible,BE,computed here,derived,Same marks as in counts (check of version 1.6.0),none found in the test named in evidence,Empty for 85 rows without a mean of all days
 crash_segments,segment_id,NL,computed here,derived,"Places whose number is known: the rule one line finds the same segment for 371,954 of 372,216 crashes (99.9%)",Rows with certain = no give the nearest of several,Crashes on a post or a segment; those on a junction or a street have none
-crash_segments,segment_id,BE,computed here,derived,"Second code path: same rows and distances. Flanders, certain rows: the manager of the segment agrees with the road type of the police in 91%; of 40,341 with a road number 38,234 have the same and 85 another",The accuracy of the police coordinates is not known,"247,727 of 288,547 crashes with a place; certain 47% in Flanders, 38% in Brussels, 25% in Wallonia (regional roads only)"
+crash_segments,segment_id,BE,computed here,derived,"Second code path: same rows and distances. Flanders, certain rows: the manager of the segment agrees with the road type of the police in 90% of 81,754 (motorway 99.9%, regional 78%, municipal 96%)",The accuracy of the police coordinates is not known,"247,727 of 288,547 crashes with a place; certain 47% in Flanders, 38% in Brussels, 25% in Wallonia (regional roads only)"
 crash_segments,distance_m,BE NL,computed here,derived,Own query: rules follow their text; no certain row lies beyond 25 m,none found in the test named in evidence,
 crash_segments,rule,BE NL,computed here,derived,Own query: rules follow their text; no certain row lies beyond 25 m,none found in the test named in evidence,
 crash_segments,certain,BE NL,computed here,derived,Own query: rules follow their text; no certain row lies beyond 25 m,Not a random part of the crashes: Flanders 69.7% away from junctions and 5.5% at junctions; Netherlands none at junctions,
@@ -721,6 +721,10 @@ traffic_per_year,days_counted,"BE, NL, DE",computed here,registered,"Taken from 
 traffic_per_year,method,"BE, NL, DE",computed here,registered,"Taken from period, directions, method and days_counted of counts",none found in the test named in evidence,
 traffic_per_year,heavy_method,"BE, NL, DE",computed here,registered,"Taken from period, directions, method and days_counted of counts",none found in the test named in evidence,
 traffic_per_year,value_plausible,"BE, NL, DE",computed here,derived,The mark of counts; doubtful where all months are doubtful,See counts,Empty where not tested
+traffic_per_year,jump_ratio,"BE, NL, DE",computed here,derived,Computed from the volumes of the place,none found in the test named in evidence,Empty for places with fewer than five years
+traffic_per_year,jump_check,"BE, NL, DE",computed here,indicative,"Test with 1% known errors, 20 runs (METHODS.md): two methods, 79% of the flagged volumes wrong, 74% of the errors found; one method, 9% wrong, 18% of the errors","A real change of the traffic is flagged too, mostly in the first and last year of a place",Empty where not judged
+traffic_per_year,jump_years,"BE, NL, DE",computed here,derived,Counted from the years of the place,none found in the test named in evidence,Empty where not judged
+traffic_per_year,jump_nearby,"BE, NL, DE",computed here,indicative,"Of 24,993 known errors with a place nearby, 453 seemed confirmed; of the jumps in the data, 907 of 2,831",1.8% of the known errors seemed confirmed; one error of the source can stand in several sections,Only for jumps with a counting place nearby
 traffic_per_year,heavy_plausible,"BE, NL, DE",computed here,derived,The mark of counts; doubtful where all months are doubtful,See counts,Empty where not tested
 traffic_per_year,vehicles_per_day_both,"BE, NL, DE",computed here,derived,"Sums computed again: equal. Across the borders 0.71 to 1.04 (INWEVA to BASt, 19) and 0.97 to 1.03 (Verkeerscentrum to INWEVA, 6)",none found in the test named in evidence,"92,323 of 210,917 rows: BE 15,852, NL 32,981, DE all. Empty where the other direction is not known or differs by more than 1.7"
 traffic_per_year,heavy_per_day_both,"BE, NL, DE",computed here,derived,"Sums computed again: equal. Across the borders 0.71 to 1.04 (INWEVA to BASt, 19) and 0.97 to 1.03 (Verkeerscentrum to INWEVA, 6)",none found in the test named in evidence,"92,323 of 210,917 rows: BE 15,852, NL 32,981, DE all. Empty where the other direction is not known or differs by more than 1.7"
@@ -828,7 +832,8 @@ works,closure_basis,BE (awv_works); NL,computed here,derived,check of version 1.
 works,lanes_open,BE (awv_works),recoded from the source,registered,"check of version 1.6.0: 49,624 rows, 0 differences",lowest number of a row that joins records; a narrowed lane counts as open; the source does not say per direction or in all,"half of the rows (24,806 of 49,624)"
 works,detour_for,BE (awv_works); NL,recoded from the source,registered,check of version 1.4.0: follows the measures; check of version 1.6.0: 831 and 536 cases for cyclists or pedestrians only recounted,Netherlands: all road users where the feed names none,
 works,status_source,BE; NL,as given by the source,registered,check of version 1.6.0: 0 differences for AWV and the Netherlands,none found in the test named in evidence,
-works,kind_from_text,BE (awv_works); NL,computed here,indicative,"check of version 1.4.0: 57 of 60 unseen records right, read once",about 5% to 10% wrong,filled only where the words name another class than kind
+works,kind_from_text,BE (awv_works); NL,computed here,indicative,word lists: 57 of 60 unseen records right (check of version 1.4.0); text model: 146 of 148 (METHODS.md); each sample read once,"about 5% wrong for the word lists, about 1% for the text model",filled only where the words name another class than kind
+works,kind_from_text_method,BE (awv_works); NL,computed here,derived,Says which method gave the class,none found in the test named in evidence,filled where kind_from_text is
 works,periods,BE (gipod),as given by the source,registered,"check of version 1.6.0: 701,824 rows, 0 differences","the dates of the single periods are not in the file (1,852 rows with more than one)",
 works,periods,NL,recoded from the source,registered,"check of version 1.6.0: 9,231 rows, 0 differences","the single periods are in the feed, not in the table",
 works,road_code,BE (awv_works),as given by the source,registered,"check of version 1.8.0: 49,624 rows equal to a second reading of the source",none found in the test named in evidence,"empty for 2,979 rows without a road"
@@ -1218,3 +1223,73 @@ compiled/tables_overview.csv,all fields,BE NL DE,computed here,derived,Counted f
 "regions.csv, region_groups.csv",other_structures,BE NL DE,computed here,derived,"Own query: recounted for 484 regions, 0 differences",none found in the test named in evidence,
 "regions.csv, region_groups.csv",bridges_with_condition,BE NL DE,computed here,derived,"check of version 1.6.0: recomputed for all rows, 0 differences",none found in the test named in evidence,
 "regions.csv, region_groups.csv",bridges_restricted_or_closed,BE NL DE,computed here,derived,"check of version 1.6.0: recomputed for all rows, 0 differences",none found in the test named in evidence,
+road_sections,site_id,BE NL DE,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,
+road_sections,site_id_2,NL,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,
+road_sections,road,BE NL DE,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,
+road_sections,road_kind,BE NL DE,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,
+road_sections,directions,BE NL DE,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,
+road_sections,source_id,BE NL DE,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,
+road_sections,section_id,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_sections,basis,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_sections,ends,NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,minor junctions do not end a walk,
+road_sections,length_m,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,depends on the extent,
+road_sections,parts,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_sections,carriageways,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_sections,no_overlap,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_sections,max_speed,BE NL DE,computed here,derived,"from road_segments, weighted by length",as in road_segments; Germany: speed limit of OpenStreetMap,
+road_sections,max_speed_known,BE NL DE,computed here,derived,"from road_segments, weighted by length",as in road_segments; Germany: speed limit of OpenStreetMap,
+road_sections,lanes,BE NL,computed here,derived,"from road_segments, weighted by length",as in road_segments,
+road_sections,lanes_known,BE NL,computed here,derived,"from road_segments, weighted by length",as in road_segments,
+road_sections,width_m,BE NL,computed here,derived,"from road_segments, weighted by length",as in road_segments,
+road_sections,built_up_share,BE NL,computed here,derived,"from road_segments, weighted by length",as in road_segments,
+road_sections,volume_2019,BE,as given by the source,registered,from section_volumes,as in section_volumes,"Flanders, regional roads"
+road_sections,years_with_volume,BE NL DE,computed here,derived,sum or count of road_section_years,none found in the test named in evidence,
+road_sections,crashes_injury,BE NL DE,computed here,derived,sum or count of road_section_years,none found in the test named in evidence,
+road_section_years,vehicles_per_day,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,heavy_per_day,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,method,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,series,NL,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,months_used,BE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,value_plausible,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,heavy_plausible,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,jump_check,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,jump_nearby,BE NL DE,computed here,registered,from traffic_per_year; error of one yearly volume in methods/result_sections_error.csv,as in traffic_per_year,
+road_section_years,million_vehicle_km,BE NL DE,computed here,derived,"own product of volume, days and length",depends on the extent of the section,
+road_section_years,crashes_injury,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,crashes_fatal,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,crashes_serious,BE DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,crashes_slight,BE DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,crashes_damage_only,NL,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,injury_one_vehicle,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,injury_rear_end,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,injury_type_unknown,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,injury_lorry,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,injury_pedestrian_or_bicycle,BE NL DE,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_years,injury_segment_certain,BE NL,computed here,derived,counted twice with separate code (CHECKS.md),"place of the crash as in crash_segments; Germany: nearest link within 30 m, not tested; crashes on ramps and interchanges are not in it",
+road_section_segments,section_id,BE NL DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_section_segments,segment_id,BE NL,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_section_segments,link_id,DE,computed here,derived,pairs of counting places in one section: methods/result_sections.csv,none found in the test named in evidence,
+road_junctions,junction_id,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,F1 0.82 against the Dutch numbers for the rule used in Belgium,
+road_junctions,nodes,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,none found in the test named in evidence,
+road_junctions,lines_out,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,none found in the test named in evidence,
+road_junctions,legs,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,carriageways of one road are put together by their bearing; not tested,
+road_junctions,roundabout,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,small roundabouts drawn as a point are missing,
+road_junctions,roads,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,none found in the test named in evidence,
+road_junctions,highest_manager,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,none found in the test named in evidence,
+road_junctions,max_speed_highest,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,as in road_segments,
+road_junctions,max_speed_lowest,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,as in road_segments,
+road_junctions,built_up_area,BE NL,computed here,derived,rule tested on the Netherlands: methods/result_junctions.csv,as in road_segments,
+road_junctions,crashes_injury,BE NL,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,crashes_fatal,BE NL,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,crashes_serious,BE,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,crashes_slight,BE,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,crashes_damage_only,NL,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,injury_pedestrian_or_bicycle,BE NL,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,first_year,BE NL,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,last_year,BE NL,computed here,derived,counted twice with separate code (CHECKS.md),Belgium: nearest node within 10 m,
+road_junctions,municipality,BE NL,computed here,derived,"from the road segments that meet there",as in road_segments,
+road_section_years,year,BE NL DE,as given by the source,registered,year of the crash and of the volume,none found in the test named in evidence,
+road_sections,municipality,BE,computed here,registered,taken from count_sites and section_volumes,none found in the test named in evidence,Netherlands and Germany: not given for sections
+road_sections,road_label,BE NL DE,computed here,registered,"one spelling of the road number, as in the other tables",none found in the test named in evidence,
+road_section_years,injury_at_junction,BE,computed here,derived,crashes with a junction in crash_segments,"place of the crash as in crash_segments",
+road_junctions,roundabout_group,BE NL,computed here,derived,"junctions connected by lines of a roundabout, own query",none found in the test named in evidence,

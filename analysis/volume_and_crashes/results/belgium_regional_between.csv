@@ -1,0 +1,19 @@
+country,cls,outcome,sections,roads,crashes,between,se_between
+BE,"outside, separate carriageways",crashes_injury,1728,211,4858,0.715,0.078
+BE,"outside, separate carriageways",injury_one_vehicle,1728,211,877,0.492,0.1
+BE,"outside, separate carriageways",injury_rear_end,1728,211,1434,1.009,0.086
+BE,"outside, separate carriageways",injury_pedestrian_or_bicycle,1728,211,1017,0.61,0.164
+BE,"outside, separate carriageways",injury_at_junction,1728,211,1442,0.718,0.131
+BE,"outside, separate carriageways",between_junctions,1728,211,3416,0.713,0.094
+BE,"outside, one carriageway",crashes_injury,1292,191,2900,0.743,0.119
+BE,"outside, one carriageway",injury_one_vehicle,1292,191,443,-0.102,0.177
+BE,"outside, one carriageway",injury_rear_end,1292,191,784,1.148,0.165
+BE,"outside, one carriageway",injury_pedestrian_or_bicycle,1292,191,670,0.728,0.169
+BE,"outside, one carriageway",injury_at_junction,1292,191,835,0.818,0.172
+BE,"outside, one carriageway",between_junctions,1292,191,2065,0.713,0.118
+BE,inside built-up area,crashes_injury,1797,227,6199,0.806,0.086
+BE,inside built-up area,injury_one_vehicle,1797,227,562,0.473,0.132
+BE,inside built-up area,injury_rear_end,1797,227,1170,0.907,0.112
+BE,inside built-up area,injury_pedestrian_or_bicycle,1797,227,2602,0.874,0.125
+BE,inside built-up area,injury_at_junction,1797,227,2075,0.924,0.133
+BE,inside built-up area,between_junctions,1797,227,4124,0.745,0.092

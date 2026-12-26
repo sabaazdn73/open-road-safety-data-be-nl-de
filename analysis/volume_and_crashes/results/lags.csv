@@ -1,0 +1,37 @@
+lag,pairs,b,se,var_dx,country,cls
+1,4580,-0.37018,0.45502,0.0033,BE,motorway
+2,4040,-0.02357,0.19488,0.00776,BE,motorway
+3,3453,-0.03679,0.179,0.01063,BE,motorway
+4,2920,-0.08334,0.2013,0.01252,BE,motorway
+5,2332,-0.4328,0.23909,0.0077,BE,motorway
+6,1768,-0.6358,0.45885,0.00704,BE,motorway
+7,1168,-0.62766,0.50476,0.00881,BE,motorway
+8,590,-0.37081,0.4992,0.00894,BE,motorway
+1,299,0.18718,1.11071,0.01072,NL,"outside, one carriageway"
+2,239,0.00303,0.68667,0.02474,NL,"outside, one carriageway"
+3,166,0.11201,0.47022,0.03384,NL,"outside, one carriageway"
+4,115,-1.73545,0.89595,0.02254,NL,"outside, one carriageway"
+5,52,-1.52326,1.06874,0.03864,NL,"outside, one carriageway"
+1,5144,0.47956,0.30738,0.00213,DE,motorway
+2,4147,0.69934,0.21335,0.00388,DE,motorway
+3,3349,0.67777,0.25162,0.00595,DE,motorway
+4,2658,0.69062,0.22804,0.00628,DE,motorway
+5,1985,0.88585,0.26192,0.00725,DE,motorway
+6,1358,0.95296,0.40149,0.00661,DE,motorway
+7,798,0.96003,0.40736,0.00862,DE,motorway
+8,352,1.85523,0.53239,0.00674,DE,motorway
+1,709,-0.50642,0.60762,0.00357,DE,"outside, separate carriageways"
+2,587,-0.40589,0.56201,0.00512,DE,"outside, separate carriageways"
+3,477,0.31929,0.55494,0.00674,DE,"outside, separate carriageways"
+4,382,0.3117,0.44935,0.00751,DE,"outside, separate carriageways"
+5,288,0.30979,0.6261,0.00685,DE,"outside, separate carriageways"
+6,191,0.56687,0.62988,0.00678,DE,"outside, separate carriageways"
+7,116,0.79502,1.02387,0.00763,DE,"outside, separate carriageways"
+1,3493,0.87987,0.20824,0.00765,DE,"outside, one carriageway"
+2,2947,0.85036,0.18224,0.01193,DE,"outside, one carriageway"
+3,2435,0.95882,0.17157,0.01457,DE,"outside, one carriageway"
+4,1921,1.0284,0.1591,0.01644,DE,"outside, one carriageway"
+5,1388,0.86445,0.16544,0.01762,DE,"outside, one carriageway"
+6,926,1.1306,0.23245,0.01729,DE,"outside, one carriageway"
+7,527,0.95845,0.31499,0.01796,DE,"outside, one carriageway"
+8,271,0.50276,0.38644,0.01684,DE,"outside, one carriageway"

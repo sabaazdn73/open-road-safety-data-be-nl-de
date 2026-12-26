@@ -1,0 +1,10 @@
+rule,rules,broken
+has the form of the field,14,0
+is a number,630,0
+is a value of the list,734,0
+is filled,1088,0
+is not above its limit,242,0
+is not below its limit,947,0
+is the country of the file,71,0
+key is unique,81,0
+points to a row of another table,208,0

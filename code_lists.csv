@@ -366,7 +366,7 @@ works,status_source,published,Netherlands: published,0,5980,0
 works,status_source,running,Netherlands: under way,0,2698,0
 works,kind_from_text,cycle path,Works on a cycle path,883,18,0
 works,kind_from_text,pavement,Works on the pavement of the carriageway,1027,25,0
-works,kind_from_text,road equipment and roadside,"Works on signs, barriers, lighting, drains or verges",2341,212,0
+works,kind_from_text,road equipment and roadside,"Works on signs, barriers, lighting, drains or verges",3330,212,0
 works,kind_from_text,structure,"Works on a bridge, tunnel or other structure",1106,7,0
 works,direction,ascending,Direction in which the kilometres increase,18994,0,0
 works,direction,both,Both directions together,15105,0,0
@@ -423,6 +423,8 @@ works,period_doubtful,end before start,The end lies before the start,9,0,0
 works,period_doubtful,end is a placeholder,"The end is a date that the source uses for not known, for example in 2099",3347,4,0
 works,period_doubtful,longer than ten years,The period is longer than ten years,360,17,0
 works,period_doubtful,start outside 2000 to 2035,The start lies before 2000 or after 2035,5,1,0
+works,kind_from_text_method,text model,Class found by a model that learned from records with a known class,989,0,0
+works,kind_from_text_method,word list,Class found by fixed words,5357,262,0
 crashes,weekday,1,Monday,46144,0,339766
 crashes,weekday,2,Tuesday,49338,0,346916
 crashes,weekday,3,Wednesday,49913,0,342893
@@ -961,6 +963,11 @@ traffic_per_year,series,2020 to 2023,Years of INWEVA with the same network and m
 traffic_per_year,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,17318,0
 traffic_per_year,in_latest_network,no,The section is not in the network of 2025,0,22186,0
 traffic_per_year,in_latest_network,yes,The section is in the network of 2025,0,96115,0
+traffic_per_year,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",37652,112776,32088
+traffic_per_year,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",305,1867,127
+traffic_per_year,jump_check,two methods,"The same, and flagged by an isolation forest as well",140,860,35
+traffic_per_year,jump_nearby,no,Such a place has the same years and not this change,194,1717,13
+traffic_per_year,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,93,794,20
 traffic_loads,counter_type,3+0,not explained by the source,,,17
 traffic_loads,counter_type,5+1,Counter that tells five classes of vehicles apart,,,1835
 traffic_loads,counter_type,6+1,not explained by the source,,,45
@@ -1488,6 +1495,51 @@ structures,transport_mass_rule,not possible for now because of maintenance,Excep
 structures,transport_mass_rule,"probably up to 100 t, advice of the province from 60 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,57,
 structures,transport_mass_rule,up to 100 t with axle distance of at least 1.36 m and axle load of at most 10 t,"Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,457,
 structures,transport_mass_rule,"up to 50 t, advice of the province from 50 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,63,
+road_junctions,roundabout,no,No line of a roundabout,237833,462945,
+road_junctions,roundabout,yes,A line of a roundabout touches or lies in the junction,1684,11501,
+road_junctions,highest_manager,municipality or other,Road of a municipality or another authority,207701,456692,
+road_junctions,highest_manager,province,Road of the province,76,14974,
+road_junctions,highest_manager,region,Road of the region,31391,0,
+road_junctions,highest_manager,state,Road of the state,11,2780,
+road_junctions,built_up_area,no,No leg lies in a built-up area,98383,72538,
+road_junctions,built_up_area,partly,Some of the legs lie in a built-up area,14875,36366,
+road_junctions,built_up_area,yes,All legs lie in a built-up area,101784,365542,
+road_section_years,method,corrected by the road manager,Value that the road manager corrected,0,2124,0
+road_section_years,method,derived from other counters by the road manager,Value that the road manager calculated from counters at other places,0,1858,0
+road_section_years,method,model of the road manager,Value of a model of the road manager,0,5999,0
+road_section_years,method,observed,Value of a counter at the place,0,25874,0
+road_section_years,method,"observed, calculated by the source",Value that the source calculated from its own counts,7983,0,0
+road_section_years,method,permanent counter,Value of a counter that works all year,0,0,13989
+road_section_years,method,published by the source,"Value of the source, which does not say how it was obtained",0,357,0
+road_section_years,method,the two directions differ,Two counting places on one line whose volumes were obtained in different ways: see traffic_per_year,0,468,0
+road_section_years,series,2016 to 2019,Years of INWEVA with the same network and method: compare values inside this group only,0,11534,0
+road_section_years,series,2020 to 2023,Years of INWEVA with the same network and method: compare values inside this group only,0,12248,0
+road_section_years,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,7042,0
+road_section_years,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",0,68,5
+road_section_years,value_plausible,yes,"Tested, and in the expected range",7983,33495,13729
+road_section_years,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",0,77,5
+road_section_years,heavy_plausible,yes,"Tested, and in the expected range",7983,33007,12987
+road_section_years,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",7939,34567,13414
+road_section_years,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",15,199,74
+road_section_years,jump_check,two methods,"The same, and flagged by an isolation forest as well",22,117,22
+road_section_years,jump_nearby,no,Such a place has the same years and not this change,14,139,7
+road_section_years,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,23,117,12
+road_sections,road_kind,federal road,Germany: a federal road (Bundesstrasse),0,0,913
+road_sections,road_kind,motorway,A motorway,903,2770,1416
+road_sections,road_kind,provincial road,Netherlands: a road counted by a province,0,1156,0
+road_sections,road_kind,regional road,Flanders: a numbered road of the region that is no motorway,6658,0,0
+road_sections,road_kind,"state road, no motorway",Netherlands: a road of the state whose number does not start with A,0,794,0
+road_sections,directions,both,Both directions together,6656,1289,2329
+road_sections,directions,one,One direction,905,3431,0
+road_sections,basis,drawn by the source,"Flanders, motorways: the segments along which the Verkeerscentrum draws the section",903,0,0
+road_sections,basis,list of the source,"Netherlands, state roads: INWEVA names the road segments of the section",0,3564,0
+road_sections,basis,volume of 2019,"Flanders, regional roads: the sections of the noise maps, with one volume at the level of 2019",6658,0,0
+road_sections,basis,walked from the counter,"Germany, and roads of Dutch provinces: from the counting place along the same road to the first junction with a road of the class tertiary or higher or a ramp (Germany), or with another numbered road (Netherlands), at most 5 km (Netherlands 1 km) each way. Minor junctions in between can change the volume",0,1156,2329
+road_sections,ends,distance,The walk ended at the largest distance,0,537,188
+road_sections,ends,end of the road,"The road ended, or its number",0,163,65
+road_sections,ends,junction,The walk ended at a junction,0,887,2318
+road_sections,no_overlap,no,A part of the section also lies in a section that has yes,12,313,43
+road_sections,no_overlap,yes,Shares no road segment with another section that has yes,7549,4407,2286
 section_volume_segments,rule,beside the line,Another segment beside the line; the road was laid out anew or the line is rough,281,,
 section_volume_segments,rule,on the line,"The segment lies on the line of the section, up to 5 m from it",36020,,
 section_volume_segments,rule,other carriageway,The segment is the carriageway beside the line: the source draws a road with separate carriageways once,12965,,

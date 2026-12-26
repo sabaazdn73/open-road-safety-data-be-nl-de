@@ -17,4 +17,4 @@ BE000015  2017         R1   slight  BE-F444286        120  BE-V3969003435       
 
 The last rows are no random part of the crashes: junctions seldom have a certain segment, and counting places stand on main roads.
 A rate needs the segments and years without a crash too: take them from road_segments and traffic_per_year, not from this table.
-Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 1.8.0
+Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 2.0.0

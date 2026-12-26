@@ -4,3 +4,5 @@ build/
 .DS_Store
 geo/
 mcp/road_data.sqlite
+*.duckdb
+*.duckdb.wal

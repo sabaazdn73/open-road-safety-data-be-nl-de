@@ -16,4 +16,4 @@ asphalt concrete (AC)             0.0           0.2           2.0           7.6 
 thin surface layer                1.0           0.0           8.7           4.9          11.3        0.0    25.9
 
 On structures: 822 areas, 332 thousand square metres
-Source: Rijkswaterstaat (KernGIS droog), CC0. Dataset version 1.8.0
+Source: Rijkswaterstaat (KernGIS droog), CC0. Dataset version 2.0.0

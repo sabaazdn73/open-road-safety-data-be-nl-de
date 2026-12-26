@@ -30,6 +30,23 @@ def api(have=()):
         if c[0, 0] > 300000: c = np.column_stack(L08.transform(c[:, 0], c[:, 1])).round(2)      # one record stands in Lambert 2008
         side = lambda k: [a for a in x['straatnaam'] or [] if a['kant'] in ('beide', k)]; name = lambda k: longest(side(k), lambda a: ((a['straatnaam'] or {}).get('geografischeNaam') or {}).get('spelling') or ''); m = longest(x['wegbeheerder'], lambda a: ((a['wegbeheerder'] or {}).get('code'), (a['wegbeheerder'] or {}).get('label'))) or (None, None); form = longest(x['morfologie'], lambda a: a['morfologie']); way = longest(x['verkeerstypeAuto'], lambda a: a['richting']); acc = longest(x['toegang'], lambda a: a['toegang'])
         yield x['i'], c.tolist(), dict(objectId=x['i'], beginknoopObjectId=int(x['b'][0]) if x['b'][0] else None, eindknoopObjectId=int(x['b'][1]) if x['b'][1] else None, wegsegmentstatus='in gebruik', morfologischeWegklasse=SAME.get(form, form), wegcategorie=longest(x['wegcategorie'], lambda a: a['wegcategorie']), linkerstraatnaam=name('links') or '', rechterstraatnaam=name('rechts') or '', toegangsbeperking=SAME.get(acc, acc), wegbeheerder=m[0], labelWegbeheerder=m[1], richtingAuto=way, api=True)
+def joined(parts):
+    """one line from the parts of a segment, in the direction of the first part. A part can occur twice, once per direction of travel"""
+    import shapely
+    g = shapely.line_merge(shapely.union_all(list(parts)))
+    if shapely.get_type_id(g) == 1:
+        a, b = (shapely.line_locate_point(g, shapely.get_point(parts.iloc[0], k)) for k in (0, -1)); g = shapely.reverse(g) if a > b else g
+    return g
+
+def dutch_lines(where=None, step=20000):
+    """segment_id and line (RD) of the Dutch road segments. The speed file of WKD has one row per part of a segment with a limit of its own (1.1% of the segments have several): the parts are joined in the direction of the segment."""
+    import pyogrio, shapely, pandas as pd
+    p = RAW + 'added_2026_12/wkd/Snelheden.gpkg'; L = []
+    for box in ([None] if where else [(0, a, 300000, a + step) for a in range(300000, 640000, step)]):
+        _, fid, g, f = pyogrio.raw.read(p, columns=['WVK_ID'], return_fids=True, **(dict(where=where) if where else dict(bbox=box))); L.append(pd.DataFrame(dict(fid=fid, id=f[0], g=shapely.force_2d(shapely.from_wkb(g)))))
+    d = pd.concat(L, ignore_index=True).drop_duplicates('fid'); parts, i = shapely.get_parts(d.g.values, return_index=True); d = pd.DataFrame(dict(id=d.id.values[i], g=parts)); n = d.id.value_counts(); one = d.id.map(n).eq(1); m = d[~one].groupby('id').g.apply(joined).reset_index(); left = shapely.get_type_id(m.g.values) == 5; m.loc[left, 'g'] = [max(shapely.get_parts(x), key=shapely.length) for x in m.g[left]]; print('Dutch segments of several parts', len(m), 'whose parts do not form one line', int(left.sum()))
+    o = pd.concat([d[one], m], ignore_index=True); o['segment_id'] = 'NL-' + o.id.astype('int64').astype(str); return o[['segment_id', 'g']]
+
 def segments():
     """Yields number of the segment, coordinates (Belgian Lambert 72) and attributes under the names of the web service."""
     have = set()

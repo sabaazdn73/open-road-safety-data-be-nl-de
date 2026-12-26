@@ -1,0 +1,17 @@
+rule,applies_to,breaking
+a class from the words names its method,6608,0
+"a counting place keeps its region, road and position",32410,0
+a crash has at most one road segment,1191879,0
+a jump is a factor of 1.25 or more away from the years beside it,3334,0
+"a junction has three legs or more, and no more legs than lines",713963,0
+a section has at most as many injury crashes on a certain segment as in all,134807,0
+a surface layer is not laid after the survey that found it,47,0
+both directions are never less than one,92323,0
+crashes at one position have one region,2841245,0
+every record of a bridge belongs to a bridge of the same country,570925,0
+"fatal, serious and slight crashes of a section and year give its injury crashes",87607,0
+jump_nearby stands only beside a jump,2831,0
+more heavy vehicles than vehicles only where the row is marked,196748,0
+the first year of a counting place is not after its last year,34871,0
+the opposite counting place names this one,4130,0
+works that end before they start are marked,759875,0
