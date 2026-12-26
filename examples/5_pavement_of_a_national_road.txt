@@ -1,0 +1,19 @@
+State roads: 120,957 areas, 86,953 with a road number
+A2: 10,018 areas, 7.50 square km, date of laying known for 96% of the area
+
+Area in 1,000 square metres, by surface and period of laying
+
+period                        to 2004  2005 to 2009  2010 to 2014  2015 to 2019  2020 to 2026  not known     all
+surface                                                                                                         
+porous asphalt (ZOAB)           118.8          87.3        3653.0         898.5        1181.3       95.9  6034.7
+dense asphalt concrete (DAB)    257.0          26.6         254.9          46.4          38.7       28.6   652.2
+not known                        30.9           8.6          71.8          45.5          67.5      141.3   365.8
+stone mastic asphalt (SMA)        1.0           8.3          22.5         109.3          71.2        0.4   212.8
+block or stone paving            11.6           4.6          28.7           8.5           0.0       23.0    76.5
+asphalt                          17.1           0.0          17.7           0.0           0.3       16.6    51.8
+cement concrete (CEBE)            7.6           7.8          16.6           4.5           0.7        6.1    43.4
+asphalt concrete (AC)             0.0           0.2           2.0           7.6          25.0        0.0    34.7
+thin surface layer                1.0           0.0           8.7           4.9          11.3        0.0    25.9
+
+On structures: 822 areas, 332 thousand square metres
+Source: Rijkswaterstaat (KernGIS droog), CC0. Dataset version 1.8.0

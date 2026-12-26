@@ -6,7 +6,7 @@ license: MIT (code). The data keep the terms of their sources.
 
 # Open road safety data: Belgium, the Netherlands, Germany
 
-The dataset joins 62 public sources in Parquet files with the same fields in each country. The files are on GitHub and at Zenodo. The script in this folder fetches the files that a question needs, checks their SHA-256 value, keeps them in a cache and prints the answer. No account and no key are needed.
+The dataset joins 61 public sources in Parquet files with the same fields in each country. The files are on GitHub and at Zenodo. The script in this folder fetches the files that a question needs, checks their SHA-256 value, keeps them in a cache and prints the answer. No account and no key are needed.
 
 - Repository, limits and fields: https://github.com/sabaazdn73/open-road-safety-data-be-nl-de
 - Map: https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/
@@ -24,7 +24,9 @@ python scripts/road_data.py tables                                   # tables, c
 python scripts/road_data.py fields road_segments                     # meaning of the fields of a table
 python scripts/road_data.py region hasselt                           # code of a region by name
 python scripts/road_data.py get bridges --region BE224 --limit 5     # records of a region
-python scripts/road_data.py get works --road N0800 --country BE      # records of a road number
+python scripts/road_data.py get works --road N80 --country BE        # records of a road, in any spelling (N80, N0800, A2, 002, A45)
+python scripts/road_data.py count crashes --municipality Genk --country BE --year 2024 2025 --by severity
+python scripts/road_data.py name haringvliet --country NL            # code of a bridge by a word of its name
 python scripts/road_data.py get road_segments --near 5.3378 50.9307 --m 300
 python scripts/road_data.py count crashes --region BE22 --by year severity
 python scripts/road_data.py bridge BR-BE-000181                      # one bridge with the number of its linked records
@@ -39,10 +41,10 @@ Add `--out file.csv` to `get` to save all rows that were found. Files are fetche
 |---|---|
 | Bridges, one row per structure with the best value of every source | clusters: `bridges` with `--clusters` |
 | Works, closures, detours | works, detours, bridge_closures, pavement_works |
-| Crashes | crashes |
-| Traffic | counts and count_sites (counts, see the fields method and road_part), section_volumes (one yearly volume for the main roads of Flanders), links (modelled) |
-| Condition of bridges | clusters `bridges` (field condition_value; Germany and 44 bridges in Belgium), bridge_condition (classes of 2,561 structures in Flanders) |
-| Speed limit, width, lanes, limits of mass and size of a road | road_segments, limit_signs |
+| Crashes | crashes; crash_segments for the road segment or junction |
+| Traffic | traffic_per_year (one volume per place and year; read directions and attention), street_counts (streets in 2026, with V85), traffic_loads (axle passages, Germany), counts and count_sites (counts, see the fields method and road_part), section_volumes (one yearly volume for the main roads of Flanders), links (modelled) |
+| Condition of bridges | clusters `bridges` (field condition_value; Germany and 44 bridges in Belgium), bridge_condition (classes of 2,649 structures in Flanders; in the clusters condition_class_2020, condition_class_2022 and condition_class_2026) |
+| Speed limit, width, lanes, limits of mass and size of a road | road_segments, limit_signs, road_stretches and traffic_signs (Netherlands) |
 | Routes for heavy vehicles | transport_routes |
 | Cycle paths and their condition | cycle_paths, cycle_path_condition |
 | Surface of the road | pavement_surface |
@@ -50,7 +52,9 @@ Add `--out file.csv` to `get` to save all rows that were found. Files are fetche
 
 Regions are NUTS 2024 codes. A prefix takes a larger area: BE22 is the province of Limburg in Belgium, NL42 the province of Limburg in the Netherlands, BE2 is Flanders. Ask the user when a name fits several regions.
 
-Road numbers of Flanders have five characters (N80 is N0800, A13 is A0130); in road_segments, cycle_paths and road_features three more follow for the direction, and the script accepts the first five. In road_segments the Dutch state roads have three digits (002 is A2).
+Road numbers: the sources write one road in different ways (N0800, N0800001 and N080 are the N80 of Belgium; 002, A2 and state road 2 are the A2 of the Netherlands). The option `--road` accepts every spelling and searches all of them. Give `--country`, because one number can be a road in each country. A European number of Belgium such as E313 is translated (A13); where it runs over several national roads, such as E40, the script names them. A part of the N35 stands under "state road 835", and a part of the A29 under road 4.
+
+The options `--year 2025` or `--year 2017 2025`, `--region`, `--road`, `--near`, `--municipality` and `--country` can be combined. A municipality is named in the crashes, the bridges, the Dutch road segments and most tables of Flanders. Of the Dutch crashes count only those with injury_crash = 1 when you want injury crashes.
 
 ## Rules for the answer
 

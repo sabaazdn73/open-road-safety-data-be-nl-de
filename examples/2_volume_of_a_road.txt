@@ -1,0 +1,36 @@
+
+E313, number A13, 2025: 74 counting places with a whole year, source verkeerscentrum
+                                                                                  count   min    50%    max
+quantity                           directions method                                                       
+motor vehicles per day             one        observed, calculated by the source     74  8670  32200  75310
+vehicles longer than 6.9 m per day one        observed, calculated by the source     74  1050   5170  11920
+                               name           direction                           quantity directions  vehicles_per_day                             method
+   Parking Ranst richting Antwerpen A13/RAN-ANO/P_Ran_4             motor vehicles per day        one             54410 observed, calculated by the source
+   Parking Ranst richting Antwerpen A13/RAN-ANO/P_Ran_4 vehicles longer than 6.9 m per day        one              9920 observed, calculated by the source
+        Parking Ranst richting Luik A13/ANO-RAN/P_Ran_4             motor vehicles per day        one             60590 observed, calculated by the source
+        Parking Ranst richting Luik A13/ANO-RAN/P_Ran_4 vehicles longer than 6.9 m per day        one             10760 observed, calculated by the source
+complex Beringen richting Antwerpen   A13/LUM-RAN/26-26             motor vehicles per day        one             33710 observed, calculated by the source
+complex Beringen richting Antwerpen   A13/LUM-RAN/26-26 vehicles longer than 6.9 m per day        one              5390 observed, calculated by the source
+
+A2, 2025: 225 counting places with a whole year, source rws_inweva
+                                                                                   count    min    50%    max
+quantity               directions method                                                                     
+heavy vehicles per day one        corrected by the road manager                        3   4380   5020   7690
+                                  derived from other counters by the road manager      3   3530   6500   8570
+                                  model of the road manager                            5    500   3300   6880
+                                  observed                                           214    380   5795  11080
+motor vehicles per day one        corrected by the road manager                        3  54700  60500  66400
+                                  derived from other counters by the road manager      3  61700  62200  73000
+                                  model of the road manager                            4  12700  13200  36200
+                                  observed                                           215   8900  46000  87800
+                                      name direction               quantity directions  vehicles_per_day   method
+      A2 Li (HR) 9 Nieuwegein - Nieuwegein     Li HR heavy vehicles per day        one              8740 observed
+      A2 Li (HR) 9 Nieuwegein - Nieuwegein     Li HR motor vehicles per day        one             84400 observed
+                        A2 Li (HR) Abcoude     Li HR heavy vehicles per day        one              6570 observed
+                        A2 Li (HR) Abcoude     Li HR motor vehicles per day        one             83000 observed
+A2 Li (HR) Abcoude - Knooppunt Holendrecht     Li HR heavy vehicles per day        one              6770 observed
+A2 Li (HR) Abcoude - Knooppunt Holendrecht     Li HR motor vehicles per day        one             87400 observed
+
+All values are of one direction: add the two directions of a place for the volume of the road. Heavy is defined in a
+different way: longer than 6.9 m in Flanders, the length classes middle and heavy in the Netherlands.
+Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 1.8.0

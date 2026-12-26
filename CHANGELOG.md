@@ -1,5 +1,204 @@
 # Changes
 
+## 1.8.0, 26 December 2026
+
+This version adds no new source and leaves one out. The files of the sources were read again with other code, to find errors and facts that the sources hold and the tables did not show. All records and keys of version 1.7.0 are kept, apart from the 27 records of the list that is left out, and the codes of the bridges are the same. The corrected fields are named below.
+
+Small changes that follow from the corrections: design of BE-M4478, year_built and record_note of BE-M418; the region of 27 rows of bridge_condition; road_manager_kind of 46,959 crashes in Wallonia; count_sites, volume_median and volume_last_year of 29 roads in Belgium and 36 in the Netherlands (clusters/roads); nearest_count_m of 282 bridges; the comparison of modelled and counted traffic (compiled/) and the totals per region.
+
+The files were then used as a first-time user would use them, with typical tasks of road safety statistics and of bridge and road management. The points that misled or cost time in these tests are changed:
+
+- README.md is a third of its former length and begins with use, terms, units and the way to the data. The structure of the tables, the sources and the set-up for assistants have files of their own: STRUCTURE.md, SOURCES.md and AGENT_SETUP.md.
+- DATA_QUALITY.md: the measured quality by the elements of ISO 19157, with the crashes beside the totals of the statistical offices (compiled/official_totals.csv).
+- datapackage.json follows the Data Package standard, version 2: type, unit, constraints, keys and relations of each table. tests/test_schema.py compares the files with it.
+- code_lists.csv: every value of the fields with a fixed list of values, with its meaning and the number of rows per country.
+- ready/: the bridges of each country as an Excel file, and two GeoPackages, for use without a program.
+- compiled/tables_overview.csv: rows, first and last year of each table and country.
+
+Other new documents:
+- FIELD_QUALITY.csv: origin, reliability, test, known error and coverage of the fields.
+- RESEARCH_USE.md: kinds of scientific questions that the tables can support, comparison of the three countries, what to settle before a model is fitted, and what the data cannot show.
+- REPRODUCE.md, with source_checksums.csv, requirements-lock.txt, tests/ and examples/: how to use the same files again and how to build them from the sources.
+
+One source leaves the files: the list of July 2021 with the condition class of 41 structures (vr_2021_condition), because the document states no licence. With it go 27 records of the table bridges and the mark of 27 bridges. All codes of bridges stay. The classes of 2020, 2022 and 2026 in bridge_condition cover the subject.
+
+### Bridges and condition of bridges
+
+No key was changed or removed. The codes of the bridges (BR-...) are the same.
+
+Corrected
+- bridge_condition: 33 names, 7 municipalities, 13 road numbers and 20 managers that were read wrongly from the PDF files.
+- bridges, Netherlands: municipality held a place name. It is the municipality now (9,320 of 9,553 records), and the place stands in the new field place. owner held the code of the manager. It holds the code of the owner now (224 differ), and the manager has a field of its own. The descriptions of 255 structures moved from crosses to description.
+- bridges, Belgium: all street names at a bridge and not only the first three (40 bridges); two rivers that were called canals (4 records); the municipality of 613 records of the waterway register; the number of the administration for 93 records.
+- bridges, Germany: region for 534 parts without coordinates; 13 bascule and swing bridges are marked as movable.
+- Bridge clusters, links of the traffic model: long bridges such as the Haringvlietbrug, the Zeeburgerbrug and the viaduct of the ring road at Vilvoorde had no link. Bridges with more links than before: 90 in Belgium, 173 in the Netherlands and 785 in Germany, of which 32, 79 and 521 had none. For 20, 43 and 158 other bridges the link with most traffic is another one now.
+- Bridge clusters, Netherlands: 168 bridges show the kind of traffic (road bridge) in place of "bridge over a waterway".
+- Bridge clusters, Germany: strengthening gives the least advanced state of the parts (79 bridges).
+- Bridge clusters, changed because other tables changed: nearest count in Belgium (another place for 155 bridges, because loops of AWV were moved); value of the nearest count in the Netherlands (141 bridges, mean of all days in Utrecht and Overijssel); works in the Netherlands (802 bridges, because the works have lines now) and detour lines (193 bridges).
+
+New in the tables
+- bridge_condition: 168 more structures (2,825), the class and the dates of West Flanders of 2022 (692 classes), the list of priority structures of 31 December 2025 (39 structures with action, target date, date on the list and cost), restrictions, remarks and descriptions of the list of 2026. 574 structures are linked to a bridge, before 201; 332 of the links rest on a weaker rule and are marked (field link in bridge_condition, condition_link in the bridge clusters). One link of version 1.7.0 was wrong and is taken away: BE-C8443 is a retaining wall and not the viaduct BR-BE-004136.
+- bridges, Germany: structural type in 43 classes, material of the superstructure in 45, number of spans and mean span (24,488 parts), year of the substructure, position and kind of the federal road, class of the road on and under the bridge, water or railway below as read from the name (10,442 parts), priority network, list of BASt, section and station of the federal road network, district and maintenance depot.
+- bridges, Belgium: types of the roads at the bridge. 723 outlines meet only foot or cycle paths.
+- structures, Netherlands: what runs on the other level, for 5,977 structures of the state roads.
+- limit_signs, Netherlands: street, road segment (13,488 signs) and direction of travel.
+
+New in the bridge clusters
+- clusters/bridge_segments_BE.parquet: 11,728 pairs of a bridge outline and a road segment, the way from a bridge in Flanders to speed limits, lanes and routes for heavy transport.
+- 77 new fields, among them over_waterway, movable, area, the new German fields, manager and class of the road, road and kilometre, the source of each value, the condition classes of 2020, 2022 and 2026 with the date of inspection and the planned works, dated closures, state road on and under the bridge (Netherlands), and year, owner and rule for exceptional transport from the list of Zuid-Holland.
+- The structures of the condition lists and the dated closures are members of their bridge.
+
+Last round of this version
+- One name per owner. Belgium: Agentschap Wegen en Verkeer and De Vlaamse Waterweg. Netherlands: Rijkswaterstaat, municipality, province or water authority. The codes of the sources are in owner_code and manager_code. Germany: the office that keeps the file is in file_office, because it is not the owner.
+- Short values without an explanation inside: restriction and condition_scale (Germany, Flanders), record_note, notes in bridge_closures.
+- Municipalities of Flanders in one spelling, that of 2025, in bridges, bridge_condition and the bridge clusters. Another name in the source is in place (14 bridges, 206 structures of the condition lists).
+- Condition lists: condition_known says for each bridge in Flanders what the lists tell. last_inspection gives the year for Germany and Flanders alike, last_inspection_date the full date in Flanders. road_above and road_below come from the linked structure (564 and 570 bridges).
+- Works: the newest works on a structure leave out inspections, measurements and cleaning. These have a field and a number of their own, and the status of the newest works is given.
+- Traffic: the volume at the nearest place comes from traffic_per_year, with its road, the heavy vehicles and the volume of both directions. New: a counting place on a road of the bridge itself, at most 2 km away (1,180 bridges in Belgium, 2,166 in the Netherlands, 12,717 in Germany).
+- Signs near a bridge: distance, road and manager of the sign that gives the lowest mass or height limit. limit_signs has the road segment for 9,065 signs of Flanders.
+- speed_limits_at_bridge: the speed limits of the roads that meet a bridge in Flanders (4,273 bridges).
+- crash_years: the number of years that the crash fields add up.
+- closure_records and next_closure in place of dated_closures.
+- A bridge whose name says that it was demolished has this in service_state. Outlines under 10 m2 have a mark in doubt (248 in the Netherlands).
+- New table bridge_outlines: 11,107 outlines of bridges in Flanders and on the state roads of the Netherlands.
+
+### Works, detours and pavement
+
+Corrected
+- works, Netherlands: 64 works of Rijkswaterstaat had the closure lanes, although the feed counts no closed lane. They have the class no carriageway lane now.
+- works: the free text was cleaned again. Parts that were taken out read [removed]. Please use this version and not an earlier one.
+- works, Belgium: 34 records on the roads R1a, R1t and F203h had the direction in the road number (R1A1, R1A2) and could not be joined with the kilometre posts. One works site as well.
+
+New in works
+- Where on the road: road code, direction, closed direction, main or side carriageway, kilometre from and to, and the exact sections, for 46,645 records of AWV; direction and kilometres for the 1,428 projects of Wallonia. km_matches_posts tells for 38,613 records whether the kilometres agree with the posts of today.
+- Local time for all records (start_local, end_local).
+- Municipality for 701,592 records of GIPOD, 49,409 of AWV and 8,713 of the Netherlands; street for 683,205 of GIPOD and 8,713 of the Netherlands; road number at the place for 78,759 and 1,431; the key of the road segment.
+- The relation of 4,998 records of GIPOD to the periods of AWV, with the key of the period for 4,427.
+- Day of the last change of the record, phase, number of source records and standard detour (AWV).
+- Netherlands: lines and lengths of 5,385 works, moving works, class and category of hindrance, expected delay, object of the works and hours inside the periods.
+
+Other tables
+- detours: 9,150 detour lines of 4,062 Dutch works. The road users follow from the vehicles that the feed names; for 99 works detour_for was corrected with them. The standard detours of Flanders have route code, letter on the signs, places on the way, remark, map, and a mark for the 133 routes without signs.
+- pavement_surface, Flanders: road code, direction, kilometres and day of the survey for the 23,236 sections (three have no day; 6,191 rows looked the same without the direction), asphalt mixture for 2,015, and the last works on the pavement for 7,170.
+- pavement_surface, Netherlands: road number and segment for 147,328 areas, kilometres for 150,436, side of the road (Utrecht), width (Zuid-Holland), treatment and its date and level (state roads). Areas that the source gives twice are marked.
+- pavement_works: key of the row in works for all 839 rows.
+- dangerous_points: one key per place over the years (862 places) and the mark of the lists for cyclists. safety_measures: the measures in English, and the place for 320 of them.
+- works_sites: days on which at least one period runs, and road and direction where all periods agree.
+
+Last round of this version
+- works and works_sites: period_doubtful names the reason why a period cannot be used as it stands (3,728 Belgian and 24 Dutch works, 289 sites): end before start, a placeholder of the source such as the year 2099, or a period of more than ten years. The dates are not changed.
+- works, Netherlands: the field action is in plain English (maintenance in place of maintenanceWork).
+
+### Road segments of Flanders
+
+Corrected
+- The copy of the road register (Wegenregister) lacked 24 municipalities, among them Beringen, Lier, Ronse and Herent. Their roads were read from the API of the register, 25,289 segments with a speed limit and 10,695 for which AWV gives none. separate_carriageways is filled in 23,634 more rows and speed_plausible in 25,286; 335 more limits are marked as not plausible (1,745 in all).
+- bridges of these municipalities: 192 of 235 outlines have the streets at the bridge and 209 the class of the road, before 2. These are now a bridge at a road, before "bridge (kind not given)".
+- clusters/roads_BE: the main speed limit of the N275 is 50 km/h, before 120. The limit of the motorway had run into it.
+
+New
+- 82,807 roads for motor vehicles for which AWV gives no limit under their number (source_id wegenregister), 49,566 of them with a private manager; 1,739 have the limit of their older number. A total of the length or number of segments of Flanders is therefore higher than in version 1.7.0; take source_id awv_speed for the same network as before.
+- length_m: the length of the register for 4,462 segments whose line in the register differs by more than 1 m from the layer of AWV.
+- replaced_by: for 3,414 segments of the speed layer that have ended in the register, the segment that holds the road today.
+- Lanes (81,447 segments) and width (79,439) of the main roads of Flanders, from the Wegenregister. One lane often means a carriageway without marked lanes, see LIMITS.md.
+- street (471,715 segments), manager (607,765), road_type (608,750), functional_class (589,008), access (608,777) and nodes (608,517); one-way traffic in the 24 municipalities (30,097).
+
+### Crashes and traffic
+
+Corrected
+- count_sites, Belgium: 304 permanent loops of AWV did not stand at the kilometre in their name, 208 of them by more than 100 m. They have the place of the reference point of their kilometre now.
+- counts, Germany: 1,141 yearly values of heavy vehicles of 370 counters of BASt hold cars with a trailer, because the counter cannot tell them apart. The field quantity names this now.
+- counts, Netherlands: 65 yearly volumes on 18 main carriageways of INWEVA were not observed and are more than 1.7 times below the other direction. They are marked as doubtful now, with their heavy vehicles (130 values).
+- counts, Netherlands: nine values of INWEVA with more heavy vehicles than vehicles are marked as doubtful.
+- counts, Belgium: the loop BE-A47030 is no longer marked as wrong for 2008, because the year 2007 shows the same volume.
+
+New tables
+- traffic_per_year: one row per counting place and year (210,917 rows, 32,410 places in the three countries), with the volume per day, the heavy vehicles and their definition, the directions, the method, the volume of both directions where it is known (92,323 rows) and what to look at before use.
+- traffic_loads, Germany: 32,908 years of the permanent counters of BASt with lanes, volume per direction, buses, lorries, lorry combinations, axle passages, equivalent axles and the design hour.
+- compiled/crashes_per_year.csv: injury crashes per country and year, with the states that are missing and totals for the same area in all years.
+- compiled/series_breaks.csv: 29 known breaks in the series, with their size and how to compare.
+
+New in crashes
+- injury_crash, one filter for the three countries. lorry, van and other_road_user in place of the joined class goods_vehicle, which holds vans in two countries only. lorry is given for 3,262,223 crashes.
+- surface_state (dry, wet, ice or snow) with one meaning in the three countries, for 3,290,346 crashes.
+- road_layout for 805,174 Dutch crashes: straight, bend, roundabout, junction with three or four arms, slip road.
+- Road number for 46,959 crashes in Wallonia, and the kilometre on the road for 130,121 Belgian and 366,434 Dutch crashes.
+
+New in the counts
+- Ramps, link roads, roundabouts and other parts of the Dutch national roads, 2012 to 2025: 7,268 sections with 60,528 yearly volumes. The field road_part names the part for all 14,320 sections.
+- Volume per hour of the day for 8,677 sections of the Dutch national roads in 2025, all days and working days.
+- Permanent loops of AWV: the year 2007 (946 yearly means) and 98 more loops with a place.
+- opposite_site_id: the counting place of the other direction for 4,130 places.
+- Bicycles and mopeds on 42 sections in Zeeland, 2020 to 2022 (256 values), and heavy vehicles at 80 points in Zeeland for the same years (234 values).
+- Overijssel: all vehicles on working days (1,186 values). Utrecht: mean of all days (760 values).
+- value_plausible for BASt, Flevoland, Overijssel and Zeeland: 23 yearly volumes are marked as doubtful.
+- section_volumes: level_year names the year whose counts the volumes agree with. noncommercial, Wallonia: comparable_with tells which values can be compared.
+
+Not changed
+- All keys and rows of version 1.7.0 in crashes, count_sites, counts, counts_hourly, section_volumes and the files of Wallonia are kept; the crashes also keep their order. The 1,141 German values above have another name in the field quantity, which is a part of the key. Apart from the points above, only the region of two moved loops with their counts, and first_year and values of places with more counts, differ. New rows stand beside the old ones.
+
+### Streets
+
+- New table street_counts (BE 1,598, NL 214, DE 288 places): cars, heavy vehicles, two-wheelers and pedestrians from 7:00 to 19:00 on a working day, a day of the weekend and the mean day, and the V85 of the cars at 1,950 places. Source: Telraam LDES (CC0), 19 days from April to September 2026. The table joins to road_segments in Flanders, Brussels and the Netherlands.
+
+### Roads and signs
+
+Corrected
+- road_features, Flanders: from_km and to_km of the safety barriers now hold the distance from the kilometre post. Up to version 1.7.0 they held the post alone and were wrong in 23,477 of 23,579 barriers (21,783 by 10 m or more) and in 7 section controls. The medians have both fields now (9,572 rows, empty before).
+- clusters/roads_NL, label: the number on the signs (A2, N35, A7, N7) in place of the code national 002. 583 of 584 rows change.
+
+New tables
+- crash_segments (Belgium 247,727 rows, Netherlands 944,152): the road segment and the junction of a crash, with the rule and a field certain.
+- count_site_segments: the road segments of a counting place. 8,551 sections of INWEVA 2025 have their segments from the list of the source, 901 of the Verkeerscentrum from the band that it draws.
+- road_stretches (Netherlands, 28,442 rows): lanes, speed limit by day and night and surface of the state roads per stretch.
+- traffic_signs (Netherlands, 1,002,674 rows): priority, speed, crossing, warning, cycle path, built-up area and roundabout.
+
+New fields
+- road_segments, Netherlands: carriageway_kind (all rows), one_way and travel_direction (1,611,560), node_from and node_to (1,636,685), max_speed_record_date (1,295,560, the date of the record and not of the limit), from_km, to_km and km_direction (57,726), road_on_signs (63,177), ramp_letter (18,589).
+- road_segments, Wallonia: from_km, to_km and km_direction (6,525). Brussels: node_from and node_to (25,304), speed_code_source (21,949).
+- road_features, Flanders: surveyed (33,150).
+- regions.csv and region_groups.csv: rows of nine more tables.
+
+Left out, and why
+- The text on plates under the signs: it holds telephone numbers.
+- Speed limits of Brussels from code 1: OpenStreetMap agrees with 30 km/h, but the source files do not explain the code.
+- Counting places on interchanges and ramps of the Verkeerscentrum: the drawn shapes do not tell which ramp is meant.
+
+Last round of this version
+- transport_routes: road number for 54,088 Flemish rows (the source gives none; joined through the segment), the line of each route (all but 9 rows without length), the rule on mass, and the limits of a segment read from the remark of the source: width (743 rows), height (18), mass (12) and axle load (72). segment_condition tells in English how to drive (36 rows). The placeholder BE-F0 (408 rows) is an empty cell now.
+- New table section_volume_segments (Belgium, 49,266 rows): the road segments along the 8,910 sections of section_volumes that have one. 78% of the crashes on a numbered segment of Flanders get the volume of their road.
+- road_segments, Netherlands: the date of the record with the speed limit is called max_speed_record_date, because it is not the day on which the limit began.
+- links: crash_years, the number of years that the crash fields add up (6 to 9 in Germany, by state).
+
+### Finding and taking out data
+
+- New field road_label in every table with a road (not in clusters/works_sites), in bridges and in the clusters of bridges and roads: one spelling of the road number. The sources write the A2 of the Netherlands as 002, A2, state road 2 and national 002, and the N80 of Belgium as N0800, N0800001 and N080. A search in one spelling found only a part of the tables.
+- New field municipality for the records of Flanders in 17 tables that did not name it, for example 612,782 road segments, 14,067 limit signs, 60,091 sections of cycle paths and 5,011 counting places. It is joined by place with the outlines of the GRB. In a test on crashes the place gave the municipality of the police record for 98.7% of 181,980 crashes.
+- extract.py: --road accepts every spelling and searches all tables with a road number, also bridges. Signs and routes are found through the segments of the road. New options: --municipality, --name (code of a bridge by a word of its name), --year, and --country together with every place. A number that is a road in several countries is answered with a question, where the roads were mixed before. Each table without a result is named with the reason. The search by road needs 0.6 GB of memory in place of 2.3 GB.
+- extract.py writes about.txt with the version, the request and the rows per table. sources.csv no longer lists the borders of Eurostat, which are not in an extract. New in an extract: bridge_clusters, one row per bridge with the best value of every source, and for one bridge the rows of structures that name it.
+- download.py stops at a wrong table name, lists the tables (--list), fetches one version (--tag), and fetches the small files that extract.py needs.
+- The skill has the same search by road and the options --municipality and --year, and a command name.
+
+Last round of this version
+- datapackage.json follows the Data Package standard, version 2. Each field has its type, meaning, unit, the share of filled cells, the type in the Parquet file and its constraints: required, unique, the list of values of a class (up to 60 values), logical limits, and the form of dates. Each file has its key, and the relations between the tables are given where every value has its row. Relations with gaps stand apart (relationsNotComplete) with the number of rows. The CSV files regions, region_groups, CATALOGUE, code_lists and FIELD_QUALITY are described too.
+- New file code_lists.csv: the values of all fields with a fixed list of values, with their meaning and the number of rows per country.
+- DATA_DICTIONARY.md: a column with the unit, and the key of each table.
+- New test tests/test_schema.py: compares each table with datapackage.json.
+- New folder ready/: the bridges of each country as an Excel file, and two GeoPackages (points and outlines), for people without a program.
+- extract.py: --road together with a region, municipality, circle or rectangle; European road numbers of Belgium (E313); Excel files (--format xlsx); CSV with a mark for UTF-8; GeoPackage with a layer per kind of geometry, outlines of bridges and repaired areas; bridge_members and bridge_segments; empty columns left out and named; a fixed order of the columns in lists of bridges; fields.csv with meaning, unit, origin, reliability and known errors; attribution.txt with the text to name the sources; a sentence on the structures of the condition lists without a link to a bridge.
+- The CSV files of extract.py start with a mark for UTF-8, and columns that are empty in the result are left out. A script that reads them by fixed columns needs the option --all-columns.
+- examples/: the scripts read the files of the clone when they are there and take a region, road or year. New: 6_crash_segment_limit_volume.py and read_in_R.R.
+- compiled/README.md describes each file and its columns.
+- Map page: the shares of crashes on the links of a bridge are 6.8%, 6.9% and 12.2% (5%, 6% and 10% were those of an older version).
+
+### Rebuild
+
+- New: REPRODUCE.md, requirements-lock.txt, source_checksums.csv (every source file with size, SHA-256 value, source and address), tests/test_rebuild.py, tests/compare_build.py and examples/ with six short scripts and their output, and one for R.
+- Version 1.8.0 was built from the source files in an empty folder, and every value of every table is equal to the published one. Version 1.7.0 was built again in a new environment: all 52 files have the same rows; 50 have equal values, two of them in another order of rows, and two differ in a last digit.
+- Two errors of the build are corrected. They did not touch the published files. The kilometre posts have a step of their own before the counts that need them (add_reference_points.py), and add_ramps.py no longer loses the fields note and same_counter_as when the table does not have them yet.
+- The build no longer writes into the folder of the source files. Files between two steps go into build/, which is not published.
+- The outlines of the regions (geo/regions_nuts3.geojson) are taken out of the repository, because Eurostat does not permit their passing on. REPRODUCE.md says where to fetch them.
+
 ## 1.7.0, 25 December 2026
 
 New data for Belgium from four sources and one that is extended. The records and codes of version 1.6.0 are the same; in count_sites the number of values changes for eight places whose series got longer.

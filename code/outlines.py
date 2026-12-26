@@ -8,10 +8,10 @@ def kerngis():
     R = []
     for x in csv.DictReader(open(NEW + 'nl_rws/kunstwerken_vlakken.csv', encoding='utf-8')):
         if x['soort'] in ('V', 'BV', 'BB', 'F', 'EC', 'AQ', 'OND', 'T') and x['shape'].startswith(('POLYGON', 'MULTIPOLYGON')):
-            p = shapely.from_wkt(x['shape']); c = p.centroid; R.append((x['gisobjid'], x['FID'].split('.')[-1], x['naam'], x['soort'], x['objecttekst'].strip(), x['topcode'].upper(), x['datumaanleg'][:4], x['beheerder'], c.x, c.y, p.area, p))
-    q = pd.DataFrame(R, columns='id fid name soort text code year mgr x y area geometry'.split())
+            p = shapely.from_wkt(x['shape']); c = p.centroid; R.append((x['gisobjid'], x['FID'].split('.')[-1], x['naam'], x['soort'], x['objecttekst'].strip(), x['topcode'].upper(), x['datumaanleg'][:4], x['beheerder'], x['eigenaar'], x['alias'].strip(), c.x, c.y, p.area, p))
+    q = pd.DataFrame(R, columns='id fid name soort text code year mgr own alias x y area geometry'.split())
     # gisobjid is empty for 50 outlines, 0 for 8 and repeated for others. The first outline of an identifier keeps the plain key, every other one gets the number of the outline in the file.
-    rep = q.id.duplicated(); q['bridge_id'] = 'NL-K' + q.id + np.where(rep, '-F' + q.fid, ''); q['id_note'] = np.where(q.id.isin(['', '0']), 'the source gives no identifier', np.where(rep, 'the identifier is used for more than one outline in the source', None))
+    rep = q.id.duplicated(); q['bridge_id'] = 'NL-K' + q.id + np.where(rep, '-F' + q.fid, ''); q['id_note'] = np.where(q.id.isin(['', '0']), 'no identifier in the source', np.where(rep, 'identifier used more than once', None))
     twice = rep & q.assign(a=q.x.round(1), b=q.y.round(1), c=q.area.round(0)).duplicated(['a', 'b', 'c']); print('KernGIS outlines', len(q), 'without a key of their own', int(rep.sum()), 'of these the same outline a second time, left out', int(twice.sum())); q = q[~twice].reset_index(drop=True)
     q['structure_code'] = q.code.astype(str).str.extract(CODE)[0].astype(object); q['structure_code'] = q.structure_code.where(q.structure_code.notna(), None); q['part'] = q.text.str.lower().map(PART).astype(object); q['part'] = q.part.where(q.part.notna(), None); return q
 def grb():

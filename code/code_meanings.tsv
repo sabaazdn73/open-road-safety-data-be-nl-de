@@ -1,0 +1,1237 @@
+field	value	meaning
+theme	closure	Dated closure or restriction of the bridge, table bridge_closures
+theme	condition	Class of an inspection in a list, table bridge_condition
+theme	crash	Crash with a place near the bridge, table crashes
+theme	detour	Detour line of works at the bridge, table detours
+theme	hazard list	Entry of an official list of dangerous places, table dangerous_points
+theme	modelled traffic	Road link of the traffic model, table links
+theme	pavement	Surface layer on or near the bridge, table pavement_surface
+theme	restriction	Traffic sign with a limit, table limit_signs
+theme	safety measure	Small safety measure of AWV, table safety_measures
+theme	short traffic count	Counting place with counts of a few hours, tables count_sites and counts
+theme	structure	Record of the bridge itself or of a part of it, table bridges
+theme	traffic count	Counting place with a volume per day, tables count_sites and counts
+theme	works	Works at or on the bridge, table works
+clusters/bridge_members.table	*	Name of the table that holds the record
+relation	own record	The record is the structure itself
+relation	same identifier	The record has the same identifier in its source as a record of the bridge
+relation	same structure code	The record has the same code of the structure as a record of the bridge
+relation	same name within 60 m	The record has the same name and lies within 60 m
+relation	same complex, within 100 m of the outline	The record belongs to the same complex of the source and lies within 100 m of the outline
+relation	deck or part of the same structure, within 15 m	The record is a deck or a part of the same structure and lies within 15 m
+relation	the only outline within 40 m	The outline is the only one within 40 m of the record
+relation	line within 10 m	The road link passes within 10 m of the point; no outline and no class of the road are known
+relation	line within 20 m, class of the road fits	The road link passes within 20 m and its class agrees with the road of the bridge; no outline is known
+relation	line within 40 m, along the outline	At least half of the link, or of the length of the outline, lies inside the outline
+relation	works on a structure, within 60 m	Works whose record names a structure, within 60 m
+relation	other works at the bridge, within 40 m	Works whose record does not name a structure, within 40 m
+relation	same works site	The detour belongs to a works site that is linked to the bridge
+relation	bridge named in the list	The list of closures names this bridge
+relation,condition_link,link	number of the structure	The structure number of the list is the number of the bridge in the source
+relation,condition_link,link	both road numbers and the municipality	The two road numbers and the municipality of the list agree with one bridge
+relation,condition_link,link	road number, municipality and street	The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules
+relation	nearest within 5 m	The nearest record within 5 m of the bridge
+relation	nearest within 75 m	The nearest record within 75 m of the bridge
+relation	nearest within 100 m	The nearest record within 100 m of the bridge
+relation	within 25 m of the outline	The record lies within 25 m of the outline of the bridge
+relation	within 30 m	The record lies within 30 m of the bridge
+relation	within 40 m	The record lies within 40 m of the bridge
+relation	within 100 m	The record lies within 100 m of the bridge
+relation	within 200 m	The record lies within 200 m of the bridge
+relation	within 300 m, 3 nearest	One of the three nearest records within 300 m of the bridge
+relation	within 1000 m, 3 nearest	One of the three nearest records within 1,000 m of the bridge
+road_type,carriageway_kind	parallel road	Road beside a main road that gives access to the places along it
+road_type	entrance of a car park or service	Entrance or exit of a car park or of a service area
+road_type	ferry	Crossing by ferry
+road_type	foot or cycle path	Path for pedestrians or cyclists that is no part of a road for motor traffic
+road_type	maintenance road	Road for the maintenance of the road or the waterway, not for general traffic
+road_type	motorway	Road with the legal status of a motorway
+road_type	municipal road	Road of a municipality
+road_type	national road	Road of the state
+road_type	pedestrian zone	Zone for pedestrians
+road_type	regional road	Road of the region or the province
+road_type	ring road	Ring road with an R number
+road_type	roundabout	Carriageway of a roundabout
+road_type	separate carriageways, no motorway	Road with separate carriageways that is not a motorway
+road_type	service road	Road beside a main road that serves the adjoining plots
+road_type	single carriageway	Road with one carriageway
+road_type	slip road	Entry, exit or link road of an interchange or junction
+road_type	special traffic situation	Place with a special layout that is neither a road section nor a roundabout, as classed by the register
+road_type	traffic square	Square with a special traffic layout
+road_type	tramway	Track for trams only
+road_type	unknown	The source gives no type
+road_type	unpaved road	Road without a paved surface
+road_class,functional_class	European main road	Highest class of the Flemish road categories: links of European importance
+road_class,functional_class	Flemish main road	Second class of the Flemish road categories: links between the regions of Flanders
+road_class,functional_class	regional road	Road that links towns and gives access to the main roads
+road_class,functional_class	interlocal road	Road that links municipalities or parts of them
+road_class,functional_class	local distributor road	Road that collects the traffic of an area
+road_class,functional_class	local access road	Road that gives access to the plots along it
+road_class,functional_class	local road	Road for local traffic
+road_class	bridleway	Path for riders
+road_class	cycle and moped path	Path for cyclists and moped riders
+road_class	cycle path	Path for cyclists
+road_class	cycle street	Street where cyclists are the main users and cars are guests
+road_class	expressway	Road for fast motor traffic that is not a motorway
+road_class	footpath	Path for pedestrians
+road_class	motorway	Road with the legal status of a motorway
+road_class	public transport lane	Lane or road for public transport
+road_class	residential yard	Residential area with priority for pedestrians and a very low speed
+road_class	ring road	Ring road of a town
+road_class	service area	Road on a service area or parking place
+road_class	street	Street in a built-up area
+road_class	unpaved road	Road without a paved surface
+road_class	urban main road	Main road inside a town
+structure_group	bridge	Bridge or viaduct, pipe culverts of the German statistics included
+structure_group	other structure	Structure that is none of the other groups, for example a noise barrier
+structure_group	tunnel or underpass	Tunnel or underpass
+structure_group,structure_kind	wildlife crossing	Structure on which animals cross the road
+structure_kind	culvert	Pipe or box that leads water under the road
+structure_kind	retaining wall	Wall that holds back soil
+structure_kind	abutment	End support of a bridge
+structure_kind	aqueduct	Tunnel under a waterway or bridge that carries water
+structure_kind	bridge	Bridge
+structure_kind	bridge (kind not given)	Bridge for which the source does not name the traffic
+structure_kind	bridge at a road	Bridge that lies in or over a road; the source does not say which
+structure_kind	bridge over a waterway	Fixed bridge over a waterway; the kind of traffic is not given
+structure_kind	canal bridge	Bridge that carries a canal
+structure_kind	covered channel	Channel with a cover
+structure_kind	cycle underpass	Underpass for cyclists
+structure_kind	fixed structure	Structure without movable parts, as the source calls it
+structure_kind	foot or cycle bridge	Bridge for pedestrians or cyclists
+structure_kind	foundation	Foundation of a structure
+structure_kind	kerb	Kerb of a structure
+structure_kind	lift tower	Tower with a lift
+structure_kind	lock	Lock of a waterway
+structure_kind	lock or weir	Lock or weir; the source does not tell them apart
+structure_kind	movable bridge	Bridge that opens for ships
+structure_kind	movable bridge over a waterway	Bridge over a waterway that opens for ships; the kind of traffic is not given
+structure_kind	movable road bridge	Road bridge that opens for ships
+structure_kind	noise barrier	Barrier against traffic noise
+structure_kind	other structure	Structure of a kind without a class of its own
+structure_kind	pier	Support of a bridge between the abutments
+structure_kind	pile cap	Slab on top of foundation piles
+structure_kind	pipe bridge	Bridge that carries pipes
+structure_kind	pipe culvert	Germany: bridge of the federal statistics that is built as a pipe
+structure_kind	rail bridge	Bridge for a railway
+structure_kind	road bridge	Bridge for a road, also for road and rail together
+structure_kind	stairs	Stairs of a structure
+structure_kind	tunnel	Tunnel
+structure_kind	tunnel or culvert	Tunnel or culvert; the source does not tell them apart
+structure_kind	tunnel section	Section of a tunnel
+structure_kind	underpass	Passage under a road or railway
+structure_kind	underpass for pedestrians, cyclists or animals	Passage under a road for pedestrians, cyclists or animals
+structure_kind	viaduct	Bridge over a road, a railway or land
+structure_kind	wall	Wall of a structure
+material	composite steel and concrete	Steel and concrete that act together
+material,superstructure_material,surface	concrete	Concrete; the source gives no kind
+material	other	Another material, or several
+material,superstructure_material	prestressed concrete	Concrete with tensioned steel
+material,superstructure_material	reinforced concrete	Concrete with steel bars that are not tensioned
+material,superstructure_material	steel	Steel
+material,superstructure_material	stone	Stone or brick
+material,superstructure_material	timber	Timber
+load_index,load_index_source	I	Traglastindex I: smallest gap to the required load level
+load_index,load_index_source	II	Traglastindex II: second of five classes, V has the largest gap to the required load level
+load_index,load_index_source	III	Traglastindex III: middle of five classes, V has the largest gap to the required load level
+load_index,load_index_source	IV	Traglastindex IV: fourth of five classes, V has the largest gap to the required load level
+load_index,load_index_source	V	Traglastindex V: largest gap to the required load level
+load_index_source	*	not explained by the source
+load_index_source	GR	not explained by the source
+load_index_source	>GR	not explained by the source
+load_index_source	kZN	not explained by the source
+service_state	in service	The structure is in use
+service_state	in service, extension planned	In use, and an extension is planned
+service_state	in service, extension under way	In use, and an extension is being built
+service_state	in service, reclassification in preparation	In use, and a change of the road class or of the owner is being prepared
+service_state	in service, renewal planned	In use, and a renewal is planned
+service_state	in service, renewal under way	In use, and the renewal is under way
+service_state	in service, repair planned	In use, and a repair is planned
+service_state	in service, repair under way	In use, and the repair is under way
+service_state	measure finished, not in service yet	The works are finished and the structure is not in use yet
+service_state	new, not in service yet	New structure that is not in use yet
+service_state	not in service	The structure is not in use
+service_state	not in service, extension under way	Not in use while an extension is built
+service_state	not in service, maintenance needed	Not in use, and maintenance is needed
+service_state	not in service, maintenance under way	Not in use while maintenance is carried out
+service_state	not in service, no maintenance needed	Not in use, and no maintenance is needed
+service_state	not in service, renewal under way	Not in use while it is renewed
+service_state	not in service, repair under way	Not in use while it is repaired
+service_state	planned	The structure is planned and not built
+service_state	ruined	The structure is a ruin
+service_state	under construction	The structure is being built
+restriction	closed to exceptional heavy transport	Heavy transport that needs a permit may not use the bridge
+restriction	closed to motor traffic, renovation	Closed to motor traffic during a renovation
+restriction	closed to road traffic	Closed to all road traffic
+restriction	fewer lanes open	A part of the lanes is closed
+restriction	fewer lanes open, speed limit	A part of the lanes is closed and a lower speed limit holds
+restriction	fewer lanes open, speed limit, weight limit for heavy traffic	A part of the lanes is closed, and a lower speed limit and a weight limit hold
+restriction	fewer lanes open, weight limit for heavy traffic	A part of the lanes is closed and a weight limit for heavy traffic holds
+restriction	restriction for heavy traffic	Germany: the field Sperrung SV is set; the source does not define it further
+restriction	speed limit	A lower speed limit holds on the bridge
+restriction	weight limit for heavy traffic	A weight limit for heavy traffic holds
+restriction	weight limit for heavy traffic, weight limit on the cycle path	A weight limit holds for heavy traffic and another on the cycle path
+strengthening	no recalculation and no strengthening needed	The bridge needs neither a recalculation nor a strengthening
+strengthening	no recalculation needed, all strengthening completed	Strengthened completely without a recalculation
+strengthening	no recalculation needed, immediate and short-term strengthening completed	The urgent strengthening is done without a recalculation
+strengthening	no recalculation needed, part already replaced or removed	The part has been replaced or removed
+strengthening	no recalculation needed, part downgraded	The part has been given a lower load class
+strengthening	recalculated, all strengthening completed	Recalculated, and all strengthening is done
+strengthening	recalculated, immediate and short-term strengthening completed	Recalculated, and the urgent strengthening is done
+strengthening	recalculated, no strengthening needed	Recalculated, and no strengthening is needed
+strengthening	recalculated, strengthening not planned yet	Recalculated; the strengthening is needed and not planned yet
+strengthening	recalculated, strengthening planned	Recalculated, and the strengthening is planned
+strengthening	recalculation not planned yet	A recalculation is needed and not planned yet
+strengthening	recalculation ordered	The recalculation has been ordered
+strengthening	recalculation planned	The recalculation is planned
+strengthening	strengthening planned without recalculation	A strengthening is planned without a recalculation
+planned_works	maintenance	Maintenance is planned
+planned_works	renewal	Renewal is planned
+planned_works	on the list of fixed bridges of the regional programme	Flanders: the bridge is on the list of fixed bridges of the regional programme
+condition_text	good	Condition good
+condition_text	acceptable	Condition acceptable
+condition_text	moderate	Condition moderate
+condition_text	poor	Condition poor
+condition_class_2020	1	Good
+condition_class_2020	2	Acceptable
+condition_class_2020	3	Moderate
+condition_class_2020	4	Very poor
+condition_class_2022	1	Good
+condition_class_2022	2	Acceptable
+condition_class_2022	3	Moderate
+condition_class_2022	4	Poor
+condition_class_2022	5	Very poor
+condition_class_2026	4	Poor
+condition_class_2026	5	Very poor
+model_osm_category,osm_category	motorway	OpenStreetMap: motorway
+model_osm_category,osm_category	motorway_link	OpenStreetMap: slip road or link road of a motorway
+model_osm_category,osm_category	trunk	OpenStreetMap: important road that is not a motorway
+model_osm_category,osm_category	trunk_link	OpenStreetMap: slip road or link road of a trunk road
+model_osm_category,osm_category	primary	OpenStreetMap: main road between larger towns
+model_osm_category,osm_category	primary_link	OpenStreetMap: link road of a primary road
+model_osm_category,osm_category	secondary	OpenStreetMap: road between towns
+model_osm_category,osm_category	secondary_link	OpenStreetMap: link road of a secondary road
+model_osm_category,osm_category	tertiary	OpenStreetMap: road between villages or districts
+model_osm_category,osm_category	tertiary_link	OpenStreetMap: link road of a tertiary road
+model_osm_category,osm_category	residential	OpenStreetMap: street in a residential area
+surface	asphalt	Asphalt; the source gives no kind
+surface	asphalt concrete (AC)	Asphalt concrete
+surface	block or stone paving	Paving of concrete blocks, bricks or stones
+surface	cement concrete (CEBE)	Cement concrete
+surface	dense asphalt concrete (DAB)	Dense asphalt concrete
+surface	open asphalt concrete (OAB)	Open asphalt concrete
+surface	porous asphalt (ZOAB)	Porous asphalt that lets the water through
+surface	stone mastic asphalt (SMA)	Stone mastic asphalt
+surface	thin surface layer	Thin layer such as a surface dressing or a slurry
+surface	unbound	Gravel, crushed stone or another surface without a binder
+surface	clean	The police recorded a clean surface
+surface	dirty (sand, gravel, leaves)	Sand, gravel or leaves on the surface
+surface,surface_state	dry	Dry surface
+surface,surface_state	ice or snow	Ice or snow on the surface
+surface,surface_state	wet	Wet surface
+surface	unknown	The source gives no state
+road_on_class,road_under_class	motorway	Federal motorway (A)
+road_on_class,road_under_class	federal road	Federal road (B)
+road_on_class,road_under_class	state road	Road of a federal state (L, S or St)
+road_on_class,road_under_class	district road	Road of a district (K)
+road_on_class,road_under_class	municipal road	Road of a municipality
+road_on_class,road_under_class	farm, forest or access road	Farm road, forest road or access road
+road_on_class,road_under_class	foot or cycle path	Path for pedestrians or cyclists
+road_on_class,road_under_class	other road	Road without one of the other classes
+crosses_from_name	railway	The name of the bridge names a railway
+crosses_from_name	water	The name of the bridge names a river, a canal or another water
+crosses_from_name	water and railway	The name of the bridge names a water and a railway
+federal_road_position	on	The federal road runs over the structure
+federal_road_position	under	The federal road runs under the structure
+federal_road_position	beside	The federal road runs beside the structure
+federal_road_kind	motorway	Federal motorway
+federal_road_kind	federal road	Federal road that is not a motorway
+federal_road_kind	slip road of a motorway	Slip road or link road of a motorway
+federal_road_kind	slip road of a federal road	Slip road or link road of a federal road
+type_class	arch of arch walls	Arch bridge made of arch-shaped walls
+type_class	arch with suspended deck	Arch bridge whose deck hangs from the arch
+type_class	arch with the deck on columns	Arch bridge whose deck stands on columns on the arch
+type_class	bascule bridge	Movable bridge whose deck turns upwards
+type_class	beam and slab bridge or grillage	Deck of beams with a slab, or a grillage of beams
+type_class	beam bridge, central girder or trapezoidal slab	Beam bridge with one central girder or a slab of trapezoidal section
+type_class	beam or slab bridge	Beam bridge or slab bridge; the source does not tell them apart
+type_class	box girder bridge	Bridge with a hollow box as girder
+type_class	bridge	Bridge without a type
+type_class	bridle chord bridge	Beam bridge that is supported from above by bridle chords
+type_class	cable-stayed bridge	Deck held by straight cables from a pylon
+type_class	cable-stayed bridge, fan	Cable-stayed bridge with cables in the form of a fan
+type_class	cable-stayed bridge, harp	Cable-stayed bridge with parallel cables
+type_class	cable-stayed bridge, radial	Cable-stayed bridge with cables that meet at one point of the pylon
+type_class	closed frame	Frame that is closed at the bottom, a box section
+type_class	frame bridge	Deck and supports form a rigid frame
+type_class	frame of trough and cover	Frame of a trough with a cover
+type_class	frame with inclined legs	Frame bridge with inclined legs
+type_class	mixed arch system	Combination of arch systems
+type_class	mixed frame system	Combination of frame systems
+type_class	mixed system of beams and slabs	Combination of beams and slabs
+type_class	open frame	Frame that is open at the bottom
+type_class	panel bridge, type Bailey	Bridge of prefabricated panels of the Bailey type
+type_class	panel bridge, type D	Bridge of prefabricated panels of the type D
+type_class	panel bridge, type SS-80	Bridge of prefabricated panels of the type SS-80
+type_class	pipe, encased	Pipe with a casing
+type_class	pipe, not encased	Pipe without a casing
+type_class	pipeline bridge	Bridge that carries a pipeline
+type_class	slab bridge	Bridge whose deck is a slab
+type_class	special frame	Frame of a special form
+type_class	stress ribbon bridge	Bridge with a thin tensioned band as deck
+type_class	suspended chord bridge	Bridge that is stiffened by a chord below the deck
+type_class	suspension bridge	Deck hung from cables between towers
+type_class	swing bridge	Movable bridge that turns sideways
+type_class	temporary bridge of rolled beams	Temporary bridge of rolled steel beams
+type_class	temporary bridge, other system	Temporary bridge of another system
+type_class	trough bridge	Bridge with the deck between the main girders
+type_class	vault or arch	Vault or arch
+type_class	vault or arch-like bridge	Bridge with the form of a vault or an arch
+type_class	vault or arch with added concrete, composite	Vault with a layer of concrete that acts together with it
+type_class	vault or arch with added concrete, not composite	Vault with a layer of concrete that does not act together with it
+type_class	vault or arch with load distribution slab	Vault with a slab that spreads the load
+type_class	vault or arch without added concrete	Vault without a layer of concrete
+superstructure_material	aluminium	Aluminium
+superstructure_material	artificial stone	Brick or another artificial stone
+superstructure_material	composite	Two materials that act together; the source does not name them
+superstructure_material	corrugated metal	Corrugated metal plates
+superstructure_material	glued laminated timber, native	Glued laminated timber of a native species
+superstructure_material	glued laminated timber, tropical	Glued laminated timber of a tropical species
+superstructure_material	metal	Metal; the source gives no kind
+superstructure_material	natural stone	Natural stone
+superstructure_material	other plastics	Plastics other than the named ones
+superstructure_material	plain concrete	Concrete without reinforcement
+superstructure_material	plastics, transparent	Transparent plastics
+superstructure_material	polycarbonate	Polycarbonate
+superstructure_material	precast prestressed concrete with cast-in-place concrete	Precast prestressed members with concrete cast on the site
+superstructure_material	precast prestressed concrete with cast-in-place concrete, composite	Precast prestressed members that act together with the concrete cast on the site
+superstructure_material	precast prestressed concrete with cast-in-place concrete, not composite	Precast prestressed members that do not act together with the concrete cast on the site
+superstructure_material	precast reinforced concrete with cast-in-place concrete	Precast reinforced members with concrete cast on the site
+superstructure_material	precast reinforced concrete with cast-in-place concrete, composite	Precast reinforced members that act together with the concrete cast on the site
+superstructure_material	precast reinforced concrete with cast-in-place concrete, not composite	Precast reinforced members that do not act together with the concrete cast on the site
+superstructure_material	prestressed lightweight concrete	Prestressed concrete with a light aggregate
+superstructure_material	reinforced lightweight concrete	Reinforced concrete with a light aggregate
+superstructure_material	rolled section	Rolled steel sections
+superstructure_material	rolled steel beams in concrete	Rolled steel beams that are cast in concrete
+superstructure_material	sheet piles	Steel sheet piles
+superstructure_material	solid timber, native	Solid timber of a native species
+superstructure_material	solid timber, tropical	Solid timber of a tropical species
+superstructure_material	sprayed concrete	Sprayed concrete
+superstructure_material	steel and concrete	Steel and concrete; the source does not say whether they act together
+superstructure_material	steel and concrete slab, composite	Steel girders that act together with a concrete slab
+superstructure_material	steel and concrete slab, not composite	Steel girders under a concrete slab that does not act together with them
+superstructure_material	steel and precast concrete, composite	Steel girders that act together with precast concrete
+superstructure_material	steel and precast concrete, not composite	Steel girders with precast concrete that does not act together with them
+superstructure_material	steel and timber	Steel and timber
+superstructure_material	steel beams with timber deck	Steel beams with a deck of timber
+superstructure_material	timber, native	Timber of a native species
+superstructure_material	timber, tropical	Timber of a tropical species
+superstructure_material	weathering steel	Steel with a protective layer of rust
+superstructure_material	welded hollow section	Welded hollow steel sections
+superstructure_material	welded section	Welded steel sections
+superstructure_material	welded solid section	Welded solid steel sections
+nearest_count_directions,directions,single_direction,direction,closed_direction	both	Both directions together
+nearest_count_directions,directions	one	One direction
+directions	part of one direction	A part of the lanes of one direction
+directions	not stated	The source does not say which directions
+direction,closed_direction,single_direction,km_direction	ascending	Direction in which the kilometres increase
+direction,closed_direction,single_direction,km_direction	descending	Direction in which the kilometres decrease
+direction	increasing kilometres	Direction in which the kilometres increase
+direction	decreasing kilometres	Direction in which the kilometres decrease
+nearest_short_count_quantity,quantity	motor vehicles in 12 hours	Motor vehicles counted from 7:00 to 19:00
+quantity	bicycles and mopeds per day	Bicycles and mopeds per day
+quantity	heavy vehicles and cars with a trailer per day	Germany: counters of type 2, which cannot tell heavy vehicles from cars with a trailer
+quantity	heavy vehicles in 12 hours	Heavy vehicles counted from 7:00 to 19:00
+quantity	heavy vehicles per day	Heavy vehicles per day; the definition differs per source, see heavy_definition in traffic_per_year
+quantity	motor vehicles per day	All motor vehicles per day
+quantity	vehicles longer than 5.6 m per day	Vehicles longer than 5.6 m per day, long vans included
+quantity	vehicles longer than 6.9 m per day	Vehicles longer than 6.9 m per day
+period	7:00 to 19:00 on one Tuesday	Count of twelve hours on one Tuesday
+period	mean of all days of the month	Mean over all days of the month
+period	mean of all days of the week	Mean over the seven days of the week
+period	mean of all days of the week in summer	Mean over the seven days of the week, counted in summer
+period	mean of all days of the year	Mean over all days of the year
+period	mean of the days counted in the year	Mean over the days with a count, see days_counted
+period	mean of the working days of the year	Mean over the working days of the year
+method,heavy_method	corrected by the road manager	Value that the road manager corrected
+method,heavy_method	derived from other counters by the road manager	Value that the road manager calculated from counters at other places
+method,heavy_method	manual count	Vehicles counted by persons
+method,heavy_method	model of the road manager	Value of a model of the road manager
+method,heavy_method	observed	Value of a counter at the place
+method	observed by sensor	Value of a sensor with a camera at a window
+method,heavy_method	observed, calculated by the source	Value that the source calculated from its own counts
+method,heavy_method	permanent counter	Value of a counter that works all year
+method,heavy_method	temporary counter	Value of a counter that worked for a short time
+method,heavy_method	published by the road manager, kind of value not explained	Value of the road manager, who does not say whether it was counted or modelled
+method,heavy_method	published by the source	Value of the source, which does not say how it was obtained
+method	input of the noise maps; the source does not say which values were counted and which modelled	Volume used for the noise maps; the source does not say which values were counted
+method	count data of the source; it does not say which sections have a counter	Volume of the source, which does not say which sections have a counter
+value_plausible,heavy_plausible,speed_plausible	yes	Tested, and in the expected range
+value_plausible,heavy_plausible,speed_plausible	doubtful	Tested, and unusual: look at the value before using it
+value_plausible,speed_plausible	no	Tested, and not plausible: do not use the value
+day_type	all days	Mean over all days
+day_type	working days	Mean over the working days
+day_type	weekend days	Mean over Saturdays and Sundays
+day_type	Mondays	Mean over the Mondays
+day_type	Tuesdays	Mean over the Tuesdays
+day_type	Wednesdays	Mean over the Wednesdays
+day_type	Thursdays	Mean over the Thursdays
+day_type	Fridays	Mean over the Fridays
+day_type	Saturdays	Mean over the Saturdays
+day_type	Sundays	Mean over the Sundays
+severity	fatal	At least one person was killed
+severity	serious	At least one person was seriously injured and none was killed
+severity	slight	At least one person was slightly injured and none seriously injured or killed
+severity	injury, severity not published	Netherlands: at least one person was injured; the open file does not say how seriously
+severity	damage only	Netherlands: nobody was injured
+collision	2 drivers, from the side	Belgium: two drivers, one hit from the side
+collision	2 drivers, head-on	Belgium: two drivers, head-on
+collision	2 drivers, rear-end	Belgium: two drivers, one hit from behind
+collision	2 drivers, side against side	Belgium: two drivers, side against side
+collision	against an obstacle off the carriageway	Belgium: one driver against an obstacle beside the carriageway
+collision	against an obstacle on the carriageway	Belgium: one driver against an obstacle on the carriageway
+collision	chain collision, 3 or more drivers	Belgium: collision of three or more drivers in a row
+collision	other or unknown	Belgium: another type, or a type that is not known
+collision	single driver, no obstacle (falls included)	Belgium: one driver and no obstacle, for example a fall
+collision	with a pedestrian	Belgium: a driver and a pedestrian
+collision	type not recorded	The source holds no type for this crash
+collision	animal	Netherlands: collision with an animal
+collision	fixed object	Netherlands: collision with a fixed object
+collision	from the side	Netherlands: hit from the side
+collision	head-on	Netherlands: head-on
+collision	loose object	Netherlands: collision with a loose object
+collision	parked vehicle	Netherlands: collision with a parked vehicle
+collision	pedestrian	Netherlands: collision with a pedestrian
+collision	rear-end	Netherlands: hit from behind
+collision	single vehicle	Netherlands: one vehicle, no other object
+collision	unknown	Netherlands: the police recorded no type
+collision	left the carriageway to the left	Germany: the vehicle left the carriageway to the left
+collision	left the carriageway to the right	Germany: the vehicle left the carriageway to the right
+collision	obstacle on the carriageway	Germany: collision with an obstacle on the carriageway
+collision	oncoming vehicle	Germany: collision with an oncoming vehicle
+collision	other	Germany: a type without a class of its own
+collision	vehicle and pedestrian	Germany: collision of a vehicle and a pedestrian
+collision	vehicle moving ahead or waiting	Germany: collision with a vehicle that moves ahead or waits
+collision	vehicle moving in the same direction, sideways	Germany: collision with a vehicle that moves beside in the same direction
+collision	vehicle that starts, stops or is stationary	Germany: collision with a vehicle that starts, stops or is stationary
+collision	vehicle turning or crossing	Germany: collision with a vehicle that turns or crosses
+light	day	Daylight
+light	twilight	Dawn or dusk
+light	dark	Darkness, with or without street lights, see lighting
+pavement	bricks	Brick or block paving
+pavement	concrete	Concrete
+pavement	other asphalt	Asphalt that is not porous
+pavement	porous asphalt	Porous asphalt (ZOAB)
+pavement	unpaved	No pavement
+weather	dry	Dry weather
+weather	normal	Normal weather, as the source calls it
+weather	fog	Fog
+weather	fog, visibility under 100 m	Fog with a visibility under 100 m
+weather	hail	Hail
+weather	rain	Rain
+weather	snow	Snow
+weather	snow or hail	Snow or hail
+weather	strong gusts	Strong gusts of wind
+weather	strong wind	Strong wind
+weather	other	Weather without a class of its own
+weather	unknown	The source gives no weather
+location_level	coordinates	The source gives coordinates of the crash
+location_level	hectometre post	The point is the hectometre post at the crash
+location_level	hectometre post, one of several	The point is one of several possible hectometre posts, chosen by the source
+location_level	junction	The point is the junction of the crash
+location_level	junction, one of several	The point is one of several possible junctions, chosen by the source
+location_level	middle of road segment	The point is the middle of the road segment of the crash
+location_level	street	Only the street is known: the point is a place in it, chosen by the source
+location_level	municipality	Only the municipality is known: the point does not show the place of the crash
+location_level	none	The source gives no place
+location_note	point that the source uses for the whole municipality, not the place of the crash	The point stands for a whole municipality: leave the crash out of every analysis by place
+road_manager_kind,manager_type	municipality	Municipality
+road_manager_kind	national	State (Rijkswaterstaat)
+road_manager_kind,manager_type	other	Another manager; in the crashes the code T of the source
+road_manager_kind,manager_type	province	Province
+road_manager_kind,manager_type	region	Region
+road_manager_kind	water board	Water board
+manager_type	water authority	Water board or manager of a waterway
+manager_type	state	State
+manager_type	private	Private manager; the road can be open to the public
+road_users_known	all	The source gives the type of all road users
+road_users_known	some	The type of at least one road user is unknown
+road_users_known	none	The source gives the type of no road user: leave the crash out of shares of road users
+obstacle	none	No obstacle
+obstacle	animal (pet) on the carriageway	Pet on the carriageway
+obstacle	animal off the carriageway	Animal beside the carriageway
+obstacle	wild animal on the carriageway	Wild animal on the carriageway
+obstacle	container on the carriageway	Container on the carriageway
+obstacle	ditch	Ditch beside the road
+obstacle	fence	Fence
+obstacle	lighting pole	Lighting pole
+obstacle	other pole	Pole that is not a lighting pole
+obstacle	load on the carriageway	Load that lies on the carriageway
+obstacle	other obstacle	Obstacle without a class of its own
+obstacle	pothole, gutter or tram track on the carriageway	Pothole, gutter or tram track in the carriageway
+obstacle	speed hump on the carriageway	Speed hump
+obstacle	speed hump, pothole or gutter	Speed hump, pothole or gutter
+obstacle	safety barrier crossed	The vehicle went through or over the safety barrier
+obstacle	safety barrier not crossed	The safety barrier held the vehicle
+obstacle	traffic island or median	Traffic island or median
+obstacle	train	Train
+obstacle	tram track	Tram track
+obstacle	tree	Tree
+obstacle	wall of a building	Wall of a building
+obstacle	works on the carriageway	Road works on the carriageway
+lighting	no street lights	There are no street lights
+lighting	street lights off	There are street lights and they were off
+lighting	street lights on	The street lights were on
+accident_type	driving accident	The driver lost control without a conflict with another road user
+accident_type	moving along in the carriageway	Conflict between road users who move along the road
+accident_type	other	Accident without one of the other types
+accident_type	pedestrian crossing the road	Conflict between a vehicle and a pedestrian who crosses
+accident_type	stationary traffic	Conflict with a vehicle that parks or stands
+accident_type	turning into or crossing a road	Conflict between a road user who must give way and one with priority at a junction
+accident_type	turning off the road	Conflict between a road user who turns off and one who goes on
+road_layout	straight	Straight road
+road_layout	bend	Bend
+road_layout	junction with 3 arms	Junction with three arms
+road_layout	junction with 4 arms	Junction with four arms
+road_layout	roundabout	Roundabout
+road_layout	slip road	Entry or exit slip road
+weekday	1	Monday
+weekday	2	Tuesday
+weekday	3	Wednesday
+weekday	4	Thursday
+weekday	5	Friday
+weekday	6	Saturday
+weekday	7	Sunday
+pedestrian,bicycle,motorcycle_moped,car,goods_vehicle,lorry,van,other_road_user	1	At least one road user of this type was involved
+pedestrian,bicycle,motorcycle_moped,car,goods_vehicle,lorry,van,other_road_user	0	No road user of this type is among the known road users
+injury_crash	1	At least one person was injured or killed
+injury_crash	0	Damage only
+on_bridge	1	The police recorded a bridge or viaduct
+on_bridge	0	The police did not record a bridge or viaduct
+in_tunnel	1	The police recorded a tunnel
+in_tunnel	0	The police did not record a tunnel
+road_works	1	Road works were recorded
+road_works	0	Road works were not recorded
+temporary_closure	1	A temporary closure was recorded
+temporary_closure	0	A temporary closure was not recorded
+measure	evenness	Survey of the evenness of the surface
+measure	layout	Assessment of the width and of the distance to the carriageway
+path_type	next to the carriageway	Cycle path that touches the carriageway at the same level
+path_type	next to the carriageway, raised	Cycle path that touches the carriageway and lies higher
+path_type	separate from the carriageway	Cycle path with a verge or another strip between it and the carriageway
+path_type	no cycle path	There is no cycle path on this section
+side	left	Left side in the direction of the kilometre posts
+side	right	Right side in the direction of the kilometre posts
+side	middle	In the middle of the road
+evenness_class	1	Best of five classes of evenness
+evenness_class	2	Second of five classes of evenness
+evenness_class	3	Third of five classes of evenness
+evenness_class	4	Fourth of five classes of evenness
+evenness_class	5	Worst of five classes of evenness
+layout_score,width_score,buffer_score	1	Best of five scores
+layout_score,width_score,buffer_score	2	Second of five scores
+layout_score,width_score,buffer_score	3	Third of five scores
+layout_score,width_score,buffer_score	4	Fourth of five scores
+layout_score,width_score,buffer_score	5	Worst of five scores
+surface_detail	Andere	Another surface
+surface_detail	Antisliplaag	Anti-skid layer
+surface_detail	Asfaltbeton	Asphalt concrete
+surface_detail	Bestrijking	Surface dressing
+surface_detail	Betonstraatstenen	Concrete paving blocks
+surface_detail	Betontegels	Concrete tiles
+surface_detail	Dolomietverharding	Unbound dolomite
+surface_detail	Doorgaand gewapend platenbeton	Continuously reinforced concrete
+surface_detail	Gebakken straatstenen	Clay paving bricks
+surface_detail	Gekleurd platenbeton	Coloured concrete slabs
+surface_detail	Gemengd	Mixed surface
+surface_detail	Gietasfalt	Mastic asphalt
+surface_detail	Grijs platenbeton	Grey concrete slabs
+surface_detail	Keien	Setts
+surface_detail	Mozaikkeien	Small mosaic setts
+surface_detail	Onbekend	Unknown
+surface_detail	Slemlaag	Slurry surfacing
+surface_detail	Spitmastiekasfalt	Stone mastic asphalt
+surface_detail	Steenslag	Crushed stone
+surface_detail	Zeer open asfalt	Porous asphalt
+list	all road users	Flanders: list of dangerous points for all road users
+list	cyclists, on the regional cycle network	Flanders: list for cyclists, places on the regional cycle network
+list	cyclists, outside the regional cycle network	Flanders: list for cyclists, places outside the regional cycle network
+list	crash concentration zones of Brussels, crashes of 2020 and 2021	Brussels: zones with many crashes in 2020 and 2021
+list	crash concentration zones of Brussels, crashes of 2022 and 2023	Brussels: zones with many crashes in 2022 and 2023
+kind,kinds,kind_from_text	pavement	Works on the pavement of the carriageway
+kind,kinds,kind_from_text	structure	Works on a bridge, tunnel or other structure
+kind,kinds	pavement and structure	Works on the pavement and on a structure
+kind,kinds,kind_from_text	cycle path	Works on a cycle path
+kind,kinds,kind_from_text	road equipment and roadside	Works on signs, barriers, lighting, drains or verges
+kind	safety measure	Works to improve road safety
+kind	event	Event on the road
+kind,kinds	other	Works of another kind, or of a kind that the source does not name
+detours.kind	detour of a works site	Detour of one works site
+detours.kind	standard detour route of a motorway	Signed standard route for an incident on a motorway section
+road_features.kind	bus stop	Bus stop
+road_features.kind	edge strip	Strip along the edge of the carriageway
+road_features.kind	emergency bay	Bay for vehicles in an emergency
+road_features.kind	extra rush-hour lane	Extra lane that is open in rush hours only
+road_features.kind	rush-hour lane	Hard shoulder that is open as a lane in rush hours
+road_features.kind	gore area	Marked area between two carriageways that meet or part
+road_features.kind	hard shoulder	Hard shoulder
+road_features.kind	interchange	Interchange of a motorway and another road
+road_features.kind	motorway interchange	Interchange of two motorways
+road_features.kind	junction	Junction at one level
+road_features.kind	median	Median between the carriageways
+road_features.kind	overtaking ban	Section with a ban on overtaking
+road_features.kind	parking bay	Bay for parked vehicles
+road_features.kind	pedestrian crossing	Pedestrian crossing
+road_features.kind	safety barrier	Safety barrier
+road_features.kind	section speed control	Section where the mean speed is measured
+road_stretches.kind	lanes	Stretch with the same number of lanes
+road_stretches.kind	speed limit, day	Stretch with the same speed limit by day
+road_stretches.kind	speed limit, night	Stretch with the same speed limit in the evening and at night
+road_stretches.kind	surface	Stretch with the same surface
+road_users,detour_for	all road users	All road users
+road_users,detour_for	cyclists	Cyclists and moped riders
+road_users,detour_for	goods vehicles	Goods vehicles
+road_users,detour_for	motor vehicles	Motor vehicles
+road_users	motor vehicles over 3.5 t	Motor vehicles with a mass over 3.5 t
+road_users	motor vehicles over 7.5 t	Motor vehicles with a mass over 7.5 t
+road_users	motor vehicles under 3.5 t	Motor vehicles with a mass under 3.5 t
+road_users,detour_for	other vehicles	Vehicles of another kind only, for example buses or farm vehicles
+detour_for	pedestrians	Pedestrians
+sign_letter	*	Letter that stands on the signs of the detour route
+vehicles	agricultural vehicle	Farm vehicle
+vehicles	bicycle	Bicycle
+vehicles	bus	Bus
+vehicles	car	Passenger car
+vehicles	car with trailer	Passenger car with a trailer
+vehicles	construction or maintenance vehicle	Vehicle for construction or maintenance
+vehicles	lorry	Lorry
+vehicles	moped	Moped
+vehicles	motorcycle	Motorcycle
+vehicles	motorscooter	Motor scooter
+vehicles	van	Van
+compliance	advisory	The detour is advised
+compliance	mandatory	The detour must be followed
+limit	axle load	Largest load of one axle
+limit	total mass	Largest total mass of the vehicle
+limit	height	Largest height of the vehicle
+limit	width	Largest width of the vehicle
+limit	length	Largest length of the vehicle
+limit	goods vehicles prohibited	Belgium, sign C23: no goods vehicles; a value on the sign has no unit in the source
+unit	m	Metres
+unit	t	Tonnes
+limit_signs.sign_code	C17	Netherlands: no vehicles longer than the value
+limit_signs.sign_code	C18	Netherlands: no vehicles wider than the value
+limit_signs.sign_code	C19	Netherlands: no vehicles higher than the value
+limit_signs.sign_code	C20	Netherlands: no vehicles with a larger axle load than the value
+limit_signs.sign_code	C21	Belgium and the Netherlands: no vehicles with a larger total mass than the value
+limit_signs.sign_code	C23	Belgium: no goods vehicles
+limit_signs.sign_code	C25	Belgium: no vehicles longer than the value
+limit_signs.sign_code	C27	Belgium: no vehicles wider than the value
+limit_signs.sign_code	C29	Belgium: no vehicles higher than the value
+sign_group	built-up area	Start or end of a built-up area
+sign_group	crossing	Crossing for pedestrians
+sign_group	cycle path	Cycle path or cycle and moped path
+sign_group	priority	Priority road, give way or stop
+sign_group	roundabout	Roundabout
+sign_group	speed	Speed limit or advisory speed
+sign_group	warning	Warning of a danger
+zone	start	Start of a zone
+zone	end	End of a zone
+zone	code ZH of the source	not explained by the source
+zone	code ZO of the source	not explained by the source
+laid_precision	day	The day is known
+laid_precision	year	Only the year is known
+mixture	*	Code of the asphalt mixture in the remark of the source; a question mark is that of the source
+last_pavement_action	construction or renewal	The pavement was built or renewed
+last_pavement_action	structural maintenance	The pavement had structural maintenance
+treatment	emulsion asphalt (EAB)	Thin layer of emulsion asphalt
+treatment	emulsion asphalt for porous asphalt (ZOEAB)	Thin layer of emulsion asphalt on porous asphalt
+treatment	liquid-tight layer	Layer that keeps liquids out of the ground
+treatment	other thin treatment	Thin treatment without a class of its own
+treatment	rejuvenation or preservation	Treatment that renews or protects the binder
+treatment	repair of ravelling	Repair where stones came loose
+treatment	sealing	Sealing of the surface
+treatment	surface dressing or grit	Binder with stones or grit
+treatment	texture or skid resistance	Treatment for the texture or the skid resistance
+treatment	wearing layer	Thin wearing layer
+works_class	renewal	Renewal or renovation of the pavement
+works_class	local repair	Repair of patches
+works_class	combined with redesign or cycle path works	Pavement works that are a part of a redesign or of works on a cycle path
+works_class	small block or concrete works, place on road not stated	Small works on blocks or concrete; the source does not name the part of the road
+works_class	asphalt works, kind not stated	Asphalt works of a kind that the source does not name
+containment_level	N2	EN 1317: normal containment
+containment_level	H1	EN 1317: higher containment, lowest of the H classes
+containment_level	H2	EN 1317: higher containment
+containment_level	H4b	EN 1317: very high containment
+working_width_class	W2	EN 1317: working width up to 0.8 m
+working_width_class	W3	EN 1317: working width up to 1.0 m
+working_width_class	W4	EN 1317: working width up to 1.3 m
+working_width_class	W5	EN 1317: working width up to 1.7 m
+working_width_class	W6	EN 1317: working width up to 2.1 m
+impact_severity	A	EN 1317: lowest severity for the persons in the car
+impact_severity	B	EN 1317: second severity for the persons in the car
+status	executed	Works that are done
+status	under way	Works that are under way
+status	planned	Works or object that is planned
+status	period over	The period of the works lies before the day of the download
+status	listed as project	The works are in a list of projects, without a state
+status	no dates	The source gives no dates, so no state could be computed
+status	finished	The measure is done
+status	soon	The measure is to be done soon; the source gives no date
+status	cancelled	The object will not come
+status	delivered, not in operation	Installed and not in operation yet
+status	in operation	In operation
+status	in preparation	In preparation
+status	on hold	The project is on hold
+status	out of service	Out of service
+status	preliminary study	In a preliminary study
+status	under construction	Being built
+speed_basis	derived by the source, no sign named	Flanders: limit without a named sign, for example a general rule
+speed_basis	limit of the older number of the road	Flanders: the road has a new number in the Wegenregister, for which AWV gives no limit yet; the limit is that of the older number at the same place
+speed_basis	derived by the source, sign *	Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone
+speed_basis	reliability 100% in the source	Netherlands: the source calls the limit fully reliable
+speed_basis	reliability 50% in the source	Netherlands: the source calls the limit half reliable
+speed_basis	stated by the source	The source gives the limit without a basis
+built_up_area	yes	The segment lies in a built-up area, in the Netherlands with at least half of its length
+built_up_area	partly	Netherlands: less than half of the length lies in a built-up area
+built_up_area	no	The segment lies outside built-up areas
+width_quality	very reliable	The source calls the width very reliable
+width_quality	reliable	The source calls the width reliable
+width_quality	less reliable	The source calls the width less reliable
+guard_rail	median	Guard rail in the median
+guard_rail	outer verge	Guard rail in the outer verge
+guard_rail	median and outer verge	Guard rails in the median and in the outer verge
+carriageway_kind	main carriageway	Main carriageway of a road with separate carriageways
+carriageway_kind	carriageway	Carriageway of a road without separate carriageways
+carriageway_kind	intermediate carriageway	Carriageway between two main carriageways
+carriageway_kind	entry slip road	Slip road onto the main carriageway
+carriageway_kind	exit slip road	Slip road off the main carriageway
+carriageway_kind	direct link road	Link road of an interchange without a loop
+carriageway_kind	semi-direct link road	Link road of an interchange with a turn over or under the other road
+carriageway_kind	indirect link road	Link road of an interchange with a loop
+carriageway_kind	short link road	Short link between two roads
+carriageway_kind	other link road	Link road of another form
+carriageway_kind	collector road of an interchange	Carriageway beside the main one that collects entries and exits
+carriageway_kind	connection between carriageways	Connection between two carriageways of the same road
+carriageway_kind	emergency crossing of the median	Crossing of the median for emergencies
+carriageway_kind	gore area	Marked area between two carriageways that meet or part
+carriageway_kind	reversible lane	Lane whose direction changes with the time
+carriageway_kind	bus lane	Lane or carriageway for buses
+carriageway_kind	public transport lane	Lane or carriageway for public transport
+carriageway_kind	roundabout	Roundabout
+carriageway_kind	large roundabout	Large roundabout
+carriageway_kind	turbo roundabout	Roundabout with lanes that spiral outwards
+carriageway_kind	road to or from a parking place	Road to or from a parking place along the motorway
+carriageway_kind	road to or from a petrol station	Road to or from a petrol station along the motorway
+carriageway_kind	parking place	Parking place
+carriageway_kind	parking place with petrol station	Parking place with a petrol station
+carriageway_kind	car pool parking	Parking place for car pooling
+carriageway_kind	park and ride	Parking place with a link to public transport
+carriageway_kind	cycle path	Path for cyclists
+carriageway_kind	footpath	Path for pedestrians
+carriageway_kind	bridleway	Path for riders
+carriageway_kind	pedestrian area	Area for pedestrians
+carriageway_kind	residential yard	Residential area with priority for pedestrians
+carriageway_kind	car ferry	Ferry for cars
+carriageway_kind	bicycle ferry	Ferry for cyclists
+carriageway_kind	pedestrian ferry	Ferry for pedestrians
+carriageway_kind	air traffic	Area for air traffic
+travel_direction	along the line	From the first to the last point of the line
+travel_direction	against the line	From the last to the first point of the line
+travel_direction	both	Both directions
+speed_code_source	*	not explained by the source
+access	public	Public road
+access	private	Private road
+access	no entry	Entry is not allowed
+access	not possible	The road cannot be reached
+access	in some seasons	Open in some seasons only
+access	toll	Road with a toll
+programme	dangerous point	Programme of dangerous points
+programme	school route	Programme of routes to schools
+position	in the road	The structure lies in the road
+position	over the road	The structure crosses over the road
+position	tunnel surface section	Section of the road above the tunnel
+position	entry, tunnel surface access ramp	Entry of the tunnel, ramp at the surface
+position	entry, tunnel surface section	Entry of the tunnel, section at the surface
+position	exit, tunnel surface access ramp	Exit of the tunnel, ramp at the surface
+position	exit, tunnel surface section	Exit of the tunnel, section at the surface
+counter_type	1	Counter that gives all vehicles only
+counter_type	2	Counter that tells only cars from vehicles like lorries; cars with a trailer count as heavy
+counter_type	5+1	Counter that tells five classes of vehicles apart
+counter_type	8+1	Counter that tells eight classes of vehicles apart
+counter_type	3+0	not explained by the source
+counter_type	6+1	not explained by the source
+heavy_definition	classes middle and heavy of the source	The classes middle and heavy of the source together
+heavy_definition	goods vehicles	Goods vehicles
+heavy_definition	heavy traffic of the source	Heavy traffic as the source defines it
+heavy_definition	heavy vehicles and cars with a trailer	Heavy vehicles and cars with a trailer, which the counter cannot tell apart
+heavy_definition	vehicles longer than 5.6 m	Vehicles longer than 5.6 m, long vans included
+heavy_definition	vehicles longer than 6.9 m	Vehicles longer than 6.9 m
+heavy_definition	vehicles over 3.5 t	Vehicles with a permitted mass over 3.5 t
+basis,heavy_basis	all days	Mean over all days
+basis	days counted	Mean over the days with a count
+heavy_basis	working days	Mean over the working days
+attention	fewer than nine months	The mean rests on fewer than nine months
+attention	further part of a section that has a row already	Second or later part of a census section: do not add the parts
+attention	heavy vehicles of working days only	The heavy vehicles are a mean of the working days
+attention	more than 60% heavy vehicles	More than 60% of the vehicles are heavy, at a place with more than 500 vehicles
+attention	more than twice above or below the years before and after	The value is more than twice or less than half of the years around it
+attention	one or two weeks of counting	The mean rests on one or two weeks
+attention	part of the lanes	The counter covers a part of the lanes
+attention	the two directions differ by more than a factor of 1.7	One direction has more than 1.7 times the volume of the other
+series	*	Years of INWEVA with the same network and method: compare values inside this group only
+network	exceptional transport, 90 t	Network for exceptional transport up to 90 t
+network	exceptional transport, 120 t	Network for exceptional transport up to 120 t
+network	exceptional transport, motorway network	Motorways in the network for exceptional transport
+network	cranes, 108 t	Network for cranes up to 108 t
+network	long goods vehicles	Network for longer and heavier goods vehicles; in Flanders route_status says whether the road is open to them
+network	main network of regional roads	Wallonia: main network of regional roads
+network	network with a charge per kilometre for goods vehicles	Wallonia: roads with a charge per kilometre for goods vehicles
+route_status	base network	Open to long goods vehicles
+route_status	access route	Route from the base network to a site
+route_status	prohibited	Not open to long goods vehicles
+extra_restriction	height	The height is restricted further
+extra_restriction	width	The width is restricted further
+extra_restriction	mass	The mass is restricted further
+extra_restriction	speed	The speed is restricted further
+extra_restriction	time or place	The time of day or the place on the road is restricted further
+extra_restriction	other	Another restriction, see remark
+action	cleaning	Cleaning
+action	construction or renewal	Construction or renewal
+action	event	Event on the road
+action	excavation	Works with an excavation
+action	heavy rehabilitation	Wallonia: rehabilitation of several layers of the pavement
+action	measurement or inspection	Measurement or inspection
+action	milling and one new layer	Wallonia: milling and one new layer of asphalt
+action	milling and two new layers	Wallonia: milling and two new layers of asphalt
+action	new road	New road
+action	other	Works of another kind
+action	repair	Repair
+action	safety improvement	Improvement of road safety
+action	structural maintenance	Structural maintenance
+action	surface dressing	Surface dressing
+action	works above ground	Flanders, GIPOD: works on the public space without an excavation
+action	works on a structure	Works on a bridge, tunnel or other structure
+date_precision	minute, UTC	The time is known to the minute and is UTC
+date_precision	minute, permitted period	Period that the permit allows, in local time: the works can be shorter
+date_precision	minute, reserved period	Period that is reserved for the works, in local time: the works can be shorter
+date_precision	month	Only the month is known
+date_precision	year	Only the year is known
+closure,closures,closure_strongest	full carriageway	The whole carriageway is closed
+closure,closures,closure_strongest	closed except local traffic	The road is closed except for local traffic
+closure,closures,closure_strongest	one direction closed	One direction is closed
+closure,closures,closure_strongest	lanes	One or more lanes are closed, or the traffic alternates
+closure,closures,closure_strongest	narrowed lanes	The lanes are narrower and none is closed
+closure	slip road closed	An entry, exit or link road is closed
+closure	closed to goods vehicles	Closed to goods vehicles, buses or other heavy vehicles only
+closure	cycle path closed	Closed to cyclists and moped riders only
+closure	no carriageway lane	Only the hard shoulder, verge, cycle path or another part is occupied
+closure	unknown	The source records no effect on the traffic
+detour	yes	The source records a detour
+detour	not recorded	The source has no detour for the works, or no such field
+closure_basis	management record	The closure is in the fields of the feed
+closure_basis	warning text	Only the text for road users names the closure
+closure_basis	management record and warning text	The fields and the text for road users name the closure
+closure_basis	measure only: alternating traffic	AWV: the class comes from the measure alternating traffic; no part of the road is named
+closure_basis	measure only: narrowed lanes	AWV: the class comes from the measure narrowed lanes; no part of the road is named
+status_source	InOpmaak	AWV: being drawn up
+status_source	NietConcreetGepland	AWV: planned without a firm date
+status_source	ConcreetGepland	AWV: planned with a firm date
+status_source	ConcreetVoorUitvoering	AWV: ready to be carried out, with a firm date
+status_source	InUitvoering	AWV: under way
+status_source	Uitgevoerd	AWV: done
+status_source	Gevalideerd	GIPOD: validated
+status_source	initial	Netherlands: first state of the record, before publication
+status_source	alignmentFinished	Netherlands: the works are aligned with other works, before publication
+status_source	published	Netherlands: published
+status_source	running	Netherlands: under way
+status_source	final	Netherlands: final
+carriageway_part	main	Main carriageway
+carriageway_part	side	Slip road, link road, roundabout or parallel road
+carriageway_part	main and side	Main carriageway and a slip road, link road, roundabout or parallel road
+hindrance_category	*	not explained by the source
+hindrance_class	0	Goes with a negligible delay in the feed
+hindrance_class	1	Goes with a delay of up to 10 minutes in the feed
+hindrance_class	2	Goes with a delay of up to 10 minutes in the feed
+hindrance_class	3	Goes with a delay of 10 to 30 minutes in the feed
+hindrance_class	4	Goes with a delay of 30 to 60 minutes in the feed
+expected_delay	negligible	The road authority expects no delay worth naming
+expected_delay	up to 10 minutes	The road authority expects a delay of up to 10 minutes
+expected_delay	10 to 30 minutes	The road authority expects a delay of 10 to 30 minutes
+expected_delay	30 to 60 minutes	The road authority expects a delay of 30 to 60 minutes
+subject	*	Object of the works that the feed names
+subject	other	Object without a class of its own; most of the records
+period_relation	same period	The record and the works of AWV have the same start and end
+period_relation	same period within 2 hours	Start and end differ by at most 2 hours together
+period_relation	overlaps	The two periods overlap
+period_relation	no overlap	The two periods do not overlap
+period_relation	no dates	One of the two has no dates
+comparable_with	*	Compare the value only with values of the same year: the two workbooks of the source differ in level
+works_2026	demolition	Demolition
+works_2026	maintenance	Maintenance
+works_2026	renovation	Renovation
+works_2026	replacement	Replacement
+works_2026	demolition/renovation	Demolition or renovation
+works_2026	renovation/replacement	Renovation or replacement
+works_2026	demolition?	Demolition, with the question mark of the source
+works_2026	renovation?	Renovation, with the question mark of the source
+works_2026	replacement?	Replacement, with the question mark of the source
+works_2026	renovation/replacement?	Renovation or replacement, with the question mark of the source
+works_2026	replacement/renovation?	Replacement or renovation, with the question mark of the source
+works_2026	?	The list holds a question mark: the works are not decided
+action_2025	to be decided	The action is not decided yet
+action_2025	to be repaired	The structure is to be repaired
+action_2025	to be replaced	The structure is to be replaced
+transport_mass_rule	*	Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure
+transport_mass_rule	not allowed, structure not suitable	Exceptional transport may not use the structure
+transport_mass_rule	not possible for now because of maintenance	Exceptional transport is not possible during maintenance
+priority_2020	first priority, to be repaired	First priority: repair
+priority_2020	first priority, to be replaced	First priority: replacement
+priority_2020	second priority, to be repaired	Second priority: repair
+priority_2020	second priority, to be replaced	Second priority: replacement
+bridge_closures.type	closure	The bridge was or is closed to motor traffic
+bridge_closures.type	restriction	A part of the traffic or of the lanes was or is restricted
+bridge_closures.type	announced or unknown	Announced works, or works whose effect on the traffic is not known
+rule	number	The source gives the number of the segment and its line passes within 25 m
+rule	number, far	The source gives the number of the segment and its line is more than 25 m away
+rule	old number	The number is gone and one present segment covers the old line
+rule	old number, split	The old segment is now several: the nearest to its middle is given
+rule	junction	The crash is placed on a junction; no segment is chosen
+rule	one line	The nearest segment is clearly nearer than the next one
+rule	one road	Several segments of the same road lie as near: the nearest is given
+rule	several roads	Segments of several roads lie as near: the nearest is given and the road is not certain
+rule	section list	The source lists the segments of the counting section
+rule	drawn shape	The band that the source draws beside the carriageway runs along the segment
+road_part	main carriageway	Main carriageway, the traffic on the road itself
+road_part	carriageway	Carriageway
+road_part	ramp or link road	Entry, exit or link road
+road_part	on or off ramp	Entry or exit slip road
+road_part	slip road	Entry or exit slip road
+road_part	interchange	Link road of an interchange
+road_part	lanes at a junction	A part of the lanes at a junction
+road_part	junction	Junction
+road_part	roundabout	Roundabout
+road_part	cycle path	Cycle path
+road_part	cycle lane	Cycle lane on the carriageway
+road_part	footpath	Footpath
+road_part	access	Access to a plot or a side road
+road_part	bus lane or bus stop	Bus lane or bus stop
+road_part	hard shoulder	Hard shoulder
+road_part	lay-by	Lay-by
+road_part	parking	Parking place
+road_part	local road	Local road
+road_part	parallel road	Road beside the main road
+road_part	side road	Side road
+road_part	median or traffic island	Median or traffic island
+road_part	paved verge	Paved verge
+road_part	rumble strip	Rumble strip
+road_part	speed hump	Speed hump
+road_part	other	Another part of the road, for example a crossing of the median
+traffic_signs.sign_code	A1	Netherlands, RVV 1990: speed limit
+traffic_signs.sign_code	A2	Netherlands, RVV 1990: end of speed limit
+traffic_signs.sign_code	A3	Netherlands, RVV 1990: speed limit on an electronic sign
+traffic_signs.sign_code	A4	Netherlands, RVV 1990: advisory speed
+traffic_signs.sign_code	A5	Netherlands, RVV 1990: end of advisory speed
+traffic_signs.sign_code	B1	Netherlands, RVV 1990: priority road
+traffic_signs.sign_code	B2	Netherlands, RVV 1990: end of priority road
+traffic_signs.sign_code	B3	Netherlands, RVV 1990: priority at the next junction
+traffic_signs.sign_code	B4	Netherlands, RVV 1990: priority at the next junction, side road on the left
+traffic_signs.sign_code	B5	Netherlands, RVV 1990: priority at the next junction, side road on the right
+traffic_signs.sign_code	B6	Netherlands, RVV 1990: give way
+traffic_signs.sign_code	B7	Netherlands, RVV 1990: stop
+traffic_signs.sign_code	D1	Netherlands, RVV 1990: roundabout
+traffic_signs.sign_code	G11	Netherlands, RVV 1990: compulsory cycle path
+traffic_signs.sign_code	G12	Netherlands, RVV 1990: end of compulsory cycle path
+traffic_signs.sign_code	G12a	Netherlands, RVV 1990: cycle and moped path
+traffic_signs.sign_code	G12b	Netherlands, RVV 1990: end of cycle and moped path
+traffic_signs.sign_code	G13	Netherlands, RVV 1990: optional cycle path
+traffic_signs.sign_code	G14	Netherlands, RVV 1990: end of optional cycle path
+traffic_signs.sign_code	H1	Netherlands, RVV 1990: start of built-up area
+traffic_signs.sign_code	H2	Netherlands, RVV 1990: end of built-up area
+traffic_signs.sign_code	J1	Netherlands, RVV 1990: uneven road
+traffic_signs.sign_code	J10	Netherlands, RVV 1990: level crossing with barriers
+traffic_signs.sign_code	J11	Netherlands, RVV 1990: level crossing without barriers
+traffic_signs.sign_code	J12	Netherlands, RVV 1990: level crossing, one track
+traffic_signs.sign_code	J13	Netherlands, RVV 1990: level crossing, two or more tracks
+traffic_signs.sign_code	J14	Netherlands, RVV 1990: tram
+traffic_signs.sign_code	J15	Netherlands, RVV 1990: movable bridge
+traffic_signs.sign_code	J16	Netherlands, RVV 1990: road works
+traffic_signs.sign_code	J17	Netherlands, RVV 1990: road narrows
+traffic_signs.sign_code	J18	Netherlands, RVV 1990: road narrows on the right
+traffic_signs.sign_code	J19	Netherlands, RVV 1990: road narrows on the left
+traffic_signs.sign_code	J2	Netherlands, RVV 1990: bend to the right
+traffic_signs.sign_code	J20	Netherlands, RVV 1990: slippery road
+traffic_signs.sign_code	J21	Netherlands, RVV 1990: children
+traffic_signs.sign_code	J22	Netherlands, RVV 1990: pedestrian crossing ahead
+traffic_signs.sign_code	J23	Netherlands, RVV 1990: pedestrians
+traffic_signs.sign_code	J24	Netherlands, RVV 1990: cyclists and mopeds
+traffic_signs.sign_code	J25	Netherlands, RVV 1990: loose chippings
+traffic_signs.sign_code	J26	Netherlands, RVV 1990: quay or river bank
+traffic_signs.sign_code	J27	Netherlands, RVV 1990: large wild animals
+traffic_signs.sign_code	J28	Netherlands, RVV 1990: cattle
+traffic_signs.sign_code	J29	Netherlands, RVV 1990: two-way traffic
+traffic_signs.sign_code	J3	Netherlands, RVV 1990: bend to the left
+traffic_signs.sign_code	J30	Netherlands, RVV 1990: low-flying aircraft
+traffic_signs.sign_code	J31	Netherlands, RVV 1990: side wind
+traffic_signs.sign_code	J32	Netherlands, RVV 1990: traffic lights
+traffic_signs.sign_code	J33	Netherlands, RVV 1990: queues
+traffic_signs.sign_code	J34	Netherlands, RVV 1990: accident
+traffic_signs.sign_code	J36	Netherlands, RVV 1990: ice or snow
+traffic_signs.sign_code	J37	Netherlands, RVV 1990: danger, see the plate under the sign
+traffic_signs.sign_code	J38	Netherlands, RVV 1990: speed hump
+traffic_signs.sign_code	J39	Netherlands, RVV 1990: retractable bollard
+traffic_signs.sign_code	J4	Netherlands, RVV 1990: bends, the first to the right
+traffic_signs.sign_code	J5	Netherlands, RVV 1990: bends, the first to the left
+traffic_signs.sign_code	J6	Netherlands, RVV 1990: steep climb
+traffic_signs.sign_code	J7	Netherlands, RVV 1990: steep descent
+traffic_signs.sign_code	J8	Netherlands, RVV 1990: dangerous junction
+traffic_signs.sign_code	J9	Netherlands, RVV 1990: roundabout ahead
+traffic_signs.sign_code	L2	Netherlands, RVV 1990: pedestrian crossing
+sign	accident	Sign: accident
+sign	advisory speed	Sign: advisory speed
+sign	bend to the left	Sign: bend to the left
+sign	bend to the right	Sign: bend to the right
+sign	bends, the first to the left	Sign: bends, the first to the left
+sign	bends, the first to the right	Sign: bends, the first to the right
+sign	cattle	Sign: cattle
+sign	children	Sign: children
+sign	compulsory cycle path	Sign: compulsory cycle path
+sign	cycle and moped path	Sign: cycle and moped path
+sign	cyclists and mopeds	Sign: cyclists and mopeds
+sign	danger, see the plate under the sign	Sign: danger, see the plate under the sign
+sign	dangerous junction	Sign: dangerous junction
+sign	end of advisory speed	Sign: end of advisory speed
+sign	end of built-up area	Sign: end of built-up area
+sign	end of compulsory cycle path	Sign: end of compulsory cycle path
+sign	end of cycle and moped path	Sign: end of cycle and moped path
+sign	end of optional cycle path	Sign: end of optional cycle path
+sign	end of priority road	Sign: end of priority road
+sign	end of speed limit	Sign: end of speed limit
+sign	give way	Sign: give way
+sign	ice or snow	Sign: ice or snow
+sign	large wild animals	Sign: large wild animals
+sign	level crossing with barriers	Sign: level crossing with barriers
+sign	level crossing without barriers	Sign: level crossing without barriers
+sign	level crossing, one track	Sign: level crossing, one track
+sign	level crossing, two or more tracks	Sign: level crossing, two or more tracks
+sign	loose chippings	Sign: loose chippings
+sign	low-flying aircraft	Sign: low-flying aircraft
+sign	movable bridge	Sign: movable bridge
+sign	optional cycle path	Sign: optional cycle path
+sign	pedestrian crossing	Sign: pedestrian crossing
+sign	pedestrian crossing ahead	Sign: pedestrian crossing ahead
+sign	pedestrians	Sign: pedestrians
+sign	priority at the next junction	Sign: priority at the next junction
+sign	priority at the next junction, side road on the left	Sign: priority at the next junction, side road on the left
+sign	priority at the next junction, side road on the right	Sign: priority at the next junction, side road on the right
+sign	priority road	Sign: priority road
+sign	quay or river bank	Sign: quay or river bank
+sign	queues	Sign: queues
+sign	retractable bollard	Sign: retractable bollard
+sign	road narrows	Sign: road narrows
+sign	road narrows on the left	Sign: road narrows on the left
+sign	road narrows on the right	Sign: road narrows on the right
+sign	road works	Sign: road works
+sign	roundabout	Sign: roundabout
+sign	roundabout ahead	Sign: roundabout ahead
+sign	side wind	Sign: side wind
+sign	slippery road	Sign: slippery road
+sign	speed hump	Sign: speed hump
+sign	speed limit	Sign: speed limit
+sign	speed limit on an electronic sign	Sign: speed limit on an electronic sign
+sign	start of built-up area	Sign: start of built-up area
+sign	steep climb	Sign: steep climb
+sign	steep descent	Sign: steep descent
+sign	stop	Sign: stop
+sign	traffic lights	Sign: traffic lights
+sign	tram	Sign: tram
+sign	two-way traffic	Sign: two-way traffic
+sign	uneven road	Sign: uneven road
+movable	yes	A source describes a movable part
+movable	no	The sources describe a fixed bridge only
+by_casualties	yes	On the list because of the casualties
+by_vulnerable_users	yes	On the list because of the vulnerable road users
+by_vulnerable_users	no	Not marked for the vulnerable road users
+on_dynamic_list	yes	The source says that the point is on the list for all road users too
+on_dynamic_list	no	The source says that the point is not on the list for all road users
+signed	yes	The detour has signs on the road
+signed	no	The detour has no signs on the road
+dates_complete	yes	Start and end are both known to the day
+dates_complete	no	Start or end is missing or rests on a works record
+full_carriageway_closed	yes	The whole carriageway was taken
+full_carriageway_closed	no	A part of the carriageway was taken
+detour_in_measures	yes	The measures name a detour
+detour_in_measures	no	The measures name no detour
+bridge	yes	The link is on a bridge
+bridge	no	The link is not on a bridge
+tunnel	yes	The link is in a tunnel
+tunnel	no	The link is not in a tunnel
+certain	yes	The rule gives one segment without a doubt about the road
+certain	no	The rule leaves a doubt: another segment is possible, or no segment was chosen
+exemption	yes	A plate under the sign names an exemption
+above_road	yes	The sign hangs above the road
+above_road	no	The sign stands beside the road
+validated	yes	The source marks the sign as validated
+validated	no	The source does not mark the sign as validated
+road_segments.speed_plausible,width_plausible,limits_plausible,line_plausible	yes	Tested, and possible for this road
+road_segments.speed_plausible,width_plausible,limits_plausible,line_plausible	no	Tested, and not possible for this road: do not use the value
+one_way	yes	Motor traffic may use the segment in one direction only
+one_way	no	Motor traffic may use the segment in both directions
+raised	yes	The path is higher than the carriageway
+raised	no	The path is not higher than the carriageway
+two_way	yes	The path is used in both directions
+two_way	no	The path is used in one direction
+over_waterway	yes	A waterway register has the bridge
+in_road_segments	yes	The table road_segments has the segment
+in_road_segments	no	The table road_segments leaves the segment out, mostly foot and cycle paths
+increased_inspection	yes	The structure is under increased inspection
+deferred_works	yes	Works on the structure are deferred
+priority_network	yes	The structure lies in the priority network of bridges
+on_bast_list	yes	The structure is on a list of BASt; the files do not say what the list is for
+position_doubtful	yes	The place in the source is too far from the other parts of the structure, or from its map sheet
+parts_elsewhere	yes	Parts with the same structure number lie in another cluster
+mobile	yes	The works move along the road
+mobile	no	The works stay at one place
+km_matches_posts	yes	The kilometre post at the works agrees with km_from and km_to
+km_matches_posts	no	The kilometre post at the works does not agree with km_from and km_to
+junction	yes	The crash happened at a junction
+junction	no	The crash did not happen at a junction
+built_up	yes	The crash happened inside a built-up area
+built_up	no	The crash happened outside built-up areas
+place_outside_municipality	yes	The point lies more than 500 m outside the municipality of the record
+place_outside_municipality	no	The point lies in or near the municipality of the record
+on_structure	yes	The layer lies on a structure
+on_structure	no	The layer does not lie on a structure
+works_after_survey	yes	These works started after the survey: the surface can be out of date
+works_after_survey	no	These works started before the survey
+works_cancelled	yes	The works were cancelled: the detour did not take place
+works_cancelled	no	The works were not cancelled
+in_latest_network	yes	The section is in the network of 2025
+in_latest_network	no	The section is not in the network of 2025
+separate_carriageways	yes	The road has separate carriageways
+separate_carriageways	no	The road has one carriageway
+on_bridge	yes	The source places the barrier on a bridge
+on_bridge	no	The source does not place the barrier on a bridge
+paved	yes	The median is paved
+paved	no	The median is not paved
+carriageway_occupation	Mobiele werf	Works that move along the road
+carriageway_occupation	Rijstrook 1	Lane 1 is taken
+carriageway_occupation	Rijstrook 2	Lane 2 is taken
+carriageway_occupation	Rijstrook 2,1	not explained by the source
+carriageway_occupation	Rijstrook 3,2	not explained by the source
+carriageway_occupation	Volledige rijbaan	The whole carriageway is taken
+other_occupation	Busbaan	The bus lane is taken
+other_occupation	Fietspad	The cycle path is taken
+other_occupation	Halte openbaar vervoer	A public transport stop is taken
+other_occupation	Middenberm	The median is taken
+other_occupation	Parkeerstrook	The parking lane is taken
+other_occupation	Pechstrook	The hard shoulder is taken
+other_occupation	Tussenberm	The verge between the carriageway and the cycle path or a parallel road is taken
+other_occupation	Voetpad	The footpath is taken
+other_occupation	Zijberm	The outer verge is taken
+safety_measures.measures	accessible public transport stop	New or changed stop that persons with a disability can use
+safety_measures.measures	public transport stop, not accessible	New or changed stop that is not made for persons with a disability
+safety_measures.measures	better visibility	Better view of the road or of other road users
+safety_measures.measures	bicycle parking	Parking for bicycles
+safety_measures.measures	crossing facilities	Facilities for crossing the road
+safety_measures.measures	cycle path beside the carriageway (new or renewed)	New or renewed cycle path that touches the carriageway
+safety_measures.measures	separate cycle path (new or renewed)	New or renewed cycle path with a strip between it and the carriageway
+safety_measures.measures	enforcement (section control, speed or red light camera)	Section control, speed camera or red light camera
+safety_measures.measures	lighting of a crossing	Lighting of a crossing
+safety_measures.measures	street lighting	Street lighting
+safety_measures.measures	mobility hub sign	Sign of a mobility hub
+safety_measures.measures	priority rule	Change of the priority
+safety_measures.measures	road markings	New or changed road markings
+safety_measures.measures	road works	Works on the road without a kind
+safety_measures.measures	safety barriers	New or changed safety barriers
+safety_measures.measures	speed limit	Change of the speed limit
+safety_measures.measures	street furniture (barriers, bollards)	Barriers, bollards or other street furniture
+safety_measures.measures	structural maintenance	Structural maintenance of the road
+safety_measures.measures	structure (bridge or tunnel)	New or changed bridge or tunnel
+safety_measures.measures	traffic circulation	Change of the routes of the traffic
+safety_measures.measures	traffic lights (new or changed)	New or changed traffic lights
+safety_measures.measures	traffic signs or beacons	New or changed traffic signs or beacons
+safety_measures.measures	unknown	The source names no measure
+relation,condition_link,link	roads and street of the description of 2026	The road numbers and a street in the description of the list of 2026 agree with one bridge
+condition_scale	Zustandsnote, 1.0 to 4.0	Germany: condition mark of the inspections, 1.0 very good to 4.0 insufficient
+condition_scale	list of July 2021, 1 to 5	Flanders: mark in the list of July 2021, 1 very good to 5 very poor
+condition_scale	movable bridges, 1 to 4	Flanders: mark in the map layer of movable bridges, 1 good to 4 poor; the layer does not describe the method
+doubt	outline under 10 m2	The outline is smaller than 10 square metres, mostly a piece of a larger structure
+doubt	perhaps demolished, by its name	The name says that the bridge is demolished, with a question mark
+service_state	demolished, by its name	The name in the waterway register says that the bridge is demolished
+owner_code,manager_code	MNN	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	MNZ	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	NNO	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	NNW	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ONN	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ONO	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ONZ	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	WNNN	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	WNNZ	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	WNZN	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	WNZZ	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ZDN	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ZDZ	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ZNM	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ZNW	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code,manager_code	ZNZO	Netherlands: regional office of Rijkswaterstaat, in the letters of its register
+owner_code	RWS	Netherlands: Rijkswaterstaat
+owner_code,manager_code	GEM	Netherlands: municipality
+owner_code,manager_code	PROV	Netherlands: province
+owner_code,manager_code	WS	Netherlands: water authority
+manager_code	DBFM	Netherlands: contract for design, building, finance and maintenance; the source does not name the company
+owner_code,manager_code	BEDR	not explained by the source
+owner_code,manager_code	CD	not explained by the source
+owner_code,manager_code	GEEN	not explained by the source
+owner_code,manager_code	NITW	not explained by the source
+owner_code,manager_code	OV	not explained by the source
+owner_code,manager_code	PART	not explained by the source
+owner_code,manager_code	RIJK	not explained by the source
+owner_code,manager_code	TBO	not explained by the source
+owner_code	AWV Antwerpen	Flanders: regional office of the road agency (Agentschap Wegen en Verkeer)
+owner_code	AWV Limburg	Flanders: regional office of the road agency (Agentschap Wegen en Verkeer)
+owner_code	AWV Oost-Vlaanderen	Flanders: regional office of the road agency (Agentschap Wegen en Verkeer)
+owner_code	AWV Vlaams Brabant	Flanders: regional office of the road agency (Agentschap Wegen en Verkeer)
+owner_code	AWV West-Vlaanderen	Flanders: regional office of the road agency (Agentschap Wegen en Verkeer)
+owner_code	DVW Regio West	Flanders: region west of the waterway agency (De Vlaamse Waterweg)
+condition_known	class of 2026	The structure is on the list of poor and very poor structures of April 2026
+condition_known	class of 2022	The newest class is that of the list of West Flanders of 2022
+condition_known	class of 2020 only	The newest class is that of the list of April 2020
+condition_known	structure linked, no class	A structure of the lists is linked, and the lists give no class for it
+condition_known	no structure linked	No structure of the lists is linked: the condition is not known, which does not mean good
+last_works_status	executed	Works that are done
+last_works_status	under way	Works that are under way
+last_works_status	planned	The register still says planned after the first day: it is not certain that the works took place
+last_works_status	period over	Netherlands: the period of the works lies before the day of the download
+last_works_status	listed as project	Wallonia: the works are in a list of projects, without a state
+road_count_directions	both	Both directions together
+road_count_directions	one	One direction
+road_count_position	on the bridge	The counted road runs over the bridge
+road_count_position	under the bridge	The counted road runs under the bridge
+road_count_position	on or under, not known	The counted road meets the bridge; whether it runs over or under it is not known
+period_doubtful	end before start	The end lies before the start
+period_doubtful	end after 2060	The end lies after 2060
+period_doubtful	end is a placeholder	The end is a date that the source uses for not known, for example in 2099
+period_doubtful	longer than ten years	The period is longer than ten years
+period_doubtful	start outside 2000 to 2035	The start lies before 2000 or after 2035
+section_volume_segments.rule	on the line	The segment lies on the line of the section, up to 5 m from it
+section_volume_segments.rule	other carriageway	The segment is the carriageway beside the line: the source draws a road with separate carriageways once
+section_volume_segments.rule	beside the line	Another segment beside the line; the road was laid out anew or the line is rough
+main_section	yes	The section runs along most of the segment: filter on it before a join
+main_section	no	Another section runs along more of the segment
+mass_rule	legal mass only	The network gives no permit for a larger mass than the legal one
+mass_rule	up to 90 t	The network allows up to 90 t
+mass_rule	up to 108 t	The network allows up to 108 t
+mass_rule	up to 120 t	The network allows up to 120 t
+action	construction	Netherlands: construction works
+action	grass cutting	Netherlands: cutting of grass
+action	installation	Netherlands: installation of equipment
+action	maintenance	Netherlands: maintenance
+action	resurfacing	Netherlands: new surface layer
+action	road marking	Netherlands: road markings
+action	road widening	Netherlands: widening of the road
+action	road works	Netherlands: road works without a kind
+action	sweeping	Netherlands: sweeping of the road
+action	tree and vegetation cutting	Netherlands: cutting of trees and plants
+action	works beside the road	Netherlands: works in the roadside
+action	overhead works	Netherlands: works above the road

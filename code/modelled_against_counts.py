@@ -5,7 +5,7 @@
 # Germany: the lines are not at hand, so the nearest middle of a link of the class that belongs to the road number, within 300 m (A, B) or 100 m (L, K).
 from common import *
 K = ['motorway', 'trunk', 'primary', 'secondary', 'tertiary']; m_ = lambda lon, lat, la: np.column_stack([lon * 111320 * np.cos(np.radians(la)), lat * 111230]); R = []
-def newest(cc, q): v = load('counts', cc); v = v[v.quantity.astype(str).isin(q) & ~v.value_plausible.astype(object).isin(['no', 'doubtful'])].sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); f = np.where(v.directions.astype(str) == 'both', 2, 1); return pd.Series(v.value.values / f, index=v.site_id.values)
+def newest(cc, q): v = load('counts', cc); v = all_days(v[v.quantity.astype(str).isin(q) & ~v.value_plausible.astype(object).isin(['no', 'doubtful'])]).sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); f = np.where(v.directions.astype(str) == 'both', 2, 1); return pd.Series(v.value.values / f, index=v.site_id.values)
 HV = ['heavy vehicles per day', 'vehicles longer than 6.9 m per day', 'vehicles longer than 5.6 m per day']
 for cc, la in (('BE', 50.8), ('NL', 52.2), ('DE', 51.0)):
     s = in_network(load('count_sites', cc)).copy(); s['v'], s['h'] = s.site_id.map(newest(cc, ['motor vehicles per day'])), s.site_id.map(newest(cc, HV)); s = s[s.v > 50].reset_index(drop=True); P = shapely.points(m_(s.lon.values, s.lat.values, la))

@@ -1,0 +1,13 @@
+# The versions with which the files of the release were written, on Python 3.13.18 (GEOS 3.14.1, PROJ 9.8.1, GDAL 3.12.4).
+# With other versions the values are the same, but the SHA-256 values of the Parquet files are not: each file stores the version of pandas that wrote it. See REPRODUCE.md.
+pandas==3.0.5
+pyarrow==27.0.0
+numpy==2.5.3
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio==0.13.0
+scipy==1.18.1
+xlrd==2.0.2
+openpyxl==3.1.5
+pdfplumber==0.11.10

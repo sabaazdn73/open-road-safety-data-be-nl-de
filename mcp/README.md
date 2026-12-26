@@ -4,7 +4,7 @@ A small server that lets an assistant look up records of this dataset: bridges w
 
 ## Make the data file
 
-The server reads one SQLite file, about 2.9 GB. Make it once from the Parquet files, and again after a new version of the data. This step needs pyarrow and takes one to three minutes.
+The server reads one SQLite file, about 3.9 GB. Make it once from the Parquet files, and again after a new version of the data. This step needs pyarrow and takes one to three minutes.
 
 ```
 git clone https://github.com/sabaazdn73/open-road-safety-data-be-nl-de.git

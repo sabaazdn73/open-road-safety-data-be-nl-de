@@ -1,0 +1,13 @@
+# Part of checks.py, which runs it. Schema, code lists, files that are ready for use and the text of the map page. They have to be written before (describe.py, ready_files.py)
+d_ = json.load(open(OUT + 'datapackage.json', encoding='utf8')); r_ = d_['resources']
+ck('datapackage.json, files of data/, clusters/ and noncommercial/ that are not in it', len({p_[len(OUT):] for g_ in ('data/*/*.parquet', 'clusters/*.parquet', 'noncommercial/*.parquet') for p_ in glob.glob(OUT + g_)} - {x_['path'] for x_ in r_}), 0)
+ck('datapackage.json, fields without a meaning and files without a key', [sum(not f_['description'] for x_ in r_ for f_ in x_['schema']['fields']), sum(not ({'primaryKey', 'uniqueKeys'} & set(x_['schema'])) for x_ in r_)], [0, 0])
+ck('datapackage.json, relations of the keys crash_id, site_id, segment_id and link_id of the join tables that have gaps', sum(g_['fields'][0] in ('crash_id', 'site_id', 'segment_id', 'link_id') for x_ in r_ if x_['name'].split('_be')[0].split('_nl')[0].split('_de')[0] in ('crash_segments', 'count_site_segments', 'counts', 'counts_hourly', 'traffic_per_year', 'crashes', 'works', 'limit_signs', 'traffic_signs') for g_ in x_['schema'].get('relationsNotComplete', [])), 0)
+l_ = pd.read_csv(OUT + 'code_lists.csv', dtype=str, keep_default_na=False); ck('code_lists.csv, values without a meaning and lines that occur twice', [int((l_.meaning == '').sum()), int(l_.duplicated(['table', 'field', 'value']).sum())], [0, 0])
+import subprocess as sp_, sys as sy_; t_ = sp_.run([sy_.executable, OUT + 'tests/test_schema.py', '--data', OUT], capture_output=True, text=True); ck('tests/test_schema.py, files that are not in order', t_.stdout.count('NOT IN ORDER') if t_.stdout.strip() else 'no answer', 0)
+import openpyxl as ox_
+for c_ in ('BE', 'NL', 'DE'):
+    w_ = ox_.load_workbook(f'{OUT}ready/bridges_{c_}.xlsx', read_only=True); s_ = w_['bridges']; k_ = {row_[0] for row_ in s_.iter_rows(min_row=2, max_col=1, values_only=True)}; ck(f'ready/bridges_{c_}.xlsx, bridges that differ from clusters/bridges_{c_}.parquet', len(k_ ^ set(pd.read_parquet(f'{OUT}clusters/bridges_{c_}.parquet', columns=['cluster_id']).cluster_id)), 0)
+ck('ready/, files of 25 MB or more', sum(os.path.getsize(p_) >= 25e6 for p_ in glob.glob(OUT + 'ready/*')), 0)
+h_ = open(OUT + 'docs/index.html', encoding='utf8').read(); v_ = [pd.read_parquet(f'{OUT}clusters/bridges_{c_}.parquet', columns=['crashes_injury_on_bridge_links', 'crashes_injury_100m']).sum() for c_ in ('BE', 'NL', 'DE')]; v_ = ['%.1f' % (100 * x_.iloc[0] / x_.iloc[1]) for x_ in v_]
+ck('docs/index.html, the shares of crashes on the links of a bridge are those of the files', int(f'{v_[0]}% of them in Belgium, {v_[1]}% in the Netherlands and {v_[2]}% in Germany' in h_), 1)

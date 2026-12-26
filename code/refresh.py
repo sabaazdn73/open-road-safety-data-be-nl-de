@@ -6,11 +6,14 @@
   python refresh.py --get monthly yearly    the others that a script may fetch
   python refresh.py --get gipod             one source
   python refresh.py --build                 run the scripts that make the tables, the clusters and the checks
+  python refresh.py --build --start works.py    the same from one step on, for example after an interruption
 
 Files are saved under RAW/incoming/<date>/, never over an older file. Sources that show a check for people, need a sign-in or need a new link each year (Statbel, Straatvinken, BASt counts, NRW census, Flemish traffic portal)
 are listed with the page to open and are not fetched. Works of today are kept as one file per day, so that a history grows from the first run.
+The build does not read incoming/. It reads the names of SOURCE_FILES.md. Compare the form of a new file with that of the old one, put it in the place of the old one, and build then. REPRODUCE.md says which files have a form of this project.
+The build reads the source files from RAW and writes into OUT, by default the folder above code/. An empty folder OUT gets a copy of compiled/ and of the small files that the steps read first. Time and memory of the steps: REPRODUCE.md.
 """
-import argparse, datetime as dt, gzip, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import argparse, datetime as dt, gzip, io, json, os, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
 RAW = os.environ.get('RAW', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'raw')); DAY = dt.date.today().isoformat(); DIR = os.path.join(RAW, 'incoming', DAY)
 AWV = 'https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs'; RWS = 'https://geo.rijkswaterstaat.nl/services/ogc/gdr/'; MOW = 'https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs'
 WAL = 'https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/BDOA/MapServer/'; ESRI = 'https://services2.arcgis.com/jUpNdisbWqRpMo35/arcgis/rest/services/Br%C3%BCckenstatistik_Deutschland/FeatureServer/0'
@@ -70,9 +73,9 @@ JOBS = {
    rws_state_of_infrastructure=lambda: put('rws_restrictions.csv', wfs(RWS + 'staatvandeinfrastructuur_rws/ows', 'staatvandeinfrastructuur_rws:kaart_1___infrastructuur_met_beperkingen_voor_weg__en_scheepvaartverkeer', 28992))),
  'yearly': dict(bron=bron, rws_inweva=inweva, unfallatlas=unfallatlas, bast_bridges=lambda: arcgis(ESRI, 'bast_bridges.json', 2000), rws_kerngis_structures=lambda: put('kunstwerken_vlakken.csv', wfs(RWS + 'kerngis_droog/ows', 'kerngis_droog:kunstwerken_vlakken', 28992)), rws_surface_layer=lambda: put('deklaag_vlakken.csv', wfs(RWS + 'kerngis_droog/ows', 'kerngis_droog:deklaag_vlakken', 28992)),
    mow_dangerous_points=lambda: put(f'gevaarlijke_punten_{str(dt.date.today().year)[2:]}.csv', wfs(MOW, f'beleid:gevaarlijke_punten_{str(dt.date.today().year)[2:]}', 31370)))}
-STEPS = ['roads_at_bridges.py', 'bridges.py', 'crashes.py BE', 'crashes.py NL', 'crashes.py DE', 'network.py BE', 'network.py NL', 'network.py DE', 'add_roads.py', 'works.py', 'gipod.py', 'other_tables.py', 'add_points.py', 'counts.py', 'add_counts.py', 'add_ramps.py', 'add_inweva.py', 'clusters_bridges.py BE', 'clusters_bridges.py NL', 'clusters_bridges.py DE', 'add_network.py', 'add_volumes.py', 'add_condition.py', 'works_sites.py', 'clusters_roads.py', 'compiled_tables.py', 'clean_positions.py', 'harmonise.py', 'modelled_against_counts.py', 'regions.py', 'region_groups.py', 'map_packs.py ../docs/data/r', 'describe.py', 'files_list.py', 'checks.py']
+STEPS = ['roads_at_bridges.py', 'bridges.py', 'crashes.py BE', 'crashes.py NL', 'crashes.py DE', 'network.py BE', 'network.py NL', 'network.py DE', 'add_roads.py', 'add_segment_fields.py', 'add_stretches.py', 'add_signs.py', 'works.py', 'gipod.py', 'add_works.py', 'other_tables.py', 'add_points.py', 'add_detours.py', 'add_surface.py', 'add_places.py', 'add_bridge_places.py', 'add_sign_roads.py', 'counts.py', 'add_counts.py', 'add_reference_points.py', 'add_crash_fields.py', 'add_loops.py', 'add_ramps.py', 'add_inweva.py', 'add_directions.py', 'add_traffic.py', 'crash_totals.py', 'clusters_bridges.py BE', 'clusters_bridges.py NL', 'clusters_bridges.py DE', 'add_network.py', 'add_volumes.py', 'add_street_counts.py', 'add_condition.py', 'works_sites.py', 'clusters_roads.py', 'compiled_tables.py', 'add_bridge_values.py', 'add_bridge_outlines.py', 'clean_positions.py', 'add_links.py', 'add_section_segments.py', 'add_labels.py', 'harmonise.py', 'modelled_against_counts.py', 'regions.py', 'region_groups.py', 'map_packs.py ../docs/data/r', 'official_totals.py', 'describe.py', 'ready_files.py', 'overview.py', 'quality_report.py', 'files_list.py', 'checks.py']
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument('--list', action='store_true'); p.add_argument('--get', nargs='+'); p.add_argument('--build', action='store_true'); a = p.parse_args(); here = os.path.dirname(os.path.abspath(__file__))
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument('--list', action='store_true'); p.add_argument('--get', nargs='+'); p.add_argument('--build', action='store_true'); p.add_argument('--start'); a = p.parse_args(); here = os.path.dirname(os.path.abspath(__file__))
     if a.list:
         import csv
         for r in csv.DictReader(open(os.path.join(here, '..', 'CATALOGUE.csv'), encoding='utf-8')): print(f"{r['source_id']:28s}{r['refresh'][:34]:36s}{r['refresh_method']}")
@@ -82,7 +85,17 @@ def main():
             print(k)
             try: f()
             except Exception as e: bad.append(k); print('  not fetched:', type(e).__name__, str(e)[:160])
+    if a.get: print(f'Saved under {DIR}. The build does not read this folder: put a file that you want to use in the place that SOURCE_FILES.md names.')
     if a.build:
-        for s in STEPS: print('>>', s, flush=True); subprocess.run([sys.executable] + s.split(), cwd=here, check=True)
+        repo = os.path.dirname(here); out = os.path.abspath(os.environ.get('OUT', repo)); k = STEPS.index(a.start) if a.start in STEPS else 0 if not a.start else sys.exit(f'No step {a.start}. Steps: {", ".join(STEPS)}')
+        for n in ('compiled', 'CATALOGUE.csv', 'FIELD_QUALITY.csv', 'DATA_LICENCES.md', 'CITATION.cff'):                              # parts of the dataset that the steps read
+            if not os.path.exists(os.path.join(out, n)): (shutil.copytree if n == 'compiled' else shutil.copy)(os.path.join(repo, n), os.path.join(out, n)) if os.path.isdir(out) else sys.exit('no folder ' + out)
+        log = os.path.join(out, 'build', 'steps.csv'); os.makedirs(os.path.dirname(log), exist_ok=True)      # time and largest memory of each step
+        for s in STEPS[k:]:
+            print('>>', s, flush=True); t = time.time(); q = subprocess.Popen([sys.executable] + [x.replace('../docs/', out + '/docs/') for x in s.split()], cwd=here); gb = ''
+            if hasattr(os, 'wait4'): _, code, use = os.wait4(q.pid, 0); code = os.waitstatus_to_exitcode(code); gb = round(use.ru_maxrss / (1e9 if sys.platform == 'darwin' else 1e6), 2)
+            else: code = q.wait()
+            open(log, 'a').write(f'{s},{code},{time.time() - t:.0f},{gb}\n')
+            if code: sys.exit(f'{s} stopped with code {code}. After a correction: python refresh.py --build --start "{s}"')
     if bad: sys.exit('Not fetched: ' + ', '.join(bad))
 if __name__ == '__main__': main()

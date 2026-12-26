@@ -10,3 +10,7 @@ pyogrio
 xlrd
 openpyxl
 scipy
+tzdata
+# reading the lists of the Flemish Parliament again (code/read_condition_lists.py, not a step of the build)
+pdfplumber
+# exact versions of the release: requirements-lock.txt

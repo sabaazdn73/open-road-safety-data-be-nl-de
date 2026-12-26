@@ -1,12 +1,11 @@
 # Source files that the build scripts read
 
-The scripts in code/ read the source files from the folder raw/ (or the folder named in the variable RAW). The files themselves are not in this repository: fetch them from the addresses in CATALOGUE.csv, with `python code/refresh.py --get` where a script can do it. The paths below are the ones used for the release of 22 December 2026. A file name with a date is a snapshot of that day.
+The scripts in code/ read the source files from the folder raw/ (or the folder named in the variable RAW). The files themselves are not in this repository: fetch them from the addresses in CATALOGUE.csv, with `python code/refresh.py --get` where a script can do it. The paths below are the ones used for the release of 22 December 2026. A file name with a date is a snapshot of that day. [source_checksums.csv](source_checksums.csv) gives the size, SHA-256 value, source, form and address of each file. [REPRODUCE.md](REPRODUCE.md) describes the files that have a form of this project. Straatvinken, the Autobahn API and the layers BDOA are not needed for the published files.
 
 | Script | File under raw/ |
 |---|---|
 | bridges.py | raw_be_nl_de/nl_rws/nl_rws_state_of_infrastructure_and_bridges_*.json |
 | bridges.py | raw_be_nl_de/be_grb/be_flanders_grb_bridges_and_municipalities_2026-12-22.json |
-| bridges.py | raw_be_nl_de/be_grb/roads_at_bridges.csv |
 | bridges.py | raw_be_nl_de/be_mow/be_mow_points_bridges_2026-12-22.json |
 | bridges.py | raw_be_nl_de/be_vr2021/condition_classes_41_structures_july_2021.csv |
 | bridges.py | raw_be_nl_de/be_wallonia/be_wallonia_structures_and_projects_2026-12-22.json |
@@ -40,7 +39,6 @@ The scripts in code/ read the source files from the folder raw/ (or the folder n
 | roads_at_bridges.py | raw_be_nl_de/be_grb/be_flanders_grb_bridges_and_municipalities_2026-12-22.json |
 | roads_at_bridges.py | wegenregister/Wegenregister_Wegsegment_WFS_2026-12-16.geojson.gz |
 | roads_at_bridges.py | map/be_awv_beheersegmenten.csv |
-| roads_at_bridges.py | raw_be_nl_de/be_grb/roads_at_bridges.csv |
 | works.py | raw_be_nl_de/be_awv_flanders/Werf_Innames_part*.csv |
 | works.py | raw_be_nl_de/be_wallonia/be_wallonia_structures_and_projects_2026-12-22.json |
 | works.py | raw_be_nl_de/nl_ndw/planningsfeed_wegwerkzaamheden_en_evenementen.xml.gz |
@@ -81,7 +79,7 @@ These files are in raw/added_2026_12/. The addresses are those from which the fi
 
 The steps add_counts.py and add_points.py read a table, take out the rows of their own sources and add them again, so they can run on the published files without the older source files.
 
-The rebuild from the source files was run on one machine. It has not been repeated on a second machine yet.
+The rebuild was repeated on 25 December 2026 in a new environment and an empty folder, see [REPRODUCE.md](REPRODUCE.md).
 
 ## Files read in addition since version 1.5.0
 
@@ -120,3 +118,29 @@ All tables of versions 1.5.0 and 1.6.0 were computed again from the source files
 | add_condition.py | compiled/bridge_condition_flanders.csv | part of this dataset, read from https://docs.vlaamsparlement.be/files/pfile?id=1548371 (classes of April 2020) and https://docs.vlaamsparlement.be/files/pfile?id=2323964 (classes 4 and 5 of April 2026) |
 
 The tables of version 1.6.0 were not computed again for version 1.7.0. count_sites and counts of Belgium were extended, and every count of version 1.6.0 was compared with the new file: none changed. In count_sites the fields values, first_year and last_year follow the longer series of eight places.
+
+## Files read in addition since version 1.8.0
+
+| Script | File under raw/ | What it gives, or address |
+|---|---|---|
+| add_loops.py | awv_counts_2007_2016/telposten_hourly_2007_2016.csv and raw/Waarden telposten 2007.xls | the same files as before; the workbook gives the hours of 2007. counts.py does not read the loops any more |
+| add_crash_fields.py | statbel_crashes_geolocated/unzipped/opendata_map_2017-2025.txt, raw_be_nl_de/nl_bron/01-01-2016_31-12-2025.zip, raw_be_nl_de/de_unfallatlas/*.zip, wallonia_network_2026-12-24.json | types of road user, surface, layout and hectometre; axes of Wallonia |
+| add_counts.py | geocst_vrkintkrtlin.csv | https://opengeodata.zeeland.nl/geoserver/Infra/wfs, as the other two files of Zeeland; bicycles, mopeds and heavy vehicles |
+| add_inweva.py | added_2026_12/inweva/INWEVA_2012.zip to INWEVA_2025.zip | all kinds of carriageway; the file of 2025 also gives the hours |
+| add_traffic.py | Zeitreihe.csv | the same file as add_counts.py, for traffic_loads. traffic_per_year is made from count_sites and counts |
+| add_street_counts.py | telraam_2026/telraam_be_nl_de_2026_daytime.txt.gz, telraam_2026/telraam_wegenregister_2026-12-21.csv, map/telraam_be_nl_de_2026-10.json | https://ldes.telraam-api.net/measurements/by-time, one address per hour with year, month, day, hour (two digits, UTC) and pageNumber, 500 records a page (read on 25 December 2026) |
+| add_works.py | be_grb/be_flanders_grb_bridges_and_municipalities_2026-12-22.json, awv_speed_cycle_refs_2026-12-24.json, wegenregister/Wegenregister_Wegsegment_WFS_2026-12-16.geojson.gz, wkd/Snelheden.gpkg | municipalities, kilometre posts, streets and road numbers at the place of a work |
+| add_detours.py | the planning feed of NDW, wkd/Snelheden.gpkg | detour lines of the Netherlands and the municipalities they pass |
+| add_surface.py | Toplagen.zip, nl_rws_deklaag_surface_layer_2026-12-22.json, ABS_W_VERHARDING.csv, Assetdata_Verhardingen.csv, wkd/Snelheden.gpkg and Netwerkgegevens/hectointervallen.txt of the BRON file | direction, kilometres, dates and treatments of the surface |
+| add_places.py | raw_be_nl_de/be_mow/be_mow_points_bridges_2026-12-22.json | places of the safety measures |
+| works.py | raw_be_nl_de/be_awv_flanders/Standaardomleidingen.csv | standard detours |
+| add_reference_points.py | added_2026_12/awv_speed_cycle_refs_2026-12-24.json, wallonia_network_2026-12-24.json | kilometre posts of Flanders and Wallonia |
+| add_segment_fields.py | raw_be_nl_de/nl_bron/01-01-2016_31-12-2025.zip (wegvakken.txt, hectointervallen.txt), added_2026_12/wkd/Snelheden.gpkg, wallonia_network_2026-12-24.json, brr_segments_speed.csv | nodes, direction of travel, kilometres and number on the signs of the road segments |
+| add_stretches.py | added_2026_12/weggeg_2026-12-24.json, wkd/Snelheden.gpkg | lanes, speed limits and surface of the Dutch state roads per stretch |
+| add_signs.py | raw_be_nl_de/nl_ndw/verkeersborden_actueel_beeld.csv.gz | https://opendata.ndw.nu/verkeersborden_actueel_beeld.csv.gz, all traffic signs of the Netherlands |
+| add_links.py | statbel_crashes_geolocated/unzipped/opendata_map_2017-2025.txt, raw_be_nl_de/nl_bron/01-01-2016_31-12-2025.zip, wegenregister/Wegenregister_Wegsegment_WFS_2026-12-16.geojson.gz, wallonia_network_2026-12-24.json, brr_segments_speed.csv, wkd/Snelheden.gpkg, inweva/INWEVA_2025.zip, verkeerscentrum_volume_segments_month_2013_2026.json | segments and junctions of crashes and counting places |
+| add_labels.py | raw_be_nl_de/be_grb/be_flanders_grb_bridges_and_municipalities_2026-12-22.json | outlines of the municipalities of Flanders |
+| register.py, used by add_roads.py, roads_at_bridges.py, add_works.py, add_segment_fields.py and add_links.py | wegenregister/Wegenregister_Wegsegment_WFS_2026-12-16.geojson.gz, wegenregister/wegsegmenten_v3_missing_2026-12-25.json.gz and wegsegmenten_v3_network_2026-12-26.json.gz (https://api.basisregisters.vlaanderen.be/v3/wegsegmenten/ and the number) | lines, nodes, streets, managers and classes of the Wegenregister |
+| register.py, used by add_roads.py | wegenregister/wegsegmenten_v2_main_roads_2026-12-25.json.gz (https://api.basisregisters.vlaanderen.be/v2/wegsegmenten/ and the number) | lanes and width of the main roads of Flanders |
+| read_condition_lists.py | be_bridge_condition/ with VP_vraag615_2020_A-inspecties_alle_bruggen.pdf, VP_vraag1005_2022_bruggen_West-Vlaanderen.pdf, VP_vraag598_2025-12-31_lijst_prioritaire_kunstwerken.pdf and VP_vraag1222_2026_bruggen_toestand4_5.pdf | the four lists of the Flemish Parliament. The script writes compiled/bridge_condition_flanders.csv. It is not a step of refresh.py, because this file is part of the dataset, and it needs pdfplumber |
+| add_counts.py | added_2026_12/geocst_vrkintkrt020vln.csv, geocst_vrkintkrt021vln.csv and geocst_vrkintkrt022vln.csv | points of Zeeland of 2020 to 2022 |

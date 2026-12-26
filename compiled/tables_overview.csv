@@ -1,0 +1,69 @@
+theme,table,country,rows,first_year,last_year,time,one_row_is,file
+Crashes,crashes,BE,326515,2017,2025,year of the crash,a registered crash. Belgium and Germany: injury crashes; Netherlands: damage only as well,data/crashes/BE.parquet
+Crashes,crashes,NL,1237603,2016,2025,year of the crash,a registered crash. Belgium and Germany: injury crashes; Netherlands: damage only as well,data/crashes/NL.parquet
+Crashes,crashes,DE,2219353,2017,2025,year of the crash,a registered crash. Belgium and Germany: injury crashes; Netherlands: damage only as well,data/crashes/DE.parquet
+Crashes,crash_segments,BE,247727,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)",a crash with its road segment and junction,data/crash_segments/BE.parquet
+Crashes,crash_segments,NL,944152,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)",a crash with its road segment and junction,data/crash_segments/NL.parquet
+Crashes,dangerous_points,BE,2853,2018,2025,year of the list,a place on an official list of dangerous points,data/dangerous_points/BE.parquet
+Roads,road_segments,BE,645288,,,state of December 2026,"a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/BE.parquet
+Roads,road_segments,NL,1676590,,,state of December 2026,"a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/NL.parquet
+Roads,road_stretches,NL,28442,,,state of December 2026,"a stretch of a state road with one number of lanes, speed limit or surface",data/road_stretches/NL.parquet
+Roads,traffic_signs,NL,1002674,,,state of December 2026,"a traffic sign on priority, speed, crossing, warning and others",data/traffic_signs/NL.parquet
+Roads,limit_signs,BE,14579,,,state of December 2026,"a sign that limits mass, axle load, height, width or length",data/limit_signs/BE.parquet
+Roads,limit_signs,NL,15934,,,state of December 2026,"a sign that limits mass, axle load, height, width or length",data/limit_signs/NL.parquet
+Roads,transport_routes,BE,111043,,,state of December 2026,"a segment of a network for exceptional or long transport, with its limits",data/transport_routes/BE.parquet
+Roads,road_features,BE,45100,,,state of December 2026,"a barrier, median, junction, crossing, hard shoulder or other object",data/road_features/BE.parquet
+Roads,road_features,NL,18913,,,state of December 2026,"a barrier, median, junction, crossing, hard shoulder or other object",data/road_features/NL.parquet
+Roads,cycle_paths,BE,60229,,,state of December 2026,a section of a cycle path along a regional road,data/cycle_paths/BE.parquet
+Roads,cycle_path_condition,BE,136062,2015,2021,year of the survey,a section of a cycle path with a class of evenness or layout,data/cycle_path_condition/BE.parquet
+Roads,reference_points,BE,93644,,,state of December 2026,a kilometre post,data/reference_points/BE.parquet
+Traffic,traffic_per_year,BE,39204,2007,2026,year of the count,a counting place and a year with one volume per day; the first choice for traffic,data/traffic_per_year/BE.parquet
+Traffic,traffic_per_year,NL,128223,2010,2025,year of the count,a counting place and a year with one volume per day; the first choice for traffic,data/traffic_per_year/NL.parquet
+Traffic,traffic_per_year,DE,43490,2003,2025,year of the count,a counting place and a year with one volume per day; the first choice for traffic,data/traffic_per_year/DE.parquet
+Traffic,traffic_loads,DE,32908,2003,2025,year of the count,a permanent counter and a year with classes of lorries and axle passages,data/traffic_loads/DE.parquet
+Traffic,count_sites,BE,5502,2007,2026,years with counts,a counting place,data/count_sites/BE.parquet
+Traffic,count_sites,NL,16029,2010,2026,years with counts,a counting place,data/count_sites/NL.parquet
+Traffic,count_sites,DE,13340,2003,2026,years with counts,a counting place,data/count_sites/DE.parquet
+Traffic,counts,BE,777441,2007,2026,year of the count,"one count value: place, period, quantity",data/counts/BE.parquet
+Traffic,counts,NL,252736,2010,2026,year of the count,"one count value: place, period, quantity",data/counts/NL.parquet
+Traffic,counts,DE,86646,2003,2026,year of the count,"one count value: place, period, quantity",data/counts/DE.parquet
+Traffic,counts_hourly,BE,35084,2007,2016,year of the count,a mean volume per hour of the day,data/counts_hourly/BE.parquet
+Traffic,counts_hourly,NL,17354,2025,2025,year of the count,a mean volume per hour of the day,data/counts_hourly/NL.parquet
+Traffic,street_counts,BE,1598,,,April to October 2026,"a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/BE.parquet
+Traffic,street_counts,NL,214,,,April to October 2026,"a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/NL.parquet
+Traffic,street_counts,DE,288,,,April to October 2026,"a street with volumes of cars, heavy vehicles, cyclists and pedestrians, and the V85",data/street_counts/DE.parquet
+Traffic,section_volumes,BE,9164,,,level of 2019,a section of a main road with one yearly volume,data/section_volumes/BE.parquet
+Traffic,section_volume_segments,BE,49266,,,level of 2019,a road segment along such a section,data/section_volume_segments/BE.parquet
+Traffic,count_site_segments,BE,3906,,,state of December 2026,a counting place and a road segment to which it belongs,data/count_site_segments/BE.parquet
+Traffic,count_site_segments,NL,21671,,,state of December 2026,a counting place and a road segment to which it belongs,data/count_site_segments/NL.parquet
+Traffic,links,BE,390889,,,published in 2026; the source states no reference year,a road link with modelled traffic,data/links/BE.parquet
+Traffic,links,NL,675706,,,published in 2026; the source states no reference year,a road link with modelled traffic,data/links/NL.parquet
+Traffic,links,DE,3290486,,,published in 2026; the source states no reference year,a road link with modelled traffic,data/links/DE.parquet
+Bridges,clusters/bridges,BE,5738,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_BE.parquet
+Bridges,clusters/bridges,NL,7144,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_NL.parquet
+Bridges,clusters/bridges,DE,41509,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_DE.parquet
+Bridges,clusters/bridge_members,BE,124743,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_BE.parquet
+Bridges,clusters/bridge_members,NL,202852,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_NL.parquet
+Bridges,clusters/bridge_members,DE,243330,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_DE.parquet
+Bridges,clusters/bridge_segments,BE,11728,,,state of December 2026,a road segment that meets the outline of a bridge,clusters/bridge_segments_BE.parquet
+Bridges,bridge_outlines,BE,5495,,,state of December 2026,the outline of a bridge,data/bridge_outlines/BE.parquet
+Bridges,bridge_outlines,NL,5612,,,state of December 2026,the outline of a bridge,data/bridge_outlines/NL.parquet
+Bridges,bridges,BE,6361,,,state of December 2026,a record of one source: a bridge or a part of it,data/bridges/BE.parquet
+Bridges,bridges,NL,9553,,,state of December 2026,a record of one source: a bridge or a part of it,data/bridges/NL.parquet
+Bridges,bridges,DE,54549,,,state of December 2026,a record of one source: a bridge or a part of it,data/bridges/DE.parquet
+Bridges,bridge_condition,BE,2825,,,"lists of 2020, 2022 and 2026",a structure with its condition class in the lists of the Flemish administration,data/bridge_condition/BE.parquet
+Bridges,bridge_closures,BE,15,2019,2026,start of the closure,a closure or restriction of a bridge,data/bridge_closures/BE.parquet
+Bridges,structures,BE,191,,,state of December 2026,a structure in the list of a road authority,data/structures/BE.parquet
+Bridges,structures,NL,8522,,,state of December 2026,a structure in the list of a road authority,data/structures/NL.parquet
+Works,works,BE,752876,2014,2026,"start of the works, 1st to 99th percentile","a work or event with place, period and closure",data/works/BE.parquet
+Works,works,NL,9231,2024,2027,"start of the works, 1st to 99th percentile","a work or event with place, period and closure",data/works/NL.parquet
+Works,clusters/works_sites,BE,603498,2021,2026,"start of the works, 1st to 99th percentile","a site of works with a closure or narrowed lanes, all periods together",clusters/works_sites_BE.parquet
+Works,detours,BE,22860,,,state of December 2026,a detour line,data/detours/BE.parquet
+Works,detours,NL,9150,,,state of December 2026,a detour line,data/detours/NL.parquet
+Works,pavement_works,BE,839,2011,2029,start of the works,"a period of pavement works in the province of Limburg, with a class",data/pavement_works/BE.parquet
+Works,safety_measures,BE,888,,,state of December 2026,a small safety measure of the road agency,data/safety_measures/BE.parquet
+Pavement,pavement_surface,BE,23236,,,"BE archive of 2019, NL December 2026","a section with one type of surface, and in the Netherlands the date of laying",data/pavement_surface/BE.parquet
+Pavement,pavement_surface,NL,189210,,,"BE archive of 2019, NL December 2026","a section with one type of surface, and in the Netherlands the date of laying",data/pavement_surface/NL.parquet
+Roads,clusters/roads,BE,822,,,state of December 2026,"a numbered road with length, crashes, volume and bridges",clusters/roads_BE.parquet
+Roads,clusters/roads,NL,584,,,state of December 2026,"a numbered road with length, crashes, volume and bridges",clusters/roads_NL.parquet
+Roads,clusters/roads,DE,510,,,state of December 2026,"a numbered road with length, crashes, volume and bridges",clusters/roads_DE.parquet

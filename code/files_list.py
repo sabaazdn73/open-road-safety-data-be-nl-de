@@ -8,7 +8,8 @@ for f in F:
 open(OUT + 'files.json', 'w', encoding='utf8').write(json.dumps(F, indent=1, ensure_ascii=False) + '\n')
 d = json.load(open(OUT + 'datapackage.json', encoding='utf8')); by = {f['path']: f for f in F}
 d['licenses'] = [dict(name='CC-BY-4.0', title='Creative Commons Attribution 4.0, for the joins and the fields added in this dataset. Every source keeps its own terms, see CATALOGUE.csv and DATA_LICENCES.md. The files in noncommercial/ are only for use that is neither commercial nor advertising')]
-d['description'] = 'Open records of bridges, road works, crashes, traffic counts, road links, limit signs, dangerous points, detours and pavement surface for Belgium, the Netherlands and Germany, in tables with the same fields per country and joined per bridge, road and region.'
-for r in d['resources']: f = by[r['path']]; r['remote'], r['bytes'], r['hash'] = f['url'], f['bytes'], 'sha256:' + f['sha256']
+for r in d['resources']:      # the CSV files are in datapackage.json only
+    b = None if r['path'] in by else open(OUT + r['path'], 'rb').read(); f = by.get(r['path']) or dict(url=U + r['path'], bytes=len(b), sha256=hashlib.sha256(b).hexdigest())
+    r['remote'], r['bytes'], r['hash'] = f['url'], f['bytes'], 'sha256:' + f['sha256']
 open(OUT + 'datapackage.json', 'w', encoding='utf8').write(json.dumps(d, indent=1, ensure_ascii=False) + '\n')
 print(len(F), 'files,', round(sum(f['bytes'] for f in F) / 1e6, 1), 'MB, largest', round(max(f['bytes'] for f in F) / 1e6, 1), 'MB;', len(d['resources']), 'resources in datapackage.json')

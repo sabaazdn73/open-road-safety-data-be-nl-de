@@ -1,0 +1,29 @@
+
+DEA23: 196 bridges, 187 with a mark, 9 without
+                                           count  min  50%  max
+condition_scale          condition_source                      
+Zustandsnote, 1.0 to 4.0 bast_bridges      187.0  1.1  2.3  3.4
+  cluster_id                                                             name  year_built  condition_value  last_inspection
+BR-DE-027032             AS Eifeltor mit LSW/AS Eifeltor - Auffahrt FR Aachen        1997              3.4             2023
+BR-DE-027008                                              Heumar, KVB (162 A)        1980              3.3             2021
+BR-DE-026873  Rheinbrücke Leverkusen mit LSW incl.Vorlandbrücke/Vorlandbrücke        1965              3.0             2017
+BR-DE-026971                                                      AK Köln Ost        1973              3.0             2022
+BR-DE-026955 AK Köln Gremberg/AK Köln Gremberg, Parallelspur in FR Köln Deutz        1963              3.0             2023
+
+BE22: 846 bridges, 1 with a mark, 845 without
+                                             count  min  50%  max
+condition_scale         condition_source                         
+movable bridges, 1 to 4 mow_movable_bridges    1.0  2.0  2.0  2.0
+  cluster_id                                                           name  year_built  condition_value  last_inspection
+BR-BE-001969 Brug in de Hamonterweg op Sluis 17 Bocholt-Lozen (Margot Brug)        2000              2.0             2019
+
+BE22, table bridge_condition (source vp_bridge_condition): 415 structures, 81 linked to a bridge
+  class of April 2020, 1 good, 2 acceptable, 3 moderate, 4 very poor: 1: 207, 2: 123, 3: 61, none given: 24
+  class of April 2026, only 4 poor and 5 very poor are named: 4: 30, 5: 1, none given: 384
+structure_number                                         name   municipality  condition_class_2020  condition_class_2026 latest_inspection   cluster_id
+     0.002.032.1                                      BRUG-B2 Heusden-Zolder                     3                     5        2019-02-04 BR-BE-001533
+     0.002.004.1                   BRUG-O30-ZUID-WILLEMSVAART   Maasmechelen                     2                     4        2018-11-20 BR-BE-001254
+     0.002.011.1                            ECO-BRUG-B23-N730           Genk                     2                     4        2016-03-21 BR-BE-001659
+     0.002.012.1                                     BRUG-B22           Genk                     2                     4        2018-01-09 BR-BE-001660
+     0.002.013.1 Brug B21 in verkeersknooppunt N75-Europalaan           Genk                     2                     4        2018-01-09 BR-BE-001658
+Sources: BASt, CC BY 4.0; Vlaams Parlement and Departement MOW, see DATA_LICENCES.md. Dataset version 1.8.0

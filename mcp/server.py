@@ -216,7 +216,7 @@ def t_describe_table(a):
 def t_find_bridges(a):
     w, v = area(a)
     for k in ("name", "municipality", "owner", "structure_group"):
-        if a.get(k): w.append("fold(%s) LIKE ?" % k); v.append("%" + fold(a[k]) + "%")
+        if a.get(k): w.append("fold(%s) LIKE ?" % ("coalesce(owner,'')||' '||coalesce(file_office,'')" if k == "owner" else k)); v.append("%" + fold(a[k]) + "%")
     if a.get("road"): w.append("has_road(coalesce(road_numbers,'')||'; '||coalesce(carries,'')||'; '||coalesce(crosses,''), ?)=1"); v.append(",".join(road(a["road"])))
     if a.get("restricted"): w.append("(restriction IS NOT NULL OR mass_limit_sign_t IS NOT NULL OR height_limit_sign_m IS NOT NULL)")
     for k, op in (("built_before", "<"), ("built_from", ">=")):
@@ -227,8 +227,8 @@ def t_find_bridges(a):
         if not w: raise ValueError("give at least one condition: region, country, name, municipality, road, owner, or lon and lat")
         c = " AND ".join(w); n, src = found("bridge_clusters", w, v, "sources")
         got = rows("SELECT * FROM bridge_clusters WHERE %s ORDER BY n_records DESC, cluster_id LIMIT %d" % (c, how_many(a)), v)
-    show = ("cluster_id", "structure_group", "name", "municipality", "nuts3", "carries", "crosses", "road_numbers", "owner", "year_built", "length_m", "service_state", "restriction", "mass_limit_sign_t", "height_limit_sign_m",
-            "condition_value", "condition_scale", "crashes_injury_on_bridge_links", "works_on_structure", "nearest_count_vehicles_per_day", "nearest_count_directions", "nearest_count_year", "nearest_count_m", "distance_m", "lon", "lat")
+    show = ("cluster_id", "structure_group", "name", "municipality", "nuts3", "carries", "crosses", "road_numbers", "owner", "file_office", "year_built", "length_m", "service_state", "restriction", "last_inspection", "mass_limit_sign_t", "height_limit_sign_m",
+            "condition_value", "condition_scale", "condition_class_2020", "condition_class_2026", "condition_known", "crashes_injury_on_bridge_links", "crash_years", "works_on_structure", "road_count_road", "road_count_vehicles_per_day", "road_count_directions", "road_count_year", "road_count_m", "nearest_count_vehicles_per_day", "nearest_count_directions", "nearest_count_year", "nearest_count_m", "distance_m", "lon", "lat")
     got = got[:how_many(a)]
     return {"found": n, "shown": len(got), "bridges": [{k: r[k] for k in show if k in r} for r in got], "sources": src,
             **({"note": "Road numbers of bridges are recorded for Flanders and Germany. The Dutch and Walloon files give few or none."} if a.get("road") else {})}
@@ -258,7 +258,7 @@ def t_get_bridge(a):
 
 
 def t_near(a):
-    lon, lat, m = point(a); want = a.get("tables") or ["bridge_clusters", "works", "crashes", "count_sites", "limit_signs", "dangerous_points", "detours", "pavement_surface", "links", "road_segments", "structures", "road_features"]; want = [t for t in want if a.get("tables") or t in tables()]
+    lon, lat, m = point(a); want = a.get("tables") or ["bridge_clusters", "works", "crashes", "count_sites", "limit_signs", "dangerous_points", "detours", "pavement_surface", "links", "road_segments", "structures", "road_features", "street_counts"]; want = [t for t in want if a.get("tables") or t in tables()]
     if isinstance(want, str): want = [x.strip() for x in want.split(",")]
     out, src = {}, []
     for t in want:
@@ -323,7 +323,10 @@ def t_traffic_counts(a):
     for x in s:
         x["per_year"] = rows("SELECT year, quantity, period, directions, method, count(*) AS n_values, round(avg(value)) AS mean, min(value) AS lowest, max(value) AS highest" + (", min(value_plausible) AS value_plausible" if "value_plausible" in cols("counts") else "") + " FROM counts WHERE site_id=? AND year>? "
                              "GROUP BY year, quantity, period, directions, method ORDER BY year DESC, quantity", (x["site_id"], (x.get("last_year") or 9999) - num(a, "years", 1, 40, 5)))
-    return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count. value_plausible is no where a loop gave a volume that the road cannot carry or that its other years contradict, and doubtful where the two directions differ too much, a month is almost empty, the length of the vehicles was not measured, or a volume stands alone against the other years of its place. Volumes of Dutch national roads are not always counted: see method, and note for sections that ended. road_part tells whether a Belgian place lies on a main carriageway, an interchange, a ramp or a part of the lanes."}
+        if "street_counts" in tables():
+            q = rows("SELECT * FROM street_counts WHERE site_id=?", (x["site_id"],))
+            if q: x["street_counts"] = {k: q[0][k] for k in q[0] if k not in ("site_id", "country", "nuts3", "lon", "lat", "gx", "gy", "source_id")}
+    return {"found": n, "shown": len(s), "sites": s, "sources": credit(s), "note": "mean, lowest and highest are over the values that the source gives for that year (n_values): months for Belgian monthly counts, one value for a yearly count. value_plausible is no where a loop gave a volume that the road cannot carry or that its other years contradict, and doubtful where the two directions differ too much, a month is almost empty, the length of the vehicles was not measured, or a volume stands alone against the other years of its place. Volumes of Dutch national roads are not always counted: see method, and note for sections that ended. road_part tells whether a Belgian place lies on a main carriageway, an interchange, a ramp or a part of the lanes. street_counts, at Telraam sensors, holds the mean day of 7:00 to 19:00 from April to September 2026 and the V85 of the cars in km/h; prefer it to the count of one day in per_year. The speeds are estimates of the sensor."}
 
 
 def t_road_attributes(a):
@@ -450,7 +453,7 @@ def handle(q):
     if not isinstance(p, dict): return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32602, "message": "params must be an object"}}
     if method == "initialize":
         v = p.get("protocolVersion")
-        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.3.0"},
+        return good({"protocolVersion": v if v in SUPPORTED else SUPPORTED[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "open-road-safety-data", "version": "1.4.0"},
                      "instructions": "Open road safety data for Belgium, the Netherlands and Germany. Start with about. " + " ".join(RULES) + " Name the holders of the sources in every answer."})
     if method == "tools/list": return good({"tools": TOOLS})
     if method == "ping": return good({})

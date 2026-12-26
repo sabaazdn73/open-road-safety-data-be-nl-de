@@ -1,0 +1,20 @@
+  201,345  injury crashes in BE2, 2017 to 2025
+   96,580  on a road with a number
+   40,311  with a certain road segment
+   38,197  on a segment with the same road number
+   38,010  with a plausible speed limit
+           counting places: 12,908 pairs of segment and year have a volume, 1,890 of them from several places
+    8,198  with a volume of the same road and year
+
+First rows
+
+crash_id  year road_label severity  segment_id  max_speed         site_id  vehicles_per_day_both
+BE000005  2017        A21   slight  BE-F444303        120  BE-V2418002820                55438.0
+BE000008  2017         A1   slight  BE-F568295        120  BE-V4113003739               136922.0
+BE000012  2017         R1   slight  BE-F562466        120  BE-V3438000149               260451.0
+BE000013  2017         A1   slight BE-F1170635        120 BE-V13266013270                57461.0
+BE000015  2017         R1   slight  BE-F444286        120  BE-V3969003435               260451.0
+
+The last rows are no random part of the crashes: junctions seldom have a certain segment, and counting places stand on main roads.
+A rate needs the segments and years without a crash too: take them from road_segments and traffic_per_year, not from this table.
+Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 1.8.0

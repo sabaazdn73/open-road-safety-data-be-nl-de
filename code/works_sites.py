@@ -1,5 +1,5 @@
 # Works sites of Belgium: the periods of works with a closed carriageway, closed lanes or (GIPOD) narrowed lanes, grouped by site.
-# Usage: python works_sites.py
+# Usage: python works_sites.py (after add_works.py)
 # Runs before clean_positions.py, on the works as built: a site keeps its code when the place of its works is removed afterwards.
 # An end after the year 2262 cannot be read as a date by every version of pandas; such periods (two records, years 3202 and 6209) are left out.
 from common import *
@@ -7,7 +7,7 @@ C = ['full carriageway', 'closed except local traffic', 'one direction closed', 
 p_ = OUT + 'data/works/BE.parquet'
 # the outline is needed only to see whether two sites are the same record twice, so its hash is kept and not the text
 h = np.concatenate([pd.util.hash_array(b.column(0).to_pandas().fillna('').to_numpy(object)) for b in pq.ParquetFile(p_).iter_batches(columns=['wkt'], batch_size=50000)]); noline = h == pd.util.hash_array(np.array([''], object))[0]
-w = pd.read_parquet(p_, columns=['work_id', 'site_key', 'country', 'nuts3', 'road', 'kind', 'owner', 'start', 'end', 'date_precision', 'closure', 'closure_basis', 'source_id', 'lon', 'lat']); w['h'] = h; w['new'] = (w.source_id == 'awv_works') & noline; w['late'] = w.closure_basis.astype(str).str.startswith('measure only'); w['noline'] = noline
+w = pd.read_parquet(p_, columns=['work_id', 'site_key', 'country', 'nuts3', 'road', 'kind', 'owner', 'start', 'end', 'date_precision', 'closure', 'closure_basis', 'source_id', 'lon', 'lat', 'start_local', 'end_local', 'road_by_place', 'direction']); w['h'] = h; w['new'] = (w.source_id == 'awv_works') & noline; w['late'] = w.closure_basis.astype(str).str.startswith('measure only'); w['noline'] = noline
 # AWV periods with narrowed lanes only were never part of the sites: they stay out, so that the codes of the sites do not change. Sites whose only effect is alternating traffic (closure_basis starts with 'measure only') are new in version 1.5.0 and get the codes after the others; sites whose place is only a point in the source are new in version 1.6.0 and come last
 w = w[w.lon.notna() & w.start.notna() & w.end.notna() & (w.end.fillna('').str[:4] < '2263') & w.closure.isin(C) & ((w.closure != 'narrowed lanes') | (w.source_id == 'gipod')) & (w.kind != 'event')].reset_index(drop=True)
 # start and end hold dates with and without a time, so the format is given
@@ -26,5 +26,10 @@ sp = g[n > 1].groupby('k')[['x', 'y']].apply(lambda v: np.sqrt(((v.values[:, Non
 # The same record under two site keys: the same periods, closures and outlines in every period. The later site names the first one
 w['z'] = pd.util.hash_pandas_object(w[['start', 'end', 'closure', 'h']], index=False); q = w.sort_values('z').groupby('site_key').agg(z=('z', lambda v: hash(tuple(v))), n=('noline', 'any')); q = q[~q.n].sort_index()
 first = q.reset_index().groupby('z').site_key.transform('first').values; r['same_as_site'] = r.site_key.map(pd.Series(np.where(first != q.index.values, first, None), index=q.index))
-r = r[['cluster_id', 'site_key', 'country', 'nuts3', 'road', 'kinds', 'owner', 'start', 'end', 'periods', 'days_max', 'closures', 'sources', 'lon', 'lat', 'detour_lines', 'closure_strongest', 'spread_m', 'same_as_site']]
+# Days on which a period runs, each counted once: AWV and GIPOD can hold the same period, and the phases and roads of a site overlap. In local time, because the two sources use different clocks
+o = pd.DataFrame(dict(k=w.site_key.values, s=pd.to_datetime(w.start_local.values).values.astype('datetime64[m]').astype('int64'), e=pd.to_datetime(w.end_local.values).values.astype('datetime64[m]').astype('int64'))).sort_values(['k', 's', 'e']); before = o.groupby('k').e.cummax().groupby(o.k).shift(); o['d'] = (o.e - np.maximum(o.s, before.fillna(o.s))).clip(lower=0); r['days_in_works'] = r.site_key.map(o.groupby('k').d.sum() / 1440).round(1)
+# Road and direction, where all periods of the site agree. For GIPOD the road is that of the place
+v = w.road.astype(object).where(w.road.notna(), w.road_by_place.astype(object)); f = v.fillna('').groupby(w.site_key); r['single_road'] = r.site_key.map(f.first().where(f.nunique() == 1)).replace('', None); f = w[w.direction.notna()].groupby('site_key').direction; r['single_direction'] = r.site_key.map(f.first().astype(object).where(f.nunique() == 1))
+r['period_doubtful'] = period_doubtful(r.start, r.end)      # from the first start and the last end of the site
+r = r[['cluster_id', 'site_key', 'country', 'nuts3', 'road', 'kinds', 'owner', 'start', 'end', 'periods', 'days_max', 'closures', 'sources', 'lon', 'lat', 'detour_lines', 'closure_strongest', 'spread_m', 'same_as_site', 'days_in_works', 'single_road', 'single_direction', 'period_doubtful']]
 os.makedirs(OUT + 'clusters', exist_ok=True); t_ = pa.Table.from_pandas(r, preserve_index=False); pq.write_table(t_.cast(pa.schema([pa.field(f.name, pa.string() if f.type == pa.large_string() else f.type) for f in t_.schema], metadata=t_.schema.metadata)), OUT + 'clusters/works_sites_BE.parquet', compression='zstd'); print('sites', len(r), 'with two sources', int(r.sources.str.contains(';').sum()), r.closure_strongest.value_counts().to_dict(), 'spread over 1 km', int((r.spread_m > 1000).sum()), 'repeats', int(r.same_as_site.notna().sum()))

@@ -1,0 +1,1956 @@
+table,field,value,meaning,rows_BE,rows_NL,rows_DE
+bridges,structure_kind,bridge (kind not given),Bridge for which the source does not name the traffic,1086,0,0
+bridges,structure_kind,bridge at a road,Bridge that lies in or over a road; the source does not say which,4409,0,0
+bridges,structure_kind,bridge over a waterway,Fixed bridge over a waterway; the kind of traffic is not given,621,1795,1422
+bridges,structure_kind,canal bridge,Bridge that carries a canal,0,33,0
+bridges,structure_kind,foot or cycle bridge,Bridge for pedestrians or cyclists,73,462,1468
+bridges,structure_kind,movable bridge over a waterway,Bridge over a waterway that opens for ships; the kind of traffic is not given,4,1364,0
+bridges,structure_kind,movable road bridge,Road bridge that opens for ships,17,161,0
+bridges,structure_kind,noise barrier,Barrier against traffic noise,0,0,109
+bridges,structure_kind,pipe culvert,Germany: bridge of the federal statistics that is built as a pipe,0,0,2130
+bridges,structure_kind,rail bridge,Bridge for a railway,102,222,235
+bridges,structure_kind,road bridge,"Bridge for a road, also for road and rail together",49,4477,49185
+bridges,structure_kind,tunnel,Tunnel,0,269,0
+bridges,structure_kind,underpass,Passage under a road or railway,0,667,0
+bridges,structure_kind,wildlife crossing,Structure on which animals cross the road,0,103,0
+bridges,road_class,European main road,Highest class of the Flemish road categories: links of European importance,972,0,0
+bridges,road_class,Flemish main road,Second class of the Flemish road categories: links between the regions of Flanders,227,0,0
+bridges,road_class,interlocal road,Road that links municipalities or parts of them,410,0,0
+bridges,road_class,local access road,Road that gives access to the plots along it,2137,0,0
+bridges,road_class,local distributor road,Road that collects the traffic of an area,361,0,0
+bridges,road_class,regional road,Road that links towns and gives access to the main roads,302,0,0
+bridges,material,composite steel and concrete,Steel and concrete that act together,0,0,1601
+bridges,material,other,"Another material, or several",0,0,11
+bridges,material,prestressed concrete,Concrete with tensioned steel,0,0,21372
+bridges,material,reinforced concrete,Concrete with steel bars that are not tensioned,0,0,26290
+bridges,material,steel,Steel,0,0,2726
+bridges,material,stone,Stone or brick,0,0,681
+bridges,material,timber,Timber,0,0,104
+bridges,condition_text,acceptable,Condition acceptable,6,0,0
+bridges,condition_text,good,Condition good,1,0,0
+bridges,condition_text,moderate,Condition moderate,7,0,0
+bridges,condition_text,poor,Condition poor,3,0,0
+bridges,condition_scale,"Zustandsnote, 1.0 to 4.0","Germany: condition mark of the inspections, 1.0 very good to 4.0 insufficient",0,0,52785
+bridges,condition_scale,"movable bridges, 1 to 4","Flanders: mark in the map layer of movable bridges, 1 good to 4 poor; the layer does not describe the method",17,0,0
+bridges,load_index,I,Traglastindex I: smallest gap to the required load level,0,0,11851
+bridges,load_index,II,"Traglastindex II: second of five classes, V has the largest gap to the required load level",0,0,17673
+bridges,load_index,III,"Traglastindex III: middle of five classes, V has the largest gap to the required load level",0,0,12945
+bridges,load_index,IV,"Traglastindex IV: fourth of five classes, V has the largest gap to the required load level",0,0,3440
+bridges,load_index,V,Traglastindex V: largest gap to the required load level,0,0,2426
+bridges,service_state,"demolished, by its name",The name in the waterway register says that the bridge is demolished,1,0,0
+bridges,service_state,in service,The structure is in use,0,0,50804
+bridges,service_state,"in service, extension planned","In use, and an extension is planned",0,0,78
+bridges,service_state,"in service, extension under way","In use, and an extension is being built",0,0,11
+bridges,service_state,"in service, reclassification in preparation","In use, and a change of the road class or of the owner is being prepared",0,0,5
+bridges,service_state,"in service, renewal planned","In use, and a renewal is planned",0,0,1037
+bridges,service_state,"in service, renewal under way","In use, and the renewal is under way",0,0,27
+bridges,service_state,"in service, repair planned","In use, and a repair is planned",0,0,486
+bridges,service_state,"in service, repair under way","In use, and the repair is under way",0,0,137
+bridges,service_state,"measure finished, not in service yet",The works are finished and the structure is not in use yet,0,0,10
+bridges,service_state,"new, not in service yet",New structure that is not in use yet,0,0,50
+bridges,service_state,not in service,The structure is not in use,0,0,82
+bridges,service_state,"not in service, extension under way",Not in use while an extension is built,0,0,2
+bridges,service_state,"not in service, maintenance needed","Not in use, and maintenance is needed",0,0,35
+bridges,service_state,"not in service, maintenance under way",Not in use while maintenance is carried out,0,0,5
+bridges,service_state,"not in service, no maintenance needed","Not in use, and no maintenance is needed",0,0,1
+bridges,service_state,"not in service, renewal under way",Not in use while it is renewed,0,0,13
+bridges,service_state,"not in service, repair under way",Not in use while it is repaired,0,0,2
+bridges,service_state,planned,The structure is planned and not built,0,1,0
+bridges,service_state,ruined,The structure is a ruin,0,1,0
+bridges,service_state,under construction,The structure is being built,0,6,0
+bridges,restriction,closed to exceptional heavy transport,Heavy transport that needs a permit may not use the bridge,0,1,0
+bridges,restriction,"closed to motor traffic, renovation",Closed to motor traffic during a renovation,0,1,0
+bridges,restriction,closed to road traffic,Closed to all road traffic,0,5,0
+bridges,restriction,fewer lanes open,A part of the lanes is closed,0,4,0
+bridges,restriction,"fewer lanes open, speed limit",A part of the lanes is closed and a lower speed limit holds,0,1,0
+bridges,restriction,"fewer lanes open, speed limit, weight limit for heavy traffic","A part of the lanes is closed, and a lower speed limit and a weight limit hold",0,1,0
+bridges,restriction,"fewer lanes open, weight limit for heavy traffic",A part of the lanes is closed and a weight limit for heavy traffic holds,0,3,0
+bridges,restriction,restriction for heavy traffic,Germany: the field Sperrung SV is set; the source does not define it further,0,0,3294
+bridges,restriction,speed limit,A lower speed limit holds on the bridge,0,2,0
+bridges,restriction,weight limit for heavy traffic,A weight limit for heavy traffic holds,0,47,0
+bridges,restriction,"weight limit for heavy traffic, weight limit on the cycle path",A weight limit holds for heavy traffic and another on the cycle path,0,1,0
+bridges,strengthening,no recalculation and no strengthening needed,The bridge needs neither a recalculation nor a strengthening,0,0,410
+bridges,strengthening,"no recalculation needed, all strengthening completed",Strengthened completely without a recalculation,0,0,27
+bridges,strengthening,"no recalculation needed, immediate and short-term strengthening completed",The urgent strengthening is done without a recalculation,0,0,6
+bridges,strengthening,"no recalculation needed, part already replaced or removed",The part has been replaced or removed,0,0,29
+bridges,strengthening,"no recalculation needed, part downgraded",The part has been given a lower load class,0,0,8
+bridges,strengthening,"recalculated, all strengthening completed","Recalculated, and all strengthening is done",0,0,235
+bridges,strengthening,"recalculated, immediate and short-term strengthening completed","Recalculated, and the urgent strengthening is done",0,0,164
+bridges,strengthening,"recalculated, no strengthening needed","Recalculated, and no strengthening is needed",0,0,1288
+bridges,strengthening,"recalculated, strengthening not planned yet",Recalculated; the strengthening is needed and not planned yet,0,0,511
+bridges,strengthening,"recalculated, strengthening planned","Recalculated, and the strengthening is planned",0,0,1477
+bridges,strengthening,recalculation not planned yet,A recalculation is needed and not planned yet,0,0,1148
+bridges,strengthening,recalculation ordered,The recalculation has been ordered,0,0,302
+bridges,strengthening,recalculation planned,The recalculation is planned,0,0,791
+bridges,strengthening,strengthening planned without recalculation,A strengthening is planned without a recalculation,0,0,868
+bridges,increased_inspection,yes,The structure is under increased inspection,0,105,0
+bridges,deferred_works,yes,Works on the structure are deferred,0,169,0
+bridges,planned_works,maintenance,Maintenance is planned,0,33,0
+bridges,planned_works,on the list of fixed bridges of the regional programme,Flanders: the bridge is on the list of fixed bridges of the regional programme,49,0,0
+bridges,planned_works,renewal,Renewal is planned,0,29,0
+bridges,load_index_source,*,not explained by the source,0,0,376
+bridges,load_index_source,>GR,not explained by the source,0,0,89
+bridges,load_index_source,GR,not explained by the source,0,0,807
+bridges,load_index_source,I,Traglastindex I: smallest gap to the required load level,0,0,11851
+bridges,load_index_source,II,"Traglastindex II: second of five classes, V has the largest gap to the required load level",0,0,17673
+bridges,load_index_source,III,"Traglastindex III: middle of five classes, V has the largest gap to the required load level",0,0,12945
+bridges,load_index_source,IV,"Traglastindex IV: fourth of five classes, V has the largest gap to the required load level",0,0,3440
+bridges,load_index_source,V,Traglastindex V: largest gap to the required load level,0,0,2426
+bridges,load_index_source,kZN,not explained by the source,0,0,1700
+bridges,movable,no,The sources describe a fixed bridge only,796,2263,1764
+bridges,movable,yes,A source describes a movable part,21,1676,13
+bridges,position_doubtful,yes,"The place in the source is too far from the other parts of the structure, or from its map sheet",0,0,39
+bridges,type_class,arch of arch walls,Arch bridge made of arch-shaped walls,0,0,40
+bridges,type_class,arch with suspended deck,Arch bridge whose deck hangs from the arch,0,0,123
+bridges,type_class,arch with the deck on columns,Arch bridge whose deck stands on columns on the arch,0,0,186
+bridges,type_class,bascule bridge,Movable bridge whose deck turns upwards,0,0,12
+bridges,type_class,beam and slab bridge or grillage,"Deck of beams with a slab, or a grillage of beams",0,0,13442
+bridges,type_class,"beam bridge, central girder or trapezoidal slab",Beam bridge with one central girder or a slab of trapezoidal section,0,0,2276
+bridges,type_class,beam or slab bridge,Beam bridge or slab bridge; the source does not tell them apart,0,0,164
+bridges,type_class,box girder bridge,Bridge with a hollow box as girder,0,0,2448
+bridges,type_class,bridge,Bridge without a type,0,0,2
+bridges,type_class,bridle chord bridge,Beam bridge that is supported from above by bridle chords,0,0,6
+bridges,type_class,cable-stayed bridge,Deck held by straight cables from a pylon,0,0,12
+bridges,type_class,"cable-stayed bridge, fan",Cable-stayed bridge with cables in the form of a fan,0,0,10
+bridges,type_class,"cable-stayed bridge, harp",Cable-stayed bridge with parallel cables,0,0,13
+bridges,type_class,"cable-stayed bridge, radial",Cable-stayed bridge with cables that meet at one point of the pylon,0,0,9
+bridges,type_class,closed frame,"Frame that is closed at the bottom, a box section",0,0,5898
+bridges,type_class,frame bridge,Deck and supports form a rigid frame,0,0,37
+bridges,type_class,frame of trough and cover,Frame of a trough with a cover,0,0,186
+bridges,type_class,frame with inclined legs,Frame bridge with inclined legs,0,0,651
+bridges,type_class,mixed arch system,Combination of arch systems,0,0,74
+bridges,type_class,mixed frame system,Combination of frame systems,0,0,189
+bridges,type_class,mixed system of beams and slabs,Combination of beams and slabs,0,0,807
+bridges,type_class,open frame,Frame that is open at the bottom,0,0,5813
+bridges,type_class,"panel bridge, type Bailey",Bridge of prefabricated panels of the Bailey type,0,0,1
+bridges,type_class,"panel bridge, type D",Bridge of prefabricated panels of the type D,0,0,5
+bridges,type_class,"panel bridge, type SS-80",Bridge of prefabricated panels of the type SS-80,0,0,1
+bridges,type_class,"pipe, encased",Pipe with a casing,0,0,200
+bridges,type_class,"pipe, not encased",Pipe without a casing,0,0,1938
+bridges,type_class,pipeline bridge,Bridge that carries a pipeline,0,0,2
+bridges,type_class,slab bridge,Bridge whose deck is a slab,0,0,15503
+bridges,type_class,special frame,Frame of a special form,0,0,76
+bridges,type_class,stress ribbon bridge,Bridge with a thin tensioned band as deck,0,0,1
+bridges,type_class,suspended chord bridge,Bridge that is stiffened by a chord below the deck,0,0,3
+bridges,type_class,suspension bridge,Deck hung from cables between towers,0,0,8
+bridges,type_class,swing bridge,Movable bridge that turns sideways,0,0,1
+bridges,type_class,temporary bridge of rolled beams,Temporary bridge of rolled steel beams,0,0,1
+bridges,type_class,"temporary bridge, other system",Temporary bridge of another system,0,0,6
+bridges,type_class,trough bridge,Bridge with the deck between the main girders,0,0,144
+bridges,type_class,vault or arch,Vault or arch,0,0,622
+bridges,type_class,"vault or arch with added concrete, composite",Vault with a layer of concrete that acts together with it,0,0,102
+bridges,type_class,"vault or arch with added concrete, not composite",Vault with a layer of concrete that does not act together with it,0,0,146
+bridges,type_class,vault or arch with load distribution slab,Vault with a slab that spreads the load,0,0,196
+bridges,type_class,vault or arch without added concrete,Vault without a layer of concrete,0,0,1426
+bridges,type_class,vault or arch-like bridge,Bridge with the form of a vault or an arch,0,0,5
+bridges,superstructure_material,aluminium,Aluminium,0,0,17
+bridges,superstructure_material,artificial stone,Brick or another artificial stone,0,0,66
+bridges,superstructure_material,composite,Two materials that act together; the source does not name them,0,0,5
+bridges,superstructure_material,concrete,Concrete; the source gives no kind,0,0,68
+bridges,superstructure_material,corrugated metal,Corrugated metal plates,0,0,1680
+bridges,superstructure_material,"glued laminated timber, native",Glued laminated timber of a native species,0,0,50
+bridges,superstructure_material,"glued laminated timber, tropical",Glued laminated timber of a tropical species,0,0,1
+bridges,superstructure_material,metal,Metal; the source gives no kind,0,0,2
+bridges,superstructure_material,natural stone,Natural stone,0,0,465
+bridges,superstructure_material,other plastics,Plastics other than the named ones,0,0,1
+bridges,superstructure_material,plain concrete,Concrete without reinforcement,0,0,339
+bridges,superstructure_material,"plastics, transparent",Transparent plastics,0,0,2
+bridges,superstructure_material,polycarbonate,Polycarbonate,0,0,1
+bridges,superstructure_material,precast prestressed concrete with cast-in-place concrete,Precast prestressed members with concrete cast on the site,0,0,425
+bridges,superstructure_material,"precast prestressed concrete with cast-in-place concrete, composite",Precast prestressed members that act together with the concrete cast on the site,0,0,1978
+bridges,superstructure_material,"precast prestressed concrete with cast-in-place concrete, not composite",Precast prestressed members that do not act together with the concrete cast on the site,0,0,138
+bridges,superstructure_material,precast reinforced concrete with cast-in-place concrete,Precast reinforced members with concrete cast on the site,0,0,198
+bridges,superstructure_material,"precast reinforced concrete with cast-in-place concrete, composite",Precast reinforced members that act together with the concrete cast on the site,0,0,583
+bridges,superstructure_material,"precast reinforced concrete with cast-in-place concrete, not composite",Precast reinforced members that do not act together with the concrete cast on the site,0,0,50
+bridges,superstructure_material,prestressed concrete,Concrete with tensioned steel,0,0,18698
+bridges,superstructure_material,prestressed lightweight concrete,Prestressed concrete with a light aggregate,0,0,2
+bridges,superstructure_material,reinforced concrete,Concrete with steel bars that are not tensioned,0,0,24990
+bridges,superstructure_material,reinforced lightweight concrete,Reinforced concrete with a light aggregate,0,0,2
+bridges,superstructure_material,rolled section,Rolled steel sections,0,0,100
+bridges,superstructure_material,rolled steel beams in concrete,Rolled steel beams that are cast in concrete,0,0,176
+bridges,superstructure_material,sheet piles,Steel sheet piles,0,0,1
+bridges,superstructure_material,"solid timber, native",Solid timber of a native species,0,0,7
+bridges,superstructure_material,"solid timber, tropical",Solid timber of a tropical species,0,0,22
+bridges,superstructure_material,sprayed concrete,Sprayed concrete,0,0,1
+bridges,superstructure_material,steel,Steel,0,0,780
+bridges,superstructure_material,steel and concrete,Steel and concrete; the source does not say whether they act together,0,0,127
+bridges,superstructure_material,"steel and concrete slab, composite",Steel girders that act together with a concrete slab,0,0,996
+bridges,superstructure_material,"steel and concrete slab, not composite",Steel girders under a concrete slab that does not act together with them,0,0,12
+bridges,superstructure_material,"steel and precast concrete, composite",Steel girders that act together with precast concrete,0,0,260
+bridges,superstructure_material,"steel and precast concrete, not composite",Steel girders with precast concrete that does not act together with them,0,0,2
+bridges,superstructure_material,steel and timber,Steel and timber,0,0,1
+bridges,superstructure_material,steel beams with timber deck,Steel beams with a deck of timber,0,0,17
+bridges,superstructure_material,stone,Stone or brick,0,0,152
+bridges,superstructure_material,timber,Timber,0,0,16
+bridges,superstructure_material,"timber, native",Timber of a native species,0,0,5
+bridges,superstructure_material,"timber, tropical",Timber of a tropical species,0,0,3
+bridges,superstructure_material,weathering steel,Steel with a protective layer of rust,0,0,2
+bridges,superstructure_material,welded hollow section,Welded hollow steel sections,0,0,27
+bridges,superstructure_material,welded section,Welded steel sections,0,0,70
+bridges,superstructure_material,welded solid section,Welded solid steel sections,0,0,15
+bridges,federal_road_position,beside,The federal road runs beside the structure,0,0,1384
+bridges,federal_road_position,on,The federal road runs over the structure,0,0,39522
+bridges,federal_road_position,under,The federal road runs under the structure,0,0,11879
+bridges,federal_road_kind,federal road,Federal road that is not a motorway,0,0,24064
+bridges,federal_road_kind,motorway,Federal motorway,0,0,26625
+bridges,federal_road_kind,slip road of a federal road,Slip road or link road of a federal road,0,0,623
+bridges,federal_road_kind,slip road of a motorway,Slip road or link road of a motorway,0,0,1473
+bridges,road_on_class,district road,Road of a district (K),0,0,1584
+bridges,road_on_class,"farm, forest or access road","Farm road, forest road or access road",0,0,2966
+bridges,road_on_class,federal road,Federal road (B),0,0,20027
+bridges,road_on_class,foot or cycle path,Path for pedestrians or cyclists,0,0,830
+bridges,road_on_class,motorway,Federal motorway (A),0,0,20873
+bridges,road_on_class,municipal road,Road of a municipality,0,0,2895
+bridges,road_on_class,other road,Road without one of the other classes,0,0,118
+bridges,road_on_class,state road,"Road of a federal state (L, S or St)",0,0,1682
+bridges,road_under_class,district road,Road of a district (K),0,0,2483
+bridges,road_under_class,"farm, forest or access road","Farm road, forest road or access road",0,0,7238
+bridges,road_under_class,federal road,Federal road (B),0,0,6510
+bridges,road_under_class,foot or cycle path,Path for pedestrians or cyclists,0,0,3195
+bridges,road_under_class,motorway,Federal motorway (A),0,0,7946
+bridges,road_under_class,municipal road,Road of a municipality,0,0,5343
+bridges,road_under_class,other road,Road without one of the other classes,0,0,331
+bridges,road_under_class,state road,"Road of a federal state (L, S or St)",0,0,3104
+bridges,crosses_from_name,railway,The name of the bridge names a railway,0,0,1160
+bridges,crosses_from_name,water,"The name of the bridge names a river, a canal or another water",0,0,9242
+bridges,crosses_from_name,water and railway,The name of the bridge names a water and a railway,0,0,40
+bridges,priority_network,yes,The structure lies in the priority network of bridges,0,0,10045
+bridges,on_bast_list,yes,The structure is on a list of BASt; the files do not say what the list is for,0,0,1931
+bridges,owner_code,AWV Antwerpen,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),6,0,0
+bridges,owner_code,AWV Limburg,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),8,0,0
+bridges,owner_code,AWV Oost-Vlaanderen,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),13,0,0
+bridges,owner_code,AWV Vlaams Brabant,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),4,0,0
+bridges,owner_code,AWV West-Vlaanderen,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),8,0,0
+bridges,owner_code,BEDR,not explained by the source,0,1,0
+bridges,owner_code,CD,not explained by the source,0,6,0
+bridges,owner_code,DVW Regio West,Flanders: region west of the waterway agency (De Vlaamse Waterweg),10,0,0
+bridges,owner_code,GEEN,not explained by the source,0,3,0
+bridges,owner_code,GEM,Netherlands: municipality,0,140,0
+bridges,owner_code,MNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,147,0
+bridges,owner_code,MNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,403,0
+bridges,owner_code,NITW,not explained by the source,0,8,0
+bridges,owner_code,NNO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,375,0
+bridges,owner_code,NNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,311,0
+bridges,owner_code,ONN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,283,0
+bridges,owner_code,ONO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,255,0
+bridges,owner_code,ONZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,270,0
+bridges,owner_code,OV,not explained by the source,0,134,0
+bridges,owner_code,PART,not explained by the source,0,3,0
+bridges,owner_code,PROV,Netherlands: province,0,44,0
+bridges,owner_code,RIJK,not explained by the source,0,4,0
+bridges,owner_code,RWS,Netherlands: Rijkswaterstaat,0,4,0
+bridges,owner_code,TBO,not explained by the source,0,2,0
+bridges,owner_code,WNNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,204,0
+bridges,owner_code,WNNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,409,0
+bridges,owner_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,697,0
+bridges,owner_code,WNZZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,421,0
+bridges,owner_code,WS,Netherlands: water authority,0,4,0
+bridges,owner_code,ZDN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,43,0
+bridges,owner_code,ZDZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,94,0
+bridges,owner_code,ZNM,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,547,0
+bridges,owner_code,ZNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,378,0
+bridges,owner_code,ZNZO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,420,0
+bridges,manager_code,BEDR,not explained by the source,0,1,0
+bridges,manager_code,CD,not explained by the source,0,6,0
+bridges,manager_code,DBFM,"Netherlands: contract for design, building, finance and maintenance; the source does not name the company",0,139,0
+bridges,manager_code,GEEN,not explained by the source,0,3,0
+bridges,manager_code,GEM,Netherlands: municipality,0,157,0
+bridges,manager_code,MNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,151,0
+bridges,manager_code,MNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,373,0
+bridges,manager_code,NITW,not explained by the source,0,8,0
+bridges,manager_code,NNO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,374,0
+bridges,manager_code,NNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,303,0
+bridges,manager_code,ONN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,281,0
+bridges,manager_code,ONO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,254,0
+bridges,manager_code,ONZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,270,0
+bridges,manager_code,OV,not explained by the source,0,137,0
+bridges,manager_code,PART,not explained by the source,0,3,0
+bridges,manager_code,PROV,Netherlands: province,0,38,0
+bridges,manager_code,RIJK,not explained by the source,0,4,0
+bridges,manager_code,TBO,not explained by the source,0,35,0
+bridges,manager_code,WNNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,204,0
+bridges,manager_code,WNNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,412,0
+bridges,manager_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,675,0
+bridges,manager_code,WNZZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,312,0
+bridges,manager_code,WS,Netherlands: water authority,0,5,0
+bridges,manager_code,ZDN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,43,0
+bridges,manager_code,ZDZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,94,0
+bridges,manager_code,ZNM,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,545,0
+bridges,manager_code,ZNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,371,0
+bridges,manager_code,ZNZO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,414,0
+bridges,doubt,outline under 10 m2,"The outline is smaller than 10 square metres, mostly a piece of a larger structure",0,248,0
+bridges,doubt,"perhaps demolished, by its name","The name says that the bridge is demolished, with a question mark",1,0,0
+works,kind,cycle path,Works on a cycle path,1654,0,0
+works,kind,event,Event on the road,42932,0,0
+works,kind,other,"Works of another kind, or of a kind that the source does not name",665626,8353,0
+works,kind,pavement,Works on the pavement of the carriageway,19663,376,0
+works,kind,pavement and structure,Works on the pavement and on a structure,4277,10,0
+works,kind,road equipment and roadside,"Works on signs, barriers, lighting, drains or verges",10657,0,0
+works,kind,safety measure,Works to improve road safety,158,0,0
+works,kind,structure,"Works on a bridge, tunnel or other structure",7909,492,0
+works,action,cleaning,Cleaning,556,0,0
+works,action,construction,Netherlands: construction works,0,222,0
+works,action,construction or renewal,Construction or renewal,19045,0,0
+works,action,event,Event on the road,42932,0,0
+works,action,excavation,Works with an excavation,169960,0,0
+works,action,grass cutting,Netherlands: cutting of grass,0,6,0
+works,action,heavy rehabilitation,Wallonia: rehabilitation of several layers of the pavement,357,0,0
+works,action,installation,Netherlands: installation of equipment,0,327,0
+works,action,maintenance,Netherlands: maintenance,0,5379,0
+works,action,measurement or inspection,Measurement or inspection,2541,0,0
+works,action,milling and one new layer,Wallonia: milling and one new layer of asphalt,274,0,0
+works,action,milling and two new layers,Wallonia: milling and two new layers of asphalt,389,0,0
+works,action,new road,New road,60,0,0
+works,action,other,Works of another kind,0,1405,0
+works,action,overhead works,Netherlands: works above the road,0,1014,0
+works,action,repair,Repair,5617,81,0
+works,action,resurfacing,Netherlands: new surface layer,0,356,0
+works,action,road marking,Netherlands: road markings,0,8,0
+works,action,road widening,Netherlands: widening of the road,0,1,0
+works,action,road works,Netherlands: road works without a kind,0,228,0
+works,action,safety improvement,Improvement of road safety,158,0,0
+works,action,structural maintenance,Structural maintenance,19335,0,0
+works,action,surface dressing,Surface dressing,50,0,0
+works,action,sweeping,Netherlands: sweeping of the road,0,1,0
+works,action,tree and vegetation cutting,Netherlands: cutting of trees and plants,0,92,0
+works,action,works above ground,"Flanders, GIPOD: works on the public space without an excavation",488918,0,0
+works,action,works beside the road,Netherlands: works in the roadside,0,111,0
+works,action,works on a structure,"Works on a bridge, tunnel or other structure",140,0,0
+works,date_precision,"minute, UTC",The time is known to the minute and is UTC,0,9231,0
+works,date_precision,"minute, permitted period","Period that the permit allows, in local time: the works can be shorter",701824,0,0
+works,date_precision,"minute, reserved period","Period that is reserved for the works, in local time: the works can be shorter",47935,0,0
+works,date_precision,month,Only the month is known,1384,0,0
+works,date_precision,year,Only the year is known,44,0,0
+works,status,executed,Works that are done,44042,0,0
+works,status,listed as project,"The works are in a list of projects, without a state",1428,0,0
+works,status,no dates,"The source gives no dates, so no state could be computed",299,0,0
+works,status,period over,The period of the works lies before the day of the download,687534,1300,0
+works,status,planned,Works or object that is planned,8271,5381,0
+works,status,under way,Works that are under way,11302,2550,0
+works,closure,closed except local traffic,The road is closed except for local traffic,8158,0,0
+works,closure,closed to goods vehicles,"Closed to goods vehicles, buses or other heavy vehicles only",0,35,0
+works,closure,cycle path closed,Closed to cyclists and moped riders only,0,482,0
+works,closure,full carriageway,The whole carriageway is closed,121959,4196,0
+works,closure,lanes,"One or more lanes are closed, or the traffic alternates",183498,694,0
+works,closure,narrowed lanes,The lanes are narrower and none is closed,381022,0,0
+works,closure,no carriageway lane,"Only the hard shoulder, verge, cycle path or another part is occupied",5870,64,0
+works,closure,one direction closed,One direction is closed,41755,600,0
+works,closure,slip road closed,"An entry, exit or link road is closed",0,247,0
+works,closure,unknown,The source records no effect on the traffic,10614,2913,0
+works,detour,not recorded,"The source has no detour for the works, or no such field",741136,5093,0
+works,detour,yes,The source records a detour,11740,4138,0
+works,mobile,no,The works stay at one place,29178,9005,0
+works,mobile,yes,The works move along the road,20446,44,0
+works,closure_basis,management record,The closure is in the fields of the feed,0,4711,0
+works,closure_basis,management record and warning text,The fields and the text for road users name the closure,0,462,0
+works,closure_basis,measure only: alternating traffic,AWV: the class comes from the measure alternating traffic; no part of the road is named,144,0,0
+works,closure_basis,measure only: narrowed lanes,AWV: the class comes from the measure narrowed lanes; no part of the road is named,608,0,0
+works,closure_basis,warning text,Only the text for road users names the closure,0,1145,0
+works,detour_for,all road users,All road users,7957,3404,0
+works,detour_for,cyclists,Cyclists and moped riders,1915,922,0
+works,detour_for,goods vehicles,Goods vehicles,212,148,0
+works,detour_for,motor vehicles,Motor vehicles,3048,90,0
+works,detour_for,other vehicles,"Vehicles of another kind only, for example buses or farm vehicles",0,43,0
+works,detour_for,pedestrians,Pedestrians,309,0,0
+works,status_source,ConcreetGepland,AWV: planned with a firm date,933,0,0
+works,status_source,ConcreetVoorUitvoering,"AWV: ready to be carried out, with a firm date",379,0,0
+works,status_source,Gevalideerd,GIPOD: validated,701824,0,0
+works,status_source,InOpmaak,AWV: being drawn up,798,0,0
+works,status_source,InUitvoering,AWV: under way,2628,0,0
+works,status_source,NietConcreetGepland,AWV: planned without a firm date,844,0,0
+works,status_source,Uitgevoerd,AWV: done,44042,0,0
+works,status_source,alignmentFinished,"Netherlands: the works are aligned with other works, before publication",0,132,0
+works,status_source,final,Netherlands: final,0,371,0
+works,status_source,initial,"Netherlands: first state of the record, before publication",0,50,0
+works,status_source,published,Netherlands: published,0,5980,0
+works,status_source,running,Netherlands: under way,0,2698,0
+works,kind_from_text,cycle path,Works on a cycle path,883,18,0
+works,kind_from_text,pavement,Works on the pavement of the carriageway,1027,25,0
+works,kind_from_text,road equipment and roadside,"Works on signs, barriers, lighting, drains or verges",2341,212,0
+works,kind_from_text,structure,"Works on a bridge, tunnel or other structure",1106,7,0
+works,direction,ascending,Direction in which the kilometres increase,18994,0,0
+works,direction,both,Both directions together,15105,0,0
+works,direction,descending,Direction in which the kilometres decrease,13973,0,0
+works,closed_direction,ascending,Direction in which the kilometres increase,5443,0,0
+works,closed_direction,both,Both directions together,2768,0,0
+works,closed_direction,descending,Direction in which the kilometres decrease,3209,0,0
+works,carriageway_part,main,Main carriageway,38546,8838,0
+works,carriageway_part,main and side,"Main carriageway and a slip road, link road, roundabout or parallel road",925,242,0
+works,carriageway_part,side,"Slip road, link road, roundabout or parallel road",7139,151,0
+works,hindrance_class,0,Goes with a negligible delay in the feed,0,824,0
+works,hindrance_class,1,Goes with a delay of up to 10 minutes in the feed,0,6002,0
+works,hindrance_class,2,Goes with a delay of up to 10 minutes in the feed,0,1056,0
+works,hindrance_class,3,Goes with a delay of 10 to 30 minutes in the feed,0,339,0
+works,hindrance_class,4,Goes with a delay of 30 to 60 minutes in the feed,0,83,0
+works,hindrance_category,A,not explained by the source,0,131,0
+works,hindrance_category,B,not explained by the source,0,324,0
+works,hindrance_category,C,not explained by the source,0,1235,0
+works,hindrance_category,D,not explained by the source,0,5287,0
+works,hindrance_category,E,not explained by the source,0,1985,0
+works,expected_delay,10 to 30 minutes,The road authority expects a delay of 10 to 30 minutes,0,356,0
+works,expected_delay,30 to 60 minutes,The road authority expects a delay of 30 to 60 minutes,0,86,0
+works,expected_delay,negligible,The road authority expects no delay worth naming,0,1042,0
+works,expected_delay,up to 10 minutes,The road authority expects a delay of up to 10 minutes,0,7747,0
+works,subject,bridge,Object of the works that the feed names,0,191,0
+works,subject,buried cables,Object of the works that the feed names,0,278,0
+works,subject,buried services,Object of the works that the feed names,0,9,0
+works,subject,crash barrier,Object of the works that the feed names,0,47,0
+works,subject,gantry,Object of the works that the feed names,0,19,0
+works,subject,junction,Object of the works that the feed names,0,30,0
+works,subject,level crossing,Object of the works that the feed names,0,3,0
+works,subject,lighting system,Object of the works that the feed names,0,48,0
+works,subject,measurement equipment,Object of the works that the feed names,0,34,0
+works,subject,noise protection,Object of the works that the feed names,0,5,0
+works,subject,other,Object without a class of its own; most of the records,0,6146,0
+works,subject,public transport infrastructure,Object of the works that the feed names,0,6,0
+works,subject,road,Object of the works that the feed names,0,1282,0
+works,subject,road signs,Object of the works that the feed names,0,34,0
+works,subject,roadside drains,Object of the works that the feed names,0,39,0
+works,subject,roadside equipment,Object of the works that the feed names,0,36,0
+works,subject,roundabout,Object of the works that the feed names,0,15,0
+works,subject,traffic signals,Object of the works that the feed names,0,13,0
+works,subject,tunnel,Object of the works that the feed names,0,174,0
+works,subject,water main,Object of the works that the feed names,0,31,0
+works,km_matches_posts,no,The kilometre post at the works does not agree with km_from and km_to,527,0,0
+works,km_matches_posts,yes,The kilometre post at the works agrees with km_from and km_to,38086,0,0
+works,period_relation,no dates,One of the two has no dates,2,0,0
+works,period_relation,no overlap,The two periods do not overlap,569,0,0
+works,period_relation,overlaps,The two periods overlap,2723,0,0
+works,period_relation,same period,The record and the works of AWV have the same start and end,1529,0,0
+works,period_relation,same period within 2 hours,Start and end differ by at most 2 hours together,175,0,0
+works,period_doubtful,end after 2060,The end lies after 2060,7,2,0
+works,period_doubtful,end before start,The end lies before the start,9,0,0
+works,period_doubtful,end is a placeholder,"The end is a date that the source uses for not known, for example in 2099",3347,4,0
+works,period_doubtful,longer than ten years,The period is longer than ten years,360,17,0
+works,period_doubtful,start outside 2000 to 2035,The start lies before 2000 or after 2035,5,1,0
+crashes,weekday,1,Monday,46144,0,339766
+crashes,weekday,2,Tuesday,49338,0,346916
+crashes,weekday,3,Wednesday,49913,0,342893
+crashes,weekday,4,Thursday,49609,0,349965
+crashes,weekday,5,Friday,53190,0,359848
+crashes,weekday,6,Saturday,42347,0,269790
+crashes,weekday,7,Sunday,35974,0,210175
+crashes,severity,damage only,Netherlands: nobody was injured,0,1027343,0
+crashes,severity,fatal,At least one person was killed,4580,5425,21529
+crashes,severity,"injury, severity not published",Netherlands: at least one person was injured; the open file does not say how seriously,0,204835,0
+crashes,severity,serious,At least one person was seriously injured and none was killed,27345,0,388413
+crashes,severity,slight,At least one person was slightly injured and none seriously injured or killed,294590,0,1809411
+crashes,pedestrian,0,No road user of this type is among the known road users,261136,920830,2023893
+crashes,pedestrian,1,At least one road user of this type was involved,33530,23184,195460
+crashes,bicycle,0,No road user of this type is among the known road users,212871,779694,1539082
+crashes,bicycle,1,At least one road user of this type was involved,81788,163746,680271
+crashes,motorcycle_moped,0,No road user of this type is among the known road users,246097,790830,1914910
+crashes,motorcycle_moped,1,At least one road user of this type was involved,48562,152610,304443
+crashes,car,0,No road user of this type is among the known road users,68348,191527,524181
+crashes,car,1,At least one road user of this type was involved,226311,751913,1695172
+crashes,goods_vehicle,0,No road user of this type is among the known road users,255752,763088,1931311
+crashes,goods_vehicle,1,At least one road user of this type was involved,38907,180352,92813
+crashes,junction,no,The crash did not happen at a junction,217806,492212,0
+crashes,junction,yes,The crash happened at a junction,108705,312962,0
+crashes,collision,"2 drivers, from the side","Belgium: two drivers, one hit from the side",96678,0,0
+crashes,collision,"2 drivers, head-on","Belgium: two drivers, head-on",23780,0,0
+crashes,collision,"2 drivers, rear-end","Belgium: two drivers, one hit from behind",43000,0,0
+crashes,collision,"2 drivers, side against side","Belgium: two drivers, side against side",22382,0,0
+crashes,collision,against an obstacle off the carriageway,Belgium: one driver against an obstacle beside the carriageway,38614,0,0
+crashes,collision,against an obstacle on the carriageway,Belgium: one driver against an obstacle on the carriageway,6617,0,0
+crashes,collision,animal,Netherlands: collision with an animal,0,5790,0
+crashes,collision,"chain collision, 3 or more drivers",Belgium: collision of three or more drivers in a row,9588,0,0
+crashes,collision,fixed object,Netherlands: collision with a fixed object,0,89647,0
+crashes,collision,from the side,Netherlands: hit from the side,0,296420,0
+crashes,collision,head-on,Netherlands: head-on,0,49433,0
+crashes,collision,left the carriageway to the left,Germany: the vehicle left the carriageway to the left,0,0,110518
+crashes,collision,left the carriageway to the right,Germany: the vehicle left the carriageway to the right,0,0,181559
+crashes,collision,loose object,Netherlands: collision with a loose object,0,16353,0
+crashes,collision,obstacle on the carriageway,Germany: collision with an obstacle on the carriageway,0,0,23084
+crashes,collision,oncoming vehicle,Germany: collision with an oncoming vehicle,0,0,160735
+crashes,collision,other,Germany: a type without a class of its own,0,0,347083
+crashes,collision,other or unknown,"Belgium: another type, or a type that is not known",12573,0,0
+crashes,collision,parked vehicle,Netherlands: collision with a parked vehicle,0,7804,0
+crashes,collision,pedestrian,Netherlands: collision with a pedestrian,0,20066,0
+crashes,collision,rear-end,Netherlands: hit from behind,0,174761,0
+crashes,collision,"single driver, no obstacle (falls included)","Belgium: one driver and no obstacle, for example a fall",21698,0,0
+crashes,collision,single vehicle,"Netherlands: one vehicle, no other object",0,69832,0
+crashes,collision,type not recorded,The source holds no type for this crash,18059,0,0
+crashes,collision,unknown,Netherlands: the police recorded no type,0,507497,0
+crashes,collision,vehicle and pedestrian,Germany: collision of a vehicle and a pedestrian,0,0,172358
+crashes,collision,vehicle moving ahead or waiting,Germany: collision with a vehicle that moves ahead or waits,0,0,372258
+crashes,collision,"vehicle moving in the same direction, sideways",Germany: collision with a vehicle that moves beside in the same direction,0,0,122706
+crashes,collision,"vehicle that starts, stops or is stationary","Germany: collision with a vehicle that starts, stops or is stationary",0,0,126640
+crashes,collision,vehicle turning or crossing,Germany: collision with a vehicle that turns or crosses,0,0,602412
+crashes,collision,with a pedestrian,Belgium: a driver and a pedestrian,33526,0,0
+crashes,light,dark,"Darkness, with or without street lights, see lighting",73937,281951,418023
+crashes,light,day,Daylight,225837,884447,1682952
+crashes,light,twilight,Dawn or dusk,15317,71193,118378
+crashes,surface,clean,The police recorded a clean surface,62694,0,0
+crashes,surface,"dirty (sand, gravel, leaves)","Sand, gravel or leaves on the surface",2278,0,0
+crashes,surface,dry,Dry surface,197129,564658,1660134
+crashes,surface,ice or snow,Ice or snow on the surface,3762,11310,46913
+crashes,surface,unknown,The source gives no state,27781,0,0
+crashes,surface,wet,Wet surface,60380,233909,512306
+crashes,pavement,bricks,Brick or block paving,0,105637,0
+crashes,pavement,concrete,Concrete,0,32892,0
+crashes,pavement,other asphalt,Asphalt that is not porous,0,523202,0
+crashes,pavement,porous asphalt,Porous asphalt (ZOAB),0,130592,0
+crashes,pavement,unpaved,No pavement,0,4,0
+crashes,weather,dry,Dry weather,0,668745,0
+crashes,weather,fog,Fog,0,5185,0
+crashes,weather,"fog, visibility under 100 m",Fog with a visibility under 100 m,1418,0,0
+crashes,weather,hail,Hail,254,0,0
+crashes,weather,normal,"Normal weather, as the source calls it",256412,0,0
+crashes,weather,other,Weather without a class of its own,1377,0,0
+crashes,weather,rain,Rain,32712,106779,0
+crashes,weather,snow,Snow,1685,0,0
+crashes,weather,snow or hail,Snow or hail,0,7066,0
+crashes,weather,strong gusts,Strong gusts of wind,0,2599,0
+crashes,weather,strong wind,Strong wind,1352,0,0
+crashes,weather,unknown,The source gives no weather,31845,0,0
+crashes,built_up,no,The crash happened outside built-up areas,119827,283969,0
+crashes,built_up,yes,The crash happened inside a built-up area,192748,532158,0
+crashes,road_type,motorway,Road with the legal status of a motorway,24473,0,0
+crashes,road_type,municipal road,Road of a municipality,150316,0,0
+crashes,road_type,national road,Road of the state,0,346086,0
+crashes,road_type,regional road,Road of the region or the province,150054,0,0
+crashes,road_type,unknown,The source gives no type,1672,0,0
+crashes,on_bridge,0,The police did not record a bridge or viaduct,0,1228096,0
+crashes,on_bridge,1,The police recorded a bridge or viaduct,0,9507,0
+crashes,in_tunnel,0,The police did not record a tunnel,0,1225832,0
+crashes,in_tunnel,1,The police recorded a tunnel,0,11771,0
+crashes,road_works,0,Road works were not recorded,293172,1230537,0
+crashes,road_works,1,Road works were recorded,1819,7066,0
+crashes,temporary_closure,0,A temporary closure was not recorded,0,1236187,0
+crashes,temporary_closure,1,A temporary closure was recorded,0,1416,0
+crashes,location_level,coordinates,The source gives coordinates of the crash,288547,0,2219353
+crashes,location_level,hectometre post,The point is the hectometre post at the crash,0,356764,0
+crashes,location_level,"hectometre post, one of several","The point is one of several possible hectometre posts, chosen by the source",0,728,0
+crashes,location_level,junction,The point is the junction of the crash,0,268986,0
+crashes,location_level,"junction, one of several","The point is one of several possible junctions, chosen by the source",0,64355,0
+crashes,location_level,middle of road segment,The point is the middle of the road segment of the crash,0,328484,0
+crashes,location_level,municipality,Only the municipality is known: the point does not show the place of the crash,1315,10835,0
+crashes,location_level,none,The source gives no place,36653,0,0
+crashes,location_level,street,"Only the street is known: the point is a place in it, chosen by the source",0,207451,0
+crashes,road_manager_kind,municipality,Municipality,0,448037,0
+crashes,road_manager_kind,national,State (Rijkswaterstaat),0,335672,0
+crashes,road_manager_kind,other,Another manager; in the crashes the code T of the source,0,1907,0
+crashes,road_manager_kind,province,Province,0,107258,0
+crashes,road_manager_kind,region,Region,150905,0,0
+crashes,road_manager_kind,water board,Water board,0,7652,0
+crashes,road_users_known,all,The source gives the type of all road users,288894,885023,2219353
+crashes,road_users_known,none,The source gives the type of no road user: leave the crash out of shares of road users,31856,294163,0
+crashes,road_users_known,some,The type of at least one road user is unknown,5765,58417,0
+crashes,obstacle,animal (pet) on the carriageway,Pet on the carriageway,70,0,0
+crashes,obstacle,animal off the carriageway,Animal beside the carriageway,78,0,0
+crashes,obstacle,container on the carriageway,Container on the carriageway,356,0,0
+crashes,obstacle,ditch,Ditch beside the road,3052,0,0
+crashes,obstacle,fence,Fence,2222,0,0
+crashes,obstacle,lighting pole,Lighting pole,3749,0,0
+crashes,obstacle,load on the carriageway,Load that lies on the carriageway,708,0,0
+crashes,obstacle,none,No obstacle,250132,0,0
+crashes,obstacle,other obstacle,Obstacle without a class of its own,4857,0,0
+crashes,obstacle,other pole,Pole that is not a lighting pole,5611,0,0
+crashes,obstacle,"pothole, gutter or tram track on the carriageway","Pothole, gutter or tram track in the carriageway",1237,0,0
+crashes,obstacle,safety barrier crossed,The vehicle went through or over the safety barrier,1259,0,0
+crashes,obstacle,safety barrier not crossed,The safety barrier held the vehicle,4134,0,0
+crashes,obstacle,speed hump on the carriageway,Speed hump,1332,0,0
+crashes,obstacle,"speed hump, pothole or gutter","Speed hump, pothole or gutter",88,0,0
+crashes,obstacle,traffic island or median,Traffic island or median,2438,0,0
+crashes,obstacle,train,Train,1,0,0
+crashes,obstacle,tram track,Tram track,15,0,0
+crashes,obstacle,tree,Tree,6823,0,0
+crashes,obstacle,wall of a building,Wall of a building,4338,0,0
+crashes,obstacle,wild animal on the carriageway,Wild animal on the carriageway,672,0,0
+crashes,obstacle,works on the carriageway,Road works on the carriageway,1819,0,0
+crashes,lighting,no street lights,There are no street lights,8102,72765,0
+crashes,lighting,street lights off,There are street lights and they were off,3232,547509,0
+crashes,lighting,street lights on,The street lights were on,62603,182314,0
+crashes,accident_type,driving accident,The driver lost control without a conflict with another road user,0,0,435057
+crashes,accident_type,moving along in the carriageway,Conflict between road users who move along the road,0,0,545801
+crashes,accident_type,other,Accident without one of the other types,0,0,283724
+crashes,accident_type,pedestrian crossing the road,Conflict between a vehicle and a pedestrian who crosses,0,0,94457
+crashes,accident_type,stationary traffic,Conflict with a vehicle that parks or stands,0,0,73154
+crashes,accident_type,turning into or crossing a road,Conflict between a road user who must give way and one with priority at a junction,0,0,486898
+crashes,accident_type,turning off the road,Conflict between a road user who turns off and one who goes on,0,0,300262
+crashes,location_note,"point that the source uses for the whole municipality, not the place of the crash",The point stands for a whole municipality: leave the crash out of every analysis by place,1315,0,0
+crashes,place_outside_municipality,no,The point lies in or near the municipality of the record,182145,0,0
+crashes,place_outside_municipality,yes,The point lies more than 500 m outside the municipality of the record,435,0,0
+crashes,injury_crash,0,Damage only,0,1027343,0
+crashes,injury_crash,1,At least one person was injured or killed,326515,210260,2219353
+crashes,lorry,0,No road user of this type is among the known road users,280784,892992,1931311
+crashes,lorry,1,At least one road user of this type was involved,13875,50448,92813
+crashes,van,0,No road user of this type is among the known road users,268453,807483,0
+crashes,van,1,At least one road user of this type was involved,26206,135957,0
+crashes,other_road_user,0,No road user of this type is among the known road users,282627,923030,1951875
+crashes,other_road_user,1,At least one road user of this type was involved,12032,20410,267478
+crashes,surface_state,dry,Dry surface,197129,564658,1660134
+crashes,surface_state,ice or snow,Ice or snow on the surface,3762,11310,46913
+crashes,surface_state,wet,Wet surface,60225,233909,512306
+crashes,road_layout,bend,Bend,0,75505,0
+crashes,road_layout,junction with 3 arms,Junction with three arms,0,92523,0
+crashes,road_layout,junction with 4 arms,Junction with four arms,0,171411,0
+crashes,road_layout,roundabout,Roundabout,0,49028,0
+crashes,road_layout,slip road,Entry or exit slip road,0,57,0
+crashes,road_layout,straight,Straight road,0,416650,0
+count_sites,road_part,cycle path,Cycle path,0,42,0
+count_sites,road_part,interchange,Link road of an interchange,431,1796,0
+count_sites,road_part,lanes at a junction,A part of the lanes at a junction,22,0,0
+count_sites,road_part,main carriageway,"Main carriageway, the traffic on the road itself",1094,7052,0
+count_sites,road_part,on or off ramp,Entry or exit slip road,980,4559,0
+count_sites,road_part,other,"Another part of the road, for example a crossing of the median",0,341,0
+count_sites,road_part,ramp or link road,"Entry, exit or link road",5,211,0
+count_sites,road_part,roundabout,Roundabout,0,361,0
+counts,quantity,bicycles and mopeds per day,Bicycles and mopeds per day,0,256,0
+counts,quantity,heavy vehicles and cars with a trailer per day,"Germany: counters of type 2, which cannot tell heavy vehicles from cars with a trailer",0,0,1141
+counts,quantity,heavy vehicles in 12 hours,Heavy vehicles counted from 7:00 to 19:00,1847,244,328
+counts,quantity,heavy vehicles per day,"Heavy vehicles per day; the definition differs per source, see heavy_definition in traffic_per_year",0,120434,41359
+counts,quantity,motor vehicles in 12 hours,Motor vehicles counted from 7:00 to 19:00,1847,244,328
+counts,quantity,motor vehicles per day,All motor vehicles per day,390416,129789,43490
+counts,quantity,vehicles longer than 5.6 m per day,"Vehicles longer than 5.6 m per day, long vans included",0,1769,0
+counts,quantity,vehicles longer than 6.9 m per day,Vehicles longer than 6.9 m per day,383331,0,0
+counts,period,7:00 to 19:00 on one Tuesday,Count of twelve hours on one Tuesday,3694,488,656
+counts,period,mean of all days of the month,Mean over all days of the month,766996,0,0
+counts,period,mean of all days of the week,Mean over the seven days of the week,0,11409,0
+counts,period,mean of all days of the week in summer,"Mean over the seven days of the week, counted in summer",0,60,0
+counts,period,mean of all days of the year,Mean over all days of the year,6635,237315,85990
+counts,period,mean of the days counted in the year,"Mean over the days with a count, see days_counted",116,0,0
+counts,period,mean of the working days of the year,Mean over the working days of the year,0,3464,0
+counts,directions,both,Both directions together,3694,13208,86646
+counts,directions,not stated,The source does not say which directions,0,256,0
+counts,directions,one,One direction,773721,239272,0
+counts,directions,part of one direction,A part of the lanes of one direction,26,0,0
+counts,method,corrected by the road manager,Value that the road manager corrected,0,30783,0
+counts,method,derived from other counters by the road manager,Value that the road manager calculated from counters at other places,0,14426,0
+counts,method,manual count,Vehicles counted by persons,0,0,9553
+counts,method,model of the road manager,Value of a model of the road manager,0,85283,0
+counts,method,observed,Value of a counter at the place,6751,120182,0
+counts,method,observed by sensor,Value of a sensor with a camera at a window,3694,488,656
+counts,method,"observed, calculated by the source",Value that the source calculated from its own counts,766996,0,0
+counts,method,permanent counter,Value of a counter that works all year,0,0,65467
+counts,method,"published by the road manager, kind of value not explained","Value of the road manager, who does not say whether it was counted or modelled",0,54,0
+counts,method,published by the source,"Value of the source, which does not say how it was obtained",0,1520,0
+counts,method,temporary counter,Value of a counter that worked for a short time,0,0,10970
+counts,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",1717,1115,12
+counts,value_plausible,no,"Tested, and not plausible: do not use the value",49,0,0
+counts,value_plausible,yes,"Tested, and in the expected range",771944,244233,64240
+counts_hourly,day_type,Fridays,Mean over the Fridays,1427,0,
+counts_hourly,day_type,Mondays,Mean over the Mondays,1427,0,
+counts_hourly,day_type,Saturdays,Mean over the Saturdays,6635,0,
+counts_hourly,day_type,Sundays,Mean over the Sundays,6636,0,
+counts_hourly,day_type,Thursdays,Mean over the Thursdays,1422,0,
+counts_hourly,day_type,Tuesdays,Mean over the Tuesdays,1426,0,
+counts_hourly,day_type,Wednesdays,Mean over the Wednesdays,1426,0,
+counts_hourly,day_type,all days,Mean over all days,6635,8677,
+counts_hourly,day_type,weekend days,Mean over Saturdays and Sundays,1424,0,
+counts_hourly,day_type,working days,Mean over the working days,6626,8677,
+counts_hourly,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",264,0,
+counts_hourly,value_plausible,no,"Tested, and not plausible: do not use the value",286,0,
+counts_hourly,value_plausible,yes,"Tested, and in the expected range",34441,0,
+limit_signs,limit,axle load,Largest load of one axle,0,3449,
+limit_signs,limit,goods vehicles prohibited,"Belgium, sign C23: no goods vehicles; a value on the sign has no unit in the source",3038,0,
+limit_signs,limit,height,Largest height of the vehicle,1841,5765,
+limit_signs,limit,length,Largest length of the vehicle,632,1531,
+limit_signs,limit,total mass,Largest total mass of the vehicle,8594,3093,
+limit_signs,limit,width,Largest width of the vehicle,474,2096,
+limit_signs,unit,m,Metres,2947,9392,
+limit_signs,unit,t,Tonnes,8594,6542,
+limit_signs,sign_code,C17,Netherlands: no vehicles longer than the value,0,1531,
+limit_signs,sign_code,C18,Netherlands: no vehicles wider than the value,0,2096,
+limit_signs,sign_code,C19,Netherlands: no vehicles higher than the value,0,5765,
+limit_signs,sign_code,C20,Netherlands: no vehicles with a larger axle load than the value,0,3449,
+limit_signs,sign_code,C21,Belgium and the Netherlands: no vehicles with a larger total mass than the value,8594,3093,
+limit_signs,sign_code,C23,Belgium: no goods vehicles,3038,0,
+limit_signs,sign_code,C25,Belgium: no vehicles longer than the value,632,0,
+limit_signs,sign_code,C27,Belgium: no vehicles wider than the value,474,0,
+limit_signs,sign_code,C29,Belgium: no vehicles higher than the value,1841,0,
+limit_signs,value_plausible,no,"Tested, and not plausible: do not use the value",36,49,
+limit_signs,value_plausible,yes,"Tested, and in the expected range",11404,15754,
+dangerous_points,list,all road users,Flanders: list of dangerous points for all road users,2233,,
+dangerous_points,list,"crash concentration zones of Brussels, crashes of 2020 and 2021",Brussels: zones with many crashes in 2020 and 2021,55,,
+dangerous_points,list,"crash concentration zones of Brussels, crashes of 2022 and 2023",Brussels: zones with many crashes in 2022 and 2023,89,,
+dangerous_points,list,"cyclists, on the regional cycle network","Flanders: list for cyclists, places on the regional cycle network",342,,
+dangerous_points,list,"cyclists, outside the regional cycle network","Flanders: list for cyclists, places outside the regional cycle network",134,,
+dangerous_points,by_casualties,yes,On the list because of the casualties,2233,,
+dangerous_points,by_vulnerable_users,no,Not marked for the vulnerable road users,937,,
+dangerous_points,by_vulnerable_users,yes,On the list because of the vulnerable road users,1296,,
+dangerous_points,on_dynamic_list,no,The source says that the point is not on the list for all road users,131,,
+dangerous_points,on_dynamic_list,yes,The source says that the point is on the list for all road users too,345,,
+safety_measures,programme,dangerous point,Programme of dangerous points,358,,
+safety_measures,programme,school route,Programme of routes to schools,530,,
+safety_measures,status,finished,The measure is done,842,,
+safety_measures,status,soon,The measure is to be done soon; the source gives no date,46,,
+safety_measures,measures,accessible public transport stop,New or changed stop that persons with a disability can use,20,,
+safety_measures,measures,better visibility,Better view of the road or of other road users,18,,
+safety_measures,measures,bicycle parking,Parking for bicycles,1,,
+safety_measures,measures,crossing facilities,Facilities for crossing the road,158,,
+safety_measures,measures,cycle path beside the carriageway (new or renewed),New or renewed cycle path that touches the carriageway,82,,
+safety_measures,measures,"enforcement (section control, speed or red light camera)","Section control, speed camera or red light camera",19,,
+safety_measures,measures,lighting of a crossing,Lighting of a crossing,132,,
+safety_measures,measures,mobility hub sign,Sign of a mobility hub,5,,
+safety_measures,measures,priority rule,Change of the priority,2,,
+safety_measures,measures,"public transport stop, not accessible",New or changed stop that is not made for persons with a disability,3,,
+safety_measures,measures,road markings,New or changed road markings,291,,
+safety_measures,measures,road works,Works on the road without a kind,174,,
+safety_measures,measures,safety barriers,New or changed safety barriers,5,,
+safety_measures,measures,separate cycle path (new or renewed),New or renewed cycle path with a strip between it and the carriageway,51,,
+safety_measures,measures,speed limit,Change of the speed limit,54,,
+safety_measures,measures,"street furniture (barriers, bollards)","Barriers, bollards or other street furniture",18,,
+safety_measures,measures,street lighting,Street lighting,6,,
+safety_measures,measures,structural maintenance,Structural maintenance of the road,44,,
+safety_measures,measures,structure (bridge or tunnel),New or changed bridge or tunnel,2,,
+safety_measures,measures,traffic circulation,Change of the routes of the traffic,20,,
+safety_measures,measures,traffic lights (new or changed),New or changed traffic lights,206,,
+safety_measures,measures,traffic signs or beacons,New or changed traffic signs or beacons,103,,
+safety_measures,measures,unknown,The source names no measure,2,,
+pavement_surface,surface,asphalt,Asphalt; the source gives no kind,18807,8108,
+pavement_surface,surface,asphalt concrete (AC),Asphalt concrete,0,7821,
+pavement_surface,surface,block or stone paving,"Paving of concrete blocks, bricks or stones",797,39016,
+pavement_surface,surface,cement concrete (CEBE),Cement concrete,0,23263,
+pavement_surface,surface,concrete,Concrete; the source gives no kind,3399,0,
+pavement_surface,surface,dense asphalt concrete (DAB),Dense asphalt concrete,0,12163,
+pavement_surface,surface,open asphalt concrete (OAB),Open asphalt concrete,0,45,
+pavement_surface,surface,porous asphalt (ZOAB),Porous asphalt that lets the water through,0,29580,
+pavement_surface,surface,stone mastic asphalt (SMA),Stone mastic asphalt,0,19941,
+pavement_surface,surface,thin surface layer,Thin layer such as a surface dressing or a slurry,117,3475,
+pavement_surface,surface,unbound,"Gravel, crushed stone or another surface without a binder",10,521,
+pavement_surface,on_structure,no,The layer does not lie on a structure,0,112964,
+pavement_surface,on_structure,yes,The layer lies on a structure,0,7993,
+pavement_surface,road_part,access,Access to a plot or a side road,0,5848,
+pavement_surface,road_part,bus lane or bus stop,Bus lane or bus stop,0,1474,
+pavement_surface,road_part,carriageway,Carriageway,0,16341,
+pavement_surface,road_part,cycle lane,Cycle lane on the carriageway,0,218,
+pavement_surface,road_part,cycle path,Cycle path,0,9023,
+pavement_surface,road_part,footpath,Footpath,0,6937,
+pavement_surface,road_part,hard shoulder,Hard shoulder,0,81,
+pavement_surface,road_part,junction,Junction,0,367,
+pavement_surface,road_part,lay-by,Lay-by,0,123,
+pavement_surface,road_part,local road,Local road,0,545,
+pavement_surface,road_part,median or traffic island,Median or traffic island,0,8422,
+pavement_surface,road_part,other,"Another part of the road, for example a crossing of the median",0,2407,
+pavement_surface,road_part,parallel road,Road beside the main road,0,2040,
+pavement_surface,road_part,parking,Parking place,0,789,
+pavement_surface,road_part,paved verge,Paved verge,0,11107,
+pavement_surface,road_part,roundabout,Roundabout,0,254,
+pavement_surface,road_part,rumble strip,Rumble strip,0,1427,
+pavement_surface,road_part,side road,Side road,0,629,
+pavement_surface,road_part,slip road,Entry or exit slip road,0,174,
+pavement_surface,road_part,speed hump,Speed hump,0,43,
+pavement_surface,laid_precision,day,The day is known,47,73531,
+pavement_surface,laid_precision,year,Only the year is known,0,31677,
+pavement_surface,direction,ascending,Direction in which the kilometres increase,11967,0,
+pavement_surface,direction,descending,Direction in which the kilometres decrease,11269,0,
+pavement_surface,mixture,AB,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,1,0,
+pavement_surface,mixture,AB-1B,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,8,0,
+pavement_surface,mixture,AB-4C,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,205,0,
+pavement_surface,mixture,AB-4D,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,3,0,
+pavement_surface,mixture,APT-C,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,10,0,
+pavement_surface,mixture,SMA,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,5,0,
+pavement_surface,mixture,SMA-2C,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,2,0,
+pavement_surface,mixture,SMA-B2,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,10,0,
+pavement_surface,mixture,SMA-C,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,58,0,
+pavement_surface,mixture,SMA-C1,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,15,0,
+pavement_surface,mixture,SMA-C2,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,1420,0,
+pavement_surface,mixture,SMA-C2?,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,89,0,
+pavement_surface,mixture,SMA-C4,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,1,0,
+pavement_surface,mixture,SMA-C6,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,1,0,
+pavement_surface,mixture,SMA-D,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,14,0,
+pavement_surface,mixture,SMA-D2,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,158,0,
+pavement_surface,mixture,SMA-D2?,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,2,0,
+pavement_surface,mixture,SMA?,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,3,0,
+pavement_surface,mixture,ZOA-B1,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,3,0,
+pavement_surface,mixture,ZOA-B2,Code of the asphalt mixture in the remark of the source; a question mark is that of the source,7,0,
+pavement_surface,last_pavement_action,construction or renewal,The pavement was built or renewed,3991,0,
+pavement_surface,last_pavement_action,structural maintenance,The pavement had structural maintenance,3179,0,
+pavement_surface,works_after_survey,no,These works started before the survey,4156,0,
+pavement_surface,works_after_survey,yes,These works started after the survey: the surface can be out of date,3014,0,
+pavement_surface,side,left,Left side in the direction of the kilometre posts,0,13733,
+pavement_surface,side,middle,In the middle of the road,0,3272,
+pavement_surface,side,right,Right side in the direction of the kilometre posts,0,13768,
+pavement_surface,treatment,emulsion asphalt (EAB),Thin layer of emulsion asphalt,0,115,
+pavement_surface,treatment,emulsion asphalt for porous asphalt (ZOEAB),Thin layer of emulsion asphalt on porous asphalt,0,1503,
+pavement_surface,treatment,liquid-tight layer,Layer that keeps liquids out of the ground,0,47,
+pavement_surface,treatment,other thin treatment,Thin treatment without a class of its own,0,25,
+pavement_surface,treatment,rejuvenation or preservation,Treatment that renews or protects the binder,0,487,
+pavement_surface,treatment,repair of ravelling,Repair where stones came loose,0,15,
+pavement_surface,treatment,sealing,Sealing of the surface,0,92,
+pavement_surface,treatment,surface dressing or grit,Binder with stones or grit,0,112,
+pavement_surface,treatment,texture or skid resistance,Treatment for the texture or the skid resistance,0,61,
+pavement_surface,treatment,wearing layer,Thin wearing layer,0,67,
+detours,kind,detour of a works site,Detour of one works site,22361,9150,
+detours,kind,standard detour route of a motorway,Signed standard route for an incident on a motorway section,499,0,
+detours,road_users,all road users,All road users,13370,6886,
+detours,road_users,cyclists,Cyclists and moped riders,3256,1700,
+detours,road_users,goods vehicles,Goods vehicles,0,294,
+detours,road_users,motor vehicles,Motor vehicles,0,197,
+detours,road_users,motor vehicles over 3.5 t,Motor vehicles with a mass over 3.5 t,4201,0,
+detours,road_users,motor vehicles over 7.5 t,Motor vehicles with a mass over 7.5 t,3857,0,
+detours,road_users,motor vehicles under 3.5 t,Motor vehicles with a mass under 3.5 t,4896,0,
+detours,road_users,other vehicles,"Vehicles of another kind only, for example buses or farm vehicles",0,73,
+detours,works_cancelled,no,The works were not cancelled,20653,0,
+detours,works_cancelled,yes,The works were cancelled: the detour did not take place,1708,0,
+detours,sign_letter,C,Letter that stands on the signs of the detour route,18,0,
+detours,sign_letter,D,Letter that stands on the signs of the detour route,20,0,
+detours,sign_letter,F,Letter that stands on the signs of the detour route,38,0,
+detours,sign_letter,G,Letter that stands on the signs of the detour route,37,0,
+detours,sign_letter,J,Letter that stands on the signs of the detour route,35,0,
+detours,sign_letter,K,Letter that stands on the signs of the detour route,32,0,
+detours,sign_letter,L,Letter that stands on the signs of the detour route,25,0,
+detours,sign_letter,P,Letter that stands on the signs of the detour route,28,0,
+detours,sign_letter,Q,Letter that stands on the signs of the detour route,18,0,
+detours,sign_letter,S,Letter that stands on the signs of the detour route,19,0,
+detours,sign_letter,T,Letter that stands on the signs of the detour route,23,0,
+detours,sign_letter,U,Letter that stands on the signs of the detour route,23,0,
+detours,signed,no,The detour has no signs on the road,133,0,
+detours,signed,yes,The detour has signs on the road,0,2178,
+detours,vehicles,agricultural vehicle,Farm vehicle,0,99,
+detours,vehicles,bicycle,Bicycle,0,1846,
+detours,vehicles,bus,Bus,0,351,
+detours,vehicles,car,Passenger car,0,338,
+detours,vehicles,car with trailer,Passenger car with a trailer,0,54,
+detours,vehicles,construction or maintenance vehicle,Vehicle for construction or maintenance,0,67,
+detours,vehicles,lorry,Lorry,0,626,
+detours,vehicles,moped,Moped,0,427,
+detours,vehicles,motorcycle,Motorcycle,0,54,
+detours,vehicles,motorscooter,Motor scooter,0,54,
+detours,vehicles,van,Van,0,56,
+detours,compliance,advisory,The detour is advised,0,8598,
+detours,compliance,mandatory,The detour must be followed,0,552,
+detours,line_plausible,no,"Tested, and not possible for this road: do not use the value",0,188,
+detours,line_plausible,yes,"Tested, and possible for this road",0,8952,
+bridge_closures,type,announced or unknown,"Announced works, or works whose effect on the traffic is not known",3,,
+bridge_closures,type,closure,The bridge was or is closed to motor traffic,11,,
+bridge_closures,type,restriction,A part of the traffic or of the lanes was or is restricted,1,,
+bridge_closures,dates_complete,no,Start or end is missing or rests on a works record,5,,
+bridge_closures,dates_complete,yes,Start and end are both known to the day,10,,
+pavement_works,works_class,"asphalt works, kind not stated",Asphalt works of a kind that the source does not name,11,,
+pavement_works,works_class,combined with redesign or cycle path works,Pavement works that are a part of a redesign or of works on a cycle path,94,,
+pavement_works,works_class,local repair,Repair of patches,297,,
+pavement_works,works_class,renewal,Renewal or renovation of the pavement,376,,
+pavement_works,works_class,"small block or concrete works, place on road not stated",Small works on blocks or concrete; the source does not name the part of the road,61,,
+pavement_works,full_carriageway_closed,no,A part of the carriageway was taken,432,,
+pavement_works,full_carriageway_closed,yes,The whole carriageway was taken,298,,
+pavement_works,carriageway_occupation,Mobiele werf,Works that move along the road,85,,
+pavement_works,carriageway_occupation,Rijstrook 1,Lane 1 is taken,348,,
+pavement_works,carriageway_occupation,Rijstrook 2,Lane 2 is taken,41,,
+pavement_works,carriageway_occupation,"Rijstrook 2,1",not explained by the source,27,,
+pavement_works,carriageway_occupation,"Rijstrook 3,2",not explained by the source,2,,
+pavement_works,carriageway_occupation,Volledige rijbaan,The whole carriageway is taken,298,,
+pavement_works,other_occupation,Busbaan,The bus lane is taken,8,,
+pavement_works,other_occupation,Fietspad,The cycle path is taken,58,,
+pavement_works,other_occupation,Halte openbaar vervoer,A public transport stop is taken,10,,
+pavement_works,other_occupation,Middenberm,The median is taken,11,,
+pavement_works,other_occupation,Parkeerstrook,The parking lane is taken,24,,
+pavement_works,other_occupation,Pechstrook,The hard shoulder is taken,36,,
+pavement_works,other_occupation,Tussenberm,The verge between the carriageway and the cycle path or a parallel road is taken,10,,
+pavement_works,other_occupation,Voetpad,The footpath is taken,13,,
+pavement_works,other_occupation,Zijberm,The outer verge is taken,41,,
+pavement_works,detour_in_measures,no,The measures name no detour,435,,
+pavement_works,detour_in_measures,yes,The measures name a detour,272,,
+links,osm_category,motorway,OpenStreetMap: motorway,5786,10147,48008
+links,osm_category,motorway_link,OpenStreetMap: slip road or link road of a motorway,6162,8625,39360
+links,osm_category,primary,OpenStreetMap: main road between larger towns,19145,34325,94879
+links,osm_category,primary_link,OpenStreetMap: link road of a primary road,1150,2100,15831
+links,osm_category,residential,OpenStreetMap: street in a residential area,251693,435745,2302137
+links,osm_category,secondary,OpenStreetMap: road between towns,21043,49229,183756
+links,osm_category,secondary_link,OpenStreetMap: link road of a secondary road,906,1084,13102
+links,osm_category,tertiary,OpenStreetMap: road between villages or districts,76790,125790,544117
+links,osm_category,tertiary_link,OpenStreetMap: link road of a tertiary road,540,327,7808
+links,osm_category,trunk,OpenStreetMap: important road that is not a motorway,5461,5911,22887
+links,osm_category,trunk_link,OpenStreetMap: slip road or link road of a trunk road,2213,2423,18601
+links,bridge,no,The link is not on a bridge,383764,660229,3207910
+links,bridge,yes,The link is on a bridge,7125,15477,82576
+links,tunnel,no,The link is not in a tunnel,389943,674470,3285979
+links,tunnel,yes,The link is in a tunnel,946,1236,4507
+section_volumes,road_part,main carriageway,"Main carriageway, the traffic on the road itself",8345,,
+section_volumes,road_part,ramp or link road,"Entry, exit or link road",819,,
+section_volumes,directions,both,Both directions together,8319,,
+section_volumes,directions,one,One direction,26,,
+section_volumes,method,input of the noise maps; the source does not say which values were counted and which modelled,Volume used for the noise maps; the source does not say which values were counted,9164,,
+bridge_condition,condition_class_2020,1,Good,924,,
+bridge_condition,condition_class_2020,2,Acceptable,1036,,
+bridge_condition,condition_class_2020,3,Moderate,547,,
+bridge_condition,condition_class_2020,4,Very poor,47,,
+bridge_condition,condition_class_2026,4,Poor,204,,
+bridge_condition,condition_class_2026,5,Very poor,28,,
+bridge_condition,works_2026,?,The list holds a question mark: the works are not decided,3,,
+bridge_condition,works_2026,demolition,Demolition,19,,
+bridge_condition,works_2026,demolition/renovation,Demolition or renovation,1,,
+bridge_condition,works_2026,demolition?,"Demolition, with the question mark of the source",2,,
+bridge_condition,works_2026,maintenance,Maintenance,2,,
+bridge_condition,works_2026,renovation,Renovation,76,,
+bridge_condition,works_2026,renovation/replacement,Renovation or replacement,2,,
+bridge_condition,works_2026,renovation/replacement?,"Renovation or replacement, with the question mark of the source",2,,
+bridge_condition,works_2026,renovation?,"Renovation, with the question mark of the source",9,,
+bridge_condition,works_2026,replacement,Replacement,91,,
+bridge_condition,works_2026,replacement/renovation?,"Replacement or renovation, with the question mark of the source",2,,
+bridge_condition,works_2026,replacement?,"Replacement, with the question mark of the source",7,,
+bridge_condition,link,both road numbers and the municipality,The two road numbers and the municipality of the list agree with one bridge,164,,
+bridge_condition,link,number of the structure,The structure number of the list is the number of the bridge in the source,66,,
+bridge_condition,link,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",332,,
+bridge_condition,link,roads and street of the description of 2026,The road numbers and a street in the description of the list of 2026 agree with one bridge,12,,
+bridge_condition,action_2025,to be decided,The action is not decided yet,1,,
+bridge_condition,action_2025,to be repaired,The structure is to be repaired,15,,
+bridge_condition,action_2025,to be replaced,The structure is to be replaced,23,,
+bridge_condition,condition_class_2022,1,Good,152,,
+bridge_condition,condition_class_2022,2,Acceptable,331,,
+bridge_condition,condition_class_2022,3,Moderate,151,,
+bridge_condition,condition_class_2022,4,Poor,49,,
+bridge_condition,condition_class_2022,5,Very poor,9,,
+bridge_condition,priority_2020,"first priority, to be repaired",First priority: repair,15,,
+bridge_condition,priority_2020,"first priority, to be replaced",First priority: replacement,17,,
+bridge_condition,priority_2020,"second priority, to be repaired",Second priority: repair,6,,
+bridge_condition,priority_2020,"second priority, to be replaced",Second priority: replacement,5,,
+street_counts,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",96,18,24
+street_counts,value_plausible,yes,"Tested, and in the expected range",1502,196,264
+street_counts,speed_plausible,doubtful,"Tested, and unusual: look at the value before using it",68,11,15
+street_counts,speed_plausible,yes,"Tested, and in the expected range",1420,187,249
+traffic_per_year,road_part,interchange,Link road of an interchange,5615,16332,0
+traffic_per_year,road_part,lanes at a junction,A part of the lanes at a junction,22,0,0
+traffic_per_year,road_part,main carriageway,"Main carriageway, the traffic on the road itself",13844,57773,0
+traffic_per_year,road_part,on or off ramp,Entry or exit slip road,13083,40192,0
+traffic_per_year,road_part,other,"Another part of the road, for example a crossing of the median",0,825,0
+traffic_per_year,road_part,ramp or link road,"Entry, exit or link road",5,741,0
+traffic_per_year,road_part,roundabout,Roundabout,0,2438,0
+traffic_per_year,heavy_definition,classes middle and heavy of the source,The classes middle and heavy of the source together,0,118868,0
+traffic_per_year,heavy_definition,goods vehicles,Goods vehicles,0,1186,0
+traffic_per_year,heavy_definition,heavy traffic of the source,Heavy traffic as the source defines it,0,0,10558
+traffic_per_year,heavy_definition,heavy vehicles and cars with a trailer,"Heavy vehicles and cars with a trailer, which the counter cannot tell apart",0,0,1141
+traffic_per_year,heavy_definition,vehicles longer than 5.6 m,"Vehicles longer than 5.6 m, long vans included",0,1769,0
+traffic_per_year,heavy_definition,vehicles longer than 6.9 m,Vehicles longer than 6.9 m,32425,0,0
+traffic_per_year,heavy_definition,vehicles over 3.5 t,Vehicles with a permitted mass over 3.5 t,0,0,30801
+traffic_per_year,directions,both,Both directions together,0,8563,43490
+traffic_per_year,directions,one,One direction,39178,119660,0
+traffic_per_year,directions,part of one direction,A part of the lanes of one direction,26,0,0
+traffic_per_year,basis,all days,Mean over all days,39088,128223,43490
+traffic_per_year,basis,days counted,Mean over the days with a count,116,0,0
+traffic_per_year,heavy_basis,all days,Mean over all days,32425,120403,42500
+traffic_per_year,heavy_basis,working days,Mean over the working days,0,1420,0
+traffic_per_year,method,corrected by the road manager,Value that the road manager corrected,0,17389,0
+traffic_per_year,method,derived from other counters by the road manager,Value that the road manager calculated from counters at other places,0,7954,0
+traffic_per_year,method,manual count,Vehicles counted by persons,0,0,4780
+traffic_per_year,method,model of the road manager,Value of a model of the road manager,0,28062,0
+traffic_per_year,method,observed,Value of a counter at the place,6751,74411,0
+traffic_per_year,method,"observed, calculated by the source",Value that the source calculated from its own counts,32453,0,0
+traffic_per_year,method,permanent counter,Value of a counter that works all year,0,0,33225
+traffic_per_year,method,"published by the road manager, kind of value not explained","Value of the road manager, who does not say whether it was counted or modelled",0,27,0
+traffic_per_year,method,published by the source,"Value of the source, which does not say how it was obtained",0,380,0
+traffic_per_year,method,temporary counter,Value of a counter that worked for a short time,0,0,5485
+traffic_per_year,heavy_method,corrected by the road manager,Value that the road manager corrected,0,13394,0
+traffic_per_year,heavy_method,derived from other counters by the road manager,Value that the road manager calculated from counters at other places,0,6472,0
+traffic_per_year,heavy_method,manual count,Vehicles counted by persons,0,0,4773
+traffic_per_year,heavy_method,model of the road manager,Value of a model of the road manager,0,57221,0
+traffic_per_year,heavy_method,observed,Value of a counter at the place,0,44329,0
+traffic_per_year,heavy_method,"observed, calculated by the source",Value that the source calculated from its own counts,32425,0,0
+traffic_per_year,heavy_method,permanent counter,Value of a counter that works all year,0,0,32242
+traffic_per_year,heavy_method,"published by the road manager, kind of value not explained","Value of the road manager, who does not say whether it was counted or modelled",0,27,0
+traffic_per_year,heavy_method,published by the source,"Value of the source, which does not say how it was obtained",0,380,0
+traffic_per_year,heavy_method,temporary counter,Value of a counter that worked for a short time,0,0,5485
+traffic_per_year,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",78,392,6
+traffic_per_year,value_plausible,no,"Tested, and not plausible: do not use the value",49,0,0
+traffic_per_year,value_plausible,yes,"Tested, and in the expected range",39040,122400,32592
+traffic_per_year,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",14,723,6
+traffic_per_year,heavy_plausible,yes,"Tested, and in the expected range",32411,120647,31648
+traffic_per_year,attention,fewer than nine months,The mean rests on fewer than nine months,447,0,0
+traffic_per_year,attention,further part of a section that has a row already,Second or later part of a census section: do not add the parts,0,0,3152
+traffic_per_year,attention,heavy vehicles of working days only,The heavy vehicles are a mean of the working days,0,1420,0
+traffic_per_year,attention,more than 60% heavy vehicles,"More than 60% of the vehicles are heavy, at a place with more than 500 vehicles",100,192,0
+traffic_per_year,attention,more than twice above or below the years before and after,The value is more than twice or less than half of the years around it,15,81,5
+traffic_per_year,attention,one or two weeks of counting,The mean rests on one or two weeks,38,0,0
+traffic_per_year,attention,part of the lanes,The counter covers a part of the lanes,26,0,0
+traffic_per_year,attention,the two directions differ by more than a factor of 1.7,One direction has more than 1.7 times the volume of the other,130,770,0
+traffic_per_year,series,2012 to 2015,Years of INWEVA with the same network and method: compare values inside this group only,0,30637,0
+traffic_per_year,series,2016 to 2019,Years of INWEVA with the same network and method: compare values inside this group only,0,34799,0
+traffic_per_year,series,2020 to 2023,Years of INWEVA with the same network and method: compare values inside this group only,0,35547,0
+traffic_per_year,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,17318,0
+traffic_per_year,in_latest_network,no,The section is not in the network of 2025,0,22186,0
+traffic_per_year,in_latest_network,yes,The section is in the network of 2025,0,96115,0
+traffic_loads,counter_type,3+0,not explained by the source,,,17
+traffic_loads,counter_type,5+1,Counter that tells five classes of vehicles apart,,,1835
+traffic_loads,counter_type,6+1,not explained by the source,,,45
+traffic_loads,counter_type,8+1,Counter that tells eight classes of vehicles apart,,,29735
+traffic_loads,counter_type,1,Counter that gives all vehicles only,,,96
+traffic_loads,counter_type,2,Counter that tells only cars from vehicles like lorries; cars with a trailer count as heavy,,,1180
+crash_segments,rule,junction,The crash is placed on a junction; no segment is chosen,0,268986,
+crash_segments,rule,number,The source gives the number of the segment and its line passes within 25 m,0,485019,
+crash_segments,rule,"number, far",The source gives the number of the segment and its line is more than 25 m away,0,348,
+crash_segments,rule,old number,The number is gone and one present segment covers the old line,0,50003,
+crash_segments,rule,"old number, split",The old segment is now several: the nearest to its middle is given,0,59947,
+crash_segments,rule,one line,The nearest segment is clearly nearer than the next one,103509,64458,
+crash_segments,rule,one road,Several segments of the same road lie as near: the nearest is given,39962,14277,
+crash_segments,rule,several roads,Segments of several roads lie as near: the nearest is given and the road is not certain,104256,1114,
+crash_segments,certain,no,"The rule leaves a doubt: another segment is possible, or no segment was chosen",144218,344672,
+crash_segments,certain,yes,The rule gives one segment without a doubt about the road,103509,599480,
+count_site_segments,rule,drawn shape,The band that the source draws beside the carriageway runs along the segment,1183,0,
+count_site_segments,rule,one line,The nearest segment is clearly nearer than the next one,2165,4482,
+count_site_segments,rule,one road,Several segments of the same road lie as near: the nearest is given,463,1477,
+count_site_segments,rule,section list,The source lists the segments of the counting section,0,15587,
+count_site_segments,rule,several roads,Segments of several roads lie as near: the nearest is given and the road is not certain,95,125,
+count_site_segments,certain,no,"The rule leaves a doubt: another segment is possible, or no segment was chosen",558,1602,
+count_site_segments,certain,yes,The rule gives one segment without a doubt about the road,3348,20069,
+road_stretches,kind,lanes,Stretch with the same number of lanes,,9726,
+road_stretches,kind,"speed limit, day",Stretch with the same speed limit by day,,6330,
+road_stretches,kind,"speed limit, night",Stretch with the same speed limit in the evening and at night,,6418,
+road_stretches,kind,surface,Stretch with the same surface,,5968,
+road_stretches,side,left,Left side in the direction of the kilometre posts,,14196,
+road_stretches,side,middle,In the middle of the road,,4,
+road_stretches,side,right,Right side in the direction of the kilometre posts,,14242,
+road_stretches,carriageway_kind,bus lane,Lane or carriageway for buses,,27,
+road_stretches,carriageway_kind,collector road of an interchange,Carriageway beside the main one that collects entries and exits,,895,
+road_stretches,carriageway_kind,connection between carriageways,Connection between two carriageways of the same road,,4,
+road_stretches,carriageway_kind,direct link road,Link road of an interchange without a loop,,1145,
+road_stretches,carriageway_kind,entry slip road,Slip road onto the main carriageway,,5814,
+road_stretches,carriageway_kind,exit slip road,Slip road off the main carriageway,,8481,
+road_stretches,carriageway_kind,gore area,Marked area between two carriageways that meet or part,,2668,
+road_stretches,carriageway_kind,indirect link road,Link road of an interchange with a loop,,466,
+road_stretches,carriageway_kind,large roundabout,Large roundabout,,49,
+road_stretches,carriageway_kind,main carriageway,Main carriageway of a road with separate carriageways,,6308,
+road_stretches,carriageway_kind,other link road,Link road of another form,,44,
+road_stretches,carriageway_kind,parking place with petrol station,Parking place with a petrol station,,904,
+road_stretches,carriageway_kind,reversible lane,Lane whose direction changes with the time,,25,
+road_stretches,carriageway_kind,road to or from a parking place,Road to or from a parking place along the motorway,,276,
+road_stretches,carriageway_kind,road to or from a petrol station,Road to or from a petrol station along the motorway,,266,
+road_stretches,carriageway_kind,roundabout,Roundabout,,62,
+road_stretches,carriageway_kind,semi-direct link road,Link road of an interchange with a turn over or under the other road,,647,
+road_stretches,carriageway_kind,short link road,Short link between two roads,,307,
+road_stretches,carriageway_kind,turbo roundabout,Roundabout with lanes that spiral outwards,,47,
+road_stretches,surface,block or stone paving,"Paving of concrete blocks, bricks or stones",,1,
+road_stretches,surface,cement concrete (CEBE),Cement concrete,,91,
+road_stretches,surface,dense asphalt concrete (DAB),Dense asphalt concrete,,2001,
+road_stretches,surface,porous asphalt (ZOAB),Porous asphalt that lets the water through,,3875,
+traffic_signs,sign_group,built-up area,Start or end of a built-up area,,53701,
+traffic_signs,sign_group,crossing,Crossing for pedestrians,,50246,
+traffic_signs,sign_group,cycle path,Cycle path or cycle and moped path,,193448,
+traffic_signs,sign_group,priority,"Priority road, give way or stop",,296085,
+traffic_signs,sign_group,roundabout,Roundabout,,21073,
+traffic_signs,sign_group,speed,Speed limit or advisory speed,,254859,
+traffic_signs,sign_group,warning,Warning of a danger,,133262,
+traffic_signs,sign_code,A1,"Netherlands, RVV 1990: speed limit",,156177,
+traffic_signs,sign_code,A2,"Netherlands, RVV 1990: end of speed limit",,70312,
+traffic_signs,sign_code,A3,"Netherlands, RVV 1990: speed limit on an electronic sign",,22524,
+traffic_signs,sign_code,A4,"Netherlands, RVV 1990: advisory speed",,5341,
+traffic_signs,sign_code,A5,"Netherlands, RVV 1990: end of advisory speed",,505,
+traffic_signs,sign_code,B1,"Netherlands, RVV 1990: priority road",,54775,
+traffic_signs,sign_code,B2,"Netherlands, RVV 1990: end of priority road",,2476,
+traffic_signs,sign_code,B3,"Netherlands, RVV 1990: priority at the next junction",,13830,
+traffic_signs,sign_code,B4,"Netherlands, RVV 1990: priority at the next junction, side road on the left",,13366,
+traffic_signs,sign_code,B5,"Netherlands, RVV 1990: priority at the next junction, side road on the right",,18637,
+traffic_signs,sign_code,B6,"Netherlands, RVV 1990: give way",,187971,
+traffic_signs,sign_code,B7,"Netherlands, RVV 1990: stop",,5030,
+traffic_signs,sign_code,D1,"Netherlands, RVV 1990: roundabout",,21073,
+traffic_signs,sign_code,G11,"Netherlands, RVV 1990: compulsory cycle path",,99455,
+traffic_signs,sign_code,G12,"Netherlands, RVV 1990: end of compulsory cycle path",,5320,
+traffic_signs,sign_code,G12a,"Netherlands, RVV 1990: cycle and moped path",,63978,
+traffic_signs,sign_code,G12b,"Netherlands, RVV 1990: end of cycle and moped path",,5453,
+traffic_signs,sign_code,G13,"Netherlands, RVV 1990: optional cycle path",,17251,
+traffic_signs,sign_code,G14,"Netherlands, RVV 1990: end of optional cycle path",,1991,
+traffic_signs,sign_code,H1,"Netherlands, RVV 1990: start of built-up area",,29058,
+traffic_signs,sign_code,H2,"Netherlands, RVV 1990: end of built-up area",,24643,
+traffic_signs,sign_code,J1,"Netherlands, RVV 1990: uneven road",,1775,
+traffic_signs,sign_code,J10,"Netherlands, RVV 1990: level crossing with barriers",,1343,
+traffic_signs,sign_code,J11,"Netherlands, RVV 1990: level crossing without barriers",,557,
+traffic_signs,sign_code,J12,"Netherlands, RVV 1990: level crossing, one track",,3725,
+traffic_signs,sign_code,J13,"Netherlands, RVV 1990: level crossing, two or more tracks",,2998,
+traffic_signs,sign_code,J14,"Netherlands, RVV 1990: tram",,502,
+traffic_signs,sign_code,J15,"Netherlands, RVV 1990: movable bridge",,2547,
+traffic_signs,sign_code,J16,"Netherlands, RVV 1990: road works",,3014,
+traffic_signs,sign_code,J17,"Netherlands, RVV 1990: road narrows",,4235,
+traffic_signs,sign_code,J18,"Netherlands, RVV 1990: road narrows on the right",,1497,
+traffic_signs,sign_code,J19,"Netherlands, RVV 1990: road narrows on the left",,717,
+traffic_signs,sign_code,J2,"Netherlands, RVV 1990: bend to the right",,3868,
+traffic_signs,sign_code,J20,"Netherlands, RVV 1990: slippery road",,1466,
+traffic_signs,sign_code,J21,"Netherlands, RVV 1990: children",,16240,
+traffic_signs,sign_code,J22,"Netherlands, RVV 1990: pedestrian crossing ahead",,1430,
+traffic_signs,sign_code,J23,"Netherlands, RVV 1990: pedestrians",,3532,
+traffic_signs,sign_code,J24,"Netherlands, RVV 1990: cyclists and mopeds",,19441,
+traffic_signs,sign_code,J25,"Netherlands, RVV 1990: loose chippings",,129,
+traffic_signs,sign_code,J26,"Netherlands, RVV 1990: quay or river bank",,241,
+traffic_signs,sign_code,J27,"Netherlands, RVV 1990: large wild animals",,3033,
+traffic_signs,sign_code,J28,"Netherlands, RVV 1990: cattle",,1390,
+traffic_signs,sign_code,J29,"Netherlands, RVV 1990: two-way traffic",,1629,
+traffic_signs,sign_code,J3,"Netherlands, RVV 1990: bend to the left",,3525,
+traffic_signs,sign_code,J30,"Netherlands, RVV 1990: low-flying aircraft",,124,
+traffic_signs,sign_code,J31,"Netherlands, RVV 1990: side wind",,171,
+traffic_signs,sign_code,J32,"Netherlands, RVV 1990: traffic lights",,4000,
+traffic_signs,sign_code,J33,"Netherlands, RVV 1990: queues",,161,
+traffic_signs,sign_code,J34,"Netherlands, RVV 1990: accident",,5,
+traffic_signs,sign_code,J36,"Netherlands, RVV 1990: ice or snow",,338,
+traffic_signs,sign_code,J37,"Netherlands, RVV 1990: danger, see the plate under the sign",,20262,
+traffic_signs,sign_code,J38,"Netherlands, RVV 1990: speed hump",,12238,
+traffic_signs,sign_code,J39,"Netherlands, RVV 1990: retractable bollard",,939,
+traffic_signs,sign_code,J4,"Netherlands, RVV 1990: bends, the first to the right",,1335,
+traffic_signs,sign_code,J5,"Netherlands, RVV 1990: bends, the first to the left",,1359,
+traffic_signs,sign_code,J6,"Netherlands, RVV 1990: steep climb",,58,
+traffic_signs,sign_code,J7,"Netherlands, RVV 1990: steep descent",,63,
+traffic_signs,sign_code,J8,"Netherlands, RVV 1990: dangerous junction",,8706,
+traffic_signs,sign_code,J9,"Netherlands, RVV 1990: roundabout ahead",,4669,
+traffic_signs,sign_code,L2,"Netherlands, RVV 1990: pedestrian crossing",,50246,
+traffic_signs,sign,accident,Sign: accident,,5,
+traffic_signs,sign,advisory speed,Sign: advisory speed,,5341,
+traffic_signs,sign,bend to the left,Sign: bend to the left,,3525,
+traffic_signs,sign,bend to the right,Sign: bend to the right,,3868,
+traffic_signs,sign,"bends, the first to the left","Sign: bends, the first to the left",,1359,
+traffic_signs,sign,"bends, the first to the right","Sign: bends, the first to the right",,1335,
+traffic_signs,sign,cattle,Sign: cattle,,1390,
+traffic_signs,sign,children,Sign: children,,16240,
+traffic_signs,sign,compulsory cycle path,Sign: compulsory cycle path,,99455,
+traffic_signs,sign,cycle and moped path,Sign: cycle and moped path,,63978,
+traffic_signs,sign,cyclists and mopeds,Sign: cyclists and mopeds,,19441,
+traffic_signs,sign,"danger, see the plate under the sign","Sign: danger, see the plate under the sign",,20262,
+traffic_signs,sign,dangerous junction,Sign: dangerous junction,,8706,
+traffic_signs,sign,end of advisory speed,Sign: end of advisory speed,,505,
+traffic_signs,sign,end of built-up area,Sign: end of built-up area,,24643,
+traffic_signs,sign,end of compulsory cycle path,Sign: end of compulsory cycle path,,5320,
+traffic_signs,sign,end of cycle and moped path,Sign: end of cycle and moped path,,5453,
+traffic_signs,sign,end of optional cycle path,Sign: end of optional cycle path,,1991,
+traffic_signs,sign,end of priority road,Sign: end of priority road,,2476,
+traffic_signs,sign,end of speed limit,Sign: end of speed limit,,70312,
+traffic_signs,sign,give way,Sign: give way,,187971,
+traffic_signs,sign,ice or snow,Sign: ice or snow,,338,
+traffic_signs,sign,large wild animals,Sign: large wild animals,,3033,
+traffic_signs,sign,level crossing with barriers,Sign: level crossing with barriers,,1343,
+traffic_signs,sign,level crossing without barriers,Sign: level crossing without barriers,,557,
+traffic_signs,sign,"level crossing, one track","Sign: level crossing, one track",,3725,
+traffic_signs,sign,"level crossing, two or more tracks","Sign: level crossing, two or more tracks",,2998,
+traffic_signs,sign,loose chippings,Sign: loose chippings,,129,
+traffic_signs,sign,low-flying aircraft,Sign: low-flying aircraft,,124,
+traffic_signs,sign,movable bridge,Sign: movable bridge,,2547,
+traffic_signs,sign,optional cycle path,Sign: optional cycle path,,17251,
+traffic_signs,sign,pedestrian crossing,Sign: pedestrian crossing,,50246,
+traffic_signs,sign,pedestrian crossing ahead,Sign: pedestrian crossing ahead,,1430,
+traffic_signs,sign,pedestrians,Sign: pedestrians,,3532,
+traffic_signs,sign,priority at the next junction,Sign: priority at the next junction,,13830,
+traffic_signs,sign,"priority at the next junction, side road on the left","Sign: priority at the next junction, side road on the left",,13366,
+traffic_signs,sign,"priority at the next junction, side road on the right","Sign: priority at the next junction, side road on the right",,18637,
+traffic_signs,sign,priority road,Sign: priority road,,54775,
+traffic_signs,sign,quay or river bank,Sign: quay or river bank,,241,
+traffic_signs,sign,queues,Sign: queues,,161,
+traffic_signs,sign,retractable bollard,Sign: retractable bollard,,939,
+traffic_signs,sign,road narrows,Sign: road narrows,,4235,
+traffic_signs,sign,road narrows on the left,Sign: road narrows on the left,,717,
+traffic_signs,sign,road narrows on the right,Sign: road narrows on the right,,1497,
+traffic_signs,sign,road works,Sign: road works,,3014,
+traffic_signs,sign,roundabout,Sign: roundabout,,21073,
+traffic_signs,sign,roundabout ahead,Sign: roundabout ahead,,4669,
+traffic_signs,sign,side wind,Sign: side wind,,171,
+traffic_signs,sign,slippery road,Sign: slippery road,,1466,
+traffic_signs,sign,speed hump,Sign: speed hump,,12238,
+traffic_signs,sign,speed limit,Sign: speed limit,,156177,
+traffic_signs,sign,speed limit on an electronic sign,Sign: speed limit on an electronic sign,,22524,
+traffic_signs,sign,start of built-up area,Sign: start of built-up area,,29058,
+traffic_signs,sign,steep climb,Sign: steep climb,,58,
+traffic_signs,sign,steep descent,Sign: steep descent,,63,
+traffic_signs,sign,stop,Sign: stop,,5030,
+traffic_signs,sign,traffic lights,Sign: traffic lights,,4000,
+traffic_signs,sign,tram,Sign: tram,,502,
+traffic_signs,sign,two-way traffic,Sign: two-way traffic,,1629,
+traffic_signs,sign,uneven road,Sign: uneven road,,1775,
+traffic_signs,zone,code ZH of the source,not explained by the source,,6013,
+traffic_signs,zone,code ZO of the source,not explained by the source,,4223,
+traffic_signs,zone,end,End of a zone,,67741,
+traffic_signs,zone,start,Start of a zone,,102239,
+traffic_signs,exemption,yes,A plate under the sign names an exemption,,1413,
+traffic_signs,above_road,no,The sign stands beside the road,,982361,
+traffic_signs,above_road,yes,The sign hangs above the road,,20313,
+traffic_signs,travel_direction,against the line,From the last to the first point of the line,,344011,
+traffic_signs,travel_direction,along the line,From the first to the last point of the line,,498443,
+traffic_signs,validated,no,The source does not mark the sign as validated,,976627,
+traffic_signs,validated,yes,The source marks the sign as validated,,26047,
+road_segments,road_class,bridleway,Path for riders,0,14,
+road_segments,road_class,cycle and moped path,Path for cyclists and moped riders,0,92085,
+road_segments,road_class,cycle path,Path for cyclists,0,193074,
+road_segments,road_class,cycle street,Street where cyclists are the main users and cars are guests,0,4306,
+road_segments,road_class,expressway,Road for fast motor traffic that is not a motorway,0,4851,
+road_segments,road_class,footpath,Path for pedestrians,0,40614,
+road_segments,road_class,local road,Road for local traffic,0,122727,
+road_segments,road_class,motorway,Road with the legal status of a motorway,3997,12796,
+road_segments,road_class,public transport lane,Lane or road for public transport,0,5797,
+road_segments,road_class,regional road,Road that links towns and gives access to the main roads,3255,64567,
+road_segments,road_class,residential yard,Residential area with priority for pedestrians and a very low speed,6659,43291,
+road_segments,road_class,ring road,Ring road of a town,530,0,
+road_segments,road_class,service area,Road on a service area or parking place,0,21059,
+road_segments,road_class,street,Street in a built-up area,0,769988,
+road_segments,road_class,unpaved road,Road without a paved surface,0,24464,
+road_segments,road_class,urban main road,Main road inside a town,0,179025,
+road_segments,manager_type,municipality,Municipality,496619,1550389,
+road_segments,manager_type,other,Another manager; in the crashes the code T of the source,4720,14803,
+road_segments,manager_type,private,Private manager; the road can be open to the public,49711,0,
+road_segments,manager_type,province,Province,243,71715,
+road_segments,manager_type,region,Region,85583,0,
+road_segments,manager_type,state,State,28,20461,
+road_segments,manager_type,water authority,Water board or manager of a waterway,0,19222,
+road_segments,speed_basis,"derived by the source, no sign named","Flanders: limit without a named sign, for example a general rule",153223,0,
+road_segments,speed_basis,"derived by the source, sign C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,19296,0,
+road_segments,speed_basis,"derived by the source, sign F1",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,2970,0,
+road_segments,speed_basis,"derived by the source, sign F111",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,10969,0,
+road_segments,speed_basis,"derived by the source, sign F12a",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,6183,0,
+road_segments,speed_basis,"derived by the source, sign F1a",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,149619,0,
+road_segments,speed_basis,"derived by the source, sign F1b",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,5535,0,
+road_segments,speed_basis,"derived by the source, sign F4a",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,91577,0,
+road_segments,speed_basis,"derived by the source, sign F5",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,3651,0,
+road_segments,speed_basis,"derived by the source, sign F99a",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,653,0,
+road_segments,speed_basis,"derived by the source, sign F99b",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,81,0,
+road_segments,speed_basis,"derived by the source, sign F99c",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,3503,0,
+road_segments,speed_basis,"derived by the source, sign Z",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,5437,0,
+road_segments,speed_basis,"derived by the source, sign ZC21-C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,349,0,
+road_segments,speed_basis,"derived by the source, sign ZC21-C43T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,35,0,
+road_segments,speed_basis,"derived by the source, sign ZC21T-C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,434,0,
+road_segments,speed_basis,"derived by the source, sign ZC23-C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,106,0,
+road_segments,speed_basis,"derived by the source, sign ZC23-C43T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,63,0,
+road_segments,speed_basis,"derived by the source, sign ZC23T-C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,4,0,
+road_segments,speed_basis,"derived by the source, sign ZC3-C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,17,0,
+road_segments,speed_basis,"derived by the source, sign ZC3-C43T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,2,0,
+road_segments,speed_basis,"derived by the source, sign ZC43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,70549,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-C21",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,513,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-C21T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,25,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-C23",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,186,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-C3",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,7,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-E1T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,26,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-E9aT",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,12,0,
+road_segments,speed_basis,"derived by the source, sign ZC43-ZC21T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,13,0,
+road_segments,speed_basis,"derived by the source, sign ZC43C21T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,80,0,
+road_segments,speed_basis,"derived by the source, sign ZC43T",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,3423,0,
+road_segments,speed_basis,"derived by the source, sign ZE1-C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,75,0,
+road_segments,speed_basis,"derived by the source, sign ZE9aT/C43",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,1,0,
+road_segments,speed_basis,"derived by the source, sign ZF111",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,2034,0,
+road_segments,speed_basis,"derived by the source, sign zc43t",Flanders: limit that AWV derives from the traffic sign with this code; Z stands for a zone,1,0,
+road_segments,speed_basis,limit of the older number of the road,"Flanders: the road has a new number in the Wegenregister, for which AWV gives no limit yet; the limit is that of the older number at the same place",1739,0,
+road_segments,speed_basis,reliability 100% in the source,Netherlands: the source calls the limit fully reliable,0,1210707,
+road_segments,speed_basis,reliability 50% in the source,Netherlands: the source calls the limit half reliable,0,84853,
+road_segments,speed_basis,stated by the source,The source gives the limit without a basis,3355,0,
+road_segments,built_up_area,no,The segment lies outside built-up areas,266439,423713,
+road_segments,built_up_area,partly,Netherlands: less than half of the length lies in a built-up area,0,25447,
+road_segments,built_up_area,yes,"The segment lies in a built-up area, in the Netherlands with at least half of its length",265850,1227430,
+road_segments,width_quality,less reliable,The source calls the width less reliable,0,34644,
+road_segments,width_quality,reliable,The source calls the width reliable,0,124762,
+road_segments,width_quality,very reliable,The source calls the width very reliable,0,1000956,
+road_segments,guard_rail,median,Guard rail in the median,0,5375,
+road_segments,guard_rail,median and outer verge,Guard rails in the median and in the outer verge,0,1105,
+road_segments,guard_rail,outer verge,Guard rail in the outer verge,0,4338,
+road_segments,separate_carriageways,no,The road has one carriageway,548487,0,
+road_segments,separate_carriageways,yes,The road has separate carriageways,38261,0,
+road_segments,speed_plausible,no,"Tested, and not possible for this road: do not use the value",1745,8,
+road_segments,speed_plausible,yes,"Tested, and possible for this road",525972,1250535,
+road_segments,width_plausible,no,"Tested, and not possible for this road: do not use the value",134,1547,
+road_segments,width_plausible,yes,"Tested, and possible for this road",79305,979011,
+road_segments,limits_plausible,no,"Tested, and not possible for this road: do not use the value",0,18,
+road_segments,limits_plausible,yes,"Tested, and possible for this road",0,7499,
+road_segments,carriageway_kind,air traffic,Area for air traffic,0,10,
+road_segments,carriageway_kind,bicycle ferry,Ferry for cyclists,0,279,
+road_segments,carriageway_kind,bridleway,Path for riders,0,30,
+road_segments,carriageway_kind,bus lane,Lane or carriageway for buses,0,5976,
+road_segments,carriageway_kind,car ferry,Ferry for cars,0,131,
+road_segments,carriageway_kind,car pool parking,Parking place for car pooling,0,395,
+road_segments,carriageway_kind,carriageway,Carriageway of a road without separate carriageways,0,1129287,
+road_segments,carriageway_kind,collector road of an interchange,Carriageway beside the main one that collects entries and exits,0,781,
+road_segments,carriageway_kind,connection between carriageways,Connection between two carriageways of the same road,0,1847,
+road_segments,carriageway_kind,cycle path,Path for cyclists,0,323034,
+road_segments,carriageway_kind,direct link road,Link road of an interchange without a loop,0,436,
+road_segments,carriageway_kind,emergency crossing of the median,Crossing of the median for emergencies,0,78,
+road_segments,carriageway_kind,entry slip road,Slip road onto the main carriageway,0,3151,
+road_segments,carriageway_kind,exit slip road,Slip road off the main carriageway,0,3490,
+road_segments,carriageway_kind,footpath,Path for pedestrians,0,44203,
+road_segments,carriageway_kind,gore area,Marked area between two carriageways that meet or part,0,4282,
+road_segments,carriageway_kind,indirect link road,Link road of an interchange with a loop,0,148,
+road_segments,carriageway_kind,intermediate carriageway,Carriageway between two main carriageways,0,166,
+road_segments,carriageway_kind,large roundabout,Large roundabout,0,328,
+road_segments,carriageway_kind,main carriageway,Main carriageway of a road with separate carriageways,0,38010,
+road_segments,carriageway_kind,other link road,Link road of another form,0,1288,
+road_segments,carriageway_kind,parallel road,Road beside a main road that gives access to the places along it,0,20955,
+road_segments,carriageway_kind,park and ride,Parking place with a link to public transport,0,437,
+road_segments,carriageway_kind,parking place,Parking place,0,23153,
+road_segments,carriageway_kind,parking place with petrol station,Parking place with a petrol station,0,1387,
+road_segments,carriageway_kind,pedestrian area,Area for pedestrians,0,4764,
+road_segments,carriageway_kind,pedestrian ferry,Ferry for pedestrians,0,128,
+road_segments,carriageway_kind,public transport lane,Lane or carriageway for public transport,0,157,
+road_segments,carriageway_kind,residential yard,Residential area with priority for pedestrians,0,36092,
+road_segments,carriageway_kind,reversible lane,Lane whose direction changes with the time,0,14,
+road_segments,carriageway_kind,road to or from a parking place,Road to or from a parking place along the motorway,0,493,
+road_segments,carriageway_kind,road to or from a petrol station,Road to or from a petrol station along the motorway,0,534,
+road_segments,carriageway_kind,roundabout,Roundabout,0,27415,
+road_segments,carriageway_kind,semi-direct link road,Link road of an interchange with a turn over or under the other road,0,244,
+road_segments,carriageway_kind,short link road,Short link between two roads,0,110,
+road_segments,carriageway_kind,turbo roundabout,Roundabout with lanes that spiral outwards,0,3357,
+road_segments,one_way,no,Motor traffic may use the segment in both directions,26216,1273921,
+road_segments,one_way,yes,Motor traffic may use the segment in one direction only,3881,337639,
+road_segments,travel_direction,against the line,From the last to the first point of the line,33,329,
+road_segments,travel_direction,along the line,From the first to the last point of the line,3848,337310,
+road_segments,travel_direction,both,Both directions,26216,1273921,
+road_segments,km_direction,ascending,Direction in which the kilometres increase,5849,31862,
+road_segments,km_direction,descending,Direction in which the kilometres decrease,676,25864,
+road_segments,road_type,entrance of a car park or service,Entrance or exit of a car park or of a service area,5339,0,
+road_segments,road_type,ferry,Crossing by ferry,2,0,
+road_segments,road_type,foot or cycle path,Path for pedestrians or cyclists that is no part of a road for motor traffic,305,0,
+road_segments,road_type,maintenance road,"Road for the maintenance of the road or the waterway, not for general traffic",876,0,
+road_segments,road_type,motorway,Road with the legal status of a motorway,1253,0,
+road_segments,road_type,parallel road,Road beside a main road that gives access to the places along it,255,0,
+road_segments,road_type,roundabout,Carriageway of a roundabout,8060,0,
+road_segments,road_type,"separate carriageways, no motorway",Road with separate carriageways that is not a motorway,36875,0,
+road_segments,road_type,service road,Road beside a main road that serves the adjoining plots,2814,0,
+road_segments,road_type,single carriageway,Road with one carriageway,548487,0,
+road_segments,road_type,slip road,"Entry, exit or link road of an interchange or junction",3816,0,
+road_segments,road_type,special traffic situation,"Place with a special layout that is neither a road section nor a roundabout, as classed by the register",189,0,
+road_segments,road_type,traffic square,Square with a special traffic layout,51,0,
+road_segments,road_type,tramway,Track for trams only,2,0,
+road_segments,road_type,unpaved road,Road without a paved surface,426,0,
+road_segments,functional_class,European main road,Highest class of the Flemish road categories: links of European importance,3295,0,
+road_segments,functional_class,Flemish main road,Second class of the Flemish road categories: links between the regions of Flanders,2262,0,
+road_segments,functional_class,interlocal road,Road that links municipalities or parts of them,33885,0,
+road_segments,functional_class,local access road,Road that gives access to the plots along it,507846,0,
+road_segments,functional_class,local distributor road,Road that collects the traffic of an area,28982,0,
+road_segments,functional_class,local road,Road for local traffic,1,0,
+road_segments,functional_class,regional road,Road that links towns and gives access to the main roads,12737,0,
+road_segments,access,in some seasons,Open in some seasons only,3,0,
+road_segments,access,no entry,Entry is not allowed,114,0,
+road_segments,access,not possible,The road cannot be reached,25,0,
+road_segments,access,private,Private road,11332,0,
+road_segments,access,public,Public road,597291,0,
+road_segments,access,toll,Road with a toll,12,0,
+transport_routes,network,"cranes, 108 t",Network for cranes up to 108 t,27756,,
+transport_routes,network,"exceptional transport, 120 t",Network for exceptional transport up to 120 t,24723,,
+transport_routes,network,"exceptional transport, 90 t",Network for exceptional transport up to 90 t,36789,,
+transport_routes,network,"exceptional transport, motorway network",Motorways in the network for exceptional transport,8894,,
+transport_routes,network,long goods vehicles,Network for longer and heavier goods vehicles; in Flanders route_status says whether the road is open to them,9698,,
+transport_routes,network,main network of regional roads,Wallonia: main network of regional roads,1515,,
+transport_routes,network,network with a charge per kilometre for goods vehicles,Wallonia: roads with a charge per kilometre for goods vehicles,1668,,
+transport_routes,route_status,access route,Route from the base network to a site,6114,,
+transport_routes,route_status,base network,Open to long goods vehicles,2629,,
+transport_routes,route_status,prohibited,Not open to long goods vehicles,38,,
+transport_routes,extra_restriction,height,The height is restricted further,76,,
+transport_routes,extra_restriction,mass,The mass is restricted further,96,,
+transport_routes,extra_restriction,other,"Another restriction, see remark",10,,
+transport_routes,extra_restriction,speed,The speed is restricted further,3,,
+transport_routes,extra_restriction,time or place,The time of day or the place on the road is restricted further,9,,
+transport_routes,extra_restriction,width,The width is restricted further,743,,
+transport_routes,road_type,maintenance road,"Road for the maintenance of the road or the waterway, not for general traffic",25,,
+transport_routes,road_type,motorway,Road with the legal status of a motorway,3701,,
+transport_routes,road_type,municipal road,Road of a municipality,5465,,
+transport_routes,road_type,parallel road,Road beside a main road that gives access to the places along it,155,,
+transport_routes,road_type,regional road,Road of the region or the province,22203,,
+transport_routes,road_type,ring road,Ring road with an R number,993,,
+transport_routes,road_type,roundabout,Carriageway of a roundabout,4377,,
+transport_routes,road_type,"separate carriageways, no motorway",Road with separate carriageways that is not a motorway,31421,,
+transport_routes,road_type,service road,Road beside a main road that serves the adjoining plots,425,,
+transport_routes,road_type,single carriageway,Road with one carriageway,28759,,
+transport_routes,road_type,slip road,"Entry, exit or link road of an interchange or junction",1532,,
+transport_routes,road_type,special traffic situation,"Place with a special layout that is neither a road section nor a roundabout, as classed by the register",18,,
+transport_routes,mass_rule,legal mass only,The network gives no permit for a larger mass than the legal one,8894,,
+transport_routes,mass_rule,up to 108 t,The network allows up to 108 t,27756,,
+transport_routes,mass_rule,up to 120 t,The network allows up to 120 t,24723,,
+transport_routes,mass_rule,up to 90 t,The network allows up to 90 t,36789,,
+cycle_paths,side,left,Left side in the direction of the kilometre posts,134,,
+cycle_paths,side,middle,In the middle of the road,69,,
+cycle_paths,side,right,Right side in the direction of the kilometre posts,55275,,
+cycle_paths,path_type,next to the carriageway,Cycle path that touches the carriageway at the same level,14872,,
+cycle_paths,path_type,"next to the carriageway, raised",Cycle path that touches the carriageway and lies higher,7227,,
+cycle_paths,path_type,no cycle path,There is no cycle path on this section,4751,,
+cycle_paths,path_type,separate from the carriageway,Cycle path with a verge or another strip between it and the carriageway,33379,,
+cycle_paths,raised,no,The path is not higher than the carriageway,33346,,
+cycle_paths,raised,yes,The path is higher than the carriageway,22132,,
+cycle_paths,surface,asphalt,Asphalt; the source gives no kind,19159,,
+cycle_paths,surface,block or stone paving,"Paving of concrete blocks, bricks or stones",9272,,
+cycle_paths,surface,concrete,Concrete; the source gives no kind,23766,,
+cycle_paths,surface,thin surface layer,Thin layer such as a surface dressing or a slurry,3194,,
+cycle_paths,surface,unbound,"Gravel, crushed stone or another surface without a binder",10,,
+cycle_paths,surface_detail,Andere,Another surface,46,,
+cycle_paths,surface_detail,Antisliplaag,Anti-skid layer,2,,
+cycle_paths,surface_detail,Asfaltbeton,Asphalt concrete,4446,,
+cycle_paths,surface_detail,Bestrijking,Surface dressing,881,,
+cycle_paths,surface_detail,Betonstraatstenen,Concrete paving blocks,8347,,
+cycle_paths,surface_detail,Betontegels,Concrete tiles,558,,
+cycle_paths,surface_detail,Dolomietverharding,Unbound dolomite,9,,
+cycle_paths,surface_detail,Doorgaand gewapend platenbeton,Continuously reinforced concrete,4142,,
+cycle_paths,surface_detail,Gebakken straatstenen,Clay paving bricks,177,,
+cycle_paths,surface_detail,Gekleurd platenbeton,Coloured concrete slabs,9287,,
+cycle_paths,surface_detail,Gemengd,Mixed surface,7,,
+cycle_paths,surface_detail,Gietasfalt,Mastic asphalt,18,,
+cycle_paths,surface_detail,Grijs platenbeton,Grey concrete slabs,8322,,
+cycle_paths,surface_detail,Keien,Setts,9,,
+cycle_paths,surface_detail,Mozaikkeien,Small mosaic setts,28,,
+cycle_paths,surface_detail,Onbekend,Unknown,3,,
+cycle_paths,surface_detail,Slemlaag,Slurry surfacing,2028,,
+cycle_paths,surface_detail,Spitmastiekasfalt,Stone mastic asphalt,1300,,
+cycle_paths,surface_detail,Steenslag,Crushed stone,1,,
+cycle_paths,surface_detail,Zeer open asfalt,Porous asphalt,9,,
+cycle_paths,two_way,no,The path is used in one direction,47028,,
+cycle_paths,two_way,yes,The path is used in both directions,8450,,
+cycle_path_condition,measure,evenness,Survey of the evenness of the surface,113555,,
+cycle_path_condition,measure,layout,Assessment of the width and of the distance to the carriageway,22507,,
+cycle_path_condition,evenness_class,1,Best of five classes of evenness,15338,,
+cycle_path_condition,evenness_class,2,Second of five classes of evenness,38393,,
+cycle_path_condition,evenness_class,3,Third of five classes of evenness,31653,,
+cycle_path_condition,evenness_class,4,Fourth of five classes of evenness,18036,,
+cycle_path_condition,evenness_class,5,Worst of five classes of evenness,10135,,
+cycle_path_condition,layout_score,1,Best of five scores,3909,,
+cycle_path_condition,layout_score,2,Second of five scores,5524,,
+cycle_path_condition,layout_score,3,Third of five scores,3415,,
+cycle_path_condition,layout_score,4,Fourth of five scores,5621,,
+cycle_path_condition,layout_score,5,Worst of five scores,4038,,
+cycle_path_condition,width_score,1,Best of five scores,8471,,
+cycle_path_condition,width_score,2,Second of five scores,7835,,
+cycle_path_condition,width_score,3,Third of five scores,2870,,
+cycle_path_condition,width_score,4,Fourth of five scores,2780,,
+cycle_path_condition,width_score,5,Worst of five scores,551,,
+cycle_path_condition,buffer_score,1,Best of five scores,8485,,
+cycle_path_condition,buffer_score,2,Second of five scores,2858,,
+cycle_path_condition,buffer_score,3,Third of five scores,2728,,
+cycle_path_condition,buffer_score,4,Fourth of five scores,4766,,
+cycle_path_condition,buffer_score,5,Worst of five scores,3670,,
+cycle_path_condition,path_type,next to the carriageway,Cycle path that touches the carriageway at the same level,35088,,
+cycle_path_condition,path_type,"next to the carriageway, raised",Cycle path that touches the carriageway and lies higher,16214,,
+cycle_path_condition,path_type,separate from the carriageway,Cycle path with a verge or another strip between it and the carriageway,62253,,
+cycle_path_condition,surface,asphalt,Asphalt; the source gives no kind,33158,,
+cycle_path_condition,surface,block or stone paving,"Paving of concrete blocks, bricks or stones",18008,,
+cycle_path_condition,surface,concrete,Concrete; the source gives no kind,57059,,
+cycle_path_condition,surface,thin surface layer,Thin layer such as a surface dressing or a slurry,5254,,
+cycle_path_condition,surface,unbound,"Gravel, crushed stone or another surface without a binder",8,,
+cycle_path_condition,side,left,Left side in the direction of the kilometre posts,134,,
+cycle_path_condition,side,middle,In the middle of the road,24,,
+cycle_path_condition,side,right,Right side in the direction of the kilometre posts,135904,,
+road_features,kind,bus stop,Bus stop,0,86,
+road_features,kind,edge strip,Strip along the edge of the carriageway,0,643,
+road_features,kind,emergency bay,Bay for vehicles in an emergency,0,1018,
+road_features,kind,extra rush-hour lane,Extra lane that is open in rush hours only,0,15,
+road_features,kind,gore area,Marked area between two carriageways that meet or part,0,4834,
+road_features,kind,hard shoulder,Hard shoulder,0,9884,
+road_features,kind,interchange,Interchange of a motorway and another road,190,0,
+road_features,kind,junction,Junction at one level,3640,0,
+road_features,kind,median,Median between the carriageways,9572,0,
+road_features,kind,motorway interchange,Interchange of two motorways,270,0,
+road_features,kind,overtaking ban,Section with a ban on overtaking,0,201,
+road_features,kind,parking bay,Bay for parked vehicles,0,19,
+road_features,kind,pedestrian crossing,Pedestrian crossing,7244,0,
+road_features,kind,rush-hour lane,Hard shoulder that is open as a lane in rush hours,0,38,
+road_features,kind,safety barrier,Safety barrier,23579,2175,
+road_features,kind,section speed control,Section where the mean speed is measured,605,0,
+road_features,side,left,Left side in the direction of the kilometre posts,6462,8289,
+road_features,side,middle,In the middle of the road,25,0,
+road_features,side,right,Right side in the direction of the kilometre posts,17092,8449,
+road_features,material,concrete,Concrete; the source gives no kind,4009,39,
+road_features,material,steel,Steel,11921,104,
+road_features,material,timber,Timber,86,84,
+road_features,containment_level,H1,"EN 1317: higher containment, lowest of the H classes",2,0,
+road_features,containment_level,H2,EN 1317: higher containment,902,0,
+road_features,containment_level,H4b,EN 1317: very high containment,283,0,
+road_features,containment_level,N2,EN 1317: normal containment,146,0,
+road_features,working_width_class,W2,EN 1317: working width up to 0.8 m,26,0,
+road_features,working_width_class,W3,EN 1317: working width up to 1.0 m,64,0,
+road_features,working_width_class,W4,EN 1317: working width up to 1.3 m,611,0,
+road_features,working_width_class,W5,EN 1317: working width up to 1.7 m,363,0,
+road_features,working_width_class,W6,EN 1317: working width up to 2.1 m,253,0,
+road_features,impact_severity,A,EN 1317: lowest severity for the persons in the car,1050,0,
+road_features,impact_severity,B,EN 1317: second severity for the persons in the car,275,0,
+road_features,on_bridge,no,The source does not place the barrier on a bridge,2022,0,
+road_features,on_bridge,yes,The source places the barrier on a bridge,1225,0,
+road_features,paved,no,The median is not paved,4050,0,
+road_features,paved,yes,The median is paved,5280,0,
+road_features,status,cancelled,The object will not come,91,0,
+road_features,status,"delivered, not in operation",Installed and not in operation yet,52,0,
+road_features,status,in operation,In operation,165,0,
+road_features,status,in preparation,In preparation,20,0,
+road_features,status,on hold,The project is on hold,14,0,
+road_features,status,out of service,Out of service,11,0,
+road_features,status,planned,Works or object that is planned,19,0,
+road_features,status,preliminary study,In a preliminary study,122,0,
+road_features,status,under construction,Being built,25,0,
+structures,structure_kind,abutment,End support of a bridge,0,22,
+structures,structure_kind,aqueduct,Tunnel under a waterway or bridge that carries water,0,21,
+structures,structure_kind,bridge,Bridge,0,1172,
+structures,structure_kind,covered channel,Channel with a cover,0,24,
+structures,structure_kind,culvert,Pipe or box that leads water under the road,0,267,
+structures,structure_kind,cycle underpass,Underpass for cyclists,0,6,
+structures,structure_kind,fixed structure,"Structure without movable parts, as the source calls it",0,231,
+structures,structure_kind,foundation,Foundation of a structure,0,12,
+structures,structure_kind,kerb,Kerb of a structure,0,5,
+structures,structure_kind,lift tower,Tower with a lift,0,3,
+structures,structure_kind,lock,Lock of a waterway,0,5,
+structures,structure_kind,lock or weir,Lock or weir; the source does not tell them apart,0,2,
+structures,structure_kind,movable bridge,Bridge that opens for ships,0,112,
+structures,structure_kind,noise barrier,Barrier against traffic noise,0,7,
+structures,structure_kind,other structure,Structure of a kind without a class of its own,0,7,
+structures,structure_kind,pier,Support of a bridge between the abutments,0,87,
+structures,structure_kind,pile cap,Slab on top of foundation piles,0,9,
+structures,structure_kind,pipe bridge,Bridge that carries pipes,0,1,
+structures,structure_kind,retaining wall,Wall that holds back soil,0,6,
+structures,structure_kind,stairs,Stairs of a structure,0,2,
+structures,structure_kind,tunnel,Tunnel,0,333,
+structures,structure_kind,tunnel or culvert,Tunnel or culvert; the source does not tell them apart,0,1,
+structures,structure_kind,tunnel section,Section of a tunnel,191,0,
+structures,structure_kind,"underpass for pedestrians, cyclists or animals","Passage under a road for pedestrians, cyclists or animals",0,264,
+structures,structure_kind,viaduct,"Bridge over a road, a railway or land",0,5805,
+structures,structure_kind,wall,Wall of a structure,0,3,
+structures,structure_kind,wildlife crossing,Structure on which animals cross the road,0,115,
+structures,position,"entry, tunnel surface access ramp","Entry of the tunnel, ramp at the surface",61,0,
+structures,position,"entry, tunnel surface section","Entry of the tunnel, section at the surface",9,0,
+structures,position,"exit, tunnel surface access ramp","Exit of the tunnel, ramp at the surface",53,0,
+structures,position,"exit, tunnel surface section","Exit of the tunnel, section at the surface",11,0,
+structures,position,in the road,The structure lies in the road,0,3384,
+structures,position,over the road,The structure crosses over the road,0,3736,
+structures,position,tunnel surface section,Section of the road above the tunnel,57,0,
+structures,transport_mass_rule,"not allowed, structure not suitable",Exceptional transport may not use the structure,0,83,
+structures,transport_mass_rule,not possible for now because of maintenance,Exceptional transport is not possible during maintenance,0,6,
+structures,transport_mass_rule,"probably up to 100 t, advice of the province from 60 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,57,
+structures,transport_mass_rule,up to 100 t with axle distance of at least 1.36 m and axle load of at most 10 t,"Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,457,
+structures,transport_mass_rule,"up to 50 t, advice of the province from 50 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,63,
+section_volume_segments,rule,beside the line,Another segment beside the line; the road was laid out anew or the line is rough,281,,
+section_volume_segments,rule,on the line,"The segment lies on the line of the section, up to 5 m from it",36020,,
+section_volume_segments,rule,other carriageway,The segment is the carriageway beside the line: the source draws a road with separate carriageways once,12965,,
+section_volume_segments,certain,no,"The rule leaves a doubt: another segment is possible, or no segment was chosen",14700,,
+section_volume_segments,certain,yes,The rule gives one segment without a doubt about the road,34566,,
+section_volume_segments,main_section,no,Another section runs along more of the segment,8984,,
+section_volume_segments,main_section,yes,The section runs along most of the segment: filter on it before a join,40282,,
+clusters/bridges,structure_group,bridge,"Bridge or viaduct, pipe culverts of the German statistics included",5738,6419,41462
+clusters/bridges,structure_group,other structure,"Structure that is none of the other groups, for example a noise barrier",0,0,47
+clusters/bridges,structure_group,tunnel or underpass,Tunnel or underpass,0,638,0
+clusters/bridges,structure_group,wildlife crossing,Structure on which animals cross the road,0,87,0
+clusters/bridges,structure_kind,bridge (kind not given),Bridge for which the source does not name the traffic,1053,0,0
+clusters/bridges,structure_kind,bridge at a road,Bridge that lies in or over a road; the source does not say which,3859,0,0
+clusters/bridges,structure_kind,bridge over a waterway,Fixed bridge over a waterway; the kind of traffic is not given,584,1556,1230
+clusters/bridges,structure_kind,canal bridge,Bridge that carries a canal,0,17,0
+clusters/bridges,structure_kind,foot or cycle bridge,Bridge for pedestrians or cyclists,73,458,1313
+clusters/bridges,structure_kind,movable bridge over a waterway,Bridge over a waterway that opens for ships; the kind of traffic is not given,4,1265,0
+clusters/bridges,structure_kind,movable road bridge,Road bridge that opens for ships,17,100,0
+clusters/bridges,structure_kind,noise barrier,Barrier against traffic noise,0,0,47
+clusters/bridges,structure_kind,pipe culvert,Germany: bridge of the federal statistics that is built as a pipe,0,0,1989
+clusters/bridges,structure_kind,rail bridge,Bridge for a railway,99,219,235
+clusters/bridges,structure_kind,road bridge,"Bridge for a road, also for road and rail together",49,2804,36695
+clusters/bridges,structure_kind,tunnel,Tunnel,0,201,0
+clusters/bridges,structure_kind,underpass,Passage under a road or railway,0,437,0
+clusters/bridges,structure_kind,wildlife crossing,Structure on which animals cross the road,0,87,0
+clusters/bridges,material,composite steel and concrete,Steel and concrete that act together,0,0,1161
+clusters/bridges,material,other,"Another material, or several",0,0,7
+clusters/bridges,material,prestressed concrete,Concrete with tensioned steel,0,0,16502
+clusters/bridges,material,reinforced concrete,Concrete with steel bars that are not tensioned,0,0,19182
+clusters/bridges,material,steel,Steel,0,0,2413
+clusters/bridges,material,stone,Stone or brick,0,0,571
+clusters/bridges,material,timber,Timber,0,0,101
+clusters/bridges,load_index,I,Traglastindex I: smallest gap to the required load level,0,0,8904
+clusters/bridges,load_index,II,"Traglastindex II: second of five classes, V has the largest gap to the required load level",0,0,14180
+clusters/bridges,load_index,III,"Traglastindex III: middle of five classes, V has the largest gap to the required load level",0,0,8769
+clusters/bridges,load_index,IV,"Traglastindex IV: fourth of five classes, V has the largest gap to the required load level",0,0,2341
+clusters/bridges,load_index,V,Traglastindex V: largest gap to the required load level,0,0,1908
+clusters/bridges,service_state,"demolished, by its name",The name in the waterway register says that the bridge is demolished,1,0,0
+clusters/bridges,service_state,in service,The structure is in use,0,0,38700
+clusters/bridges,service_state,"in service, extension planned","In use, and an extension is planned",0,0,48
+clusters/bridges,service_state,"in service, extension under way","In use, and an extension is being built",0,0,7
+clusters/bridges,service_state,"in service, reclassification in preparation","In use, and a change of the road class or of the owner is being prepared",0,0,5
+clusters/bridges,service_state,"in service, renewal planned","In use, and a renewal is planned",0,0,646
+clusters/bridges,service_state,"in service, renewal under way","In use, and the renewal is under way",0,0,20
+clusters/bridges,service_state,"in service, repair planned","In use, and a repair is planned",0,0,330
+clusters/bridges,service_state,"in service, repair under way","In use, and the repair is under way",0,0,97
+clusters/bridges,service_state,"measure finished, not in service yet",The works are finished and the structure is not in use yet,0,0,4
+clusters/bridges,service_state,"new, not in service yet",New structure that is not in use yet,0,0,7
+clusters/bridges,service_state,not in service,The structure is not in use,0,0,48
+clusters/bridges,service_state,"not in service, extension under way",Not in use while an extension is built,0,0,2
+clusters/bridges,service_state,"not in service, maintenance needed","Not in use, and maintenance is needed",0,0,12
+clusters/bridges,service_state,"not in service, maintenance under way",Not in use while maintenance is carried out,0,0,2
+clusters/bridges,service_state,"not in service, no maintenance needed","Not in use, and no maintenance is needed",0,0,1
+clusters/bridges,service_state,"not in service, renewal under way",Not in use while it is renewed,0,0,7
+clusters/bridges,service_state,"not in service, repair under way",Not in use while it is repaired,0,0,1
+clusters/bridges,service_state,planned,The structure is planned and not built,0,1,0
+clusters/bridges,service_state,ruined,The structure is a ruin,0,1,0
+clusters/bridges,service_state,under construction,The structure is being built,0,6,0
+clusters/bridges,restriction,closed to exceptional heavy transport,Heavy transport that needs a permit may not use the bridge,0,1,0
+clusters/bridges,restriction,"closed to motor traffic, renovation",Closed to motor traffic during a renovation,0,1,0
+clusters/bridges,restriction,closed to road traffic,Closed to all road traffic,0,5,0
+clusters/bridges,restriction,fewer lanes open,A part of the lanes is closed,0,4,0
+clusters/bridges,restriction,"fewer lanes open, speed limit",A part of the lanes is closed and a lower speed limit holds,0,1,0
+clusters/bridges,restriction,"fewer lanes open, speed limit, weight limit for heavy traffic","A part of the lanes is closed, and a lower speed limit and a weight limit hold",0,1,0
+clusters/bridges,restriction,"fewer lanes open, weight limit for heavy traffic",A part of the lanes is closed and a weight limit for heavy traffic holds,0,1,0
+clusters/bridges,restriction,restriction for heavy traffic,Germany: the field Sperrung SV is set; the source does not define it further,0,0,2822
+clusters/bridges,restriction,speed limit,A lower speed limit holds on the bridge,0,2,0
+clusters/bridges,restriction,weight limit for heavy traffic,A weight limit for heavy traffic holds,0,44,0
+clusters/bridges,restriction,"weight limit for heavy traffic, weight limit on the cycle path",A weight limit holds for heavy traffic and another on the cycle path,0,1,0
+clusters/bridges,strengthening,no recalculation and no strengthening needed,The bridge needs neither a recalculation nor a strengthening,0,0,335
+clusters/bridges,strengthening,"no recalculation needed, all strengthening completed",Strengthened completely without a recalculation,0,0,21
+clusters/bridges,strengthening,"no recalculation needed, immediate and short-term strengthening completed",The urgent strengthening is done without a recalculation,0,0,4
+clusters/bridges,strengthening,"no recalculation needed, part already replaced or removed",The part has been replaced or removed,0,0,24
+clusters/bridges,strengthening,"no recalculation needed, part downgraded",The part has been given a lower load class,0,0,5
+clusters/bridges,strengthening,"recalculated, all strengthening completed","Recalculated, and all strengthening is done",0,0,139
+clusters/bridges,strengthening,"recalculated, immediate and short-term strengthening completed","Recalculated, and the urgent strengthening is done",0,0,77
+clusters/bridges,strengthening,"recalculated, no strengthening needed","Recalculated, and no strengthening is needed",0,0,772
+clusters/bridges,strengthening,"recalculated, strengthening not planned yet",Recalculated; the strengthening is needed and not planned yet,0,0,339
+clusters/bridges,strengthening,"recalculated, strengthening planned","Recalculated, and the strengthening is planned",0,0,816
+clusters/bridges,strengthening,recalculation not planned yet,A recalculation is needed and not planned yet,0,0,908
+clusters/bridges,strengthening,recalculation ordered,The recalculation has been ordered,0,0,177
+clusters/bridges,strengthening,recalculation planned,The recalculation is planned,0,0,498
+clusters/bridges,strengthening,strengthening planned without recalculation,A strengthening is planned without a recalculation,0,0,601
+clusters/bridges,increased_inspection,yes,The structure is under increased inspection,0,98,0
+clusters/bridges,deferred_works,yes,Works on the structure are deferred,0,161,0
+clusters/bridges,planned_works,maintenance,Maintenance is planned,0,33,0
+clusters/bridges,planned_works,on the list of fixed bridges of the regional programme,Flanders: the bridge is on the list of fixed bridges of the regional programme,49,0,0
+clusters/bridges,planned_works,renewal,Renewal is planned,0,28,0
+clusters/bridges,condition_text,acceptable,Condition acceptable,6,0,0
+clusters/bridges,condition_text,good,Condition good,1,0,0
+clusters/bridges,condition_text,moderate,Condition moderate,7,0,0
+clusters/bridges,condition_text,poor,Condition poor,3,0,0
+clusters/bridges,condition_scale,"Zustandsnote, 1.0 to 4.0","Germany: condition mark of the inspections, 1.0 very good to 4.0 insufficient",0,0,39937
+clusters/bridges,condition_scale,"movable bridges, 1 to 4","Flanders: mark in the map layer of movable bridges, 1 good to 4 poor; the layer does not describe the method",17,0,0
+clusters/bridges,parts_elsewhere,yes,Parts with the same structure number lie in another cluster,0,0,252
+clusters/bridges,model_osm_category,motorway,OpenStreetMap: motorway,358,1229,6861
+clusters/bridges,model_osm_category,motorway_link,OpenStreetMap: slip road or link road of a motorway,112,292,789
+clusters/bridges,model_osm_category,primary,OpenStreetMap: main road between larger towns,329,524,8339
+clusters/bridges,model_osm_category,primary_link,OpenStreetMap: link road of a primary road,3,3,118
+clusters/bridges,model_osm_category,residential,OpenStreetMap: street in a residential area,267,262,768
+clusters/bridges,model_osm_category,secondary,OpenStreetMap: road between towns,399,613,2155
+clusters/bridges,model_osm_category,secondary_link,OpenStreetMap: link road of a secondary road,2,0,3
+clusters/bridges,model_osm_category,tertiary,OpenStreetMap: road between villages or districts,556,839,2013
+clusters/bridges,model_osm_category,tertiary_link,OpenStreetMap: link road of a tertiary road,0,0,3
+clusters/bridges,model_osm_category,trunk,OpenStreetMap: important road that is not a motorway,175,248,2581
+clusters/bridges,model_osm_category,trunk_link,OpenStreetMap: slip road or link road of a trunk road,12,22,347
+clusters/bridges,nearest_count_directions,both,Both directions together,0,356,10998
+clusters/bridges,nearest_count_directions,one,One direction,1998,3737,0
+clusters/bridges,nearest_short_count_quantity,motor vehicles in 12 hours,Motor vehicles counted from 7:00 to 19:00,356,60,20
+clusters/bridges,surface,asphalt,Asphalt; the source gives no kind,388,197,0
+clusters/bridges,surface,asphalt concrete (AC),Asphalt concrete,0,111,0
+clusters/bridges,surface,block or stone paving,"Paving of concrete blocks, bricks or stones",8,71,0
+clusters/bridges,surface,cement concrete (CEBE),Cement concrete,0,352,0
+clusters/bridges,surface,concrete,Concrete; the source gives no kind,32,0,0
+clusters/bridges,surface,dense asphalt concrete (DAB),Dense asphalt concrete,0,721,0
+clusters/bridges,surface,open asphalt concrete (OAB),Open asphalt concrete,0,2,0
+clusters/bridges,surface,porous asphalt (ZOAB),Porous asphalt that lets the water through,0,1192,0
+clusters/bridges,surface,stone mastic asphalt (SMA),Stone mastic asphalt,0,214,0
+clusters/bridges,surface,thin surface layer,Thin layer such as a surface dressing or a slurry,1,33,0
+clusters/bridges,last_works_status,executed,Works that are done,979,0,0
+clusters/bridges,last_works_status,listed as project,"Wallonia: the works are in a list of projects, without a state",8,0,0
+clusters/bridges,last_works_status,period over,Netherlands: the period of the works lies before the day of the download,0,14,0
+clusters/bridges,last_works_status,planned,The register still says planned after the first day: it is not certain that the works took place,95,0,0
+clusters/bridges,last_works_status,under way,Works that are under way,149,87,0
+clusters/bridges,over_waterway,yes,A waterway register has the bridge,790,3676,1756
+clusters/bridges,movable,no,The sources describe a fixed bridge only,769,2167,1754
+clusters/bridges,movable,yes,A source describes a movable part,21,1525,11
+clusters/bridges,manager_code,BEDR,not explained by the source,0,1,0
+clusters/bridges,manager_code,CD,not explained by the source,0,5,0
+clusters/bridges,manager_code,DBFM,"Netherlands: contract for design, building, finance and maintenance; the source does not name the company",0,87,0
+clusters/bridges,manager_code,GEEN,not explained by the source,0,2,0
+clusters/bridges,manager_code,GEM,Netherlands: municipality,0,121,0
+clusters/bridges,manager_code,MNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,99,0
+clusters/bridges,manager_code,MNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,307,0
+clusters/bridges,manager_code,NITW,not explained by the source,0,8,0
+clusters/bridges,manager_code,NNO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,213,0
+clusters/bridges,manager_code,NNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,179,0
+clusters/bridges,manager_code,ONN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,195,0
+clusters/bridges,manager_code,ONO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,208,0
+clusters/bridges,manager_code,ONZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,187,0
+clusters/bridges,manager_code,OV,not explained by the source,0,104,0
+clusters/bridges,manager_code,PART,not explained by the source,0,3,0
+clusters/bridges,manager_code,PROV,Netherlands: province,0,32,0
+clusters/bridges,manager_code,RIJK,not explained by the source,0,3,0
+clusters/bridges,manager_code,TBO,not explained by the source,0,23,0
+clusters/bridges,manager_code,WNNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,133,0
+clusters/bridges,manager_code,WNNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,305,0
+clusters/bridges,manager_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,350,0
+clusters/bridges,manager_code,WNZZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,207,0
+clusters/bridges,manager_code,WS,Netherlands: water authority,0,5,0
+clusters/bridges,manager_code,ZDN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,43,0
+clusters/bridges,manager_code,ZDZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,63,0
+clusters/bridges,manager_code,ZNM,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,268,0
+clusters/bridges,manager_code,ZNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,236,0
+clusters/bridges,manager_code,ZNZO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,289,0
+clusters/bridges,road_class,European main road,Highest class of the Flemish road categories: links of European importance,972,0,0
+clusters/bridges,road_class,Flemish main road,Second class of the Flemish road categories: links between the regions of Flanders,227,0,0
+clusters/bridges,road_class,interlocal road,Road that links municipalities or parts of them,410,0,0
+clusters/bridges,road_class,local access road,Road that gives access to the plots along it,2137,0,0
+clusters/bridges,road_class,local distributor road,Road that collects the traffic of an area,361,0,0
+clusters/bridges,road_class,regional road,Road that links towns and gives access to the main roads,302,0,0
+clusters/bridges,road_on_class,district road,Road of a district (K),0,0,1530
+clusters/bridges,road_on_class,"farm, forest or access road","Farm road, forest road or access road",0,0,2927
+clusters/bridges,road_on_class,federal road,Federal road (B),0,0,17738
+clusters/bridges,road_on_class,foot or cycle path,Path for pedestrians or cyclists,0,0,802
+clusters/bridges,road_on_class,motorway,Federal motorway (A),0,0,11498
+clusters/bridges,road_on_class,municipal road,Road of a municipality,0,0,2843
+clusters/bridges,road_on_class,other road,Road without one of the other classes,0,0,113
+clusters/bridges,road_on_class,state road,"Road of a federal state (L, S or St)",0,0,1603
+clusters/bridges,road_under_class,district road,Road of a district (K),0,0,1489
+clusters/bridges,road_under_class,"farm, forest or access road","Farm road, forest road or access road",0,0,4836
+clusters/bridges,road_under_class,federal road,Federal road (B),0,0,5711
+clusters/bridges,road_under_class,foot or cycle path,Path for pedestrians or cyclists,0,0,2597
+clusters/bridges,road_under_class,motorway,Federal motorway (A),0,0,7039
+clusters/bridges,road_under_class,municipal road,Road of a municipality,0,0,3406
+clusters/bridges,road_under_class,other road,Road without one of the other classes,0,0,206
+clusters/bridges,road_under_class,state road,"Road of a federal state (L, S or St)",0,0,1778
+clusters/bridges,crosses_from_name,railway,The name of the bridge names a railway,0,0,833
+clusters/bridges,crosses_from_name,water,"The name of the bridge names a river, a canal or another water",0,0,7665
+clusters/bridges,crosses_from_name,water and railway,The name of the bridge names a water and a railway,0,0,30
+clusters/bridges,type_class,arch of arch walls,Arch bridge made of arch-shaped walls,0,0,33
+clusters/bridges,type_class,arch with suspended deck,Arch bridge whose deck hangs from the arch,0,0,91
+clusters/bridges,type_class,arch with the deck on columns,Arch bridge whose deck stands on columns on the arch,0,0,165
+clusters/bridges,type_class,bascule bridge,Movable bridge whose deck turns upwards,0,0,3
+clusters/bridges,type_class,beam and slab bridge or grillage,"Deck of beams with a slab, or a grillage of beams",0,0,10056
+clusters/bridges,type_class,"beam bridge, central girder or trapezoidal slab",Beam bridge with one central girder or a slab of trapezoidal section,0,0,2139
+clusters/bridges,type_class,beam or slab bridge,Beam bridge or slab bridge; the source does not tell them apart,0,0,154
+clusters/bridges,type_class,box girder bridge,Bridge with a hollow box as girder,0,0,1615
+clusters/bridges,type_class,bridge,Bridge without a type,0,0,2
+clusters/bridges,type_class,bridle chord bridge,Beam bridge that is supported from above by bridle chords,0,0,6
+clusters/bridges,type_class,cable-stayed bridge,Deck held by straight cables from a pylon,0,0,12
+clusters/bridges,type_class,"cable-stayed bridge, fan",Cable-stayed bridge with cables in the form of a fan,0,0,10
+clusters/bridges,type_class,"cable-stayed bridge, harp",Cable-stayed bridge with parallel cables,0,0,10
+clusters/bridges,type_class,"cable-stayed bridge, radial",Cable-stayed bridge with cables that meet at one point of the pylon,0,0,9
+clusters/bridges,type_class,closed frame,"Frame that is closed at the bottom, a box section",0,0,4724
+clusters/bridges,type_class,frame bridge,Deck and supports form a rigid frame,0,0,30
+clusters/bridges,type_class,frame of trough and cover,Frame of a trough with a cover,0,0,139
+clusters/bridges,type_class,frame with inclined legs,Frame bridge with inclined legs,0,0,595
+clusters/bridges,type_class,mixed arch system,Combination of arch systems,0,0,56
+clusters/bridges,type_class,mixed frame system,Combination of frame systems,0,0,140
+clusters/bridges,type_class,mixed system of beams and slabs,Combination of beams and slabs,0,0,663
+clusters/bridges,type_class,open frame,Frame that is open at the bottom,0,0,3999
+clusters/bridges,type_class,"panel bridge, type Bailey",Bridge of prefabricated panels of the Bailey type,0,0,1
+clusters/bridges,type_class,"panel bridge, type D",Bridge of prefabricated panels of the type D,0,0,4
+clusters/bridges,type_class,"panel bridge, type SS-80",Bridge of prefabricated panels of the type SS-80,0,0,1
+clusters/bridges,type_class,"pipe, encased",Pipe with a casing,0,0,188
+clusters/bridges,type_class,"pipe, not encased",Pipe without a casing,0,0,1794
+clusters/bridges,type_class,pipeline bridge,Bridge that carries a pipeline,0,0,2
+clusters/bridges,type_class,slab bridge,Bridge whose deck is a slab,0,0,11034
+clusters/bridges,type_class,special frame,Frame of a special form,0,0,66
+clusters/bridges,type_class,stress ribbon bridge,Bridge with a thin tensioned band as deck,0,0,1
+clusters/bridges,type_class,suspended chord bridge,Bridge that is stiffened by a chord below the deck,0,0,2
+clusters/bridges,type_class,suspension bridge,Deck hung from cables between towers,0,0,7
+clusters/bridges,type_class,swing bridge,Movable bridge that turns sideways,0,0,1
+clusters/bridges,type_class,temporary bridge of rolled beams,Temporary bridge of rolled steel beams,0,0,1
+clusters/bridges,type_class,"temporary bridge, other system",Temporary bridge of another system,0,0,5
+clusters/bridges,type_class,trough bridge,Bridge with the deck between the main girders,0,0,114
+clusters/bridges,type_class,vault or arch,Vault or arch,0,0,490
+clusters/bridges,type_class,"vault or arch with added concrete, composite",Vault with a layer of concrete that acts together with it,0,0,86
+clusters/bridges,type_class,"vault or arch with added concrete, not composite",Vault with a layer of concrete that does not act together with it,0,0,119
+clusters/bridges,type_class,vault or arch with load distribution slab,Vault with a slab that spreads the load,0,0,178
+clusters/bridges,type_class,vault or arch without added concrete,Vault without a layer of concrete,0,0,1187
+clusters/bridges,type_class,vault or arch-like bridge,Bridge with the form of a vault or an arch,0,0,5
+clusters/bridges,superstructure_material,aluminium,Aluminium,0,0,14
+clusters/bridges,superstructure_material,artificial stone,Brick or another artificial stone,0,0,46
+clusters/bridges,superstructure_material,composite,Two materials that act together; the source does not name them,0,0,3
+clusters/bridges,superstructure_material,concrete,Concrete; the source gives no kind,0,0,45
+clusters/bridges,superstructure_material,corrugated metal,Corrugated metal plates,0,0,1585
+clusters/bridges,superstructure_material,"glued laminated timber, native",Glued laminated timber of a native species,0,0,50
+clusters/bridges,superstructure_material,"glued laminated timber, tropical",Glued laminated timber of a tropical species,0,0,1
+clusters/bridges,superstructure_material,natural stone,Natural stone,0,0,394
+clusters/bridges,superstructure_material,other plastics,Plastics other than the named ones,0,0,1
+clusters/bridges,superstructure_material,plain concrete,Concrete without reinforcement,0,0,265
+clusters/bridges,superstructure_material,"plastics, transparent",Transparent plastics,0,0,2
+clusters/bridges,superstructure_material,polycarbonate,Polycarbonate,0,0,1
+clusters/bridges,superstructure_material,precast prestressed concrete with cast-in-place concrete,Precast prestressed members with concrete cast on the site,0,0,319
+clusters/bridges,superstructure_material,"precast prestressed concrete with cast-in-place concrete, composite",Precast prestressed members that act together with the concrete cast on the site,0,0,1513
+clusters/bridges,superstructure_material,"precast prestressed concrete with cast-in-place concrete, not composite",Precast prestressed members that do not act together with the concrete cast on the site,0,0,99
+clusters/bridges,superstructure_material,precast reinforced concrete with cast-in-place concrete,Precast reinforced members with concrete cast on the site,0,0,148
+clusters/bridges,superstructure_material,"precast reinforced concrete with cast-in-place concrete, composite",Precast reinforced members that act together with the concrete cast on the site,0,0,423
+clusters/bridges,superstructure_material,"precast reinforced concrete with cast-in-place concrete, not composite",Precast reinforced members that do not act together with the concrete cast on the site,0,0,39
+clusters/bridges,superstructure_material,prestressed concrete,Concrete with tensioned steel,0,0,14529
+clusters/bridges,superstructure_material,prestressed lightweight concrete,Prestressed concrete with a light aggregate,0,0,2
+clusters/bridges,superstructure_material,reinforced concrete,Concrete with steel bars that are not tensioned,0,0,18291
+clusters/bridges,superstructure_material,reinforced lightweight concrete,Reinforced concrete with a light aggregate,0,0,2
+clusters/bridges,superstructure_material,rolled section,Rolled steel sections,0,0,71
+clusters/bridges,superstructure_material,rolled steel beams in concrete,Rolled steel beams that are cast in concrete,0,0,125
+clusters/bridges,superstructure_material,sheet piles,Steel sheet piles,0,0,1
+clusters/bridges,superstructure_material,"solid timber, native",Solid timber of a native species,0,0,7
+clusters/bridges,superstructure_material,"solid timber, tropical",Solid timber of a tropical species,0,0,22
+clusters/bridges,superstructure_material,sprayed concrete,Sprayed concrete,0,0,1
+clusters/bridges,superstructure_material,steel,Steel,0,0,640
+clusters/bridges,superstructure_material,steel and concrete,Steel and concrete; the source does not say whether they act together,0,0,94
+clusters/bridges,superstructure_material,"steel and concrete slab, composite",Steel girders that act together with a concrete slab,0,0,729
+clusters/bridges,superstructure_material,"steel and concrete slab, not composite",Steel girders under a concrete slab that does not act together with them,0,0,7
+clusters/bridges,superstructure_material,"steel and precast concrete, composite",Steel girders that act together with precast concrete,0,0,202
+clusters/bridges,superstructure_material,"steel and precast concrete, not composite",Steel girders with precast concrete that does not act together with them,0,0,2
+clusters/bridges,superstructure_material,steel and timber,Steel and timber,0,0,1
+clusters/bridges,superstructure_material,steel beams with timber deck,Steel beams with a deck of timber,0,0,14
+clusters/bridges,superstructure_material,stone,Stone or brick,0,0,131
+clusters/bridges,superstructure_material,timber,Timber,0,0,14
+clusters/bridges,superstructure_material,"timber, native",Timber of a native species,0,0,5
+clusters/bridges,superstructure_material,"timber, tropical",Timber of a tropical species,0,0,3
+clusters/bridges,superstructure_material,weathering steel,Steel with a protective layer of rust,0,0,2
+clusters/bridges,superstructure_material,welded hollow section,Welded hollow steel sections,0,0,20
+clusters/bridges,superstructure_material,welded section,Welded steel sections,0,0,55
+clusters/bridges,superstructure_material,welded solid section,Welded solid steel sections,0,0,12
+clusters/bridges,federal_road_position,beside,The federal road runs beside the structure,0,0,956
+clusters/bridges,federal_road_position,on,The federal road runs over the structure,0,0,27792
+clusters/bridges,federal_road_position,under,The federal road runs under the structure,0,0,11189
+clusters/bridges,federal_road_kind,federal road,Federal road that is not a motorway,0,0,21574
+clusters/bridges,federal_road_kind,motorway,Federal motorway,0,0,16922
+clusters/bridges,federal_road_kind,slip road of a federal road,Slip road or link road of a federal road,0,0,466
+clusters/bridges,federal_road_kind,slip road of a motorway,Slip road or link road of a motorway,0,0,975
+clusters/bridges,priority_network,yes,The structure lies in the priority network of bridges,0,0,5448
+clusters/bridges,on_bast_list,yes,The structure is on a list of BASt; the files do not say what the list is for,0,0,1339
+clusters/bridges,position_doubtful,yes,"The place in the source is too far from the other parts of the structure, or from its map sheet",0,0,35
+clusters/bridges,load_index_source,*,not explained by the source,0,0,309
+clusters/bridges,load_index_source,>GR,not explained by the source,0,0,85
+clusters/bridges,load_index_source,GR,not explained by the source,0,0,733
+clusters/bridges,load_index_source,I,Traglastindex I: smallest gap to the required load level,0,0,9182
+clusters/bridges,load_index_source,II,"Traglastindex II: second of five classes, V has the largest gap to the required load level",0,0,14528
+clusters/bridges,load_index_source,III,"Traglastindex III: middle of five classes, V has the largest gap to the required load level",0,0,8974
+clusters/bridges,load_index_source,IV,"Traglastindex IV: fourth of five classes, V has the largest gap to the required load level",0,0,2377
+clusters/bridges,load_index_source,V,Traglastindex V: largest gap to the required load level,0,0,1908
+clusters/bridges,load_index_source,kZN,not explained by the source,0,0,1654
+clusters/bridges,owner_code,AWV Antwerpen,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),6,0,0
+clusters/bridges,owner_code,AWV Limburg,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),8,0,0
+clusters/bridges,owner_code,AWV Oost-Vlaanderen,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),13,0,0
+clusters/bridges,owner_code,AWV Vlaams Brabant,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),4,0,0
+clusters/bridges,owner_code,AWV West-Vlaanderen,Flanders: regional office of the road agency (Agentschap Wegen en Verkeer),8,0,0
+clusters/bridges,owner_code,BEDR,not explained by the source,0,1,0
+clusters/bridges,owner_code,CD,not explained by the source,0,5,0
+clusters/bridges,owner_code,DVW Regio West,Flanders: region west of the waterway agency (De Vlaamse Waterweg),10,0,0
+clusters/bridges,owner_code,GEEN,not explained by the source,0,2,0
+clusters/bridges,owner_code,GEM,Netherlands: municipality,0,108,0
+clusters/bridges,owner_code,MNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,92,0
+clusters/bridges,owner_code,MNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,323,0
+clusters/bridges,owner_code,NITW,not explained by the source,0,8,0
+clusters/bridges,owner_code,NNO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,203,0
+clusters/bridges,owner_code,NNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,167,0
+clusters/bridges,owner_code,ONN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,196,0
+clusters/bridges,owner_code,ONO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,208,0
+clusters/bridges,owner_code,ONZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,183,0
+clusters/bridges,owner_code,OV,not explained by the source,0,107,0
+clusters/bridges,owner_code,PART,not explained by the source,0,3,0
+clusters/bridges,owner_code,PROV,Netherlands: province,0,36,0
+clusters/bridges,owner_code,RIJK,not explained by the source,0,3,0
+clusters/bridges,owner_code,RWS,Netherlands: Rijkswaterstaat,0,3,0
+clusters/bridges,owner_code,TBO,not explained by the source,0,2,0
+clusters/bridges,owner_code,WNNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,129,0
+clusters/bridges,owner_code,WNNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,294,0
+clusters/bridges,owner_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,354,0
+clusters/bridges,owner_code,WNZZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,251,0
+clusters/bridges,owner_code,WS,Netherlands: water authority,0,4,0
+clusters/bridges,owner_code,ZDN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,43,0
+clusters/bridges,owner_code,ZDZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,62,0
+clusters/bridges,owner_code,ZNM,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,263,0
+clusters/bridges,owner_code,ZNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,219,0
+clusters/bridges,owner_code,ZNZO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,287,0
+clusters/bridges,doubt,outline under 10 m2,"The outline is smaller than 10 square metres, mostly a piece of a larger structure",0,126,0
+clusters/bridges,doubt,"perhaps demolished, by its name","The name says that the bridge is demolished, with a question mark",1,0,0
+clusters/bridges,condition_known,class of 2020 only,The newest class is that of the list of April 2020,318,0,0
+clusters/bridges,condition_known,class of 2022,The newest class is that of the list of West Flanders of 2022,145,0,0
+clusters/bridges,condition_known,class of 2026,The structure is on the list of poor and very poor structures of April 2026,107,0,0
+clusters/bridges,condition_known,no structure linked,"No structure of the lists is linked: the condition is not known, which does not mean good",4965,0,0
+clusters/bridges,condition_known,"structure linked, no class","A structure of the lists is linked, and the lists give no class for it",4,0,0
+clusters/bridges,condition_class_2020,1,Good,116,0,0
+clusters/bridges,condition_class_2020,2,Acceptable,249,0,0
+clusters/bridges,condition_class_2020,3,Moderate,193,0,0
+clusters/bridges,condition_class_2020,4,Very poor,12,0,0
+clusters/bridges,condition_class_2022,1,Good,13,0,0
+clusters/bridges,condition_class_2022,2,Acceptable,82,0,0
+clusters/bridges,condition_class_2022,3,Moderate,48,0,0
+clusters/bridges,condition_class_2022,4,Poor,19,0,0
+clusters/bridges,condition_class_2022,5,Very poor,2,0,0
+clusters/bridges,condition_class_2026,4,Poor,95,0,0
+clusters/bridges,condition_class_2026,5,Very poor,12,0,0
+clusters/bridges,works_2026,?,The list holds a question mark: the works are not decided,2,0,0
+clusters/bridges,works_2026,demolition,Demolition,3,0,0
+clusters/bridges,works_2026,maintenance,Maintenance,1,0,0
+clusters/bridges,works_2026,renovation,Renovation,32,0,0
+clusters/bridges,works_2026,renovation/replacement,Renovation or replacement,1,0,0
+clusters/bridges,works_2026,renovation/replacement?,"Renovation or replacement, with the question mark of the source",2,0,0
+clusters/bridges,works_2026,renovation?,"Renovation, with the question mark of the source",3,0,0
+clusters/bridges,works_2026,replacement,Replacement,51,0,0
+clusters/bridges,works_2026,replacement/renovation?,"Replacement or renovation, with the question mark of the source",1,0,0
+clusters/bridges,works_2026,replacement?,"Replacement, with the question mark of the source",6,0,0
+clusters/bridges,action_2025,to be repaired,The structure is to be repaired,6,0,0
+clusters/bridges,action_2025,to be replaced,The structure is to be replaced,8,0,0
+clusters/bridges,condition_link,both road numbers and the municipality,The two road numbers and the municipality of the list agree with one bridge,164,0,0
+clusters/bridges,condition_link,number of the structure,The structure number of the list is the number of the bridge in the source,66,0,0
+clusters/bridges,condition_link,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",332,0,0
+clusters/bridges,condition_link,roads and street of the description of 2026,The road numbers and a street in the description of the list of 2026 agree with one bridge,12,0,0
+clusters/bridges,transport_mass_rule,"not allowed, structure not suitable",Exceptional transport may not use the structure,0,21,0
+clusters/bridges,transport_mass_rule,not possible for now because of maintenance,Exceptional transport is not possible during maintenance,0,2,0
+clusters/bridges,transport_mass_rule,"probably up to 100 t, advice of the province from 60 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,10,0
+clusters/bridges,transport_mass_rule,up to 100 t with axle distance of at least 1.36 m and axle load of at most 10 t,"Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,33,0
+clusters/bridges,transport_mass_rule,"up to 50 t, advice of the province from 50 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,19,0
+clusters/bridges,road_count_position,"on or under, not known",The counted road meets the bridge; whether it runs over or under it is not known,774,0,0
+clusters/bridges,road_count_position,on the bridge,The counted road runs over the bridge,194,1163,8647
+clusters/bridges,road_count_position,under the bridge,The counted road runs under the bridge,212,1003,4070
+clusters/bridges,road_count_directions,both,Both directions together,0,3,12717
+clusters/bridges,road_count_directions,one,One direction,1180,2163,0
+clusters/bridge_members,theme,closure,"Dated closure or restriction of the bridge, table bridge_closures",16,0,0
+clusters/bridge_members,theme,condition,"Class of an inspection in a list, table bridge_condition",574,0,0
+clusters/bridge_members,theme,crash,"Crash with a place near the bridge, table crashes",20167,146087,134865
+clusters/bridge_members,theme,detour,"Detour line of works at the bridge, table detours",25240,1033,0
+clusters/bridge_members,theme,hazard list,"Entry of an official list of dangerous places, table dangerous_points",1499,0,0
+clusters/bridge_members,theme,modelled traffic,"Road link of the traffic model, table links",3360,7027,36131
+clusters/bridge_members,theme,pavement,"Surface layer on or near the bridge, table pavement_surface",803,24441,0
+clusters/bridge_members,theme,restriction,"Traffic sign with a limit, table limit_signs",1973,2548,0
+clusters/bridge_members,theme,safety measure,"Small safety measure of AWV, table safety_measures",206,0,0
+clusters/bridge_members,theme,short traffic count,"Counting place with counts of a few hours, tables count_sites and counts",490,70,24
+clusters/bridge_members,theme,structure,"Record of the bridge itself or of a part of it, table bridges",6361,9553,53790
+clusters/bridge_members,theme,traffic count,"Counting place with a volume per day, tables count_sites and counts",5198,10197,18520
+clusters/bridge_members,theme,works,"Works at or on the bridge, table works",58856,1896,0
+clusters/bridge_members,table,bridge_closures,Name of the table that holds the record,16,0,0
+clusters/bridge_members,table,bridge_condition,Name of the table that holds the record,574,0,0
+clusters/bridge_members,table,bridges,Name of the table that holds the record,6361,9553,53790
+clusters/bridge_members,table,count_sites,Name of the table that holds the record,5688,10267,18544
+clusters/bridge_members,table,crashes,Name of the table that holds the record,20167,146087,134865
+clusters/bridge_members,table,dangerous_points,Name of the table that holds the record,1499,0,0
+clusters/bridge_members,table,detours,Name of the table that holds the record,25240,1033,0
+clusters/bridge_members,table,limit_signs,Name of the table that holds the record,1973,2548,0
+clusters/bridge_members,table,links,Name of the table that holds the record,3360,7027,36131
+clusters/bridge_members,table,pavement_surface,Name of the table that holds the record,803,24441,0
+clusters/bridge_members,table,safety_measures,Name of the table that holds the record,206,0,0
+clusters/bridge_members,table,works,Name of the table that holds the record,58856,1896,0
+clusters/bridge_members,relation,both road numbers and the municipality,The two road numbers and the municipality of the list agree with one bridge,164,0,0
+clusters/bridge_members,relation,bridge named in the list,The list of closures names this bridge,16,0,0
+clusters/bridge_members,relation,"deck or part of the same structure, within 15 m",The record is a deck or a part of the same structure and lies within 15 m,0,1164,0
+clusters/bridge_members,relation,line within 10 m,The road link passes within 10 m of the point; no outline and no class of the road are known,5,76,117
+clusters/bridge_members,relation,"line within 20 m, class of the road fits",The road link passes within 20 m and its class agrees with the road of the bridge; no outline is known,0,0,1067
+clusters/bridge_members,relation,"line within 40 m, along the outline","At least half of the link, or of the length of the outline, lies inside the outline",133,227,0
+clusters/bridge_members,relation,nearest within 100 m,The nearest record within 100 m of the bridge,0,113,0
+clusters/bridge_members,relation,nearest within 75 m,The nearest record within 75 m of the bridge,65,1,192
+clusters/bridge_members,relation,number of the structure,The structure number of the list is the number of the bridge in the source,66,0,0
+clusters/bridge_members,relation,"other works at the bridge, within 40 m","Works whose record does not name a structure, within 40 m",42967,1255,0
+clusters/bridge_members,relation,own record,The record is the structure itself,5738,7144,1572
+clusters/bridge_members,relation,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",332,0,0
+clusters/bridge_members,relation,roads and street of the description of 2026,The road numbers and a street in the description of the list of 2026 agree with one bridge,12,0,0
+clusters/bridge_members,relation,"same complex, within 100 m of the outline",The record belongs to the same complex of the source and lies within 100 m of the outline,0,1,0
+clusters/bridge_members,relation,same identifier,The record has the same identifier in its source as a record of the bridge,0,0,52026
+clusters/bridge_members,relation,same name within 60 m,The record has the same name and lies within 60 m,0,53,0
+clusters/bridge_members,relation,same structure code,The record has the same code of the structure as a record of the bridge,0,848,0
+clusters/bridge_members,relation,same works site,The detour belongs to a works site that is linked to the bridge,25240,1033,0
+clusters/bridge_members,relation,the only outline within 40 m,The outline is the only one within 40 m of the record,5,0,0
+clusters/bridge_members,relation,within 100 m,The record lies within 100 m of the bridge,22140,148635,134865
+clusters/bridge_members,relation,"within 1000 m, 3 nearest","One of the three nearest records within 1,000 m of the bridge",5198,10197,18520
+clusters/bridge_members,relation,within 200 m,The record lies within 200 m of the bridge,1705,0,0
+clusters/bridge_members,relation,within 25 m of the outline,The record lies within 25 m of the outline of the bridge,553,229,0
+clusters/bridge_members,relation,within 30 m,The record lies within 30 m of the bridge,803,24441,0
+clusters/bridge_members,relation,"within 300 m, 3 nearest",One of the three nearest records within 300 m of the bridge,490,70,24
+clusters/bridge_members,relation,within 40 m,The record lies within 40 m of the bridge,3222,6724,34947
+clusters/bridge_members,relation,"works on a structure, within 60 m","Works whose record names a structure, within 60 m",15889,641,0
+clusters/works_sites,kinds,cycle path,Works on a cycle path,546,,
+clusters/works_sites,kinds,other,"Works of another kind, or of a kind that the source does not name",595588,,
+clusters/works_sites,kinds,pavement,Works on the pavement of the carriageway,4408,,
+clusters/works_sites,kinds,pavement and structure,Works on the pavement and on a structure,242,,
+clusters/works_sites,kinds,road equipment and roadside,"Works on signs, barriers, lighting, drains or verges",2105,,
+clusters/works_sites,kinds,structure,"Works on a bridge, tunnel or other structure",1549,,
+clusters/works_sites,closures,closed except local traffic,The road is closed except for local traffic,4937,,
+clusters/works_sites,closures,full carriageway,The whole carriageway is closed,87170,,
+clusters/works_sites,closures,lanes,"One or more lanes are closed, or the traffic alternates",142692,,
+clusters/works_sites,closures,narrowed lanes,The lanes are narrower and none is closed,343294,,
+clusters/works_sites,closures,one direction closed,One direction is closed,34642,,
+clusters/works_sites,closure_strongest,closed except local traffic,The road is closed except for local traffic,4491,,
+clusters/works_sites,closure_strongest,full carriageway,The whole carriageway is closed,87170,,
+clusters/works_sites,closure_strongest,lanes,"One or more lanes are closed, or the traffic alternates",139675,,
+clusters/works_sites,closure_strongest,narrowed lanes,The lanes are narrower and none is closed,338729,,
+clusters/works_sites,closure_strongest,one direction closed,One direction is closed,33433,,
+clusters/works_sites,single_direction,ascending,Direction in which the kilometres increase,2735,,
+clusters/works_sites,single_direction,both,Both directions together,3400,,
+clusters/works_sites,single_direction,descending,Direction in which the kilometres decrease,1991,,
+clusters/works_sites,period_doubtful,end after 2060,The end lies after 2060,5,,
+clusters/works_sites,period_doubtful,end is a placeholder,"The end is a date that the source uses for not known, for example in 2099",256,,
+clusters/works_sites,period_doubtful,longer than ten years,The period is longer than ten years,28,,
+clusters/bridge_segments,road_type,entrance of a car park or service,Entrance or exit of a car park or of a service area,23,,
+clusters/bridge_segments,road_type,foot or cycle path,Path for pedestrians or cyclists that is no part of a road for motor traffic,2057,,
+clusters/bridge_segments,road_type,maintenance road,"Road for the maintenance of the road or the waterway, not for general traffic",47,,
+clusters/bridge_segments,road_type,motorway,Road with the legal status of a motorway,1970,,
+clusters/bridge_segments,road_type,parallel road,Road beside a main road that gives access to the places along it,117,,
+clusters/bridge_segments,road_type,pedestrian zone,Zone for pedestrians,15,,
+clusters/bridge_segments,road_type,roundabout,Carriageway of a roundabout,73,,
+clusters/bridge_segments,road_type,"separate carriageways, no motorway",Road with separate carriageways that is not a motorway,1749,,
+clusters/bridge_segments,road_type,service road,Road beside a main road that serves the adjoining plots,28,,
+clusters/bridge_segments,road_type,single carriageway,Road with one carriageway,4797,,
+clusters/bridge_segments,road_type,slip road,"Entry, exit or link road of an interchange or junction",609,,
+clusters/bridge_segments,road_type,special traffic situation,"Place with a special layout that is neither a road section nor a roundabout, as classed by the register",1,,
+clusters/bridge_segments,road_type,tramway,Track for trams only,94,,
+clusters/bridge_segments,road_type,unpaved road,Road without a paved surface,148,,
+clusters/bridge_segments,road_class,European main road,Highest class of the Flemish road categories: links of European importance,2329,,
+clusters/bridge_segments,road_class,Flemish main road,Second class of the Flemish road categories: links between the regions of Flanders,548,,
+clusters/bridge_segments,road_class,interlocal road,Road that links municipalities or parts of them,1076,,
+clusters/bridge_segments,road_class,local access road,Road that gives access to the plots along it,4083,,
+clusters/bridge_segments,road_class,local distributor road,Road that collects the traffic of an area,748,,
+clusters/bridge_segments,road_class,regional road,Road that links towns and gives access to the main roads,703,,
+clusters/bridge_segments,in_road_segments,no,"The table road_segments leaves the segment out, mostly foot and cycle paths",2309,,
+clusters/bridge_segments,in_road_segments,yes,The table road_segments has the segment,9419,,
+wallonia_section_volumes,direction,decreasing kilometres,Direction in which the kilometres decrease,10034,,
+wallonia_section_volumes,direction,increasing kilometres,Direction in which the kilometres increase,13911,,
+wallonia_section_volumes,directions,one,One direction,23945,,
+wallonia_section_volumes,method,count data of the source; it does not say which sections have a counter,"Volume of the source, which does not say which sections have a counter",23945,,
+wallonia_section_volumes,comparable_with,values of 2024 only,Compare the value only with values of the same year: the two workbooks of the source differ in level,11940,,
+wallonia_section_volumes,comparable_with,values of 2025 only,Compare the value only with values of the same year: the two workbooks of the source differ in level,12005,,

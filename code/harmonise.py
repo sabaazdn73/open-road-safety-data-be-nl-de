@@ -21,7 +21,12 @@ def target(ks):
     if n <= {'int', 'whole', 'float'}: return 'float64'
     if n == {'bool'}: return 'boolean'
     return None                                             # mixed kinds: left as they are and reported
+UNTIDY = re.compile('^\\s|\\s$|[\x00-\x1f\x7f]')
+def tidy(s):
+    """Text without spaces at the ends and without control characters; a cell that holds nothing else is empty. The words of the source stay."""
+    m = {x: re.sub('[\x00-\x1f\x7f]+', ' ', x).strip() or None for x in s.dropna().unique() if isinstance(x, str) and UNTIDY.search(x)}; return s.astype(object).where(~s.isin(list(m)), s.astype(object).map(m)) if m else s
 def arrow(s, t):
+    if t in ('cat', 'str'): s = tidy(s)
     if t == 'cat':
         c = pd.Categorical(s.astype(object).where(s.notna(), None)); return pa.DictionaryArray.from_arrays(pa.array(c.codes.astype('int32'), mask=c.codes < 0), pa.array(c.categories.astype(str), pa.string()))
     if t == 'str': return pa.array(s.astype(object).where(s.notna(), None), pa.string())
@@ -31,7 +36,8 @@ def arrow(s, t):
 def run(files, rows=50000):
     d = {f: pd.read_parquet(f) for f in files}; A_ = {f: {x.name: x.type for x in pq.read_schema(f)} for f in files}; cols = []
     for q in sorted(d.values(), key=lambda q: -q.shape[1]): cols += [k for k in q.columns if k not in cols]
-    late = ('length_with_ramps_km', 'complex_id'); cols = [k for k in cols if k not in late] + [k for k in cols if k in late]      # fields of version 1.5.0 stay behind those of 1.4.0
+    late = ('length_with_ramps_km', 'opposite_site_id', 'replaced_by', 'road_label'); cols = [k for k in cols if k not in late] + [k for k in late if k in cols]      # fields of later versions stay behind those of 1.7.0
+    if 'moved_m' in cols: mid = ['moved_m', 'note', 'same_counter_as', 'road_part']; k = cols.index('values') + 1; cols = cols[:k] + mid + [c for c in cols[k:] if c not in mid]      # count_sites: the order of version 1.7.0
     T = {k: target([kind(q[k], A_[f][k]) for f, q in d.items() if k in q]) for k in cols}; bad = [k for k, t in T.items() if t is None]
     for f, q in d.items():
         n = len(q); A = []

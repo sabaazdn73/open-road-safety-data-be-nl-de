@@ -1,4 +1,4 @@
-# Traffic counts: counting places and values, one long table per country.
+# Traffic counts: counting places and values, one long table per country. The loops of AWV are in add_loops.py, which runs after this script.
 # Usage: python counts.py
 from common import *
 S, C = {k: [] for k in ('BE', 'NL', 'DE')}, {k: [] for k in ('BE', 'NL', 'DE')}
@@ -10,24 +10,6 @@ def as_before(d, t, c, key, sort):
     k = lambda q: list(q[key].astype(object).where(q[key].notna(), None).itertuples(index=False, name=None)); o = {v: i for i, v in enumerate(k(pd.read_parquet(f, columns=key)))}; d = d.copy(); d.index = pd.Index([o.get(v, len(o)) for v in k(d)], name='before'); return d, ('before',)
 def site(cc, **k): S[cc].append(pd.DataFrame(k))
 def cnt(cc, **k): C[cc].append(pd.DataFrame(k).reindex(columns=VC))
-road4 = lambda r, n, i: r + (f'{int(n):03d}' if n == n else '') + (str(int(i)) if i == i and str(i) not in ('', 'nan') else '0')
-# Belgium: AWV loops 2007 to 2016
-if use('awv_loops'):
-    t = pd.read_csv(RAW + 'awv_counts_2007_2016/telposten_hourly_2007_2016.csv', low_memory=False); q = pd.read_csv(RAW + 'awv_counts_2007_2016/telposten_locations.csv')
-    q = q[q.x_l72.notna() & q.post.isin(t.post[t.T24 > 0])]; lon, lat = to_wgs(q.x_l72, q.y_l72, L72); rd = [road4(a, b, c) for a, b, c in zip(q.road, q.number, q['index'])]
-    site('BE', site_id=('BE-A' + q.post.astype(int).astype(str)).values, name=[f'{r} km {k}' for r, k in zip(rd, q.km)], road=rd, direction=q.direction.astype(str).values, lon=lon, lat=lat, source_id='awv_loops')
-    t = t[t.post.isin(q.post) & (t.T24 > 0)]
-    DT = {'AlgGem': 'all days', 'WdGem': 'working days', 'ZaGem': 'Saturdays', 'ZoGem': 'Sundays', 'weekdag': 'all days', 'werkdag': 'working days', 'weekenddag': 'weekend days', 'maandag': 'Mondays', 'dinsdag': 'Tuesdays', 'woensdag': 'Wednesdays', 'donderdag': 'Thursdays', 'vrijdag': 'Fridays', 'zaterdag': 'Saturdays', 'zondag': 'Sundays'}
-    a = t[t.day_type.isin(['AlgGem', 'weekdag'])].drop_duplicates(['post', 'year']).copy(); a['r'] = a.h03 / a.h17; m = a.groupby('post')[['T24', 'r']].transform('median'); k = a.groupby('post').year.transform('size'); ln_ = pd.to_numeric(a.lanes, errors='coerce').where(lambda v: v > 0)
-    # A loop that counts wrongly: at 3 h more than 30% of the volume at 17 h and more than twice the share of its other years (a road with night traffic has this share in all years), or more than 25,000 vehicles per lane and day, or a volume more than three times above or below the median of its years
-    a['bad'] = (a.r > .3) & (a.r > 2 * m.r) | (a['T24'] / ln_ > 25000) | (k >= 3) & ((a['T24'] > 3 * m['T24']) | (a['T24'] * 3 < m['T24'])); t = t.merge(a[['post', 'year', 'bad']], on=['post', 'year'], how='left'); 
-    # doubtful: the loops of the two directions of one place differ by more than a factor of 1.7 in the same year (95% of the pairs stay below 1.31), so one of them is probably too low
-    a['place'] = a.post.map(dict(zip(q.post, zip(rd, q.km)))); g_ = a[~a.bad].groupby(['place', 'year']); a['doubt'] = ~a.bad & (g_.post.transform('nunique').reindex(a.index) == 2) & (g_['T24'].transform('max').reindex(a.index) > 1.7 * g_['T24'].transform('min').reindex(a.index)); t = t.merge(a[['post', 'year', 'doubt']], on=['post', 'year'], how='left'); print('years of a loop marked as doubtful', int(a.doubt.sum()))
-    t['value_plausible'] = np.select([t.bad.astype(object).eq(True), t.doubt.astype(object).eq(True), t.bad.isna()], ['no', 'doubtful', ''], 'yes'); t['value_plausible'] = t.value_plausible.replace('', None); print('years of a loop marked as not plausible', int(a.bad.sum()), 'of', len(a), a.post[a.bad].nunique(), 'loops')
-    h = t.copy(); h['site_id'] = 'BE-A' + h.post.astype(int).astype(str); h['day_type'] = h.day_type.map(lambda s: DT.get(s, s)); h['source_id'] = 'awv_loops'
-    h = h[['site_id', 'year', 'day_type', 'days_counted', 'T16', 'T24'] + [f'h{i:02d}' for i in range(24)] + ['source_id', 'value_plausible']].rename(columns={'T16': 't16', 'T24': 't24'})
-    os.makedirs(OUT + 'data/counts_hourly', exist_ok=True); h['days_counted'] = pd.to_numeric(h.days_counted).where(lambda v: v != 0).astype('Int32'); h.to_parquet(OUT + 'data/counts_hourly/BE.parquet', index=False, compression='zstd'); print('counts_hourly BE', h.shape)
-    z = h[h.day_type == 'all days']; cnt('BE', site_id=z.site_id, year=z.year, quantity='motor vehicles per day', value=z.t24, period='mean of all days of the year', directions='one', method='observed', days_counted=z.days_counted, value_plausible=z.value_plausible)
 # Verkeerscentrum 2013 to 2026
 V = json.load(open(RAW + 'verkeerscentrum_2013_2026/raw/verkeerscentrum_volume_segments_month_2013_2026.json')); gg = {}
 for lay in sorted(V['geometry']):
@@ -81,6 +63,5 @@ for c in S:
     for k in ('name', 'road', 'direction'): s[k] = s[k].where(s[k].fillna('') != '')      # no text is an empty cell
     s.insert(1, 'country', c); s.insert(2, 'nuts3', nuts3(s.lon, s.lat, c)); assert s.site_id.is_unique, c
     v = pd.concat(C[c], ignore_index=True); v = v[v.value.notna()]; v['month'] = pd.to_numeric(v.month).astype('Int8'); v['year'] = v.year.astype('int16'); v['days_counted'] = pd.to_numeric(v.days_counted).where(lambda x: x != 0).astype('Int32'); v = v.merge(s[['site_id', 'nuts3', 'source_id']], on='site_id')      # a mean over 0 days: the number of days is not known
-    for k in ('quantity', 'period', 'directions', 'method', 'source_id', 'nuts3', 'value_plausible'): v[k] = v[k].astype('category')
-    v = v[[k for k in v if k != 'value_plausible'] + ['value_plausible']]
-    s = s.merge(v.groupby('site_id').agg(first_year=('year', 'min'), last_year=('year', 'max'), values=('value', 'size')).reset_index(), on='site_id', how='left'); s, a_ = as_before(s, 'count_sites', c, ['site_id'], ('nuts3',)); v, b_ = as_before(v, 'counts', c, ['site_id', 'year', 'month', 'quantity'], ('nuts3', 'site_id', 'year')); save(s, 'count_sites', c, a_); save(v, 'counts', c, b_); print(s.source_id.value_counts().to_dict())
+    v = tidy_counts(v)
+    s = s.merge(v.groupby('site_id').agg(first_year=('year', 'min'), last_year=('year', 'max'), values=('value', 'size')).reset_index(), on='site_id', how='left').astype({'first_year': 'int16', 'last_year': 'int16'}); s, a_ = as_before(s, 'count_sites', c, ['site_id'], ('nuts3',)); v, b_ = as_before(v, 'counts', c, ['site_id', 'year', 'month', 'quantity'], ('nuts3', 'site_id', 'year')); save(s, 'count_sites', c, a_); save(v, 'counts', c, b_); print(s.source_id.value_counts().to_dict())

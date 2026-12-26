@@ -1,6 +1,7 @@
 # Restrictions, hazardous places, safety measures, pavement surface, detours and traffic counts.
 # Usage: python other_tables.py
 from common import *
+from persons import scrub
 import csv; csv.field_size_limit(10**9)
 def reg(d, cc):
     d.insert(1, 'country', cc); d.insert(2, 'nuts3', nuts3(pd.to_numeric(d.lon), pd.to_numeric(d.lat), cc)); return d
@@ -24,7 +25,8 @@ q = pd.read_csv(NEW + 'nl_ndw/nl_signs_weight_height_width_length.csv', dtype=st
 KN = {'C17': ('length', 'm'), 'C18': ('width', 'm'), 'C19': ('height', 'm'), 'C20': ('axle load', 't'), 'C21': ('total mass', 't')}
 q = q[(q.status == 'PLACED') & q.removedOn.isna()]
 d = pd.DataFrame(dict(sign_id='NL-' + q.id, limit=q.rvvCode.map(lambda k: KN[k][0]), value=number(q.blackCode), unit=q.rvvCode.map(lambda k: KN[k][1]), text=(q.blackCode.fillna('') + np.where(q.textSigns.notna(), ' | ' + q.textSigns.fillna(''), '')).replace('', np.nan), sign_code=q.rvvCode, manager=q.countyName, placed=q.firstSeenOn, source_id='ndw_signs', lon=pd.to_numeric(q.longitude), lat=pd.to_numeric(q.latitude)))
-d['value_plausible'] = plaus(d); d['last_seen'] = q.lastSeenOn; save(reg(d, 'NL'), 'limit_signs', 'NL'); print(d.limit.value_counts().to_dict())
+d['value_plausible'] = plaus(d); d['last_seen'] = q.lastSeenOn; d['street'] = q.roadName; d['segment_id'] = 'NL-' + q.roadSectionId; d['direction_deg'] = pd.to_numeric(q.bearing).astype('Int16')      # the bearing is the direction of travel: signs that announce a limit point towards the sign with that limit
+save(reg(d, 'NL'), 'limit_signs', 'NL'); print(d.limit.value_counts().to_dict())
 # 2. Dangerous points of Flanders, lists of 2018 to 2025 ---------------------------------------------------------
 m = json.load(open(NEW + 'be_mow/be_mow_points_bridges_2026-12-22.json'))['layers']; R = []
 for k, v in m.items():
@@ -70,10 +72,10 @@ q = gpd.read_file('/vsizip/' + RAW + 'pavement_limburg/raw/Werf_Lokale_omleiding
 # Inname_ID is the key of the AWV record for whose period the line was drawn. It leads to the row of works with the same site, road, period and status (works.py), or to a cancelled record, which is not in works
 W = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False, usecols=['FID', 'Werf_ID', 'Ident8', 'Inname_van_datum', 'Inname_tot_datum', 'Status']) for f in sorted(glob.glob(NEW + 'be_awv_flanders/Werf_Innames_part*.csv'))]); W['k'] = W.FID.str.split('.').str[-1]; W = W.set_index('k').loc[q.Inname_ID.astype(str)].reset_index(drop=True)
 w = pd.read_parquet(OUT + 'data/works/BE.parquet', columns=['work_id', 'site_key', 'road', 'start', 'end', 'status_source'], filters=[('source_id', '==', 'awv_works')]).fillna(''); w = w.set_index(['site_key', 'road', 'start', 'end', 'status_source']).work_id; assert w.index.is_unique
-wid = pd.Series([w.get(k) for k in zip('AWV-' + W.Werf_ID, W.Ident8.str.upper().str[:5], W.Inname_van_datum.str[:16].str.replace('T', ' '), W.Inname_tot_datum.str[:16].str.replace('T', ' '), W.Status)]); off = W.Status.eq('Geannuleerd'); assert (wid.isna() == off).all()
+wid = pd.Series([w.get(k) for k in zip('AWV-' + W.Werf_ID, W.Ident8.str.upper().str[:5].replace(NEW_ROADS), W.Inname_van_datum.str[:16].str.replace('T', ' '), W.Inname_tot_datum.str[:16].str.replace('T', ' '), W.Status)]); off = W.Status.eq('Geannuleerd'); assert (wid.isna() == off).all()
 a = pd.DataFrame(dict(detour_id=['BE-D%05d' % (i + 1) for i in range(len(q))], kind='detour of a works site', site_key='AWV-' + q.Werf_ID.astype(str).str.split('.').str[0], road_users=q.Type_wegge.map(lambda s: '; '.join(U.get(x, x) for x in s.split(',')) if isinstance(s, str) and s.strip() else None), length_m=np.round(shapely.length(g), 0), source_id='awv_local_detours', lon=lon, lat=lat, wkt=[wkt84(x) for x in g], work_id=wid, works_cancelled=np.where(off, 'yes', 'no')))
-q = pd.read_csv(NEW + 'be_awv_flanders/Standaardomleidingen.csv', dtype=str); q['g'] = shapely.from_wkt(q.geometry); R = []
+q = pd.read_csv(NEW + 'be_awv_flanders/Standaardomleidingen.csv', dtype=str); q['g'] = shapely.from_wkt(q.geometry); R = []; one = lambda s: next(iter(s.dropna()), None)      # the parts of a route repeat its fields
 for (k, l, r), v in q.groupby(['Code', 'Letter', 'Route'], dropna=False, sort=False):
-    u = shapely.line_merge(shapely.union_all(v.g.values)); c = shapely.centroid(u); R.append((f'BE-R{k}-{l}-{len(R)}', 'standard detour route of a motorway', None, None, None if pd.isna(v.Van.iloc[0]) and pd.isna(v.Naar.iloc[0]) else f"{r}: {v.Van.fillna('unknown').iloc[0]} to {v.Naar.fillna('unknown').iloc[0]}", round(u.length), 'awv_standard_detours', c.x, c.y, wkt84(u, 15)))
-b = pd.DataFrame(R, columns='detour_id kind site_key road_users route length_m source_id x y wkt'.split()); b['lon'], b['lat'] = to_wgs(b.x, b.y, L72)
-d = pd.concat([a, b.drop(columns=['x', 'y'])], ignore_index=True)[['detour_id', 'kind', 'site_key', 'route', 'road_users', 'length_m', 'source_id', 'lon', 'lat', 'wkt', 'work_id', 'works_cancelled']]; save(reg(d, 'BE'), 'detours', 'BE'); print(d.kind.value_counts().to_dict())
+    u = shapely.line_merge(shapely.union_all(v.g.values)); c = shapely.centroid(u); R.append((f'BE-R{k}-{l}-{len(R)}', 'standard detour route of a motorway', None, None, None if pd.isna(v.Van.iloc[0]) and pd.isna(v.Naar.iloc[0]) else f"{r}: {v.Van.fillna('unknown').iloc[0]} to {v.Naar.fillna('unknown').iloc[0]}", round(u.length), 'awv_standard_detours', c.x, c.y, wkt84(u, 15), r if isinstance(r, str) else None, l if isinstance(l, str) else None, '; '.join(v.Via.dropna().unique()) or None, 'no' if v.Opmerkingen.fillna('').str.contains('NIET uitgerust met borden').any() else None, one(v.URL_Verkeerscentrum), scrub(one(v.Opmerkingen))))
+b = pd.DataFrame(R, columns='detour_id kind site_key road_users route length_m source_id x y wkt route_code sign_letter via signed map_address remark_nl'.split()); b['lon'], b['lat'] = to_wgs(b.x, b.y, L72)
+d = pd.concat([a, b.drop(columns=['x', 'y'])], ignore_index=True)[['detour_id', 'kind', 'site_key', 'route', 'road_users', 'length_m', 'source_id', 'lon', 'lat', 'wkt', 'work_id', 'works_cancelled', 'route_code', 'sign_letter', 'via', 'signed', 'map_address', 'remark_nl']]; save(reg(d, 'BE'), 'detours', 'BE'); print(d.kind.value_counts().to_dict())

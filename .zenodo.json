@@ -1,7 +1,7 @@
 {
   "title": "Open road safety data for Belgium, the Netherlands and Germany",
   "upload_type": "dataset",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "language": "eng",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -11,7 +11,7 @@
       "orcid": "0009-0004-9006-4469"
     }
   ],
-  "description": "<p>Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 62 sources for Belgium, the Netherlands and Germany, in Parquet tables with the same fields in each country and joined per bridge, per road and per region (NUTS 2024 level 3).</p><p>The joins and the fields added in this dataset are under CC BY 4.0, the code is under the MIT licence, and every source keeps its own terms (DATA_LICENCES.md). The two files in the folder noncommercial are only for use that is neither commercial nor advertising, as their source requires. The dataset contains records and joins in space. It contains no safety analysis and no model.</p>",
+  "description": "<p>Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 61 sources for Belgium, the Netherlands and Germany, in Parquet tables with the same fields in each country and joined per bridge, per road and per region (NUTS 2024 level 3).</p><p>The joins and the fields added in this dataset are under CC BY 4.0, the code is under the MIT licence, and every source keeps its own terms (DATA_LICENCES.md). The two files in the folder noncommercial are only for use that is neither commercial nor advertising, as their source requires. The dataset contains records and joins in space. It contains no safety analysis and no model.</p>",
   "keywords": [
     "road safety",
     "open data",

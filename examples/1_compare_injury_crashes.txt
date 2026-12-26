@@ -1,0 +1,22 @@
+Crashes with injured or killed persons, 2017 to 2025
+
+        Limburg (BE)                  Limburg (NL)               
+      injury crashes of these fatal injury crashes of these fatal
+year                                                             
+2017            2748             36            800             45
+2018            2986             57            869             49
+2019            2804             48            789             43
+2020            2347             39            686             41
+2021            2649             63            629             31
+2022            2824             50            644             49
+2023            2799             33            776             51
+2024            2637             40            816             32
+2025            2666             33            919             39
+total          24460            399           6928            380 
+
+Limburg (BE): 61 injury crashes per fatal crash; a bicycle in 30% of the crashes with known road users (unknown in 9%); no coordinates: 2528
+Limburg (NL): 18 injury crashes per fatal crash; a bicycle in 39% of the crashes with known road users (unknown in 2%); no coordinates: 0
+
+Read with care: the files do not explain why the number of injury crashes per fatal crash differs this much between them.
+Do not read a difference in injury crashes between the two countries as a difference in safety.
+Sources: Statbel, CC BY 4.0; Rijkswaterstaat (BRON), CC0. Dataset: https://doi.org/10.5281/zenodo.25568485, version 1.8.0

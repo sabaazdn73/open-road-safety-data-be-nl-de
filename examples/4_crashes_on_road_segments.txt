@@ -1,0 +1,20 @@
+Gelderland, injury crashes 2016 to 2025: 16302, with a certain road segment 5713
+Rule of the join: number: 4787, old number: 604, one line: 322 
+
+Share with a segment per year (%): 2016: 25, 2017: 38, 2018: 35, 2019: 34, 2020: 32, 2021: 30, 2022: 31, 2023: 40, 2024: 44, 2025: 37 
+
+Provincial roads by speed limit (km/h)
+
+           km of road  segments  median width (m)  injury crashes  of these fatal
+max_speed                                                                        
+15                0.0         4               NaN               0               0
+30                6.8        98              5.50               1               0
+50              136.7      1570              6.30             102              10
+60              299.7      1183              5.30             153              12
+70               13.9        96              7.80              11               0
+80              990.2      5311              6.60             732              89
+90                1.1         2             13.25               1               0
+100              93.0       141              8.40              54               6
+
+The table counts records. It says nothing about the safety of a speed limit: traffic volume, junctions and the layout differ between these roads.
+Sources: Rijkswaterstaat (BRON, WKD), CC0. Dataset version 1.8.0
