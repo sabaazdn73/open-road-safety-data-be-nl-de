@@ -86,7 +86,3 @@ This list is a summary for convenience. The text of each licence on the page of 
 ## Regions
 
 The region code of each record (field nuts3) was set with the NUTS 2024 borders of Eurostat GISCO. The codes and names are in the files. The outlines are not: the right to use them is not transferable. The map shows simplified outlines with the notice "(c) EuroGeographics for the administrative boundaries". Fetch the outlines from https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units
-
-## Sources that are not in the files
-
-See SOURCES.md and the column in_release of CATALOGUE.csv.

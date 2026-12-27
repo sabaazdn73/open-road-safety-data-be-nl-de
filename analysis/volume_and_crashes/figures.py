@@ -16,7 +16,7 @@ def exponents():
             ax.text(hi + 2, y + dy, f'{sg(p)}%  ({sg(l)} to {sg(u)})', color=col, va='center')
         ax.text(lo - 1.2, y, f'{n}', ha='right', va='center'); ax.text(hi + 22, y, f'{cr:,}', ha='right', va='center', color=GREY)
         if i: ax.plot([lo - 22, hi + 22], [y + .5] * 2, color='#EDEDED', lw=.8, clip_on=False, zorder=0)
-    t = len(rows) - .3; ax.text(hi + 2, t, 'change (95% interval)', color=GREY, va='bottom'); ax.text(hi + 22, t, 'crashes', color=GREY, ha='right', va='bottom'); ax.text((pc(1.117) + pc(1.495)) / 2, t, 'freeways,\n17 studies [1]', color=GREY, ha='center', va='bottom', fontsize=8)
+    t = len(rows) - .3; ax.text(hi + 2, t, 'change (95% interval)', color=GREY, va='bottom'); ax.text(hi + 22, t, 'crashes', color=GREY, ha='right', va='bottom'); ax.text((pc(1.117) + pc(1.495)) / 2, t, 'freeways,\n17 estimates [1]', color=GREY, ha='center', va='bottom', fontsize=8)
     ax.set_xlim(lo, hi); ax.set_ylim(-.55, len(rows) - .4); ax.set_yticks([]); ax.set_xticks([-10, 0, 10, 20, 30, 40, 50]); ax.set_xticklabels(['\u221210%', '0', '10%', '20%', '30%', '40%', '50%']); ax.tick_params(axis='x', color='#BBBBBB'); ax.spines['bottom'].set_color('#BBBBBB'); ax.set_xlabel('Injury crashes when the volume is 10% higher')
     ax.plot([], [], 's', color=GREY, mfc='white', mew=1.6, ms=6.5, label='comparison between roads'); ax.plot([], [], 'o', color=RED, ms=6.5, label='change on the same road over the years'); ax.legend(loc='lower left', bbox_to_anchor=(-.36, 1.1), ncol=2, frameon=False); fig.savefig(H + 'exponents.png'); plt.close(fig)
 def lags():

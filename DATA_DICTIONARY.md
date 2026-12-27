@@ -119,7 +119,7 @@ One row per work, road and period. The fields after periods are new since versio
 | periods | GIPOD and the Netherlands: number of periods between start and end, as far as the source gives it. With more than one (1,852 records of GIPOD, 995 of the Netherlands) start and end are the outer limits, and the works do not last all the time between them | number | 93% | 75% | 0% |
 | road_code | AWV: road number of the source in full: number, index, kind of carriageway and direction (N0800001). Several codes are separated by a semicolon. The same codes stand in reference_points, road_segments, road_features and pavement_surface |  | 6% | 0% | 0% |
 | direction | Direction of the kilometres of the road: ascending, descending or both. AWV: last digit of the road code (1 or 2). At 14,890 of 14,900 pairs of kilometre posts carriageway 2 lies left of carriageway 1 when one looks to rising kilometres, so with traffic on the right 1 is ascending. Wallonia: the sign + or - of the source, read as rising and falling kilometres (not tested) | class | 6% | 0% | 0% |
-| closed_direction | AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code | class | 2% | 0% | 0% |
+| closed_direction | AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part | class | 2% | 0% | 0% |
 | carriageway_part | main, side, or main and side. AWV: from the sixth and seventh character of the road code, 00 for the main carriageway; side stands for ramps, link roads, roundabouts and parallel roads. Netherlands: from the carriageway in the feed; side stands for slip roads, connecting and parallel carriageways | class | 6% | 100% | 0% |
 | km_from | Lowest kilometre of the works on the road, from the kilometre posts and distances of the source. For works on a road and its ramps (carriageway_part main and side) the sections of the road alone are used. For works on a ramp or link road only (side; 7,139 rows) it is the kilometre on the scale of that ramp, which starts at 0, and not that of the road. Several sections can lie far apart: in 711 rows more than 5 km, so read sections. See km_matches_posts | km | 6% | 0% | 0% |
 | km_to | Highest kilometre of the works on the road, see km_from. AWV: for 28,005 of 28,653 rows of one record km_to minus km_from agrees with length_m within 100 m or 10%. Wallonia: 1,270 of 1,272 | km | 6% | 0% | 0% |
@@ -133,6 +133,7 @@ One row per work, road and period. The fields after periods are new since versio
 | expected_delay | Netherlands: delay that the road authority expects: negligible, up to 10 minutes, 10 to 30 minutes, 30 to 60 minutes. A forecast, not a measurement | class | 0% | 100% | 0% |
 | subject | Netherlands: object of the works named in the feed, for example road, bridge, tunnel, buried cables, crash barrier. other for 6,146 of the 8,440 filled records | class | 0% | 91% | 0% |
 | hours_in_periods | Netherlands: hours inside the single periods of the works, added. With night works it is much less than the time between start and end. 26 works have more than ten years, one of them because the source ends it in the year 9999 | hour | 0% | 75% | 0% |
+| closed_part | AWV: the part whose whole carriageway is taken, for the closures full carriageway and closed except local traffic: main (the main carriageway), side (only a ramp, link road, roundabout or parallel road, also when the record names a lane of the main carriageway) or main and side. Empty when no road code is given or when the code does not name the part (1,358 of 12,772 records). Use closed_part and not carriageway_part to find a closed main carriageway | class | 2% | 0% | 0% |
 | start_local | Start of the period in local time (Brussels and Amsterdam have the same clock). AWV and Wallonia: the same as start. GIPOD and the Netherlands: converted from UTC. For 129,923 records of GIPOD the day differs from the day in start. Use this field to compare sources |  | 100% | 100% | 0% |
 | end_local | End of the period in local time, see start_local. For 70,907 records of GIPOD the day differs from the day in end |  | 100% | 100% | 0% |
 | municipality | Municipality in which the point of the works lies. Flanders: outlines of the reference map (GRB) with the names of 2025; for 99.3% of the GIPOD records of a municipal body it is the municipality where most records of this body lie. Netherlands: municipality of the segment in segment_id. Empty for Brussels and Wallonia, except one project of Wallonia at the border |  | 100% | 94% | 0% |
@@ -145,8 +146,8 @@ One row per work, road and period. The fields after periods are new since versio
 | period_relation | GIPOD records with the site_key of a site of AWV: relation of their period to the periods of that site, in local time: same period, same period within 2 hours (start and end together), overlaps, no overlap, no dates | class | 1% | 0% | 0% |
 | awv_work_id | GIPOD records with the site_key of a site of AWV: work_id of the period of AWV that differs least from their period or, where none is the same, of the period with the longest overlap. Do not add the days of the two records |  | 1% | 0% | 0% |
 | period_doubtful | Why the period cannot be used as it stands: end before start; end is a placeholder (2099 or 9999); start outside 2000 to 2035; end after 2060; longer than ten years. Empty: nothing found. The dates themselves stay as the source gives them | class | 0% | 0% | 0% |
-| road_label | One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road, and where that is empty from road_by_place. Empty where the source gives no road or something else than a number |  | 17% | 16% | 0% |
 | kind_from_text_method | How kind_from_text was found. word list: fixed words for each class. text model: a linear support vector machine that learned from 14,311 records of AWV with a known class; used only for the class road equipment and roadside, for records of kind other in which the word lists find no class and this class leads the second by 1.0 or more. See METHODS.md | class | 1% | 3% | 0% |
+| road_label | One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road, and where that is empty from road_by_place. Empty where the source gives no road or something else than a number |  | 17% | 16% | 0% |
 
 ## crashes
 
@@ -322,7 +323,7 @@ Signs that limit mass, axle load, height, width or length, and in Belgium signs 
 
 ## dangerous_points
 
-Official yearly lists of dangerous places in Flanders, and the crash concentration zones of Brussels. The place is a point inside the published outline. Municipality names are those of the list year. Rows: BE 2,853. Key: point_id.
+Official yearly lists of dangerous places in Flanders, and the crash concentration zones of Brussels. One row is a place in the list of one year: count place_key to count places. A place is on the list because of its crashes in the years before, so more crashes there are the rule of the list, and fewer crashes afterwards are partly chance. The place is a point inside the published outline. Municipality names are those of the list year. Rows: BE 2,853. Key: point_id.
 
 | Field | Meaning | Unit | BE |
 |---|---|---|---|
@@ -525,7 +526,7 @@ Road links with modelled traffic and the number of crashes, for use as a road gr
 | heavy_per_day | Modelled heavy vehicles per day, one direction as light_per_day. On main roads the values are two to four times the counted volume of heavy vehicles. Do not use them for loads without a calibration | vehicles per day | 100% | 100% | 100% |
 | bridge | yes when the link is on a bridge | class | 100% | 100% | 100% |
 | tunnel | yes when the link is in a tunnel | class | 100% | 100% | 100% |
-| crashes_injury | Crashes with injured or killed persons whose nearest link is this one, sum over the years in crash_years | crashes | 100% | 100% | 100% |
+| crashes_injury | Crashes with injured or killed persons whose nearest link is this one, sum over the years in crash_years. Crashes of both directions, while the volume of a link is that of one direction: do not divide one by the other | crashes | 100% | 100% | 100% |
 | crashes_fatal | Crashes with a killed person whose nearest link is this one, sum over the years in crash_years | crashes | 100% | 100% | 100% |
 | crashes_damage_only | Netherlands: crashes with damage only, sum over the years in crash_years. Empty for Belgium and Germany, whose sources hold no such crashes | crashes | 0% | 100% | 0% |
 | crashes_pedestrian_or_bicycle | Injury crashes with a pedestrian or a cyclist whose nearest link is this one, sum over the years in crash_years | crashes | 100% | 100% | 100% |
@@ -666,11 +667,11 @@ One row per counting place and year, made from count_sites and counts: vehicles 
 | days_counted | Number of days counted, where the source gives it | day | 17% | 0% | 74% |
 | method | How the volume was obtained, see counts | class | 100% | 100% | 100% |
 | heavy_method | How the volume of heavy vehicles was obtained, see counts | class | 83% | 95% | 98% |
-| value_plausible | yes, doubtful, no, or empty when not tested: rules in counts | class | 100% | 96% | 75% |
+| value_plausible | yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more | class | 100% | 96% | 75% |
 | heavy_plausible | The same for the heavy vehicles | class | 83% | 95% | 73% |
 | vehicles_per_day_both | Motor vehicles per day in both directions: the value itself where the source counts both; the sum of the two places where the other direction has a value of the same year and the same number of months, neither is doubtful, and they differ by no more than a factor of 1.7. Never the double of one direction | vehicles per day | 40% | 26% | 100% |
 | heavy_per_day_both | Heavy vehicles per day in both directions, made in the same way | vehicles per day | 25% | 21% | 98% |
-| attention | What to look at before the value is used, separated by semicolons: fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles | class | 2% | 2% | 7% |
+| attention | What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles | class | 2% | 2% | 7% |
 | series | INWEVA: the group of years that can be compared. The source changed its network or its method in 2016, 2020 and 2024 | class | 0% | 92% | 0% |
 | same_counter_as | Another place with the same measurements, see count_sites. Do not add the two |  | 0% | 0% | 9% |
 | in_latest_network | INWEVA: yes when the section is in the network of 2025. Sections with no lie on or beside newer ones | class | 0% | 92% | 0% |
@@ -678,12 +679,12 @@ One row per counting place and year, made from count_sites and counts: vehicles 
 | lat | Latitude, WGS 84 | degree (WGS 84) | 100% | 100% | 100% |
 | source_id | Key of CATALOGUE.csv |  | 100% | 100% | 100% |
 | municipality | Municipality of 2025 in whose outline the point of the record lies (Flanders, GRB of 22 December 2026). Joined in this dataset by place, not a statement of the source. Empty outside Flanders |  | 99% | 0% | 0% |
+| jump_ratio | The volume divided by what the years beside it lead to expect: the geometric mean of the ratios to the year before and the year after, without the change that all places of the source share in that year. 1.00 is as expected. The years beside it are the nearest ones that the place has; the first and the last year have only one (jump_years). Empty for places with fewer than five years, for volumes of 100 vehicles per day or less, and for volumes marked doubtful or no | number | 97% | 90% | 74% |
+| jump_check | Whether the volume differs from the years beside it, after the change that all places of the source share in that year is taken out. one method: at least 25% above both years, or at least 20% below both (a factor of 1.25). two methods: an isolation forest flags it too, so this is the strongest mark of doubt and not a double confirmation of the volume. The first and the last volume of a place are compared with one year only (jump_years), where a lasting change of the level cannot be told from an error. A jump can be an error of the source, and it can be real: works, a new road, or an opening during the year. Test of the methods: METHODS.md | class | 97% | 90% | 74% |
+| jump_years | Number of years with which the volume is compared in jump_ratio and jump_check: 2, or 1 for the first and the last volume of the place | number | 97% | 90% | 74% |
+| jump_nearby | For a jump: yes when one of the three nearest other counting places of the same source, road and directions, at most 5 km away, has a change of the same sign and at least half the size in the same years. The opposite direction, a second name of the same counter and places within 50 m are not used. The change can then be real, or one error that the source passes to several sections: 621 of the 903 rows with yes are volumes of INWEVA that were not observed (field method). no: such a place has these years and not this change. Empty: no jump, or no such place | class | 1% | 2% | 0% |
 | opposite_site_id | The counting place of the other direction, from count_sites |  | 42% | 20% | 0% |
 | road_label | One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number |  | 83% | 99% | 100% |
-| jump_ratio | The volume divided by what the years beside it lead to expect: the geometric mean of the ratios to the year before and the year after, without the change that all places of the source share in that year. 1.00 is as expected. The years beside it are the nearest ones that the place has; the first and the last year have only one (jump_years). Empty for places with fewer than five years, for volumes of 100 vehicles per day or less, and for volumes marked doubtful or no | number | 97% | 90% | 74% |
-| jump_check | Whether the volume differs from the years beside it, after the change that all places of the source share in that year is taken out. one method: at least 25% above both years, or at least 20% below both (a factor of 1.25). two methods: an isolation forest flags it too. The first and the last volume of a place are compared with one year only (jump_years), where a lasting change of the level cannot be told from an error. A jump can be an error of the source, and it can be real: works, a new road, or an opening during the year. Test of the methods: METHODS.md | class | 97% | 90% | 74% |
-| jump_years | Number of years with which the volume is compared in jump_ratio and jump_check: 2, or 1 for the first and the last volume of the place | number | 97% | 90% | 74% |
-| jump_nearby | For a jump: yes when one of the three nearest other counting places of the same source, road and directions, at most 5 km away, has a change of the same sign and at least half the size in the same years. The opposite direction, a second name of the same counter and places within 50 m are not used. The change can then be real, or one error that the source passes to several sections: 621 of the 907 rows with yes are volumes of INWEVA that were not observed (field method). no: such a place has these years and not this change. Empty: no jump, or no such place | class | 1% | 2% | 0% |
 
 ## traffic_loads
 
@@ -944,7 +945,7 @@ Survey of the cycle paths along the regional roads of Flanders: evenness per sec
 
 | Field | Meaning | Unit | BE |
 |---|---|---|---|
-| section_id | Key |  | 100% |
+| section_id | Key: BE-CE (evenness) or BE-CL (layout) and a running number, made here. It is not a section of road_sections |  | 100% |
 | country | BE, NL or DE |  | 100% |
 | nuts3 | Statistical region, NUTS 2024 level 3. Names and totals in data/regions.csv |  | 100% |
 | measure | evenness or layout | class | 100% |
@@ -1086,7 +1087,7 @@ A place where three or more roads for motor vehicles meet, with its legs, roads,
 | built_up_area | Whether the legs lie inside a built-up area: yes, no, partly. Legs without a value are left out, and it is empty when no leg has one | class | 90% | 100% |
 | first_year | First year of the crashes | year | 100% | 100% |
 | last_year | Last year of the crashes | year | 100% | 100% |
-| crashes_injury | Injury crashes at the junction from first_year to last_year. Netherlands: crashes that the source places on a node of the junction. Belgium: crashes that the police recorded at a junction, at the nearest node within 10 m. 0 means no such crash | crashes | 100% | 100% |
+| crashes_injury | Injury crashes at the junction from first_year to last_year. Netherlands: crashes that the source places on a node of the junction. Belgium: crashes that the police recorded at a junction, at the nearest node within 10 m. 0 means that no crash could be placed here: of the 87,737 crashes that the police recorded at a junction in Flanders and Brussels 74,036 are in the table | crashes | 100% | 100% |
 | crashes_fatal | Of these, crashes with a person killed | crashes | 100% | 100% |
 | crashes_serious | Of these, with a person seriously injured and nobody killed. Empty for the Netherlands | crashes | 100% | 0% |
 | crashes_slight | Of these, with slight injuries only. Empty for the Netherlands | crashes | 100% | 0% |
@@ -1120,7 +1121,7 @@ A section of road_sections and a year, with the volume and the crashes of that y
 | year | Year | year | 100% | 100% | 100% |
 | vehicles_per_day | Motor vehicles per day in the directions of the section, from traffic_per_year. For two counting places on one line the sum of both | vehicles per day | 12% | 78% | 67% |
 | heavy_per_day | Heavy vehicles per day in the same directions. The definition differs between the countries, and some Dutch values hold for working days: see heavy_definition, heavy_basis and attention in traffic_per_year | vehicles per day | 12% | 71% | 63% |
-| million_vehicle_km | Vehicle kilometres on the section in the year, in millions: vehicles per day x days of the year x length | million vehicle kilometres | 12% | 78% | 67% |
+| million_vehicle_km | Vehicle kilometres on the section in the year, in millions: vehicles per day x days of the year x length. Empty when the volume rests on fewer than twelve months | million vehicle kilometres | 12% | 78% | 67% |
 | method | How the volume was obtained, as in traffic_per_year; empty where a section with two counting places has no volume of both. Choose observed volumes (and permanent counters) for research on changes over time | class | 12% | 78% | 67% |
 | series | Netherlands, state roads: the group of years that can be compared. The source changed its network or method in 2016, 2020 and 2024 | class | 0% | 65% | 0% |
 | months_used | Verkeerscentrum: number of months in the volume | month | 12% | 0% | 0% |
@@ -1152,13 +1153,12 @@ A section of a main road with one traffic volume, for research on crashes and tr
 | nuts3 | Region (NUTS 2024, level 3) of the counting place or the section |  | 100% | 100% | 100% |
 | municipality | Municipality of the counting place or the section, where the source table has it (Flanders) |  | 100% | 0% | 0% |
 | road | Road number as in count_sites or section_volumes |  | 100% | 100% | 100% |
-| road_label | One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number |  | 100% | 100% | 100% |
 | road_kind | Kind of road. Netherlands: motorway for a number that starts with A, state road, no motorway for the other roads of the state. Belgium: motorway for the network of the Verkeerscentrum, which holds a few main roads that are no motorway by law | class | 100% | 100% | 100% |
 | directions | Directions of travel that the section and its volume hold: one or both | class | 100% | 100% | 100% |
 | carriageways | Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1 | number | 100% | 100% | 100% |
 | basis | How the extent of the section is known. The four ways differ in reliability: methods/result_sections.csv | class | 100% | 100% | 100% |
 | ends | For a walked section: why the walk ended on its sides (junction, distance, end of the road), all reasons, separated by a semicolon. The distance counts from the end of the segment of the counting place | class | 0% | 24% | 100% |
-| length_m | Length in metres along the road; two carriageways count once, as the mean of both. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%) | m | 100% | 100% | 100% |
+| length_m | Length in metres along the road; two carriageways count once, as the mean of both. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%) | m | 100% | 100% | 100% |
 | parts | Number of road segments (Germany: links) in the section | number | 100% | 100% | 100% |
 | max_speed | Speed limit in km/h that holds on the longest part of the section with a known limit. Germany: the limit in OpenStreetMap, empty where the map gives no number, as on motorways without a general limit | km/h | 100% | 100% | 62% |
 | max_speed_known | Share of the length with a known speed limit (0 to 1) | share, 0 to 1 | 100% | 100% | 100% |
@@ -1168,13 +1168,14 @@ A section of a main road with one traffic volume, for research on crashes and tr
 | built_up_share | Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value | share, 0 to 1 | 100% | 100% | 0% |
 | volume_2019 | Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections | vehicles per day | 88% | 0% | 0% |
 | years_with_volume | Number of years of road_section_years with a volume. 0 for the regional roads of Flanders, which have volume_2019 instead, and for 111 sections in Germany and one in Belgium whose counters have no volume in these years | year | 100% | 100% | 100% |
-| crashes_injury | Injury crashes on the section in all years of road_section_years together | crashes | 100% | 100% | 100% |
+| crashes_injury | Injury crashes on the section in all years of road_section_years together: up to 9 years in Belgium and Germany (6 to 9 per state) and 10 in the Netherlands. Do not divide by years_with_volume. The Dutch number leaves out crashes at junctions | crashes | 100% | 100% | 100% |
 | site_id | Counting place of the volume |  | 12% | 100% | 100% |
 | site_id_2 | Netherlands: second counting place, for the other direction of the same line |  | 0% | 5% | 0% |
 | no_overlap | yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice | class | 100% | 100% | 100% |
 | source_id | Source of the volume. The crashes come from the source of the table crashes |  | 100% | 100% | 100% |
 | lon | Longitude of the counting place or the middle of the section (WGS 84) | degree (WGS 84) | 100% | 100% | 100% |
 | lat | Latitude of the same point (WGS 84) | degree (WGS 84) | 100% | 100% | 100% |
+| road_label | One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number |  | 100% | 100% | 100% |
 
 ## section_volume_segments
 
@@ -1266,7 +1267,7 @@ Key: cluster_id.
 | surface_laid | Year in which that layer was laid. Belgium: known for very few sections since version 1.5.0 |  | 0% | 36% | 0% |
 | works | Works linked to the structure. Works lines longer than 1,500 m (works on a structure) or 5,000 m (other works) are not linked, and works on road equipment and roadsides only when the carriageway is closed | number | 100% | 100% | 0% |
 | works_on_structure | Works linked to the structure itself: all of them, with inspections, measurements and cleaning. works_inspection counts these three | number | 100% | 100% | 0% |
-| works_full_closure | Works among them with a closed carriageway | number | 100% | 100% | 0% |
+| works_full_closure | Works at or near the bridge that close a carriageway, also a ramp or the road below. Not the number of times that the bridge itself was closed | number | 100% | 100% | 0% |
 | last_works_on_structure | First day of the newest works that change the structure and began on or before 22 December 2026. Inspections, measurements and cleaning are left out since version 1.8.0, see last_inspection_works | date | 21% | 1% | 0% |
 | detour_lines | Detour lines of the sites of the works on the structure | number | 14% | 3% | 0% |
 | sources | Sources with a record in the cluster, keys of CATALOGUE.csv |  | 100% | 100% | 100% |
@@ -1343,13 +1344,13 @@ Key: cluster_id.
 | year_built_other_list | Netherlands: year of construction in the list of the province of Zuid-Holland, for a bridge within 25 m whose name does not contradict. It is kept apart from year_built because the two can differ by many years | year | 0% | 2% | 0% |
 | owner_other_list | Netherlands: owner in the list of the province of Zuid-Holland |  | 0% | 2% | 0% |
 | transport_mass_rule | Netherlands: rule for exceptional transport in the list of the province of Zuid-Holland. It is not the capacity of the bridge | class | 0% | 1% | 0% |
-| road_count_site | Counting place on a road of the bridge itself, by the road number, at most 2 km from the centre. A road on the bridge goes before one under it, a year from 2022 on before an older one, then the nearer place. Between the place and the bridge there can be a junction. Roads of which only a slip road meets the bridge are left out. Empty when there is none |  | 21% | 30% | 31% |
+| road_count_site | Counting place on a road over or under the bridge, by the road number, at most 2 km from the centre. A road on the bridge goes before one under it, a year from 2022 on before an older one, then the nearer place. Between the place and the bridge there can be a junction. Roads of which only a slip road meets the bridge are left out. Empty when there is none |  | 21% | 30% | 31% |
 | road_count_road | Number of the road of that place, as on signs |  | 21% | 30% | 31% |
 | road_count_position | Where this road runs: on the bridge; under the bridge; on or under, not known (Flanders, where only the condition lists tell it). Netherlands: from the register of the state roads. Germany: from carries and crosses | class | 21% | 30% | 31% |
 | road_count_m | Distance from the centre of the bridge to that place in metres, in a straight line | m | 21% | 30% | 31% |
 | road_count_year | Year of the volume | year | 21% | 30% | 31% |
-| road_count_vehicles_per_day | Motor vehicles per day in the last year with a plausible volume, from traffic_per_year, for the directions in road_count_directions | vehicles per day | 21% | 30% | 31% |
-| road_count_heavy_per_day | Heavy vehicles per day in the same year, counted. Empty where the place does not count them | vehicles per day | 17% | 30% | 29% |
+| road_count_vehicles_per_day | Motor vehicles per day in the last year with a plausible volume, from traffic_per_year, for the directions in road_count_directions. This can be the road under the bridge, whose traffic does not load it: read road_count_position first | vehicles per day | 21% | 30% | 31% |
+| road_count_heavy_per_day | Heavy vehicles per day in the same year, counted. This can be the road under the bridge: read road_count_position first. Empty where the place does not count them | vehicles per day | 17% | 30% | 29% |
 | road_count_directions | one or both: the directions that the volume holds | class | 21% | 30% | 31% |
 | road_count_vehicles_per_day_both | Vehicles per day of both directions, where the opposite direction is counted too | vehicles per day | 16% | 15% | 31% |
 | road_label | Numbers of the roads at the bridge in one spelling (A13; N19), the same as road_label in the other tables. Belgium: from road_numbers, so the roads over and under the bridge; Germany: from carries, so the road on the bridge. Netherlands: from road_on and road_under, so only at the 2,214 bridges on or over a state road |  | 38% | 31% | 78% |
@@ -1389,10 +1390,10 @@ Key: cluster_id.
 | lon | Longitude of the first record, WGS 84. See spread_m | degree (WGS 84) | 100% |
 | lat | Latitude of the first record, WGS 84. See spread_m | degree (WGS 84) | 100% |
 | detour_lines | Detour lines of the site in the table detours | number | 100% |
-| closure_strongest | Largest effect among the periods, in the order full carriageway, closed except local traffic, one direction closed, lanes, narrowed lanes | class | 100% |
+| closure_strongest | Largest effect in any of the periods, also when that period lasted only an hour. It is not the effect on all days_in_works. Order: full carriageway, closed except local traffic, one direction closed, lanes, narrowed lanes | class | 100% |
 | spread_m | Largest distance between the points of the periods in metres, 0 for one period. Above 1,000 m (2,592 sites) the site is a contract with several places, and lon and lat stand for the first one only | m | 100% |
 | same_as_site | site_key of an earlier site with exactly the same periods, closures and outlines (1,108 sites). Leave these rows out when you count sites |  | 0% |
-| days_in_works | Days of 24 hours on which at least one period runs, in local time. Periods that overlap count once | day | 100% |
+| days_in_works | Days of 24 hours in the periods of all kinds of closure together, in local time. A period is reserved time. Periods that overlap count once | day | 100% |
 | single_road | Road number when all periods of the site lie on one road: the road of the source or, for GIPOD, the road at the place |  | 12% |
 | single_direction | Direction when all periods of AWV in the site have the same one: ascending, descending or both | class | 1% |
 | period_doubtful | Why the period cannot be used as it stands: end before start; end is a placeholder (2099 or 9999); start outside 2000 to 2035; end after 2060; longer than ten years. Empty: nothing found. The dates themselves stay as the source gives them. Here for the first start and the last end of the site | class | 0% |
@@ -1420,7 +1421,7 @@ Key: cluster_id.
 | volume_last_year | Latest year among these volumes | year | 18% | 48% | 81% |
 | asphalt_share_2019 | Share of asphalt in the length with a known surface, archive of 2019 | share, 0 to 1 | 83% | 0% | 0% |
 | label | Road number as written on signs. Netherlands: the numbers on the hectometre signs that hold for at least 5% of the length, the longest first (national 007 is A7, N7; national 835 is N35) |  | 100% | 100% | 100% |
-| crashes_per_km_year | crashes_injury per kilometre (length_km) and year, 2017 to 2025, for roads of 0.5 km or longer. Crashes on ramps are in the number. Crashes without a place are not: 17% in 2017 to 2021 and 5% from 2022, so the rate is too low | crashes per km and year | 59% | 0% | 0% |
+| crashes_per_km_year | crashes_injury per kilometre (length_km) and year, 2017 to 2025, for roads of 0.5 km or longer. Crashes on ramps are in the number. Crashes without a place are not: 17% in 2017 to 2021 and 5% from 2022. The error can go both ways | crashes per km and year | 59% | 0% | 0% |
 | speed_limit_main | Speed limit of the longest part of the road, in km/h, without limits that are not plausible | km/h | 94% | 98% | 0% |
 | cycle_path_km | Flanders: length of the cycle paths along the road, both sides added, in km | km | 66% | 0% | 0% |
 | cycle_path_width_median | Flanders: median width of these cycle paths in metres | m | 66% | 0% | 0% |
@@ -1434,7 +1435,7 @@ Key: cluster_id.
 | bridges_condition_3_0_or_worse | Germany: bridges with a condition mark of 3.0 or worse | number | 0% | 0% | 100% |
 | bridges_load_index_4_or_5 | Germany: bridges with Traglastindex IV or V | number | 0% | 0% | 100% |
 | bridges_restricted | Germany: bridges with a recorded restriction | number | 0% | 0% | 100% |
-| mean_condition | Germany: mean of the condition marks | mark, 1.0 to 4.0 | 0% | 0% | 100% |
+| mean_condition | Germany: mean of the condition marks. Bridges of all sizes count alike | mark, 1.0 to 4.0 | 0% | 0% | 100% |
 | works_current | Germany: records in the list of current works. Empty in the files, because that source (autobahn_api) is not part of them | number | 0% | 0% | 0% |
 | length_with_ramps_km | The same with the ramps and link roads that carry the number. Up to version 1.4.0 this was length_km | km | 100% | 0% | 0% |
 | road_label | One spelling of the road number, the same in every table: search and join roads by this field. Belgium: as on the signs (N80, A13, N12g; ring roads with an index R1-1). Germany: A45, B1, K7(SI). Netherlands: the number alone (2 for the A2, 207 for the N207), because the letter differs between the sources; three numbers of the road register that a provincial road elsewhere has too read state road 708, state road 783 and state road 835 (a part of the N35). Made in this dataset from the field road. Empty where the source gives no road or something else than a number |  | 100% | 100% | 100% |

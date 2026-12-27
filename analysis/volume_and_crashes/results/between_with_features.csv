@@ -1,5 +1,5 @@
 country,cls,features,crashes,between,se,inside_band
-BE,motorway,speed limit and lanes,10669,1.0407,0.1991,0.6923
+BE,motorway,speed limit and lanes,10669,1.0427,0.1992,0.6935
 NL,motorway,speed limit and lanes,5102,1.1262,0.2021,0.5324
 NL,"outside, separate carriageways",speed limit and lanes,287,0.8787,0.2102,0.991
 NL,"outside, one carriageway",speed limit and lanes,223,0.3869,0.1798,0.9969

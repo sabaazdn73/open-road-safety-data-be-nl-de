@@ -1,18 +1,18 @@
 # Methods of cleaning, joining and classification
 
-This file explains how records are screened for errors, how records of the same bridge are joined, how a crash gets its road segment, and how the class of road works is read from a text. Section 2 starts from the kinds of data in this repository, because the kind of data decides which method fits. Sections 3 to 6 compare methods for four tasks and section 7 gives the rules for sections of road and junctions, test them on the data of this repository with a known answer, and give the reason for the method in use. The scripts, the results and the samples are in [methods/](methods/). Section 9 explains the technical terms.
+This file explains how records are screened for errors, how records of the same bridge are joined, how a crash gets its road segment, and how the class of road works is read from a text. Section 2 starts from the kinds of data in this repository, because the kind of data decides which method fits. Sections 3 to 7 cover five tasks. Each compares methods or rules, tests them on the data of this repository with a known answer, and gives the reason for the method in use. The scripts, the results and the samples are in [methods/](methods/). Section 10 explains the technical terms.
 
 | Task | Methods compared | Method in use | Result of the test |
 |---|---|---|---|
-| Find wrong yearly traffic volumes | limits and rules; robust statistics; machine learning without labels | a rule and an isolation forest together, and a comparison with the counting places nearby | with 1% errors put in: 82% of the flagged volumes are wrong ones, and 74% of the errors are found |
-| Join records of one bridge | rules of distance; clustering; probabilistic linkage; supervised learning | the identifier of the source; where there is none, rules of distance and kind | Belgium: 72 of 74 joined records lie at the right road. Netherlands: 133 of 134 joined records have the right bridge. Germany, a simple rule of distance: 94% of the joined pairs are right |
-| Find the road segment of a crash | nearest line; nearest line with a check on other lines; probability; road name | the nearest line within 10 m, marked certain only when no other line is near | a certain answer is right for 99.98% or more while the point is up to 10 m off; it is given for 49 to 79% of the crashes in the test. In the published table 42% of the joined crashes of Belgium have one, because junctions are included |
-| Read the class of road works from the text | word lists; clustering of texts; supervised learning | word lists; a text model for one class that the lists miss | word lists: 93% right, an answer for 45% of the records. Text model for road equipment and roadside: 146 of 148 records of two samples right |
-| Cut a road into sections with one volume, and put the nodes of a junction together | fixed distances against pairs of counters and against the numbers of the source | the extent of the source where there is one; otherwise from the counter to the next junction. Nodes joined by a line of at most 20 m | Germany, up to 4 km: volumes of two counters in one section differ by 4 to 10%, in two sections by 12 to 30%. Dutch provincial roads: 18% against 27%. Junctions: F1 0.82 against the Dutch numbers |
+| Find wrong yearly traffic volumes | limits and rules; robust statistics; machine learning without labels | a rule and an isolation forest together, and a comparison with the counting places nearby | with errors of one single year put into 1% of the volumes: 82% of the flagged volumes are wrong ones, and 74% of the errors are found. Errors that last two years or more are nearly all missed |
+| Join records of one bridge | rules of distance; clustering; probabilistic linkage; supervised learning | the identifier of the source; where there is none, rules of distance and kind | Belgium: 72 of 74 joined records lie at the right road. Netherlands: 133 of 134 joined records have the right complex; of the 129 whose own structure code is in the register of outlines, 123 have the right structure. Germany, a simple rule of distance: 94% of the joined pairs are right. Two thirds of the pairs in that register have one and the same position, so this is an easier task than a join of two registers |
+| Find the road segment of a crash | nearest line; nearest line with a check on other lines; probability; road name | the nearest line within 10 m, marked certain only when no other line is near | a certain answer is right for 99.98% or more while the point is up to 10 m off. This follows from the limits of the rule; beyond 10 m the share falls, to 53% (Netherlands) and 72% (Flanders) at 20 m. Not tested for Germany. The answer is given for 49 to 76% of the crashes in the test that were moved by 2 to 10 m. In the published table 42% of the joined crashes of Belgium have one, because junctions are included |
+| Read the class of road works from the text | word lists; clustering of texts; supervised learning | word lists; a text model for one class that the lists miss | Flanders only. Word lists: 93% right, an answer for 45% of the records. The lists hold terms and names of the Flemish road agency, so this result does not hold for other texts. Text model for road equipment and roadside: 146 of 148 records of two samples right. The Dutch texts were not tested |
+| Cut a road into sections with one volume, and put the nodes of a junction together | fixed distances against pairs of counters and against the numbers of the source | the extent of the source where there is one; otherwise from the counter to the next junction. Nodes joined by a line of at most 20 m | Germany, up to 4 km: volumes of two counters in one section differ by 4 to 10%, in two sections by 12 to 30%. Dutch provincial roads: 18% against 20% for pairs at the same distances, so the section hardly helps there. Junctions: F1 0.82 against the Dutch numbers |
 
 ![Results of the four tests](methods/methods.png)
 
-*Results of the tests. Methods in use are in bold; in b none is, because the German list has the number of the structure. a: mean of 20 runs on 185,850 yearly volumes with 1% known errors. b: 51,989 parts of bridges in Germany. c: 100,000 crashes in the Netherlands and 60,126 in Flanders whose point was moved by a known distance. d: 14,311 records of road works in Flanders.*
+*Results of the tests. Methods in use are in bold; in b none is, because the German list has the number of the structure. a: mean of 20 runs on 185,846 yearly volumes with 1% known errors. b: 51,989 parts of bridges in Germany. c: 100,000 crashes in the Netherlands and 60,126 in Flanders whose point was moved by a known distance. d: 14,311 records of road works in Flanders.*
 
 ## 1. Principles
 
@@ -52,40 +52,41 @@ The learning methods follow a comparison of 33 algorithms on 52 datasets: the ex
 
 Before the comparison the volumes are turned into logarithms, and the change that all places of a source share in a year is taken out. The years beside a volume are the nearest ones that the place has.
 
-**Test.** The true errors of a source are not known. The test therefore puts known errors of five kinds into 1% of the 185,850 volumes of 15,094 places, and lets every method search the same table. This is repeated 20 times. The places have at least five years with more than 100 vehicles per day, and volumes that are already marked as doubtful are left out. Changes below 10% are not counted as errors, so 0.93% of the rows hold one.
+**Test.** The true errors of a source are not known. The test therefore puts known errors of five kinds into 1% of the 185,846 volumes of 15,094 places, and lets every method search the same table. This is repeated 20 times. The places have at least five years with more than 100 vehicles per day, and volumes that are already marked as doubtful are left out. Changes below 10% are not counted as errors, so 0.93% of the rows hold one.
 
 | Method | Precision | Recall | F1 | F1 when each method flags 1% | Right volumes flagged, per 1,000 |
 |---|---|---|---|---|---|
-| Rules of value_plausible | 0.948 | 0.402 | 0.565 | | 0.2 |
-| Robust statistics | 0.271 | 0.865 | 0.413 | 0.617 | 21.7 |
-| Rule on the years beside it | 0.306 | 0.919 | 0.459 | 0.672 | 19.5 |
-| k nearest neighbours | 0.296 | 0.320 | 0.307 | 0.307 | 7.1 |
-| Extended isolation forest | 0.656 | 0.708 | 0.681 | 0.681 | 3.5 |
-| Isolation forest | 0.692 | 0.747 | 0.719 | 0.719 | 3.1 |
-| Rule and isolation forest agree | 0.785 | 0.744 | 0.764 | | 1.9 |
-| **The two agree, and no place nearby has the same change** | **0.821** | **0.736** | **0.776** | | **1.5** |
+| Rules of value_plausible | 0.950 | 0.403 | 0.566 | | 0.2 |
+| Robust statistics | 0.271 | 0.865 | 0.413 | 0.616 | 21.7 |
+| Rule on the years beside it | 0.305 | 0.918 | 0.458 | 0.674 | 19.5 |
+| k nearest neighbours | 0.295 | 0.319 | 0.306 | 0.306 | 7.1 |
+| Extended isolation forest | 0.649 | 0.701 | 0.674 | 0.674 | 3.5 |
+| Isolation forest | 0.690 | 0.747 | 0.717 | 0.717 | 3.1 |
+| Rule and isolation forest agree | 0.785 | 0.743 | 0.763 | | 1.9 |
+| **The two agree, and no place nearby has the same change** | **0.821** | **0.735** | **0.776** | | **1.5** |
 
-The standard deviation between the runs is 0.013 or less. The three learning methods flag exactly 1% of the rows, close to the share of errors that was put in. The other methods do not have this advantage, so the fifth column lets each method flag its 1% most unusual rows. Volumes that the rules of value_plausible had marked are not in the table, which favours the precision of these rules.
+The standard deviation between the runs is 0.015 or less. The three learning methods flag exactly 1% of the rows, close to the share of errors that was put in. The two rows that combine the rule with the isolation forest share this advantage. The remaining methods do not have it, so the fifth column lets each method flag its 1% most unusual rows. Volumes that the rules of value_plausible had marked are not in the table, which favours the precision of these rules.
 
 The method in use by country, at 1% errors:
 
 | Country | Volumes in the test | Sources | Precision | Recall | F1 |
 |---|---|---|---|---|---|
-| Belgium (Flanders) | 38,097 | loops of AWV 2007 to 2016, Verkeerscentrum 2013 to 2026 | 0.840 | 0.770 | 0.804 |
-| Netherlands | 115,503 | INWEVA and four provinces | 0.782 | 0.718 | 0.748 |
-| Germany | 32,250 | BASt | 0.959 | 0.761 | 0.848 |
+| Belgium (Flanders) | 38,093 | loops of AWV 2007 to 2016, Verkeerscentrum 2013 to 2026 | 0.840 | 0.761 | 0.799 |
+| Netherlands | 115,503 | INWEVA and four provinces | 0.782 | 0.720 | 0.750 |
+| Germany | 32,250 | BASt | 0.959 | 0.759 | 0.847 |
 
-**The place nearby.** A road that is closed or widened changes the volume at several counting places at once. For each jump the three nearest other places of the same source, road and directions within 5 km are compared in the same years. Of the errors put in on purpose that the rule flags and that have such a place, 1.8% (453 of 24,993) seem confirmed. Of the jumps in the published data that have one, 32% (907 of 2,831) are confirmed. These can be changes of the traffic. They can also be one error that a source passes to several sections: 621 of the 907 are volumes that INWEVA derived, corrected or took from a model.
+**The place nearby.** A road that is closed or widened changes the volume at several counting places at once. For each jump the three nearest other places of the same source, road and directions within 5 km are compared in the same years. Of the errors put in on purpose that the rule flags and that have such a place, 1.8% (458 of 24,979) seem confirmed. Of the jumps in the published data that have one, 32% (903 of 2,828) are confirmed. These can be changes of the traffic. They can also be one error that a source passes to several sections: 621 of the 903 are volumes that INWEVA derived, corrected or took from a model.
 
-**Choice.** The rules of value_plausible are nearly always right, and miss 60% of the errors. The rule on the years beside it finds 92%, and flags many right volumes. With the isolation forest and the place nearby, 74% are found and four of five flagged volumes are wrong. Each flag still has a reason that can be read: the ratio to the years beside it.
+**Choice.** The rules of value_plausible miss 60% of the errors. Their precision cannot be judged here, because the volumes that they had marked were left out. The rule on the years beside it finds 92%, and flags many right volumes. With the isolation forest and the place nearby, 74% are found, and four of five flagged volumes are wrong when 1% of the volumes hold an error of one single year. In the published data the share of errors is not known, and so neither is the share of right flags. Each flag still has a reason that can be read: the ratio to the years beside it.
 
-**In the data.** value_plausible keeps its rules. Four new fields stand beside it. jump_ratio is the volume divided by what the years beside it lead to expect. jump_check is "no jump", "one method" (the rule) or "two methods". jump_years is 1 for the first and the last volume of a place, which have one year beside them. jump_nearby is "yes" or "no" for a jump with a place nearby. Of 185,850 volumes, 1,035 are flagged by both methods and 2,299 by the rule alone. A flag asks for a look at the volume and is no proof of an error: works, a new road or an opening during the year give a jump too. In Belgium 140 volumes are flagged by both methods and 305 by the rule alone. An example is the counting place BE-V1059000674 on a ramp of the R0, with 114 vehicles per day in 2023: 7% of what the years beside it lead to expect.
+**In the data.** value_plausible keeps its rules. Four new fields stand beside it. jump_ratio is the volume divided by what the years beside it lead to expect. jump_check is "no jump", "one method" (the rule) or "two methods". jump_years is 1 for the first and the last volume of a place, which have one year beside them. jump_nearby is "yes" or "no" for a jump with a place nearby. Of 185,846 volumes, 1,046 are flagged by both methods and 2,285 by the rule alone. A flag asks for a look at the volume and is no proof of an error: works, a new road or an opening during the year give a jump too. In Belgium 142 volumes are flagged by both methods and 300 by the rule alone. An example is the counting place BE-V4172001510 on the R2, with 2,618 vehicles per day in 2025: 19% of what the years beside it lead to expect.
 
 **Limits.**
 
-- The share of errors in the sources is not known. With 0.25% errors the precision of the method in use falls to 0.36, with 5% the recall falls to 0.21 ([result_error_share.csv](methods/result_error_share.csv)). In the published data it flags 804 volumes, 0.4%, so the share of errors is probably below 1%.
-- At the first and the last year of a place there is one year to compare with. These rows are 16% of the volumes and 55% of the jumps. A lasting change of the level cannot be told from an error there: precision is 0.66 and recall 0.53, against 0.85 and 0.78 for the others ([result_error_limits.csv](methods/result_error_limits.csv)).
+- The share of errors in the sources is not known. With 0.25% errors the precision of the method in use falls to 0.35, with 5% the recall falls to 0.21 ([result_error_share.csv](methods/result_error_share.csv)). In the published data it flags 814 volumes, 0.4%. The share of errors of one single year is therefore probably below 1%. The number says nothing about errors that last two years or more.
+- At the first and the last year of a place there is one year to compare with. These rows are 16% of the volumes and 55% of the jumps. A lasting change of the level cannot be told from an error there: precision is 0.65 and recall 0.55, against 0.85 and 0.77 for the others ([result_error_limits.csv](methods/result_error_limits.csv)).
 - With a factor of 1.5 or 1.6 in place of 1.25 the rule alone has a better F1 (0.63 and 0.67) and finds fewer errors (86% and 84%). The low limit is kept because the isolation forest removes most of the right volumes.
+- An error that lasts is hard to see, because the years beside it hold the same error. In a test with one factor (half, double, or ten times more or less) on neighbouring years of a place, the method in use finds 77% of the errors of one year, 2% of those of two years and 1% of those of five. The isolation forest alone finds 61% and 35% of the last two groups ([result_error_years.csv](methods/result_error_years.csv)). A volume that is wrong in every year of a place cannot be found this way at all.
 - Two digits that changed places are found in 36% of the cases only, because the change is often small.
 
 ## 4. Records of the same bridge
@@ -121,7 +122,7 @@ The limit of 25 m is not critical: the F1 score is 0.86 at 20 m and 0.88 or 0.89
 
 **Test on the Netherlands.** The same rule was tested on 5,154 outlines of KernGIS whose structure code is hidden. At 25 m, 98% of the joined pairs belong to one complex, but only 35% have one structure code (F1 0.42). In this register structures side by side mostly have a code each, in the German list mostly one number.
 
-**Choice.** At one and the same distance the rule, DBSCAN and probabilistic linkage differ little in Germany (F1 0.878 to 0.888). The distance decides, not the family. Gradient boosting is better, but it learned from pairs of the same register. In the Netherlands the rule of distance alone finds only 26% of the bridges with several outlines. Three choices follow:
+**Choice.** At one and the same distance the rule, DBSCAN and probabilistic linkage differ little in Germany (F1 0.878 to 0.888). DBSCAN was run with a smallest group of one record, so it joins by the same distance as the rule, without the kind of structure. A test of the family of methods would need another setting. Gradient boosting is better, but it learned from pairs of the same register. In the Netherlands the rule of distance alone finds only 26% of the bridges with several outlines. Three choices follow:
 
 - The identifier of the source comes first wherever it exists, as in the lists of Germany, Flanders and the Dutch state.
 - Decks in the Netherlands are joined only when they lie at most 15 m apart and their codes name the same complex, or when they have the same name.
@@ -132,7 +133,8 @@ The limit of 25 m is not critical: the F1 score is 0.86 at 20 m and 0.88 or 0.89
 | Country | Test | Records | Joined with the rules in use | Of these right | With centres alone |
 |---|---|---|---|---|---|
 | Belgium | The names of 48 records of the waterway register and 33 of the list of fixed bridges hold a road number, which no rule uses. The outline that is found must lie at this road | 81 | 74 | 72 (97.3%, 95% interval 90.7 to 99.3%) | 70 of 71 joined |
-| Netherlands | 135 of 255 records of the state of the infrastructure carry a code that is also in the register of outlines. The code is hidden | 135 | 134 | 133 (99.3%, 95% interval 95.9 to 99.9%) | 128 of 128 joined |
+| Netherlands, complex | For 135 of 255 records of the state of the infrastructure the complex, the first two parts of the code, is also in the register of outlines. The code is hidden | 135 | 134 | 133 (99.3%, 95% interval 95.9 to 99.9%) | 128 of 128 joined |
+| Netherlands, structure | The same records, only those whose whole code is in the register of outlines | 129 | 129 | 123 (95.3%, 95% interval 90.2 to 97.9%) | 116 of 125 joined |
 
 The outline finds more bridges than the centre alone, with nearly the same share of right ones. The Belgian test shows that the road is right. It does not tell two neighbouring bridges of one road apart, and it is an easy test for the many bridges that have no other one near.
 
@@ -232,7 +234,7 @@ Research on crashes needs a piece of road on which the traffic is the same, and 
 
 ### Sections
 
-Two sources name the extent of a section themselves: INWEVA for the Dutch state roads and the Verkeerscentrum for the Flemish motorways. The noise maps give the sections of the Flemish regional roads. For the German counters and the counting places of Dutch provinces the section is made here: from the counter along the same road to the first junction with a ramp or with a road of importance, at most a fixed distance.
+Two sources name the extent of a section themselves: INWEVA for the Dutch state roads and the Verkeerscentrum for the Flemish motorways. The noise maps give the sections of the Flemish regional roads. For the German counters and the counting places of Dutch provinces the section is made here: from the counter along the same road to the first junction with a ramp or with a road of importance (Germany) or with another numbered road (Netherlands), at most a fixed distance beyond the road segment of the counter.
 
 Test: pairs of counting places on the same road, both with observed volumes. When their sections share a part, their volumes should be alike ([methods/result_sections.csv](methods/result_sections.csv), median difference of the yearly volumes).
 
@@ -244,9 +246,11 @@ Test: pairs of counting places on the same road, both with observed volumes. Whe
 | Netherlands, provincial road | 1 to 2 km | 55 | 22% | 176 | 24% |
 | Netherlands, provincial road | 2 to 4 km | 15 | 13% | 388 | 31% |
 
-In Germany the rule separates pieces of road with a like volume from others, but the pairs are few, and three pairs on federal roads less than 1 km apart differ by 29%. On Dutch provincial roads it does so only beyond 2 km. Below 1 km a pair in one section is less alike than a pair in two sections, because the volume also changes at junctions with municipal roads. The section therefore reaches at most 1 km each way there, against 5 km in Germany, and the volume of a Dutch provincial section is best read as that of its counting place. The field basis tells how the extent is known, and ends why a walk ended.
+Pairs in one section also lie closer together than pairs in two sections. With the pairs in two sections weighted to the distances of the pairs in one section, the differences are 4% against 11% on German motorways, 10% against 30% on German federal roads and 18% against 20% on Dutch provincial roads ([methods/result_sections_equal_distance.csv](methods/result_sections_equal_distance.csv)).
 
-The same pairs show how exact one yearly volume is. The ratio of two counters in one section should not change from year to year. Its spread gives an error of 2.0% for one yearly volume of a German permanent counter (1.2% when the median is used, 14 pairs) and of 4.8% (2.3%, 124 pairs) for a counting place of a Dutch province ([methods/result_sections_error.csv](methods/result_sections_error.csv)). With so few German pairs this number is rough.
+In Germany the rule separates pieces of road with a like volume from others, but the pairs are few, and three pairs on federal roads less than 1 km apart differ by 29%. On Dutch provincial roads it does so only beyond 2 km. Below 1 km a pair in one section is less alike than a pair in two sections, because the volume also changes at junctions with municipal roads. The walk therefore ends at most 1 km beyond the segment of the counting place on each side, against 5 km in Germany. A long segment makes a long section: 267 of the 1,156 Dutch sections are longer than 2 km. The volume of a Dutch provincial section is best read as that of its counting place. The field basis tells how the extent is known, and ends why a walk ended.
+
+The same pairs show how exact one yearly volume is. The ratio of two counters in one section should not change from year to year. Its spread gives an error of 2.1% for one yearly volume of a German permanent counter (1.2% when the median is used, 14 pairs) and of 5.1% (2.3%, 124 pairs) for a counting place of a Dutch province ([methods/result_sections_error.csv](methods/result_sections_error.csv)). With so few German pairs this number is rough.
 
 ### Junctions
 
@@ -268,7 +272,7 @@ The rule uses 20 m. The test says how well it copies the Dutch numbering. How we
 
 ## 8. Rules of the tables in SQL
 
-Section 3 looks for values that are unlikely. A second group of checks looks for values that are impossible. These rules are written in SQL, so that they can be run and changed without this project: 4,015 rules, made of 81 keys, 208 relations between tables, 1,088 fields that are always filled, 734 lists of allowed values, 1,189 limits, 630 fields that must hold a number, 71 fields that must name the country of the file, and 14 forms of text ([sql/rules.sql](sql/rules.sql)), and 16 rules on the meaning of the values ([sql/checks.sql](sql/checks.sql)).
+Section 3 looks for values that are unlikely. A second group of checks looks for values that are impossible. These rules are written in SQL, so that they can be run and changed without this project: 4,018 rules, made of 81 keys, 208 relations between tables, 1,088 fields that are always filled, 737 lists of allowed values, 1,189 limits, 630 fields that must hold a number, 71 fields that must name the country of the file, and 14 forms of text ([sql/rules.sql](sql/rules.sql)), and 16 rules on the meaning of the values ([sql/checks.sql](sql/checks.sql)).
 
 No rule is broken in this version. Most rules describe the version from which they were made: a field is "always filled" when it is filled in all its rows today. Their use is to find what changes in a later version or in a copy. Only the limits, the forms of text and the rules on the meaning were set apart from the values. Seven relations between tables have gaps and are not among the rules; datapackage.json lists them with the number of rows (relationsNotComplete). [sql/](sql/) explains how to run the rules.
 
@@ -296,7 +300,7 @@ The random numbers have fixed seeds. The tests of sections 3 and 6 use the funct
 | F1 | harmonic mean of precision and recall. Macro F1: the mean of the F1 of each class, so that a small class counts as much as a large one |
 | Isolation forest | splits the data at random many times; a row that is soon alone is unusual. The extended form splits along slanted lines |
 | k nearest neighbours | a row is unusual when the rows most like it are far away |
-| Modified z-score | distance to the median, divided by the median distance to the median |
+| Modified z-score | 0.6745 times the distance to the median, divided by the median distance to the median |
 | DBSCAN, HDBSCAN | groups of points that lie close together; the second finds the distance by itself |
 | Probabilistic linkage | each field that agrees or differs adds or takes away weight; the sum gives the probability that two records are one object |
 | Gradient boosting | many small decision trees, each of which corrects the ones before |

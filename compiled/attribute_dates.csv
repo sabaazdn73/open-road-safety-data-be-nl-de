@@ -1,0 +1,258 @@
+table,country,area,field,from_date,to_date,kind_of_date,source
+road_segments,BE,Flanders,max_speed,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_segments,BE,Flanders,max_speed_lowest,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_segments,BE,Flanders,max_speed_highest,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_segments,BE,Flanders,speed_basis,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_segments,BE,Flanders,built_up_area,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_segments,BE,Flanders,segment_id,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,road,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,street,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,road_class,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,manager_type,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,manager,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,road_type,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,functional_class,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,access,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,separate_carriageways,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,length_m,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,source_type,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,source_id,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,node_from,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,node_to,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,replaced_by,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,lon,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,lat,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_segments,BE,Flanders,lanes,2026-12-25,2026-12-25,day on which the service was read,"Wegenregister, read on 25 December 2026"
+road_segments,BE,Flanders,width_m,2026-12-25,2026-12-25,day on which the service was read,"Wegenregister, read on 25 December 2026"
+road_segments,BE,Flanders,one_way,2026-12-25,2026-12-26,day on which the service was read,"Wegenregister, 24 municipalities only"
+road_segments,BE,Flanders,travel_direction,2026-12-25,2026-12-26,day on which the service was read,"Wegenregister, 24 municipalities only"
+road_segments,BE,Flanders,municipality,2026-12-22,2026-12-22,day on which the service was read,"GRB, outlines of the municipalities of 2025"
+road_segments,BE,Brussels,segment_id,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,street,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,road_class,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,manager,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,max_speed,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,speed_code_source,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,lanes,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,length_m,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,source_type,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,source_id,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,node_from,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,node_to,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,lon,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Brussels,lat,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_segments,BE,Wallonia,segment_id,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,road,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,street,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,road_class,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,manager,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,from_km,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,to_km,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,km_direction,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,length_m,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,source_type,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,source_id,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,lon,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,Wallonia,lat,2026-12-24,2026-12-24,day on which the service was read,regional roads of Wallonia
+road_segments,BE,,speed_plausible,,,made from other fields of the row,
+road_segments,BE,,width_plausible,,,made from other fields of the row,
+road_segments,BE,,road_label,,,made from other fields of the row,
+road_segments,NL,,segment_id,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,road,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,street,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,manager_type,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,manager,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,length_m,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,source_type,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,source_id,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,carriageway_kind,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,max_speed,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,max_speed_lowest,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,max_speed_highest,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,max_speed_night,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,speed_basis,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,road_class,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,built_up_area,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,limit_total_mass_t,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,limit_axle_load_t,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,limit_height_m,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,limit_length_m,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,narrowest_width_m,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,municipality,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,lon,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,lat,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_segments,NL,,width_m,2025-12-01,2025-12-01,reference date given by the source,"WKD, file of the width"
+road_segments,NL,,width_quality,2025-12-01,2025-12-01,reference date given by the source,"WKD, file of the width"
+road_segments,NL,,lanes,2026-01-31,2026-01-31,reference date given by the source,"WKD, files of lanes, guard rails and medians"
+road_segments,NL,,guard_rail,2026-01-31,2026-01-31,reference date given by the source,"WKD, files of lanes, guard rails and medians"
+road_segments,NL,,median_width_m,2026-01-31,2026-01-31,reference date given by the source,"WKD, files of lanes, guard rails and medians"
+road_segments,NL,,one_way,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,travel_direction,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,ramp_letter,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,from_km,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,to_km,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,km_direction,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,node_from,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,node_to,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,road_on_signs,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_segments,NL,,max_speed_record_date,,,date in the field itself,WKD; the date of the record and not the first day of the limit
+road_segments,NL,,speed_plausible,,,made from other fields of the row,
+road_segments,NL,,width_plausible,,,made from other fields of the row,
+road_segments,NL,,limits_plausible,,,made from other fields of the row,
+road_segments,NL,,road_label,,,made from other fields of the row,
+road_sections,BE,,max_speed,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_sections,BE,,max_speed_known,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_sections,BE,,built_up_share,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_sections,BE,,lanes,2026-12-25,2026-12-25,day on which the service was read,"Wegenregister, read on 25 December 2026"
+road_sections,BE,,lanes_known,2026-12-25,2026-12-25,day on which the service was read,"Wegenregister, read on 25 December 2026"
+road_sections,BE,,width_m,2026-12-25,2026-12-25,day on which the service was read,"Wegenregister, read on 25 December 2026"
+road_sections,BE,regional roads,length_m,2021-01-01,2021-12-31,reference date given by the source,"roads of the noise maps of 2021, on the segments of December 2026"
+road_sections,BE,regional roads,parts,2021-01-01,2021-12-31,reference date given by the source,"roads of the noise maps of 2021, on the segments of December 2026"
+road_sections,BE,regional roads,directions,2021-01-01,2021-12-31,reference date given by the source,"roads of the noise maps of 2021, on the segments of December 2026"
+road_sections,BE,regional roads,carriageways,2021-01-01,2021-12-31,reference date given by the source,"roads of the noise maps of 2021, on the segments of December 2026"
+road_sections,BE,regional roads,basis,2021-01-01,2021-12-31,reference date given by the source,"roads of the noise maps of 2021, on the segments of December 2026"
+road_sections,BE,regional roads,volume_2019,2019-01-01,2019-12-31,reference date given by the source,"noise maps of 2021, volumes at the level of 2019"
+road_sections,BE,motorways,length_m,,,not stated by the source,sections of the Verkeerscentrum
+road_sections,BE,motorways,parts,,,not stated by the source,sections of the Verkeerscentrum
+road_sections,BE,motorways,directions,,,not stated by the source,sections of the Verkeerscentrum
+road_sections,BE,motorways,carriageways,,,not stated by the source,sections of the Verkeerscentrum
+road_sections,BE,motorways,basis,,,not stated by the source,sections of the Verkeerscentrum
+road_sections,BE,,years_with_volume,2017-01-01,2025-12-31,sum over the years,tables of crashes and volumes
+road_sections,BE,,crashes_injury,2017-01-01,2025-12-31,sum over the years,tables of crashes and volumes
+road_sections,NL,,max_speed,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,,max_speed_known,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,,built_up_share,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,,lanes,2026-01-31,2026-01-31,reference date given by the source,"WKD, files of lanes, guard rails and medians"
+road_sections,NL,,lanes_known,2026-01-31,2026-01-31,reference date given by the source,"WKD, files of lanes, guard rails and medians"
+road_sections,NL,,width_m,2025-12-01,2025-12-01,reference date given by the source,"WKD, file of the width"
+road_sections,NL,state roads,length_m,2025-01-01,2025-12-31,reference date given by the source,"INWEVA, network of 2025"
+road_sections,NL,state roads,parts,2025-01-01,2025-12-31,reference date given by the source,"INWEVA, network of 2025"
+road_sections,NL,state roads,directions,2025-01-01,2025-12-31,reference date given by the source,"INWEVA, network of 2025"
+road_sections,NL,state roads,carriageways,2025-01-01,2025-12-31,reference date given by the source,"INWEVA, network of 2025"
+road_sections,NL,state roads,basis,2025-01-01,2025-12-31,reference date given by the source,"INWEVA, network of 2025"
+road_sections,NL,provincial roads,length_m,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,provincial roads,parts,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,provincial roads,directions,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,provincial roads,carriageways,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,provincial roads,basis,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,provincial roads,ends,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_sections,NL,,years_with_volume,2016-01-01,2025-12-31,sum over the years,tables of crashes and volumes
+road_sections,NL,,crashes_injury,2016-01-01,2025-12-31,sum over the years,tables of crashes and volumes
+road_sections,DE,,length_m,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,parts,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,directions,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,carriageways,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,basis,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,ends,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,max_speed,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,max_speed_known,,,not stated by the source,"network of the traffic model, published in September 2026, made from OpenStreetMap"
+road_sections,DE,,years_with_volume,2017-01-01,2025-12-31,sum over the years,tables of crashes and volumes
+road_sections,DE,,crashes_injury,2017-01-01,2025-12-31,sum over the years,tables of crashes and volumes
+road_section_years,BE,,vehicles_per_day,,,year of the row,traffic_per_year
+road_section_years,BE,,heavy_per_day,,,year of the row,traffic_per_year
+road_section_years,BE,,method,,,year of the row,traffic_per_year
+road_section_years,BE,,months_used,,,year of the row,traffic_per_year
+road_section_years,BE,,value_plausible,,,year of the row,traffic_per_year
+road_section_years,BE,,heavy_plausible,,,year of the row,traffic_per_year
+road_section_years,BE,,jump_check,,,year of the row,traffic_per_year
+road_section_years,BE,,jump_nearby,,,year of the row,traffic_per_year
+road_section_years,BE,,crashes_injury,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,crashes_fatal,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,crashes_serious,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,crashes_slight,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_one_vehicle,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_rear_end,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_type_unknown,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_lorry,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_pedestrian_or_bicycle,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_segment_certain,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,injury_at_junction,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,BE,,million_vehicle_km,,,year of the row,"volume of the year times length_m of road_sections, which is of a later date"
+road_section_years,NL,,vehicles_per_day,,,year of the row,traffic_per_year
+road_section_years,NL,,heavy_per_day,,,year of the row,traffic_per_year
+road_section_years,NL,,method,,,year of the row,traffic_per_year
+road_section_years,NL,,series,,,year of the row,traffic_per_year
+road_section_years,NL,,value_plausible,,,year of the row,traffic_per_year
+road_section_years,NL,,heavy_plausible,,,year of the row,traffic_per_year
+road_section_years,NL,,jump_check,,,year of the row,traffic_per_year
+road_section_years,NL,,jump_nearby,,,year of the row,traffic_per_year
+road_section_years,NL,,crashes_injury,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,crashes_fatal,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,crashes_damage_only,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,injury_one_vehicle,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,injury_rear_end,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,injury_type_unknown,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,injury_lorry,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,injury_pedestrian_or_bicycle,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,injury_segment_certain,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,NL,,million_vehicle_km,,,year of the row,"volume of the year times length_m of road_sections, which is of a later date"
+road_section_years,DE,,vehicles_per_day,,,year of the row,traffic_per_year
+road_section_years,DE,,heavy_per_day,,,year of the row,traffic_per_year
+road_section_years,DE,,method,,,year of the row,traffic_per_year
+road_section_years,DE,,value_plausible,,,year of the row,traffic_per_year
+road_section_years,DE,,heavy_plausible,,,year of the row,traffic_per_year
+road_section_years,DE,,jump_check,,,year of the row,traffic_per_year
+road_section_years,DE,,jump_nearby,,,year of the row,traffic_per_year
+road_section_years,DE,,crashes_injury,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,crashes_fatal,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,crashes_serious,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,crashes_slight,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,injury_one_vehicle,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,injury_rear_end,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,injury_type_unknown,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,injury_lorry,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,injury_pedestrian_or_bicycle,,,year of the row,"crashes of the year, on the network of 2025 or 2026"
+road_section_years,DE,,million_vehicle_km,,,year of the row,"volume of the year times length_m of road_sections, which is of a later date"
+road_junctions,BE,Flanders,junction_id,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,legs,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,lines_out,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,nodes,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,roundabout,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,roundabout_group,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,roads,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,highest_manager,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,source_id,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,lon,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,lat,2026-12-16,2026-12-26,day on which the service was read,"Wegenregister, copy of 16 December 2026; 24 municipalities read on 25 and 26 December 2026"
+road_junctions,BE,Flanders,max_speed_highest,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_junctions,BE,Flanders,max_speed_lowest,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_junctions,BE,Flanders,built_up_area,2026-12-24,2026-12-24,day on which the service was read,layer of speed limits of the road agency (AWV)
+road_junctions,BE,Flanders,municipality,2026-12-22,2026-12-22,day on which the service was read,"GRB, outlines of the municipalities of 2025"
+road_junctions,BE,Brussels,junction_id,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,legs,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,lines_out,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,nodes,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,roads,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,max_speed_highest,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,max_speed_lowest,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,source_id,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,lon,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,Brussels,lat,2026-12-24,2026-12-24,day on which the service was read,road network of Brussels Mobility
+road_junctions,BE,,first_year,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,BE,,last_year,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,BE,,crashes_injury,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,BE,,crashes_fatal,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,BE,,crashes_serious,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,BE,,crashes_slight,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,BE,,injury_pedestrian_or_bicycle,2017-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,NL,,junction_id,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_junctions,NL,,nodes,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_junctions,NL,,lon,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_junctions,NL,,lat,2026-08-26,2026-08-26,reference date given by the source,network files in the archive of BRON
+road_junctions,NL,,legs,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,lines_out,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,roundabout,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,roundabout_group,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,roads,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,highest_manager,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,max_speed_highest,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,max_speed_lowest,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,built_up_area,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,municipality,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,source_id,2026-12-01,2026-12-01,reference date given by the source,"WKD, files of December 2026"
+road_junctions,NL,,first_year,2016-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,NL,,last_year,2016-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,NL,,crashes_injury,2016-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,NL,,crashes_fatal,2016-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,NL,,crashes_damage_only,2016-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above
+road_junctions,NL,,injury_pedestrian_or_bicycle,2016-01-01,2025-12-31,sum over the years,crashes at the junction; the layout is that of the dates above

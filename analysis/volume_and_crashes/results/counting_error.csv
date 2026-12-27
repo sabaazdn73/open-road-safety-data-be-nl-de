@@ -1,8 +1,8 @@
 country,cls,counting_error_percent,reliability,same,se
-BE,motorway,0.0,1.0,-0.2016,0.2052
-BE,motorway,1.1,0.9723,-0.2074,0.211
-BE,motorway,1.95,0.9131,-0.2208,0.2247
-BE,motorway,3.0,0.7942,-0.2539,0.2583
+BE,motorway,0.0,1.0,-0.2975,0.2237
+BE,motorway,1.1,0.9671,-0.3076,0.2313
+BE,motorway,1.95,0.8966,-0.3317,0.2495
+BE,motorway,3.0,0.7554,-0.3938,0.2962
 NL,motorway,0.0,1.0,1.3255,0.6244
 NL,motorway,1.1,0.8922,1.4857,0.6999
 NL,motorway,1.95,0.6612,2.0048,0.9444

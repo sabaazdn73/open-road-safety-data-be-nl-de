@@ -21,8 +21,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nuts3 without a row in regions,bridges,DE,0,54287,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,bridges,DE,0,54549,0.0,
 "completeness, commission",rows whose key occurs more than once,works,BE,0,752876,0.0,work_id
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",works,BE,0,12917151,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",works,BE,64,21659501,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",works,BE,0,12928565,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",works,BE,64,21670915,0.0,
 "completeness, omission",records without a place,works,BE,19,752876,0.003,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",works,BE,0,752857,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,works,BE,0,752857,0.0,
@@ -256,8 +256,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of source_id without a row in catalogue,street_counts,DE,0,288,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_de,street_counts,DE,6,288,2.083,
 "completeness, commission",rows whose key occurs more than once,traffic_per_year,BE,0,39204,0.0,"site_id, year"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",traffic_per_year,BE,0,759311,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",traffic_per_year,BE,0,997929,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",traffic_per_year,BE,0,759296,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",traffic_per_year,BE,0,997926,0.0,
 "completeness, omission",records without a place,traffic_per_year,BE,0,39204,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",traffic_per_year,BE,0,39204,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_be,traffic_per_year,BE,0,39204,0.0,
@@ -368,7 +368,6 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",cycle_path_condition,BE,0,136062,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,cycle_path_condition,BE,0,136062,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,cycle_path_condition,BE,0,136062,0.0,
-"logical consistency, relations",values of section_id without a row in road_sections_be,cycle_path_condition,BE,136062,136062,100.0,
 "completeness, commission",rows whose key occurs more than once,road_features,BE,0,45100,0.0,feature_id
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_features,BE,0,296829,0.0,
 "logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_features,BE,0,721278,0.0,
@@ -456,8 +455,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_segments,DE,0,16287,0.0,
 "logical consistency, relations",values of link_id without a row in links_de,road_section_segments,DE,0,16287,0.0,
 "completeness, commission",rows whose key occurs more than once,road_section_years,BE,0,68049,0.0,"section_id, year"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_years,BE,0,948531,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_years,BE,0,1084629,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_years,BE,0,948397,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_years,BE,0,1084495,0.0,
 "logical consistency, relations",values of section_id without a row in road_sections_be,road_section_years,BE,0,68049,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_years,BE,0,68049,0.0,
 "completeness, commission",rows whose key occurs more than once,road_section_years,NL,0,47200,0.0,"section_id, year"
@@ -588,7 +587,7 @@ thematic accuracy,rows marked in value_plausible,street_counts,NL,18,214,8.411,d
 thematic accuracy,rows marked in speed_plausible,street_counts,NL,11,214,5.14,doubtful: 11
 thematic accuracy,rows marked in value_plausible,street_counts,DE,24,288,8.333,doubtful: 24
 thematic accuracy,rows marked in speed_plausible,street_counts,DE,15,288,5.208,doubtful: 15
-thematic accuracy,rows marked in value_plausible,traffic_per_year,BE,127,39204,0.324,doubtful: 78; no: 49
+thematic accuracy,rows marked in value_plausible,traffic_per_year,BE,143,39204,0.365,doubtful: 94; no: 49
 thematic accuracy,rows marked in heavy_plausible,traffic_per_year,BE,14,39204,0.036,doubtful: 14
 thematic accuracy,rows marked in value_plausible,traffic_per_year,NL,392,128223,0.306,doubtful: 392
 thematic accuracy,rows marked in heavy_plausible,traffic_per_year,NL,723,128223,0.564,doubtful: 723
@@ -599,6 +598,7 @@ thematic accuracy,rows marked in width_plausible,road_segments,BE,134,645288,0.0
 thematic accuracy,rows marked in speed_plausible,road_segments,NL,8,1676590,0.0,no: 8
 thematic accuracy,rows marked in width_plausible,road_segments,NL,1547,1676590,0.092,no: 1547
 thematic accuracy,rows marked in limits_plausible,road_segments,NL,18,1676590,0.001,no: 18
+thematic accuracy,rows marked in value_plausible,road_section_years,BE,3,68049,0.004,doubtful: 3
 thematic accuracy,rows marked in value_plausible,road_section_years,NL,68,47200,0.144,doubtful: 68
 thematic accuracy,rows marked in heavy_plausible,road_section_years,NL,77,47200,0.163,doubtful: 77
 thematic accuracy,rows marked in value_plausible,road_section_years,DE,5,20961,0.024,doubtful: 5

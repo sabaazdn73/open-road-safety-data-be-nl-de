@@ -6,7 +6,7 @@
   volume of 2019            Flanders, regional roads: the sections of the noise maps (section_volumes). One volume at the level of 2019 and none per year.
   walked from the counter   Germany, and roads of Dutch provinces: from the counting place along the same road in both directions to the first node where another road of importance or a ramp joins, at most 5 km (Netherlands: 1 km) each way.
                             Germany: links of the network of the modelled traffic (OpenStreetMap), another road is one of the class tertiary or higher. Netherlands: another road is one with a road number.
-The other carriageway of the same road belongs to the section when the volume holds both directions.
+The other carriageway of the same road belongs to the section when the volume holds both directions. In Germany each carriageway is walked on its own, so the two can end at different places, for example where a rest area joins one of them. length_m is the mean of the two, and the crashes are those of both walks, so crashes and length belong together.
 Crashes: those whose segment (BE, NL: crash_segments) or link (DE: link_id of crashes, at most 30 m) belongs to the section. A year without a crash has a row with 0."""
 from common import *
 from pyproj import Transformer
@@ -131,7 +131,8 @@ def years(cc, S, M):
     if cc == 'BE': o['crashes_damage_only'] = pd.array([pd.NA] * len(o), 'Int32')
     if cc == 'NL': o['injury_at_junction'] = pd.array([pd.NA] * len(o), 'Int32')      # the source gives a crash on a junction no segment, so none of them is counted here
     if cc == 'NL': o['crashes_serious'] = o['crashes_slight'] = pd.array([pd.NA] * len(o), 'Int32')
-    o['million_vehicle_km'] = (o.vehicles_per_day.astype(float) * o.section_id.map(st.length_m).astype(float) / 1000 * np.where(o.year % 4 == 0, 366, 365) / 1e6).round(4); return o
+    # vehicle kilometres need a whole year: a year made from fewer than twelve months has none, because its months can differ from the others
+    whole = pd.to_numeric(o.months_used, errors='coerce').fillna(12).ge(12); o['million_vehicle_km'] = (o.vehicles_per_day.astype(float) * o.section_id.map(st.length_m).astype(float) / 1000 * np.where(o.year % 4 == 0, 366, 365) / 1e6).round(4).where(whole); return o
 
 ORDER = ['section_id', 'country', 'nuts3', 'municipality', 'road', 'road_label', 'road_kind', 'directions', 'carriageways', 'basis', 'ends', 'length_m', 'parts', 'max_speed', 'max_speed_known', 'lanes', 'lanes_known', 'width_m', 'built_up_share', 'volume_2019', 'years_with_volume', 'crashes_injury', 'site_id', 'site_id_2', 'no_overlap', 'source_id', 'lon', 'lat']
 def typed(d):

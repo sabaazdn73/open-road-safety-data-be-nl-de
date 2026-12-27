@@ -9,10 +9,10 @@ Contents: [The same files](#1-the-same-files), [What the rebuild needs](#2-what-
 The address with `main` always gives the newest version. For work that others must be able to repeat, put the tag of the version in its place:
 
 ```
-https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/clusters/bridges_BE.parquet
+https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.1/clusters/bridges_BE.parquet
 ```
 
-`python code/download.py --tag v2.0.0` fetches all Parquet files of one version and compares each with its SHA-256 value in files.json. Each version is also archived at Zenodo (https://doi.org/10.5281/zenodo.25568485). An extract made with code/extract.py holds a file about.txt with the version and the request.
+`python code/download.py --tag v2.0.1` fetches all Parquet files of one version and compares each with its SHA-256 value in files.json. Each version is also archived at Zenodo (https://doi.org/10.5281/zenodo.25568485). An extract made with code/extract.py holds a file about.txt with the version and the request.
 
 The folder [examples/](examples) has six short scripts with the output that they gave, and one for R that was not run. In a clone they read its files, elsewhere the files by address with the tag. With a clone: `BASE=/path/to/clone/ python examples/1_compare_injury_crashes.py`. `python tests/test_examples.py` runs all of them on the files of the clone and compares the output.
 
@@ -22,7 +22,7 @@ The folder [examples/](examples) has six short scripts with the output that they
 |---|---|
 | Python | 3.13 was used for the release. `pip install -r requirements.txt` installs the newest packages, `pip install -r requirements-lock.txt` those of the release |
 | Source files | 182 files, 6.4 GB. [source_checksums.csv](source_checksums.csv) gives for each its size, SHA-256 value, date, source, address and the scripts that read it. [SOURCE_FILES.md](SOURCE_FILES.md) gives the same by script |
-| Memory | 5 GB free. checks.py of version 1.8.0 takes 4.0 GB and six minutes. The largest steps in the test of version 1.7.0: checks.py 3.5 GB, network.py DE 3.1 GB, harmonise.py 2.9 GB |
+| Memory | 5 GB free. checks.py takes most, see the end of section 3. In the test of version 1.7.0 network.py DE took 3.1 GB and harmonise.py 2.9 GB |
 | Disk | 0.5 GB for the result, 0.1 GB for the map |
 
 Compare your source files with the list: `RAW=/path/to/raw python code/source_checksums.py --check`.
@@ -44,55 +44,57 @@ python tests/compare_build.py /path/to/result                  # compare every v
 - RAW is only read. Files that one step makes for a later one go into OUT/build/, which is not published.
 - The order of the steps is the list STEPS in [code/refresh.py](code/refresh.py). OUT/build/steps.csv keeps the time and the memory of each step.
 
-Time and memory of version 1.8.0 (26 December 2026, two processor cores shared with other work):
+Time and memory of version 2.0.1 (26 December 2026, two processor cores shared with other work):
 
 | Step | Seconds | GB | Step | Seconds | GB |
 |---|---|---|---|---|---|
-| roads_at_bridges.py | 34 | 0.9 | add_ramps.py | 7 | 1.2 |
-| bridges.py | 18 | 0.9 | add_inweva.py | 62 | 0.7 |
-| crashes.py BE | 40 | 1.1 | add_directions.py | 1 | 0.3 |
-| crashes.py NL | 45 | 1.5 | add_traffic.py | 5 | 0.9 |
-| crashes.py DE | 25 | 1.7 | crash_totals.py | 4 | 1.0 |
-| network.py BE | 8 | 0.7 | clusters_bridges.py BE | 11 | 1.4 |
-| network.py NL | 22 | 1.6 | clusters_bridges.py NL | 6 | 0.7 |
-| network.py DE | 54 | 3.2 | clusters_bridges.py DE | 19 | 1.1 |
-| add_roads.py | 84 | 2.5 | add_network.py | 27 | 2.5 |
-| add_segment_fields.py | 29 | 1.7 | add_volumes.py | 11 | 0.4 |
-| add_stretches.py | 5 | 1.0 | add_street_counts.py | 21 | 1.9 |
-| add_signs.py | 22 | 1.1 | add_condition.py | 6 | 0.5 |
-| works.py | 32 | 0.6 | works_sites.py | 81 | 1.5 |
-| gipod.py | 110 | 2.3 | clusters_roads.py | 3 | 0.8 |
-| add_works.py | 204 | 2.1 | compiled_tables.py | 1 | 0.4 |
-| other_tables.py | 16 | 1.4 | add_bridge_values.py | 7 | 0.7 |
-| add_points.py | 4 | 0.6 | add_bridge_outlines.py | 2 | 0.4 |
-| add_detours.py | 12 | 0.5 | clean_positions.py | 3 | 1.5 |
-| add_surface.py | 5 | 0.8 | add_links.py | 121 | 1.6 |
-| add_places.py | 1 | 0.2 | add_section_segments.py | 13 | 0.7 |
-| add_bridge_places.py | 9 | 1.2 | add_labels.py | 16 | 1.4 |
-| add_sign_roads.py | 23 | 0.8 | harmonise.py | 58 | 3.2 |
-| counts.py | 3 | 0.5 | modelled_against_counts.py | 4 | 1.0 |
-| add_counts.py | 3 | 0.5 | regions.py | 2 | 0.6 |
-| add_reference_points.py | 5 | 1.3 | region_groups.py | 0 | 0.1 |
-| add_crash_fields.py | 17 | 1.8 | map_packs.py | 15 | 2.2 |
-| add_loops.py | 1 | 0.5 |  |  |  |
+| roads_at_bridges.py | 29 | 0.9 | add_directions.py | 1 | 0.3 |
+| bridges.py | 20 | 0.9 | add_traffic.py | 7 | 0.9 |
+| crashes.py BE | 39 | 1.0 | crash_totals.py | 4 | 0.9 |
+| crashes.py NL | 46 | 1.7 | clusters_bridges.py BE | 13 | 1.3 |
+| crashes.py DE | 35 | 1.7 | clusters_bridges.py NL | 8 | 0.8 |
+| network.py BE | 9 | 0.7 | clusters_bridges.py DE | 21 | 1.1 |
+| network.py NL | 22 | 1.6 | add_network.py | 26 | 2.4 |
+| network.py DE | 61 | 3.1 | add_volumes.py | 11 | 0.4 |
+| add_roads.py | 103 | 2.5 | add_street_counts.py | 23 | 1.9 |
+| add_segment_fields.py | 46 | 1.7 | add_condition.py | 6 | 0.5 |
+| add_stretches.py | 6 | 1.0 | works_sites.py | 121 | 1.5 |
+| add_signs.py | 32 | 1.1 | clusters_roads.py | 4 | 0.8 |
+| works.py | 53 | 0.6 | compiled_tables.py | 1 | 0.4 |
+| gipod.py | 179 | 2.4 | add_bridge_values.py | 10 | 0.7 |
+| add_works.py | 281 | 2.1 | add_bridge_outlines.py | 3 | 0.4 |
+| other_tables.py | 22 | 1.4 | clean_positions.py | 4 | 1.6 |
+| add_points.py | 5 | 0.6 | add_links.py | 150 | 1.6 |
+| add_detours.py | 16 | 0.5 | add_section_segments.py | 16 | 0.7 |
+| add_surface.py | 8 | 0.8 | add_labels.py | 19 | 1.4 |
+| add_places.py | 1 | 0.2 | add_screening.py | 12 | 2.1 |
+| add_bridge_places.py | 13 | 1.2 | harmonise.py | 97 | 3.1 |
+| add_sign_roads.py | 31 | 0.8 | add_sections.py | 26 | 2.0 |
+| counts.py | 4 | 0.5 | add_junctions.py | 108 | 3.6 |
+| add_counts.py | 4 | 0.5 | harmonise.py | 75 | 3.2 |
+| add_reference_points.py | 6 | 1.3 | modelled_against_counts.py | 4 | 1.0 |
+| add_crash_fields.py | 24 | 1.8 | regions.py | 2 | 0.6 |
+| add_loops.py | 2 | 0.5 | region_groups.py | 1 | 0.1 |
+| add_ramps.py | 9 | 1.2 | map_packs.py | 22 | 2.2 |
+| add_inweva.py | 82 | 0.7 |  |  |  |
 
-The 53 steps took 22 minutes. The steps after them (official_totals.py to files_list.py in the list STEPS) write tables for reading, documents and lists and take about four minutes. checks.py takes six minutes and 4 GB. Do not run it beside other heavy work on a machine with 8 GB: in a test the system stopped it once for lack of memory.
+The 57 steps took 33 minutes. harmonise.py runs twice: add_sections.py and add_junctions.py need its fields, and the tables that they write need it as well. The steps after these (official_totals.py to files_list.py in the list STEPS) write tables for reading, documents and lists and take about four minutes. checks.py takes seven minutes and 4.6 GB. Do not run it beside other heavy work on a machine with 8 GB: in a test the system stopped it once for lack of memory.
 
 ## 4. Expected result
 
-Version 1.8.0 was built on 26 December 2026 from the source files in an empty folder, and the result was compared with the published files by tests/compare_build.py.
+Version 2.0.1 was built on 26 December 2026 from the source files in an empty folder. tests/compare_build.py compared the result with the files of version 2.0.0:
 
 | Result | Files |
 |---|---|
-| Same number of rows, same fields, every value equal in the same order | 71 of 71 |
+| Same number of rows, same fields, every value equal in the same order | 73 of 82 |
+| Other values only in the fields that this version corrects (CHANGELOG.md) | 6: traffic_per_year and road_section_years of the three countries |
+| One more field, closed_part, and every other value equal | 3: works of the three countries |
 
 Version 1.7.0 was built again on 25 December 2026 in a new environment with newer packages (pandas 3.1.2, numpy 2.5.5): 48 of 52 files were equal in the same order and 2 after sorting by the key; in 2 files some numbers differed in the last digit.
 
 **A checksum is no test of a rebuild.** Each Parquet file stores the version of pandas that wrote it. With the newer pandas no file had the published SHA-256 value, although the values were equal. With pandas 3.0.5 all 22 files that were tested had it. Use tests/compare_build.py.
 
 The rebuild has been done on one machine. A repeat on another operating system is not known.
-
-Version 2.0.0 has the tables of version 1.8.0 with three more steps, run on the published tables of version 1.8.0. add_screening.py adds fields to traffic_per_year and works (13 seconds, 1.5 GB). add_sections.py writes road_sections, road_section_years and road_section_segments, and add_junctions.py writes road_junctions and fills junction_group of crash_segments for Belgium. Both need the lines of the road networks (SOURCE_FILES.md).
 
 ## 5. Small test
 
@@ -142,7 +144,7 @@ map/be_awv_beheersegmenten.csv (axes of the regional roads and motorways of Flan
 
 ## 7. What cannot be repeated
 
-- **The state of the sources in December 2026.** Most sources are services that give only their present state. A file that is fetched later holds other records. The SHA-256 values show whether a file is the same. An archive of the source files would be the only full remedy; the terms of three sources do not permit it or do not state it (SOURCES.md, Sources that are not in the files).
+- **The state of the sources in December 2026.** Most sources are services that give only their present state. A file that is fetched later holds other records. The SHA-256 values show whether a file is the same. An archive of the source files would be the only full remedy; the terms of five sources that the code can read do not permit it or do not state it ([start page](README.md#public-data-that-you-have-to-fetch-yourself)).
 - **The steps before the files of section 6.** They can be written again from the descriptions, but not repeated exactly.
 - **Readings without a script.** The dated closures of bridges, the classes of the pavement works in Limburg, the translated works in the list of bridges of 2026 and the list of July 2021 were read one by one from the documents. They are in compiled/, with the pages they come from.
 - **The outlines of the regions.** Eurostat does not permit their passing on, so they are not in this repository. Fetch the outlines of NUTS 2024, level 3, from https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units and use the field NUTS_ID, which is the nuts3 of the tables. The build reads them from RAW/boundaries/ and keeps a copy with the totals per region in OUT/build/ for the map.

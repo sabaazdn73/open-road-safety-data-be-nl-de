@@ -1,0 +1,6 @@
+country,cls,crashes,small,small_se,falls,falls_se,rises,rises_se,p_small_equal_falls
+BE,motorway,11195,-1.3273,0.4126,0.2171,0.3302,3.2192,2.305,0.0235
+NL,motorway,5124,2.7303,0.6729,-2.5491,1.984,-1.2699,1.4393,0.0097
+DE,motorway,29631,0.7307,0.3207,0.6647,0.4311,0.7381,0.3381,0.9081
+DE,"outside, separate carriageways",2304,0.2508,0.6387,-0.4508,0.9861,1.5187,0.9789,0.5725
+DE,"outside, one carriageway",13586,1.8367,0.2684,-0.0543,0.2169,0.3905,0.5169,0.0

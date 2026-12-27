@@ -54,7 +54,7 @@ The views wallonia_section_volumes and wallonia_section_volumes_month_2025 read 
 | is the country of the file | 71 | 0 |
 | key is unique | 81 | 0 |
 | points to a row of another table | 208 | 0 |
-| all | 4,015 | 0 |
+| all | 4,018 | 0 |
 
 The counts are in [rules_summary.csv](rules_summary.csv) and [checks.csv](checks.csv). When a rule is broken, run.py names the table, the field and the number of rows.
 

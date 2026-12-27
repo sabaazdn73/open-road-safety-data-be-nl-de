@@ -411,6 +411,9 @@ works,subject,roundabout,Object of the works that the feed names,0,15,0
 works,subject,traffic signals,Object of the works that the feed names,0,13,0
 works,subject,tunnel,Object of the works that the feed names,0,174,0
 works,subject,water main,Object of the works that the feed names,0,31,0
+works,closed_part,main,Main carriageway,7470,0,0
+works,closed_part,main and side,"Main carriageway and a slip road, link road, roundabout or parallel road",209,0,0
+works,closed_part,side,"Only a slip road, link road, roundabout or parallel road",3735,0,0
 works,km_matches_posts,no,The kilometre post at the works does not agree with km_from and km_to,527,0,0
 works,km_matches_posts,yes,The kilometre post at the works agrees with km_from and km_to,38086,0,0
 works,period_relation,no dates,One of the two has no dates,2,0,0
@@ -944,11 +947,12 @@ traffic_per_year,heavy_method,permanent counter,Value of a counter that works al
 traffic_per_year,heavy_method,"published by the road manager, kind of value not explained","Value of the road manager, who does not say whether it was counted or modelled",0,27,0
 traffic_per_year,heavy_method,published by the source,"Value of the source, which does not say how it was obtained",0,380,0
 traffic_per_year,heavy_method,temporary counter,Value of a counter that worked for a short time,0,0,5485
-traffic_per_year,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",78,392,6
+traffic_per_year,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",94,392,6
 traffic_per_year,value_plausible,no,"Tested, and not plausible: do not use the value",49,0,0
-traffic_per_year,value_plausible,yes,"Tested, and in the expected range",39040,122400,32592
+traffic_per_year,value_plausible,yes,"Tested, and in the expected range",39024,122400,32592
 traffic_per_year,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",14,723,6
 traffic_per_year,heavy_plausible,yes,"Tested, and in the expected range",32411,120647,31648
+traffic_per_year,attention,below a tenth of the usual volume of the place,"The volume, made from months, is lower than a tenth of the median year of its place",25,0,0
 traffic_per_year,attention,fewer than nine months,The mean rests on fewer than nine months,447,0,0
 traffic_per_year,attention,further part of a section that has a row already,Second or later part of a census section: do not add the parts,0,0,3152
 traffic_per_year,attention,heavy vehicles of working days only,The heavy vehicles are a mean of the working days,0,1420,0
@@ -963,11 +967,11 @@ traffic_per_year,series,2020 to 2023,Years of INWEVA with the same network and m
 traffic_per_year,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,17318,0
 traffic_per_year,in_latest_network,no,The section is not in the network of 2025,0,22186,0
 traffic_per_year,in_latest_network,yes,The section is in the network of 2025,0,96115,0
-traffic_per_year,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",37652,112776,32088
-traffic_per_year,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",305,1867,127
-traffic_per_year,jump_check,two methods,"The same, and flagged by an isolation forest as well",140,860,35
-traffic_per_year,jump_nearby,no,Such a place has the same years and not this change,194,1717,13
-traffic_per_year,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,93,794,20
+traffic_per_year,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",37651,112776,32088
+traffic_per_year,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",300,1863,122
+traffic_per_year,jump_check,two methods,"The same, and flagged by an isolation forest as well",142,864,40
+traffic_per_year,jump_nearby,no,Such a place has the same years and not this change,195,1717,13
+traffic_per_year,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,89,794,20
 traffic_loads,counter_type,3+0,not explained by the source,,,17
 traffic_loads,counter_type,5+1,Counter that tells five classes of vehicles apart,,,1835
 traffic_loads,counter_type,6+1,not explained by the source,,,45
@@ -1515,15 +1519,15 @@ road_section_years,method,the two directions differ,Two counting places on one l
 road_section_years,series,2016 to 2019,Years of INWEVA with the same network and method: compare values inside this group only,0,11534,0
 road_section_years,series,2020 to 2023,Years of INWEVA with the same network and method: compare values inside this group only,0,12248,0
 road_section_years,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,7042,0
-road_section_years,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",0,68,5
-road_section_years,value_plausible,yes,"Tested, and in the expected range",7983,33495,13729
+road_section_years,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",3,68,5
+road_section_years,value_plausible,yes,"Tested, and in the expected range",7980,33495,13729
 road_section_years,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",0,77,5
 road_section_years,heavy_plausible,yes,"Tested, and in the expected range",7983,33007,12987
 road_section_years,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",7939,34567,13414
-road_section_years,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",15,199,74
-road_section_years,jump_check,two methods,"The same, and flagged by an isolation forest as well",22,117,22
-road_section_years,jump_nearby,no,Such a place has the same years and not this change,14,139,7
-road_section_years,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,23,117,12
+road_section_years,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",14,189,70
+road_section_years,jump_check,two methods,"The same, and flagged by an isolation forest as well",23,127,26
+road_section_years,jump_nearby,no,Such a place has the same years and not this change,16,139,7
+road_section_years,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,21,117,12
 road_sections,road_kind,federal road,Germany: a federal road (Bundesstrasse),0,0,913
 road_sections,road_kind,motorway,A motorway,903,2770,1416
 road_sections,road_kind,provincial road,Netherlands: a road counted by a province,0,1156,0

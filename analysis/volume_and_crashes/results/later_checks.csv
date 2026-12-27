@@ -1,0 +1,14 @@
+check,country,cls,value,se,lo,hi,note
+"pairs of years, roads drawn again",DE,motorway,1.0357,0.3273,0.4738,1.6632,600 runs
+"pairs of years, roads drawn again",DE,"outside, one carriageway",1.0185,0.2207,0.5944,1.4342,600 runs
+"pairs of years, roads drawn again",BE,motorway,-0.2663,0.3835,-1.0223,0.4963,"negative variance of the counting error, no valid value"
+"error of one yearly volume, pairs on motorways",DE,motorway,0.0115,,,,"7 pairs, 35 years"
+"same road, corrected with an error of 2.15%",BE,motorway,-0.3403,0.2566,,,p against the exponent between roads 0.001
+"same road, corrected with an error of 2.15%",NL,motorway,2.2537,1.2352,,,p against the exponent between roads 0.327
+"same road, corrected with an error of 2.15%",NL,"outside, separate carriageways",1.879,1.3272,,,p against the exponent between roads 0.485
+"same road, corrected with an error of 2.15%",DE,motorway,0.8714,0.2579,,,p against the exponent between roads 0.133
+"same road, corrected with an error of 2.15%",DE,"outside, separate carriageways",0.2412,0.4758,,,p against the exponent between roads 0.247
+"same road, corrected with an error of 2.15%",DE,"outside, one carriageway",1.0318,0.173,,,p against the exponent between roads 0.138
+"difference between Belgium and Germany, same road",BE and DE,motorway,1.1709,0.3496,,,"p 0.0025, t distribution with 26 degrees of freedom"
+"simulation, share of intervals that hold the true exponent of 1",DE,motorway,0.9467,,,,interval of the main table; 0.913 with 1.96 standard errors
+"simulation, share of intervals that hold the true exponent of 1",BE,motorway,0.9333,,,,interval of the main table; 0.910 with 1.96 standard errors

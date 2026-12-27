@@ -42,6 +42,6 @@ WHERE injury_crash = 1 GROUP BY year ORDER BY year;
 
 **With SQL.** [sql/](../sql) makes one database of all tables, with rules on keys, relations, allowed values and limits, and questions with their answers. It needs DuckDB only, a free program without a server.
 
-For work that others must be able to repeat, put the tag of the version (v2.0.0) in the place of main. Six short scripts with their output, and one for R, are in [examples/](../examples).
+For work that others must be able to repeat, put the tag of the version (v2.0.1) in the place of main. Six short scripts with their output, and one for R, are in [examples/](../examples).
 
-**With an assistant.** The data can be used from Claude, Codex, ChatGPT, Gemini, Cursor, GitHub Copilot and others by address, as a skill or as a local server: [AGENT_SETUP.md](../AGENT_SETUP.md).
+**With an assistant.** By address, as a skill or as a local server: [AGENT_SETUP.md](../AGENT_SETUP.md).

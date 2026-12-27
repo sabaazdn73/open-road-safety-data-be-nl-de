@@ -1,126 +1,126 @@
 share_of_errors,run,method,errors,flagged,precision,recall,false_per_1000,f1
-0.0025,0,rule on the years beside it,431,3781,0.10421,0.91415,18.26674,0.18708
-0.0025,0,isolation forest,431,1859,0.1958,0.84455,8.06282,0.3179
-0.0025,0,rule and isolation forest agree,431,1209,0.30025,0.84223,4.56264,0.44268
-0.0025,0,"the two agree, and no place nearby has the same change",431,1025,0.3522,0.83759,3.58108,0.49588
-0.0025,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",431,1152,0.30903,0.82599,4.29298,0.44978
-0.0025,1,rule on the years beside it,426,3815,0.10485,0.93897,18.41725,0.18863
-0.0025,1,isolation forest,426,1859,0.20172,0.88028,8.00328,0.32823
-0.0025,1,rule and isolation forest agree,426,1227,0.30318,0.87324,4.61105,0.45009
-0.0025,1,"the two agree, and no place nearby has the same change",426,1033,0.35818,0.86854,3.57559,0.5072
-0.0025,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",426,1158,0.30656,0.83333,4.33062,0.44823
-0.0025,2,rule on the years beside it,428,3793,0.10361,0.91822,18.33655,0.18621
-0.0025,2,isolation forest,428,1859,0.20118,0.87383,8.00876,0.32707
-0.0025,2,rule and isolation forest agree,428,1237,0.30073,0.86916,4.66503,0.44685
-0.0025,2,"the two agree, and no place nearby has the same change",428,1053,0.35138,0.86449,3.68349,0.49966
-0.0025,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",428,1158,0.31261,0.84579,4.29291,0.45649
-0.0025,3,rule on the years beside it,429,3798,0.10611,0.93939,18.30968,0.19068
-0.0025,3,isolation forest,429,1859,0.20764,0.89977,7.94408,0.33741
-0.0025,3,rule and isolation forest agree,429,1212,0.31353,0.88578,4.48709,0.46313
-0.0025,3,"the two agree, and no place nearby has the same change",429,1020,0.36961,0.87879,3.46778,0.52036
-0.0025,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",429,1176,0.32058,0.87879,4.30911,0.46978
-0.0025,4,rule on the years beside it,433,3790,0.10501,0.91917,18.2939,0.18849
-0.0025,4,isolation forest,433,1860,0.20054,0.86143,8.01976,0.32534
-0.0025,4,rule and isolation forest agree,433,1251,0.29656,0.85681,4.74606,0.44062
-0.0025,4,"the two agree, and no place nearby has the same change",433,1054,0.34915,0.84988,3.69977,0.49496
-0.0025,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",433,1154,0.31196,0.83141,4.28224,0.45369
-0.005,0,rule on the years beside it,864,4251,0.18866,0.92824,18.64465,0.31359
-0.005,0,isolation forest,864,1859,0.39645,0.85301,6.06532,0.54131
-0.005,0,rule and isolation forest agree,864,1385,0.53069,0.85069,3.51378,0.65362
-0.005,0,"the two agree, and no place nearby has the same change",864,1239,0.59161,0.84838,2.73534,0.6971
-0.005,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",864,1576,0.46891,0.85532,4.52467,0.60574
-0.005,1,rule on the years beside it,853,4255,0.18637,0.92966,18.71382,0.31049
-0.005,1,isolation forest,853,1859,0.39215,0.85463,6.10821,0.53761
-0.005,1,rule and isolation forest agree,853,1416,0.51271,0.85111,3.72979,0.63993
-0.005,1,"the two agree, and no place nearby has the same change",853,1265,0.57075,0.84642,2.93518,0.68178
-0.005,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",853,1567,0.46331,0.85111,4.54602,0.6
-0.005,2,rule on the years beside it,865,4249,0.18663,0.91676,18.6826,0.31013
-0.005,2,isolation forest,865,1859,0.39215,0.84277,6.1086,0.53524
-0.005,2,rule and isolation forest agree,865,1383,0.52278,0.83584,3.56786,0.64324
-0.005,2,"the two agree, and no place nearby has the same change",865,1246,0.57705,0.83121,2.84888,0.68119
-0.005,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",865,1580,0.45823,0.83699,4.6274,0.59223
-0.005,3,rule on the years beside it,867,4268,0.18791,0.92503,18.73686,0.31237
-0.005,3,isolation forest,867,1859,0.39753,0.85236,6.05461,0.54219
-0.005,3,rule and isolation forest agree,867,1399,0.52538,0.84775,3.58952,0.64872
-0.005,3,"the two agree, and no place nearby has the same change",867,1252,0.58147,0.83968,2.83269,0.68712
-0.005,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",867,1573,0.4609,0.83622,4.58421,0.59426
-0.005,4,rule on the years beside it,847,4250,0.18541,0.93034,18.71321,0.3092
-0.005,4,isolation forest,847,1859,0.37708,0.82763,6.25936,0.51811
-0.005,4,rule and isolation forest agree,847,1364,0.50806,0.81818,3.62697,0.62687
-0.005,4,"the two agree, and no place nearby has the same change",847,1215,0.56461,0.80992,2.85941,0.66537
-0.005,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",847,1552,0.45876,0.84061,4.54047,0.59358
-0.01,0,rule on the years beside it,1702,5161,0.30498,0.92479,19.4789,0.45869
-0.01,0,isolation forest,1702,1859,0.69822,0.76263,3.04646,0.72901
-0.01,0,rule and isolation forest agree,1702,1628,0.79423,0.75969,1.81919,0.77658
-0.01,0,"the two agree, and no place nearby has the same change",1702,1543,0.82696,0.74971,1.44992,0.78644
-0.01,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1702,2402,0.59867,0.84489,5.23492,0.70078
-0.01,1,rule on the years beside it,1724,5188,0.30513,0.91821,19.57898,0.45804
-0.01,1,isolation forest,1724,1859,0.70038,0.75522,3.0251,0.72677
-0.01,1,rule and isolation forest agree,1724,1643,0.78941,0.75232,1.87915,0.77042
-0.01,1,"the two agree, and no place nearby has the same change",1724,1547,0.82418,0.73956,1.47725,0.77958
-0.01,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1724,2400,0.59458,0.82773,5.28442,0.69205
-0.01,2,rule on the years beside it,1710,5167,0.30559,0.92339,19.48517,0.45921
-0.01,2,isolation forest,1710,1859,0.69822,0.75906,3.04659,0.72737
-0.01,2,rule and isolation forest agree,1710,1635,0.78899,0.75439,1.87357,0.7713
-0.01,2,"the two agree, and no place nearby has the same change",1710,1545,0.8246,0.74503,1.47171,0.7828
-0.01,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1710,2404,0.59609,0.83801,5.27316,0.69665
-0.01,3,rule on the years beside it,1724,5211,0.30551,0.92343,19.65502,0.45912
-0.01,3,isolation forest,1724,1859,0.7036,0.7587,2.99252,0.73011
-0.01,3,rule and isolation forest agree,1724,1661,0.78507,0.75638,1.93889,0.77046
-0.01,3,"the two agree, and no place nearby has the same change",1724,1575,0.81841,0.74768,1.55328,0.78145
-0.01,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1724,2411,0.59685,0.83469,5.27899,0.69601
-0.01,4,rule on the years beside it,1706,5157,0.30502,0.92204,19.46303,0.4584
-0.01,4,isolation forest,1706,1859,0.68585,0.74736,3.17143,0.71529
-0.01,4,rule and isolation forest agree,1706,1622,0.78175,0.74326,1.92241,0.76202
-0.01,4,"the two agree, and no place nearby has the same change",1706,1531,0.81842,0.73447,1.50969,0.77417
-0.01,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1706,2380,0.59496,0.83001,5.23503,0.6931
-0.02,0,rule on the years beside it,3455,7045,0.45067,0.91896,21.21769,0.60476
-0.02,0,isolation forest,3455,1859,0.91931,0.49465,0.82239,0.64321
-0.02,0,rule and isolation forest agree,3455,1805,0.94294,0.49262,0.56471,0.64715
-0.02,0,"the two agree, and no place nearby has the same change",3455,1757,0.95561,0.48596,0.42764,0.64428
-0.02,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3455,4047,0.702,0.82229,6.61202,0.7574
-0.02,1,rule on the years beside it,3409,7023,0.44554,0.91786,21.34389,0.59988
-0.02,1,isolation forest,3409,1860,0.91935,0.50161,0.82218,0.64908
-0.02,1,rule and isolation forest agree,3409,1790,0.94693,0.49721,0.52072,0.65205
-0.02,1,"the two agree, and no place nearby has the same change",3409,1748,0.95938,0.49193,0.38917,0.65038
-0.02,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3409,4040,0.70173,0.83162,6.60488,0.76118
-0.02,2,rule on the years beside it,3458,7051,0.44916,0.91585,21.29479,0.60272
-0.02,2,isolation forest,3458,1859,0.92093,0.49508,0.80596,0.64397
-0.02,2,rule and isolation forest agree,3458,1791,0.95031,0.49219,0.48796,0.6485
-0.02,2,"the two agree, and no place nearby has the same change",3458,1751,0.95888,0.48554,0.39475,0.64465
-0.02,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3458,4058,0.70256,0.82447,6.61761,0.75865
-0.02,3,rule on the years beside it,3427,7006,0.44733,0.9145,21.22539,0.60079
-0.02,3,isolation forest,3427,1859,0.92792,0.50336,0.73456,0.65267
-0.02,3,rule and isolation forest agree,3427,1804,0.95011,0.50015,0.49336,0.65532
-0.02,3,"the two agree, and no place nearby has the same change",3427,1761,0.96082,0.49373,0.37824,0.65227
-0.02,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3427,4032,0.70089,0.82463,6.61101,0.75774
-0.02,4,rule on the years beside it,3428,6989,0.45042,0.91832,21.05557,0.6044
-0.02,4,isolation forest,3428,1859,0.92254,0.50029,0.78938,0.64876
-0.02,4,rule and isolation forest agree,3428,1796,0.94822,0.49679,0.50981,0.65199
-0.02,4,"the two agree, and no place nearby has the same change",3428,1757,0.95788,0.49096,0.40565,0.64918
-0.02,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3428,4028,0.70482,0.82818,6.51785,0.76153
-0.05,0,rule on the years beside it,8556,12434,0.62506,0.90837,26.29531,0.74054
-0.05,0,isolation forest,8556,1859,0.99677,0.21657,0.03384,0.35583
-0.05,0,rule and isolation forest agree,8556,1854,0.9973,0.21611,0.0282,0.35524
-0.05,0,"the two agree, and no place nearby has the same change",8556,1821,0.99835,0.21248,0.01692,0.35039
-0.05,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8556,8746,0.7831,0.80049,10.69974,0.7917
-0.05,1,rule on the years beside it,8608,12414,0.62413,0.90009,26.32559,0.73713
-0.05,1,isolation forest,8608,1859,0.99623,0.21515,0.03949,0.35387
-0.05,1,rule and isolation forest agree,8608,1854,0.99676,0.21468,0.03385,0.35328
-0.05,1,"the two agree, and no place nearby has the same change",8608,1813,0.99779,0.21015,0.02257,0.34718
-0.05,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8608,8633,0.78559,0.78787,10.44335,0.78673
-0.05,2,rule on the years beside it,8592,12416,0.6254,0.90375,26.23859,0.73924
-0.05,2,isolation forest,8592,1859,0.99785,0.2159,0.02257,0.35499
-0.05,2,rule and isolation forest agree,8592,1852,0.99784,0.21508,0.02257,0.35389
-0.05,2,"the two agree, and no place nearby has the same change",8592,1815,0.9989,0.21101,0.01128,0.34842
-0.05,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8592,8641,0.78347,0.78794,10.55524,0.7857
-0.05,3,rule on the years beside it,8566,12461,0.62234,0.90532,26.54498,0.73762
-0.05,3,isolation forest,8566,1859,0.99677,0.21632,0.03384,0.35549
-0.05,3,rule and isolation forest agree,8566,1852,0.9973,0.21562,0.0282,0.35458
-0.05,3,"the two agree, and no place nearby has the same change",8566,1824,0.99836,0.21258,0.01692,0.35053
-0.05,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8566,8700,0.78207,0.7943,10.6947,0.78814
-0.05,4,rule on the years beside it,8583,12464,0.62444,0.90679,26.40649,0.73958
-0.05,4,isolation forest,8583,1861,0.99678,0.21612,0.03385,0.35523
-0.05,4,rule and isolation forest agree,8583,1856,0.99731,0.21566,0.02821,0.35463
-0.05,4,"the two agree, and no place nearby has the same change",8583,1827,0.99836,0.21251,0.01692,0.35043
-0.05,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8583,8725,0.789,0.80205,10.38546,0.79547
+0.0025,0,rule on the years beside it,430,3784,0.10174,0.89535,18.33175,0.18272
+0.0025,0,isolation forest,430,1859,0.19204,0.83023,8.1007,0.31193
+0.0025,0,rule and isolation forest agree,430,1227,0.29095,0.83023,4.69215,0.4309
+0.0025,0,"the two agree, and no place nearby has the same change",430,1039,0.34167,0.82558,3.689,0.48332
+0.0025,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",430,1146,0.30628,0.81628,4.28766,0.44543
+0.0025,1,rule on the years beside it,434,3787,0.1043,0.91014,18.29439,0.18716
+0.0025,1,isolation forest,434,1859,0.19527,0.83641,8.06852,0.31662
+0.0025,1,rule and isolation forest agree,434,1182,0.30626,0.8341,4.42258,0.44802
+0.0025,1,"the two agree, and no place nearby has the same change",434,1004,0.35657,0.82488,3.48413,0.49791
+0.0025,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",434,1140,0.30614,0.80415,4.26617,0.44346
+0.0025,2,rule on the years beside it,431,3783,0.10389,0.91183,18.28331,0.18652
+0.0025,2,isolation forest,431,1859,0.20011,0.86311,8.01985,0.32489
+0.0025,2,rule and isolation forest agree,431,1250,0.2944,0.85383,4.7569,0.43783
+0.0025,2,"the two agree, and no place nearby has the same change",431,1065,0.3446,0.85151,3.76453,0.49064
+0.0025,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",431,1153,0.31396,0.83991,4.26611,0.45707
+0.0025,3,rule on the years beside it,435,3796,0.1059,0.92414,18.30528,0.19003
+0.0025,3,isolation forest,435,1859,0.20065,0.85747,8.01463,0.3252
+0.0025,3,rule and isolation forest agree,435,1263,0.29533,0.85747,4.80015,0.43934
+0.0025,3,"the two agree, and no place nearby has the same change",435,1070,0.34486,0.84828,3.78079,0.49037
+0.0025,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",435,1154,0.31369,0.83218,4.27159,0.45563
+0.0025,4,rule on the years beside it,426,3804,0.10463,0.93427,18.36911,0.18818
+0.0025,4,isolation forest,426,1859,0.20226,0.88263,7.99806,0.3291
+0.0025,4,rule and isolation forest agree,426,1251,0.30056,0.88263,4.71902,0.44842
+0.0025,4,"the two agree, and no place nearby has the same change",426,1055,0.35545,0.88028,3.66735,0.50641
+0.0025,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",426,1164,0.31529,0.8615,4.29835,0.46164
+0.005,0,rule on the years beside it,856,4291,0.18784,0.94159,18.83886,0.31319
+0.005,0,isolation forest,856,1859,0.40022,0.86916,6.02735,0.54807
+0.005,0,rule and isolation forest agree,856,1421,0.52217,0.86682,3.67047,0.65173
+0.005,0,"the two agree, and no place nearby has the same change",856,1279,0.57467,0.85864,2.9407,0.68852
+0.005,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",856,1610,0.46149,0.86799,4.68674,0.6026
+0.005,1,rule on the years beside it,863,4244,0.18732,0.92121,18.64496,0.31134
+0.005,1,isolation forest,863,1859,0.38892,0.83778,6.1411,0.53123
+0.005,1,rule and isolation forest agree,863,1403,0.51461,0.83662,3.68142,0.63725
+0.005,1,"the two agree, and no place nearby has the same change",863,1257,0.56563,0.82387,2.95162,0.67075
+0.005,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",863,1581,0.45731,0.83778,4.63826,0.59165
+0.005,2,rule on the years beside it,853,4248,0.1855,0.9238,18.70341,0.30896
+0.005,2,isolation forest,853,1859,0.383,0.8347,6.20023,0.52507
+0.005,2,rule and isolation forest agree,853,1372,0.51603,0.83001,3.58933,0.6364
+0.005,2,"the two agree, and no place nearby has the same change",853,1224,0.57353,0.82298,2.82173,0.67597
+0.005,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",853,1578,0.45501,0.84174,4.64882,0.5907
+0.005,3,rule on the years beside it,868,4229,0.18799,0.9159,18.56437,0.31195
+0.005,3,isolation forest,868,1859,0.38838,0.8318,6.14668,0.52952
+0.005,3,rule and isolation forest agree,868,1393,0.51615,0.82834,3.64368,0.636
+0.005,3,"the two agree, and no place nearby has the same change",868,1237,0.57316,0.81682,2.85439,0.67363
+0.005,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",868,1549,0.46288,0.82604,4.49783,0.5933
+0.005,4,rule on the years beside it,854,4217,0.18307,0.90398,18.62243,0.30448
+0.005,4,isolation forest,854,1859,0.38731,0.84309,6.15702,0.53078
+0.005,4,rule and isolation forest agree,854,1396,0.51003,0.83372,3.69746,0.63289
+0.005,4,"the two agree, and no place nearby has the same change",854,1245,0.56305,0.82084,2.94067,0.66794
+0.005,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",854,1546,0.45602,0.82553,4.54614,0.5875
+0.01,0,rule on the years beside it,1729,5189,0.30545,0.91671,19.57451,0.45822
+0.01,0,isolation forest,1729,1859,0.69876,0.7513,3.04154,0.72408
+0.01,0,rule and isolation forest agree,1729,1641,0.78793,0.74783,1.8901,0.76736
+0.01,0,"the two agree, and no place nearby has the same change",1729,1559,0.82296,0.74205,1.49905,0.78041
+0.01,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1729,2416,0.60182,0.84095,5.22494,0.70157
+0.01,1,rule on the years beside it,1722,5181,0.3094,0.93089,19.43256,0.46444
+0.01,1,isolation forest,1722,1859,0.69769,0.75319,3.05229,0.72438
+0.01,1,rule and isolation forest agree,1722,1638,0.78999,0.75145,1.86831,0.77024
+0.01,1,"the two agree, and no place nearby has the same change",1722,1541,0.82544,0.73868,1.46097,0.77965
+0.01,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1722,2381,0.60773,0.8403,5.07267,0.70534
+0.01,2,rule on the years beside it,1717,5240,0.30534,0.93186,19.76875,0.45997
+0.01,2,isolation forest,1717,1859,0.7106,0.76937,2.92186,0.73881
+0.01,2,rule and isolation forest agree,1717,1650,0.79697,0.76587,1.81938,0.78111
+0.01,2,"the two agree, and no place nearby has the same change",1717,1574,0.8291,0.76005,1.46093,0.79307
+0.01,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1717,2474,0.59499,0.85731,5.44184,0.70246
+0.01,3,rule on the years beside it,1711,5213,0.30577,0.93162,19.65406,0.46043
+0.01,3,isolation forest,1711,1859,0.69069,0.75044,3.12271,0.71933
+0.01,3,rule and isolation forest agree,1711,1636,0.78301,0.74868,1.92793,0.76546
+0.01,3,"the two agree, and no place nearby has the same change",1711,1539,0.82196,0.73933,1.48804,0.77846
+0.01,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1711,2418,0.59967,0.84746,5.25701,0.70235
+0.01,4,rule on the years beside it,1705,5179,0.3045,0.92493,19.5611,0.45816
+0.01,4,isolation forest,1705,1859,0.68316,0.74487,3.19864,0.71268
+0.01,4,rule and isolation forest agree,1705,1613,0.78053,0.73842,1.92244,0.75889
+0.01,4,"the two agree, and no place nearby has the same change",1705,1517,0.81938,0.72903,1.48799,0.77157
+0.01,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",1705,2441,0.59402,0.85044,5.38175,0.69947
+0.02,0,rule on the years beside it,3405,6929,0.451,0.91777,20.85058,0.6048
+0.02,0,isolation forest,3405,1859,0.90802,0.49574,0.93729,0.64134
+0.02,0,rule and isolation forest agree,3405,1784,0.93834,0.49163,0.60293,0.64521
+0.02,0,"the two agree, and no place nearby has the same change",3405,1727,0.95252,0.48311,0.44946,0.64108
+0.02,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3405,3954,0.7132,0.82819,6.21571,0.76641
+0.02,1,rule on the years beside it,3446,7037,0.45232,0.92368,21.12939,0.60727
+0.02,1,isolation forest,3446,1859,0.93653,0.50522,0.64693,0.65636
+0.02,1,rule and isolation forest agree,3446,1808,0.95631,0.50174,0.43311,0.65817
+0.02,1,"the two agree, and no place nearby has the same change",3446,1754,0.96408,0.49071,0.34539,0.65038
+0.02,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3446,4105,0.69915,0.83285,6.77083,0.76016
+0.02,2,rule on the years beside it,3404,7026,0.44677,0.92215,21.3054,0.60192
+0.02,2,isolation forest,3404,1859,0.93115,0.50852,0.70159,0.6578
+0.02,2,rule and isolation forest agree,3404,1804,0.95233,0.5047,0.47138,0.65975
+0.02,2,"the two agree, and no place nearby has the same change",3404,1753,0.96178,0.4953,0.36724,0.65387
+0.02,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3404,4066,0.69651,0.83196,6.76379,0.75823
+0.02,3,rule on the years beside it,3421,6973,0.44988,0.91698,21.02782,0.60362
+0.02,3,isolation forest,3421,1859,0.92577,0.50307,0.75648,0.65189
+0.02,3,rule and isolation forest agree,3421,1806,0.94684,0.49985,0.52624,0.6543
+0.02,3,"the two agree, and no place nearby has the same change",3421,1749,0.95941,0.4905,0.3892,0.64913
+0.02,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3421,3991,0.70459,0.82198,6.46293,0.75877
+0.02,4,rule on the years beside it,3460,6992,0.45123,0.91185,21.0378,0.60371
+0.02,4,isolation forest,3460,1859,0.91339,0.49075,0.88274,0.63847
+0.02,4,rule and isolation forest agree,3460,1789,0.94075,0.48642,0.58118,0.64127
+0.02,4,"the two agree, and no place nearby has the same change",3460,1741,0.95405,0.48006,0.43863,0.63872
+0.02,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",3460,4024,0.7008,0.81503,6.60138,0.75361
+0.05,0,rule on the years beside it,8568,12396,0.62907,0.91013,25.93666,0.74394
+0.05,0,isolation forest,8568,1859,0.99677,0.21627,0.03385,0.35542
+0.05,0,rule and isolation forest agree,8568,1852,0.99676,0.21545,0.03385,0.35432
+0.05,0,"the two agree, and no place nearby has the same change",8568,1821,0.99725,0.21195,0.0282,0.3496
+0.05,0,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8568,8636,0.794,0.8003,10.03509,0.79714
+0.05,1,rule on the years beside it,8587,12481,0.62118,0.90288,26.67283,0.736
+0.05,1,isolation forest,8587,1860,0.99785,0.21614,0.02257,0.35532
+0.05,1,rule and isolation forest agree,8587,1850,0.99838,0.21509,0.01692,0.35393
+0.05,1,"the two agree, and no place nearby has the same change",8587,1811,0.9989,0.21067,0.01128,0.34795
+0.05,1,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8587,8733,0.77911,0.79236,10.88238,0.78568
+0.05,2,rule on the years beside it,8573,12443,0.62188,0.9026,26.54098,0.73639
+0.05,2,isolation forest,8573,1859,0.99785,0.21638,0.02256,0.35564
+0.05,2,rule and isolation forest agree,8573,1854,0.99784,0.21579,0.02256,0.35485
+0.05,2,"the two agree, and no place nearby has the same change",8573,1814,0.99835,0.21124,0.01692,0.34871
+0.05,2,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8573,8702,0.78177,0.79354,10.71229,0.78761
+0.05,3,rule on the years beside it,8562,12417,0.62551,0.90715,26.2291,0.74045
+0.05,3,isolation forest,8562,1859,0.99839,0.21677,0.01692,0.3562
+0.05,3,rule and isolation forest agree,8562,1854,0.99838,0.21619,0.01692,0.35541
+0.05,3,"the two agree, and no place nearby has the same change",8562,1820,0.9989,0.21233,0.01128,0.35022
+0.05,3,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8562,8679,0.78488,0.79561,10.53113,0.79021
+0.05,4,rule on the years beside it,8627,12482,0.6253,0.90472,26.39108,0.7395
+0.05,4,isolation forest,8627,1859,0.99731,0.21491,0.02821,0.35361
+0.05,4,rule and isolation forest agree,8627,1853,0.99784,0.21433,0.02257,0.35286
+0.05,4,"the two agree, and no place nearby has the same change",8627,1818,0.9989,0.2105,0.01129,0.34773
+0.05,4,"rule on the years beside it, factor 1.6, and no place nearby has the same change",8627,8719,0.78621,0.7946,10.51806,0.79038

@@ -54,7 +54,7 @@ def main():
     T = pd.DataFrame(T); T.round(4).to_csv(R + 'classes.csv', index=False); K = pd.concat(K); K['inside'] = K.cumulative.abs() <= K.two_sd; K.round(2).to_csv(R + 'cumulative_residuals.csv', index=False)
     K.groupby(['country', 'cls'], sort=False).agg(sections=('inside', 'size'), inside_band=('inside', 'mean')).round(3).reset_index().to_csv(R + 'cumulative_residuals_share.csv', index=False)
     # 2. all lengths, and only volumes without a flagged jump
-    for name, q0 in (('sections of any length', {c: usable(P[c], 0) for c in P}), ('without years with a flagged jump', {c: U[c][~U[c].jump_check.astype(str).isin(['one method', 'two methods'])] for c in U}), ('length 500 m or more', {c: usable(P[c], 500) for c in P}), ('without sections whose volume varies more than twofold', {c: U[c][U[c].groupby('unit').x.transform(lambda v: v.max() - v.min()) < np.log(2)] for c in U}), ('without the ring roads R0 and R1', {'BE': U['BE'][~U['BE'].road.isin(['R0000', 'R0010'])]}), ('without 2020 and 2021', {c: U[c][~U[c].year.isin([2020, 2021])] for c in U})):
+    for name, q0 in (('sections of any length', {c: usable(P[c], 0) for c in P}), ('without years with a flagged jump', {c: U[c][~U[c].jump_check.astype(str).isin(['one method', 'two methods'])] for c in U}), ('length 500 m or more', {c: usable(P[c], 500) for c in P}), ('without sections whose volume varies more than twofold', {c: U[c][U[c].groupby('unit').x.transform(lambda v: v.max() - v.min()) < np.log(2)] for c in U}), ('without sections whose volume varies more than 1.5 times', {c: U[c][U[c].groupby('unit').x.transform(lambda v: v.max() - v.min()) < np.log(1.5)] for c in U}), ('without the ring roads R0 and R1', {'BE': U['BE'][~U['BE'].road.isin(['R0000', 'R0010'])]}), ('without 2020 and 2021', {c: U[c][~U[c].year.isin([2020, 2021])] for c in U})):
         for cc in q0:
             for cl in CLS[:3]:
                 r = tfe(q0[cc][q0[cc].cls.eq(cl)]); 
@@ -81,8 +81,17 @@ def main():
             q = U[cc][U[cc].cls.eq(cl)].copy(); q['g'] = q.nuts3.astype(str).str[:n]; q = q[q.groupby(['g', 'year']).crashes_injury.transform('sum') > 0]; D = pd.get_dummies(q.g + '|' + q.year.astype(str)).astype(float); D.columns = [f'd{i}' for i in range(D.shape[1])]; q = pd.concat([q.reset_index(drop=True), D.reset_index(drop=True)], axis=1)
             try: r = tfe(q, x=('x', *D.columns), year=False)
             except Exception as e: print('year per area', cc, cl, type(e).__name__); r = None
-            if r and r['crashes'] >= 100: C.append(dict(check={'DE': 'year effects per state', 'BE': 'year effects per province', 'NL': 'year effects per province'}[cc], country=cc, cls=cl, sections=r['units'], crashes=int(r['crashes']), same=r['b'][0], se=r['se'][0]))
+            if r and r['crashes'] >= 100: C.append(dict(check={'DE': 'year effects per state', 'BE': 'year effects per province', 'NL': 'year effects per province'}[cc], country=cc, cls=cl, sections=r['units'], crashes=int(r['crashes']), same=r['b'][0], se=r['se'][0], same_corrected=r['b'][0] / lam(r, cc, cc == 'NL' and cl == 'outside, one carriageway'), se_corrected=r['se'][0] / lam(r, cc, cc == 'NL' and cl == 'outside, one carriageway')))
+    h = hybrid(U['BE'][U['BE'].cls.eq('motorway') & ~U['BE'].road.isin(['R0000', 'R0010'])]); C.append(dict(check='without the ring roads R0 and R1, between roads', country='BE', cls='motorway', sections=h['q'].unit.nunique(), crashes=int(h['crashes']), between=h['between'], se_between=h['se_b']))
     pd.DataFrame(C).round(4).to_csv(R + 'checks.csv', index=False)
+    # one exponent or several: changes within 10% of the median of the section, and what lies beyond them (not planned, added after an independent check)
+    B = []
+    for cc in U:
+        for cl in CLS[:3]:
+            q = U[cc][U[cc].cls.eq(cl)].copy(); v = q.x - q.groupby('unit').x.transform('median'); q['small'] = v.clip(-.1, .1); q['falls'] = (v + .1).clip(upper=0); q['rises'] = (v - .1).clip(lower=0); r = tfe(q, x=('small', 'falls', 'rises'))
+            if r is None or r['crashes'] < 1000: continue
+            z = (r['b'][0] - r['b'][1]) / np.sqrt(r['V'][0, 0] + r['V'][1, 1] - 2 * r['V'][0, 1]); B.append(dict(country=cc, cls=cl, crashes=int(r['crashes']), **{f'{k}{s}': float(w[i]) for i, k in enumerate(('small', 'falls', 'rises')) for s, w in (('', r['b']), ('_se', r['se']))}, p_small_equal_falls=2 * stats.t.sf(abs(z), r['clusters'] - 1)))
+    pd.DataFrame(B).round(4).to_csv(R + 'size_of_change.csv', index=False)
     # 4. Griliches and Hausman: slopes from pairs of years 1 to 8 apart
     L, G = [], []
     for cc in U:
@@ -95,7 +104,7 @@ def main():
     M = []
     for y in ('crashes_injury', 'injury_one_vehicle', 'injury_rear_end'):
         q = T[T.outcome.eq(y) & T.cls.eq('motorway')]
-        for a, b, s in (('between roads', q.between, q.se_between), ('same road, corrected', q.same_corrected, q.se_corrected)): M.append(dict(cls='motorway', outcome=y, slope=a, **pm(b, s)))
+        for a, b, s in (('between roads', q.between, q.se_between), ('same road, corrected', q.same_corrected, q.se_corrected)): M.append(dict(countries='all three', cls='motorway', outcome=y, slope=a, **pm(b, s))); m2 = q.country.isin(['BE', 'DE']); M.append(dict(countries='Belgium and Germany', cls='motorway', outcome=y, slope=a, **pm(b[m2], s[m2])))
     pd.DataFrame(M).round(4).to_csv(R + 'three_countries.csv', index=False)
     # 6. every road
     W = []

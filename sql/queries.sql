@@ -28,7 +28,7 @@ FROM bridge_clusters AS b JOIN traffic_per_year AS t ON t.site_id = b.road_count
 WHERE b.country = 'DE' AND road_count_position = 'on the bridge' AND road_count_heavy_per_day IS NOT NULL AND load_index IS NOT NULL AND t.heavy_definition = 'vehicles over 3.5 t' GROUP BY 1, 2 ORDER BY 1, 2;
 
 -- 6. At how many sites did the Agency for Roads and Traffic work on structures (bridges, tunnels and others) per year, and at how many was a full main carriageway closed? Without inspections, cleaning and planned works. A site counts in each year in which one of its periods starts.
-SELECT left(start, 4) AS year, count(DISTINCT site_key) AS sites, count(DISTINCT site_key) FILTER (WHERE closure = 'full carriageway' AND carriageway_part LIKE 'main%') AS with_a_closed_main_carriageway
+SELECT left(start, 4) AS year, count(DISTINCT site_key) AS sites, count(DISTINCT site_key) FILTER (WHERE closure = 'full carriageway' AND closed_part LIKE 'main%') AS with_a_closed_main_carriageway
 FROM works WHERE source_id = 'awv_works' AND kind IN ('structure', 'pavement and structure') AND coalesce(action, '') NOT IN ('measurement or inspection', 'cleaning') AND status <> 'planned' AND start >= '2015' AND start < '2027' GROUP BY 1 ORDER BY 1;
 
 -- 7. How old are the surface layers of the main carriageways of the Dutch state roads, by the traffic of the same road segment? One row per class of volume, weighted by area. Only segments with a volume of 2024 (the highest one, where a segment has several) and surfaces with a date.

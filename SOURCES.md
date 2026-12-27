@@ -1,6 +1,6 @@
 # Sources
 
-The sources of the dataset with their holder, period and licence, the sources that are known and not in the files, and the places where more can be looked up. The same list for a program is [CATALOGUE.csv](CATALOGUE.csv). The attribution line of each holder is in [DATA_LICENCES.md](DATA_LICENCES.md).
+The sources of the dataset with their holder, period and licence, the data behind a sign-in, and the places where more can be looked up. The same list for a program is [CATALOGUE.csv](CATALOGUE.csv), with the sources that the code can read. The attribution line of each holder is in [DATA_LICENCES.md](DATA_LICENCES.md).
 
 ## Sources in the files
 
@@ -29,7 +29,7 @@ The sources of the dataset with their holder, period and licence, the sources th
 | Limit signs | NL | [Traffic signs: types C17 to C21 in limit_signs; priority, speed, crossing, warning, cycle path, built-up area and roundabout in traffic_signs](https://opendata.ndw.nu/) | Nationaal Dataportaal Wegverkeer | 5 December 2026 | CC0 1.0 |
 | Dangerous points | BE | [Gevaarlijke punten 2018 to 2025](https://geoserver.gis.cloud.mow.vlaanderen.be/geoserver/wfs) | Departement Mobiliteit en Openbare Werken | 2018 to 2025 | Modellicentie gratis hergebruik v1.0 (2018 to 2024), Gratis Open Data Licentie Vlaanderen (2025) |
 | Safety measures | BE | [Kleine verkeersveiligheidsingrepen](https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs) | Agentschap Wegen en Verkeer | to December 2026 | Modellicentie gratis hergebruik v1.0 |
-| Bridge closures | BE | [Dated closures and restrictions of bridges in Flanders](compiled/bridge_closures_flanders.csv) | This dataset, from the pages of the bridge owners named in each row | 2019 to 2027 | CC BY 4.0 for the compilation |
+| Bridge closures | BE | [Dated closures and restrictions of bridges in Flanders](compiled/bridge_closures_flanders.csv) | This dataset, from the pages of the bridge owners named in each row | 2019 to 2026, and announced ones | CC BY 4.0 for the compilation |
 | Pavement surface | NL | [KernGIS droog, surface layer](https://geo.rijkswaterstaat.nl/services/ogc/gdr/kerngis_droog/ows) | Rijkswaterstaat | snapshot, December 2026 | CC0 |
 | Pavement surface | BE | [Toplagen](https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs) | Agentschap Wegen en Verkeer | historical archive of 2019 | Modellicentie gratis hergebruik v1.0 |
 | Traffic counts | BE | [Traffic indicators, volume per segment and month, with interchanges and ramps](https://indicatoren.verkeerscentrum.be) | Vlaams Verkeerscentrum | 2013 to November 2026 | Gratis Open Data Licentie Vlaanderen |
@@ -72,18 +72,7 @@ Full description of each source, with what it is used for and how often it chang
 
 ## Sources that are not in the files
 
-The code can read four more sources. Their records are not published here, because the terms do not permit redistribution or do not state it. A user who fetches them can build a fuller version on their own machine (see [REPRODUCE.md](REPRODUCE.md)).
-
-| Source | Holder | Address | Reason |
-|---|---|---|---|
-| Ouvrages d'art régionaux (BDOA) | SPW Mobilité et Infrastructures | https://geoservices.wallonie.be/arcgis/rest/services/MOBILITE/BDOA/MapServer | the terms of SPW permit free use, but no redistribution to third parties |
-| Autobahn API | Die Autobahn GmbH des Bundes | https://verkehr.autobahn.de/o/autobahn/ | the documentation of the API states no licence |
-| List of 41 structures with condition class, July 2021 (VR 2021 1607 DOC.0913) | Vlaamse Regering | https://themis.vlaanderen.be/files/60ec984fd129f6000c000c86/download | the document states no licence. It was in the files up to version 1.7.0. The lists of the Flemish Parliament of 2020, 2022 and 2026 in bridge_condition cover the subject |
-| Straatvinken | University of Antwerp, HIVA KU Leuven and Ringland Academie | https://www.straatvinken.be | no terms of reuse were found on the pages read |
-
-A source that states no terms is not free to republish: without a licence the holder keeps the rights. These sources are therefore named with their address, and the code reads the files that you fetch yourself.
-
-Consequences: no regional bridges of Wallonia (only bridges over waterways), no works for Germany, and no counts by residents on municipal streets.
+The public sources whose terms do not allow a copy, or do not state it, are listed with their address on the [start page](README.md#public-data-that-you-have-to-fetch-yourself). A source that states no terms is not free to republish: without a licence the holder keeps the rights.
 
 One source permits the use of its figures only when the use is neither commercial nor advertising: the volumes on the roads of Wallonia. They are in the folder [noncommercial/](noncommercial/README.md) and in no other file, so that everything outside this folder can be used under its own open licence.
 
@@ -97,16 +86,14 @@ These data exist and are not open files. The address shows where to ask or sign 
 | Exact date of a Belgian injury crash | Statbel | https://statbel.fgov.be | request for microdata; the open files give year, month, weekday and hour |
 | Pavement condition per road section in Flanders (rutting, skid resistance, evenness, visual class) | Agentschap Wegen en Verkeer | https://wegenenverkeer.be/wegen/wegennet/staat-van-de-wegen | request to the agency; the open reports give shares per province and road class |
 | Inspection findings and damage per element of a bridge in Flanders | Agentschap Wegen en Verkeer, De Vlaamse Waterweg | https://wegenenverkeer.be | request to the owner; the class per structure is in bridge_condition |
-| Vehicles per day on every road segment of the Netherlands with a value in the monitoring of air quality, 2009 to 2025, municipal and provincial roads included | RIVM | https://www.cimlk.nl | a download form with an e-mail address; the site states no licence, so the data are not republished here |
 | Pavement condition of the German federal trunk roads (ZEB) | Bundesanstalt für Straßenwesen | https://www.bast.de/EN/Highway_Construction/Subjects/zeb.html | provided through the IT ZEB server of BASt; no open download was found on 23 December 2026 |
 
 ## Open sources that were read and left out
 
-Up to version 1.3.0 this place held a list of open sources that were not used yet. Version 1.4.0 adds them. These are left out, with the reason:
+These sources do not add anything to the files, for the reason named:
 
 | Data | Holder | Address | Reason |
 |---|---|---|---|
-| Maximum height, length, width and mass per road segment | RDW | https://nationaalgeoregister.nl/geonetwork/srv/api/records/db1fa1a1-b2f6-4a06-9dd3-780b622043bf | the Geo Gedeeld licence (article 4) asks for consent before the data are passed on. The limits are in road_segments from the WKD, which is CC0 |
 | Counting sections of Noord-Brabant | Provincie Noord-Brabant | https://data.overheid.nl/dataset/73540-telvakken--verkeersintensiteit | the file gives the sections and no volumes |
 | Composition of traffic of Gelderland | Provincie Gelderland | https://data.overheid.nl/en/dataset/samenstelling-verkeer | a web page, no file |
 | Works and counts of Brussels | Brussels Mobility | https://data.mobility.brussels | the works have no dates, and the counts are live values without a history |

@@ -250,6 +250,7 @@ INSERT INTO rules SELECT 'works_be' AS tbl, u.rule, u.field, u.breaking FROM (SE
   {'rule': 'is a value of the list', 'field': 'subject', 'breaking': count(*) FILTER (WHERE "subject" NOT IN ('bridge', 'buried cables', 'buried services', 'crash barrier', 'gantry', 'junction', 'level crossing', 'lighting system', 'measurement equipment', 'noise protection', 'other', 'public transport infrastructure', 'road', 'road signs', 'roadside drains', 'roadside equipment', 'roundabout', 'traffic signals', 'tunnel', 'water main'))},
   {'rule': 'is a number', 'field': 'hours_in_periods', 'breaking': count(*) FILTER (WHERE isnan("hours_in_periods"))},
   {'rule': 'is not below 0', 'field': 'hours_in_periods', 'breaking': count(*) FILTER (WHERE "hours_in_periods" < 0)},
+  {'rule': 'is a value of the list', 'field': 'closed_part', 'breaking': count(*) FILTER (WHERE "closed_part" NOT IN ('main', 'main and side', 'side'))},
   {'rule': 'has the form of the field', 'field': 'start_local', 'breaking': count(*) FILTER (WHERE NOT regexp_full_match("start_local", '(\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2} \d{2}:\d{2})'))},
   {'rule': 'has the form of the field', 'field': 'end_local', 'breaking': count(*) FILTER (WHERE NOT regexp_full_match("end_local", '(\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2} \d{2}:\d{2})'))},
   {'rule': 'is a number', 'field': 'street_share', 'breaking': count(*) FILTER (WHERE isnan("street_share"))},
@@ -319,6 +320,7 @@ INSERT INTO rules SELECT 'works_nl' AS tbl, u.rule, u.field, u.breaking FROM (SE
   {'rule': 'is a value of the list', 'field': 'subject', 'breaking': count(*) FILTER (WHERE "subject" NOT IN ('bridge', 'buried cables', 'buried services', 'crash barrier', 'gantry', 'junction', 'level crossing', 'lighting system', 'measurement equipment', 'noise protection', 'other', 'public transport infrastructure', 'road', 'road signs', 'roadside drains', 'roadside equipment', 'roundabout', 'traffic signals', 'tunnel', 'water main'))},
   {'rule': 'is a number', 'field': 'hours_in_periods', 'breaking': count(*) FILTER (WHERE isnan("hours_in_periods"))},
   {'rule': 'is not below 0', 'field': 'hours_in_periods', 'breaking': count(*) FILTER (WHERE "hours_in_periods" < 0)},
+  {'rule': 'is a value of the list', 'field': 'closed_part', 'breaking': count(*) FILTER (WHERE "closed_part" NOT IN ('main', 'main and side', 'side'))},
   {'rule': 'is filled', 'field': 'start_local', 'breaking': count(*) FILTER (WHERE "start_local" IS NULL)},
   {'rule': 'has the form of the field', 'field': 'start_local', 'breaking': count(*) FILTER (WHERE NOT regexp_full_match("start_local", '(\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2} \d{2}:\d{2})'))},
   {'rule': 'has the form of the field', 'field': 'end_local', 'breaking': count(*) FILTER (WHERE NOT regexp_full_match("end_local", '(\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2} \d{2}:\d{2})'))},
@@ -372,6 +374,7 @@ INSERT INTO rules SELECT 'works_de' AS tbl, u.rule, u.field, u.breaking FROM (SE
   {'rule': 'is a value of the list', 'field': 'subject', 'breaking': count(*) FILTER (WHERE "subject" NOT IN ('bridge', 'buried cables', 'buried services', 'crash barrier', 'gantry', 'junction', 'level crossing', 'lighting system', 'measurement equipment', 'noise protection', 'other', 'public transport infrastructure', 'road', 'road signs', 'roadside drains', 'roadside equipment', 'roundabout', 'traffic signals', 'tunnel', 'water main'))},
   {'rule': 'is a number', 'field': 'hours_in_periods', 'breaking': count(*) FILTER (WHERE isnan("hours_in_periods"))},
   {'rule': 'is not below 0', 'field': 'hours_in_periods', 'breaking': count(*) FILTER (WHERE "hours_in_periods" < 0)},
+  {'rule': 'is a value of the list', 'field': 'closed_part', 'breaking': count(*) FILTER (WHERE "closed_part" NOT IN ('main', 'main and side', 'side'))},
   {'rule': 'has the form of the field', 'field': 'start_local', 'breaking': count(*) FILTER (WHERE NOT regexp_full_match("start_local", '(\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2} \d{2}:\d{2})'))},
   {'rule': 'has the form of the field', 'field': 'end_local', 'breaking': count(*) FILTER (WHERE NOT regexp_full_match("end_local", '(\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2} \d{2}:\d{2})'))},
   {'rule': 'is a number', 'field': 'street_share', 'breaking': count(*) FILTER (WHERE isnan("street_share"))},
@@ -1869,12 +1872,12 @@ INSERT INTO rules SELECT 'traffic_per_year_de' AS tbl, u.rule, u.field, u.breaki
   {'rule': 'is not below 47', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" < 47)},
   {'rule': 'is not above 56', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" > 56)},
   {'rule': 'is filled', 'field': 'source_id', 'breaking': count(*) FILTER (WHERE "source_id" IS NULL)},
-  {'rule': 'is filled', 'field': 'road_label', 'breaking': count(*) FILTER (WHERE "road_label" IS NULL)},
   {'rule': 'is a number', 'field': 'jump_ratio', 'breaking': count(*) FILTER (WHERE isnan("jump_ratio"))},
   {'rule': 'is not below 0', 'field': 'jump_ratio', 'breaking': count(*) FILTER (WHERE "jump_ratio" < 0)},
   {'rule': 'is a value of the list', 'field': 'jump_check', 'breaking': count(*) FILTER (WHERE "jump_check" NOT IN ('no jump', 'one method', 'two methods'))},
   {'rule': 'is not below 0', 'field': 'jump_years', 'breaking': count(*) FILTER (WHERE "jump_years" < 0)},
-  {'rule': 'is a value of the list', 'field': 'jump_nearby', 'breaking': count(*) FILTER (WHERE "jump_nearby" NOT IN ('no', 'yes'))}] AS l FROM read_parquet('data/traffic_per_year/DE.parquet')), unnest(l) AS t(u);
+  {'rule': 'is a value of the list', 'field': 'jump_nearby', 'breaking': count(*) FILTER (WHERE "jump_nearby" NOT IN ('no', 'yes'))},
+  {'rule': 'is filled', 'field': 'road_label', 'breaking': count(*) FILTER (WHERE "road_label" IS NULL)}] AS l FROM read_parquet('data/traffic_per_year/DE.parquet')), unnest(l) AS t(u);
 INSERT INTO rules SELECT 'traffic_per_year_de', 'points to a row of count_sites_de', 'site_id', count(*) FROM read_parquet('data/traffic_per_year/DE.parquet') AS a WHERE a."site_id" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_parquet('data/count_sites/DE.parquet') AS b WHERE b."site_id" = a."site_id");
 INSERT INTO rules SELECT 'traffic_per_year_de', 'points to a row of regions', 'nuts3', count(*) FROM read_parquet('data/traffic_per_year/DE.parquet') AS a WHERE a."nuts3" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_csv('data/regions.csv', header = true, all_varchar = true) AS b WHERE b."nuts3" = a."nuts3");
 INSERT INTO rules SELECT 'traffic_per_year_de', 'points to a row of count_sites_de', 'same_counter_as', count(*) FROM read_parquet('data/traffic_per_year/DE.parquet') AS a WHERE a."same_counter_as" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_parquet('data/count_sites/DE.parquet') AS b WHERE b."site_id" = a."same_counter_as");
@@ -2832,7 +2835,6 @@ INSERT INTO rules SELECT 'road_sections_be' AS tbl, u.rule, u.field, u.breaking 
   {'rule': 'is a value of the list', 'field': 'country', 'breaking': count(*) FILTER (WHERE "country" NOT IN ('BE', 'NL', 'DE'))},
   {'rule': 'is filled', 'field': 'nuts3', 'breaking': count(*) FILTER (WHERE "nuts3" IS NULL)},
   {'rule': 'is filled', 'field': 'road', 'breaking': count(*) FILTER (WHERE "road" IS NULL)},
-  {'rule': 'is filled', 'field': 'road_label', 'breaking': count(*) FILTER (WHERE "road_label" IS NULL)},
   {'rule': 'is filled', 'field': 'road_kind', 'breaking': count(*) FILTER (WHERE "road_kind" IS NULL)},
   {'rule': 'is a value of the list', 'field': 'road_kind', 'breaking': count(*) FILTER (WHERE "road_kind" NOT IN ('federal road', 'motorway', 'provincial road', 'regional road', 'state road, no motorway'))},
   {'rule': 'is filled', 'field': 'directions', 'breaking': count(*) FILTER (WHERE "directions" IS NULL)},
@@ -2879,7 +2881,8 @@ INSERT INTO rules SELECT 'road_sections_be' AS tbl, u.rule, u.field, u.breaking 
   {'rule': 'is a number', 'field': 'lat', 'breaking': count(*) FILTER (WHERE isnan("lat"))},
   {'rule': 'is filled', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" IS NULL)},
   {'rule': 'is not below 47', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" < 47)},
-  {'rule': 'is not above 56', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" > 56)}] AS l FROM read_parquet('data/road_sections/BE.parquet')), unnest(l) AS t(u);
+  {'rule': 'is not above 56', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" > 56)},
+  {'rule': 'is filled', 'field': 'road_label', 'breaking': count(*) FILTER (WHERE "road_label" IS NULL)}] AS l FROM read_parquet('data/road_sections/BE.parquet')), unnest(l) AS t(u);
 INSERT INTO rules SELECT 'road_sections_be', 'points to a row of regions', 'nuts3', count(*) FROM read_parquet('data/road_sections/BE.parquet') AS a WHERE a."nuts3" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_csv('data/regions.csv', header = true, all_varchar = true) AS b WHERE b."nuts3" = a."nuts3");
 INSERT INTO rules SELECT 'road_sections_be', 'points to a row of count_sites_be', 'site_id', count(*) FROM read_parquet('data/road_sections/BE.parquet') AS a WHERE a."site_id" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_parquet('data/count_sites/BE.parquet') AS b WHERE b."site_id" = a."site_id");
 INSERT INTO rules SELECT 'road_sections_be', 'points to a row of catalogue', 'source_id', count(*) FROM read_parquet('data/road_sections/BE.parquet') AS a WHERE a."source_id" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_csv('CATALOGUE.csv', header = true, all_varchar = true) AS b WHERE b."source_id" = a."source_id");
@@ -2950,7 +2953,6 @@ INSERT INTO rules SELECT 'road_sections_de' AS tbl, u.rule, u.field, u.breaking 
   {'rule': 'is a value of the list', 'field': 'country', 'breaking': count(*) FILTER (WHERE "country" NOT IN ('BE', 'NL', 'DE'))},
   {'rule': 'is filled', 'field': 'nuts3', 'breaking': count(*) FILTER (WHERE "nuts3" IS NULL)},
   {'rule': 'is filled', 'field': 'road', 'breaking': count(*) FILTER (WHERE "road" IS NULL)},
-  {'rule': 'is filled', 'field': 'road_label', 'breaking': count(*) FILTER (WHERE "road_label" IS NULL)},
   {'rule': 'is filled', 'field': 'road_kind', 'breaking': count(*) FILTER (WHERE "road_kind" IS NULL)},
   {'rule': 'is a value of the list', 'field': 'road_kind', 'breaking': count(*) FILTER (WHERE "road_kind" NOT IN ('federal road', 'motorway', 'provincial road', 'regional road', 'state road, no motorway'))},
   {'rule': 'is filled', 'field': 'directions', 'breaking': count(*) FILTER (WHERE "directions" IS NULL)},
@@ -2997,7 +2999,8 @@ INSERT INTO rules SELECT 'road_sections_de' AS tbl, u.rule, u.field, u.breaking 
   {'rule': 'is a number', 'field': 'lat', 'breaking': count(*) FILTER (WHERE isnan("lat"))},
   {'rule': 'is filled', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" IS NULL)},
   {'rule': 'is not below 47', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" < 47)},
-  {'rule': 'is not above 56', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" > 56)}] AS l FROM read_parquet('data/road_sections/DE.parquet')), unnest(l) AS t(u);
+  {'rule': 'is not above 56', 'field': 'lat', 'breaking': count(*) FILTER (WHERE "lat" > 56)},
+  {'rule': 'is filled', 'field': 'road_label', 'breaking': count(*) FILTER (WHERE "road_label" IS NULL)}] AS l FROM read_parquet('data/road_sections/DE.parquet')), unnest(l) AS t(u);
 INSERT INTO rules SELECT 'road_sections_de', 'points to a row of regions', 'nuts3', count(*) FROM read_parquet('data/road_sections/DE.parquet') AS a WHERE a."nuts3" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_csv('data/regions.csv', header = true, all_varchar = true) AS b WHERE b."nuts3" = a."nuts3");
 INSERT INTO rules SELECT 'road_sections_de', 'points to a row of count_sites_de', 'site_id', count(*) FROM read_parquet('data/road_sections/DE.parquet') AS a WHERE a."site_id" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_parquet('data/count_sites/DE.parquet') AS b WHERE b."site_id" = a."site_id");
 INSERT INTO rules SELECT 'road_sections_de', 'points to a row of catalogue', 'source_id', count(*) FROM read_parquet('data/road_sections/DE.parquet') AS a WHERE a."source_id" IS NOT NULL AND NOT EXISTS (SELECT 1 FROM read_csv('CATALOGUE.csv', header = true, all_varchar = true) AS b WHERE b."source_id" = a."source_id");

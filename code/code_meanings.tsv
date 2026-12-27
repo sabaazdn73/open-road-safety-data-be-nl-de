@@ -771,6 +771,7 @@ heavy_definition	vehicles over 3.5 t	Vehicles with a permitted mass over 3.5 t
 basis,heavy_basis	all days	Mean over all days
 basis	days counted	Mean over the days with a count
 heavy_basis	working days	Mean over the working days
+attention	below a tenth of the usual volume of the place	The volume, made from months, is lower than a tenth of the median year of its place
 attention	fewer than nine months	The mean rests on fewer than nine months
 attention	further part of a section that has a row already	Second or later part of a census section: do not add the parts
 attention	heavy vehicles of working days only	The heavy vehicles are a mean of the working days
@@ -849,6 +850,9 @@ status_source	final	Netherlands: final
 carriageway_part	main	Main carriageway
 carriageway_part	side	Slip road, link road, roundabout or parallel road
 carriageway_part	main and side	Main carriageway and a slip road, link road, roundabout or parallel road
+closed_part	main	Main carriageway
+closed_part	side	Only a slip road, link road, roundabout or parallel road
+closed_part	main and side	Main carriageway and a slip road, link road, roundabout or parallel road
 hindrance_category	*	not explained by the source
 hindrance_class	0	Goes with a negligible delay in the feed
 hindrance_class	1	Goes with a delay of up to 10 minutes in the feed

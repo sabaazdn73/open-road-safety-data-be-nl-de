@@ -2,14 +2,15 @@
 # Usage: python overview.py (after all tables and clusters are written)
 from common import *
 E = 'state of December 2026'
+A = 'state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)'
 # table: subject, one row is, field of the year, what the year means
 T = {'crashes': ('Crashes', 'a registered crash. Belgium and Germany: injury crashes; Netherlands: damage only as well', 'year', 'year of the crash'),
  'crash_segments': ('Crashes', 'a crash with its road segment and junction', None, 'crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)'),
  'road_section_years': ('Crashes', 'a section of a main road and a year, with its volume and its crashes; years without a crash included', 'year', 'year of the crashes'),
  'road_junctions': ('Crashes', 'a junction with its legs, roads, speed limits and crashes; junctions without a crash included', None, 'crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)'),
- 'dangerous_points': ('Crashes', 'a place on an official list of dangerous points', 'list_year', 'year of the list'),
- 'road_segments': ('Roads', 'a road segment with speed limit, width, lanes, class and limits of mass and size', None, E),
- 'road_sections': ('Roads', 'a section of a main road with one traffic volume: length, speed limit, lanes, width', None, E),
+ 'dangerous_points': ('Crashes', 'a place in the official list of dangerous points of one year. The same place can return each year: place_key joins the years, and is empty for Brussels and a part of the lists for cyclists', 'list_year', 'year of the list'),
+ 'road_segments': ('Roads', 'a road segment with speed limit, width, lanes, class and limits of mass and size', None, A),
+ 'road_sections': ('Roads', 'a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only)', None, A),
  'road_section_segments': ('Roads', 'a road segment (Germany: a link) of such a section', None, E),
  'road_stretches': ('Roads', 'a stretch of a state road with one number of lanes, speed limit or surface', None, E),
  'traffic_signs': ('Roads', 'a traffic sign on priority, speed, crossing, warning and others', None, E),
@@ -35,7 +36,7 @@ T = {'crashes': ('Crashes', 'a registered crash. Belgium and Germany: injury cra
  'bridge_outlines': ('Bridges', 'the outline of a bridge', None, E),
  'bridges': ('Bridges', 'a record of one source: a bridge or a part of it', None, E),
  'bridge_condition': ('Bridges', 'a structure with its condition class in the lists of the Flemish administration', None, 'lists of 2020, 2022 and 2026'),
- 'bridge_closures': ('Bridges', 'a closure or restriction of a bridge', 'start', 'start of the closure'),
+ 'bridge_closures': ('Bridges', 'a dated closure or restriction of a bridge, chosen cases', 'start', 'start of the closure'),
  'structures': ('Bridges', 'a structure in the list of a road authority', None, E),
  'works': ('Works', 'a work or event with place, period and closure', 'start', 'start of the works, 1st to 99th percentile'),
  'works_sites': ('Works', 'a site of works with a closure or narrowed lanes, all periods together', 'start', 'start of the works, 1st to 99th percentile'),
@@ -73,7 +74,7 @@ def between(p, a, b, lines):
     if a in s: open(p, 'w', encoding='utf-8').write(s[:s.index(a)] + a + '\n' + '\n'.join(lines) + '\n' + s[s.index(b):]); print(os.path.relpath(p, OUT), 'written')
 between(OUT + 'guide/tables.md', '<!-- tables: written by code/overview.py -->', '<!-- end of the tables -->', L)
 # the short table of the start page
-SHORT = [('Injury crashes', 'crashes'), ('Sections of main roads with a traffic volume and crashes per year', 'road_sections'), ('Junctions with their crashes', 'road_junctions'), ('Road segments', 'road_segments'), ('Traffic volumes: places and years', 'traffic_per_year'), ('Bridges', 'clusters/bridges'), ('Works and closures', 'works'), ('Pavement sections', 'pavement_surface')]
+SHORT = [('Injury crashes', 'crashes'), ('Sections of main roads with their crashes per year', 'road_sections'), ('Junctions with their crashes', 'road_junctions'), ('Road segments', 'road_segments'), ('Traffic volumes: places and years', 'traffic_per_year'), ('Bridges', 'clusters/bridges'), ('Works, events and closures', 'works'), ('Pavement sections', 'pavement_surface')]
 q = d.set_index(['table', 'country']).rows; H = ['| | Belgium | Netherlands | Germany |', '|---|---|---|---|']
 for name, x in SHORT: H.append(f'| {name} | ' + ' | '.join(f(m[c] if x == 'crashes' else q.get((x, c))) for c in ('BE', 'NL', 'DE')) + ' |')
 y = d[d.table == 'crashes'].set_index('country'); H.append('| Years of the crashes | ' + ' | '.join(f'{y.first_year[c]} to {y.last_year[c]}' for c in ('BE', 'NL', 'DE')) + ' |')

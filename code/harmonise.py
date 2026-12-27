@@ -1,4 +1,4 @@
-# Gives every table the same fields, in the same order and with the same types, in each country. Runs after all tables and clusters are written.
+# Gives every table the same fields, in the same order and with the same types, in each country. Runs after all tables and clusters are written, and once before the sections are made, which read fields that not every country has.
 # Usage: python harmonise.py [table ...]      without names: all tables and clusters
 # A field that a country does not have is empty there. Text with few different values is stored as a dictionary, other text as a string, whole numbers as integers that can be empty.
 from common import *

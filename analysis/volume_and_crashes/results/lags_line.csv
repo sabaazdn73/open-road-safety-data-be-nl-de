@@ -1,5 +1,5 @@
 country,cls,slope_without_error,se,sd_error
-BE,motorway,0.0388,0.2602,0.1081
+BE,motorway,-0.2663,0.35,
 NL,"outside, one carriageway",-0.4159,0.7828,0.0431
 DE,motorway,1.0357,0.2321,0.0174
 DE,"outside, separate carriageways",1.3548,0.8072,0.0364

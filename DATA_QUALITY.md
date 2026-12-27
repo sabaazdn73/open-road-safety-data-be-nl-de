@@ -1,6 +1,6 @@
 # Quality of the data
 
-What was measured on the files of version 2.0.0. The order is that of the elements of quality of ISO 19157, the standard for the quality of geographic data. This is a report of the maintainer and not a certificate of a third party. The results are written by code/quality_report.py; one row per measure, table and country is in [compiled/data_quality.csv](compiled/data_quality.csv). What a user has to know before a figure is used is in [LIMITS.md](LIMITS.md), and the same per field in [FIELD_QUALITY.csv](FIELD_QUALITY.csv).
+What was measured on the files of version 2.0.1. The order is that of the elements of quality of ISO 19157, the standard for the quality of geographic data. This is a report of the maintainer and not a certificate of a third party. The results are written by code/quality_report.py; one row per measure, table and country is in [compiled/data_quality.csv](compiled/data_quality.csv). What a user has to know before a figure is used is in [LIMITS.md](LIMITS.md), and the same per field in [FIELD_QUALITY.csv](FIELD_QUALITY.csv).
 
 ## Result in short
 
@@ -9,9 +9,9 @@ What was measured on the files of version 2.0.0. The order is that of the elemen
 | Completeness, commission | rows whose key occurs more than once in its file | 0 of 18,162,983 |
 | Completeness, omission | injury crashes against the official totals | Belgium 100.0% (2017 to 2025), Germany 88.5% to 92.4% (2020 to 2025) |
 | Logical consistency, concept | tables with the same fields in the same order in each country | 25 of 25 |
-| Logical consistency, domain | filled cells outside their list of values, limits or form, in the fields that have such a rule | 0 of 266,842,416 |
-| Logical consistency, format | blank text, spaces at the ends, control characters, letters that the source lost | 85 of 365,678,617 |
-| Logical consistency, relations | references between tables without a target, over all 218 relations | 177,734 of 35,045,643, all in the 10 relations of the table below |
+| Logical consistency, domain | filled cells outside their list of values, limits or form, in the fields that have such a rule | 0 of 266,853,681 |
+| Logical consistency, format | blank text, spaces at the ends, control characters, letters that the source lost | 85 of 365,689,894 |
+| Logical consistency, relations | references between tables without a target, over all 217 relations | 41,672 of 34,909,581, all in the 9 relations of the table below |
 | Logical consistency, topology | places outside the rectangle around the country | 0 of 14,716,695 |
 | Positional accuracy | distances between two files | see the table below |
 | Thematic accuracy | the same quantity in two files | see the table below |
@@ -33,7 +33,6 @@ Each of these rows is usable without the relation.
 | crash_segments | BE | junction_group | road_junctions_be | 147 | 74,183 |
 | crash_segments | NL | junction_group | road_junctions_nl | 30,948 | 268,986 |
 | transport_routes | BE | segment_id | road_segments_be | 8,214 | 67,974 |
-| cycle_path_condition | BE | section_id | road_sections_be | 136,062 | 136,062 |
 | clusters/bridge_segments | BE | segment_id | road_segments_be | 2,309 | 11,728 |
 
 - transport_routes: the source names segments of another state of the road register. The records keep their line, network and limits.
@@ -46,6 +45,7 @@ Each of these rows is usable without the relation.
 ### Against the official totals
 
 Official totals were compared for crashes only. The figures were read on 26 December 2026 on the pages that [compiled/official_totals.csv](compiled/official_totals.csv) names.
+The Belgian total comes from Statbel, as the table does. 100% therefore shows that the copy is complete. It does not show how many crashes were never reported to the police.
 
 | Year | Belgium, injury crashes | here | Germany, injury crashes | here | Netherlands, persons killed (CBS) | registered in BRON |
 |---|---|---|---|---|---|---|
@@ -115,7 +115,7 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | road_segments | NL | 1,676,590 | 100.0% | 0 | 0 | 0 in 2 |
 | transport_routes | BE | 111,043 | 100.0% | 0 | 0 | 8,214 in 3 |
 | cycle_paths | BE | 60,229 | 100.0% | 0 | 0 | 0 in 2 |
-| cycle_path_condition | BE | 136,062 | 100.0% | 0 | 0 | 136,062 in 3 |
+| cycle_path_condition | BE | 136,062 | 100.0% | 0 | 0 | 0 in 2 |
 | road_features | BE | 45,100 | 100.0% | 0 | 0 | 0 in 2 |
 | road_features | NL | 18,913 | 100.0% | 0 | 0 | 0 in 2 |
 | structures | BE | 191 | 100.0% | 0 | 0 | 0 in 2 |
@@ -171,13 +171,14 @@ Netherlands, crashes: the source places a crash on an object of the road network
 
 | Quantity | Comparison | Pairs | Agreement | Note |
 |---|---|---|---|---|
-| speed limit, Netherlands | limit noted with a crash of 2025 and limit of its segment in the road register, equal | 62,207 | 87.4% | the register is of December 2026 |
+| speed limit, Netherlands | limit noted with a crash of 2025 and limit of its segment in the road register, equal | 62,207 | 87.4% | the limits of the register are of 1 December 2026, so a limit that was changed after the crash counts as different |
+| speed limit, Netherlands | limit noted with a crash of 2018 and limit of its segment in the road register, equal | 43,299 | 50.8% | the limits of the register are of 1 December 2026, so a limit that was changed after the crash counts as different |
 | traffic volume, Belgium | the same counter and year in two files of the road agency, within 5% | 38 | 97.4% |  |
 | traffic volume, Belgium | volume of a place against its own year before, within 25% | 35,301 | 93.2% | a real change counts as a difference as well |
 | traffic volume, Netherlands | volume of a place against its own year before, within 25% | 112,450 | 90.9% | a real change counts as a difference as well |
 | traffic volume, Germany | volume of a place against its own year before, within 25% | 29,309 | 98.0% | a real change counts as a difference as well |
 
-[FIELD_QUALITY.csv](FIELD_QUALITY.csv) gives the evidence per field. Its 1,294 rows have these levels: registered 675, derived 462, indicative 92, confirmed 65. The levels are explained in [RESEARCH_USE.md](RESEARCH_USE.md#reliability-of-a-field).
+[FIELD_QUALITY.csv](FIELD_QUALITY.csv) gives the evidence per field. Its 1,295 rows have these levels: registered 675, derived 463, indicative 92, confirmed 65. The levels are explained in [RESEARCH_USE.md](RESEARCH_USE.md#reliability-of-a-field).
 
 Values that look wrong are marked and not changed. Filter on these fields first:
 
@@ -197,7 +198,7 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 | street_counts | NL | speed_plausible | doubtful 11 | 214 |
 | street_counts | DE | value_plausible | doubtful 24 | 288 |
 | street_counts | DE | speed_plausible | doubtful 15 | 288 |
-| traffic_per_year | BE | value_plausible | doubtful 78, no 49 | 39,204 |
+| traffic_per_year | BE | value_plausible | doubtful 94, no 49 | 39,204 |
 | traffic_per_year | BE | heavy_plausible | doubtful 14 | 39,204 |
 | traffic_per_year | NL | value_plausible | doubtful 392 | 128,223 |
 | traffic_per_year | NL | heavy_plausible | doubtful 723 | 128,223 |
@@ -208,6 +209,7 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 | road_segments | NL | speed_plausible | no 8 | 1,676,590 |
 | road_segments | NL | width_plausible | no 1,547 | 1,676,590 |
 | road_segments | NL | limits_plausible | no 18 | 1,676,590 |
+| road_section_years | BE | value_plausible | doubtful 3 | 68,049 |
 | road_section_years | NL | value_plausible | doubtful 68 | 47,200 |
 | road_section_years | NL | heavy_plausible | doubtful 77 | 47,200 |
 | road_section_years | DE | value_plausible | doubtful 5 | 20,961 |
@@ -219,7 +221,9 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 - works, Belgium: 3,728 of 752,876 periods are marked in period_doubtful (end is a placeholder 3,347, longer than ten years 360, end before start 9, end after 2060 7, start outside 2000 to 2035 5)
 - works, Netherlands: 24 of 9,231 periods are marked in period_doubtful (longer than ten years 17, end is a placeholder 4, end after 2060 2, start outside 2000 to 2035 1)
 - First and last year of each table: [compiled/tables_overview.csv](compiled/tables_overview.csv). Breaks inside a series, with their size: [compiled/series_breaks.csv](compiled/series_breaks.csv).
-- The registers of roads, bridges, signs and pavement are the state of December 2026. They do not prove the state in the year of a crash.
+- The registers of roads, bridges, signs and pavement are the state of the years 2025 and 2026, most of them of December 2026. They do not prove the state in the year of a crash.
+- The fields of one road come from files of different dates: the width of the Dutch roads is of 1 December 2025, their lanes, guard rails and medians of 31 January 2026 and their nodes and direction of 26 August 2026. [compiled/attribute_dates.csv](compiled/attribute_dates.csv) gives the date of each field of road_segments, road_sections, road_section_years and road_junctions.
+- How full the main variables are per region and year stands in [compiled/coverage.csv](compiled/coverage.csv).
 
 ## What was not measured
 

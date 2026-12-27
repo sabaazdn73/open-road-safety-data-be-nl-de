@@ -1,6 +1,7 @@
 """Test 1 of METHODS.md: ways to find a wrong yearly traffic volume.
 
-    python methods/test_error_detection.py            # writes result_error_detection.csv, result_error_share.csv and result_error_limits.csv
+    python methods/test_error_detection.py            # writes result_error_detection.csv, result_error_share.csv, result_error_limits.csv and result_error_years.csv
+    python methods/test_error_detection.py --years    # only the last one
 
 Known errors are put into the yearly volumes of the counting places of the three countries, because the true errors of a source are not known.
 Every way sees the same table and does not see which rows were changed. The limits are fixed before the test and are not fitted to it.
@@ -29,6 +30,25 @@ def inject(d, rng, share):
     return np.where(kind >= 0, v, d.vehicles_per_day.values), kind
 
 
+def inject_years(d, rng, share, years):
+    """errors that last: one factor (half, double, ten times more or less) on a run of neighbouring volumes of one place. The rows changed are the same share of all rows for every length of the run"""
+    v = d.vehicles_per_day.values.astype(float).copy(); n = len(v); kind = np.full(n, -1); site = d.site_id.values; t = 0
+    for i in rng.permutation(n - years + 1):      # the rows are in order of place and year
+        if t >= round(share * n): break
+        j = slice(i, i + years)
+        if site[i] != site[i + years - 1] or (kind[j] >= 0).any(): continue
+        k = int(rng.integers(3)); f = (.5, 2, 10 if rng.random() < .5 else .1)[k]; v[j] *= f; kind[j] = k; t += years
+    return v, kind
+
+
+def lasting(d, pairs):
+    t = []
+    for years in (1, 2, 3, 5):
+        for s in range(max(RUNS // 4, 1)):
+            v, kind = inject_years(d, np.random.default_rng(2000 + s), S.SHARE, years); x = S.features(d, v); W, _ = ways(x, s, pairs, every=False); t += [dict(years_of_an_error=years, run=s, method=w, **score(p, kind >= 0)) for w, p in W.items()]
+    t = pd.DataFrame(t); t.round(5).to_csv(os.path.join(HERE, 'result_error_years.csv'), index=False); print(t.groupby(['years_of_an_error', 'method'], sort=False)[['precision', 'recall', 'f1']].mean().round(3).to_string())
+
+
 def plausible(x):
     """the rules of the field value_plausible: more than twice above or below the years before and after, which agree within 20%; or more than three times above or below the median of the place and not within 20% of a year beside it. The first and the last year are not judged"""
     far = lambda a, b, f: np.abs(a - b) > np.log(f); g = x.groupby('site').l; p, q = g.shift(1), g.shift(-1); return ((far(x.l, p, 2) & far(x.l, q, 2) & (np.sign(x.l - p) == np.sign(x.l - q)) & ~far(p, q, 1.2)) | (far(x.l, x.site_med, 3) & far(x.l, p, 1.2) & far(x.l, q, 1.2) & (np.sign(x.l - p) == np.sign(x.l - q)))).values
@@ -54,7 +74,9 @@ def score(p, bad):
 
 
 def main():
-    d = S.load(BASE); pairs = S.places_nearby(d); print(len(d), 'rows,', d.site_id.nunique(), 'places,', d.groupby('country').size().to_dict(), '; places with another one nearby:', pairs.site.nunique()); out = []; near = []; sides = []; limits = []; places = []
+    d = S.load(BASE); pairs = S.places_nearby(d)
+    if '--years' in sys.argv: return lasting(d, pairs)
+    print(len(d), 'rows,', d.site_id.nunique(), 'places,', d.groupby('country').size().to_dict(), '; places with another one nearby:', pairs.site.nunique()); out = []; near = []; sides = []; limits = []; places = []
     for s in range(RUNS):
         v, kind = inject(d, np.random.default_rng(s), S.SHARE); x = S.features(d, v); bad = kind >= 0; W, P = ways(x, s, pairs)
         for w, p in W.items():
@@ -71,6 +93,7 @@ def main():
         for s in range(max(RUNS // 4, 1)):
             v, kind = inject(d, np.random.default_rng(1000 + s), share); x = S.features(d, v); W, _ = ways(x, s, pairs, every=False); W['rule on the years beside it, factor 1.6, and no place nearby has the same change'] = (x['size'].abs().values > np.log(1.6)) & (S.nearby(x, pairs) != 1); t += [dict(share_of_errors=share, run=s, method=w, **score(p, kind >= 0)) for w, p in W.items()]
     t = pd.DataFrame(t); t.round(5).to_csv(os.path.join(HERE, 'result_error_share.csv'), index=False); print(t.groupby(['share_of_errors', 'method'], sort=False)[['precision', 'recall', 'f1', 'false_per_1000']].mean().round(3).to_string())
+    lasting(d, pairs)
     x = S.features(d, d.vehicles_per_day.values.astype(float)); j = S.jump(x); f = S.top(S.forest(x)); n = S.nearby(x, pairs); r = pd.DataFrame(dict(country=d.country.values, j=j, both=j & f, near=np.where(j, n, np.nan))); print('the data as published: rows, jumps by the rule, by both ways, with a place nearby, confirmed there'); print(r.groupby('country').agg(rows=('j', 'size'), rule=('j', 'sum'), both=('both', 'sum'), with_near=('near', 'count'), confirmed=('near', 'sum')).to_string()); b = r[r.both]; print('one year beside:', int((j & (x.beside.values == 1)).sum()), 'of the jumps,', int((j & f & (x.beside.values == 1)).sum()), 'of those of both ways,', int((x.beside.values == 1).sum()), 'of the rows'); print('of the rows flagged by both ways:', b.near.count(), 'with a place nearby,', b.near.sum(), 'confirmed')
 
 

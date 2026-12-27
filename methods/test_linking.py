@@ -87,11 +87,11 @@ def dutch_parts():
 
 
 def outlines():
-    """Second part: records of the state of the infrastructure (Netherlands, places rounded to about 10 m) and the outlines of KernGIS. Both have the code of Rijkswaterstaat, which the test hides"""
+    """Second part: records of the state of the infrastructure (Netherlands, places rounded to about 10 m) and the outlines of KernGIS. Both have the code of Rijkswaterstaat, which the test hides. The first two parts of the code name the complex, the whole code the structure"""
     import shapely; from pyproj import Transformer
     rd = Transformer.from_crs(4326, 28992, always_xy=True); d = pd.read_parquet(os.path.join(BASE, 'data', 'bridges', 'NL.parquet'), columns=['bridge_id', 'source_id', 'structure_code', 'name', 'lon', 'lat']); o = pd.read_parquet(os.path.join(BASE, 'data', 'bridge_outlines', 'NL.parquet'), columns=['bridge_id', 'wkt']).merge(d, on='bridge_id'); o = o[o.wkt.notna()].reset_index(drop=True)
     G = shapely.transform(shapely.from_wkt(o.wkt.values), lambda c: np.c_[rd.transform(c[:, 0], c[:, 1])]); C = shapely.points(np.c_[rd.transform(o.lon.values, o.lat.values)]); two = lambda c: '-'.join(str(c).split('-')[:2]); s = d[d.source_id.astype(str).eq('rws_state_of_infrastructure') & d.structure_code.notna()]; s = s[s.structure_code.map(two).isin(set(o.structure_code.dropna().map(two)))].reset_index(drop=True)
-    P = shapely.points(np.c_[rd.transform(s.lon.values, s.lat.values)]); K = o.structure_code.map(two).values; out = []
+    P = shapely.points(np.c_[rd.transform(s.lon.values, s.lat.values)]); K = o.structure_code.map(two).values; own = s.structure_code.astype(str).isin(set(o.structure_code.dropna().astype(str))).values; out = []
     low = lambda x: str(x or '').lower(); alike = lambda a, b: fuzz.token_set_ratio(low(a), low(b)) >= 80
     def best(f): return [f(k) for k in range(len(s))]
     def centre(k): z = shapely.distance(C, P[k]); j = z.argmin(); return j if z[j] <= 75 else None
@@ -99,7 +99,8 @@ def outlines():
     def named(k):
         z = shapely.distance(G, P[k]); c = np.flatnonzero((z <= 25) | (shapely.distance(C, P[k]) <= 75)); c = sorted(c, key=lambda j: (not alike(s.name[k], o.name[j]), z[j])); return c[0] if len(c) else None
     for w, f in (('nearest centre point, at most 75 m', centre), ('nearest outline at most 25 m, else nearest centre point', line), ('the same, an outline with the same name first (used in the dataset)', named)):
-        g = best(f); a = np.array([x is not None for x in g]); ok = np.array([x is not None and K[x] == two(s.structure_code[k]) for k, x in enumerate(g)]); out.append(dict(method=w, records=len(s), joined=a.mean(), right_when_joined=ok.sum() / a.sum(), right_of_all=ok.mean()))
+        g = best(f); a = np.array([x is not None for x in g]); ok = np.array([x is not None and K[x] == two(s.structure_code[k]) for k, x in enumerate(g)]); st = np.array([x is not None and str(o.structure_code[x]) == str(s.structure_code[k]) for k, x in enumerate(g)])
+        out.append(dict(method=w, records=len(s), joined=a.mean(), right_complex_when_joined=ok.sum() / a.sum(), right_complex_of_all=ok.mean(), records_with_their_structure_code_among_the_outlines=int(own.sum()), of_these_joined=int((a & own).sum()), of_these_right_structure=int((st & own).sum())))
     o_ = pd.DataFrame(out); o_.to_csv(os.path.join(HERE, 'result_linking_outlines.csv'), index=False); print(o_.round(3).to_string())
 
 

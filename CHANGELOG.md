@@ -1,5 +1,39 @@
 # Changes
 
+## 2.0.1, 27 December 2026
+
+This version corrects errors that were found when the tables, the methods and the study were checked again with other code. It adds no source, and no table, field or key is removed. All tables were built again from the files of the sources.
+
+Corrected values
+- traffic_per_year, Belgium: 16 yearly volumes that were made from months are now doubtful in value_plausible, because they lie below a tenth of the median year of their place. An example is BE-V6059006060 on the N186, with 5 to 25 vehicles per day from 2023 on. The volumes themselves are unchanged. Fields made from the plausible volumes follow, jump_check also in 122 rows of the Netherlands and 9 of Germany (jump_ratio, jump_check, jump_years, jump_nearby, and value_plausible, jump_check and jump_nearby of road_section_years).
+- road_section_years, Belgium: million_vehicle_km is empty in the 134 rows whose volume rests on fewer than twelve months. In some of them it was too high.
+
+New field
+- works, Belgium: closed_part says which part of the road is closed over its whole width: the main carriageway, only a ramp or another side road, or both. closed_direction can be the direction of a ramp, and carriageway_part names every part in the record. In 233 of the 7,682 records with a main carriageway in carriageway_part and a full closure, only a side road is closed in full.
+
+New files
+- compiled/attribute_dates.csv: the date to which each field of road_segments, road_sections, road_section_years and road_junctions holds.
+- compiled/coverage.csv: how full the main variables of crashes, traffic and roads are, per region and year.
+- methods/result_error_years.csv: how well errors that last several years are found.
+- methods/result_sections_equal_distance.csv: pairs of counting places in one section and in two sections, compared at the same distances.
+- analysis/volume_and_crashes/later_checks.py and results/later_checks.csv: the pairs of years with whole roads drawn again, the results with a counting error of 2.15%, and the simulation with the intervals of the main table.
+
+Corrected documents
+- README.md: a table of public data that are not in the files, because their terms do not allow a copy or do not state it, with address, content and use. Text that stood in two places was removed.
+- compiled/series_breaks.csv: a row on the recorded place of Belgian crashes from April 2022.
+- guide/which-table.md and guide/before-you-use.md: changes between years inside a country can come from the registration, so compiled/series_breaks.csv comes first. Five questions are new.
+- RESEARCH_USE.md: a study of works should not filter the volumes by value_plausible first, because a closed road gets such a mark.
+- DATA_DICTIONARY.md: road_count_vehicles_per_day of clusters/bridges can be the traffic of a road under the bridge (212 of the 1,180 values in Belgium; not known for 774). road_count_position tells which.
+- REPRODUCE.md: all tables were built again from the source files in an empty folder. Two steps needed fields that a later step made; the order is corrected.
+- METHODS.md: the conditions of each test stand beside its result. Errors in the traffic volumes that last two years or more are nearly all missed.
+- METHODS.md, conclusions that went further than the test: the Dutch test of the joins shows the right complex in 133 of 134 records and the right structure in 123 of 129. The sections of Dutch provincial roads hardly help when pairs at equal distances are compared (18% against 20%, not 27%). The precision of the rules of value_plausible cannot be judged from the test. The number of flags says nothing about errors that last two years or more. The error of one yearly volume is 2.1% (Germany) and 5.1% (Dutch provinces), not 2.0% and 4.8%.
+- analysis/volume_and_crashes: the way with pairs of years gives no valid value for Belgian motorways, and its interval for German motorways is wider than its standard error showed. The simulation is given for the intervals of the main table too.
+- The map: the card of a bridge writes counting place, not counted, because a part of the Dutch volumes comes from a model.
+- analysis/volume_and_crashes: calculated again with the corrected volumes. The published values are 17 estimates and not 17 studies. The size of the Belgian value is not known, the German difference is not clear, and one exponent does not fit small and large changes alike.
+- DATA_QUALITY.md: 136,062 of the 177,734 references without a target were none, because section_id of cycle_path_condition is the key of that table. The comparison of the Dutch speed limits stands there for 2018 as well as for 2025.
+- LIMITS.md: the change of the recorded place of Belgian crashes in April 2022, and the lines beside a part of 263 German motorway sections.
+- guide/tables.md: the dates of the Dutch road features.
+
 ## 2.0.0, 26 December 2026
 
 This version adds no source and changes no value of a source. It joins the traffic, the crashes and the features of the main roads per section and year, adds a table of junctions, describes and tests the methods for cleaning, joining and classification, adds a database in SQL, and gives the documents a short start page. No table, field or key of version 1.8.0 is removed.
@@ -15,7 +49,7 @@ Documents
 New documents and tools
 - METHODS.md and methods/: for four tasks (wrong traffic volumes, records of the same bridge, road segment of a crash, class of road works) several methods from the literature are tested on the data with a known answer. The scripts, the results and the samples are there. The tests use the data of Belgium for all four tasks. The rules for sections and junctions are tested as well.
 - sql/: views on all tables, 4,015 rules made from datapackage.json, 16 rules on the meaning of the values, and ten questions with their answers, for DuckDB.
-- analysis/volume_and_crashes: a study made with the tables. It asks whether the injury crashes of a road change with its own traffic volume as the comparison between roads suggests. Data rules, code, results, checks and limits are given. It is not peer reviewed.
+- analysis/volume_and_crashes: a study made with the tables. It asks whether the injury crashes of a road change with its own traffic volume as the comparison between roads suggests. Data rules, code, results, checks and limits are given.
 
 New fields
 - traffic_per_year: jump_ratio, jump_check, jump_years and jump_nearby. 3,334 of 185,850 volumes differ by a factor of 1.25 or more from the years beside them, and 1,035 of these are flagged by a second method. For 907 a counting place nearby has the same change. value_plausible is unchanged.

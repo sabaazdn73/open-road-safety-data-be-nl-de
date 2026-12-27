@@ -5,7 +5,7 @@
 library(arrow)
 library(dplyr)
 
-base <- if (dir.exists("data")) "" else "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.0/"
+base <- if (dir.exists("data")) "" else "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.1/"
 read_table <- function(path, columns = NULL) {
   file <- paste0(base, path)
   if (base != "") { local <- tempfile(fileext = ".parquet"); download.file(file, local, mode = "wb"); file <- local }

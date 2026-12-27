@@ -9,12 +9,12 @@ Crashes,road_section_years,NL,47200,2016,2025,year of the crashes,"a section of 
 Crashes,road_section_years,DE,20961,2017,2025,year of the crashes,"a section of a main road and a year, with its volume and its crashes; years without a crash included",data/road_section_years/DE.parquet
 Crashes,road_junctions,BE,239517,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)","a junction with its legs, roads, speed limits and crashes; junctions without a crash included",data/road_junctions/BE.parquet
 Crashes,road_junctions,NL,474446,,,"crashes of 2017 to 2025 (BE), 2016 to 2025 (NL)","a junction with its legs, roads, speed limits and crashes; junctions without a crash included",data/road_junctions/NL.parquet
-Crashes,dangerous_points,BE,2853,2018,2025,year of the list,a place on an official list of dangerous points,data/dangerous_points/BE.parquet
-Roads,road_segments,BE,645288,,,state of December 2026,"a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/BE.parquet
-Roads,road_segments,NL,1676590,,,state of December 2026,"a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/NL.parquet
-Roads,road_sections,BE,7561,,,state of December 2026,"a section of a main road with one traffic volume: length, speed limit, lanes, width",data/road_sections/BE.parquet
-Roads,road_sections,NL,4720,,,state of December 2026,"a section of a main road with one traffic volume: length, speed limit, lanes, width",data/road_sections/NL.parquet
-Roads,road_sections,DE,2329,,,state of December 2026,"a section of a main road with one traffic volume: length, speed limit, lanes, width",data/road_sections/DE.parquet
+Crashes,dangerous_points,BE,2853,2018,2025,year of the list,"a place in the official list of dangerous points of one year. The same place can return each year: place_key joins the years, and is empty for Brussels and a part of the lists for cyclists",data/dangerous_points/BE.parquet
+Roads,road_segments,BE,645288,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/BE.parquet
+Roads,road_segments,NL,1676590,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a road segment with speed limit, width, lanes, class and limits of mass and size",data/road_segments/NL.parquet
+Roads,road_sections,BE,7561,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only)",data/road_sections/BE.parquet
+Roads,road_sections,NL,4720,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only)",data/road_sections/NL.parquet
+Roads,road_sections,DE,2329,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only)",data/road_sections/DE.parquet
 Roads,road_section_segments,BE,39078,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/BE.parquet
 Roads,road_section_segments,NL,13113,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/NL.parquet
 Roads,road_section_segments,DE,16287,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/DE.parquet
@@ -63,7 +63,7 @@ Bridges,bridges,BE,6361,,,state of December 2026,a record of one source: a bridg
 Bridges,bridges,NL,9553,,,state of December 2026,a record of one source: a bridge or a part of it,data/bridges/NL.parquet
 Bridges,bridges,DE,54549,,,state of December 2026,a record of one source: a bridge or a part of it,data/bridges/DE.parquet
 Bridges,bridge_condition,BE,2825,,,"lists of 2020, 2022 and 2026",a structure with its condition class in the lists of the Flemish administration,data/bridge_condition/BE.parquet
-Bridges,bridge_closures,BE,15,2019,2026,start of the closure,a closure or restriction of a bridge,data/bridge_closures/BE.parquet
+Bridges,bridge_closures,BE,15,2019,2026,start of the closure,"a dated closure or restriction of a bridge, chosen cases",data/bridge_closures/BE.parquet
 Bridges,structures,BE,191,,,state of December 2026,a structure in the list of a road authority,data/structures/BE.parquet
 Bridges,structures,NL,8522,,,state of December 2026,a structure in the list of a road authority,data/structures/NL.parquet
 Works,works,BE,752876,2014,2026,"start of the works, 1st to 99th percentile","a work or event with place, period and closure",data/works/BE.parquet

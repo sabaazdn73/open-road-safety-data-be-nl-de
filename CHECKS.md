@@ -1,6 +1,6 @@
 # Checks
 
-Run on 26 December 2026. 485 of 485 checks have the expected value.
+Run on 26 December 2026. 489 of 489 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -311,6 +311,7 @@ Run on 26 December 2026. 485 of 485 checks have the expected value.
 | limit_signs BE, signs of Flanders with a road by place, those farther than 15 m, and segments that road_segments does not have | [9065, 0, 0] | [9065, 0, 0] | yes |
 | works BE (AWV), direction of the kilometres ascending, descending and both, as in the last digit of the road codes | [18848, 13865, 13931] | [18848, 13865, 13931] | yes |
 | works BE (AWV), closed carriageways by direction: ascending, descending, both, not known | [5443, 3209, 2768, 1352] | [5443, 3209, 2768, 1352] | yes |
+| works BE (AWV), rows with a closed carriageway: main carriageway, side, both, not known; and rows with closed_part but no such closure | [7470, 3735, 209, 1358, 0] | [7470, 3735, 209, 1358, 0] | yes |
 | works BE (AWV), rows with kilometres, on the main carriageway, beside it, and on both | [46645, 38546, 7139, 925] | [46645, 38546, 7139, 925] | yes |
 | works BE, rows whose lowest kilometre is above the highest | 0 | 0 | yes |
 | works BE (AWV), executed rows with dates, last changed on or after the last day, and before the first day | [42744, True, True] | [42744, True, True] | yes |
@@ -374,8 +375,8 @@ Run on 26 December 2026. 485 of 485 checks have the expected value.
 | traffic_loads DE, counters and years, and rows where the two directions differ from the volume of traffic_per_year by more than 0.5% | [32908, 0] | [32908, 0] | yes |
 | traffic_loads DE, rows with classes of lorries and axle passages | [30357, 30357] | [30357, 30357] | yes |
 | section_volumes BE, sections at the level of 2019, and ramps without a tested level | [8345, 819] | [8345, 819] | yes |
-| traffic_per_year, volumes judged against the years beside them, named by one and by two methods, with the same change at a place nearby | [185850, 2299, 1035, 907] | [185850, 2299, 1035, 907] | yes |
-| traffic_per_year, volumes and jumps at the first or last year of a place | [30188, 1822] | [30188, 1822] | yes |
+| traffic_per_year, volumes judged against the years beside them, named by one and by two methods, with the same change at a place nearby | [185846, 2285, 1046, 903] | [185846, 2285, 1046, 903] | yes |
+| traffic_per_year, volumes and jumps at the first or last year of a place | [30188, 1821] | [30188, 1821] | yes |
 | traffic_per_year, jumps below a factor of 1.25, jump_nearby without a jump, and marked volumes that were judged | [0, 0, 0] | [0, 0, 0] | yes |
 | traffic_per_year, places and years with more heavy vehicles than vehicles that are not marked as doubtful | 0 | 0 | yes |
 | traffic_loads DE, counters without classes (type 1) with a volume of heavy vehicles | 0 | 0 | yes |
@@ -471,14 +472,17 @@ Run on 26 December 2026. 485 of 485 checks have the expected value.
 | road_section_years BE, rows whose injury, fatal, pedestrian or bicycle crashes differ from a count of crash_id in SQL | 0 | 0 | yes |
 | road_section_years BE, single counting places whose volume differs from traffic_per_year | 0 | 0 | yes |
 | road_section_years BE, rows whose vehicle kilometres are not volume x days x length | 0 | 0 | yes |
+| road_section_years BE, rows with vehicle kilometres from a volume of fewer than twelve months | 0 | 0 | yes |
 | road_section_segments BE, segments that lie in more than one section with no_overlap = yes | 0 | 0 | yes |
 | road_section_years NL, rows whose injury, fatal, pedestrian or bicycle crashes differ from a count of crash_id in SQL | 0 | 0 | yes |
 | road_section_years NL, single counting places whose volume differs from traffic_per_year | 0 | 0 | yes |
 | road_section_years NL, rows whose vehicle kilometres are not volume x days x length | 0 | 0 | yes |
+| road_section_years NL, rows with vehicle kilometres from a volume of fewer than twelve months | 0 | 0 | yes |
 | road_section_segments NL, segments that lie in more than one section with no_overlap = yes | 0 | 0 | yes |
 | road_section_years DE, rows whose injury, fatal, pedestrian or bicycle crashes differ from a count of crash_id in SQL | 0 | 0 | yes |
 | road_section_years DE, single counting places whose volume differs from traffic_per_year | 0 | 0 | yes |
 | road_section_years DE, rows whose vehicle kilometres are not volume x days x length | 0 | 0 | yes |
+| road_section_years DE, rows with vehicle kilometres from a volume of fewer than twelve months | 0 | 0 | yes |
 | road_section_segments DE, segments that lie in more than one section with no_overlap = yes | 0 | 0 | yes |
 | road_section_years, single sections: sum of fatal, serious and slight crashes differs from the injury crashes (Belgium, Germany) | [0, 0] | [0, 0] | yes |
 | road_section_years, two counting places on one line: volume differs from the sum of both | 0 | 0 | yes |

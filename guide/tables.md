@@ -12,9 +12,9 @@ One Parquet file per table and country: `data/<table>/<country>.parquet`, and `c
 | Crashes | crash_segments | a crash with its road segment and junction | 247,727 | 944,152 | none | crashes of 2017 to 2025 (BE), 2016 to 2025 (NL) |
 | Crashes | road_section_years | a section of a main road and a year, with its volume and its crashes; years without a crash included | 68,049 | 47,200 | 20,961 | BE 2017 to 2025, NL 2016 to 2025, DE 2017 to 2025 |
 | Crashes | road_junctions | a junction with its legs, roads, speed limits and crashes; junctions without a crash included | 239,517 | 474,446 | none | crashes of 2017 to 2025 (BE), 2016 to 2025 (NL) |
-| Crashes | dangerous_points | a place on an official list of dangerous points | 2,853 | none | none | 2018 to 2025 |
-| Roads | road_segments | a road segment with speed limit, width, lanes, class and limits of mass and size | 645,288 | 1,676,590 | none | state of December 2026 |
-| Roads | road_sections | a section of a main road with one traffic volume: length, speed limit, lanes, width | 7,561 | 4,720 | 2,329 | state of December 2026 |
+| Crashes | dangerous_points | a place in the official list of dangerous points of one year. The same place can return each year: place_key joins the years, and is empty for Brussels and a part of the lists for cyclists | 2,853 | none | none | 2018 to 2025 |
+| Roads | road_segments | a road segment with speed limit, width, lanes, class and limits of mass and size | 645,288 | 1,676,590 | none | state of December 2026, some Dutch fields older (compiled/attribute_dates.csv) |
+| Roads | road_sections | a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only) | 7,561 | 4,720 | 2,329 | state of December 2026, some Dutch fields older (compiled/attribute_dates.csv) |
 | Roads | road_section_segments | a road segment (Germany: a link) of such a section | 39,078 | 13,113 | 16,287 | state of December 2026 |
 | Roads | road_stretches | a stretch of a state road with one number of lanes, speed limit or surface | none | 28,442 | none | state of December 2026 |
 | Roads | traffic_signs | a traffic sign on priority, speed, crossing, warning and others | none | 1,002,674 | none | state of December 2026 |
@@ -41,7 +41,7 @@ One Parquet file per table and country: `data/<table>/<country>.parquet`, and `c
 | Bridges | bridge_outlines | the outline of a bridge | 5,495 | 5,612 | none | state of December 2026 |
 | Bridges | bridges | a record of one source: a bridge or a part of it | 6,361 | 9,553 | 54,549 | state of December 2026 |
 | Bridges | bridge_condition | a structure with its condition class in the lists of the Flemish administration | 2,825 | none | none | lists of 2020, 2022 and 2026 |
-| Bridges | bridge_closures | a closure or restriction of a bridge | 15 | none | none | 2019 to 2026 |
+| Bridges | bridge_closures | a dated closure or restriction of a bridge, chosen cases | 15 | none | none | 2019 to 2026 |
 | Bridges | structures | a structure in the list of a road authority | 191 | 8,522 | none | state of December 2026 |
 | Works | works | a work or event with place, period and closure | 752,876 | 9,231 | none | BE 2014 to 2026, NL 2024 to 2027 |
 | Works | clusters/works_sites | a site of works with a closure or narrowed lanes, all periods together | 603,498 | none | none | 2021 to 2026 |

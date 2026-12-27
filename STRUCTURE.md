@@ -39,45 +39,40 @@ noncommercial/: volumes on the regional roads of Wallonia. Other terms, so in no
 
 ## Tables
 
-| Table | One row is | Key |
-|---|---|---|
-| bridges | a record of a source: a bridge, a part of a bridge or another structure | bridge_id |
-| works | a work, a road and a period | work_id |
-| crashes | a crash. Belgium and Germany: injury crashes. Netherlands: all registered crashes | crash_id |
-| count_sites | a counting place | site_id |
-| counts | a count value in long form (place, year, month or day, quantity) | site_id, year, month, day, quantity, period |
-| counts_hourly | a mean per hour of the day and day type: permanent loops of AWV, 2007 to 2016, and sections of INWEVA in 2025 | site_id, year, day_type |
-| traffic_per_year | a counting place and a year, with one volume per day, the heavy vehicles, the directions and what to look at before use | site_id and year |
-| traffic_loads | a permanent counter of BASt and a year: lanes, directions, classes of lorries, axle passages, design hour (Germany) | site_id and year |
-| section_volumes | a section of a main road of Flanders with one yearly volume (both directions together on a main carriageway, see the field directions), reference year 2021 | volume_id |
-| section_volume_segments | a road segment along such a section, with the rule and the share of the segment | volume_id and segment_id |
-| street_counts | a sensor of Telraam: volumes from 7:00 to 19:00 per kind of day and the V85 of the cars, 19 days in 2026 | site_id |
-| links | a road link with modelled traffic and the number of crashes on it | link_id |
-| crash_segments | a crash with its road segment and junction, the rule of the join and whether it is certain | crash_id |
-| road_sections | a section of a main road with one volume: length, speed limit, lanes, width, how its extent is known | section_id |
-| road_section_years | such a section and a year: volume and crashes, years without a crash included | section_id and year |
-| road_section_segments | a road segment (Germany: a link of the modelled network) of such a section | section_id and segment_id or link_id |
-| road_junctions | a junction with three or more legs: roads, speed limits, roundabout, crashes | junction_id |
-| count_site_segments | a counting place and a road segment to which it belongs | site_id and segment_id |
-| bridge_outlines | the outline of a bridge as a line in WGS 84 | bridge_id |
-| bridge_condition | a structure of the Flemish administration with its condition class of 2020, for West Flanders of 2022 and, if poor or very poor, of 2026, and the action of the list of priorities of 2025 | condition_id |
-| bridge_segments_BE (in clusters/) | a road segment that meets the outline of a bridge in Flanders | bridge_id and segment_id |
-| limit_signs | a sign that limits mass, axle load, height, width or length | sign_id |
-| traffic_signs | a traffic sign of the Netherlands on priority, speed, crossing, warning, cycle path, built-up area or roundabout | sign_id |
-| pavement_surface | a section with one surface layer | surface_id |
-| detours | a detour line of works in Flanders or the Netherlands, or a standard detour of a motorway in Flanders | detour_id |
-| dangerous_points | a place on an official list of Flanders or Brussels | point_id |
-| safety_measures | a small safety measure of AWV | measure_id |
-| bridge_closures | a dated closure or restriction of a bridge in Flanders, compiled from the pages of the owners (15 bridges) | closure_id |
-| pavement_works | a period of pavement works of AWV in the province of Limburg, with a class (839 rows) | pavement_work_id |
-| road_segments | a road segment with speed limit, width, lanes, limits of mass and size | segment_id |
-| road_stretches | a stretch of a state road of the Netherlands with one number of lanes, one speed limit or one surface | stretch_id |
-| transport_routes | a segment of a network for exceptional transport, cranes or long goods vehicles in Flanders or Wallonia, with the largest mass and size | route_id |
-| cycle_paths | a section of the inventory of cycle paths along regional roads of Flanders | path_id |
-| cycle_path_condition | a section with an evenness class or a layout score (Flanders, 2015 to 2021) | section_id |
-| road_features | a barrier, median, junction, crossing, hard shoulder or other object along the road | feature_id |
-| structures | a structure in the list of a road authority, with the nearest bridge cluster | structure_id |
-| reference_points | a kilometre post of a regional road of Flanders or Wallonia | point_id |
+What one row of each table is stands in [guide/tables.md](guide/tables.md). The key names one row:
+
+| Key | Tables |
+|---|---|
+| bridge_id | bridges, bridge_outlines |
+| work_id | works |
+| crash_id | crashes, crash_segments |
+| site_id | count_sites, street_counts |
+| site_id, year, month, day, quantity, period | counts |
+| site_id, year, day_type | counts_hourly |
+| site_id and year | traffic_per_year, traffic_loads |
+| volume_id | section_volumes |
+| volume_id and segment_id | section_volume_segments |
+| link_id | links |
+| section_id | road_sections, cycle_path_condition |
+| section_id and year | road_section_years |
+| section_id and segment_id or link_id | road_section_segments |
+| junction_id | road_junctions |
+| site_id and segment_id | count_site_segments |
+| condition_id | bridge_condition |
+| bridge_id and segment_id | bridge_segments_BE (in clusters/) |
+| sign_id | limit_signs, traffic_signs |
+| surface_id | pavement_surface |
+| detour_id | detours |
+| point_id | dangerous_points, reference_points |
+| measure_id | safety_measures |
+| closure_id | bridge_closures |
+| pavement_work_id | pavement_works |
+| segment_id | road_segments |
+| stretch_id | road_stretches |
+| route_id | transport_routes |
+| path_id | cycle_paths |
+| feature_id | road_features |
+| structure_id | structures |
 
 All fields, with the share of filled cells per country, are in [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
 
