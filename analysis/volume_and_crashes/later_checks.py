@@ -1,4 +1,4 @@
-"""Checks that were added in version 2.0.1, after run.py and simulate.py.
+"""Checks that were added in versions 2.0.1 and 2.0.2, after run.py and simulate.py.
 Usage: python later_checks.py          writes results/later_checks.csv, about 6 minutes"""
 from run import *
 def resample(q, reps=600, seed=1):
@@ -34,5 +34,11 @@ def main():
         for _ in range(300):
             q['x'] = xt + rng.normal(0, SD[cc], len(q)); q['z'] = rng.poisson(mu); f = fe(q, 'z'); l = lam(f, cc); s = np.hypot(f['se'][0] / l, f['b'][0] / l ** 2 * .4 * (1 - l)); T.append((abs(f['b'][0] / l - 1) <= 1.96 * f['se'][0] / l, abs(f['b'][0] / l - 1) <= stats.t.ppf(.975, f['clusters'] - 1) * s))
         T = np.array(T).mean(0); add('simulation, share of intervals that hold the true exponent of 1', cc, cl, T[1], note=f'interval of the main table; {T[0]:.3f} with 1.96 standard errors')
+    q = U['BE'][U['BE'].cls.eq('motorway')]; ten = ['BE-V1754003412', 'BE-V3381003809', 'BE-V3248002538', 'BE-V2533002539', 'BE-V2538001897', 'BE-V3719003724', 'BE-V3540005178', 'BE-V1517001523', 'BE-V4863005403', 'BE-V5099002946']      # METHODS.md, section 3
+    for check, out in (('without the section between Wezembeek-Oppem and Tervuren (BE-V2301004959), corrected', ['BE-V2301004959']), ('without the stretches that do not fit the volumes of their ramps, corrected', ten)):
+        g = q[~q.section_id.isin(out)]; r = fe(g); b, s, l = r['b'][0], r['se'][0], lam(r, 'BE'); s2 = np.hypot(s / l, b / l ** 2 * .4 * (1 - l)); t = stats.t.ppf(.975, r['clusters'] - 1); add(check, 'BE', 'motorway', b / l, s2, b / l - t * s2, b / l + t * s2, f'{r["units"]} sections; before the correction {b:.4f} ({s:.4f})')
+    back = P['BE'].copy(); back['value_plausible'] = back.value_plausible.replace('doubtful', 'yes'); back = usable(back); back = back[back.cls.eq('motorway')]
+    for check, g in (('years 2017 to 2021 only, before the correction', q[q.year.le(2021)]), ('years 2022 to 2025 only, before the correction', q[q.year.ge(2022)]), (f'with the {len(back) - len(q)} doubtful volumes put back, before the correction', back)):      # splits that were tried after the results
+        r = fe(g); b, s = r['b'][0], r['se'][0]; t = stats.t.ppf(.975, r['clusters'] - 1); add(check, 'BE', 'motorway', b, s, b - t * s, b + t * s, f'{r["units"]} sections, {int(r["crashes"])} crashes')
     pd.DataFrame(O).round(4).to_csv(R + 'later_checks.csv', index=False); print(pd.DataFrame(O).round(4).to_string())
 if __name__ == '__main__': main()

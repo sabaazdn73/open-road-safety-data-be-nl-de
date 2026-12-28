@@ -4,7 +4,7 @@
 
 Crashes, roads, traffic, bridges, works and pavement of three countries, from public sources, in tables with the same fields. The tables are joined per road, per junction, per bridge and per region. The dataset is meant for researchers and for engineers who work on roads, road safety, pavements and bridges.
 
-Version 2.0.1. Data as of 22 to 26 December 2026.
+Version 2.0.2. Data as of 22 to 26 December 2026.
 
 **[Open the map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/)** | **[Get the data](guide/get-the-data.md)** | **[All tables](guide/tables.md)** | **[Which table for which question](guide/which-table.md)** | **[Read before you use a number](guide/before-you-use.md)**
 
@@ -26,7 +26,7 @@ The dataset contains records and joins in space. The data files hold no result o
 | Junctions with their crashes | 239,517 | 474,446 | none |
 | Road segments | 645,288 | 1,676,590 | none |
 | Traffic volumes: places and years | 39,204 | 128,223 | 43,490 |
-| Bridges | 5,738 | 7,144 | 41,509 |
+| Bridges | 5,738 | 7,151 | 41,509 |
 | Works, events and closures | 752,876 | 9,231 | none |
 | Pavement sections | 23,236 | 189,210 | none |
 | Years of the crashes | 2017 to 2025 | 2016 to 2025 | 2017 to 2025 |
@@ -61,7 +61,7 @@ The code can read five of them: Straatvinken, BDOA, the Autobahn API, the list o
 
 ## Reference and contact
 
-Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 2.0.1. Zenodo. https://doi.org/10.5281/zenodo.25568485
+Azadegan, S. (2026). Open road safety data for Belgium, the Netherlands and Germany, version 2.0.2. Zenodo. https://doi.org/10.5281/zenodo.25568485
 
 [Licence and attribution](guide/about.md#licence-and-attribution). Questions, errors and new sources: please open an issue.
 

@@ -1,5 +1,39 @@
 # Changes
 
+## 2.0.2, 28 December 2026
+
+This version corrects traffic volumes of the Flemish motorways that do not fit the stretch beside them for a year or more and were marked as plausible, and errors that were found when all tables were compared with the files of the sources once more. It adds no source, and no table or field is removed. Some codes of Dutch bridges are new.
+
+Corrected values
+- counts, Belgium: 304 monthly values (148 months of seven stretches, all vehicles and long vehicles) are now doubtful in value_plausible, and note says why. The clearest case is BE-V2238002272 on the E17 in Lokeren: from July 2019 to November 2022 its volume is about half of that on the next stretch, and lower than the volume before the entry in 39 of the 41 months. The values of the source are unchanged. The rule, its limits and the seven stretches are in METHODS.md, section 3.
+- traffic_per_year, Belgium: the marked months are left out of the mean of the year, which changes 18 yearly volumes. 15 years with fewer than nine other months are doubtful. In Lokeren these are 2019 to 2022. attention has a new value for these years. The volume of both directions is empty in 28 rows, because the two directions of these years no longer rest on the same months.
+- jump_ratio, jump_check, jump_years and jump_nearby follow. They compare each volume with those of the other places, so jump_check changes in 35 rows of Belgium, 112 of the Netherlands and 5 of Germany, and jump_ratio in 1,467 rows of Belgium.
+- road_sections, Belgium: where two sections hold the same road segment, no_overlap now keeps the stretch that covers more of it. In Lokeren the stretch from the interchange to the parking Kalken stands for the 7.4 km with 104 injury crashes, and no longer the short stretch between the two entries. The choice also changes at Zwijndrecht and at Groenendaal.
+- road_section_years: in Belgium 27 rows change, 16 of them in the volume and the vehicle kilometres, the others in the marks only. jump_check also changes in 14 rows of the Netherlands and 2 of Germany.
+- clusters/bridges_BE and ready/: the volume of the nearest counting place follows for two bridges on the E17 at Kruibeke, and the volume of both directions is empty for seven, because the two directions of 2026 no longer rest on the same months.
+- docs/data: the map shows the corrected volume of two bridges and two counting places.
+- analysis/volume_and_crashes: calculated again. The exponent of the Belgian motorways on the same road is -0.70 (0.31) and no longer -0.33 (0.25). The volumes at Lokeren and on the R2 had pulled it towards zero. The value still differs from the exponent between roads and from that of Germany. Its size and its sign are not certain: the study now shows it for the years up to 2021 and from 2022 apart, and with the doubtful volumes put back. The exponents between roads of the regional roads of Flanders and of the Dutch roads that are no motorway change by at most 0.06, because of the corrections below. On the same road the Dutch values of these classes move more, inside their wide intervals.
+
+Corrected after a second review of all tables against the files of the sources
+- section_volumes, Belgium: 61 more sections (44.9 km) hold the volume of one direction and were marked as both. They are now marked one, with a note. The whole E19 from Machelen to Kontich is among them. In road_sections the field volume_2019 is empty for five sections whose volume is that of one direction and whose length and crashes are those of the whole road.
+- road_sections, Netherlands: the length of 71 sections of state roads with both directions was 10% to 91% too long, and that of 23 more up to 10%, because the two lines of a road with two carriageways were both counted. Each such line now counts half. The vehicle kilometres and the rates of these sections follow.
+- crashes, Netherlands: on_bridge, in_tunnel, road_works and temporary_closure are empty and no longer 0 for the 421,796 crashes with a short registration (7,689 with injury), which hold no circumstances. The four marks that the source gives for such crashes stay.
+- road_segments, Flanders: built_up_area is partly where the source gives a built-up area for a part of the segment or for one direction only (26,070 segments, 5,028 km). They were yes or no by the row that was kept. built_up_area of road_junctions follows (12,634 rows). built_up_share of road_sections now counts a segment with partly for half of its length, in the Netherlands too.
+- counts and traffic_per_year, Netherlands: 226 of the 380 volumes of all days of Utrecht equal the volume of the working days and are doubtful. In Zeeland the volumes of 2023 that lie more than 15% below 2024 are doubtful, and the two places on the A256 at kilometre 2.60 hold one direction each. The nearest count of 84 Dutch bridges (18 have none any more) and the median volume of Dutch roads in clusters/roads_NL follow.
+- traffic_per_year, Belgium: heavy_plausible follows the mark of the volume in 34 years of the Verkeerscentrum, and attention names the 202 yearly means of the loops of AWV that rest on fewer than 100 days. counts: the 62 places of Telraam with 0 vehicles on 13 October 2026 are doubtful.
+- bridge_condition: two links were wrong and are removed (structures 7252 and 2547). clusters/bridges_NL: the Muntingbrug and the Julianabrug in Groningen, and the Mienscheerbrug and the Lettelberterdiepbrug, are bridges of their own, and so are five small bridges that were joined because all are named "Brug Vast". Seven codes are new (BR-NL-008108 to BR-NL-008114). No code changes its bridge.
+- compiled/coverage.csv: the share of the crashes with a place leaves out the crashes that stand on a point for a whole municipality.
+
+New script
+- code/add_balance.py, between add_ramps.py and add_inweva.py.
+
+Documents
+- LIMITS.md: a closure in the register of works is a reservation and no proof that the road was closed, with a test against counted volumes; how the place of the Belgian crashes changed per kind of road; 22 stretches of the Verkeerscentrum without a place; keys that can change between versions.
+- METHODS.md: a table of the choices that no test or paper supports.
+- DATA_LICENCES.md: the holder of Telraam gives two statements on the licence; the rows outside Flanders should be treated as CC BY-NC.
+- METHODS.md: the test of the balance, and how a section is chosen where two hold the same segment.
+- LIMITS.md, DATA_DICTIONARY.md, REPRODUCE.md and STRUCTURE.md follow.
+
 ## 2.0.1, 27 December 2026
 
 This version corrects errors that were found when the tables, the methods and the study were checked again with other code. It adds no source, and no table, field or key is removed. All tables were built again from the files of the sources.

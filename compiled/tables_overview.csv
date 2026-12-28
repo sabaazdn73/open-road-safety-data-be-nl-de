@@ -16,7 +16,7 @@ Roads,road_sections,BE,7561,,,"state of December 2026, some Dutch fields older (
 Roads,road_sections,NL,4720,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only)",data/road_sections/NL.parquet
 Roads,road_sections,DE,2329,,,"state of December 2026, some Dutch fields older (compiled/attribute_dates.csv)","a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only)",data/road_sections/DE.parquet
 Roads,road_section_segments,BE,39078,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/BE.parquet
-Roads,road_section_segments,NL,13113,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/NL.parquet
+Roads,road_section_segments,NL,13104,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/NL.parquet
 Roads,road_section_segments,DE,16287,,,state of December 2026,a road segment (Germany: a link) of such a section,data/road_section_segments/DE.parquet
 Roads,road_stretches,NL,28442,,,state of December 2026,"a stretch of a state road with one number of lanes, speed limit or surface",data/road_stretches/NL.parquet
 Roads,traffic_signs,NL,1002674,,,state of December 2026,"a traffic sign on priority, speed, crossing, warning and others",data/traffic_signs/NL.parquet
@@ -51,10 +51,10 @@ Traffic,links,BE,390889,,,published in 2026; the source states no reference year
 Traffic,links,NL,675706,,,published in 2026; the source states no reference year,a road link with modelled traffic,data/links/NL.parquet
 Traffic,links,DE,3290486,,,published in 2026; the source states no reference year,a road link with modelled traffic,data/links/DE.parquet
 Bridges,clusters/bridges,BE,5738,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_BE.parquet
-Bridges,clusters/bridges,NL,7144,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_NL.parquet
+Bridges,clusters/bridges,NL,7151,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_NL.parquet
 Bridges,clusters/bridges,DE,41509,,,state of December 2026,"a bridge or other structure, with the best value of every source; the first choice for bridges",clusters/bridges_DE.parquet
-Bridges,clusters/bridge_members,BE,124743,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_BE.parquet
-Bridges,clusters/bridge_members,NL,202852,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_NL.parquet
+Bridges,clusters/bridge_members,BE,124736,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_BE.parquet
+Bridges,clusters/bridge_members,NL,203039,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_NL.parquet
 Bridges,clusters/bridge_members,DE,243330,,,state of December 2026,a record of another table that belongs to a bridge,clusters/bridge_members_DE.parquet
 Bridges,clusters/bridge_segments,BE,11728,,,state of December 2026,a road segment that meets the outline of a bridge,clusters/bridge_segments_BE.parquet
 Bridges,bridge_outlines,BE,5495,,,state of December 2026,the outline of a bridge,data/bridge_outlines/BE.parquet

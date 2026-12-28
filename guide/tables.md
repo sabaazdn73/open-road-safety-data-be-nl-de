@@ -15,7 +15,7 @@ One Parquet file per table and country: `data/<table>/<country>.parquet`, and `c
 | Crashes | dangerous_points | a place in the official list of dangerous points of one year. The same place can return each year: place_key joins the years, and is empty for Brussels and a part of the lists for cyclists | 2,853 | none | none | 2018 to 2025 |
 | Roads | road_segments | a road segment with speed limit, width, lanes, class and limits of mass and size | 645,288 | 1,676,590 | none | state of December 2026, some Dutch fields older (compiled/attribute_dates.csv) |
 | Roads | road_sections | a section of a main road with one traffic volume: length and, where known, speed limit, lanes and width (Germany: speed limit only) | 7,561 | 4,720 | 2,329 | state of December 2026, some Dutch fields older (compiled/attribute_dates.csv) |
-| Roads | road_section_segments | a road segment (Germany: a link) of such a section | 39,078 | 13,113 | 16,287 | state of December 2026 |
+| Roads | road_section_segments | a road segment (Germany: a link) of such a section | 39,078 | 13,104 | 16,287 | state of December 2026 |
 | Roads | road_stretches | a stretch of a state road with one number of lanes, speed limit or surface | none | 28,442 | none | state of December 2026 |
 | Roads | traffic_signs | a traffic sign on priority, speed, crossing, warning and others | none | 1,002,674 | none | state of December 2026 |
 | Roads | limit_signs | a sign that limits mass, axle load, height, width or length | 14,579 | 15,934 | none | state of December 2026 |
@@ -35,8 +35,8 @@ One Parquet file per table and country: `data/<table>/<country>.parquet`, and `c
 | Traffic | section_volume_segments | a road segment along such a section | 49,266 | none | none | level of 2019 |
 | Traffic | count_site_segments | a counting place and a road segment to which it belongs | 3,906 | 21,671 | none | state of December 2026 |
 | Traffic | links | a road link with modelled traffic | 390,889 | 675,706 | 3,290,486 | published in 2026; the source states no reference year |
-| Bridges | clusters/bridges | a bridge or other structure, with the best value of every source; the first choice for bridges | 5,738 | 7,144 | 41,509 | state of December 2026 |
-| Bridges | clusters/bridge_members | a record of another table that belongs to a bridge | 124,743 | 202,852 | 243,330 | state of December 2026 |
+| Bridges | clusters/bridges | a bridge or other structure, with the best value of every source; the first choice for bridges | 5,738 | 7,151 | 41,509 | state of December 2026 |
+| Bridges | clusters/bridge_members | a record of another table that belongs to a bridge | 124,736 | 203,039 | 243,330 | state of December 2026 |
 | Bridges | clusters/bridge_segments | a road segment that meets the outline of a bridge | 11,728 | none | none | state of December 2026 |
 | Bridges | bridge_outlines | the outline of a bridge | 5,495 | 5,612 | none | state of December 2026 |
 | Bridges | bridges | a record of one source: a bridge or a part of it | 6,361 | 9,553 | 54,549 | state of December 2026 |

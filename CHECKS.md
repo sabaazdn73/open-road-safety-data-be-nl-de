@@ -1,6 +1,6 @@
 # Checks
 
-Run on 26 December 2026. 489 of 489 checks have the expected value.
+Run on 28 December 2026. 492 of 492 checks have the expected value.
 
 | Check | Found | Expected | Equal |
 |---|---|---|---|
@@ -66,7 +66,7 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | bridge clusters NL, members without a cluster | 0 | 0 | yes |
 | bridge clusters NL, records that are not in their table | 0 | 0 | yes |
 | bridges NL, records in more than one cluster, records with coordinates in no cluster, and records without coordinates in a cluster (Germany: 37 parts that follow their structure number) | [0, 0, 0] | [0, 0, 0] | yes |
-| bridge clusters NL, sum of crashes equals the list of members | 146087 | 146087 | yes |
+| bridge clusters NL, sum of crashes equals the list of members | 146328 | 146328 | yes |
 | counts DE, values without a counting place | 0 | 0 | yes |
 | crashes DE, link that is not in links | 0 | 0 | yes |
 | bridge clusters DE, members without a cluster | 0 | 0 | yes |
@@ -149,7 +149,7 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | regions.csv, sum of cycle_paths equals the rows of the tables with a region | 60229 | 60229 | yes |
 | regions.csv, sum of road_features equals the rows of the tables with a region | 64013 | 64013 | yes |
 | regions.csv, sum of structures equals the rows of the tables with a region | 8713 | 8713 | yes |
-| regions.csv, sum of bridges and other structures equals the cluster files | 54391 | 54391 | yes |
+| regions.csv, sum of bridges and other structures equals the cluster files | 54398 | 54398 | yes |
 | bridge clusters BE, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
 | bridge clusters BE, clusters without a structure group | 0 | 0 | yes |
 | bridge clusters NL, records more than 1 km from the centre of their cluster | 0 | 0 | yes |
@@ -236,7 +236,7 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | works BE, records of GIPOD with narrowed lanes, and records where the closure and the effect in the source disagree | [379904, 0] | [379904, 0] | yes |
 | works BE, records of AWV with narrowed lanes | 1118 | 1118 | yes |
 | descriptions of works of AWV and of pavement works that still hold a name, a telephone number, an e-mail address or a login by the rule of persons.py | [15, 0] | [15, 0] | yes |
-| counts, volumes marked as not plausible and as doubtful (BE, NL, DE), and hourly means | [[49, 1717], [0, 1115], [0, 12], [286, 264]] | [[49, 1717], [0, 1115], [0, 12], [286, 264]] | yes |
+| counts, volumes marked as not plausible and as doubtful (BE, NL, DE), and hourly means | [[49, 2111], [0, 1685], [0, 32], [286, 264]] | [[49, 2111], [0, 1685], [0, 32], [286, 264]] | yes |
 | works BE, records of GIPOD without dates, with the status no dates, and without an owner | [299, 299, 0] | [299, 299, 0] | yes |
 | works NL, records per closure | [4196, 2913, 694, 600, 482, 247, 35] | [4196, 2913, 694, 600, 482, 247, 35] | yes |
 | works, records with a detour that do not say for whom, and records whose kind from the text repeats the kind | [0, 0] | [0, 0] | yes |
@@ -256,9 +256,10 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | counts BE, volumes per day of interchanges and ramps, and those of 2026 | [221197, 14699] | [221197, 14699] | yes |
 | bridge clusters BE, clusters whose nearest counting place is a ramp, an interchange or a part of the lanes | 0 | 0 | yes |
 | section_volumes BE, sections, keys that occur twice, volumes under 3 million vehicles per year, and km of main carriageways of A, N and R roads | [9164, 0, 0, 812, 2972, 313] | [9164, 0, 0, 812, 2972, 313] | yes |
-| section_volumes BE, sections marked as one direction, and those without a note | [26, 0] | [26, 0] | yes |
+| section_volumes BE, sections marked as one direction, and those without a note | [87, 0] | [87, 0] | yes |
+| crashes NL, rows without circumstances in on_bridge, in_tunnel, road_works and temporary_closure (short registrations) | [421794, 421795, 421795, 421796] | [421794, 421795, 421795, 421796] | yes |
 | bridge_condition BE, structures per class of 2020 (1 to 4) and of 2026 (4 and 5) | [924, 1036, 547, 47, 204, 28] | [924, 1036, 547, 47, 204, 28] | yes |
-| bridge_condition BE, keys that occur twice, linked structures, bridges linked twice, and links to a bridge that does not exist or lies elsewhere | [0, 574, 0, 0] | [0, 574, 0, 0] | yes |
+| bridge_condition BE, keys that occur twice, linked structures, bridges linked twice, and links to a bridge that does not exist or lies elsewhere | [0, 572, 0, 0] | [0, 572, 0, 0] | yes |
 | bridge_condition BE, structures whose region lies in another province than the source says | 0 | 0 | yes |
 | noncommercial, sections of Wallonia in 2024 and 2025, rows per month, months without a yearly row, and rows whose light and heavy vehicles do not add up | [11940, 12005, 144060, 0, 0] | [11940, 12005, 144060, 0, 0] | yes |
 | noncommercial, sections of 2025 with empty months, and yearly volumes that differ from the mean of their months | [72, 0, 0] | [72, 0, 0] | yes |
@@ -275,12 +276,12 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | bridges DE, parts on the list of BASt, in the priority network, with a key of the network section | [1931, 10045, 51707] | [1931, 10045, 51707] | yes |
 | bridge_condition BE, structures per class in the list of West Flanders of 2022 (1 to 5), read a second time from the text of the PDF | [152, 331, 151, 49, 9] | [152, 331, 151, 49, 9] | yes |
 | bridge_condition BE, structures of the four lists together, of the list of priorities of 2025, with a target date, with a cost | [2825, 39, 24, 17] | [2825, 39, 24, 17] | yes |
-| bridge_condition BE, links by number, by two roads and the municipality, by road, municipality and street, and by the description of 2026 | [66, 164, 332, 12] | [66, 164, 332, 12] | yes |
+| bridge_condition BE, links by number, by two roads and the municipality, by road, municipality and street, and by the description of 2026 | [66, 164, 330, 12] | [66, 164, 330, 12] | yes |
 | bridge_condition BE, names that are a date or one word of another column | 0 | 0 | yes |
 | bridge_condition BE, structures whose last inspection is older in the list of 2022 than in that of 2020, as in the two PDF files | 5 | 5 | yes |
 | limit_signs NL, signs with a direction, a road name, and a segment of road_segments | [15928, 15656, 13488] | [15928, 15656, 13488] | yes |
 | limit_signs NL, segments that road_segments does not have, and directions outside 0 to 360 | [0, 0] | [0, 0] | yes |
-| bridge clusters, bridges over a waterway by the waterway registers | [790, 3676, 1756] | [790, 3676, 1756] | yes |
+| bridge clusters, bridges over a waterway by the waterway registers | [790, 3678, 1756] | [790, 3678, 1756] | yes |
 | bridge clusters BE, links that are not marked as a bridge, and clusters whose crashes on links differ from the sum over their links | [0, 0] | [0, 0] | yes |
 | bridge clusters BE, clusters whose area is not the sum of their parts | 0 | 0 | yes |
 | bridge clusters NL, links that are not marked as a bridge, and clusters whose crashes on links differ from the sum over their links | [0, 0] | [0, 0] | yes |
@@ -301,7 +302,7 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | bridge clusters BE, counts whose value or year differs from the last plausible year of traffic_per_year (nearest place, place on the own road), and own places farther than 2 km | [0, 0, 0] | [0, 0, 0] | yes |
 | bridge clusters NL, counts whose value or year differs from the last plausible year of traffic_per_year (nearest place, place on the own road), and own places farther than 2 km | [0, 0, 0] | [0, 0, 0] | yes |
 | bridge clusters DE, counts whose value or year differs from the last plausible year of traffic_per_year (nearest place, place on the own road), and own places farther than 2 km | [0, 0, 0] | [0, 0, 0] | yes |
-| bridge clusters BE, bridges by what is known of the condition | [107, 145, 318, 4, 4965] | [107, 145, 318, 4, 4965] | yes |
+| bridge clusters BE, bridges by what is known of the condition | [107, 144, 317, 4, 4967] | [107, 144, 317, 4, 4967] | yes |
 | bridge clusters BE, years of the last inspection that differ from the date | 0 | 0 | yes |
 | bridge clusters BE, bridges with a day of works that changed the structure, and days that are later than the last record of the source outside the classes inspection and cleaning | [1231, 0] | [1231, 0] | yes |
 | bridge clusters BE and NL, signs within 100 m: distances above 100 m, and values without a distance or a manager | [0, 0] | [0, 0] | yes |
@@ -370,18 +371,19 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | counts_hourly BE, rows | 35084 | 35084 | yes |
 | traffic_per_year, rows in Belgium, the Netherlands and Germany | [39204, 128223, 43490] | [39204, 128223, 43490] | yes |
 | traffic_per_year, places and years that occur twice | 0 | 0 | yes |
-| traffic_per_year, rows with a volume of both directions | [15852, 32981, 43490] | [15852, 32981, 43490] | yes |
+| traffic_per_year, rows with a volume of both directions | [15824, 32976, 43490] | [15824, 32976, 43490] | yes |
 | traffic_per_year, rows of the source telraam (one day, left out) | 0 | 0 | yes |
 | traffic_loads DE, counters and years, and rows where the two directions differ from the volume of traffic_per_year by more than 0.5% | [32908, 0] | [32908, 0] | yes |
 | traffic_loads DE, rows with classes of lorries and axle passages | [30357, 30357] | [30357, 30357] | yes |
 | section_volumes BE, sections at the level of 2019, and ramps without a tested level | [8345, 819] | [8345, 819] | yes |
-| traffic_per_year, volumes judged against the years beside them, named by one and by two methods, with the same change at a place nearby | [185846, 2285, 1046, 903] | [185846, 2285, 1046, 903] | yes |
-| traffic_per_year, volumes and jumps at the first or last year of a place | [30188, 1821] | [30188, 1821] | yes |
+| traffic_per_year, volumes judged against the years beside them, named by one and by two methods, with the same change at a place nearby | [185831, 2288, 1040, 903] | [185831, 2288, 1040, 903] | yes |
+| traffic_per_year, volumes and jumps at the first or last year of a place | [30188, 1819] | [30188, 1819] | yes |
 | traffic_per_year, jumps below a factor of 1.25, jump_nearby without a jump, and marked volumes that were judged | [0, 0, 0] | [0, 0, 0] | yes |
 | traffic_per_year, places and years with more heavy vehicles than vehicles that are not marked as doubtful | 0 | 0 | yes |
 | traffic_loads DE, counters without classes (type 1) with a volume of heavy vehicles | 0 | 0 | yes |
 | crashes BE, 2017 to 2024, years with another number of injury crashes than Statbel publishes | 0 | 0 | yes |
 | crashes DE, 2020 to 2025, smallest and largest share of the official number of injury crashes in percent | [88.5, 92.4] | [88.5, 92.4] | yes |
+| counts BE, values and stretches of the Verkeerscentrum marked by add_balance.py, and those of them that are not doubtful | [304, 7, 0] | [304, 7, 0] | yes |
 | road_features BE, barriers and medians with a start, an end and a date of survey | [23579, 23579, 23578, 9572, 9572, 9572] | [23579, 23579, 23578, 9572, 9572, 9572] | yes |
 | road_features BE, barriers longer than 20 m that start and end at the same kilometre | 0 | 0 | yes |
 | road_features BE, start and end of three barriers as post plus distance in the source | [54.41, 0.347, 3.904, 54.724, 0.4, 4.005] | [54.41, 0.347, 3.904, 54.724, 0.4, 4.005] | yes |
@@ -491,8 +493,9 @@ Run on 26 December 2026. 489 of 489 checks have the expected value.
 | road_junctions BE, junctions whose injury or fatal crashes differ from a count in SQL | 0 | 0 | yes |
 | road_junctions NL, junctions whose injury or fatal crashes differ from a count in SQL | 0 | 0 | yes |
 | crash_segments BE, crashes with a node and no junction number | 166 | 166 | yes |
-| road_sections, sections without a length, or with one that is not the length of its segments (one carriageway, Netherlands) | [0, 0, 0, 0] | [0, 0, 0, 0] | yes |
+| road_sections, sections without a length, or with one that is not the length of its segments (one carriageway, Netherlands: 94 state sections in which the line of one direction counts half) | [0, 0, 0, 94] | [0, 0, 0, 94] | yes |
 | road_section_years BE, rows whose crashes at a junction differ from a count in SQL | 0 | 0 | yes |
+| road_sections BE, section with no_overlap = yes on the segment of the E17 after Lokeren (BE-F600735) | BE-V2272001174 | BE-V2272001174 | yes |
 
 ## Share of crashes with coordinates
 

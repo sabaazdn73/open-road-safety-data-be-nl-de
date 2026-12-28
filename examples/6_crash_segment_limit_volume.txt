@@ -3,8 +3,8 @@
    40,311  with a certain road segment
    38,197  on a segment with the same road number
    38,010  with a plausible speed limit
-           counting places: 12,908 pairs of segment and year have a volume, 1,890 of them from several places
-    8,198  with a volume of the same road and year
+           counting places: 12,867 pairs of segment and year have a volume, 1,890 of them from several places
+    8,163  with a volume of the same road and year
 
 First rows
 
@@ -17,4 +17,4 @@ BE000015  2017         R1   slight  BE-F444286        120  BE-V3969003435       
 
 The last rows are no random part of the crashes: junctions seldom have a certain segment, and counting places stand on main roads.
 A rate needs the segments and years without a crash too: take them from road_segments and traffic_per_year, not from this table.
-Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 2.0.1
+Sources: see CATALOGUE.csv for crashes, crash_segments, road_segments and traffic_per_year. Dataset version 2.0.2

@@ -96,6 +96,10 @@ def all_days(v):
     """Counts with one volume per place, year, month and quantity: where a source gives the mean of all days and that of the working days, the one of all days."""
     w = v.period.astype(str).eq('mean of the working days of the year'); k = pd.MultiIndex.from_frame(v[['site_id', 'year', 'quantity']].astype({'site_id': object, 'quantity': object})); return v[~(w.values & k.isin(k[~w.values]))]
 
+def usable(v):
+    """all_days, and then without the values marked no or doubtful. In this order: a doubtful mean of all days is not replaced by the mean of the working days"""
+    v = all_days(v); return v[~v.value_plausible.astype(object).isin(['no', 'doubtful'])]
+
 def load(table, country=None, columns=None):
     c = [country] if country else [x for x in ('BE', 'NL', 'DE') if os.path.exists(f'{OUT}data/{table}/{x}.parquet')]
     return pd.concat([pd.read_parquet(f'{OUT}data/{table}/{x}.parquet', columns=columns) for x in c], ignore_index=True)

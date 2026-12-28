@@ -36,7 +36,7 @@ The sources of the dataset with their holder, period and licence, the data behin
 | Traffic counts | BE | [Telposten](https://opendata.apps.mow.vlaanderen.be/opendata-geoserver/awv/wfs) | Agentschap Wegen en Verkeer | 2013 to 2018 | Modellicentie gratis hergebruik v1.0 |
 | Volumes per section | BE | [Belangrijke wegen met meer dan 3 miljoen voertuigpassages per jaar](https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/aee99a80-8c38-5e4a-86e7-99d1fd4d4454) | Departement Omgeving, Agentschap Wegen en Verkeer | reference year 2021 | Modellicentie gratis hergebruik v1.0 |
 | Volumes per section, in noncommercial/ | BE | [Données de comptage par section de route](https://trafiroutes.wallonie.be/trafiroutes/ficheinfo/59/) | Service public de Wallonie, Trafiroutes | 2024 and 2025 | free use with the source named, neither commercial nor advertising |
-| Traffic counts | BE NL DE | [Telraam LDES](https://ldes.telraam-api.net/measurements/by-time) | Telraam | 14 April to 5 September 2026 (19 days) and 13 October 2026 | CC0 |
+| Traffic counts | BE NL DE | [Telraam LDES](https://ldes.telraam-api.net/measurements/by-time) | Telraam | 14 April to 5 September 2026 (19 days) and 13 October 2026 | CC0 in the catalogue of the service, for Flanders; outside Flanders treat it as CC BY-NC ([DATA_LICENCES.md](DATA_LICENCES.md)) |
 | Traffic counts | NL | [INWEVA 2012 to 2025](https://downloads.rijkswaterstaatdata.nl/inweva/) | Rijkswaterstaat | 2012 to 2025 | CC0 |
 | Traffic counts | NL | [Traffic volumes on provincial roads](https://geodata.zuid-holland.nl/geoserver/verkeer/wfs) | Provincie Zuid-Holland | 2010 to 2025 | public domain |
 | Traffic counts | DE | [Straßenverkehrszählung 2021](https://www.strassen.nrw.de/de/periodische-verkehrszaehlungen.html) | Straßen.NRW | 2021 | dl-de/zero-2-0 |
@@ -74,7 +74,7 @@ Full description of each source, with what it is used for and how often it chang
 
 The public sources whose terms do not allow a copy, or do not state it, are listed with their address on the [start page](README.md#public-data-that-you-have-to-fetch-yourself). A source that states no terms is not free to republish: without a licence the holder keeps the rights.
 
-One source permits the use of its figures only when the use is neither commercial nor advertising: the volumes on the roads of Wallonia. They are in the folder [noncommercial/](noncommercial/README.md) and in no other file, so that everything outside this folder can be used under its own open licence.
+The rows of Telraam outside Flanders are an open case ([DATA_LICENCES.md](DATA_LICENCES.md)): treat them as CC BY-NC. One source permits the use of its figures only when the use is neither commercial nor advertising: the volumes on the roads of Wallonia. They are in the folder [noncommercial/](noncommercial/README.md) and in no other file. Apart from these rows of Telraam, everything outside this folder can be used under its own open licence.
 
 ## Data behind a sign-in or a request
 

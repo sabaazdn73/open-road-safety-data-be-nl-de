@@ -3,8 +3,8 @@
  "name": "open-road-safety-data-be-nl-de",
  "title": "Open road safety data for Belgium, the Netherlands and Germany: bridges, road works, crashes and traffic",
  "description": "Open records of bridges, road works, crashes, traffic counts, road links, limit signs, dangerous points, detours and pavement surface for Belgium, the Netherlands and Germany, in tables with the same fields per country and joined per bridge, road and region. Added properties of a field: unit; filled, the share of filled cells in the file; stored, the type in the Parquet file; separator, for a cell with several values. Dates are stored as text. An empty cell is null in Parquet and has no characters in the CSV form.",
- "version": "2.0.1",
- "created": "2026-12-27T00:00:00Z",
+ "version": "2.0.2",
+ "created": "2026-12-28T00:00:00Z",
  "homepage": "https://github.com/sabaazdn73/open-road-safety-data-be-nl-de",
  "resources": [
   {
@@ -3177,7 +3177,7 @@
      {
       "name": "end",
       "type": "string",
-      "description": "End of the period, in the time of the field start. Empty for six works of Wallonia that the source gives as going on",
+      "description": "End of the period, in the time of the field start. Empty for 42 works of Wallonia: six that the source gives as going on and 36 without an end",
       "filled": 0.997,
       "stored": "string",
       "constraints": {
@@ -3221,7 +3221,7 @@
      {
       "name": "closure",
       "type": "string",
-      "description": "Largest effect on motor traffic that the source records. full carriageway; closed except local traffic; one direction closed; lanes (one or more lanes closed, or alternating traffic); narrowed lanes (lanes are narrower and none is closed); slip road closed (entry, exit or connecting road); closed to goods vehicles (goods vehicles, buses or other heavy vehicles only); cycle path closed (cyclists and mopeds only, in a few records also agricultural vehicles); no carriageway lane (only the hard shoulder, verge, cycle path or another part is occupied; Netherlands: also when the feed names closed or shifted lanes and counts none as closed, 64 records); unknown. On a road with separate carriageways a closed carriageway mostly means one direction, see closed_direction. AWV: from the parts of the road that are occupied, see lanes_open, and where none is named from the measure, see closure_basis. Netherlands: see closure_basis. AWV and GIPOD do not judge a closure in the same way: for 790 records of GIPOD with the request, the period and the place (100 m) of a record of AWV, 317 have the same class",
+      "description": "Largest effect on motor traffic that the source records. It says for what the space was reserved and is no proof that the road was closed (LIMITS.md, test with counted volumes). full carriageway; closed except local traffic; one direction closed; lanes (one or more lanes closed, or alternating traffic); narrowed lanes (lanes are narrower and none is closed); slip road closed (entry, exit or connecting road); closed to goods vehicles (goods vehicles, buses or other heavy vehicles only); cycle path closed (cyclists and mopeds only, in a few records also agricultural vehicles); no carriageway lane (only the hard shoulder, verge, cycle path or another part is occupied; Netherlands: also when the feed names closed or shifted lanes and counts none as closed, 64 records); unknown. On a road with separate carriageways a closed carriageway mostly means one direction, see closed_direction. AWV: from the parts of the road that are occupied, see lanes_open, and where none is named from the measure, see closure_basis. Netherlands: see closure_basis. AWV and GIPOD do not judge a closure in the same way: for 790 records of GIPOD with the request, the period and the place (100 m) of a record of AWV, 317 have the same class",
       "filled": 1,
       "stored": "string",
       "constraints": {
@@ -3451,7 +3451,7 @@
      {
       "name": "closed_direction",
       "type": "string",
-      "description": "AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part",
+      "description": "AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part. On roads that are no motorway a part of the older records with ascending probably stands for the whole road (LIMITS.md)",
       "filled": 0.015,
       "stored": "string",
       "constraints": {
@@ -3998,7 +3998,7 @@
      {
       "name": "end",
       "type": "string",
-      "description": "End of the period, in the time of the field start. Empty for six works of Wallonia that the source gives as going on",
+      "description": "End of the period, in the time of the field start. Empty for 42 works of Wallonia: six that the source gives as going on and 36 without an end",
       "filled": 0.998,
       "stored": "string",
       "constraints": {
@@ -4043,7 +4043,7 @@
      {
       "name": "closure",
       "type": "string",
-      "description": "Largest effect on motor traffic that the source records. full carriageway; closed except local traffic; one direction closed; lanes (one or more lanes closed, or alternating traffic); narrowed lanes (lanes are narrower and none is closed); slip road closed (entry, exit or connecting road); closed to goods vehicles (goods vehicles, buses or other heavy vehicles only); cycle path closed (cyclists and mopeds only, in a few records also agricultural vehicles); no carriageway lane (only the hard shoulder, verge, cycle path or another part is occupied; Netherlands: also when the feed names closed or shifted lanes and counts none as closed, 64 records); unknown. On a road with separate carriageways a closed carriageway mostly means one direction, see closed_direction. AWV: from the parts of the road that are occupied, see lanes_open, and where none is named from the measure, see closure_basis. Netherlands: see closure_basis. AWV and GIPOD do not judge a closure in the same way: for 790 records of GIPOD with the request, the period and the place (100 m) of a record of AWV, 317 have the same class",
+      "description": "Largest effect on motor traffic that the source records. It says for what the space was reserved and is no proof that the road was closed (LIMITS.md, test with counted volumes). full carriageway; closed except local traffic; one direction closed; lanes (one or more lanes closed, or alternating traffic); narrowed lanes (lanes are narrower and none is closed); slip road closed (entry, exit or connecting road); closed to goods vehicles (goods vehicles, buses or other heavy vehicles only); cycle path closed (cyclists and mopeds only, in a few records also agricultural vehicles); no carriageway lane (only the hard shoulder, verge, cycle path or another part is occupied; Netherlands: also when the feed names closed or shifted lanes and counts none as closed, 64 records); unknown. On a road with separate carriageways a closed carriageway mostly means one direction, see closed_direction. AWV: from the parts of the road that are occupied, see lanes_open, and where none is named from the measure, see closure_basis. Netherlands: see closure_basis. AWV and GIPOD do not judge a closure in the same way: for 790 records of GIPOD with the request, the period and the place (100 m) of a record of AWV, 317 have the same class",
       "filled": 1,
       "stored": "string",
       "constraints": {
@@ -4274,7 +4274,7 @@
      {
       "name": "closed_direction",
       "type": "string",
-      "description": "AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part",
+      "description": "AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part. On roads that are no motorway a part of the older records with ascending probably stands for the whole road (LIMITS.md)",
       "filled": 0,
       "stored": "string",
       "constraints": {
@@ -4803,7 +4803,7 @@
      {
       "name": "end",
       "type": "string",
-      "description": "End of the period, in the time of the field start. Empty for six works of Wallonia that the source gives as going on",
+      "description": "End of the period, in the time of the field start. Empty for 42 works of Wallonia: six that the source gives as going on and 36 without an end",
       "filled": 0,
       "stored": "string",
       "constraints": {
@@ -4846,7 +4846,7 @@
      {
       "name": "closure",
       "type": "string",
-      "description": "Largest effect on motor traffic that the source records. full carriageway; closed except local traffic; one direction closed; lanes (one or more lanes closed, or alternating traffic); narrowed lanes (lanes are narrower and none is closed); slip road closed (entry, exit or connecting road); closed to goods vehicles (goods vehicles, buses or other heavy vehicles only); cycle path closed (cyclists and mopeds only, in a few records also agricultural vehicles); no carriageway lane (only the hard shoulder, verge, cycle path or another part is occupied; Netherlands: also when the feed names closed or shifted lanes and counts none as closed, 64 records); unknown. On a road with separate carriageways a closed carriageway mostly means one direction, see closed_direction. AWV: from the parts of the road that are occupied, see lanes_open, and where none is named from the measure, see closure_basis. Netherlands: see closure_basis. AWV and GIPOD do not judge a closure in the same way: for 790 records of GIPOD with the request, the period and the place (100 m) of a record of AWV, 317 have the same class",
+      "description": "Largest effect on motor traffic that the source records. It says for what the space was reserved and is no proof that the road was closed (LIMITS.md, test with counted volumes). full carriageway; closed except local traffic; one direction closed; lanes (one or more lanes closed, or alternating traffic); narrowed lanes (lanes are narrower and none is closed); slip road closed (entry, exit or connecting road); closed to goods vehicles (goods vehicles, buses or other heavy vehicles only); cycle path closed (cyclists and mopeds only, in a few records also agricultural vehicles); no carriageway lane (only the hard shoulder, verge, cycle path or another part is occupied; Netherlands: also when the feed names closed or shifted lanes and counts none as closed, 64 records); unknown. On a road with separate carriageways a closed carriageway mostly means one direction, see closed_direction. AWV: from the parts of the road that are occupied, see lanes_open, and where none is named from the measure, see closure_basis. Netherlands: see closure_basis. AWV and GIPOD do not judge a closure in the same way: for 790 records of GIPOD with the request, the period and the place (100 m) of a record of AWV, 317 have the same class",
       "filled": 0,
       "stored": "string",
       "constraints": {
@@ -5068,7 +5068,7 @@
      {
       "name": "closed_direction",
       "type": "string",
-      "description": "AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part",
+      "description": "AWV: direction whose whole carriageway is taken, for the closures full carriageway and closed except local traffic. Empty for 1,352 of these 12,772 records, which have no road code. It can be the direction of a ramp: see closed_part. On roads that are no motorway a part of the older records with ascending probably stands for the whole road (LIMITS.md)",
       "filled": 0,
       "stored": "string",
       "constraints": {
@@ -5763,7 +5763,7 @@
      {
       "name": "on_bridge",
       "type": "integer",
-      "description": "Netherlands: 1 when the police recorded bridge or viaduct (code 200 of BRON). The mark does not find all crashes on bridges: of the 4,972 marked crashes with a link 1,025 lie on a link that is marked as bridge, and 19,173 crashes on such links have no mark",
+      "description": "Netherlands: 1 when the police recorded bridge or viaduct (code 200 of BRON). The mark does not find all crashes on bridges: of the 4,972 marked crashes with a link 1,025 lie on a link that is marked as bridge, and 19,173 crashes on such links have no mark. Empty for the crashes with a short registration",
       "filled": 0,
       "stored": "int8",
       "constraints": {
@@ -5776,7 +5776,7 @@
      {
       "name": "in_tunnel",
       "type": "integer",
-      "description": "Netherlands: 1 when the police recorded tunnel (code 280 of BRON). The mark does not find all crashes in tunnels: of the 6,835 marked crashes with a link 840 lie on a link that is marked as tunnel, and 3,312 crashes on such links have no mark",
+      "description": "Netherlands: 1 when the police recorded tunnel (code 280 of BRON). The mark does not find all crashes in tunnels: of the 6,835 marked crashes with a link 840 lie on a link that is marked as tunnel, and 3,312 crashes on such links have no mark. Empty for the crashes with a short registration",
       "filled": 0,
       "stored": "int8",
       "constraints": {
@@ -5789,7 +5789,7 @@
      {
       "name": "road_works",
       "type": "integer",
-      "description": "1 when road works were recorded. Netherlands: work in progress as a special circumstance. Belgium: only when works on the carriageway were the obstacle that was hit, so it does not count all crashes at works; empty when the obstacle was not recorded",
+      "description": "1 when road works were recorded. Netherlands: work in progress as a special circumstance. Belgium: only when works on the carriageway were the obstacle that was hit, so it does not count all crashes at works; empty when the obstacle was not recorded. Netherlands: empty for the 421,796 crashes with a short registration (7,689 with injury), which hold no circumstances",
       "filled": 0.903,
       "stored": "int8",
       "constraints": {
@@ -6498,11 +6498,10 @@
      {
       "name": "on_bridge",
       "type": "integer",
-      "description": "Netherlands: 1 when the police recorded bridge or viaduct (code 200 of BRON). The mark does not find all crashes on bridges: of the 4,972 marked crashes with a link 1,025 lie on a link that is marked as bridge, and 19,173 crashes on such links have no mark",
-      "filled": 1,
+      "description": "Netherlands: 1 when the police recorded bridge or viaduct (code 200 of BRON). The mark does not find all crashes on bridges: of the 4,972 marked crashes with a link 1,025 lie on a link that is marked as bridge, and 19,173 crashes on such links have no mark. Empty for the crashes with a short registration",
+      "filled": 0.659,
       "stored": "int8",
       "constraints": {
-       "required": true,
        "enum": [
         0,
         1
@@ -6512,11 +6511,10 @@
      {
       "name": "in_tunnel",
       "type": "integer",
-      "description": "Netherlands: 1 when the police recorded tunnel (code 280 of BRON). The mark does not find all crashes in tunnels: of the 6,835 marked crashes with a link 840 lie on a link that is marked as tunnel, and 3,312 crashes on such links have no mark",
-      "filled": 1,
+      "description": "Netherlands: 1 when the police recorded tunnel (code 280 of BRON). The mark does not find all crashes in tunnels: of the 6,835 marked crashes with a link 840 lie on a link that is marked as tunnel, and 3,312 crashes on such links have no mark. Empty for the crashes with a short registration",
+      "filled": 0.659,
       "stored": "int8",
       "constraints": {
-       "required": true,
        "enum": [
         0,
         1
@@ -6526,11 +6524,10 @@
      {
       "name": "road_works",
       "type": "integer",
-      "description": "1 when road works were recorded. Netherlands: work in progress as a special circumstance. Belgium: only when works on the carriageway were the obstacle that was hit, so it does not count all crashes at works; empty when the obstacle was not recorded",
-      "filled": 1,
+      "description": "1 when road works were recorded. Netherlands: work in progress as a special circumstance. Belgium: only when works on the carriageway were the obstacle that was hit, so it does not count all crashes at works; empty when the obstacle was not recorded. Netherlands: empty for the 421,796 crashes with a short registration (7,689 with injury), which hold no circumstances",
+      "filled": 0.659,
       "stored": "int8",
       "constraints": {
-       "required": true,
        "enum": [
         0,
         1
@@ -6541,10 +6538,9 @@
       "name": "temporary_closure",
       "type": "integer",
       "description": "Netherlands: 1 when a temporary closure was recorded",
-      "filled": 1,
+      "filled": 0.659,
       "stored": "int8",
       "constraints": {
-       "required": true,
        "enum": [
         0,
         1
@@ -6888,8 +6884,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/crashes/NL.parquet",
-   "bytes": 30801949,
-   "hash": "sha256:473db2888dc5f6900e8790d8ce0c08a9d764be1b94acd4c48b123c00ab1204e2"
+   "bytes": 31303693,
+   "hash": "sha256:8b4987d779012f8334988f253a5ce3cbde9992e7d2cdb637fc328a71d8a897ab"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -7247,7 +7243,7 @@
      {
       "name": "on_bridge",
       "type": "integer",
-      "description": "Netherlands: 1 when the police recorded bridge or viaduct (code 200 of BRON). The mark does not find all crashes on bridges: of the 4,972 marked crashes with a link 1,025 lie on a link that is marked as bridge, and 19,173 crashes on such links have no mark",
+      "description": "Netherlands: 1 when the police recorded bridge or viaduct (code 200 of BRON). The mark does not find all crashes on bridges: of the 4,972 marked crashes with a link 1,025 lie on a link that is marked as bridge, and 19,173 crashes on such links have no mark. Empty for the crashes with a short registration",
       "filled": 0,
       "stored": "int8",
       "constraints": {
@@ -7260,7 +7256,7 @@
      {
       "name": "in_tunnel",
       "type": "integer",
-      "description": "Netherlands: 1 when the police recorded tunnel (code 280 of BRON). The mark does not find all crashes in tunnels: of the 6,835 marked crashes with a link 840 lie on a link that is marked as tunnel, and 3,312 crashes on such links have no mark",
+      "description": "Netherlands: 1 when the police recorded tunnel (code 280 of BRON). The mark does not find all crashes in tunnels: of the 6,835 marked crashes with a link 840 lie on a link that is marked as tunnel, and 3,312 crashes on such links have no mark. Empty for the crashes with a short registration",
       "filled": 0,
       "stored": "int8",
       "constraints": {
@@ -7273,7 +7269,7 @@
      {
       "name": "road_works",
       "type": "integer",
-      "description": "1 when road works were recorded. Netherlands: work in progress as a special circumstance. Belgium: only when works on the carriageway were the obstacle that was hit, so it does not count all crashes at works; empty when the obstacle was not recorded",
+      "description": "1 when road works were recorded. Netherlands: work in progress as a special circumstance. Belgium: only when works on the carriageway were the obstacle that was hit, so it does not count all crashes at works; empty when the obstacle was not recorded. Netherlands: empty for the 421,796 crashes with a short registration (7,689 with injury), which hold no circumstances",
       "filled": 0,
       "stored": "int8",
       "constraints": {
@@ -8212,8 +8208,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/count_sites/NL.parquet",
-   "bytes": 604866,
-   "hash": "sha256:df7f453c119a5c4ed06d4ea0b751697669af05ef9c28b97cf599a234c0406189"
+   "bytes": 604946,
+   "hash": "sha256:86b829d6228bd6effa08478feb0f13e1c16cb548365094ab644ff99da95a8bf5"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -8686,7 +8682,7 @@
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "yes: tested and in order. no and doubtful: see the rules. Empty: not tested (the census, Utrecht, Telraam, bicycles, places with fewer than three years of BASt, Flevoland, Overijssel and Zeeland, and all but seven values of Zuid-Holland). Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. The rule on two directions also holds for Flevoland. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also a volume that was not observed and is more than 1.7 times below that of the other direction on the same line, and values of no or almost no heavy vehicles on busy sections. BASt, Flevoland, Overijssel and Zeeland, doubtful: more than twice above or below the years before and after, which agree within 20%, or more than three times above or below the median and outside the range of both years beside it. Such a year can be a real year of works, see note. Heavy vehicles of these four sources take the mark of the volume of all vehicles",
+      "description": "yes: tested and in order. no and doubtful: see the rules. Empty: not tested (the census, Utrecht, Telraam, bicycles, places with fewer than three years of BASt, Flevoland, Overijssel and Zeeland, and all but seven values of Zuid-Holland). Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. The rule on two directions also holds for Flevoland. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Also the months of a motorway stretch that is out of balance with the stretch beside it for a year or more (note says so, METHODS.md section 3). Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also a volume that was not observed and is more than 1.7 times below that of the other direction on the same line, and values of no or almost no heavy vehicles on busy sections. BASt, Flevoland, Overijssel and Zeeland, doubtful: more than twice above or below the years before and after, which agree within 20%, or more than three times above or below the median and outside the range of both years beside it. Such a year can be a real year of works, see note. Heavy vehicles of these four sources take the mark of the volume of all vehicles",
       "filled": 0.995,
       "stored": "dictionary",
       "constraints": {
@@ -8748,8 +8744,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/BE.parquet",
-   "bytes": 2465148,
-   "hash": "sha256:0bc4dcd64ade71348fb1f96eb66291ab3b4e19ef18a3ef199bc6ef5883e59f7f"
+   "bytes": 2466952,
+   "hash": "sha256:cd0d8928b5f03b11ff75cd2c36e0aa1ca72e1cb35893a7606fff1cf7d724354a"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -8964,8 +8960,8 @@
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "yes: tested and in order. no and doubtful: see the rules. Empty: not tested (the census, Utrecht, Telraam, bicycles, places with fewer than three years of BASt, Flevoland, Overijssel and Zeeland, and all but seven values of Zuid-Holland). Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. The rule on two directions also holds for Flevoland. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also a volume that was not observed and is more than 1.7 times below that of the other direction on the same line, and values of no or almost no heavy vehicles on busy sections. BASt, Flevoland, Overijssel and Zeeland, doubtful: more than twice above or below the years before and after, which agree within 20%, or more than three times above or below the median and outside the range of both years beside it. Such a year can be a real year of works, see note. Heavy vehicles of these four sources take the mark of the volume of all vehicles",
-      "filled": 0.971,
+      "description": "yes: tested and in order. no and doubtful: see the rules. Empty: not tested (the census, Utrecht, Telraam, bicycles, places with fewer than three years of BASt, Flevoland, Overijssel and Zeeland, and all but seven values of Zuid-Holland). Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. The rule on two directions also holds for Flevoland. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Also the months of a motorway stretch that is out of balance with the stretch beside it for a year or more (note says so, METHODS.md section 3). Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also a volume that was not observed and is more than 1.7 times below that of the other direction on the same line, and values of no or almost no heavy vehicles on busy sections. BASt, Flevoland, Overijssel and Zeeland, doubtful: more than twice above or below the years before and after, which agree within 20%, or more than three times above or below the median and outside the range of both years beside it. Such a year can be a real year of works, see note. Heavy vehicles of these four sources take the mark of the volume of all vehicles",
+      "filled": 0.973,
       "stored": "dictionary",
       "constraints": {
        "enum": [
@@ -9026,8 +9022,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/NL.parquet",
-   "bytes": 762746,
-   "hash": "sha256:a5737626ea57191d1fbd335235a653edd066be0c6bf5f65622f1a4faba45a960"
+   "bytes": 763282,
+   "hash": "sha256:f3e817a4e088347fc47d1791a464c4cc10e7df826d5bf715832d1746de98b4d9"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -9226,7 +9222,7 @@
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "yes: tested and in order. no and doubtful: see the rules. Empty: not tested (the census, Utrecht, Telraam, bicycles, places with fewer than three years of BASt, Flevoland, Overijssel and Zeeland, and all but seven values of Zuid-Holland). Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. The rule on two directions also holds for Flevoland. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also a volume that was not observed and is more than 1.7 times below that of the other direction on the same line, and values of no or almost no heavy vehicles on busy sections. BASt, Flevoland, Overijssel and Zeeland, doubtful: more than twice above or below the years before and after, which agree within 20%, or more than three times above or below the median and outside the range of both years beside it. Such a year can be a real year of works, see note. Heavy vehicles of these four sources take the mark of the volume of all vehicles",
+      "description": "yes: tested and in order. no and doubtful: see the rules. Empty: not tested (the census, Utrecht, Telraam, bicycles, places with fewer than three years of BASt, Flevoland, Overijssel and Zeeland, and all but seven values of Zuid-Holland). Loops of AWV, no: the loop counted wrongly in that year (the last part of the rule is also used for the permanent loops of awv_telposten). Rule: the volume from 3 to 4 h is more than 30% of the volume from 17 to 18 h and more than twice its share in the other years of the loop; or more than 25,000 vehicles per day and lane; or more than three times above or below the median of the years of the loop. doubtful: the loops of the two directions of the same place differ by more than a factor of 1.7 in that year (95% of the pairs stay below 1.31), so one of them is probably too low. The rule on two directions also holds for Flevoland. Verkeerscentrum, doubtful: a month with less than a tenth of the median of the year, or fewer than 0.5% long vehicles at more than 5,000 vehicles per day; on interchanges and ramps also a month with 0 vehicles, which can be a closure. Also the months of a motorway stretch that is out of balance with the stretch beside it for a year or more (note says so, METHODS.md section 3). Zuid-Holland, doubtful: the total is not the sum of the two directions. INWEVA, doubtful: more than three times above or below the median of the years of the section while no year beside it lies within 20%, or more than twice above or below the years before and after, which agree within 20%; it can be a year with a long closure. Also a volume that was not observed and is more than 1.7 times below that of the other direction on the same line, and values of no or almost no heavy vehicles on busy sections. BASt, Flevoland, Overijssel and Zeeland, doubtful: more than twice above or below the years before and after, which agree within 20%, or more than three times above or below the median and outside the range of both years beside it. Such a year can be a real year of works, see note. Heavy vehicles of these four sources take the mark of the volume of all vehicles",
       "filled": 0.742,
       "stored": "dictionary",
       "constraints": {
@@ -9288,8 +9284,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/counts/DE.parquet",
-   "bytes": 521032,
-   "hash": "sha256:3e12dcdedcff0526266a51245a5660e798d6b2fe352f4790a42a5c3681aad555"
+   "bytes": 521078,
+   "hash": "sha256:15ef7996de1b9f364ba9761a000a02f537161eaaa91c8ac24e8e3e4b406a80fa"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -14555,7 +14551,7 @@
      {
       "name": "directions",
       "type": "string",
-      "description": "both for the main carriageways: the line is drawn once and the value holds the two directions, as the comparison with the loops shows. one for 26 sections where the loops show that the value is that of one direction. Empty for ramps and link roads: the source does not state it and it was not tested",
+      "description": "both for the main carriageways: the line is drawn once and the value holds the two directions, as the comparison with the loops shows. one for 87 sections where the loops or the counted stretches of the same road show that the value is that of one direction. Empty for ramps and link roads: the source does not state it and it was not tested",
       "filled": 0.911,
       "stored": "string",
       "constraints": {
@@ -14618,7 +14614,7 @@
       "name": "note",
       "type": "string",
       "description": "Tells where the value is that of one direction",
-      "filled": 0.003,
+      "filled": 0.009,
       "stored": "string"
      },
      {
@@ -14728,8 +14724,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/section_volumes/BE.parquet",
-   "bytes": 637766,
-   "hash": "sha256:483d59fcf5823026bd68721a8c325298e86381bf5a6dd10f9f18f2f74a634897"
+   "bytes": 638161,
+   "hash": "sha256:d73c4264f4548060c82b02a64e5df3014ca2cb5729a411b823f47ed29aceff6c"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -14923,14 +14919,14 @@
       "name": "cluster_id",
       "type": "string",
       "description": "Bridge in clusters/bridges_BE.parquet, only where exactly one bridge fits",
-      "filled": 0.203,
+      "filled": 0.202,
       "stored": "string"
      },
      {
       "name": "link",
       "type": "string",
       "description": "How the bridge was found: number of the structure (66); both road numbers and the municipality (164, right for 9 of 9 structures that could be tested); road number, municipality and street (331, weaker: the same bridge for 57 of 59 that could be tested); roads and street of the description of 2026 (12, the same bridge for 33 of 33 that could be tested). Leave the third kind out where a wrong link would do harm",
-      "filled": 0.203,
+      "filled": 0.202,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -14946,7 +14942,7 @@
       "type": "number",
       "description": "Longitude of the centre of the linked bridge, WGS 84. The lists give no coordinates",
       "unit": "degree (WGS 84)",
-      "filled": 0.203,
+      "filled": 0.202,
       "stored": "double",
       "constraints": {
        "minimum": 2,
@@ -14958,7 +14954,7 @@
       "type": "number",
       "description": "Latitude of the centre of the linked bridge, WGS 84",
       "unit": "degree (WGS 84)",
-      "filled": 0.203,
+      "filled": 0.202,
       "stored": "double",
       "constraints": {
        "minimum": 47,
@@ -15148,8 +15144,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridge_condition/BE.parquet",
-   "bytes": 160018,
-   "hash": "sha256:c2468b1a47331530abb660fa4778b162bafaddfb2cce833636a31ec02ed3870f"
+   "bytes": 159996,
+   "hash": "sha256:201e4f743b366c5874e55943298490809b57b7edb4a464baab7c7036d817bdfa"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -16641,7 +16637,7 @@
      {
       "name": "vehicles_per_working_day",
       "type": "number",
-      "description": "Motor vehicles per working day, where the source gives this mean beside the one of all days (Overijssel, Utrecht)",
+      "description": "Motor vehicles per working day, for Overijssel and Utrecht. BASt, INWEVA and the loops of AWV give this mean too; it is not taken over",
       "unit": "vehicles per working day",
       "filled": 0,
       "stored": "double",
@@ -16730,7 +16726,7 @@
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more",
+      "description": "yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more, and when months out of balance with the stretch beside it were left out and fewer than nine others remain",
       "filled": 0.999,
       "stored": "string",
       "constraints": {
@@ -16770,7 +16766,7 @@
       "type": "number",
       "description": "Heavy vehicles per day in both directions, made in the same way",
       "unit": "vehicles per day",
-      "filled": 0.249,
+      "filled": 0.248,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -16779,8 +16775,8 @@
      {
       "name": "attention",
       "type": "string",
-      "description": "What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles",
-      "filled": 0.019,
+      "description": "What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); months out of balance with the stretch beside it (Verkeerscentrum: these months are left out of the mean, or the whole year consists of them); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles",
+      "filled": 0.024,
       "stored": "string",
       "separator": "; "
      },
@@ -16867,7 +16863,7 @@
       "type": "number",
       "description": "The volume divided by what the years beside it lead to expect: the geometric mean of the ratios to the year before and the year after, without the change that all places of the source share in that year. 1.00 is as expected. The years beside it are the nearest ones that the place has; the first and the last year have only one (jump_years). Empty for places with fewer than five years, for volumes of 100 vehicles per day or less, and for volumes marked doubtful or no",
       "unit": "number",
-      "filled": 0.972,
+      "filled": 0.971,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -16877,7 +16873,7 @@
       "name": "jump_check",
       "type": "string",
       "description": "Whether the volume differs from the years beside it, after the change that all places of the source share in that year is taken out. one method: at least 25% above both years, or at least 20% below both (a factor of 1.25). two methods: an isolation forest flags it too, so this is the strongest mark of doubt and not a double confirmation of the volume. The first and the last volume of a place are compared with one year only (jump_years), where a lasting change of the level cannot be told from an error. A jump can be an error of the source, and it can be real: works, a new road, or an opening during the year. Test of the methods: METHODS.md",
-      "filled": 0.972,
+      "filled": 0.971,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -16892,7 +16888,7 @@
       "type": "integer",
       "description": "Number of years with which the volume is compared in jump_ratio and jump_check: 2, or 1 for the first and the last volume of the place",
       "unit": "number",
-      "filled": 0.972,
+      "filled": 0.971,
       "stored": "int8",
       "constraints": {
        "minimum": 0
@@ -16992,8 +16988,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/traffic_per_year/BE.parquet",
-   "bytes": 495531,
-   "hash": "sha256:f1e8c33292b86af5f13a76ec161689230640dadc27e227a2c7000655dfd14488"
+   "bytes": 495570,
+   "hash": "sha256:5757166c9b91677bbfbe30b572ccee28312be033c8bde7a0b7a775961370783d"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -17191,7 +17187,7 @@
      {
       "name": "vehicles_per_working_day",
       "type": "number",
-      "description": "Motor vehicles per working day, where the source gives this mean beside the one of all days (Overijssel, Utrecht)",
+      "description": "Motor vehicles per working day, for Overijssel and Utrecht. BASt, INWEVA and the loops of AWV give this mean too; it is not taken over",
       "unit": "vehicles per working day",
       "filled": 0.012,
       "stored": "double",
@@ -17280,8 +17276,8 @@
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more",
-      "filled": 0.958,
+      "description": "yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more, and when months out of balance with the stretch beside it were left out and fewer than nine others remain",
+      "filled": 0.959,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -17295,7 +17291,7 @@
       "name": "heavy_plausible",
       "type": "string",
       "description": "The same for the heavy vehicles",
-      "filled": 0.947,
+      "filled": 0.948,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -17329,8 +17325,8 @@
      {
       "name": "attention",
       "type": "string",
-      "description": "What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles",
-      "filled": 0.019,
+      "description": "What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); months out of balance with the stretch beside it (Verkeerscentrum: these months are left out of the mean, or the whole year consists of them); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles",
+      "filled": 0.021,
       "stored": "string",
       "separator": "; "
      },
@@ -17542,8 +17538,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/traffic_per_year/NL.parquet",
-   "bytes": 1460366,
-   "hash": "sha256:0819f6ebc8470d52adc14b70dc211591f569893ce85fc520cc2287c3824aefc7"
+   "bytes": 1460785,
+   "hash": "sha256:73a127221b98b0cbc604abb5ab75604f82449616466379358cc4c3fc65e90f60"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -17728,7 +17724,7 @@
      {
       "name": "vehicles_per_working_day",
       "type": "number",
-      "description": "Motor vehicles per working day, where the source gives this mean beside the one of all days (Overijssel, Utrecht)",
+      "description": "Motor vehicles per working day, for Overijssel and Utrecht. BASt, INWEVA and the loops of AWV give this mean too; it is not taken over",
       "unit": "vehicles per working day",
       "filled": 0,
       "stored": "double",
@@ -17817,7 +17813,7 @@
      {
       "name": "value_plausible",
       "type": "string",
-      "description": "yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more",
+      "description": "yes, doubtful, no, or empty when not tested: rules in counts. A year made from months is also doubtful when it lies below a tenth of the median year of the place, for places with four years or more, and when months out of balance with the stretch beside it were left out and fewer than nine others remain",
       "filled": 0.75,
       "stored": "string",
       "constraints": {
@@ -17867,7 +17863,7 @@
      {
       "name": "attention",
       "type": "string",
-      "description": "What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles",
+      "description": "What to look at before the value is used, separated by semicolons: below a tenth of the usual volume of the place (a year made from months, against the median of the place: the section was closed or not measured); months out of balance with the stretch beside it (Verkeerscentrum: these months are left out of the mean, or the whole year consists of them); fewer than nine months; one or two weeks of counting; heavy vehicles of working days only; part of the lanes; further part of a section that has a row already (census of North Rhine-Westphalia); the two directions differ by more than a factor of 1.7; more than twice above or below the years before and after, which agree within 20%: it can be a year of works; more than 60% heavy vehicles, for places with more than 500 vehicles",
       "filled": 0.073,
       "stored": "string",
       "separator": "; "
@@ -18072,8 +18068,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/traffic_per_year/DE.parquet",
-   "bytes": 1035449,
-   "hash": "sha256:1709443315ff6735b409cdeea3f7a90416bedbc533eaf8641868a5882ef3f819"
+   "bytes": 1035454,
+   "hash": "sha256:77600c43a5fdf11f3061468f2953e994b32a3fc1a028076b46e75e0bd88e0f23"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -20060,7 +20056,7 @@
      {
       "name": "road",
       "type": "string",
-      "description": "Road number of the source. Netherlands: state roads have a number of three digits (002 is A2). 27,079 Flemish segments carry two or more road numbers, of which one is given. The source of Brussels names R0 and E411 on 92 segments in another field, which is not taken",
+      "description": "Road number of the source. Netherlands: state roads have a number of three digits (002 is A2). 30,615 Flemish segments carry the two codes of the two directions of one road (001 and 002), of which one is given: use road_label there. The source of Brussels names R0 and E411 on 92 segments in another field, which is not taken",
       "filled": 0.114,
       "stored": "string"
      },
@@ -20220,7 +20216,7 @@
      {
       "name": "built_up_area",
       "type": "string",
-      "description": "yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that",
+      "description": "yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that. Flanders: partly when the source gives a built-up area for a part of the segment or for one direction only",
       "filled": 0.825,
       "stored": "string",
       "constraints": {
@@ -20707,8 +20703,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_segments/BE.parquet",
-   "bytes": 22003310,
-   "hash": "sha256:d7a25463a197a029822e8fabe36a85ef7f0f39eba08bcce938456a6c905557c8"
+   "bytes": 22018839,
+   "hash": "sha256:02c32489c09faafc31f8888ccba57f67a46ffecf0f4a0e2548e3eee2f6b360dc"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -20777,7 +20773,7 @@
      {
       "name": "road",
       "type": "string",
-      "description": "Road number of the source. Netherlands: state roads have a number of three digits (002 is A2). 27,079 Flemish segments carry two or more road numbers, of which one is given. The source of Brussels names R0 and E411 on 92 segments in another field, which is not taken",
+      "description": "Road number of the source. Netherlands: state roads have a number of three digits (002 is A2). 30,615 Flemish segments carry the two codes of the two directions of one road (001 and 002), of which one is given: use road_label there. The source of Brussels names R0 and E411 on 92 segments in another field, which is not taken",
       "filled": 0.039,
       "stored": "string"
      },
@@ -20944,7 +20940,7 @@
      {
       "name": "built_up_area",
       "type": "string",
-      "description": "yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that",
+      "description": "yes when the segment lies in a built-up area. Netherlands: yes from half of its length, partly below that. Flanders: partly when the source gives a built-up area for a part of the segment or for one direction only",
       "filled": 1,
       "stored": "string",
       "constraints": {
@@ -23905,8 +23901,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/structures/NL.parquet",
-   "bytes": 391244,
-   "hash": "sha256:3614d9b0813190b7e624494f8b2758fed724d8da4557db6175c3e905393bd213"
+   "bytes": 391261,
+   "hash": "sha256:ec6c81c189335ee6d1f7c8da9886efdf79dd3902f7bbca945138c29e67e486a0"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -24442,8 +24438,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/bridge_outlines/NL.parquet",
-   "bytes": 1200227,
-   "hash": "sha256:9bb6de1e2f3ac9f29779321b2c6aea494af718911889d0673d7058b2af532e95"
+   "bytes": 1200288,
+   "hash": "sha256:b95e6c71edaa8f20f649c7b9554392e86da59e98aac152d10a9fe011142755d6"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -24789,8 +24785,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_junctions/BE.parquet",
-   "bytes": 6114247,
-   "hash": "sha256:1220c878c7799009c05c9a5b38d3cda479664c3abff6c4e590ddf77aa04e144d"
+   "bytes": 6117222,
+   "hash": "sha256:fa0766950ec04eeee9b52afdb7f87924ae69a8d4672211eed0c9ec1db6cc0e64"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -25262,7 +25258,7 @@
    "format": "parquet",
    "mediatype": "application/vnd.apache.parquet",
    "description": "The road segments of each section of road_sections; for Germany the links of the network of the modelled traffic. One row per section and segment.",
-   "rows": 13113,
+   "rows": 13104,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -25366,8 +25362,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_segments/NL.parquet",
-   "bytes": 112469,
-   "hash": "sha256:9dd70dfe23ca6f4e384b19696664925fbe28179cedd5b77379503f6e672ae2b5"
+   "bytes": 112516,
+   "hash": "sha256:931b42476029431e495ebe7abe768d153cbbc102b705188caf2ca6d953bb9a39"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -25851,8 +25847,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_years/BE.parquet",
-   "bytes": 294871,
-   "hash": "sha256:bb282c6bf169c464e92ed8bdb0c1981754980e3bdd391729a2880d4e66859e25"
+   "bytes": 294946,
+   "hash": "sha256:7444bfb93da8bb8748d63722f942cd6b86f440ce7388060581ea6559103931fb"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -25995,7 +25991,7 @@
       "name": "value_plausible",
       "type": "string",
       "description": "yes, doubtful, no, or empty when not tested, as in traffic_per_year. For two counting places the worse of the two",
-      "filled": 0.711,
+      "filled": 0.716,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -26008,7 +26004,7 @@
       "name": "heavy_plausible",
       "type": "string",
       "description": "The same for the heavy vehicles",
-      "filled": 0.701,
+      "filled": 0.705,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -26219,8 +26215,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_years/NL.parquet",
-   "bytes": 520722,
-   "hash": "sha256:6bcae9b8f1dff9d89fbdd0d02199610acfe1e28b62d8a3d34741da85063b107b"
+   "bytes": 521660,
+   "hash": "sha256:820bf721384b7764632707a70ca24d3fdea0e62c71d96e20a3681699c3e803a1"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -26579,7 +26575,7 @@
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_section_years/DE.parquet",
    "bytes": 306696,
-   "hash": "sha256:34d60102da2ac73dd14b0e7a366c20f2a8ccf58a4a716f26a7803f541ce901d7"
+   "hash": "sha256:c6d6ee1262525744b57355b6d7d517487a44d427d00616518d14d30f05acd60b"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -26690,7 +26686,7 @@
      {
       "name": "carriageways",
       "type": "integer",
-      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1",
+      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. The Dutch state sections with both directions have 1, also where 94 of them have two lines on a part of their length. A motorway section of one direction has 1",
       "unit": "number",
       "filled": 1,
       "stored": "int8",
@@ -26726,7 +26722,7 @@
      {
       "name": "length_m",
       "type": "number",
-      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
+      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Netherlands, state roads with both directions: a line that belongs to one direction only counts half. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
       "unit": "m",
       "filled": 1,
       "stored": "double",
@@ -26809,7 +26805,7 @@
      {
       "name": "built_up_share",
       "type": "number",
-      "description": "Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value",
+      "description": "Share of the length inside a built-up area (0 to 1). A segment with built_up_area partly counts for half of its length. Empty for Germany and where more than half of the parts have no value",
       "unit": "share, 0 to 1",
       "filled": 1,
       "stored": "double",
@@ -26822,9 +26818,9 @@
      {
       "name": "volume_2019",
       "type": "number",
-      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections",
+      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, in the directions that the field directions names, at the level of 2019. Empty where the source gives the volume of one direction and the section holds both carriageways. There is no volume per year for these sections",
       "unit": "vehicles per day",
-      "filled": 0.881,
+      "filled": 0.88,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -26869,7 +26865,7 @@
      {
       "name": "no_overlap",
       "type": "string",
-      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice",
+      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section, then the stretch for which the source draws the longest shape. no: a part of the section also lies in a chosen one, so its crashes would count twice",
       "filled": 1,
       "stored": "string",
       "constraints": {
@@ -26970,8 +26966,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_sections/BE.parquet",
-   "bytes": 306853,
-   "hash": "sha256:2c2cac131078b5506baa41dc7faaefdc3136227fe83408c5ec359b4dde57dcb0"
+   "bytes": 307181,
+   "hash": "sha256:7dbb23fc8a98282b764836a5627427901b06ee75e9c8df4c65bf5f7027363533"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -27095,7 +27091,7 @@
      {
       "name": "carriageways",
       "type": "integer",
-      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1",
+      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. The Dutch state sections with both directions have 1, also where 94 of them have two lines on a part of their length. A motorway section of one direction has 1",
       "unit": "number",
       "filled": 1,
       "stored": "int8",
@@ -27131,7 +27127,7 @@
      {
       "name": "length_m",
       "type": "number",
-      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
+      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Netherlands, state roads with both directions: a line that belongs to one direction only counts half. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
       "unit": "m",
       "filled": 1,
       "stored": "double",
@@ -27214,7 +27210,7 @@
      {
       "name": "built_up_share",
       "type": "number",
-      "description": "Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value",
+      "description": "Share of the length inside a built-up area (0 to 1). A segment with built_up_area partly counts for half of its length. Empty for Germany and where more than half of the parts have no value",
       "unit": "share, 0 to 1",
       "filled": 1,
       "stored": "double",
@@ -27227,7 +27223,7 @@
      {
       "name": "volume_2019",
       "type": "number",
-      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections",
+      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, in the directions that the field directions names, at the level of 2019. Empty where the source gives the volume of one direction and the section holds both carriageways. There is no volume per year for these sections",
       "unit": "vehicles per day",
       "filled": 0,
       "stored": "double",
@@ -27277,7 +27273,7 @@
      {
       "name": "no_overlap",
       "type": "string",
-      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice",
+      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section, then the stretch for which the source draws the longest shape. no: a part of the section also lies in a chosen one, so its crashes would count twice",
       "filled": 1,
       "stored": "string",
       "constraints": {
@@ -27386,8 +27382,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/road_sections/NL.parquet",
-   "bytes": 212183,
-   "hash": "sha256:464905b8b56366dece28845ed124166abdf798bc0c80c3f1b8ec38820351dded"
+   "bytes": 212405,
+   "hash": "sha256:6899f0b9d0c325b7e7471172658aad04e0a2dd5fbc426a9ab2d3e3496db04e75"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -27494,7 +27490,7 @@
      {
       "name": "carriageways",
       "type": "integer",
-      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. A motorway section of one direction has 1",
+      "description": "Carriageways in the section: 2 when the other carriageway of the same road belongs to it, 1 otherwise. The Dutch state sections with both directions have 1, also where 94 of them have two lines on a part of their length. A motorway section of one direction has 1",
       "unit": "number",
       "filled": 1,
       "stored": "int8",
@@ -27533,7 +27529,7 @@
      {
       "name": "length_m",
       "type": "number",
-      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
+      "description": "Length in metres along the road; two carriageways count once, as the mean of both. Netherlands, state roads with both directions: a line that belongs to one direction only counts half. Germany: the two carriageways are walked apart and can end at different places, so other lines of the road can lie beside a part of the section; the crashes and the length are those of the lines in road_section_segments. Flanders, regional roads: the sum of whole road segments, so it can differ from the length of the line that the source draws (length_m of section_volumes; median difference 11%)",
       "unit": "m",
       "filled": 1,
       "stored": "double",
@@ -27615,7 +27611,7 @@
      {
       "name": "built_up_share",
       "type": "number",
-      "description": "Share of the length inside a built-up area (0 to 1). Empty for Germany and where more than half of the parts have no value",
+      "description": "Share of the length inside a built-up area (0 to 1). A segment with built_up_area partly counts for half of its length. Empty for Germany and where more than half of the parts have no value",
       "unit": "share, 0 to 1",
       "filled": 0,
       "stored": "double",
@@ -27627,7 +27623,7 @@
      {
       "name": "volume_2019",
       "type": "number",
-      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, both directions, at the level of 2019. There is no volume per year for these sections",
+      "description": "Flanders, regional roads: motor vehicles per day of section_volumes, in the directions that the field directions names, at the level of 2019. Empty where the source gives the volume of one direction and the section holds both carriageways. There is no volume per year for these sections",
       "unit": "vehicles per day",
       "filled": 0,
       "stored": "double",
@@ -27677,7 +27673,7 @@
      {
       "name": "no_overlap",
       "type": "string",
-      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section. no: a part of the section also lies in a chosen one, so its crashes would count twice",
+      "description": "yes for a choice of sections that share no road segment with each other: first the longest series of volumes, then the longest section, then the stretch for which the source draws the longest shape. no: a part of the section also lies in a chosen one, so its crashes would count twice",
       "filled": 1,
       "stored": "string",
       "constraints": {
@@ -28287,7 +28283,7 @@
      {
       "name": "last_inspection",
       "type": "integer",
-      "description": "Year of the last main inspection. Germany: newest year among the parts, from an older state than the mark. Flanders: from the lists of 2020 and 2022, for the 573 bridges with a linked structure and a date",
+      "description": "Year of the last main inspection. Germany: newest year among the parts, from an older state than the mark. Flanders: from the lists of 2020 and 2022, for the bridges with a linked structure and a date (571)",
       "filled": 0.1,
       "stored": "int16",
       "constraints": {
@@ -28813,7 +28809,7 @@
       "type": "number",
       "description": "Vehicles per day of both directions, where the opposite direction is counted too. This field can be compared between the countries",
       "unit": "vehicles per day",
-      "filled": 0.264,
+      "filled": 0.263,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -29459,7 +29455,7 @@
       "name": "condition_class_2022",
       "type": "integer",
       "description": "Flanders: class in the list of West Flanders of 2022, 1 good to 5 very poor",
-      "filled": 0.029,
+      "filled": 0.028,
       "stored": "int8",
       "constraints": {
        "enum": [
@@ -29799,8 +29795,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_BE.parquet",
-   "bytes": 539926,
-   "hash": "sha256:9139b87bb8d6913eab634d0651b9525e747ab2b5ddebb371b83af56738533ced"
+   "bytes": 539822,
+   "hash": "sha256:99fdf5c24b2da4b23f52f8c0095e54fc2812eab8c64f91ead9c0fae254907267"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -29810,7 +29806,7 @@
    "format": "parquet",
    "mediatype": "application/vnd.apache.parquet",
    "description": "One row per bridge or other structure (field structure_group: bridge, tunnel or underpass, culvert, retaining wall, wildlife crossing, other structure): the best value of every source, the number of sources and themes, and summaries of works, crashes, counts, signs and surface.",
-   "rows": 7144,
+   "rows": 7151,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -29877,7 +29873,7 @@
       "name": "name",
       "type": "string",
       "description": "Name in the source language. Empty where the source has only a placeholder such as \"naam onbekend\"",
-      "filled": 0.928,
+      "filled": 0.929,
       "stored": "string"
      },
      {
@@ -29917,7 +29913,7 @@
       "name": "crosses",
       "type": "string",
       "description": "What lies under the bridge, see the table bridges. To select bridges over a waterway use over_waterway, because in Germany this field holds the road below",
-      "filled": 0.515,
+      "filled": 0.514,
       "stored": "string"
      },
      {
@@ -30135,7 +30131,7 @@
      {
       "name": "last_inspection",
       "type": "integer",
-      "description": "Year of the last main inspection. Germany: newest year among the parts, from an older state than the mark. Flanders: from the lists of 2020 and 2022, for the 573 bridges with a linked structure and a date",
+      "description": "Year of the last main inspection. Germany: newest year among the parts, from an older state than the mark. Flanders: from the lists of 2020 and 2022, for the bridges with a linked structure and a date (571)",
       "filled": 0,
       "stored": "int16",
       "constraints": {
@@ -30353,7 +30349,7 @@
       "name": "nearest_count_site",
       "type": "string",
       "description": "Nearest counting place with a volume per day, within 1,000 m. Interchanges, ramps, link roads and roundabouts, sections of INWEVA that ended before 2025 and volumes marked as doubtful are left out, so another place can be nearer: see count_sites. It can lie on another road, see nearest_count_road; for a road of the bridge itself use road_count_site",
-      "filled": 0.573,
+      "filled": 0.571,
       "stored": "string"
      },
      {
@@ -30361,7 +30357,7 @@
       "type": "number",
       "description": "Distance to it in metres",
       "unit": "m",
-      "filled": 0.573,
+      "filled": 0.571,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -30372,7 +30368,7 @@
       "type": "number",
       "description": "Motor vehicles per day at that place in the last year with a plausible volume, from traffic_per_year. Read nearest_count_directions first: Belgium gives one direction, Germany both",
       "unit": "vehicles per day",
-      "filled": 0.573,
+      "filled": 0.571,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -30382,7 +30378,7 @@
       "name": "nearest_count_year",
       "type": "integer",
       "description": "Year of that volume",
-      "filled": 0.573,
+      "filled": 0.571,
       "stored": "int16",
       "constraints": {
        "minimum": 1900,
@@ -30393,7 +30389,7 @@
       "name": "nearest_count_directions",
       "type": "string",
       "description": "one or both directions",
-      "filled": 0.573,
+      "filled": 0.571,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -30644,7 +30640,7 @@
       "name": "nearest_count_road",
       "type": "string",
       "description": "Number of the road of that place, as on signs",
-      "filled": 0.572,
+      "filled": 0.57,
       "stored": "string"
      },
      {
@@ -30652,7 +30648,7 @@
       "type": "number",
       "description": "Heavy vehicles per day in the same year and for the same directions, counted. The definition of heavy differs between the sources, see heavy_definition in traffic_per_year",
       "unit": "vehicles per day",
-      "filled": 0.554,
+      "filled": 0.552,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -30663,7 +30659,7 @@
       "type": "number",
       "description": "Vehicles per day of both directions, where the opposite direction is counted too. This field can be compared between the countries",
       "unit": "vehicles per day",
-      "filled": 0.306,
+      "filled": 0.302,
       "stored": "double",
       "constraints": {
        "minimum": 0
@@ -30758,7 +30754,7 @@
       "name": "over_waterway",
       "type": "string",
       "description": "yes when a waterway register has the bridge (Rijkswaterstaat for the three countries, De Vlaamse Waterweg). Empty does not mean that there is no water below",
-      "filled": 0.515,
+      "filled": 0.514,
       "stored": "string",
       "constraints": {
        "enum": [
@@ -30801,7 +30797,7 @@
       "name": "manager",
       "type": "string",
       "description": "Netherlands: manager, see the table bridges",
-      "filled": 0.482,
+      "filled": 0.483,
       "stored": "string"
      },
      {
@@ -31649,8 +31645,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridges_NL.parquet",
-   "bytes": 648744,
-   "hash": "sha256:87d065ed2294d3e92da6e3a737f8c57e0401e6eee2777a0a950640fcdf3c3f74"
+   "bytes": 648710,
+   "hash": "sha256:4a88260b46c696ff5612c0039e9c9cfe8fbeff80aec39a0e0f7cc2d51fc05731"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -31988,7 +31984,7 @@
      {
       "name": "last_inspection",
       "type": "integer",
-      "description": "Year of the last main inspection. Germany: newest year among the parts, from an older state than the mark. Flanders: from the lists of 2020 and 2022, for the 573 bridges with a linked structure and a date",
+      "description": "Year of the last main inspection. Germany: newest year among the parts, from an older state than the mark. Flanders: from the lists of 2020 and 2022, for the bridges with a linked structure and a date (571)",
       "filled": 0.961,
       "stored": "int16",
       "constraints": {
@@ -33507,7 +33503,7 @@
    "format": "parquet",
    "mediatype": "application/vnd.apache.parquet",
    "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
-   "rows": 124743,
+   "rows": 124736,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -33654,8 +33650,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_BE.parquet",
-   "bytes": 796335,
-   "hash": "sha256:e6a0740eb518ba9641cf1b01e343d8157b6058382e9bbb47f31f80461211c0e9"
+   "bytes": 795593,
+   "hash": "sha256:66ae993a9b9f242dfb4145549563ba027d184dcbfa6e66dae1bcacc52538e226"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -33665,7 +33661,7 @@
    "format": "parquet",
    "mediatype": "application/vnd.apache.parquet",
    "description": "Every record that belongs to a bridge, with theme, table, key, rule and distance.",
-   "rows": 202852,
+   "rows": 203039,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -33812,8 +33808,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/bridge_members_NL.parquet",
-   "bytes": 1460962,
-   "hash": "sha256:cc0c8b9dba4b1e678e87979c3bcbb40a2f313582dcea0e9314397a80e1077a78"
+   "bytes": 1461713,
+   "hash": "sha256:30f0d14ebf5da5501a432c010a154073fceef13363190a1a684bca3b240ecd01"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -35093,8 +35089,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/clusters/roads_NL.parquet",
-   "bytes": 34741,
-   "hash": "sha256:b0fd08b6e628a08abf1a21ad009cdf8f37988f3d5e29fd2ca0113de1eca5b317"
+   "bytes": 34735,
+   "hash": "sha256:2867e8a0cacd15f818694a7f15c8f6fe7ac474ccd20adbf240d308d5965173a8"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -36575,7 +36571,7 @@
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/regions.csv",
    "bytes": 89309,
-   "hash": "sha256:2b15f83c71e05a52e54d70f15ffda0a1193d3ac5ca5a85b973d59adb18c8f441"
+   "hash": "sha256:f5a92a40aaa1dc49eabcb8b35a7794d899f373f925b9814630cfb9c69397270c"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -37024,7 +37020,7 @@
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/data/region_groups.csv",
    "bytes": 15664,
-   "hash": "sha256:39b5754553ad73340b65705c313299718550f80373fed6d29d278716e43b5d63"
+   "hash": "sha256:064953389a31bfab376349c2923b07f157083c005f81eb4e89ed317c417de1b5"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -37178,8 +37174,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/CATALOGUE.csv",
-   "bytes": 31397,
-   "hash": "sha256:9154f71dcee0681864785e8d4ab2d712c557db43a322b1b9df9eaad874f2af93"
+   "bytes": 31517,
+   "hash": "sha256:01e33b6d2205e5ff084e3d339b064d46c233465e40722a6e07b657f68bc4d001"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -37190,7 +37186,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The values of all fields with a fixed list of values, with their meaning.",
-   "rows": 2011,
+   "rows": 2015,
    "schema": {
     "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
     "fields": [
@@ -37234,7 +37230,7 @@
       "name": "rows_BE",
       "type": "integer",
       "description": "Rows of Belgium with this value. Empty when the table has no file for Belgium",
-      "filled": 0.913,
+      "filled": 0.914,
       "constraints": {
        "minimum": 0
       }
@@ -37243,7 +37239,7 @@
       "name": "rows_NL",
       "type": "integer",
       "description": "Rows of the Netherlands with this value",
-      "filled": 0.866,
+      "filled": 0.867,
       "constraints": {
        "minimum": 0
       }
@@ -37252,7 +37248,7 @@
       "name": "rows_DE",
       "type": "integer",
       "description": "Rows of Germany with this value",
-      "filled": 0.583,
+      "filled": 0.584,
       "constraints": {
        "minimum": 0
       }
@@ -37268,8 +37264,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/code_lists.csv",
-   "bytes": 188478,
-   "hash": "sha256:ce774d3fd1f1f02e76625a1adc811a399c21fd1018630f9f42ac188242139dec"
+   "bytes": 189356,
+   "hash": "sha256:4a981dd9843bc3f1c0eb14b4dbb8c899fdfbdd4a14f7fe41158c1465f0485693"
   },
   {
    "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
@@ -37351,7 +37347,7 @@
       "name": "coverage_note",
       "type": "string",
       "description": "What the field covers",
-      "filled": 0.431
+      "filled": 0.434
      }
     ],
     "missingValues": [
@@ -37365,8 +37361,8 @@
     ]
    },
    "remote": "https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/FIELD_QUALITY.csv",
-   "bytes": 278529,
-   "hash": "sha256:3d1b5759c56fe332c5ea8ed6908b68611cef92c2e7ac7a1b7b0a3dd7acb6995f"
+   "bytes": 279300,
+   "hash": "sha256:3fddc41629e16f6537af3bf08fbb1a99935b1198cf56e3119d2238be09420ca5"
   }
  ],
  "licenses": [

@@ -71,8 +71,8 @@ def put(d, table, country, unit, weight=None, year=True, **what):
         m = w.where(np.asarray(ok, bool), 0).groupby(by).sum(); r = pd.DataFrame(dict(known=m, of=n)).reset_index(); r = r[r.of > 0]; C.append(r.assign(table=table, variable=k, country=country, unit=unit, year=r.year if year else pd.NA))
 def read(t, c, *k): return pq.read_table(f'{OUT}data/{t}/{c}.parquet', columns=list(k)).to_pandas()
 for c in ('BE', 'NL', 'DE'):
-    d = read('crashes', c, 'crash_id', 'nuts3', 'year', 'injury_crash', 'lon', 'speed_limit', 'link_id'); d = d[d.injury_crash.astype(float).eq(1)]
-    k = dict(place=d.lon.notna())
+    d = read('crashes', c, 'crash_id', 'nuts3', 'year', 'injury_crash', 'lon', 'speed_limit', 'link_id', 'location_level'); d = d[d.injury_crash.astype(float).eq(1)]
+    k = dict(place=d.lon.notna() & d.location_level.astype(str).ne('municipality'))
     if c != 'DE': s = read('crash_segments', c, 'crash_id', 'certain').set_index('crash_id').certain.astype(object); v = d.crash_id.map(s); k |= {'road segment': v.notna(), 'road segment, certain': v.eq('yes')}
     if c != 'NL': k['road link of the traffic model'] = d.link_id.notna()
     if d.speed_limit.notna().any(): k['speed limit noted by the police'] = d.speed_limit.notna()

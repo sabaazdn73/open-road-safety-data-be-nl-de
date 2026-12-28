@@ -693,7 +693,7 @@ speed_basis	reliability 100% in the source	Netherlands: the source calls the lim
 speed_basis	reliability 50% in the source	Netherlands: the source calls the limit half reliable
 speed_basis	stated by the source	The source gives the limit without a basis
 built_up_area	yes	The segment lies in a built-up area, in the Netherlands with at least half of its length
-built_up_area	partly	Netherlands: less than half of the length lies in a built-up area
+built_up_area	partly	Netherlands: less than half of the length lies in a built-up area. Flanders: the source gives a built-up area for a part of the segment or for one direction only
 built_up_area	no	The segment lies outside built-up areas
 width_quality	very reliable	The source calls the width very reliable
 width_quality	reliable	The source calls the width reliable
@@ -772,6 +772,7 @@ basis,heavy_basis	all days	Mean over all days
 basis	days counted	Mean over the days with a count
 heavy_basis	working days	Mean over the working days
 attention	below a tenth of the usual volume of the place	The volume, made from months, is lower than a tenth of the median year of its place
+attention	months out of balance with the stretch beside it	Months of this year break the balance of traffic with the next stretch of the motorway. They are left out of the mean where other months remain
 attention	fewer than nine months	The mean rests on fewer than nine months
 attention	further part of a section that has a row already	Second or later part of a census section: do not add the parts
 attention	heavy vehicles of working days only	The heavy vehicles are a mean of the working days
@@ -780,6 +781,9 @@ attention	more than twice above or below the years before and after	The value is
 attention	one or two weeks of counting	The mean rests on one or two weeks
 attention	part of the lanes	The counter covers a part of the lanes
 attention	the two directions differ by more than a factor of 1.7	One direction has more than 1.7 times the volume of the other
+attention	fewer than 100 days counted	Yearly mean of a loop of AWV that rests on fewer than 100 days. It can lie far from the mean of the whole year
+attention	more than 15% below the year after, low in the source	Zeeland, 2023: the volume is more than 15% below that of 2024. The file of the source is low in this year
+attention	the mean of all days equals that of the working days	Utrecht: the volume of all days is probably that of the working days, about 8% too high
 series	*	Years of INWEVA with the same network and method: compare values inside this group only
 network	exceptional transport, 90 t	Network for exceptional transport up to 90 t
 network	exceptional transport, 120 t	Network for exceptional transport up to 120 t

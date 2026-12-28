@@ -4,7 +4,7 @@ Guidance for AI agents that read or use this repository.
 
 ## What this repository is
 
-A dataset, not a model. Open records of bridges, road works, crashes, traffic counts, road links, speed limits and other attributes of road segments, limit signs, networks for exceptional transport, cycle paths, pavement surface, detours and dangerous points for Belgium (BE), the Netherlands (NL) and Germany (DE), from 61 public sources, with the same fields in each country. The files are Parquet. Data as of 22 December 2026, 24 December 2026 for the sources added with version 1.4.0, 25 December 2026 for those added with version 1.7.0, and 26 December 2026 for the roads of 24 municipalities of Flanders. Version 2.0.1.
+A dataset, not a model. Open records of bridges, road works, crashes, traffic counts, road links, speed limits and other attributes of road segments, limit signs, networks for exceptional transport, cycle paths, pavement surface, detours and dangerous points for Belgium (BE), the Netherlands (NL) and Germany (DE), from 61 public sources, with the same fields in each country. The files are Parquet. Data as of 22 December 2026, 24 December 2026 for the sources added with version 1.4.0, 25 December 2026 for those added with version 1.7.0, and 26 December 2026 for the roads of 24 municipalities of Flanders. Version 2.0.2.
 
 ## Where things are
 
@@ -63,7 +63,7 @@ If you are connected to the server in mcp/, use its tools (about first). For the
 - Larger areas are prefixes of nuts3: BE22 is the province of Limburg in Belgium (BE223, BE224 and BE225), NL42 is the province of Limburg in the Netherlands, BE2 is Flanders. Resolve a name with `python code/extract.py --find <word>` or with data/region_groups.csv, and ask the user when a name fits several regions. A municipality is not a region: use extract.py --municipality, or --near and --bbox.
 - The keys and relations of all tables are in datapackage.json (primaryKey, uniqueKeys, foreignKeys, and relationsNotComplete for relations with gaps).
 - Table keys: bridge_id, work_id, crash_id, site_id, link_id, sign_id, surface_id, detour_id, point_id, measure_id, segment_id, route_id, path_id, section_id, feature_id, structure_id, closure_id, pavement_work_id, volume_id, condition_id, stretch_id, junction_id, and section_id in road_sections. The key of traffic_per_year and traffic_loads is site_id and year, that of road_section_years section_id and year.
-- bridge_condition.cluster_id points to the bridge clusters, for 574 of its 2,825 rows; link says how. 332 links rest on a weaker rule. The other structures have no place.
+- bridge_condition.cluster_id points to the bridge clusters, for 572 of its 2,825 rows; link says how. 330 links rest on a weaker rule. The other structures have no place.
 - From a bridge in Flanders to speed limits, lanes and routes for heavy transport: clusters/bridge_segments_BE, then segment_id in road_segments and transport_routes.
 - crash_segments joins crash_id to segment_id, count_site_segments joins site_id to segment_id, street_counts has segment_id. Read rule and certain first. A counting place can have several segments: do not divide or add its volume. A segment can have several places: reduce to one row per segment_id and year before a join (rule in DATA_DICTIONARY.md, count_site_segments).
 - road_section_years joins volume and crashes of a section of a main road per year, years without a crash included. Take no_overlap = yes in road_sections before sections are added up, and read basis (how the extent of the section is known) and method (how the volume was obtained). Flemish regional roads have one volume, volume_2019 in road_sections, and none per year. junction_group of crash_segments = junction_id of road_junctions.
@@ -95,7 +95,7 @@ If you are connected to the server in mcp/, use its tools (about first). For the
 ## Changing this repository
 
 - Do not add records of a source without a licence that permits redistribution. Four sources are known to the code and left out of the files for this reason (column in_release of CATALOGUE.csv).
-- A source that forbids commercial use goes into noncommercial/ and into no table or cluster.
+- A source that forbids commercial use goes into noncommercial/ and into no table or cluster. The rows of Telraam outside Flanders are an open case: the holder gives two statements ([DATA_LICENCES.md](DATA_LICENCES.md)). Tell the user this before a commercial use.
 - Do not add personal data. code/persons.py takes names and numbers out of the descriptions of works. The crash tables hold no names, no plates and no exact dates.
 - A new source needs a row in CATALOGUE.csv, its fields in code/meanings.tsv or code/describe.py and a check in code/checks.py. CONTRIBUTING.md gives the steps and the conditions for a source.
 - A new value of a class needs a line in code/code_meanings.tsv; describe.py names the values and fields without a meaning. A new key or relation goes into code/schema.py.

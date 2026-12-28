@@ -1,6 +1,6 @@
 # Open road safety data for Belgium, the Netherlands and Germany
 
-> Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 61 sources, in Parquet tables with the same fields in each country, joined per bridge, per road and per region (NUTS 2024 level 3). Version 2.0.1, data as of 22 to 26 December 2026. A dataset with joins in space; the data files hold no result of a safety analysis and no crash model. Some traffic volumes come from models.
+> Open records of bridges, road works, crashes, traffic counts, speed limits and road links from 61 sources, in Parquet tables with the same fields in each country, joined per bridge, per road and per region (NUTS 2024 level 3). Version 2.0.2, data as of 22 to 26 December 2026. A dataset with joins in space; the data files hold no result of a safety analysis and no crash model. Some traffic volumes come from models.
 
 ## Start here
 

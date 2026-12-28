@@ -1,17 +1,17 @@
 lag,pairs,b,se,var_dx,country,cls
-1,4580,-0.37018,0.45502,0.0033,BE,motorway
-2,4039,-0.14326,0.20262,0.00614,BE,motorway
-3,3452,-0.13669,0.2145,0.00876,BE,motorway
-4,2919,-0.25915,0.2497,0.00874,BE,motorway
-5,2332,-0.4328,0.23909,0.0077,BE,motorway
-6,1768,-0.6358,0.45885,0.00704,BE,motorway
-7,1168,-0.62766,0.50476,0.00881,BE,motorway
-8,590,-0.37081,0.4992,0.00894,BE,motorway
-1,299,0.18718,1.11071,0.01072,NL,"outside, one carriageway"
-2,239,0.00303,0.68667,0.02474,NL,"outside, one carriageway"
-3,166,0.11201,0.47022,0.03384,NL,"outside, one carriageway"
-4,115,-1.73545,0.89595,0.02254,NL,"outside, one carriageway"
-5,52,-1.52326,1.06874,0.03864,NL,"outside, one carriageway"
+1,4571,-0.71024,0.47723,0.00238,BE,motorway
+2,4029,-0.3705,0.29815,0.00389,BE,motorway
+3,3441,-0.43698,0.27479,0.00533,BE,motorway
+4,2909,-0.59947,0.26438,0.00567,BE,motorway
+5,2326,-0.68398,0.33967,0.00568,BE,motorway
+6,1762,-0.84008,0.48098,0.00632,BE,motorway
+7,1161,-0.71406,0.51324,0.00818,BE,motorway
+8,588,-0.78273,0.58285,0.00671,BE,motorway
+1,309,0.08465,1.11665,0.01008,NL,"outside, one carriageway"
+2,247,-0.05349,0.68633,0.02324,NL,"outside, one carriageway"
+3,173,0.18502,0.45676,0.03251,NL,"outside, one carriageway"
+4,121,-1.78973,0.89429,0.02146,NL,"outside, one carriageway"
+5,53,-1.54488,1.08579,0.03801,NL,"outside, one carriageway"
 1,5144,0.47956,0.30738,0.00213,DE,motorway
 2,4147,0.69934,0.21335,0.00388,DE,motorway
 3,3349,0.67777,0.25162,0.00595,DE,motorway

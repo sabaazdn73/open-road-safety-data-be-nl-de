@@ -35,31 +35,31 @@ BE-A70041     2016  one                    9,824                            all 
 
 source_id        year  places  change_percent
 bast_counts      2019  1210    0.3
-bast_counts      2020  1280    -14.1
-bast_counts      2021  1317    2.4
+bast_counts      2020  1281    -14.1
+bast_counts      2021  1318    2.5
 bast_counts      2022  1357    4.6
 bast_counts      2023  1300    3.7
-bast_counts      2024  1211    0.9
-bast_counts      2025  1143    1.1
-rws_inweva       2019  4267    1
-rws_inweva       2021  4128    5.2
-rws_inweva       2022  4140    8.3
-rws_inweva       2023  4205    3.6
-rws_inweva       2025  3712    1.3
-verkeerscentrum  2019  1022    0.6
-verkeerscentrum  2020  1039    -20.6
-verkeerscentrum  2021  1043    11.6
-verkeerscentrum  2022  1032    8.3
-verkeerscentrum  2023  1031    2.7
-verkeerscentrum  2024  1020    0.8
-verkeerscentrum  2025  1011    1.4
+bast_counts      2024  1210    0.9
+bast_counts      2025  1142    1.1
+rws_inweva       2019  4268    1
+rws_inweva       2021  4130    5.2
+rws_inweva       2022  4141    8.3
+rws_inweva       2023  4206    3.6
+rws_inweva       2025  3711    1.3
+verkeerscentrum  2019  1020    0.6
+verkeerscentrum  2020  1036    -20.6
+verkeerscentrum  2021  1040    11.6
+verkeerscentrum  2022  1029    8.2
+verkeerscentrum  2023  1030    2.7
+verkeerscentrum  2024  1016    0.8
+verkeerscentrum  2025  1008    1.4
 
 4. When were the bridges built? Bridges with a known year of construction, without tunnels, underpasses, wildlife crossings and noise barriers. The lists differ: Germany has the federal roads, the Netherlands the state roads. For Belgium only the 17 movable bridges have a year.
 
 built           be  nl    de
 before 1945     0   38    1669
 1945 to 1964    9   177   3864
-1965 to 1984    5   1034  15112
+1965 to 1984    5   1035  15112
 1985 to 2004    3   558   12173
 2005 and later  0   697   7067
 
@@ -104,24 +104,24 @@ vehicles_per_day_one_direction  segments  million_m2  mean_age_years
 8. How much road, traffic and how many injury crashes do the sections of main roads hold per year? Only sections that share no segment with another one (no_overlap) and years with an observed volume. The number of sections changes with the counting places of each year. The countries register crashes differently, so the numbers do not compare their safety.
 
 country  road_kind                year  sections  km     million_vehicle_km  injury_crashes  fatal_crashes  sections_without_a_crash
-BE       motorway                 2020  888       1,667  17,002              865             26             508
-BE       motorway                 2022  881       1,656  20,509              1272            39             434
-BE       motorway                 2025  872       1,639  21,176              1234            28             451
+BE       motorway                 2020  886       1,662  16,988              859             26             507
+BE       motorway                 2022  881       1,656  20,558              1272            39             434
+BE       motorway                 2025  869       1,636  21,160              1231            28             449
 DE       federal road             2020  746       2,768  9,028               1833            31             194
 DE       federal road             2022  757       2,808  9,550               2005            52             179
 DE       federal road             2025  620       2,347  7,961               1686            33             147
 DE       motorway                 2020  850       2,688  47,200              2960            72             154
 DE       motorway                 2022  852       2,698  50,927              3277            54             134
 DE       motorway                 2025  754       2,443  50,844              3459            45             95
-NL       motorway                 2020  1740      2,771  30,779              383             20             1446
+NL       motorway                 2020  1740      2,770  30,775              383             20             1446
 NL       motorway                 2022  1799      2,828  36,231              794             33             1312
-NL       motorway                 2025  1773      3,295  42,239              1059            32             1181
+NL       motorway                 2025  1773      3,294  42,234              1059            32             1181
 NL       provincial road          2020  167       343    771                 16              3              153
 NL       provincial road          2022  360       645    1,692               30              3              330
 NL       provincial road          2025  334       613    1,772               46              9              291
-NL       state road, no motorway  2020  249       455    1,786               30              3              223
-NL       state road, no motorway  2022  293       509    2,319               70              8              241
-NL       state road, no motorway  2025  381       578    3,008               150             4              277
+NL       state road, no motorway  2020  249       439    1,710               30              3              223
+NL       state road, no motorway  2022  293       489    2,212               70              8              241
+NL       state road, no motorway  2025  381       554    2,869               150             4              277
 
 9. How are the junctions and their injury crashes spread over the number of legs, with and without a roundabout? Belgium is Flanders and Brussels. Most junctions join quiet streets, and the table holds no volumes, so the numbers do not show which form is safer.
 

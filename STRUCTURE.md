@@ -9,13 +9,13 @@ Contents: [From the sources to the tables](#from-the-sources-to-the-tables), [Ta
 ```
 61 sources (CATALOGUE.csv)
         |  code/bridges.py, crashes.py, works.py, gipod.py, counts.py, network.py, other_tables.py, add_reference_points.py,
-        |  add_roads.py, add_points.py, add_counts.py, add_ramps.py, add_inweva.py, add_network.py, add_volumes.py, add_condition.py,
+        |  add_roads.py, add_points.py, add_counts.py, add_ramps.py, add_balance.py, add_inweva.py, add_network.py, add_volumes.py, add_condition.py,
         |  add_works.py, add_detours.py, add_surface.py, add_places.py, add_bridge_places.py, add_crash_fields.py, add_loops.py, add_directions.py,
         |  add_traffic.py, add_street_counts.py, add_segment_fields.py, add_stretches.py, add_signs.py, add_bridge_values.py, add_links.py, add_labels.py,
         |  add_screening.py (methods that METHODS.md compares and tests);
         |  outlines.py reads the outlines of bridges
         v
-32 tables, one Parquet file per table and country        data/<table>/<BE|NL|DE>.parquet
+36 tables, one Parquet file per table and country        data/<table>/<BE|NL|DE>.parquet
    same fields, same order and same types in each country (code/harmonise.py)
    every record has: country, region (NUTS 2024 level 3), longitude, latitude and source_id; bridges: source_key
    apart from counts, counts_hourly, traffic_loads, crash_segments, count_site_segments and section_volume_segments, which take their
@@ -89,7 +89,7 @@ All fields, with the share of filled cells per country, are in [DATA_DICTIONARY.
 - Pavement works by class: the table pavement_works (Limburg). Classes: renewal 376, local repair 297, combined with redesign or cycle path works 94, small block or concrete works 61, asphalt works of unknown kind 11.
 - Road safety: injury crashes (crashes), the official lists of dangerous points of Flanders and of crash concentration zones of Brussels (dangerous_points) and the small safety measures of AWV (safety_measures).
 - Traffic: one volume per counting place and year (traffic_per_year), the counting places and all counts behind it (count_sites, counts, counts_hourly), heavy traffic by class and axle passages of the German counters (traffic_loads), one yearly volume per section of the main roads of Flanders (section_volumes) and the modelled traffic per road link (links). For Wallonia: [noncommercial/](noncommercial/README.md).
-- Condition of bridges in Flanders: the table bridge_condition. It has 2,825 structures, 2,649 of them with a class, and no damage per element. 574 structures are linked to a bridge of the clusters, 332 of them by a weaker rule (field link); the lists give no coordinates.
+- Condition of bridges in Flanders: the table bridge_condition. It has 2,825 structures, 2,649 of them with a class, and no damage per element. 572 structures are linked to a bridge of the clusters, 330 of them by a weaker rule (field link); the lists give no coordinates.
 
 `python code/extract.py --region BE22 --out limburg` writes all of these tables for one region.
 
@@ -134,7 +134,7 @@ Each row of bridge_members names the rule (field relation) and the distance, so 
 | links | line within 20 m, class of the road fits | Germany, where no outline is known: the class of the road is that of the road on the bridge, and the link is at most ten times as long as the bridge (1,067) |
 | links | line within 10 m | Bridges without an outline and without a class of the road (5, 76 and 117) |
 | detours | same works site | Detour lines of works on the structure |
-| bridge_condition | the rule of the field link | Structure of the condition lists (Belgium, 574) |
+| bridge_condition | the rule of the field link | Structure of the condition lists (Belgium, 572) |
 | bridge_closures | bridge named in the list | Dated closure (Belgium, 16) |
 
 Two numbers describe crashes at a bridge, and they differ in meaning:
@@ -188,7 +188,7 @@ Periods: crashes of Belgium 2017 to 2025, of the Netherlands 2016 to 2025, of Ge
 
 ## Where the files are stored
 
-The files are stored in this repository on GitHub, and each version is archived at Zenodo with a DOI. A reader needs no account and no key.
+The files are stored in this repository on GitHub, and each version is archived at Zenodo with a DOI. The files of the latest version are open there; those of earlier versions are closed, and their tags stay on GitHub. A reader needs no account and no key.
 
 | What | Where | Size |
 |---|---|---|

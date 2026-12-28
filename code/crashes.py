@@ -78,7 +78,8 @@ if cc == 'NL':
     for c in pd.read_csv(z.open(P + 'Ongevallengegevens/ongevallen.txt'), usecols=use, dtype=str, keep_default_na=False, chunksize=150000):
         c = c.reset_index(drop=True); xy = pl.reindex(c.FK_VELD5); lon, lat = to_wgs(xy.X_COORD.values, xy.Y_COORD.values, RD)
         key = c.VKL_NUMMER.astype('int64').values; fl = {k: np.isin(key, v).astype('int8') for k, v in sets.items()}
-        rd = wv.reindex(c.WVK_ID); code = lambda k, *cols: c[list(cols)].isin([k]).any(axis=1).astype('int8')
+        full = c[['WSE_ID', 'WDK_ID', 'WGD_CODE_1', 'WVL_ID']].ne('').any(axis=1)      # a crash with a short registration has no layout, surface, weather or lighting, and its circumstances are not recorded either: empty and not 0
+        rd = wv.reindex(c.WVK_ID); code = lambda k, *cols: (lambda hit: hit.astype('Int8').where(hit | full))(c[list(cols)].isin([k]).any(axis=1))
         k_ = c.FK_VELD5.str[:3]; mid = c.NIVEAUKOP.eq('E') & k_.eq('WVK'); w1, w2 = c.WGD_CODE_1.map(wx), c.WGD_CODE_2.map(wx)
         L.append(small(known(pd.DataFrame(dict(crash_id='NL' + c.VKL_NUMMER, municipality_code='GM' + c.GME_ID.str.zfill(4), municipality=c.GME_NAAM, year=c.JAAR_VKL.astype('int16'), severity=c.AP3_CODE.map({'DOD': 'fatal', 'LET': 'injury, severity not published', 'UMS': 'damage only'}), **fl,
             junction=c.WSE_ID.map({'1': 'no', '2': 'no', '3': 'yes', '4': 'yes', '5': 'yes', '6': 'no', '7': 'no', '8': 'no'}), collision=c.AOL_ID.map(coll), light=c.LGD_ID.map({'1': 'day', '2': 'dark', '3': 'twilight'}), lighting=c.WVL_ID.map({'1': 'street lights on', '2': 'street lights off', '3': 'no street lights'}),

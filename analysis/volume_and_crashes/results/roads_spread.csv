@@ -1,5 +1,5 @@
 country,cls,roads,mean,tau,p_alike
-BE,motorway,20,-0.321,0.76,0.005
+BE,motorway,20,-0.655,0.819,0.008
 NL,motorway,18,1.704,1.658,0.019
 NL,"outside, separate carriageways",1,,,
 NL,"outside, one carriageway",2,,,

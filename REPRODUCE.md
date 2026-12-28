@@ -9,10 +9,10 @@ Contents: [The same files](#1-the-same-files), [What the rebuild needs](#2-what-
 The address with `main` always gives the newest version. For work that others must be able to repeat, put the tag of the version in its place:
 
 ```
-https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.1/clusters/bridges_BE.parquet
+https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/v2.0.2/clusters/bridges_BE.parquet
 ```
 
-`python code/download.py --tag v2.0.1` fetches all Parquet files of one version and compares each with its SHA-256 value in files.json. Each version is also archived at Zenodo (https://doi.org/10.5281/zenodo.25568485). An extract made with code/extract.py holds a file about.txt with the version and the request.
+`python code/download.py --tag v2.0.2` fetches all Parquet files of one version and compares each with its SHA-256 value in files.json. Each version is also archived at Zenodo (https://doi.org/10.5281/zenodo.25568485), where the files of the latest version are open. An extract made with code/extract.py holds a file about.txt with the version and the request.
 
 The folder [examples/](examples) has six short scripts with the output that they gave, and one for R that was not run. In a clone they read its files, elsewhere the files by address with the tag. With a clone: `BASE=/path/to/clone/ python examples/1_compare_injury_crashes.py`. `python tests/test_examples.py` runs all of them on the files of the clone and compares the output.
 
@@ -39,6 +39,8 @@ python code/refresh.py --build                                 # all steps, in t
 python code/refresh.py --build --start "clusters_bridges.py BE"    # go on after an interruption
 python tests/compare_build.py /path/to/result                  # compare every value with the clone
 ```
+
+With OUT set to an empty folder the build writes all tables there and leaves out the last step, checks.py, which also reads the map, the tests and the documents. Compare such a build with a version by `python tests/compare_build.py`, or copy its tables into a clone and run `python code/checks.py` there.
 
 - OUT is an empty folder. The build copies compiled/, CATALOGUE.csv and FIELD_QUALITY.csv into it, because some steps read them. Without OUT the build writes over the files of the clone.
 - RAW is only read. Files that one step makes for a later one go into OUT/build/, which is not published.
@@ -76,7 +78,7 @@ Time and memory of version 2.0.1 (26 December 2026, two processor cores shared w
 | add_crash_fields.py | 24 | 1.8 | regions.py | 2 | 0.6 |
 | add_loops.py | 2 | 0.5 | region_groups.py | 1 | 0.1 |
 | add_ramps.py | 9 | 1.2 | map_packs.py | 22 | 2.2 |
-| add_inweva.py | 82 | 0.7 |  |  |  |
+| add_inweva.py | 82 | 0.7 | add_balance.py (new in 2.0.2) | 8 | 0.6 |
 
 The 57 steps took 33 minutes. harmonise.py runs twice: add_sections.py and add_junctions.py need its fields, and the tables that they write need it as well. The steps after these (official_totals.py to files_list.py in the list STEPS) write tables for reading, documents and lists and take about four minutes. checks.py takes seven minutes and 4.6 GB. Do not run it beside other heavy work on a machine with 8 GB: in a test the system stopped it once for lack of memory.
 
@@ -89,6 +91,8 @@ Version 2.0.1 was built on 26 December 2026 from the source files in an empty fo
 | Same number of rows, same fields, every value equal in the same order | 73 of 82 |
 | Other values only in the fields that this version corrects (CHANGELOG.md) | 6: traffic_per_year and road_section_years of the three countries |
 | One more field, closed_part, and every other value equal | 3: works of the three countries |
+
+Version 2.0.2 was built from the 182 source files into an empty folder on 28 December 2026: 65 steps, 25 minutes, 3.7 GB of memory at most, without checks.py. Before its corrections were made, the same build with the code of that day gave 82 of 82 files equal to the tables that stood there, value by value. All files of this version are those of the build with the corrections.
 
 Version 1.7.0 was built again on 25 December 2026 in a new environment with newer packages (pandas 3.1.2, numpy 2.5.5): 48 of 52 files were equal in the same order and 2 after sorting by the key; in 2 files some numbers differed in the last digit.
 

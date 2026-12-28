@@ -5,7 +5,7 @@ def lab(r): return re.sub(r'^([ABNRE])0*(\d+?)(\d)$', lambda m: m[1] + str(int(m
 def cnt(s, name): return s.value_counts().rename(name)
 R = []
 def last(cc):
-    v = load('counts', cc); v = all_days(v[(v.quantity == 'motor vehicles per day') & ~v.value_plausible.astype(object).isin(['no', 'doubtful'])]).sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); s = in_network(load('count_sites', cc))[['site_id', 'road']].merge(v[['site_id', 'value', 'year', 'directions']], on='site_id'); s['two'] = np.where(s.directions.astype(str) == 'one', 2 * s.value, s.value); return s[s.road.fillna('') != '']
+    v = load('counts', cc); v = usable(v[v.quantity == 'motor vehicles per day']).sort_values(['site_id', 'year', 'month']).drop_duplicates('site_id', keep='last'); s = in_network(load('count_sites', cc))[['site_id', 'road']].merge(v[['site_id', 'value', 'year', 'directions']], on='site_id'); s['two'] = np.where(s.directions.astype(str) == 'one', 2 * s.value, s.value); return s[s.road.fillna('') != '']
 def fin(d, cc):
     d = d.copy(); d.index.name = 'road'; d = d.reset_index(); d = d[d.road.notna() & (d.road != '')]; d.insert(0, 'cluster_id', 'RD-' + cc + '-' + d.road.astype(str)); d.insert(1, 'country', cc)
     for k in d.columns:

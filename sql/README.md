@@ -4,7 +4,7 @@ DuckDB reads the Parquet files of this repository directly. It is a free program
 
 | File | What it does |
 |---|---|
-| [views.sql](views.sql) | one view per table, 44 in all, with a description of each |
+| [views.sql](views.sql) | one view per table, 48 in all, with a description of each |
 | [rules.sql](rules.sql) | the rules of the tables: unique keys, filled fields, allowed values, limits and relations between tables. Each rule counts the rows that break it |
 | [checks.sql](checks.sql) | 16 rules on the meaning of the values, such as: a volume of both directions is never less than that of one |
 | [queries.sql](queries.sql) | ten questions, from the number of crashes to the licences behind an answer. The answers are in [queries.txt](queries.txt) |
@@ -47,14 +47,14 @@ The views wallonia_section_volumes and wallonia_section_volumes_month_2025 read 
 |---|---|---|
 | has the form of the field | 14 | 0 |
 | is a number | 630 | 0 |
-| is a value of the list | 734 | 0 |
-| is filled | 1,088 | 0 |
+| is a value of the list | 737 | 0 |
+| is filled | 1,084 | 0 |
 | is not above its limit | 242 | 0 |
 | is not below its limit | 947 | 0 |
 | is the country of the file | 71 | 0 |
 | key is unique | 81 | 0 |
 | points to a row of another table | 208 | 0 |
-| all | 4,018 | 0 |
+| all | 4,014 | 0 |
 
 The counts are in [rules_summary.csv](rules_summary.csv) and [checks.csv](checks.csv). When a rule is broken, run.py names the table, the field and the number of rows.
 

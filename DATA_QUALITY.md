@@ -1,18 +1,18 @@
 # Quality of the data
 
-What was measured on the files of version 2.0.1. The order is that of the elements of quality of ISO 19157, the standard for the quality of geographic data. This is a report of the maintainer and not a certificate of a third party. The results are written by code/quality_report.py; one row per measure, table and country is in [compiled/data_quality.csv](compiled/data_quality.csv). What a user has to know before a figure is used is in [LIMITS.md](LIMITS.md), and the same per field in [FIELD_QUALITY.csv](FIELD_QUALITY.csv).
+What was measured on the files of version 2.0.2. The order is that of the elements of quality of ISO 19157, the standard for the quality of geographic data. This is a report of the maintainer and not a certificate of a third party. The results are written by code/quality_report.py; one row per measure, table and country is in [compiled/data_quality.csv](compiled/data_quality.csv). What a user has to know before a figure is used is in [LIMITS.md](LIMITS.md), and the same per field in [FIELD_QUALITY.csv](FIELD_QUALITY.csv).
 
 ## Result in short
 
 | Element | Measure | Result |
 |---|---|---|
-| Completeness, commission | rows whose key occurs more than once in its file | 0 of 18,162,983 |
+| Completeness, commission | rows whose key occurs more than once in its file | 0 of 18,163,161 |
 | Completeness, omission | injury crashes against the official totals | Belgium 100.0% (2017 to 2025), Germany 88.5% to 92.4% (2020 to 2025) |
 | Logical consistency, concept | tables with the same fields in the same order in each country | 25 of 25 |
-| Logical consistency, domain | filled cells outside their list of values, limits or form, in the fields that have such a rule | 0 of 266,853,681 |
-| Logical consistency, format | blank text, spaces at the ends, control characters, letters that the source lost | 85 of 365,689,894 |
-| Logical consistency, relations | references between tables without a target, over all 217 relations | 41,672 of 34,909,581, all in the 9 relations of the table below |
-| Logical consistency, topology | places outside the rectangle around the country | 0 of 14,716,695 |
+| Logical consistency, domain | filled cells outside their list of values, limits or form, in the fields that have such a rule | 0 of 265,168,581 |
+| Logical consistency, format | blank text, spaces at the ends, control characters, letters that the source lost | 85 of 364,006,018 |
+| Logical consistency, relations | references between tables without a target, over all 217 relations | 41,672 of 34,909,733, all in the 9 relations of the table below |
+| Logical consistency, topology | places outside the rectangle around the country | 0 of 14,716,700 |
 | Positional accuracy | distances between two files | see the table below |
 | Thematic accuracy | the same quantity in two files | see the table below |
 | Temporal quality | works with a period that cannot be right or used | 3,752 of 762,107, marked |
@@ -97,7 +97,7 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | links | NL | 675,706 | 100.0% | 0 | 0 | 0 in 1 |
 | links | DE | 3,290,486 | 100.0% | 0 | 0 | 0 in 1 |
 | section_volumes | BE | 9,164 | 100.0% | 0 | 0 | 0 in 2 |
-| bridge_condition | BE | 2,825 | 20.3% | 0 | 0 | 0 in 3 |
+| bridge_condition | BE | 2,825 | 20.2% | 0 | 0 | 0 in 3 |
 | street_counts | BE | 1,598 | 100.0% | 0 | 0 | 41 in 4 |
 | street_counts | NL | 214 | 100.0% | 0 | 0 | 5 in 4 |
 | street_counts | DE | 288 | 100.0% | 0 | 0 | 6 in 3 |
@@ -126,7 +126,7 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | road_junctions | BE | 239,517 | 100.0% | 0 | 0 | 0 in 2 |
 | road_junctions | NL | 474,446 | 100.0% | 0 | 0 | 0 in 2 |
 | road_section_segments | BE | 39,078 | by join | 0 | 0 | 0 in 3 |
-| road_section_segments | NL | 13,113 | by join | 0 | 0 | 0 in 3 |
+| road_section_segments | NL | 13,104 | by join | 0 | 0 | 0 in 3 |
 | road_section_segments | DE | 16,287 | by join | 0 | 0 | 0 in 3 |
 | road_section_years | BE | 68,049 | by join | 0 | 0 | 0 in 2 |
 | road_section_years | NL | 47,200 | by join | 0 | 0 | 0 in 2 |
@@ -136,10 +136,10 @@ Place: records with coordinates. Key: rows with a key that is not unique or is e
 | road_sections | DE | 2,329 | 100.0% | 0 | 0 | 0 in 3 |
 | section_volume_segments | BE | 49,266 | by join | 0 | 0 | 0 in 3 |
 | clusters/bridges | BE | 5,738 | 100.0% | 0 | 0 | 0 in 4 |
-| clusters/bridges | NL | 7,144 | 100.0% | 0 | 0 | 0 in 4 |
+| clusters/bridges | NL | 7,151 | 100.0% | 0 | 0 | 0 in 4 |
 | clusters/bridges | DE | 41,509 | 100.0% | 0 | 2 | 0 in 4 |
-| clusters/bridge_members | BE | 124,743 | by join | 0 | 0 | 0 in 1 |
-| clusters/bridge_members | NL | 202,852 | by join | 0 | 0 | 0 in 1 |
+| clusters/bridge_members | BE | 124,736 | by join | 0 | 0 | 0 in 1 |
+| clusters/bridge_members | NL | 203,039 | by join | 0 | 0 | 0 in 1 |
 | clusters/bridge_members | DE | 243,330 | by join | 0 | 0 | 0 in 1 |
 | clusters/works_sites | BE | 603,498 | 100.0% | 0 | 0 | 0 in 1 |
 | clusters/roads | BE | 822 | by join | 0 | 0 | none |
@@ -157,13 +157,13 @@ No survey was made. The table shows how far places lie from the objects of anoth
 
 | Records | Distance measured | Records measured | Median, m | 90%, m | 95%, m | Join up to |
 |---|---|---|---|---|---|---|
-| crashes, Belgium | place noted by the police to the nearest road of the traffic model | 269,541 | 0.4 | 2.5 | 4.3 | no limit |
-| crashes, Germany | place noted by the police to the nearest road of the traffic model | 2,109,137 | 0.8 | 2.8 | 4.1 | no limit |
+| crashes, Belgium | place given by the source, often calculated from an address or a kilometre, to the nearest road of the traffic model | 269,541 | 0.4 | 2.5 | 4.3 | no limit |
+| crashes, Germany | place given by the source to the nearest road of the traffic model | 2,109,137 | 0.8 | 2.8 | 4.1 | no limit |
 | counting places, Belgium | place of the counter to its segment of the road register, nearest one; without the places whose segment the source itself names | 2,723 | 1.4 | 9.8 | 11.0 | 25 m |
 | counting places, Netherlands | place of the counter to its segment of the road register, nearest one; without the places whose segment the source itself names | 6,084 | 0.5 | 5.6 | 10.9 | 25 m |
 | volumes of main roads, Belgium | line of the section to the segment of the road register, rule on the line | 29,951 | 0.5 | 1.8 | 3.3 | 5 m |
 | bridges, Belgium | record of another list of bridges to the bridge that it was joined to | 623 | 0.0 | 12.6 | 32.2 | 75 m |
-| bridges, Netherlands | record of another list of bridges to the bridge that it was joined to | 231 | 0.0 | 0.6 | 2.0 | 75 m |
+| bridges, Netherlands | record of another list of bridges to the bridge that it was joined to | 230 | 0.0 | 0.5 | 2.1 | 75 m |
 
 Netherlands, crashes: the source places a crash on an object of the road network and not on a coordinate. Its manual gives an accuracy of 200 m for roads with hectometre posts. The field location_level says what each point stands for.
 
@@ -185,9 +185,9 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 | Table | Country | Field | Rows marked | Of |
 |---|---|---|---|---|
 | bridges | DE | position_doubtful | yes 39 | 54,549 |
-| counts | BE | value_plausible | doubtful 1,717, no 49 | 777,441 |
-| counts | NL | value_plausible | doubtful 1,115 | 252,736 |
-| counts | DE | value_plausible | doubtful 12 | 86,646 |
+| counts | BE | value_plausible | doubtful 2,111, no 49 | 777,441 |
+| counts | NL | value_plausible | doubtful 1,685 | 252,736 |
+| counts | DE | value_plausible | doubtful 32 | 86,646 |
 | counts_hourly | BE | value_plausible | no 286, doubtful 264 | 35,084 |
 | limit_signs | BE | value_plausible | no 36 | 14,579 |
 | limit_signs | NL | value_plausible | no 49 | 15,934 |
@@ -198,10 +198,10 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 | street_counts | NL | speed_plausible | doubtful 11 | 214 |
 | street_counts | DE | value_plausible | doubtful 24 | 288 |
 | street_counts | DE | speed_plausible | doubtful 15 | 288 |
-| traffic_per_year | BE | value_plausible | doubtful 94, no 49 | 39,204 |
-| traffic_per_year | BE | heavy_plausible | doubtful 14 | 39,204 |
-| traffic_per_year | NL | value_plausible | doubtful 392 | 128,223 |
-| traffic_per_year | NL | heavy_plausible | doubtful 723 | 128,223 |
+| traffic_per_year | BE | value_plausible | doubtful 109, no 49 | 39,204 |
+| traffic_per_year | BE | heavy_plausible | doubtful 63 | 39,204 |
+| traffic_per_year | NL | value_plausible | doubtful 670 | 128,223 |
+| traffic_per_year | NL | heavy_plausible | doubtful 1,001 | 128,223 |
 | traffic_per_year | DE | value_plausible | doubtful 6 | 43,490 |
 | traffic_per_year | DE | heavy_plausible | doubtful 6 | 43,490 |
 | road_segments | BE | speed_plausible | no 1,745 | 645,288 |
@@ -209,9 +209,10 @@ Values that look wrong are marked and not changed. Filter on these fields first:
 | road_segments | NL | speed_plausible | no 8 | 1,676,590 |
 | road_segments | NL | width_plausible | no 1,547 | 1,676,590 |
 | road_segments | NL | limits_plausible | no 18 | 1,676,590 |
-| road_section_years | BE | value_plausible | doubtful 3 | 68,049 |
-| road_section_years | NL | value_plausible | doubtful 68 | 47,200 |
-| road_section_years | NL | heavy_plausible | doubtful 77 | 47,200 |
+| road_section_years | BE | value_plausible | doubtful 18 | 68,049 |
+| road_section_years | BE | heavy_plausible | doubtful 18 | 68,049 |
+| road_section_years | NL | value_plausible | doubtful 308 | 47,200 |
+| road_section_years | NL | heavy_plausible | doubtful 317 | 47,200 |
 | road_section_years | DE | value_plausible | doubtful 5 | 20,961 |
 | road_section_years | DE | heavy_plausible | doubtful 5 | 20,961 |
 | clusters/bridges | DE | position_doubtful | yes 35 | 41,509 |

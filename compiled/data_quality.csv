@@ -45,8 +45,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nuts3 without a row in regions,crashes,BE,0,326515,0.0,
 "logical consistency, relations",values of link_id without a row in links_be,crashes,BE,0,269541,0.0,
 "completeness, commission",rows whose key occurs more than once,crashes,NL,0,1237603,0.0,crash_id
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",crashes,NL,0,33162258,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",crashes,NL,0,41784821,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",crashes,NL,0,31475078,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",crashes,NL,0,40097641,0.0,
 "completeness, omission",records without a place,crashes,NL,0,1237603,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",crashes,NL,0,1237603,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,crashes,NL,0,1237603,0.0,
@@ -69,7 +69,7 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of opposite_site_id without a row in count_sites_be,count_sites,BE,0,1844,0.0,
 "completeness, commission",rows whose key occurs more than once,count_sites,NL,0,16029,0.0,site_id
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",count_sites,NL,0,110536,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",count_sites,NL,0,229082,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",count_sites,NL,0,229084,0.0,
 "completeness, omission",records without a place,count_sites,NL,0,16029,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",count_sites,NL,0,16029,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,count_sites,NL,0,16029,0.0,
@@ -85,20 +85,20 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of source_id without a row in catalogue,count_sites,DE,0,13340,0.0,
 "logical consistency, relations",values of same_counter_as without a row in count_sites_de,count_sites,DE,0,416,0.0,
 "completeness, commission",rows whose key occurs more than once,counts,BE,0,777441,0.0,"site_id, year, month, day, quantity, period"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",counts,BE,0,6219490,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",counts,BE,0,8557541,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",counts,BE,0,6219580,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",counts,BE,0,8557935,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_be,counts,BE,0,777441,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,counts,BE,0,777441,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,counts,BE,0,777441,0.0,
 "completeness, commission",rows whose key occurs more than once,counts,NL,0,252736,0.0,"site_id, year, month, day, quantity, period"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",counts,NL,0,1762740,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",counts,NL,0,2530224,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",counts,NL,0,1763206,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",counts,NL,0,2530690,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_nl,counts,NL,0,252736,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,counts,NL,0,252736,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,counts,NL,0,252736,0.0,
 "completeness, commission",rows whose key occurs more than once,counts,DE,0,86646,0.0,"site_id, year, month, day, quantity, period"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",counts,DE,0,649093,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",counts,DE,0,928187,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",counts,DE,0,649113,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",counts,DE,0,928207,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_de,counts,DE,0,86646,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,counts,DE,0,86646,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,counts,DE,0,86646,0.0,
@@ -216,18 +216,18 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nuts3 without a row in regions,links,DE,0,3290485,0.0,
 "completeness, commission",rows whose key occurs more than once,section_volumes,BE,0,9164,0.0,volume_id
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",section_volumes,BE,0,90002,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",section_volumes,BE,0,172501,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",section_volumes,BE,0,172562,0.0,
 "completeness, omission",records without a place,section_volumes,BE,0,9164,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",section_volumes,BE,0,9164,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,section_volumes,BE,0,9164,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,section_volumes,BE,0,9164,0.0,
 "completeness, commission",rows whose key occurs more than once,bridge_condition,BE,0,2825,0.0,condition_id
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",bridge_condition,BE,0,8340,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",bridge_condition,BE,0,48221,0.0,
-"completeness, omission",records without a place,bridge_condition,BE,2251,2825,79.681,
-"logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",bridge_condition,BE,0,574,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",bridge_condition,BE,0,8334,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",bridge_condition,BE,0,48213,0.0,
+"completeness, omission",records without a place,bridge_condition,BE,2253,2825,79.752,
+"logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",bridge_condition,BE,0,572,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,bridge_condition,BE,0,2804,0.0,
-"logical consistency, relations",values of cluster_id without a row in clusters_bridges_be,bridge_condition,BE,0,574,0.0,
+"logical consistency, relations",values of cluster_id without a row in clusters_bridges_be,bridge_condition,BE,0,572,0.0,
 "logical consistency, relations",values of source_id without a row in catalogue,bridge_condition,BE,0,2825,0.0,
 "completeness, commission",rows whose key occurs more than once,street_counts,BE,0,1598,0.0,site_id
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",street_counts,BE,0,40184,0.0,
@@ -256,8 +256,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of source_id without a row in catalogue,street_counts,DE,0,288,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_de,street_counts,DE,6,288,2.083,
 "completeness, commission",rows whose key occurs more than once,traffic_per_year,BE,0,39204,0.0,"site_id, year"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",traffic_per_year,BE,0,759296,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",traffic_per_year,BE,0,997926,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",traffic_per_year,BE,0,759190,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",traffic_per_year,BE,0,998024,0.0,
 "completeness, omission",records without a place,traffic_per_year,BE,0,39204,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",traffic_per_year,BE,0,39204,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_be,traffic_per_year,BE,0,39204,0.0,
@@ -266,8 +266,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of source_id without a row in catalogue,traffic_per_year,BE,0,39204,0.0,
 "logical consistency, relations",values of opposite_site_id without a row in count_sites_be,traffic_per_year,BE,0,16594,0.0,
 "completeness, commission",rows whose key occurs more than once,traffic_per_year,NL,0,128223,0.0,"site_id, year"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",traffic_per_year,NL,0,2522327,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",traffic_per_year,NL,0,3191073,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",traffic_per_year,NL,0,2522769,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",traffic_per_year,NL,0,3191793,0.0,
 "completeness, omission",records without a place,traffic_per_year,NL,0,128223,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",traffic_per_year,NL,0,128223,0.0,
 "logical consistency, relations",values of site_id without a row in count_sites_nl,traffic_per_year,NL,0,128223,0.0,
@@ -442,12 +442,12 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of section_id without a row in road_sections_be,road_section_segments,BE,0,39078,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_segments,BE,0,39078,0.0,
 "logical consistency, relations",values of segment_id without a row in road_segments_be,road_section_segments,BE,0,39078,0.0,
-"completeness, commission",rows whose key occurs more than once,road_section_segments,NL,0,13113,0.0,"section_id, segment_id, link_id"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_segments,NL,0,13113,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_segments,NL,0,52452,0.0,
-"logical consistency, relations",values of section_id without a row in road_sections_nl,road_section_segments,NL,0,13113,0.0,
-"logical consistency, relations",values of nuts3 without a row in regions,road_section_segments,NL,0,13113,0.0,
-"logical consistency, relations",values of segment_id without a row in road_segments_nl,road_section_segments,NL,0,13113,0.0,
+"completeness, commission",rows whose key occurs more than once,road_section_segments,NL,0,13104,0.0,"section_id, segment_id, link_id"
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_segments,NL,0,13104,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_segments,NL,0,52416,0.0,
+"logical consistency, relations",values of section_id without a row in road_sections_nl,road_section_segments,NL,0,13104,0.0,
+"logical consistency, relations",values of nuts3 without a row in regions,road_section_segments,NL,0,13104,0.0,
+"logical consistency, relations",values of segment_id without a row in road_segments_nl,road_section_segments,NL,0,13104,0.0,
 "completeness, commission",rows whose key occurs more than once,road_section_segments,DE,0,16287,0.0,"section_id, segment_id, link_id"
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_segments,DE,0,16287,0.0,
 "logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_segments,DE,0,65148,0.0,
@@ -455,13 +455,13 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_segments,DE,0,16287,0.0,
 "logical consistency, relations",values of link_id without a row in links_de,road_section_segments,DE,0,16287,0.0,
 "completeness, commission",rows whose key occurs more than once,road_section_years,BE,0,68049,0.0,"section_id, year"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_years,BE,0,948397,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_years,BE,0,1084495,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_years,BE,0,948368,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_years,BE,0,1084466,0.0,
 "logical consistency, relations",values of section_id without a row in road_sections_be,road_section_years,BE,0,68049,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_years,BE,0,68049,0.0,
 "completeness, commission",rows whose key occurs more than once,road_section_years,NL,0,47200,0.0,"section_id, year"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_years,NL,0,795340,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_years,NL,0,889740,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_section_years,NL,0,795766,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_section_years,NL,0,890166,0.0,
 "logical consistency, relations",values of section_id without a row in road_sections_nl,road_section_years,NL,0,47200,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_years,NL,0,47200,0.0,
 "completeness, commission",rows whose key occurs more than once,road_section_years,DE,0,20961,0.0,"section_id, year"
@@ -470,8 +470,8 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of section_id without a row in road_sections_de,road_section_years,DE,0,20961,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,road_section_years,DE,0,20961,0.0,
 "completeness, commission",rows whose key occurs more than once,road_sections,BE,0,7561,0.0,section_id
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_sections,BE,0,133797,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_sections,BE,0,187619,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",road_sections,BE,0,133792,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",road_sections,BE,0,187614,0.0,
 "completeness, omission",records without a place,road_sections,BE,0,7561,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",road_sections,BE,0,7561,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,road_sections,BE,0,7561,0.0,
@@ -501,23 +501,23 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nuts3 without a row in regions,section_volume_segments,BE,0,49266,0.0,
 "logical consistency, relations",values of segment_id without a row in road_segments_be,section_volume_segments,BE,0,49266,0.0,
 "completeness, commission",rows whose key occurs more than once,clusters/bridges,BE,0,5738,0.0,cluster_id
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridges,BE,0,146725,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridges,BE,0,222939,0.0,
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridges,BE,0,146703,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridges,BE,0,222909,0.0,
 "completeness, omission",records without a place,clusters/bridges,BE,0,5738,0.0,
 "logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",clusters/bridges,BE,0,5738,0.0,
 "logical consistency, relations",values of nuts3 without a row in regions,clusters/bridges,BE,0,5738,0.0,
 "logical consistency, relations",values of nearest_count_site without a row in count_sites_be,clusters/bridges,BE,0,1998,0.0,
-"logical consistency, relations",values of nearest_short_count_site without a row in count_sites_be,clusters/bridges,BE,0,356,0.0,
+"logical consistency, relations",values of nearest_short_count_site without a row in count_sites_be,clusters/bridges,BE,0,354,0.0,
 "logical consistency, relations",values of complex_id without a row in clusters_bridges_be,clusters/bridges,BE,0,5738,0.0,
-"completeness, commission",rows whose key occurs more than once,clusters/bridges,NL,0,7144,0.0,cluster_id
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridges,NL,0,215137,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridges,NL,0,309632,0.0,
-"completeness, omission",records without a place,clusters/bridges,NL,0,7144,0.0,
-"logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",clusters/bridges,NL,0,7144,0.0,
-"logical consistency, relations",values of nuts3 without a row in regions,clusters/bridges,NL,0,7144,0.0,
-"logical consistency, relations",values of nearest_count_site without a row in count_sites_nl,clusters/bridges,NL,0,4093,0.0,
+"completeness, commission",rows whose key occurs more than once,clusters/bridges,NL,0,7151,0.0,cluster_id
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridges,NL,0,215228,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridges,NL,0,309775,0.0,
+"completeness, omission",records without a place,clusters/bridges,NL,0,7151,0.0,
+"logical consistency, topology","places outside the rectangle around the country, or with one coordinate only",clusters/bridges,NL,0,7151,0.0,
+"logical consistency, relations",values of nuts3 without a row in regions,clusters/bridges,NL,0,7151,0.0,
+"logical consistency, relations",values of nearest_count_site without a row in count_sites_nl,clusters/bridges,NL,0,4082,0.0,
 "logical consistency, relations",values of nearest_short_count_site without a row in count_sites_nl,clusters/bridges,NL,0,60,0.0,
-"logical consistency, relations",values of complex_id without a row in clusters_bridges_nl,clusters/bridges,NL,0,7144,0.0,
+"logical consistency, relations",values of complex_id without a row in clusters_bridges_nl,clusters/bridges,NL,0,7151,0.0,
 "completeness, commission",rows whose key occurs more than once,clusters/bridges,DE,0,41509,0.0,cluster_id
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridges,DE,0,1496560,0.0,
 "logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridges,DE,2,2276116,0.0,
@@ -527,14 +527,14 @@ element,measure,table,country,count,of,percent,note
 "logical consistency, relations",values of nearest_count_site without a row in count_sites_de,clusters/bridges,DE,0,10998,0.0,
 "logical consistency, relations",values of nearest_short_count_site without a row in count_sites_de,clusters/bridges,DE,0,20,0.0,
 "logical consistency, relations",values of complex_id without a row in clusters_bridges_de,clusters/bridges,DE,0,41509,0.0,
-"completeness, commission",rows whose key occurs more than once,clusters/bridge_members,BE,0,124743,0.0,"cluster_id, table, record_id"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridge_members,BE,0,473142,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridge_members,BE,0,722628,0.0,
-"logical consistency, relations",values of cluster_id without a row in clusters_bridges_be,clusters/bridge_members,BE,0,124743,0.0,
-"completeness, commission",rows whose key occurs more than once,clusters/bridge_members,NL,0,202852,0.0,"cluster_id, table, record_id"
-"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridge_members,NL,0,810375,0.0,
-"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridge_members,NL,0,1216079,0.0,
-"logical consistency, relations",values of cluster_id without a row in clusters_bridges_nl,clusters/bridge_members,NL,0,202852,0.0,
+"completeness, commission",rows whose key occurs more than once,clusters/bridge_members,BE,0,124736,0.0,"cluster_id, table, record_id"
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridge_members,BE,0,473116,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridge_members,BE,0,722588,0.0,
+"logical consistency, relations",values of cluster_id without a row in clusters_bridges_be,clusters/bridge_members,BE,0,124736,0.0,
+"completeness, commission",rows whose key occurs more than once,clusters/bridge_members,NL,0,203039,0.0,"cluster_id, table, record_id"
+"logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridge_members,NL,0,811123,0.0,
+"logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridge_members,NL,0,1217201,0.0,
+"logical consistency, relations",values of cluster_id without a row in clusters_bridges_nl,clusters/bridge_members,NL,0,203039,0.0,
 "completeness, commission",rows whose key occurs more than once,clusters/bridge_members,DE,0,243330,0.0,"cluster_id, table, record_id"
 "logical consistency, domain","cells outside the rules of datapackage.json (list of values, limits, form)",clusters/bridge_members,DE,0,973283,0.0,
 "logical consistency, format","text cells that are blank, start or end with a space, or hold a control character or the mark of a lost letter",clusters/bridge_members,DE,0,1459943,0.0,
@@ -574,9 +574,9 @@ element,measure,table,country,count,of,percent,note
 temporal quality,periods of works marked as doubtful,works,BE,3728,752876,0.495,
 temporal quality,periods of works marked as doubtful,works,NL,24,9231,0.26,
 thematic accuracy,rows marked in position_doubtful,bridges,DE,39,54549,0.071,yes: 39
-thematic accuracy,rows marked in value_plausible,counts,BE,1766,777441,0.227,doubtful: 1717; no: 49
-thematic accuracy,rows marked in value_plausible,counts,NL,1115,252736,0.441,doubtful: 1115
-thematic accuracy,rows marked in value_plausible,counts,DE,12,86646,0.014,doubtful: 12
+thematic accuracy,rows marked in value_plausible,counts,BE,2160,777441,0.278,doubtful: 2111; no: 49
+thematic accuracy,rows marked in value_plausible,counts,NL,1685,252736,0.667,doubtful: 1685
+thematic accuracy,rows marked in value_plausible,counts,DE,32,86646,0.037,doubtful: 32
 thematic accuracy,rows marked in value_plausible,counts_hourly,BE,550,35084,1.568,no: 286; doubtful: 264
 thematic accuracy,rows marked in value_plausible,limit_signs,BE,36,14579,0.247,no: 36
 thematic accuracy,rows marked in value_plausible,limit_signs,NL,49,15934,0.308,no: 49
@@ -587,10 +587,10 @@ thematic accuracy,rows marked in value_plausible,street_counts,NL,18,214,8.411,d
 thematic accuracy,rows marked in speed_plausible,street_counts,NL,11,214,5.14,doubtful: 11
 thematic accuracy,rows marked in value_plausible,street_counts,DE,24,288,8.333,doubtful: 24
 thematic accuracy,rows marked in speed_plausible,street_counts,DE,15,288,5.208,doubtful: 15
-thematic accuracy,rows marked in value_plausible,traffic_per_year,BE,143,39204,0.365,doubtful: 94; no: 49
-thematic accuracy,rows marked in heavy_plausible,traffic_per_year,BE,14,39204,0.036,doubtful: 14
-thematic accuracy,rows marked in value_plausible,traffic_per_year,NL,392,128223,0.306,doubtful: 392
-thematic accuracy,rows marked in heavy_plausible,traffic_per_year,NL,723,128223,0.564,doubtful: 723
+thematic accuracy,rows marked in value_plausible,traffic_per_year,BE,158,39204,0.403,doubtful: 109; no: 49
+thematic accuracy,rows marked in heavy_plausible,traffic_per_year,BE,63,39204,0.161,doubtful: 63
+thematic accuracy,rows marked in value_plausible,traffic_per_year,NL,670,128223,0.523,doubtful: 670
+thematic accuracy,rows marked in heavy_plausible,traffic_per_year,NL,1001,128223,0.781,doubtful: 1001
 thematic accuracy,rows marked in value_plausible,traffic_per_year,DE,6,43490,0.014,doubtful: 6
 thematic accuracy,rows marked in heavy_plausible,traffic_per_year,DE,6,43490,0.014,doubtful: 6
 thematic accuracy,rows marked in speed_plausible,road_segments,BE,1745,645288,0.27,no: 1745
@@ -598,9 +598,10 @@ thematic accuracy,rows marked in width_plausible,road_segments,BE,134,645288,0.0
 thematic accuracy,rows marked in speed_plausible,road_segments,NL,8,1676590,0.0,no: 8
 thematic accuracy,rows marked in width_plausible,road_segments,NL,1547,1676590,0.092,no: 1547
 thematic accuracy,rows marked in limits_plausible,road_segments,NL,18,1676590,0.001,no: 18
-thematic accuracy,rows marked in value_plausible,road_section_years,BE,3,68049,0.004,doubtful: 3
-thematic accuracy,rows marked in value_plausible,road_section_years,NL,68,47200,0.144,doubtful: 68
-thematic accuracy,rows marked in heavy_plausible,road_section_years,NL,77,47200,0.163,doubtful: 77
+thematic accuracy,rows marked in value_plausible,road_section_years,BE,18,68049,0.026,doubtful: 18
+thematic accuracy,rows marked in heavy_plausible,road_section_years,BE,18,68049,0.026,doubtful: 18
+thematic accuracy,rows marked in value_plausible,road_section_years,NL,308,47200,0.653,doubtful: 308
+thematic accuracy,rows marked in heavy_plausible,road_section_years,NL,317,47200,0.672,doubtful: 317
 thematic accuracy,rows marked in value_plausible,road_section_years,DE,5,20961,0.024,doubtful: 5
 thematic accuracy,rows marked in heavy_plausible,road_section_years,DE,5,20961,0.024,doubtful: 5
 thematic accuracy,rows marked in position_doubtful,clusters/bridges,DE,35,41509,0.084,yes: 35

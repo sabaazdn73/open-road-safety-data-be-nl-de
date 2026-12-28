@@ -44,7 +44,7 @@ mid = {k: shapely.LineString(v).interpolate(.5, normalized=True) if len(v) > 1 e
 lo, la = np.array([mid[k].x for k in w.index]), np.array([mid[k].y for k in w.index]); reg_ = regions(); tr = shapely.STRtree(reg_.geometry.values); cc = np.full(len(w), None, object); a, b = tr.query(shapely.points(lo, la), predicate='within'); cc[a] = reg_.country.values[b]
 for c in ('BE', 'NL', 'DE'):
     m = cc == c; i = (c + '-T' + pd.Series(w.index[m])).values; site(c, site_id=i, name='', road='', direction='both', lon=lo[m].round(6), lat=la[m].round(6), source_id='telraam')
-    for lab, v in (('motor vehicles in 12 hours', w.car[m] + w.heavy[m]), ('heavy vehicles in 12 hours', w.heavy[m])): cnt(c, site_id=i, year=2026, month=10, day='2026-10-13', quantity=lab, value=v.round(0).values, period='7:00 to 19:00 on one Tuesday', directions='both', method='observed by sensor', days_counted=1)
+    for lab, v in (('motor vehicles in 12 hours', w.car[m] + w.heavy[m]), ('heavy vehicles in 12 hours', w.heavy[m])): cnt(c, value_plausible=np.where((w.car[m] + w.heavy[m]) == 0, 'doubtful', None), site_id=i, year=2026, month=10, day='2026-10-13', quantity=lab, value=v.round(0).values, period='7:00 to 19:00 on one Tuesday', directions='both', method='observed by sensor', days_counted=1)
 # Netherlands: Zuid-Holland 2010 to 2025 (the national roads are in add_inweva.py)
 def midline(l):
     l = l if isinstance(l[0][0], (int, float)) else max(l, key=len)

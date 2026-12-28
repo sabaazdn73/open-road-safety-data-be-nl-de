@@ -516,13 +516,13 @@ crashes,road_type,municipal road,Road of a municipality,150316,0,0
 crashes,road_type,national road,Road of the state,0,346086,0
 crashes,road_type,regional road,Road of the region or the province,150054,0,0
 crashes,road_type,unknown,The source gives no type,1672,0,0
-crashes,on_bridge,0,The police did not record a bridge or viaduct,0,1228096,0
+crashes,on_bridge,0,The police did not record a bridge or viaduct,0,806302,0
 crashes,on_bridge,1,The police recorded a bridge or viaduct,0,9507,0
-crashes,in_tunnel,0,The police did not record a tunnel,0,1225832,0
+crashes,in_tunnel,0,The police did not record a tunnel,0,804037,0
 crashes,in_tunnel,1,The police recorded a tunnel,0,11771,0
-crashes,road_works,0,Road works were not recorded,293172,1230537,0
+crashes,road_works,0,Road works were not recorded,293172,808742,0
 crashes,road_works,1,Road works were recorded,1819,7066,0
-crashes,temporary_closure,0,A temporary closure was not recorded,0,1236187,0
+crashes,temporary_closure,0,A temporary closure was not recorded,0,814391,0
 crashes,temporary_closure,1,A temporary closure was recorded,0,1416,0
 crashes,location_level,coordinates,The source gives coordinates of the crash,288547,0,2219353
 crashes,location_level,hectometre post,The point is the hectometre post at the crash,0,356764,0
@@ -617,9 +617,9 @@ counts,period,mean of all days of the week in summer,"Mean over the seven days o
 counts,period,mean of all days of the year,Mean over all days of the year,6635,237315,85990
 counts,period,mean of the days counted in the year,"Mean over the days with a count, see days_counted",116,0,0
 counts,period,mean of the working days of the year,Mean over the working days of the year,0,3464,0
-counts,directions,both,Both directions together,3694,13208,86646
+counts,directions,both,Both directions together,3694,13198,86646
 counts,directions,not stated,The source does not say which directions,0,256,0
-counts,directions,one,One direction,773721,239272,0
+counts,directions,one,One direction,773721,239282,0
 counts,directions,part of one direction,A part of the lanes of one direction,26,0,0
 counts,method,corrected by the road manager,Value that the road manager corrected,0,30783,0
 counts,method,derived from other counters by the road manager,Value that the road manager calculated from counters at other places,0,14426,0
@@ -632,9 +632,9 @@ counts,method,permanent counter,Value of a counter that works all year,0,0,65467
 counts,method,"published by the road manager, kind of value not explained","Value of the road manager, who does not say whether it was counted or modelled",0,54,0
 counts,method,published by the source,"Value of the source, which does not say how it was obtained",0,1520,0
 counts,method,temporary counter,Value of a counter that worked for a short time,0,0,10970
-counts,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",1717,1115,12
+counts,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",2111,1685,32
 counts,value_plausible,no,"Tested, and not plausible: do not use the value",49,0,0
-counts,value_plausible,yes,"Tested, and in the expected range",771944,244233,64240
+counts,value_plausible,yes,"Tested, and in the expected range",771640,244129,64240
 counts_hourly,day_type,Fridays,Mean over the Fridays,1427,0,
 counts_hourly,day_type,Mondays,Mean over the Mondays,1427,0,
 counts_hourly,day_type,Saturdays,Mean over the Saturdays,6635,0,
@@ -865,8 +865,8 @@ links,tunnel,no,The link is not in a tunnel,389943,674470,3285979
 links,tunnel,yes,The link is in a tunnel,946,1236,4507
 section_volumes,road_part,main carriageway,"Main carriageway, the traffic on the road itself",8345,,
 section_volumes,road_part,ramp or link road,"Entry, exit or link road",819,,
-section_volumes,directions,both,Both directions together,8319,,
-section_volumes,directions,one,One direction,26,,
+section_volumes,directions,both,Both directions together,8258,,
+section_volumes,directions,one,One direction,87,,
 section_volumes,method,input of the noise maps; the source does not say which values were counted and which modelled,Volume used for the noise maps; the source does not say which values were counted,9164,,
 bridge_condition,condition_class_2020,1,Good,924,,
 bridge_condition,condition_class_2020,2,Acceptable,1036,,
@@ -888,7 +888,7 @@ bridge_condition,works_2026,replacement/renovation?,"Replacement or renovation, 
 bridge_condition,works_2026,replacement?,"Replacement, with the question mark of the source",7,,
 bridge_condition,link,both road numbers and the municipality,The two road numbers and the municipality of the list agree with one bridge,164,,
 bridge_condition,link,number of the structure,The structure number of the list is the number of the bridge in the source,66,,
-bridge_condition,link,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",332,,
+bridge_condition,link,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",330,,
 bridge_condition,link,roads and street of the description of 2026,The road numbers and a street in the description of the list of 2026 agree with one bridge,12,,
 bridge_condition,action_2025,to be decided,The action is not decided yet,1,,
 bridge_condition,action_2025,to be repaired,The structure is to be repaired,15,,
@@ -920,8 +920,8 @@ traffic_per_year,heavy_definition,heavy vehicles and cars with a trailer,"Heavy 
 traffic_per_year,heavy_definition,vehicles longer than 5.6 m,"Vehicles longer than 5.6 m, long vans included",0,1769,0
 traffic_per_year,heavy_definition,vehicles longer than 6.9 m,Vehicles longer than 6.9 m,32425,0,0
 traffic_per_year,heavy_definition,vehicles over 3.5 t,Vehicles with a permitted mass over 3.5 t,0,0,30801
-traffic_per_year,directions,both,Both directions together,0,8563,43490
-traffic_per_year,directions,one,One direction,39178,119660,0
+traffic_per_year,directions,both,Both directions together,0,8558,43490
+traffic_per_year,directions,one,One direction,39178,119665,0
 traffic_per_year,directions,part of one direction,A part of the lanes of one direction,26,0,0
 traffic_per_year,basis,all days,Mean over all days,39088,128223,43490
 traffic_per_year,basis,days counted,Mean over the days with a count,116,0,0
@@ -947,19 +947,23 @@ traffic_per_year,heavy_method,permanent counter,Value of a counter that works al
 traffic_per_year,heavy_method,"published by the road manager, kind of value not explained","Value of the road manager, who does not say whether it was counted or modelled",0,27,0
 traffic_per_year,heavy_method,published by the source,"Value of the source, which does not say how it was obtained",0,380,0
 traffic_per_year,heavy_method,temporary counter,Value of a counter that worked for a short time,0,0,5485
-traffic_per_year,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",94,392,6
+traffic_per_year,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",109,670,6
 traffic_per_year,value_plausible,no,"Tested, and not plausible: do not use the value",49,0,0
-traffic_per_year,value_plausible,yes,"Tested, and in the expected range",39024,122400,32592
-traffic_per_year,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",14,723,6
-traffic_per_year,heavy_plausible,yes,"Tested, and in the expected range",32411,120647,31648
+traffic_per_year,value_plausible,yes,"Tested, and in the expected range",39009,122348,32592
+traffic_per_year,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",63,1001,6
+traffic_per_year,heavy_plausible,yes,"Tested, and in the expected range",32362,120595,31648
 traffic_per_year,attention,below a tenth of the usual volume of the place,"The volume, made from months, is lower than a tenth of the median year of its place",25,0,0
-traffic_per_year,attention,fewer than nine months,The mean rests on fewer than nine months,447,0,0
+traffic_per_year,attention,fewer than 100 days counted,Yearly mean of a loop of AWV that rests on fewer than 100 days. It can lie far from the mean of the whole year,202,0,0
+traffic_per_year,attention,fewer than nine months,The mean rests on fewer than nine months,456,0,0
 traffic_per_year,attention,further part of a section that has a row already,Second or later part of a census section: do not add the parts,0,0,3152
 traffic_per_year,attention,heavy vehicles of working days only,The heavy vehicles are a mean of the working days,0,1420,0
+traffic_per_year,attention,months out of balance with the stretch beside it,Months of this year break the balance of traffic with the next stretch of the motorway. They are left out of the mean where other months remain,22,0,0
+traffic_per_year,attention,"more than 15% below the year after, low in the source","Zeeland, 2023: the volume is more than 15% below that of 2024. The file of the source is low in this year",0,52,0
 traffic_per_year,attention,more than 60% heavy vehicles,"More than 60% of the vehicles are heavy, at a place with more than 500 vehicles",100,192,0
 traffic_per_year,attention,more than twice above or below the years before and after,The value is more than twice or less than half of the years around it,15,81,5
 traffic_per_year,attention,one or two weeks of counting,The mean rests on one or two weeks,38,0,0
 traffic_per_year,attention,part of the lanes,The counter covers a part of the lanes,26,0,0
+traffic_per_year,attention,the mean of all days equals that of the working days,"Utrecht: the volume of all days is probably that of the working days, about 8% too high",0,226,0
 traffic_per_year,attention,the two directions differ by more than a factor of 1.7,One direction has more than 1.7 times the volume of the other,130,770,0
 traffic_per_year,series,2012 to 2015,Years of INWEVA with the same network and method: compare values inside this group only,0,30637,0
 traffic_per_year,series,2016 to 2019,Years of INWEVA with the same network and method: compare values inside this group only,0,34799,0
@@ -967,10 +971,10 @@ traffic_per_year,series,2020 to 2023,Years of INWEVA with the same network and m
 traffic_per_year,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,17318,0
 traffic_per_year,in_latest_network,no,The section is not in the network of 2025,0,22186,0
 traffic_per_year,in_latest_network,yes,The section is in the network of 2025,0,96115,0
-traffic_per_year,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",37651,112776,32088
-traffic_per_year,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",300,1863,122
-traffic_per_year,jump_check,two methods,"The same, and flagged by an isolation forest as well",142,864,40
-traffic_per_year,jump_nearby,no,Such a place has the same years and not this change,195,1717,13
+traffic_per_year,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",37639,112776,32088
+traffic_per_year,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",300,1867,121
+traffic_per_year,jump_check,two methods,"The same, and flagged by an isolation forest as well",139,860,41
+traffic_per_year,jump_nearby,no,Such a place has the same years and not this change,192,1717,13
 traffic_per_year,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,89,794,20
 traffic_loads,counter_type,3+0,not explained by the source,,,17
 traffic_loads,counter_type,5+1,Counter that tells five classes of vehicles apart,,,1835
@@ -1225,9 +1229,9 @@ road_segments,speed_basis,limit of the older number of the road,"Flanders: the r
 road_segments,speed_basis,reliability 100% in the source,Netherlands: the source calls the limit fully reliable,0,1210707,
 road_segments,speed_basis,reliability 50% in the source,Netherlands: the source calls the limit half reliable,0,84853,
 road_segments,speed_basis,stated by the source,The source gives the limit without a basis,3355,0,
-road_segments,built_up_area,no,The segment lies outside built-up areas,266439,423713,
-road_segments,built_up_area,partly,Netherlands: less than half of the length lies in a built-up area,0,25447,
-road_segments,built_up_area,yes,"The segment lies in a built-up area, in the Netherlands with at least half of its length",265850,1227430,
+road_segments,built_up_area,no,The segment lies outside built-up areas,248386,423713,
+road_segments,built_up_area,partly,Netherlands: less than half of the length lies in a built-up area. Flanders: the source gives a built-up area for a part of the segment or for one direction only,26070,25447,
+road_segments,built_up_area,yes,"The segment lies in a built-up area, in the Netherlands with at least half of its length",257833,1227430,
 road_segments,width_quality,less reliable,The source calls the width less reliable,0,34644,
 road_segments,width_quality,reliable,The source calls the width reliable,0,124762,
 road_segments,width_quality,very reliable,The source calls the width very reliable,0,1000956,
@@ -1505,9 +1509,9 @@ road_junctions,highest_manager,municipality or other,Road of a municipality or a
 road_junctions,highest_manager,province,Road of the province,76,14974,
 road_junctions,highest_manager,region,Road of the region,31391,0,
 road_junctions,highest_manager,state,Road of the state,11,2780,
-road_junctions,built_up_area,no,No leg lies in a built-up area,98383,72538,
-road_junctions,built_up_area,partly,Some of the legs lie in a built-up area,14875,36366,
-road_junctions,built_up_area,yes,All legs lie in a built-up area,101784,365542,
+road_junctions,built_up_area,no,No leg lies in a built-up area,89965,72538,
+road_junctions,built_up_area,partly,Some of the legs lie in a built-up area,27509,36366,
+road_junctions,built_up_area,yes,All legs lie in a built-up area,97568,365542,
 road_section_years,method,corrected by the road manager,Value that the road manager corrected,0,2124,0
 road_section_years,method,derived from other counters by the road manager,Value that the road manager calculated from counters at other places,0,1858,0
 road_section_years,method,model of the road manager,Value of a model of the road manager,0,5999,0
@@ -1519,22 +1523,22 @@ road_section_years,method,the two directions differ,Two counting places on one l
 road_section_years,series,2016 to 2019,Years of INWEVA with the same network and method: compare values inside this group only,0,11534,0
 road_section_years,series,2020 to 2023,Years of INWEVA with the same network and method: compare values inside this group only,0,12248,0
 road_section_years,series,2024 and later,Years of INWEVA with the same network and method: compare values inside this group only,0,7042,0
-road_section_years,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",3,68,5
-road_section_years,value_plausible,yes,"Tested, and in the expected range",7980,33495,13729
-road_section_years,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",0,77,5
-road_section_years,heavy_plausible,yes,"Tested, and in the expected range",7983,33007,12987
-road_section_years,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",7939,34567,13414
-road_section_years,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",14,189,70
-road_section_years,jump_check,two methods,"The same, and flagged by an isolation forest as well",23,127,26
-road_section_years,jump_nearby,no,Such a place has the same years and not this change,16,139,7
+road_section_years,value_plausible,doubtful,"Tested, and unusual: look at the value before using it",18,308,5
+road_section_years,value_plausible,yes,"Tested, and in the expected range",7965,33468,13729
+road_section_years,heavy_plausible,doubtful,"Tested, and unusual: look at the value before using it",18,317,5
+road_section_years,heavy_plausible,yes,"Tested, and in the expected range",7965,32980,12987
+road_section_years,jump_check,no jump,"Within a factor of 1.25 of at least one of the years beside it, or between them",7925,34567,13414
+road_section_years,jump_check,one method,"At least 25% above, or at least 20% below, the years beside it",14,195,70
+road_section_years,jump_check,two methods,"The same, and flagged by an isolation forest as well",22,121,26
+road_section_years,jump_nearby,no,Such a place has the same years and not this change,15,139,7
 road_section_years,jump_nearby,yes,One of the three nearest counting places on the same road has the same change in the same years,21,117,12
 road_sections,road_kind,federal road,Germany: a federal road (Bundesstrasse),0,0,913
 road_sections,road_kind,motorway,A motorway,903,2770,1416
 road_sections,road_kind,provincial road,Netherlands: a road counted by a province,0,1156,0
 road_sections,road_kind,regional road,Flanders: a numbered road of the region that is no motorway,6658,0,0
 road_sections,road_kind,"state road, no motorway",Netherlands: a road of the state whose number does not start with A,0,794,0
-road_sections,directions,both,Both directions together,6656,1289,2329
-road_sections,directions,one,One direction,905,3431,0
+road_sections,directions,both,Both directions together,6656,1287,2329
+road_sections,directions,one,One direction,905,3433,0
 road_sections,basis,drawn by the source,"Flanders, motorways: the segments along which the Verkeerscentrum draws the section",903,0,0
 road_sections,basis,list of the source,"Netherlands, state roads: INWEVA names the road segments of the section",0,3564,0
 road_sections,basis,volume of 2019,"Flanders, regional roads: the sections of the noise maps, with one volume at the level of 2019",6658,0,0
@@ -1551,7 +1555,7 @@ section_volume_segments,certain,no,"The rule leaves a doubt: another segment is 
 section_volume_segments,certain,yes,The rule gives one segment without a doubt about the road,34566,,
 section_volume_segments,main_section,no,Another section runs along more of the segment,8984,,
 section_volume_segments,main_section,yes,The section runs along most of the segment: filter on it before a join,40282,,
-clusters/bridges,structure_group,bridge,"Bridge or viaduct, pipe culverts of the German statistics included",5738,6419,41462
+clusters/bridges,structure_group,bridge,"Bridge or viaduct, pipe culverts of the German statistics included",5738,6426,41462
 clusters/bridges,structure_group,other structure,"Structure that is none of the other groups, for example a noise barrier",0,0,47
 clusters/bridges,structure_group,tunnel or underpass,Tunnel or underpass,0,638,0
 clusters/bridges,structure_group,wildlife crossing,Structure on which animals cross the road,0,87,0
@@ -1560,12 +1564,12 @@ clusters/bridges,structure_kind,bridge at a road,Bridge that lies in or over a r
 clusters/bridges,structure_kind,bridge over a waterway,Fixed bridge over a waterway; the kind of traffic is not given,584,1556,1230
 clusters/bridges,structure_kind,canal bridge,Bridge that carries a canal,0,17,0
 clusters/bridges,structure_kind,foot or cycle bridge,Bridge for pedestrians or cyclists,73,458,1313
-clusters/bridges,structure_kind,movable bridge over a waterway,Bridge over a waterway that opens for ships; the kind of traffic is not given,4,1265,0
+clusters/bridges,structure_kind,movable bridge over a waterway,Bridge over a waterway that opens for ships; the kind of traffic is not given,4,1266,0
 clusters/bridges,structure_kind,movable road bridge,Road bridge that opens for ships,17,100,0
 clusters/bridges,structure_kind,noise barrier,Barrier against traffic noise,0,0,47
 clusters/bridges,structure_kind,pipe culvert,Germany: bridge of the federal statistics that is built as a pipe,0,0,1989
 clusters/bridges,structure_kind,rail bridge,Bridge for a railway,99,219,235
-clusters/bridges,structure_kind,road bridge,"Bridge for a road, also for road and rail together",49,2804,36695
+clusters/bridges,structure_kind,road bridge,"Bridge for a road, also for road and rail together",49,2810,36695
 clusters/bridges,structure_kind,tunnel,Tunnel,0,201,0
 clusters/bridges,structure_kind,underpass,Passage under a road or railway,0,437,0
 clusters/bridges,structure_kind,wildlife crossing,Structure on which animals cross the road,0,87,0
@@ -1639,7 +1643,7 @@ clusters/bridges,condition_text,poor,Condition poor,3,0,0
 clusters/bridges,condition_scale,"Zustandsnote, 1.0 to 4.0","Germany: condition mark of the inspections, 1.0 very good to 4.0 insufficient",0,0,39937
 clusters/bridges,condition_scale,"movable bridges, 1 to 4","Flanders: mark in the map layer of movable bridges, 1 good to 4 poor; the layer does not describe the method",17,0,0
 clusters/bridges,parts_elsewhere,yes,Parts with the same structure number lie in another cluster,0,0,252
-clusters/bridges,model_osm_category,motorway,OpenStreetMap: motorway,358,1229,6861
+clusters/bridges,model_osm_category,motorway,OpenStreetMap: motorway,358,1230,6861
 clusters/bridges,model_osm_category,motorway_link,OpenStreetMap: slip road or link road of a motorway,112,292,789
 clusters/bridges,model_osm_category,primary,OpenStreetMap: main road between larger towns,329,524,8339
 clusters/bridges,model_osm_category,primary_link,OpenStreetMap: link road of a primary road,3,3,118
@@ -1648,19 +1652,19 @@ clusters/bridges,model_osm_category,secondary,OpenStreetMap: road between towns,
 clusters/bridges,model_osm_category,secondary_link,OpenStreetMap: link road of a secondary road,2,0,3
 clusters/bridges,model_osm_category,tertiary,OpenStreetMap: road between villages or districts,556,839,2013
 clusters/bridges,model_osm_category,tertiary_link,OpenStreetMap: link road of a tertiary road,0,0,3
-clusters/bridges,model_osm_category,trunk,OpenStreetMap: important road that is not a motorway,175,248,2581
+clusters/bridges,model_osm_category,trunk,OpenStreetMap: important road that is not a motorway,175,249,2581
 clusters/bridges,model_osm_category,trunk_link,OpenStreetMap: slip road or link road of a trunk road,12,22,347
-clusters/bridges,nearest_count_directions,both,Both directions together,0,356,10998
-clusters/bridges,nearest_count_directions,one,One direction,1998,3737,0
-clusters/bridges,nearest_short_count_quantity,motor vehicles in 12 hours,Motor vehicles counted from 7:00 to 19:00,356,60,20
+clusters/bridges,nearest_count_directions,both,Both directions together,0,314,10998
+clusters/bridges,nearest_count_directions,one,One direction,1998,3768,0
+clusters/bridges,nearest_short_count_quantity,motor vehicles in 12 hours,Motor vehicles counted from 7:00 to 19:00,354,60,20
 clusters/bridges,surface,asphalt,Asphalt; the source gives no kind,388,197,0
 clusters/bridges,surface,asphalt concrete (AC),Asphalt concrete,0,111,0
 clusters/bridges,surface,block or stone paving,"Paving of concrete blocks, bricks or stones",8,71,0
-clusters/bridges,surface,cement concrete (CEBE),Cement concrete,0,352,0
+clusters/bridges,surface,cement concrete (CEBE),Cement concrete,0,353,0
 clusters/bridges,surface,concrete,Concrete; the source gives no kind,32,0,0
 clusters/bridges,surface,dense asphalt concrete (DAB),Dense asphalt concrete,0,721,0
 clusters/bridges,surface,open asphalt concrete (OAB),Open asphalt concrete,0,2,0
-clusters/bridges,surface,porous asphalt (ZOAB),Porous asphalt that lets the water through,0,1192,0
+clusters/bridges,surface,porous asphalt (ZOAB),Porous asphalt that lets the water through,0,1194,0
 clusters/bridges,surface,stone mastic asphalt (SMA),Stone mastic asphalt,0,214,0
 clusters/bridges,surface,thin surface layer,Thin layer such as a surface dressing or a slurry,1,33,0
 clusters/bridges,last_works_status,executed,Works that are done,979,0,0
@@ -1668,14 +1672,14 @@ clusters/bridges,last_works_status,listed as project,"Wallonia: the works are in
 clusters/bridges,last_works_status,period over,Netherlands: the period of the works lies before the day of the download,0,14,0
 clusters/bridges,last_works_status,planned,The register still says planned after the first day: it is not certain that the works took place,95,0,0
 clusters/bridges,last_works_status,under way,Works that are under way,149,87,0
-clusters/bridges,over_waterway,yes,A waterway register has the bridge,790,3676,1756
-clusters/bridges,movable,no,The sources describe a fixed bridge only,769,2167,1754
+clusters/bridges,over_waterway,yes,A waterway register has the bridge,790,3678,1756
+clusters/bridges,movable,no,The sources describe a fixed bridge only,769,2169,1754
 clusters/bridges,movable,yes,A source describes a movable part,21,1525,11
 clusters/bridges,manager_code,BEDR,not explained by the source,0,1,0
 clusters/bridges,manager_code,CD,not explained by the source,0,5,0
 clusters/bridges,manager_code,DBFM,"Netherlands: contract for design, building, finance and maintenance; the source does not name the company",0,87,0
 clusters/bridges,manager_code,GEEN,not explained by the source,0,2,0
-clusters/bridges,manager_code,GEM,Netherlands: municipality,0,121,0
+clusters/bridges,manager_code,GEM,Netherlands: municipality,0,122,0
 clusters/bridges,manager_code,MNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,99,0
 clusters/bridges,manager_code,MNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,307,0
 clusters/bridges,manager_code,NITW,not explained by the source,0,8,0
@@ -1691,7 +1695,7 @@ clusters/bridges,manager_code,RIJK,not explained by the source,0,3,0
 clusters/bridges,manager_code,TBO,not explained by the source,0,23,0
 clusters/bridges,manager_code,WNNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,133,0
 clusters/bridges,manager_code,WNNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,305,0
-clusters/bridges,manager_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,350,0
+clusters/bridges,manager_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,355,0
 clusters/bridges,manager_code,WNZZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,207,0
 clusters/bridges,manager_code,WS,Netherlands: water authority,0,5,0
 clusters/bridges,manager_code,ZDN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,43,0
@@ -1839,7 +1843,7 @@ clusters/bridges,owner_code,BEDR,not explained by the source,0,1,0
 clusters/bridges,owner_code,CD,not explained by the source,0,5,0
 clusters/bridges,owner_code,DVW Regio West,Flanders: region west of the waterway agency (De Vlaamse Waterweg),10,0,0
 clusters/bridges,owner_code,GEEN,not explained by the source,0,2,0
-clusters/bridges,owner_code,GEM,Netherlands: municipality,0,108,0
+clusters/bridges,owner_code,GEM,Netherlands: municipality,0,109,0
 clusters/bridges,owner_code,MNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,92,0
 clusters/bridges,owner_code,MNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,323,0
 clusters/bridges,owner_code,NITW,not explained by the source,0,8,0
@@ -1856,7 +1860,7 @@ clusters/bridges,owner_code,RWS,Netherlands: Rijkswaterstaat,0,3,0
 clusters/bridges,owner_code,TBO,not explained by the source,0,2,0
 clusters/bridges,owner_code,WNNN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,129,0
 clusters/bridges,owner_code,WNNZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,294,0
-clusters/bridges,owner_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,354,0
+clusters/bridges,owner_code,WNZN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,359,0
 clusters/bridges,owner_code,WNZZ,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,251,0
 clusters/bridges,owner_code,WS,Netherlands: water authority,0,4,0
 clusters/bridges,owner_code,ZDN,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,43,0
@@ -1864,19 +1868,19 @@ clusters/bridges,owner_code,ZDZ,"Netherlands: regional office of Rijkswaterstaat
 clusters/bridges,owner_code,ZNM,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,263,0
 clusters/bridges,owner_code,ZNW,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,219,0
 clusters/bridges,owner_code,ZNZO,"Netherlands: regional office of Rijkswaterstaat, in the letters of its register",0,287,0
-clusters/bridges,doubt,outline under 10 m2,"The outline is smaller than 10 square metres, mostly a piece of a larger structure",0,126,0
+clusters/bridges,doubt,outline under 10 m2,"The outline is smaller than 10 square metres, mostly a piece of a larger structure",0,128,0
 clusters/bridges,doubt,"perhaps demolished, by its name","The name says that the bridge is demolished, with a question mark",1,0,0
-clusters/bridges,condition_known,class of 2020 only,The newest class is that of the list of April 2020,318,0,0
-clusters/bridges,condition_known,class of 2022,The newest class is that of the list of West Flanders of 2022,145,0,0
+clusters/bridges,condition_known,class of 2020 only,The newest class is that of the list of April 2020,317,0,0
+clusters/bridges,condition_known,class of 2022,The newest class is that of the list of West Flanders of 2022,144,0,0
 clusters/bridges,condition_known,class of 2026,The structure is on the list of poor and very poor structures of April 2026,107,0,0
-clusters/bridges,condition_known,no structure linked,"No structure of the lists is linked: the condition is not known, which does not mean good",4965,0,0
+clusters/bridges,condition_known,no structure linked,"No structure of the lists is linked: the condition is not known, which does not mean good",4967,0,0
 clusters/bridges,condition_known,"structure linked, no class","A structure of the lists is linked, and the lists give no class for it",4,0,0
-clusters/bridges,condition_class_2020,1,Good,116,0,0
-clusters/bridges,condition_class_2020,2,Acceptable,249,0,0
+clusters/bridges,condition_class_2020,1,Good,115,0,0
+clusters/bridges,condition_class_2020,2,Acceptable,248,0,0
 clusters/bridges,condition_class_2020,3,Moderate,193,0,0
 clusters/bridges,condition_class_2020,4,Very poor,12,0,0
 clusters/bridges,condition_class_2022,1,Good,13,0,0
-clusters/bridges,condition_class_2022,2,Acceptable,82,0,0
+clusters/bridges,condition_class_2022,2,Acceptable,81,0,0
 clusters/bridges,condition_class_2022,3,Moderate,48,0,0
 clusters/bridges,condition_class_2022,4,Poor,19,0,0
 clusters/bridges,condition_class_2022,5,Very poor,2,0,0
@@ -1896,7 +1900,7 @@ clusters/bridges,action_2025,to be repaired,The structure is to be repaired,6,0,
 clusters/bridges,action_2025,to be replaced,The structure is to be replaced,8,0,0
 clusters/bridges,condition_link,both road numbers and the municipality,The two road numbers and the municipality of the list agree with one bridge,164,0,0
 clusters/bridges,condition_link,number of the structure,The structure number of the list is the number of the bridge in the source,66,0,0
-clusters/bridges,condition_link,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",332,0,0
+clusters/bridges,condition_link,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",330,0,0
 clusters/bridges,condition_link,roads and street of the description of 2026,The road numbers and a street in the description of the list of 2026 agree with one bridge,12,0,0
 clusters/bridges,transport_mass_rule,"not allowed, structure not suitable",Exceptional transport may not use the structure,0,21,0
 clusters/bridges,transport_mass_rule,not possible for now because of maintenance,Exceptional transport is not possible during maintenance,0,2,0
@@ -1904,61 +1908,61 @@ clusters/bridges,transport_mass_rule,"probably up to 100 t, advice of the provin
 clusters/bridges,transport_mass_rule,up to 100 t with axle distance of at least 1.36 m and axle load of at most 10 t,"Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,33,0
 clusters/bridges,transport_mass_rule,"up to 50 t, advice of the province from 50 t","Rule of the province of Zuid-Holland for exceptional transport over the structure, translated; not the capacity of the structure",0,19,0
 clusters/bridges,road_count_position,"on or under, not known",The counted road meets the bridge; whether it runs over or under it is not known,774,0,0
-clusters/bridges,road_count_position,on the bridge,The counted road runs over the bridge,194,1163,8647
+clusters/bridges,road_count_position,on the bridge,The counted road runs over the bridge,194,1164,8647
 clusters/bridges,road_count_position,under the bridge,The counted road runs under the bridge,212,1003,4070
 clusters/bridges,road_count_directions,both,Both directions together,0,3,12717
-clusters/bridges,road_count_directions,one,One direction,1180,2163,0
+clusters/bridges,road_count_directions,one,One direction,1180,2164,0
 clusters/bridge_members,theme,closure,"Dated closure or restriction of the bridge, table bridge_closures",16,0,0
-clusters/bridge_members,theme,condition,"Class of an inspection in a list, table bridge_condition",574,0,0
-clusters/bridge_members,theme,crash,"Crash with a place near the bridge, table crashes",20167,146087,134865
+clusters/bridge_members,theme,condition,"Class of an inspection in a list, table bridge_condition",572,0,0
+clusters/bridge_members,theme,crash,"Crash with a place near the bridge, table crashes",20167,146328,134865
 clusters/bridge_members,theme,detour,"Detour line of works at the bridge, table detours",25240,1033,0
 clusters/bridge_members,theme,hazard list,"Entry of an official list of dangerous places, table dangerous_points",1499,0,0
-clusters/bridge_members,theme,modelled traffic,"Road link of the traffic model, table links",3360,7027,36131
-clusters/bridge_members,theme,pavement,"Surface layer on or near the bridge, table pavement_surface",803,24441,0
+clusters/bridge_members,theme,modelled traffic,"Road link of the traffic model, table links",3360,7034,36131
+clusters/bridge_members,theme,pavement,"Surface layer on or near the bridge, table pavement_surface",803,24448,0
 clusters/bridge_members,theme,restriction,"Traffic sign with a limit, table limit_signs",1973,2548,0
 clusters/bridge_members,theme,safety measure,"Small safety measure of AWV, table safety_measures",206,0,0
-clusters/bridge_members,theme,short traffic count,"Counting place with counts of a few hours, tables count_sites and counts",490,70,24
+clusters/bridge_members,theme,short traffic count,"Counting place with counts of a few hours, tables count_sites and counts",485,70,24
 clusters/bridge_members,theme,structure,"Record of the bridge itself or of a part of it, table bridges",6361,9553,53790
-clusters/bridge_members,theme,traffic count,"Counting place with a volume per day, tables count_sites and counts",5198,10197,18520
-clusters/bridge_members,theme,works,"Works at or on the bridge, table works",58856,1896,0
+clusters/bridge_members,theme,traffic count,"Counting place with a volume per day, tables count_sites and counts",5198,10120,18520
+clusters/bridge_members,theme,works,"Works at or on the bridge, table works",58856,1905,0
 clusters/bridge_members,table,bridge_closures,Name of the table that holds the record,16,0,0
-clusters/bridge_members,table,bridge_condition,Name of the table that holds the record,574,0,0
+clusters/bridge_members,table,bridge_condition,Name of the table that holds the record,572,0,0
 clusters/bridge_members,table,bridges,Name of the table that holds the record,6361,9553,53790
-clusters/bridge_members,table,count_sites,Name of the table that holds the record,5688,10267,18544
-clusters/bridge_members,table,crashes,Name of the table that holds the record,20167,146087,134865
+clusters/bridge_members,table,count_sites,Name of the table that holds the record,5683,10190,18544
+clusters/bridge_members,table,crashes,Name of the table that holds the record,20167,146328,134865
 clusters/bridge_members,table,dangerous_points,Name of the table that holds the record,1499,0,0
 clusters/bridge_members,table,detours,Name of the table that holds the record,25240,1033,0
 clusters/bridge_members,table,limit_signs,Name of the table that holds the record,1973,2548,0
-clusters/bridge_members,table,links,Name of the table that holds the record,3360,7027,36131
-clusters/bridge_members,table,pavement_surface,Name of the table that holds the record,803,24441,0
+clusters/bridge_members,table,links,Name of the table that holds the record,3360,7034,36131
+clusters/bridge_members,table,pavement_surface,Name of the table that holds the record,803,24448,0
 clusters/bridge_members,table,safety_measures,Name of the table that holds the record,206,0,0
-clusters/bridge_members,table,works,Name of the table that holds the record,58856,1896,0
+clusters/bridge_members,table,works,Name of the table that holds the record,58856,1905,0
 clusters/bridge_members,relation,both road numbers and the municipality,The two road numbers and the municipality of the list agree with one bridge,164,0,0
 clusters/bridge_members,relation,bridge named in the list,The list of closures names this bridge,16,0,0
-clusters/bridge_members,relation,"deck or part of the same structure, within 15 m",The record is a deck or a part of the same structure and lies within 15 m,0,1164,0
+clusters/bridge_members,relation,"deck or part of the same structure, within 15 m",The record is a deck or a part of the same structure and lies within 15 m,0,1163,0
 clusters/bridge_members,relation,line within 10 m,The road link passes within 10 m of the point; no outline and no class of the road are known,5,76,117
 clusters/bridge_members,relation,"line within 20 m, class of the road fits",The road link passes within 20 m and its class agrees with the road of the bridge; no outline is known,0,0,1067
 clusters/bridge_members,relation,"line within 40 m, along the outline","At least half of the link, or of the length of the outline, lies inside the outline",133,227,0
 clusters/bridge_members,relation,nearest within 100 m,The nearest record within 100 m of the bridge,0,113,0
 clusters/bridge_members,relation,nearest within 75 m,The nearest record within 75 m of the bridge,65,1,192
 clusters/bridge_members,relation,number of the structure,The structure number of the list is the number of the bridge in the source,66,0,0
-clusters/bridge_members,relation,"other works at the bridge, within 40 m","Works whose record does not name a structure, within 40 m",42967,1255,0
-clusters/bridge_members,relation,own record,The record is the structure itself,5738,7144,1572
-clusters/bridge_members,relation,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",332,0,0
+clusters/bridge_members,relation,"other works at the bridge, within 40 m","Works whose record does not name a structure, within 40 m",42967,1264,0
+clusters/bridge_members,relation,own record,The record is the structure itself,5738,7151,1572
+clusters/bridge_members,relation,"road number, municipality and street","The road number, the municipality and the street of the list agree with one bridge; weaker than the other two rules",330,0,0
 clusters/bridge_members,relation,roads and street of the description of 2026,The road numbers and a street in the description of the list of 2026 agree with one bridge,12,0,0
 clusters/bridge_members,relation,"same complex, within 100 m of the outline",The record belongs to the same complex of the source and lies within 100 m of the outline,0,1,0
 clusters/bridge_members,relation,same identifier,The record has the same identifier in its source as a record of the bridge,0,0,52026
-clusters/bridge_members,relation,same name within 60 m,The record has the same name and lies within 60 m,0,53,0
+clusters/bridge_members,relation,same name within 60 m,The record has the same name and lies within 60 m,0,48,0
 clusters/bridge_members,relation,same structure code,The record has the same code of the structure as a record of the bridge,0,848,0
 clusters/bridge_members,relation,same works site,The detour belongs to a works site that is linked to the bridge,25240,1033,0
 clusters/bridge_members,relation,the only outline within 40 m,The outline is the only one within 40 m of the record,5,0,0
-clusters/bridge_members,relation,within 100 m,The record lies within 100 m of the bridge,22140,148635,134865
-clusters/bridge_members,relation,"within 1000 m, 3 nearest","One of the three nearest records within 1,000 m of the bridge",5198,10197,18520
+clusters/bridge_members,relation,within 100 m,The record lies within 100 m of the bridge,22140,148876,134865
+clusters/bridge_members,relation,"within 1000 m, 3 nearest","One of the three nearest records within 1,000 m of the bridge",5198,10120,18520
 clusters/bridge_members,relation,within 200 m,The record lies within 200 m of the bridge,1705,0,0
-clusters/bridge_members,relation,within 25 m of the outline,The record lies within 25 m of the outline of the bridge,553,229,0
-clusters/bridge_members,relation,within 30 m,The record lies within 30 m of the bridge,803,24441,0
-clusters/bridge_members,relation,"within 300 m, 3 nearest",One of the three nearest records within 300 m of the bridge,490,70,24
-clusters/bridge_members,relation,within 40 m,The record lies within 40 m of the bridge,3222,6724,34947
+clusters/bridge_members,relation,within 25 m of the outline,The record lies within 25 m of the outline of the bridge,553,228,0
+clusters/bridge_members,relation,within 30 m,The record lies within 30 m of the bridge,803,24448,0
+clusters/bridge_members,relation,"within 300 m, 3 nearest",One of the three nearest records within 300 m of the bridge,485,70,24
+clusters/bridge_members,relation,within 40 m,The record lies within 40 m of the bridge,3222,6731,34947
 clusters/bridge_members,relation,"works on a structure, within 60 m","Works whose record names a structure, within 60 m",15889,641,0
 clusters/works_sites,kinds,cycle path,Works on a cycle path,546,,
 clusters/works_sites,kinds,other,"Works of another kind, or of a kind that the source does not name",595588,,

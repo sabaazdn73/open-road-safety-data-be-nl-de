@@ -1,6 +1,6 @@
 # Do injury crashes follow the volume of the same road?
 
-A study with the tables of this dataset. Belgium (Flanders), the Netherlands and Germany, 2016 to 2025. Written on 26 December 2026 and corrected in version 2.0.1 of the dataset (see the end).
+A study with the tables of this dataset. Belgium (Flanders), the Netherlands and Germany, 2016 to 2025. Written on 26 December 2026 and calculated again with the corrected volumes of versions 2.0.1 and 2.0.2 of the dataset.
 
 ## Question
 
@@ -14,9 +14,9 @@ An exponent of 1 means that 10% more traffic goes with 10% more crashes, 0.5 wit
 
 *Point: estimate. Line: 95% interval. Grey, for motorways only: 95% interval of the pooled value of 17 estimates for freeways [1, Table 10].*
 
-- **Between roads** no difference was found between the motorways of the three countries (p 0.22). The exponents are 1.32 (0.25) in Belgium, 1.02 (0.14) in the Netherlands and 1.26 (0.04) in Germany (standard error in brackets). The Belgian value rests on the ring roads of Brussels and Antwerp: without them it is 0.97 (0.14). The three are close to published values: 1.31 for freeways from 17 estimates, or 1.17 from 12 estimates without one group of authors [1, Table 10], and 1.20 to 1.24 for rural motorways in Italy [3, Table 3].
-- **On the same road** the motorways of Belgium and Germany differ (p 0.002, t distribution with 26 degrees of freedom).
-  - Belgium, motorways: -0.33 (0.25). No positive relation was found, and the value is smaller than the exponent between roads (p 0.001). Its size is not known: other choices of data give -1.49 to -0.05, because a few sections decide it. A value near -1 is hard to explain by the volume alone. The road, the registration or the recorded place may play a part; this was not tested.
+- **Between roads** no difference was found between the motorways of the three countries (p 0.22). The exponents are 1.32 (0.25) in Belgium, 1.02 (0.14) in the Netherlands and 1.26 (0.04) in Germany (standard error in brackets). The Belgian value rests on the ring roads of Brussels and Antwerp: without them it is 0.98 (0.14). The three are close to published values: 1.31 for freeways from 17 estimates, or 1.17 from 12 estimates without one group of authors [1, Table 10], and 1.20 to 1.24 for rural motorways in Italy [3, Table 3].
+- **On the same road** the motorways of Belgium and Germany differ (p <0.001, t distribution with 26 degrees of freedom).
+  - Belgium, motorways: -0.70 (0.31), 95% interval -1.34 to -0.06. The value is smaller than the exponent between roads (p <0.001). On the same road crashes did not rise with the volume as they do between roads. Neither the size nor the sign of the value is certain. It rests on the later years: before the correction it is -0.08 (95% interval -0.92 to 0.76) for 2017 to 2021 and -1.11 (-1.57 to -0.64) for 2022 to 2025. This split was tried after the results, and the way in which the place of a crash is recorded on motorways changed in April 2022. It also rests on the marks of doubtful volumes: with the 14 marked volumes put back it is -0.27 (-0.78 to 0.23), before the correction. Other choices of data give -1.43 to -0.33, and four of them have intervals that hold zero (without the ring roads R0 and R1, with year effects per province, from pairs of years, and without the section named next). A few sections decide the size. One is the inner ring of Brussels between Wezembeek-Oppem and Tervuren. Its volume fell to about half from spring 2024 to early 2025, also on the stretches beside it, and 2024 has 11 injury crashes against 1 to 3 in the other years. The register of AWV has works between km 21.0 and 25.9 of the ring from 18 March 2024 to 28 February 2025, which reach into the southern end of this section. Less traffic and works came together there, so the exponent mixes their effects. Without this section the value is -0.52 (0.29), 95% interval -1.12 to 0.09. The road, the registration and the recorded place may also play a part; this was not tested.
   - Germany, motorways: 0.84 (0.24). Crashes follow the volume of the road. No clear difference from the exponent between roads was found (p 0.09); the 95% interval runs from 0.35 to 1.32, and the answer depends on the size of the counting error.
   - Germany, federal roads with one carriageway: 1.02 (0.17). No difference from the exponent between roads was found (p 0.15). Without the years with a flagged jump of the volume the value is 1.25 (0.20), which is higher than between roads. One exponent does not fit all changes: it is 1.84 (0.27) for changes within 10% of the median of the section and -0.05 (0.22) for falls beyond that.
   - Netherlands: the interval is too wide for an answer.
@@ -25,7 +25,7 @@ On Flemish motorways the exponent between roads did not describe what happened o
 
 ## Data and rules
 
-Tables [road_sections](../../guide/tables.md) and road_section_years: one row per section of road and year, with the volume and the injury crashes. The main rules were fixed before the results were seen. Three choices came later: the limit of half the length for built-up areas, the class of the Dutch state roads, and leaving out the ring roads among the regional roads of Flanders.
+Tables [road_sections](../../guide/tables.md) and road_section_years: one row per section of road and year, with the volume and the injury crashes. The main rules were fixed before the results were seen; no dated plan was published, so a reader cannot check this. Three choices came later: the limit of half the length for built-up areas, the class of the Dutch state roads, and leaving out the ring roads among the regional roads of Flanders.
 
 - only observed volumes that are marked plausible, no modelled ones;
 - a section needs three such years or more;
@@ -55,10 +55,10 @@ Exponent of injury crashes, standard error in brackets. The corrected value is t
 
 | Country | Class | Sections, between roads | Sections, same road | Roads | Injury crashes | Between roads | Same road | Same road, corrected | p of the difference |
 |---|---|---|---|---|---|---|---|---|---|
-| Belgium | motorway | 882 | 810 | 27 | 11,195 | 1.32 (0.25) | -0.30 (0.22) | -0.33 (0.25) | 0.001 |
+| Belgium | motorway | 882 | 810 | 27 | 11,179 | 1.32 (0.25) | -0.59 (0.26) | -0.70 (0.31) | <0.001 |
 | Netherlands | motorway | 3,503 | 1,949 | 39 | 5,124 | 1.02 (0.14) | 1.33 (0.62) | 2.00 (1.03) | 0.35 |
-| Netherlands | outside, separate carriageways | 336 | 145 | 29 | 287 | 0.95 (0.24) | 1.51 (1.06) | 1.80 (1.27) | 0.50 |
-| Netherlands | outside, one carriageway | 324 | 134 | 81 | 224 | 0.29 (0.18) | -0.12 (0.65) | -0.14 (0.79) | 0.60 |
+| Netherlands | outside, separate carriageways | 343 | 147 | 30 | 296 | 0.96 (0.25) | 1.05 (1.04) | 1.25 (1.24) | 0.82 |
+| Netherlands | outside, one carriageway | 324 | 138 | 81 | 234 | 0.29 (0.17) | -0.22 (0.62) | -0.26 (0.75) | 0.48 |
 | Germany | motorway | 1,039 | 1,031 | 101 | 29,631 | 1.26 (0.04) | 0.72 (0.20) | 0.84 (0.24) | 0.09 |
 | Germany | outside, separate carriageways | 144 | 138 | 73 | 2,304 | 0.85 (0.19) | 0.20 (0.40) | 0.23 (0.46) | 0.23 |
 | Germany | outside, one carriageway | 652 | 633 | 241 | 13,586 | 0.77 (0.07) | 0.95 (0.16) | 1.02 (0.17) | 0.15 |
@@ -71,33 +71,33 @@ The noise maps give one volume per section, at the level of 2019. Only the compa
 
 | Class | Crashes of | Sections | Roads | Crashes | Between roads |
 |---|---|---|---|---|---|
-| outside, separate carriageways | all injury crashes | 1,728 | 211 | 4,858 | 0.71 (0.08) |
-| outside, separate carriageways | one vehicle | 1,728 | 211 | 877 | 0.49 (0.10) |
-| outside, separate carriageways | rear-end | 1,728 | 211 | 1,434 | 1.01 (0.09) |
-| outside, separate carriageways | with a pedestrian or cyclist | 1,728 | 211 | 1,017 | 0.61 (0.16) |
-| outside, separate carriageways | not at a junction | 1,728 | 211 | 3,416 | 0.71 (0.09) |
-| outside, one carriageway | all injury crashes | 1,292 | 191 | 2,900 | 0.74 (0.12) |
-| outside, one carriageway | one vehicle | 1,292 | 191 | 443 | -0.10 (0.18) |
-| outside, one carriageway | rear-end | 1,292 | 191 | 784 | 1.15 (0.17) |
-| outside, one carriageway | with a pedestrian or cyclist | 1,292 | 191 | 670 | 0.73 (0.17) |
-| outside, one carriageway | not at a junction | 1,292 | 191 | 2,065 | 0.71 (0.12) |
-| inside built-up area | all injury crashes | 1,797 | 227 | 6,199 | 0.81 (0.09) |
-| inside built-up area | one vehicle | 1,797 | 227 | 562 | 0.47 (0.13) |
-| inside built-up area | rear-end | 1,797 | 227 | 1,170 | 0.91 (0.11) |
-| inside built-up area | with a pedestrian or cyclist | 1,797 | 227 | 2,602 | 0.87 (0.12) |
-| inside built-up area | not at a junction | 1,797 | 227 | 4,124 | 0.74 (0.09) |
+| outside, separate carriageways | all injury crashes | 1,700 | 209 | 4,764 | 0.72 (0.08) |
+| outside, separate carriageways | one vehicle | 1,700 | 209 | 862 | 0.52 (0.10) |
+| outside, separate carriageways | rear-end | 1,700 | 209 | 1,407 | 1.02 (0.09) |
+| outside, separate carriageways | with a pedestrian or cyclist | 1,700 | 209 | 998 | 0.59 (0.17) |
+| outside, separate carriageways | not at a junction | 1,700 | 209 | 3,339 | 0.72 (0.10) |
+| outside, one carriageway | all injury crashes | 1,187 | 183 | 2,667 | 0.76 (0.12) |
+| outside, one carriageway | one vehicle | 1,187 | 183 | 414 | -0.12 (0.18) |
+| outside, one carriageway | rear-end | 1,187 | 183 | 722 | 1.19 (0.17) |
+| outside, one carriageway | with a pedestrian or cyclist | 1,187 | 183 | 605 | 0.70 (0.18) |
+| outside, one carriageway | not at a junction | 1,187 | 183 | 1,908 | 0.73 (0.12) |
+| inside built-up area | all injury crashes | 1,928 | 230 | 6,522 | 0.83 (0.09) |
+| inside built-up area | one vehicle | 1,928 | 230 | 606 | 0.46 (0.12) |
+| inside built-up area | rear-end | 1,928 | 230 | 1,258 | 0.91 (0.11) |
+| inside built-up area | with a pedestrian or cyclist | 1,928 | 230 | 2,684 | 0.93 (0.12) |
+| inside built-up area | not at a junction | 1,928 | 230 | 4,356 | 0.77 (0.09) |
 
 ### Type of crash
 
 | Country | Class | Crashes of | Crashes | Between roads | Same road, corrected |
 |---|---|---|---|---|---|
-| Belgium | motorway | one vehicle | 2,580 | 0.59 (0.09) | 0.62 (0.40) |
-| Belgium | motorway | rear-end | 5,977 | 1.57 (0.23) | -0.32 (0.30) |
+| Belgium | motorway | one vehicle | 2,578 | 0.59 (0.09) | 0.82 (0.52) |
+| Belgium | motorway | rear-end | 5,966 | 1.58 (0.23) | -1.02 (0.39) |
 | Netherlands | motorway | one vehicle | 1,084 | 0.40 (0.11) | 2.07 (0.96) |
 | Netherlands | motorway | rear-end | 2,653 | 1.30 (0.16) | 3.46 (2.06) |
 | Netherlands | motorway | damage only | 120,813 | 1.10 (0.11) | 2.28 (0.86) |
-| Netherlands | outside, separate carriageways | damage only | 4,149 | 1.01 (0.14) | 1.14 (0.77) |
-| Netherlands | outside, one carriageway | damage only | 2,190 | 0.89 (0.11) | 0.21 (0.37) |
+| Netherlands | outside, separate carriageways | damage only | 4,200 | 1.06 (0.15) | 1.13 (0.78) |
+| Netherlands | outside, one carriageway | damage only | 2,167 | 0.90 (0.11) | 0.53 (0.57) |
 | Germany | motorway | one vehicle | 7,383 | 0.36 (0.06) | 0.14 (0.23) |
 | Germany | motorway | rear-end | 14,988 | 1.75 (0.06) | 1.43 (0.43) |
 | Germany | outside, one carriageway | one vehicle | 2,879 | 0.02 (0.12) | 0.53 (0.25) |
@@ -110,17 +110,17 @@ Between roads, crashes of one vehicle have a smaller exponent than rear-end cras
 | Crashes of | Exponent | Mean of the three | Spread between them | p equal | p equal, Belgium and Germany only |
 |---|---|---|---|---|---|
 | all injury crashes | between roads | 1.22 (0.07) | 0.08 | 0.22 | 0.82 |
-| all injury crashes | same road, corrected | 0.60 (0.62) | 0.94 | <0.001 | <0.001 |
+| all injury crashes | same road, corrected | 0.52 (0.75) | 1.17 | <0.001 | <0.001 |
 | one vehicle | between roads | 0.44 (0.07) | 0.09 | 0.10 | 0.03 |
-| one vehicle | same road, corrected | 0.64 (0.48) | 0.67 | 0.11 | 0.31 |
-| rear-end | between roads | 1.57 (0.14) | 0.19 | 0.03 | 0.46 |
-| rear-end | same road, corrected | 0.94 (0.92) | 1.35 | 0.001 | <0.001 |
+| one vehicle | same road, corrected | 0.71 (0.50) | 0.68 | 0.09 | 0.23 |
+| rear-end | between roads | 1.57 (0.14) | 0.19 | 0.03 | 0.47 |
+| rear-end | same road, corrected | 0.81 (1.19) | 1.82 | <0.001 | <0.001 |
 
 The p values of this table use the chi-square distribution and take the standard errors as known, so they are somewhat too small. Where p is small, the countries have no common exponent, and the mean has no practical meaning. With three countries the spread is very uncertain.
 
 ### Each road
 
-[results/roads.csv](results/roads.csv) holds 591 roads with their crashes, volumes and, for the 231 roads with enough data, the exponent on the same road. The exponent of a single road is very uncertain. The column slope_shrunk therefore holds a weighted mean of the road and its class: the less certain the road, the closer to the class. For German motorways no spread between the roads was found, so they all have the value of the class.
+[results/roads.csv](results/roads.csv) holds 592 roads with their crashes, volumes and, for the 231 roads with enough data, the exponent on the same road. The exponent of a single road is very uncertain. The column slope_shrunk therefore holds a weighted mean of the road and its class: the less certain the road, the closer to the class. For German motorways no spread between the roads was found, so they all have the value of the class.
 
 ## How sure is this?
 
@@ -128,10 +128,10 @@ The p values of this table use the chi-square distribution and take the standard
 
 | Country | Class | Assumed error of a yearly volume | Same road |
 |---|---|---|---|
-| Belgium | motorway | 0.00% | -0.30 (0.22) |
-| Belgium | motorway | 1.10% | -0.31 (0.23) |
-| Belgium | motorway | 1.95% | -0.33 (0.25) |
-| Belgium | motorway | 3.00% | -0.39 (0.30) |
+| Belgium | motorway | 0.00% | -0.59 (0.26) |
+| Belgium | motorway | 1.10% | -0.62 (0.27) |
+| Belgium | motorway | 1.95% | -0.70 (0.31) |
+| Belgium | motorway | 3.00% | -0.93 (0.41) |
 | Netherlands | motorway | 0.00% | 1.33 (0.62) |
 | Netherlands | motorway | 1.10% | 1.49 (0.70) |
 | Netherlands | motorway | 1.95% | 2.00 (0.94) |
@@ -149,55 +149,55 @@ The p values of this table use the chi-square distribution and take the standard
 | Germany | outside, one carriageway | 1.95% | 1.02 (0.17) |
 | Germany | outside, one carriageway | 3.00% | 1.12 (0.18) |
 
-A second way needs no value for the error. It compares pairs of years at different distances [10]. It gives 1.04 for German motorways (95% interval 0.47 to 1.66, from whole roads drawn again) and 1.02 (0.59 to 1.43) for German federal roads with one carriageway. For Belgian motorways the line gives a negative variance of the counting error, so this way gives no valid value there. A random error cannot change the sign of the exponent, so it does not explain the Belgian result.
+A second way needs no value for the error. It compares pairs of years at different distances [10]. It gives 1.04 for German motorways (95% interval 0.47 to 1.66, from whole roads drawn again) and 1.02 (0.59 to 1.43) for German federal roads with one carriageway. For Belgian motorways it gives -0.66 (95% interval -1.45 to 0.23), so this way does not show whether the value lies below zero. A random error cannot change the sign of the exponent, so it does not explain the Belgian result.
 
 ![Result by the number of years between two observations](lags.png)
 
 *Hollow points: fewer than 600 pairs of years, very uncertain.*
 
-**Neighbours.** This way assumes that a counting error at one place does not appear at the next place. For Belgium this is not certain, because the source calculates all volumes itself. The change of the volume was also taken from the two nearest places on the same road, within 15 km. The plan named the volume of other years for this step; the neighbours were chosen instead because the volumes of one place are linked over the years. This gives 0.43 (95% interval -0.10 to 0.79) for German and -0.60 (95% interval -1.10 to 0.39) for Belgian motorways. For Germany the neighbours give a lower value than the pairs of years, but the two intervals overlap. The neighbours rest on 67 of the 101 roads, where the exponent without correction is 0.58 and not 0.72. The question stays open there.
+**Neighbours.** This way assumes that a counting error at one place does not appear at the next place. For Belgium this is not certain, because the source calculates all volumes itself. The change of the volume was also taken from the two nearest places on the same road, within 15 km. The plan named the volume of other years for this step; the neighbours were chosen instead because the volumes of one place are linked over the years. This gives 0.43 (95% interval -0.10 to 0.79) for German and -0.51 (95% interval -1.05 to 0.47) for Belgian motorways. For Germany the neighbours give a lower value than the pairs of years, but the two intervals overlap. The neighbours rest on 67 of the 101 roads, where the exponent without correction is 0.58 and not 0.72. The question stays open there.
 
-**Simulation.** Crashes were drawn at random with a known exponent on the real volumes. The correction finds the exponent again. With 1.96 standard errors, and without the uncertainty of the counting error, the intervals hold the true value in 91 to 94% of the runs. With the intervals of the main table this is 95% for German and 93% for Belgian motorways. The simulated crashes are independent of each other, and the counting error in it is the assumed one. So it does not test what a wrong value of that error would do.
+**Simulation.** Crashes were drawn at random with a known exponent on the real volumes. The correction finds the exponent again. With 1.96 standard errors, and without the uncertainty of the counting error, the intervals hold the true value in 90 to 95% of the runs. With the intervals of the main table this is 95% for German and 96% for Belgian motorways. The simulated crashes are independent of each other, and the counting error in it is the assumed one. So it does not test what a wrong value of that error would do.
 
 | Volumes of | True exponent | Found | Found, corrected | 95% interval holds the true value |
 |---|---|---|---|---|
 | Germany, motorway | 1.0 | 0.88 | 1.01 | 91% |
 | Germany, motorway | 0.5 | 0.43 | 0.49 | 92% |
-| Belgium, motorway | 1.0 | 0.88 | 1.00 | 91% |
-| Germany, outside, one carriageway | 1.0 | 0.94 | 1.00 | 94% |
-| Netherlands, motorway | 1.0 | 0.75 | 1.00 | 92% |
+| Belgium, motorway | 1.0 | 0.84 | 0.99 | 90% |
+| Germany, outside, one carriageway | 1.0 | 0.94 | 1.01 | 95% |
+| Netherlands, motorway | 1.0 | 0.79 | 1.06 | 94% |
 
 **Other choices.**
 
 | Check | Country | Class | Same road | Same road, corrected |
 |---|---|---|---|---|
-| sections of any length | Belgium | motorway | -0.30 (0.22) | -0.33 (0.25) |
+| sections of any length | Belgium | motorway | -0.59 (0.26) | -0.70 (0.31) |
 | sections of any length | Netherlands | motorway | 1.33 (0.62) | 2.00 (0.94) |
 | sections of any length | Germany | motorway | 0.72 (0.20) | 0.84 (0.24) |
 | sections of any length | Germany | outside, separate carriageways | 0.21 (0.40) | 0.24 (0.46) |
 | sections of any length | Germany | outside, one carriageway | 0.95 (0.16) | 1.02 (0.17) |
-| without years with a flagged jump | Belgium | motorway | -0.39 (0.25) | -0.46 (0.28) |
+| without years with a flagged jump | Belgium | motorway | -0.66 (0.29) | -0.83 (0.36) |
 | without years with a flagged jump | Netherlands | motorway | 1.56 (0.77) | 2.79 (1.38) |
 | without years with a flagged jump | Germany | motorway | 0.75 (0.26) | 0.94 (0.32) |
 | without years with a flagged jump | Germany | outside, separate carriageways | 0.13 (0.44) | 0.15 (0.52) |
 | without years with a flagged jump | Germany | outside, one carriageway | 1.15 (0.18) | 1.25 (0.20) |
-| length 500 m or more | Belgium | motorway | -0.30 (0.20) | -0.33 (0.22) |
+| length 500 m or more | Belgium | motorway | -0.62 (0.22) | -0.73 (0.26) |
 | length 500 m or more | Netherlands | motorway | 1.38 (0.58) | 2.09 (0.89) |
 | length 500 m or more | Germany | motorway | 0.70 (0.21) | 0.82 (0.24) |
 | length 500 m or more | Germany | outside, separate carriageways | 0.15 (0.42) | 0.17 (0.48) |
 | length 500 m or more | Germany | outside, one carriageway | 0.95 (0.16) | 1.02 (0.17) |
-| without sections whose volume varies more than twofold | Belgium | motorway | -0.83 (0.23) | -0.98 (0.27) |
+| without sections whose volume varies more than twofold | Belgium | motorway | -0.80 (0.23) | -0.96 (0.28) |
 | without sections whose volume varies more than twofold | Netherlands | motorway | 1.31 (0.63) | 2.00 (0.96) |
 | without sections whose volume varies more than twofold | Germany | motorway | 0.77 (0.26) | 0.96 (0.33) |
 | without sections whose volume varies more than twofold | Germany | outside, separate carriageways | 0.12 (0.45) | 0.14 (0.52) |
 | without sections whose volume varies more than twofold | Germany | outside, one carriageway | 1.04 (0.17) | 1.13 (0.19) |
-| without sections whose volume varies more than 1.5 times | Belgium | motorway | -1.11 (0.32) | -1.49 (0.43) |
+| without sections whose volume varies more than 1.5 times | Belgium | motorway | -1.07 (0.31) | -1.43 (0.41) |
 | without sections whose volume varies more than 1.5 times | Netherlands | motorway | 1.36 (0.62) | 2.07 (0.95) |
 | without sections whose volume varies more than 1.5 times | Germany | motorway | 0.69 (0.28) | 0.87 (0.35) |
 | without sections whose volume varies more than 1.5 times | Germany | outside, separate carriageways | 0.31 (0.50) | 0.38 (0.61) |
 | without sections whose volume varies more than 1.5 times | Germany | outside, one carriageway | 1.35 (0.21) | 1.54 (0.24) |
-| without the ring roads R0 and R1 | Belgium | motorway | -0.04 (0.19) | -0.05 (0.21) |
-| without 2020 and 2021 | Belgium | motorway | -0.50 (0.30) | -0.56 (0.34) |
+| without the ring roads R0 and R1 | Belgium | motorway | -0.28 (0.30) | -0.33 (0.37) |
+| without 2020 and 2021 | Belgium | motorway | -0.82 (0.36) | -0.99 (0.43) |
 | without 2020 and 2021 | Netherlands | motorway | 2.03 (0.68) | 3.41 (1.14) |
 | without 2020 and 2021 | Germany | motorway | 0.79 (0.28) | 0.94 (0.33) |
 | without 2020 and 2021 | Germany | outside, separate carriageways | 0.53 (0.45) | 0.63 (0.54) |
@@ -205,26 +205,27 @@ A second way needs no value for the error. It compares pairs of years at differe
 | year effects per state | Germany | motorway | 0.81 (0.20) | 0.96 (0.24) |
 | year effects per state | Germany | outside, separate carriageways | -0.34 (0.38) | -0.41 (0.46) |
 | year effects per state | Germany | outside, one carriageway | 0.96 (0.15) | 1.03 (0.16) |
-| year effects per province | Belgium | motorway | -0.17 (0.22) | -0.19 (0.25) |
+| year effects per province | Belgium | motorway | -0.33 (0.32) | -0.40 (0.38) |
 | year effects per province | Netherlands | motorway | 1.68 (0.61) | 2.69 (0.98) |
 
 **Small and large changes.** The volume was split into changes within 10% of the median of the section and what lies beyond them. This check was not planned and was added after an independent check of the study. The values are not corrected for the counting error, which weighs most on the small changes.
 
 | Country | Class | Changes within 10% | Falls beyond 10% | Rises beyond 10% | p, small changes and falls equal |
 |---|---|---|---|---|---|
-| Belgium | motorway | -1.33 (0.41) | 0.22 (0.33) | 3.22 (2.31) | 0.02 |
+| Belgium | motorway | -1.35 (0.43) | -0.08 (0.60) | 3.31 (2.32) | 0.17 |
 | Netherlands | motorway | 2.73 (0.67) | -2.55 (1.98) | -1.27 (1.44) | 0.010 |
 | Germany | motorway | 0.73 (0.32) | 0.66 (0.43) | 0.74 (0.34) | 0.91 |
 | Germany | outside, separate carriageways | 0.25 (0.64) | -0.45 (0.99) | 1.52 (0.98) | 0.57 |
 | Germany | outside, one carriageway | 1.84 (0.27) | -0.05 (0.22) | 0.39 (0.52) | <0.001 |
 
-**Shape.** Between motorways one power of the volume does not fit the whole range: only 25% (Belgium) and 52% (Germany) of the sections lie inside the band of two standard deviations. The exponent between roads is an average over the range. With speed limit and lanes in the model it is 1.04 (0.20) in Belgium and 1.13 (0.20) in the Netherlands. With the speed limit in the model it is 1.56 (0.09) in Germany, on the third of the crashes for which the limit is known.
+**Shape.** Between motorways one power of the volume does not fit the whole range: only 23% (Belgium) and 52% (Germany) of the sections lie inside the band of two standard deviations. The exponent between roads is an average over the range. With speed limit and lanes in the model it is 1.05 (0.20) in Belgium and 1.13 (0.20) in the Netherlands. With the speed limit in the model it is 1.56 (0.09) in Germany, on the third of the crashes for which the limit is known.
 
 ## Limits
 
 - The number of registered crashes in the Netherlands changed over the years in a different way per region. An effect per year removes only what is the same everywhere.
 - The volumes are yearly. Congestion and the hours of the day are not in the model.
-- Works, new lanes and other changes of a road over the years are not in the model. They can change volume and crashes together. Further splits of the Belgian years were tried after the results. They were not planned and are not reported.
+- Volumes that do not fit for years changed the Belgian result. In version 2.0.1 it was -0.33 (0.25), because the volumes of a stretch at Lokeren and one on the R2, marked as plausible, did not fit the stretches beside them or stood for a closed road. A further ten stretches of Flemish motorways do not fit the volumes of their ramps (METHODS.md, section 3), and eight of them are in this study. Without these the value is -0.75 (0.31). Smaller errors of this kind can remain.
+- Works, new lanes and other changes of a road over the years are not in the model. They can change volume and crashes together. The split of the Belgian years above was tried after the results and was not planned.
 - Crashes in Germany belong to the nearest link of a road network, at most 30 m away. This match was not tested against another source.
 - The place of the Belgian crashes is recorded in another way since April 2022 (LIMITS.md), and this can move crashes between the two carriageways of a motorway.
 - In Germany a section leaves out other lines of the road that lie beside a part of it, with their crashes and their length (263 of the 1,374 motorway sections of 160 m or longer without overlap, from which the 1,039 of this study come, LIMITS.md).
@@ -255,6 +256,8 @@ The main exponents were computed a second time with separate code and agree.
 | between_with_features.csv | between motorways, with speed limit and lanes |
 | cumulative_residuals.csv, cumulative_residuals_share.csv | shape of the model |
 | checks.csv | other choices of data and model |
+| size_of_change.csv | small and large changes of the volume apart |
+| later_checks.csv | checks added later: roads drawn again, another counting error, single sections, the years apart, and the doubtful volumes put back |
 | simulation.csv | crashes drawn with a known exponent |
 
 ## References

@@ -1,9 +1,9 @@
 
-E313, number A13, 2025: 74 counting places with a whole year, source verkeerscentrum
+E313, number A13, 2025: 73 counting places with a whole year, source verkeerscentrum
                                                                                   count   min    50%    max
 quantity                           directions method                                                       
-motor vehicles per day             one        observed, calculated by the source     74  8670  32200  75310
-vehicles longer than 6.9 m per day one        observed, calculated by the source     74  1050   5170  11920
+motor vehicles per day             one        observed, calculated by the source     73  8670  32190  75310
+vehicles longer than 6.9 m per day one        observed, calculated by the source     73  1050   5110  11920
                                name           direction                           quantity directions  vehicles_per_day                             method
    Parking Ranst richting Antwerpen A13/RAN-ANO/P_Ran_4             motor vehicles per day        one             54410 observed, calculated by the source
    Parking Ranst richting Antwerpen A13/RAN-ANO/P_Ran_4 vehicles longer than 6.9 m per day        one              9920 observed, calculated by the source
@@ -33,4 +33,4 @@ A2 Li (HR) Abcoude - Knooppunt Holendrecht     Li HR motor vehicles per day     
 
 All values are of one direction: add the two directions of a place for the volume of the road. Heavy is defined in a
 different way: longer than 6.9 m in Flanders, the length classes middle and heavy in the Netherlands.
-Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 2.0.1
+Sources: Vlaams Verkeerscentrum, Gratis Open Data Licentie Vlaanderen; Rijkswaterstaat (INWEVA), CC0. Dataset version 2.0.2

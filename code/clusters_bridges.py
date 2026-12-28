@@ -25,7 +25,9 @@ def root(i):
     while par[i] != i: par[i] = par[par[i]]; i = par[i]
     return i
 anc = np.arange(n)      # the one record of each group that keeps the relation 'own record'
+APART = {'NL-FIS33559', 'NL-FIS62763177', 'NL-K2102340977'}      # Muntingbrug and Mienscheerbrug: bridges of another road beside the Julianabrug (N7) and the Lettelberterdiepbrug (A7), read by eye on 28 December 2026
 def join(i, j, r, d):      # puts record i in the group of record j. The rule and its distance go to the record that was still on its own
+    if (b.bridge_id[i] in APART) != (b.bridge_id[j] in APART): return
     a, z = root(i), root(j)
     if a == z: return
     k, keep = (i, anc[z]) if rel[i] == 'own record' else (j, anc[a]) if rel[j] == 'own record' else (anc[max(a, z)], anc[min(a, z)])
@@ -77,7 +79,7 @@ if cc == 'BE':
 if cc == 'NL':
     full = np.array([isinstance(x, str) and x.count('-') == 2 for x in code]); cx = np.array([x[:7] if isinstance(x, str) else '' for x in code], object); no = np.array([int(x[4:7]) if x else 0 for x in cx])      # numbers under 100 are junctions and locks: several bridges under one number
     DIR = r'\b(noordelijke?|zuidelijke?|oostelijke?|westelijke?|noord|zuid|oost|west|hrl|hrr|links|rechts|midden|hoofdbaan|par\.? ?baan|parallelbaan|hb[nzowm]?|pb[nzowm]?|[nzowlr]|bc ?\d+|t/m)\b'
-    base = nm.str.lower().str.replace(DIR, ' ', regex=True).str.replace(r'[^a-z0-9]', '', regex=True).values; low = nm.str.lower().str.replace(r'[^a-z0-9]', '', regex=True).values; GEN = {'', 'viaduct', 'brug', 'tunnel', 'fietstunnel', 'spoorviaduct', 'spoorlijn', 'spoorbrug', 'vlonder', 'loopbrug', 'fietsbrug', 'ecoduct', 'onderdoorgang', 'duiker', 'spoorweg', 'voetgangersbrug', 'kw', 'fietspad', 'rijwielpad'}
+    base = nm.str.lower().str.replace(DIR, ' ', regex=True).str.replace(r'[^a-z0-9]', '', regex=True).values; low = nm.str.lower().str.replace(r'[^a-z0-9]', '', regex=True).values; GEN = {'', 'viaduct', 'brug', 'brugvast', 'brugbeweegbaar', 'tunnel', 'fietstunnel', 'spoorviaduct', 'spoorlijn', 'spoorbrug', 'vlonder', 'loopbrug', 'fietsbrug', 'ecoduct', 'onderdoorgang', 'duiker', 'spoorweg', 'voetgangersbrug', 'kw', 'fietspad', 'rijwielpad'}
     i, j = tree.query(G, predicate='dwithin', distance=200); m = i < j; i, j = i[m], j[m]; gap = shapely.distance(G[i], G[j]); i, j = ok[i], ok[j]; same = full[i] & full[j] & (code[i] == code[j]); cplx = (cx[i] != '') & (cx[i] == cx[j]); alike = (side[i] == side[j]) & (traffic[i] == traffic[j]); cd = np.hypot(*(P[i] - P[j]).T)
     name = (low[i] == low[j]) & (low[i] != ''); gen = np.array([x in GEN for x in low[i]]); other = (cx[i] != '') & (cx[j] != '') & (cx[i] != cx[j])
     deck = cplx & alike & (gap <= 15) & ((no[i] >= 100) | (base[i] == base[j]) & (base[i] != ''))
@@ -122,7 +124,7 @@ for idx in pd.Series(np.arange(n)).groupby(pd.factorize(key)[0]).agg(list) if cc
             if l_ > 0: key[i_] = f'{key[i_]}#{l_ + 1}'
 print('identifier groups split by distance', nsplit)
 u = pd.factorize(key)[0]; m = u.max() + 1
-# Codes. A cluster keeps the lowest code that its records had in version 1.4.0 and that no other cluster has taken; of two clusters with records of one old code the one with the outline or most of the records keeps it. New clusters of version 1.5.0 get numbers from 12,001 (Belgium), 8,001 (Netherlands) and 42,001 (Germany) and keep them; later ones follow. No code is used again for another bridge.
+# Codes. A cluster keeps the lowest code that its records had in version 1.4.0 and that no other cluster has taken; of two clusters with records of one old code the one with the outline or most of the records keeps it. New clusters of version 1.5.0 get numbers from 12,001 (Belgium), 8,001 (Netherlands) and 42,001 (Germany) and keep them; later ones follow. No code is used again for another bridge: bridge_codes_1.5.0.parquet holds every code given since 1.4.0, and the new codes of a version are added to it before the next one is built.
 old = pd.read_parquet(OUT + 'compiled/bridge_codes_1.4.0.parquet'); old = old[old.cluster_id.str[3:5] == cc].set_index('record_id').cluster_id; oc = b.bridge_id.map(old).values; main = ~np.isin(src, ['rws_fis_bridges', 'rws_state_of_infrastructure', 'vr_2021_condition', 'mow_fixed_bridges', 'mow_movable_bridges'])
 z = pd.DataFrame(dict(u=u, oc=oc, main=main))[pd.notna(oc)].groupby(['oc', 'u']).main.agg(['sum', 'size']).reset_index().sort_values(['oc', 'sum', 'size', 'u'], ascending=[True, False, False, True]); cid = np.full(m, None, object)
 for k, g_ in z.groupby('oc', sort=True).u:
