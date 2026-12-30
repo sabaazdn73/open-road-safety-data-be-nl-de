@@ -70,7 +70,7 @@ Each folder of data/ holds one Parquet file per country, for example BE.parquet.
 | **Files and keys** | an empty cell means no value, and not zero | **High** 100%<br>rows with a key of their own<br>**High** over 99%<br>references that find their row | joining the tables | [5 relations](DATA_QUALITY.md#relations-with-gaps) that miss 7% to 20% of their rows |
 <!-- end of the level -->
 
-The limits are a choice of this project, and the project made the tests itself: no outside party has checked them. A level holds for a kind of data and not for one record. [How each level was found, for whom the data are useful, and what was not tested](guide/data-level.md)
+The meaning of complete and right starts from the guide of the road safety agency of the United States (NHTSA) for the quality of traffic records ([report DOT HS 813 544](https://rosap.ntl.bts.gov/view/dot/78153), 2024, p. 16). That guide sets no fixed limits. The limits of 95% and 80% are a choice of this project, and the project made the tests itself: no outside party has checked them. A level holds for a kind of data and not for one record. [How each level was found, for whom the data are useful, and what was not tested](guide/data-level.md)
 
 ## Why it exists
 
