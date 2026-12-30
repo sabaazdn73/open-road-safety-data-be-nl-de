@@ -1,0 +1,1177 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-020556,"BW 91 - A 2 über Mittellandkanal im km 170,984/Teilbauwerk Süd, Rifa Berlin",DE911,Braunschweig-Wenden,A2,Betriebsweg,2002,56.9,18.0,composite steel and concrete,,2.5,2021,III,1,0,9,10.4904,52.32092
+BR-DE-020557,"B 214, über Aue-Okerkanal/B 214 über Aue-Okerkanalbrücke",DE911,Hülperode,B214,,1992,2.8,20.5,reinforced concrete,,2.0,2023,II,1,0,9,10.4459,52.32212
+BR-DE-020558,"BS 27, Geh- und Radweg über A 391 im km 10,312/",DE911,Rühme,,A 391,1984,48.0,4.0,prestressed concrete,,2.2,2021,,7,0,9,10.5098,52.30549
+BR-DE-020559,"BW 106, A 2 über K 33 im km 162,991/Teilbauwerk Süd, Rifa Berlin",DE911,Hondelage,A2,K 33,1999,17.0,19.0,prestressed concrete,,2.2,2021,II,2,1,9,10.60533,52.31008
+BR-DE-020560,"BW 108a, A 2 über WL Schunter im km 162,771/Teilbauwerk Süd, Rifa Berlin",DE911,Hondelage,A2,WiWeg.,1997,132.0,18.7,prestressed concrete,,2.4,2021,III,2,0,9,10.60854,52.3099
+BR-DE-020561,"BW 110, A 2 über ""Wendhäuser Weg"" im km 162,366/Teilbauwerk Süd, Rifa Berlin",DE911,Dibbesdorf,A2,G,1998,10.8,19.0,reinforced concrete,,2.4,2021,II,2,0,9,10.61449,52.30977
+BR-DE-020562,"BW 92, K 25 über A 2 im km 170,264 der A 2/",DE911,BS-Veltenhof,K25,A 2,2002,55.8,16.7,prestressed concrete,,2.3,2021,II,3,0,9,10.50028,52.31852
+BR-DE-020563,"BW 95a S, A 2 über WL Schunter im km 168,381/Bauwerk Süd, Rifa Berlin",DE911,BS-Bienrode,A2,WiWeg.,1998,76.2,22.5,prestressed concrete,,2.0,2021,III,11,0,9,10.52648,52.31322
+BR-DE-020564,"BW 95a N, A 2 über WL Schunter im km 168,383/Bauwerk Nord, Rifa Hannover",DE911,BS-Bienrode,A2,WiWeg.,1999,76.1,20.0,prestressed concrete,,2.3,2021,III,10,0,9,10.52653,52.31365
+BR-DE-020565,"BW 98, A 2 über K 81 im km 167,788 der A 2/Bauwerk Süd, Rifa Berlin",DE911,Bienrode,A2,K 81,1998,22.9,22.5,prestressed concrete,,2.0,2021,III,7,1,9,10.53522,52.31331
+BR-DE-020566,"BW 100, A 2 über ""Waggumer Weg"" im km 166,131/Unterführung AS BS-Flughafen, Rifa Berlin",DE911,Waggum,A2,G,1997,14.7,20.2,prestressed concrete,,2.2,2021,II,5,0,9,10.55963,52.3131
+BR-DE-020567,"BW 101, K 3 über A 2 im km 165,554 der A 2/",DE911,Querum,K3,A 2,1997,61.6,11.8,prestressed concrete,,2.4,2021,II,0,0,9,10.56809,52.31295
+BR-DE-020568,"BW 103a, A 2 über Wirtschaftsweg im km 164,208/Teilbauwerk Süd, Rifa Berlin",DE911,Hondelage,A2,WiWeg.,1999,6.5,19.0,reinforced concrete,,2.8,2021,II,4,0,9,10.58768,52.31158
+BR-DE-020569,"BS 25, ""Schmalbachstraße"" über A 391 im km 9,681/",DE911,Rühme,,A 391,1984,38.0,18.2,prestressed concrete,,2.5,2021,I,2,0,9,10.50585,52.30039
+BR-DE-020570,"BS 31, K 2 über A 2 und Äste im km 169,383 der A 2/",DE911,Wenden,K2,A 2,1985,53.4,14.8,prestressed concrete,,2.7,2021,II,11,0,9,10.51228,52.31563
+BR-DE-020571,"BS 28, A 391 über K 26 im km 10,607 der A 391/Teilbauwerk West, Rifa Braunschweig",DE911,Rühme,A391,K 26,1981,35.5,14.7,prestressed concrete,,2.0,2021,III,2,0,9,10.51131,52.30797
+BR-DE-020572,"BS 29, A 391 über K 2 im km 11,136 der A 391/Teilbauwerk Nordwest außen",DE911,Rühme,A391,K 2,1986,27.5,13.0,prestressed concrete,,2.5,2021,III,5,0,9,10.51469,52.31216
+BR-DE-020573,"BS 30, A 391 über A 2 im km 169,006 der A 2/Teilbauwerk Nordwest außen",DE911,Rühme,A391,A 2,1987,57.5,11.5,prestressed concrete,,2.9,2021,III,10,0,9,10.51757,52.3145
+BR-DE-020574,"BS 32, A 391 über K 81 und K 2 in km 12,208/Teilbauwerk West, Rifa BS-Süd",DE911,Wenden,A391,K 2,1989,267.0,13.8,prestressed concrete,,2.5,2024,III,1,0,9,10.52318,52.32025
+BR-DE-020575,"BW 98 N, A 2 über K 81 im km 167,803 der A 2/Bauwerk Nord, Rifa Hannover",DE911,Bienrode,A2,K 81,1999,23.4,18.8,prestressed concrete,,2.4,2021,III,8,1,9,10.53502,52.31331
+BR-DE-020576,"BW 102a, A 2 ü. WL Rohrbruchgraben im km 164,532/Teilbauwerk Süd, Rifa Berlin",DE911,Hondelage,A2,,1999,15.0,19.0,prestressed concrete,,2.2,2021,II,2,0,9,10.58296,52.31197
+BR-DE-020577,"BW 105, A 2 über Graben im km 163,197/Teilbauwerk Süd, Rifa Berlin",DE911,Hondelage,A2,,1998,2.5,19.0,reinforced concrete,,1.9,2021,II,3,0,9,10.60235,52.31033
+BR-DE-020578,"BS 33, A 391 über DB im km 12,694/Teilbauwerk West, Rifa BS-Süd der A 391",DE911,Bienrode,A391,Radweg,2002,38.7,13.2,prestressed concrete,,2.0,2021,III,0,0,9,10.52482,52.32464
+BR-DE-020579,"BS 34, A 391 über WL ""Beberbach"" im km 12,977/",DE911,Braunschweig,A391,,2002,3.2,68.8,reinforced concrete,restriction for heavy traffic,2.2,2021,II,2,0,9,10.52521,52.32719
+BR-DE-020580,"BS 35, A 391 über L 293 im km 13,314 der A 391/Teilbauwerk West, Rifa Braunschweig der A 391",DE911,Wenden,A391,L 293,2000,41.4,13.2,prestressed concrete,,2.5,2021,II,8,0,9,10.52537,52.33024
+BR-DE-020581,"B 4,über DB, BS 36/B 4, über DB, BS 36",DE911,Wenden,B4,,2002,19.5,14.5,prestressed concrete,,2.3,2019,II,1,0,9,10.52501,52.33508
+BR-DE-020582,BS 37 - Brücke über den Mittellandkanal i. Z. d. B 4/Südbauwerk,DE911,Wenden,B4,WiWeg.,2003,250.0,14.5,composite steel and concrete,,2.4,2020,II,3,1,9,10.52512,52.33987
+BR-DE-020583,"Z 20, A 39 über K 64/Teilbauwerk West, Rifa Salzgitter der A 39",DE911,Rüningen,A39,K 64,1983,11.1,13.5,prestressed concrete,,2.4,2021,II,2,0,9,10.49578,52.21703
+BR-DE-020584,"BS 13, A 391 über ""Pippelweg"" im km 4,064 d. A 391/Teilbauwerk Südwest, Rifa Braunschweig der A 391",DE911,BS-Weststadt,A391,G,1969,12.9,16.9,reinforced concrete,,2.5,2021,III,3,0,9,10.49263,52.25572
+BR-DE-020585,"BS 12, A 391 über L 473 im km 3,755 der A 391/Teilbauwerk Südwest, Rifa Braunschweig A 391",DE911,BS-Weststadt,A391,L 473,1969,86.2,10.5,prestressed concrete,,2.5,2021,II,20,0,9,10.49478,52.2533
+BR-DE-020586,"BS 14, A 391 über ""Am Weinberg"" im km 4,251/Teilbauwerk Südwest, Rifa Braunschweig der A 391",DE911,BS-Weststadt,A391,G,1969,7.2,14.0,reinforced concrete,,2.8,2021,III,2,0,9,10.49127,52.25717
+BR-DE-020587,"BS 15, A 391 über ""Madamenweg"" im km 4,678/Teilbauwerk Südwest, Rifa Braunschweig der A 391",DE911,BS-Weststadt,A391,G,1970,80.0,10.2,prestressed concrete,,2.5,2021,II,4,0,9,10.48794,52.26049
+BR-DE-020588,"BS 16, A 391 über ""Feldstraße"" im km 5,078/Teilbauwerk West, Rifa Braunschweig der A 391",DE911,BS-Lehndorf,A391,G,1969,6.7,10.2,reinforced concrete,,1.9,2021,III,0,0,9,10.48569,52.26366
+BR-DE-020589,"BS 17, A 391 über Geh- und Radweg im km 5,877/Teilbauwerk Nordwest, Rifa Braunschweig der A 391",DE911,BS-Lehndorf,A391,Gehweg,1969,7.3,14.7,reinforced concrete,,2.2,2021,III,7,0,9,10.4907,52.2698
+BR-DE-020590,"BS 18, A 391 über B 1 und K 11 im km 6,190/Teilbauwerk West, Rifa Braunschweig der A 391",DE911,BS-Lehndorf,A391,B 1,1970,85.0,10.2,prestressed concrete,,2.4,2021,IV,8,0,9,10.49257,52.27232
+BR-DE-020591,"Wa 1, ""Mähenkamp"" über A 392 u. Ast im km 20,267/",DE911,BS-Ölper,,A 392,1975,53.5,6.0,prestressed concrete,,2.2,2021,III,6,0,9,10.49633,52.28292
+BR-DE-020592,"Wa 2, ""Am Ölper Holze"" über A 392 im km 21,100/",DE911,BS-Ölper,,A 392,1975,31.8,12.2,prestressed concrete,,2.2,2021,I,0,0,9,10.48524,52.28572
+BR-DE-020593,"Wa 4, A 392 über DB im km 22,550/Teilbauwerk West",DE911,BS-Watenbüttel,A392,,1977,8.5,15.8,reinforced concrete,,2.4,2021,III,8,0,9,10.47968,52.29803
+BR-DE-020594,"Wa 3a, ""Bockshornweg"" über A 392 im km 21,464/",DE911,BS-Ölper,,A 392,1977,48.6,6.0,reinforced concrete,,2.0,2021,III,1,0,9,10.48244,52.28845
+BR-DE-020595,"BS 20, A 391 über ""Saarbrückener Str."" im km 6,922/Teilbauwerk West, Rifa Braunschweig der A 391",DE911,BS-Lehndorf,A391,G,1975,12.9,16.7,reinforced concrete,,2.1,2021,III,4,0,9,10.4916,52.27884
+BR-DE-020596,"BS 21, A 391 über A 392 im km 7,454 der A 391/Überbau West, Rifa Braunschweig der A 391",DE911,BS-Ölper,A391,A 392,1977,45.8,15.2,prestressed concrete,,2.3,2021,IV,17,0,9,10.49072,52.28356
+BR-DE-020597,"BS 19, A 391 über ehemalige Gleise im km 6,645/Teilbauwerk West, Rifa Braunschweig der A 391",DE911,BS-Lehndorf,A391,,1977,33.0,17.4,prestressed concrete,,2.5,2021,IV,4,0,9,10.4921,52.27641
+BR-DE-020598,"BS 22, A 391 über ""Bockshornweg"" im km 7,887/Teilbauwerk West, Rifa Braunschweig der A 391",DE911,BS-Ölper,A391,G,1979,14.2,15.2,reinforced concrete,,2.3,2021,III,5,0,9,10.49095,52.28746
+BR-DE-020599,"BS 23, A 391 über K 1 im km 8,217 der A 391/Teilbauwerk Nordwesten, Rifa Braunschweig der A 39",DE911,BS-Ölper,A391,K 1,1980,22.8,13.2,prestressed concrete,,2.0,2021,IV,1,0,9,10.4924,52.29028
+BR-DE-020600,"BSN 1, Ast d. A 392 ü. A 391 im km 7,309 der A 391/",DE911,BS-Ölper,A392,A 391,1977,389.2,13.5,prestressed concrete,,3.0,2018,V,8,0,9,10.49086,52.28234
+BR-DE-020601,"RUE 1, B 248(neu) in km ... über A 39 in km 176,08/RUE 1",DE911,AS BS-Rüningen Süd,B248,A 39,2009,56.0,14.5,prestressed concrete,,1.9,2021,I,4,0,9,10.49067,52.21026
+BR-DE-020602,"B 248(neu), über Thiedebach RUE 2/Rue 2",DE911,AS BS-Rüningen Süd,B248,,2009,15.2,15.2,reinforced concrete,,2.2,2020,I,5,0,9,10.49503,52.20759
+BR-DE-020605,"BSS 9, Geh- u. Radweg über A 39 im km 171,620/",DE911,BS-Melverode,,A 39,1995,27.2,3.1,prestressed concrete,,2.2,2021,,8,0,9,10.53152,52.23663
+BR-DE-020606,"WF 1F, Geh- u. Radweg über A 36 im km 3,412/",DE911,Stöckheim,,A 36,1978,103.9,2.7,prestressed concrete,,2.2,2021,,3,0,9,10.53426,52.20835
+BR-DE-020607,"BSW 9.1, Geh+Radweg üb. A 39Ast + A 391Ast(Rampe 1/",DE911,Braunschweig,,A 39 (Ast),2010,30.0,3.0,steel,restriction for heavy traffic,1.7,2021,,9,0,9,10.50974,52.24039
+BR-DE-020610,"BSW 9.2, Geh+Radweg über A 39 Ast + K 75 (Rampe 2)/",DE911,Braunschweig,,A 39 (Ast),2010,35.5,3.0,steel,restriction for heavy traffic,2.0,2021,,5,0,9,10.5091,52.24022
+BR-DE-020611,"BS 3, B 4/Äste d. A 39 ü. Geh-/Radweg im km 0,581/Teilbauwerk West, Rifa Bad Harzburg der B 4",DE911,Melverode,A39,G+R,1966,7.2,17.1,reinforced concrete,,2.2,2021,III,5,0,9,10.52787,52.23844
+BR-DE-020612,"BS 10, A 391 über Gemeindestraße in km 2,786/Teilbauwerk Nordosten, RiFa Gifhorn",DE911,"BS-Weststadt ""Achtung Beschränkung für LKW^s""",A391,G,1969,98.2,14.1,prestressed concrete,,2.5,2021,IV,4,0,9,10.50532,52.24783
+BR-DE-020613,"BS 9, A 391 über Äste der A 391 in km 2,505/Teilbauwerk Südwesten, RiFa Braunschweig der A 391",DE911,BS-Weststadt,A391,A 391 (Ast),1967,27.9,13.8,prestressed concrete,,2.2,2021,I,33,0,9,10.50792,52.2459
+BR-DE-020614,"WF 1, A 36 in km 2,576 unter L 630 in km 0,853/",DE911,Stöckheim,L630,A 36,1973,41.1,14.5,prestressed concrete,,2.5,2021,III,14,0,9,10.53403,52.21582
+BR-DE-020615,"WF 2, A 36 und Ast d. A 36 unter K 52 in km 3,987/",DE911,Stöckheim,K52,A 36,1976,51.9,11.0,prestressed concrete,,2.4,2021,IV,3,0,9,10.53111,52.20355
+BR-DE-020616,"WF 4, A 36 unter Ast der A 36 in km 4,460/",DE911,Stöckheim,B79,A 36,1977,86.4,20.8,prestressed concrete,,2.7,2021,IV,5,0,9,10.52768,52.19988
+BR-DE-020617,"BSN 3, A 392 über Celler Str. in km 19,616/",DE911,BS - Celler Straße,A392,K 1,1975,56.4,17.0,prestressed concrete,,2.0,2021,IV,1,0,9,10.50455,52.2815
+BR-DE-020618,"BSN 4, A 392 über Wl. Oker in km 19,046/TBW Norden, RiFa Ölper",DE911,BS-HamburgerStr,A392,G,1977,264.5,17.6,prestressed concrete,,2.5,2018,IV,4,0,9,10.51284,52.28171
+BR-DE-020619,"BSN 2, A 392 über Celler Str. in km 19,705/",DE911,BS-Celler Str.,A392,K 1,1977,265.6,13.5,prestressed concrete,,2.3,2022,V,4,0,9,10.50341,52.28094
+BR-DE-020620,"BS 24, A 391 über Wl. Oker + DB in km 8,822/TBW Nordwesten, RiFa Braunschweig",DE911,BS-Ölper,A391,WiWeg.,1985,541.0,13.6,prestressed concrete,,2.8,2022,IV,0,0,9,10.49743,52.29469
+BR-DE-020621,"BSS 5, A 39 unter Gemeindestr. in km 168,878/Überführung Gemeindestraße ""Lindenbergallee""",DE911,BS-Lindenberg,,A 39,1992,46.0,11.8,prestressed concrete,,2.3,2021,II,4,0,9,10.56516,52.24902
+BR-DE-020622,"BSS 7 - A 39 in km 170,911 unter K 10 in km 3,559/Überführung der K 10 ""Salzdahlumer Straße""",DE911,BS-Melverode,K10,A 39,1994,30.0,30.5,prestressed concrete,,2.5,2021,II,3,0,9,10.54038,52.23901
+BR-DE-020623,"BSS 6, A 39 unter Gemeindestr. in km 170,350/Überführung Gemeindestraße ""Schwartzkopffstraße""",DE911,BS-Lindenberg,,A 39,1994,39.0,8.5,prestressed concrete,,1.9,2021,II,5,0,9,10.5472,52.2418
+BR-DE-020624,"BSS 4 - A 39 in km 168,405 unter K 79 in km 1,031/Überführung der K 79, AS Braunschweig-Rautheim",DE911,BS-Lindenberg,K79,A 39,1995,45.0,22.0,prestressed concrete,,2.0,2021,II,0,0,9,10.57109,52.25115
+BR-DE-020625,"BSS3 - A 39 über K 42/TBW 1, Nord, RiFa Braunschweig",DE911,Braunschweig / BS-Rautheim,A39,K 42,2004,22.1,15.0,prestressed concrete,,2.0,2021,III,0,0,9,10.58609,52.24966
+BR-DE-020626,BSS 2 - Unterführung der Wabe/BSS 2 - Überbau Nord,DE911,Schöppenstedter Turm / Klein Schöppenstedt,A39,,2003,121.0,15.0,prestressed concrete,,2.4,2020,III,0,0,9,10.59177,52.24842
+BR-DE-020627,"BSS1 - A 39 über Geh- und Radweg in km 166,721/TBW 1, Nord, RiFa Braunschweig",DE911,Braunschweig / BS-Rautheim,A39,G+R,2003,4.7,18.0,reinforced concrete,,1.9,2021,II,2,0,9,10.59475,52.24786
+BR-DE-020628,"BSW 2, A 39 in km 174,013 über K 24 in km .../BSW 2, Rifa Wob",DE911,Braunschweig,A39,K 24,2010,42.5,14.5,prestressed concrete,restriction for heavy traffic,1.9,2022,I,5,0,9,10.50241,52.22731
+BR-DE-020629,"BSW 3e, A 39-Ast(Rampe 702) über Fuhsekanal/BSW 3e",DE911,Braunschweig,A39,,2010,4.5,8.6,reinforced concrete,restriction for heavy traffic,2.2,2022,I,3,0,9,10.50479,52.22886
+BR-DE-020630,"BSW 3a, A 39-Ast(Rampe 704) über Fuhsekanal/BSW 3a",DE911,Braunschweig,A39,,2010,8.2,11.1,reinforced concrete,restriction for heavy traffic,1.2,2022,I,3,0,9,10.50551,52.2289
+BR-DE-020631,"BSW 3 über A 39-Ast(Rampe 702)/BSW 3, Rifa Wolfsburg",DE911,Braunschweig,A39,A 39 (Ast),2011,80.0,14.4,prestressed concrete,restriction for heavy traffic,2.0,2022,I,3,0,9,10.50472,52.22895
+BR-DE-020632,"BSW 3c, A 39(Rampe 1) über A 39(Rampe 704)/BSW 3c",DE911,Braunschweig,A39,A 39 (Ast),2010,86.6,11.1,prestressed concrete,restriction for heavy traffic,1.7,2021,I,2,0,9,10.50728,52.23003
+BR-DE-020633,"BSW 3b, A39-Ast(Rampe 3) über A39-Ast(Rampe 702)/Brücke im Zuge der Rampe 3",DE911,Braunschweig,A39,A 39 (Ast),2011,50.6,11.1,reinforced concrete,,1.8,2022,I,12,0,9,10.50695,52.23107
+BR-DE-020634,BSW 4,DE911,Braunschweig,A39,A 39,2010,302.0,11.1,prestressed concrete,restriction for heavy traffic,2.0,2021,I,3,0,9,10.50981,52.23103
+BR-DE-020635,"BSW 5, A 39 über A 39-Ast(Rampe 1+DB-Strecke 1901)/Richtungsfahrbahn Wolfsburg",DE911,Braunschweig,A39,A 39 (Ast),2010,88.0,15.3,prestressed concrete,restriction for heavy traffic,1.9,2021,I,4,0,9,10.51139,52.23301
+BR-DE-020636,"BSW 6, A 39 über Schrotweg/BSW 6, RiFa Salzgitter",DE911,Braunschweig,A39,G,2010,19.0,11.5,reinforced concrete,,1.8,2021,I,3,0,9,10.51611,52.23525
+BR-DE-020637,"BSW 7, A 39 in km 31,441 über Wl. Oker/RF Salzgitter (RF Nord)",DE911,Braunschweig,A39,G+R,2011,211.1,20.0,prestressed concrete,restriction for heavy traffic,2.2,2023,I,19,0,9,10.5224,52.23693
+BR-DE-020638,"BSW 8 Ast A391 über Schrotweg u. DB/BSW 8 ""Brücke im Zuge der Rampe 4""",DE911,BS-Gartenstadt,A39,G,2012,48.2,11.1,prestressed concrete,restriction for heavy traffic,1.9,2017,I,6,0,9,10.51218,52.23499
+BR-DE-020639,"BS 2, A 39 in km 171,868 unter B 4 in km 0,432/TBW 1, West, RiFa Wolfenbüttel",DE911,BS-Melverode,B4,A 39,2022,56.1,8.6,reinforced concrete,,2.2,2022,I,13,0,9,10.52796,52.23706
+BR-DE-020640,"BS 1, B 4 unter K 29 in km 0,061/Bauwerk BS 1",DE911,BS-Melverode,K29,A 39 (Ast),2023,43.0,9.6,composite steel and concrete,,1.4,2023,I,5,0,9,10.52888,52.2338
+BR-DE-020641,spoorbrug 409 Wendezelle-Braunschweig,DE911,,,waterway,,,,,,,,,0,0,9,10.42517,52.3097
+BR-DE-020642,brug 413 Veltenhof Hansestrasse,DE911,,,waterway,,,,,,,,,0,0,9,10.48456,52.31778
+BR-DE-020643,brug 412 Veltenhof Waller Weg,DE911,,,waterway,,,,,,,,,0,0,9,10.47242,52.31319
+BR-DE-020644,brug 411 alt Watenbüttel Celler Heerstrasse,DE911,,,waterway,,,,,,,,,0,0,9,10.45847,52.31138
+BR-DE-020645,brug 410 Völkenrode,DE911,,,waterway,,,,,,,,,0,0,9,10.43796,52.31033
+BR-DE-020646,brug 416 Wenden Heideblick,DE911,,,waterway,,,,,,,,,0,0,9,10.49504,52.32337
+BR-DE-020647,brug 419 Meine-Wenden,DE911,,,waterway,,,,,,,,,4,1,9,10.52362,52.33886
+BR-DE-020648,brug 417 Wenden Aschenkamp,DE911,,,waterway,,,,,,,,,2,1,9,10.511,52.332
+BR-DE-020649,brug 418 Thune Friedhofsweg,DE911,,,waterway,,,,,,,,,1,0,9,10.51641,52.33496
+BR-DE-020650,spoorbrug 420 Meine-Braunschweig,DE911,,,waterway,,,,,,,,,0,0,9,10.53752,52.34626
+BR-DE-020651,"Z 19 h, K 17/63 über A 39 im km 177,549 der A 39/",DE912,Salzgitter-Thiede,K17,A 39,1970,46.0,12.1,prestressed concrete,,3.4,2021,III,3,0,9,10.47453,52.20175
+BR-DE-020652,"Li 12, Uf. WL ""Fuhse"", BAB A 39 in km 191,025/Südost, Rifa Braunschweig",DE912,Salzgitter,A39,G+R,1990,50.4,14.4,prestressed concrete,,2.2,2021,II,4,0,9,10.32783,52.13901
+BR-DE-020653,"BW Li 6, Brücke ü. d. A 39 in km 194,133 i. Z. d. K30/",DE912,Salzgitter - Lichtenberg,K30,A 39,1989,34.0,16.2,prestressed concrete,,3.0,2022,II,0,0,9,10.28422,52.13564
+BR-DE-020654,"BW Li 4, Brücke ü. d. A 39 km 196,769 i. Z. d. L 474/",DE912,Salzgitter - Osterlinde,L474,A 39,1987,45.4,11.8,prestressed concrete,,2.5,2022,II,0,0,9,10.24675,52.13482
+BR-DE-020655,"Li 10, Uf. ""Verlängerung Große Straße""/über BAB A 39 in km 192,390",DE912,Salzgitter,,A 39,1989,34.0,6.0,prestressed concrete,,2.2,2021,III,2,0,9,10.30963,52.13515
+BR-DE-020656,"Li 11, Üf. K 9 ""Söhlekamp""/über BAB A 39 in km 191,970",DE912,Salzgitter,K9,A 39,1989,37.3,11.2,prestressed concrete,,2.5,2021,II,3,0,9,10.31574,52.13514
+BR-DE-020657,"BW Li 8, Brücke ü. d. A 39 in km 193,561 i. Z. d. K 1/",DE912,Salzgitter - Lichtenberg,K1,A 39,1990,35.1,19.2,prestressed concrete,,2.5,2022,II,6,0,9,10.29257,52.13558
+BR-DE-020658,"BA 02,RW-Brücke neb. B 248 in km 19,172 ü. Wl. Steing/",DE912,SZ-Barum,,,2014,10.3,2.5,reinforced concrete,,1.8,2019,,1,0,9,10.42755,52.11542
+BR-DE-020659,"BA 04,RW-Brücke neb. B 248 in km 19,468 ü. Wl. Fuhse/",DE912,SZ-Barum,,,2014,14.3,2.5,reinforced concrete,,1.8,2019,,0,0,9,10.4264,52.113
+BR-DE-020660,"B 248, Brücke über Fuhse",DE912,Salzgitter-Barum,B248,,1943,6.7,10.7,reinforced concrete,,2.4,2023,IV,0,0,9,10.42636,52.11292
+BR-DE-020661,"Z 10 Üf. L 472 in km 3,684, BAB A 39 in km 190,615/AS SZ-Lebenstedt-Süd",DE912,Salzgitter,L472,A 39,1961,23.9,24.5,prestressed concrete,,3.0,2021,V,18,0,9,10.33305,52.14084
+BR-DE-020662,"Z 11, Üf. K 10 ""Peiner Straße"" ü. BAB A 39/",DE912,Salzgitter,K10,A 39,1963,32.0,13.0,prestressed concrete,,2.9,2021,V,4,0,9,10.34285,52.14323
+BR-DE-020663,"Z 13, L 472 unter A 39 in km 188,485, AS SZ-Watens/West, Rifa Salzgitter",DE912,Salzgitter,A39,L 472,1962,25.4,14.0,prestressed concrete,,2.3,2021,V,9,0,9,10.35933,52.15038
+BR-DE-020664,"BW Z 14, A 39 über DB in km 188,319 der A 39/TBW 1, Bestand",DE912,Salzgitter,A39,G,1962,42.9,22.0,prestressed concrete,,2.3,2021,III,6,0,9,10.36064,52.15164
+BR-DE-020665,"B 248, Brücke über DB BS-SZ/Derneb.",DE912,SZ-Immendorf,B248,,1951,7.0,13.8,reinforced concrete,,2.7,2023,II,0,0,9,10.45031,52.1484
+BR-DE-020666,"BW Z 15, A 39 über K 13 in km 187,779 der A 39/1. Bauabschnitt, RiFa Salzgitter",DE912,Salzgitter Hallendorf,A39,K 13,2011,18.1,14.4,prestressed concrete,,2.6,2021,I,0,0,9,10.36364,52.1561
+BR-DE-020667,"Z 17 s, Üf. K39 i. Z. d. BAB A 39 in km 185,309/Süd, ""Industriestraße Nord""",DE912,Bleckenstedt,K39,A 39,1968,30.5,9.7,prestressed concrete,,2.2,2021,IV,11,0,9,10.37336,52.17705
+BR-DE-020668,"BW Z 18, A 39 über K 36 in km 184,348 der A 39/RiFa Salzgitter, Standspur, Verbreiterung 1. BA",DE912,Bleckenstedt,A39,K 36,1968,15.8,9.6,reinforced concrete,,2.3,2021,III,1,0,9,10.38323,52.18317
+BR-DE-020669,"Z 19 c, Vorfluter unter A 39 in km 181,565/",DE912,Üfingen,A39,,1983,3.3,43.9,reinforced concrete,,2.2,2021,II,2,0,9,10.41746,52.19598
+BR-DE-020670,"Z 19 d, Uf. SZ-Zweigkanal unter BAB A 39/TBW Nord (1. BA), Rifa Salzgitter",DE912,Üfingen,A39,WiWeg.,1985,64.0,13.2,composite steel and concrete,,2.7,2021,III,6,0,9,10.42329,52.19616
+BR-DE-020671,"Z 19 e, Üf. K 16 ü. BAB A 39 in km 179,863/",DE912,SZ-Thiede,K16,A 39,1973,33.6,13.5,composite steel and concrete,,3.0,2021,V,1,0,9,10.44232,52.19663
+BR-DE-020672,"Z 17 n Üf. K39 i. Z. d. BAB A 39 in km 185,297/Nord, ""Industriestraße Nord""",DE912,Bleckenstedt,K39,A 39,1968,30.5,10.8,prestressed concrete,,2.0,2021,II,11,0,9,10.37347,52.17713
+BR-DE-020673,"Z 16, K 14 in km 0,955 über A 39 in km 185,794/",DE912,Salzgitter,K14,A 39,1975,44.7,10.0,composite steel and concrete,,2.5,2021,V,1,0,9,10.36954,52.17338
+BR-DE-020674,"Z 19 b, ""Üfingerstraße"" über A 39 in km 181,990/",DE912,Sauingen,K12,A 39,1978,40.4,12.8,prestressed concrete,,2.8,2021,II,0,0,9,10.41137,52.19524
+BR-DE-020675,"Z 19 g, BAB A 39 in km 178,863 ü. d. L 615 n/Nordwest, Rifa Salzgitter",DE912,Steterburg,A39,L 615,2003,24.0,14.7,prestressed concrete,,2.4,2021,III,19,0,9,10.45688,52.19742
+BR-DE-020676,"Z19 f1, BAB A 39 in km 179,160 über DB-Strecke/Nord, Rifa Salzgitter",DE912,Steterburg,A39,,2003,30.0,14.4,prestressed concrete,,2.0,2021,III,5,0,9,10.45257,52.1971
+BR-DE-020677,B 248 über DB-Strecke bei SZ-Barum/,DE912,SZ-Barum,B248,,2015,15.0,12.2,reinforced concrete,,2.0,2020,I,1,0,9,10.42932,52.12095
+BR-DE-020678,"Z 19a, Uf. Gemeindestraße u. BAB A 39 in km 21,066/Z19a, RiFa Braunschweig",DE912,Salzgitter,A39,G,2013,12.0,14.8,reinforced concrete,,2.4,2021,I,4,0,9,10.40178,52.192
+BR-DE-020679,"B 248 - km 0,320 - Brücke über den WL Innerste/",DE912,Hohenrode,B248,Gehweg,1964,32.3,14.0,reinforced concrete,,2.7,2022,II,0,0,9,10.34868,52.02138
+BR-DE-020680,"B 248 - km 0,081 - Brücke über den WL Mühlengraben/TBW 1 NORD - Rifa Seesen",DE912,Hohenrode,B248,WiWeg.,1964,13.6,13.0,reinforced concrete,,2.0,2022,III,13,0,9,10.35173,52.02238
+BR-DE-020681,"B 6 - km 8,608 - UF DB-Strecke GS - HI / Wi.-Weg/",DE912,Hohenrode,B6,WiWeg.,1959,19.5,21.5,prestressed concrete,,2.8,2024,III,1,0,9,10.35376,52.02562
+BR-DE-020682,"B 6 - km 8,922 - Unterführung Ast der B 248/",DE912,Hohenrode,B6,B 6 (Ast),1959,31.4,15.2,reinforced concrete,,2.9,2022,III,1,0,9,10.35399,52.02336
+BR-DE-020683,"B 6 - km 8,493 - Unterführung eines Wirtschaftsweg/",DE912,Hohenrode,B6,WiWeg.,1959,7.7,28.1,reinforced concrete,,2.6,2022,III,0,0,9,10.35384,52.02713
+BR-DE-020684,"B 6 - km 8,134 - Unterführung eines Wirtschaftsweg/",DE912,Hohenrode,B6,WiWeg.,1959,8.9,21.5,reinforced concrete,,2.9,2022,III,0,0,9,10.35405,52.03034
+BR-DE-020685,"B 6 - km 7,716 - Überführung einer Gemeindestraße/",DE912,Gitter,,B 6,1959,32.5,8.0,reinforced concrete,,2.5,2019,I,2,0,9,10.35463,52.0341
+BR-DE-020686,"B 6 - km 7,487 - Unterführung einer Gemeindestraße/",DE912,Gitter,B6,G,1959,7.3,21.5,reinforced concrete,,2.5,2022,III,1,0,9,10.35517,52.03609
+BR-DE-020687,"B 6 - km 7,286 - Unterführung eines Wirtschaftsweg/",DE912,Gitter,B6,WiWeg.,1958,8.3,21.5,reinforced concrete,,3.0,2022,III,0,0,9,10.35572,52.03786
+BR-DE-020688,"B 6 - km 6,675 - Git 4 - UF der K 32, K 33 u. DB/***",DE912,Salzgitter Bad,B6,K 32,1944,66.5,20.0,reinforced concrete,,3.4,2022,V,3,0,9,10.35704,52.04329
+BR-DE-020689,"B 248 - km 26,535 - UF W-Weg / WL Fuchsbach/",DE912,Salzgitter-Kniestedt,B248,WiWeg.,1942,8.5,19.1,reinforced concrete,,2.8,2022,III,2,0,9,10.39036,52.0561
+BR-DE-020690,"B 248 - km 25,942 - Unterführung der Werkbahn/",DE912,Groß Mahner,B248,,1943,24.0,18.1,reinforced concrete,,2.9,2024,V,0,0,9,10.39728,52.05898
+BR-DE-020691,"B 248 - km 25,646 - Unterführung der DB-Strecke/",DE912,Groß Mahner,B248,,1943,20.0,18.0,reinforced concrete,,3.0,2024,III,0,0,9,10.40065,52.06068
+BR-DE-020692,"B 6 - km 6,421 - Git 3 - Unterführung der B 248/",DE912,Salzgitter Bad,B6,B 248,1986,12.0,22.0,reinforced concrete,,2.2,2022,II,3,0,9,10.35614,52.04494
+BR-DE-020693,"B 6 - km 6,130 - Git 6 - UF eines Wirtschaftsweges/",DE912,Salzgitter Bad,B6,WiWeg.,1986,7.7,22.0,reinforced concrete,,2.5,2022,II,1,0,9,10.35303,52.04665
+BR-DE-020694,voetbrug 491 SZ-Sauingen-SZ-Beddingen,DE912,,,waterway,,,,,,,,,0,0,9,10.41792,52.18484
+BR-DE-020695,brug 489 Salzgitter-Üfingen Hauptstrasse,DE912,,,waterway,,,,,,,,,0,0,9,10.42594,52.2025
+BR-DE-020696,brug 492 SZ-Bleckenstedt-SZ-Beddingen,DE912,,,waterway,,,,,,,,,0,0,9,10.41577,52.18053
+BR-DE-020697,"B 188, KÄS 4/Unterführung der K46, Brackstedt-Kästorf",DE913,Kästorf,B188,K 46,1993,47.7,14.5,prestressed concrete,,2.4,2019,III,7,0,9,10.77859,52.45204
+BR-DE-020698,"B 188, Unterführung Wirtschaftsweg/KÄS 2, Unterführung Wirtschaftsweg Krugfeld",DE913,"Warmenau, Stadt Wolfsburg",B188,WiWeg.,1994,8.7,14.5,reinforced concrete,,1.8,2019,II,3,0,9,10.7462,52.46104
+BR-DE-020699,"B 188, KÄS 3 Unterführung K 31/KÄS 3, Unterführung K 31",DE913,"Warmenau, Stadt Wolfsburg",B188,K 31,1994,16.5,14.5,prestressed concrete,,2.2,2019,II,0,0,9,10.75628,52.45876
+BR-DE-020700,"Mö 6, A 39 über Frankfurter Straße in km 142,026/Teilbauwerk West, RiFa Braunschweig",DE913,Fallersleben,A39,G,1967,31.2,15.2,prestressed concrete,,2.7,2021,III,15,0,9,10.73596,52.41323
+BR-DE-020701,"B 188, KÄS 6/Brücke B 188 / Parkplatzzufahrt für VW",DE913,"Kästorf, Stadt Wolfsburg",B188,G,1995,14.5,19.0,reinforced concrete,,2.2,2019,II,1,0,9,10.79236,52.44333
+BR-DE-020702,"B 188, KÄS 5 / Jemker Straße/KÄS 5, Überführung der K 46 (alt)",DE913,Kästorf,,B 188,1995,67.5,7.0,reinforced concrete,,2.5,2019,I,2,1,9,10.78238,52.44958
+BR-DE-020703,"Wo 5, A 39 u. Äste ü. WL ""Kronriede"" im km 139,175/Verbreiterung auf der Westseite",DE913,Fallersleben,A39,,1976,3.4,10.1,reinforced concrete,,2.3,2021,III,4,0,9,10.73594,52.43865
+BR-DE-020704,"Wo 2, 39 ü. DB u. Mittellandkanal in km 140,647/TBW Osten, RiFa Dannenberg",DE913,Fallersleben,A39,WiWeg.,1975,245.8,18.5,prestressed concrete,,3.4,2022,V,0,0,9,10.73822,52.42581
+BR-DE-020705,"Wo 2a, A 39 über K 90/Teilbauwerk West, RiFa Braunschweig",DE913,Fallersleben,A39,K 90,1978,15.1,13.5,reinforced concrete,,2.3,2021,III,0,0,9,10.73817,52.42955
+BR-DE-020706,"Wo 4, A 39 u. Äste über K 114 im km 139,563 der A/Teilbauwerk West, RiFa Braunschweig",DE913,Fallersleben,A39,K 114,1977,28.2,14.7,reinforced concrete,,2.3,2021,III,2,0,9,10.73685,52.43521
+BR-DE-020707,"Wo 3, A 39 u. Ast über Industriebahn im km 0,344/Teilbauwerk West, RiFa Braunschweig",DE913,Fallersleben,A39,,2013,20.4,14.8,reinforced concrete,restriction for heavy traffic,2.9,2024,IV,2,0,9,10.73761,52.43215
+BR-DE-020708,"Wo 1, A 39 über L 321 im km 140,930 der A 39/westliches TBW, RiFa Braunschweig",DE913,Fallersleben,A39,L 321,2019,44.8,18.8,composite steel and concrete,,2.0,2020,I,3,0,9,10.7378,52.423
+BR-DE-020709,B 188 und DB Hann-Berlin unter L 647,DE913,Vorsfelde,L647,B 188,1995,84.6,12.8,prestressed concrete,,2.4,2019,I,2,0,9,10.87023,52.4312
+BR-DE-020710,"B 188, Brücke über den Hehlinger Bach/Dan 1",DE913,bei Vorsfelde,B188,,2010,8.0,11.6,reinforced concrete,,1.9,2022,I,2,0,9,10.8707,52.43132
+BR-DE-020711,"Mö 1, A 39 über ""Baumschulenweg"" im km 145,280/Teilbauwerk Nordwest, Rifa Braunschweig der A 39",DE913,Mörse,A39,G,1971,5.5,18.5,reinforced concrete,,2.2,2021,III,4,0,9,10.7331,52.386
+BR-DE-020712,"Mö 2, L 294 ü. A 39 u. Äste im km 144,971 der A 39/",DE913,Mörse,L294,A 39,1971,77.0,12.2,prestressed concrete,,2.4,2021,III,8,0,9,10.73598,52.38812
+BR-DE-020713,"Mö 3, Ast der A 39 ü. A 39 im km 144,403 der A 39/",DE913,Mörse,A39,A 39,1971,81.4,12.0,prestressed concrete,,2.7,2021,V,1,0,9,10.73792,52.393
+BR-DE-020714,"Mö 4, ""Stralsunder Ring"" über A 39 im km 144,263/",DE913,Mörse,,A 39,1971,50.0,16.0,prestressed concrete,restriction for heavy traffic,2.4,2021,III,5,0,9,10.73761,52.39424
+BR-DE-020715,"Fle 2, L 295 über A 39 im km 147,524 der A 39/",DE913,Flechtorf,L295,A 39,1979,33.7,15.7,prestressed concrete,,2.5,2021,II,8,0,9,10.7231,52.36723
+BR-DE-020716,"Fle 3, A 39 über K 74 im km 148,598 der A 39/Teilbauwerk Ost, Rifa Wolfsburg",DE913,Flechtorf,A39,K 74,1981,23.0,13.2,prestressed concrete,,2.0,2021,IV,1,0,9,10.72527,52.35768
+BR-DE-020717,brug 433 Bärhorst-Sülfeld,DE913,,,waterway,,,,,,,,,0,0,9,10.68773,52.42542
+BR-DE-020718,brug 442 Wolfsburg-Wendschott,DE913,,,waterway,,,,,,,,,0,0,9,10.8772,52.45715
+BR-DE-020719,brug 436 Tappenbeck-Fallersleben,DE913,,,waterway,,,,,,,,,0,0,9,10.73236,52.42597
+BR-DE-020720,brug 437 Wolfsburg Sandkamp,DE913,,,waterway,,,,,,,,,1,0,9,10.74892,52.42634
+BR-DE-020721,brug 435 Wolfsburg-Fallersleben,DE913,,,waterway,,,,,,,,,2,0,9,10.71609,52.42576
+BR-DE-020722,voetbrug 438F Stadtbrücke zur Autostadt Wolfsburg,DE913,,,waterway,,,,,,,,,0,0,9,10.79252,52.43068
+BR-DE-020723,brug 439A Wolfsburg/Kästorf Berliner Brücke,DE913,,,waterway,,,,,,,,,0,0,9,10.79926,52.43105
+BR-DE-020724,brug 438B Sandkamp,DE913,,,waterway,,,,,,,,,4,0,9,10.76308,52.42785
+BR-DE-020725,spoorbrug 429 Sülfeld,DE913,,,waterway,,,,,,,,,0,0,9,10.66515,52.42232
+BR-DE-020726,spoorbrug 432 Sülfeld,DE913,,,waterway,,,,,,,,,0,0,9,10.66721,52.42204
+BR-DE-020727,brug 441 Wolfsburg Vorsfelde-Danndorf,DE913,,,waterway,,,,,,,,,1,0,9,10.84668,52.43516
+BR-DE-020728,brug 440 Wolfsburg Allersee,DE913,,,waterway,,,,,,,,,2,0,9,10.81291,52.43092
+BR-DE-020729,spoorbrug 436A/C Fallersleben,DE913,,,waterway,,,,,,,,,0,0,9,10.73339,52.42597
+BR-DE-020730,leidingbrug 438A,DE913,,,waterway,,,,,,,,,0,0,9,10.75848,52.42739
+BR-DE-020731,"B 4, Brücke über Kainbach",DE914,Dedelsdorf,B4,,1962,2.2,20.0,reinforced concrete,,2.1,2024,II,1,0,9,10.4786,52.70747
+BR-DE-020732,"B 244, Radwegbrücke über Ise",DE914,Alt Isenhagen,,,1993,15.1,2.3,timber,,3.2,2024,,1,0,9,10.65741,52.72873
+BR-DE-020733,"B 244, Brücke über Ise",DE914,Alt Isenhagen,B244,,1927,10.9,8.6,reinforced concrete,,2.2,2024,IV,1,0,9,10.6574,52.72874
+BR-DE-020734,"B 4 Radwegbr. neben B 4 in KM 71,789 (B4) über Wl. W/Radwegbr. neben B 4 in KM 71,789 (B4) über Wl. Wiehe",DE914,Mahrenholz,,,2004,9.6,2.8,timber,,2.5,2024,,0,0,9,10.46467,52.65721
+BR-DE-020735,"B 4, Brücke über Schwarzwasser",DE914,Groß Oesingen,B4,,1949,4.9,11.4,reinforced concrete,,1.9,2024,IV,1,0,9,10.48782,52.60082
+BR-DE-020736,"B 4, Brücke über Wiehe",DE914,Mahrenholz,B4,,1957,2.7,12.4,stone,,2.0,2024,II,0,0,9,10.46466,52.65718
+BR-DE-020737,"B 4,Brücke über Hegmoorgraben/B 4, Brücke über Hegmoorgraben",DE914,Groß Ösingen,B4,,1978,2.2,17.0,steel,,1.0,2024,II,1,0,9,10.47301,52.62909
+BR-DE-020738,"B 244, Brücke über Flöße",DE914,Ohrdorf,B244,,1962,2.3,12.6,reinforced concrete,,2.0,2024,III,0,0,9,10.83087,52.68176
+BR-DE-020739,"B 248, Brücke über Ohre",DE914,Brome,B248,,1967,3.9,9.8,reinforced concrete,,2.8,2024,IV,5,1,9,10.9418,52.60145
+BR-DE-020740,"B 248, Brücke über Ohre",DE914,Brome,B248,,1962,10.7,9.0,reinforced concrete,,2.0,2024,IV,0,0,9,10.94465,52.60341
+BR-DE-020741,"B 4, Wirtschaftsweg über B 4, GF 20",DE914,"Kästorf, Kreis Gifhorn",,B 4,1986,38.4,6.0,prestressed concrete,,2.3,2019,II,0,0,9,10.51742,52.51712
+BR-DE-020742,"B 4, Wirtschaftsweg über B 4, GF 21",DE914,"Kästorf, Kreis Gifhorn",,B 4,1986,38.8,6.0,prestressed concrete,restriction for heavy traffic,1.8,2019,II,1,0,9,10.50911,52.5253
+BR-DE-020743,"B 4, Wirtschaftsweg über B 4, GF 23",DE914,"Kästorf, Kreis Gifhorn",,B 4,1986,44.0,6.0,prestressed concrete,,2.1,2019,II,1,0,9,10.50644,52.53907
+BR-DE-020744,"B 4, Wirtschaftsweg über B 4, GF 17",DE914,"Kästorf, Kreis Gifhorn",,B 4,1987,34.0,6.0,prestressed concrete,,2.2,2019,II,0,0,9,10.52653,52.50179
+BR-DE-020745,"B 4, Kreisstraße über B 4, GF 18",DE914,"Gamsen, Kreis Gifhorn",K34,B 4,1987,35.0,11.8,prestressed concrete,,2.5,2019,I,1,0,9,10.5241,52.50805
+BR-DE-020746,"B 4, Brücke über Wirtschaftsweg, GF 19",DE914,"Gamsen, Kreis Gifhorn",B4,WiWeg.,1987,8.4,13.6,reinforced concrete,,2.1,2019,II,2,0,9,10.52053,52.51353
+BR-DE-020747,"B 248, Überführung Wirtschaftsweg/Wirtschaftswegüberführung der B 248 bei Barwedel",DE914,Barwedel,,B 248,1982,29.0,6.0,reinforced concrete,,2.2,2019,III,2,0,9,10.77941,52.52487
+BR-DE-020748,"B 248, Brücke über Feldweg/Brücke über einen Feldweg",DE914,Barwedel,B248,WiWeg.,1939,4.5,14.6,reinforced concrete,,1.8,2019,III,0,0,9,10.77953,52.51872
+BR-DE-020749,"BW 07.01a, L 289 ü. Wl. Bullergrab/Ersatzneubau Otterbauwerk am Bullergraben",DE914,Lessien,L289,,2019,6.5,13.4,reinforced concrete,,1.8,2024,I,2,0,9,10.7612,52.57213
+BR-DE-020750,"B 244, Brücke über Schwarzen Bach/B 244, Brücke über Schwarzer Bach",DE914,Parsau,B244,,1975,4.1,11.9,steel,,1.1,2019,II,1,0,9,10.88935,52.52306
+BR-DE-020751,"B 244, Brücke über Rhodische Aller",DE914,Parsau,B244,,1968,3.4,13.0,reinforced concrete,,1.8,2019,II,0,0,9,10.8997,52.54301
+BR-DE-020752,"G+RWegbrücke neben B244 in km 14,857/Geh- und Radwegbrücke über den Pferchmoorgraben",DE914,Croya,,,2014,8.0,3.0,reinforced concrete,,1.6,2019,,1,0,9,10.91959,52.55368
+BR-DE-020753,"B 214, Brücke über DB/Brücke B 214 / DB Hannover - Berlin",DE914,Ohof bei Meinersen,B214,Betriebsweg,1995,60.0,14.8,prestressed concrete,,1.9,2023,II,1,0,9,10.3106,52.44726
+BR-DE-020754,"B 188 in km 16,917 über Wl. Schneetgraben/Bauwerk 6266",DE914,Hardesse,B188,,2013,2.2,17.8,reinforced concrete,,2.0,2023,I,0,0,9,10.31104,52.48398
+BR-DE-020755,"B 188, Brücke über Allerflutkanal",DE914,Neubokel,B188,,1934,15.4,12.7,reinforced concrete,,2.2,2024,V,0,0,9,10.46198,52.47869
+BR-DE-020756,"B 188, Brücke über Aller",DE914,Brenneckenbrück,B188,,1936,30.0,13.2,composite steel and concrete,,2.8,2024,V,2,0,9,10.46504,52.47875
+BR-DE-020757,"B 188, Brücke über Oker - BW 5/B 188, Burgdorf B 443 - Gifhorn B 4",DE914,Meinersen,B188,,2003,70.0,11.5,prestressed concrete,,2.3,2023,II,0,0,9,10.34863,52.48057
+BR-DE-020758,"B 188, WL Graben in km 14,275/",DE914,Meinersen,B188,,2002,2.6,16.2,reinforced concrete,,1.7,2023,II,0,0,9,10.34398,52.4801
+BR-DE-020759,"B 4,Brücke über WW, GF 1/B 4, Brücke über WW, GF 1",DE914,Gifhorn,B4,Forstw.,1966,6.9,17.8,reinforced concrete,,2.3,2019,III,0,0,9,10.52993,52.4552
+BR-DE-020760,"B 4, Brücke über Hehlenriede, GF 2",DE914,Gifhorn,B4,,1966,3.9,43.4,reinforced concrete,,1.9,2019,III,0,0,9,10.52926,52.45616
+BR-DE-020761,"B 4, Brücke über DB, GF 3/B 4, Brücke über DB AG, GF 3",DE914,Gifhorn,B4,,1966,12.9,17.7,reinforced concrete,,2.0,2019,III,0,0,9,10.52893,52.45665
+BR-DE-020762,"B 4, Brücke über Allerkanal, GF 4/B 4, Brücke über Allerkanal",DE914,Gifhorn,B4,,1966,20.4,17.8,reinforced concrete,,2.0,2019,IV,0,0,9,10.52815,52.45791
+BR-DE-020763,"B 4, Brücke über Eyßelheideweg, GF 5",DE914,Gifhorn,B4,G,1966,28.7,17.8,reinforced concrete,,2.1,2019,II,4,0,9,10.52662,52.46091
+BR-DE-020764,"B 4, Gemeindestraße über B 4, GF 6/Ast der B 4 über B 4, GF 6",DE914,Gifhorn,B4,B 4,1966,53.1,13.6,prestressed concrete,,2.7,2019,V,1,0,9,10.5244,52.46937
+BR-DE-020765,"B 4, Brücke über B 4, GF 7",DE914,Gifhorn,,B 4,1966,40.2,6.0,reinforced concrete,,1.7,2019,V,1,0,9,10.52437,52.47353
+BR-DE-020766,"B 4, Brücke über B 4, GF 8",DE914,Gifhorn,,B 4,1966,47.1,6.0,prestressed concrete,,2.0,2019,V,0,0,9,10.52505,52.47766
+BR-DE-020767,"B 4, Brücke über Aller, GF 9",DE914,Gifhorn,B4,,1968,28.8,17.5,prestressed concrete,,2.3,2019,II,1,0,9,10.52556,52.47957
+BR-DE-020768,"B 188, Überführung B 188, GF 14/B 188, Brücke über B 188, GF 14",DE914,Gifhorn,,B 188,1967,42.5,6.0,reinforced concrete,,2.7,2019,V,0,0,9,10.51757,52.4902
+BR-DE-020769,"B 188, Brücke über Beverbach/Brücke über den Beverbach",DE914,"Dannenbüttel, Kreis Gifhorn",B188,,1982,4.0,18.6,steel,,2.0,2019,II,3,0,9,10.6407,52.48132
+BR-DE-020770,"B 188, Brücke über Gemeindestraße, GF 15/Rf Burgdorf, TBW Nord",DE914,Gifhorn,B188,G,1967,15.6,11.1,reinforced concrete,,2.3,2019,III,1,0,9,10.52259,52.49325
+BR-DE-020771,"B 4, Überführung B 4, GF 12/B 4, Brücke über B 4, GF 12",DE914,Gifhorn,,B 4,1967,40.6,14.1,prestressed concrete,,2.3,2019,III,7,0,9,10.52648,52.49161
+BR-DE-020772,"B 4, B 188 über B 4, GF 13/B 4, Brücke B 188 über B 4, GF 13",DE914,Gifhorn,B188,B 4,1967,56.2,23.2,prestressed concrete,,2.4,2019,IV,5,0,9,10.52638,52.49426
+BR-DE-020773,"B 188, Unterführung GF 16/B 188, Wirtschaftsweg über B 188, GF 16",DE914,Gifhorn,,B 188,1967,42.6,6.0,reinforced concrete,,2.4,2019,V,1,0,9,10.53524,52.49426
+BR-DE-020774,"B 188, Brücke über Ise, GF 27",DE914,Gifhorn,B188,,1980,21.1,16.8,prestressed concrete,,2.0,2019,III,3,0,9,10.5575,52.49467
+BR-DE-020775,"B 188, Brücke über Platendorfer Brückgraben/Brücke über den Platendorfer Brückgraben",DE914,"Triangel, Kreis Gifhorn",B188,,1985,4.4,26.6,steel,,1.7,2019,II,29,0,9,10.56927,52.49645
+BR-DE-020776,"B 188, Brücke über Moorkanal",DE914,"Gifhorn-Neuhaus, Kreis Gifhorn",B188,,1992,4.0,17.8,steel,restriction for heavy traffic,1.7,2019,II,3,0,9,10.59268,52.4969
+BR-DE-020777,"B 188, Brücke über Graben",DE914,"Neuhaus, Kreis Gifhorn",B188,,1992,2.8,20.2,reinforced concrete,,1.1,2019,II,3,0,9,10.59473,52.49621
+BR-DE-020778,"Gf 10 neu, B 4 in km 92,098 über Gem.-Straßen/GF 10 über Celler Straße Rifa-Braunschweig",DE914,Gifhorn,B4,G,2017,222.0,10.3,reinforced concrete,,2.3,2022,I,5,0,9,10.52661,52.48512
+BR-DE-020779,"GF 11 neu, B4 in km 91,770 über Gem.-Str.-Kirchweg/GF 11, über WW Rifa Braunschweig",DE914,Gifhorn,B4,G,2016,14.9,10.5,reinforced concrete,,1.8,2021,I,1,0,9,10.52672,52.48808
+BR-DE-020780,"B 188, KÄS 1 Überführung Wirtschaftsweg/Überführung Wirtschaftsweg / WL Kleine Aller",DE914,"Warmenau, Kreis Wolfsburg",B188,WiWeg.,1994,41.0,16.2,prestressed concrete,,2.0,2019,III,2,0,9,10.7417,52.46146
+BR-DE-020781,"Wo 7, A 39 über WL Aller und Wi.-Weg im km 137,811/Teilbauwerk West, RiFa Braunschweig",DE914,Weyhausen,A39,WiWeg.,2003,157.0,14.2,prestressed concrete,,2.1,2020,III,1,0,9,10.73881,52.45023
+BR-DE-020782,"Wo 9, A 39 über ""Kleine Aller"" im km 137,393/Überbau West / Rifa Braunschweig",DE914,Weyhausen,A39,WiWeg.,2003,47.3,14.1,prestressed concrete,restriction for heavy traffic,2.4,2021,II,1,0,9,10.73747,52.45382
+BR-DE-020783,"Wo 10, A 39 über K 107 im km 136,621 der A 39/Überbau West, RiFa Braunschweig",DE914,Weyhausen,A39,K 107,2002,41.2,14.7,prestressed concrete,,2.0,2021,II,4,0,9,10.73727,52.46055
+BR-DE-020784,"BAB A 39; Unterführung der B 188 neu; Bw WO 11/WO 11,Unterführung der B 188n, RIFA Braunschweig",DE914,Weyhausen,A39,B 188,2002,47.0,14.8,prestressed concrete,,2.0,2021,II,10,0,9,10.73781,52.46169
+BR-DE-020785,"B 244, Brücke über Drömlingsgraben",DE914,Grafhorst,B244,,1975,8.6,11.0,reinforced concrete,,1.8,2019,II,0,0,9,10.92461,52.47147
+BR-DE-020786,"B 244, Brücke über Vorderer Drömlingsgraben I",DE914,"Rühen, Kreis Gifhorn",B244,,1997,15.2,12.8,reinforced concrete,,2.0,2019,II,1,0,9,10.90492,52.48118
+BR-DE-020787,"B 244, Brücke über Mittlerer Drömlingsgraben I",DE914,"Rühen, Kreis Gifhorn",B244,,1995,17.4,12.8,reinforced concrete,,2.0,2019,II,1,0,9,10.91342,52.47825
+BR-DE-020788,"BW 89, ""Birkenweg"" über A 2 im km 173,018/",DE914,Walle,,A 2,1983,48.4,6.0,prestressed concrete,,2.3,2021,III,1,0,9,10.46273,52.32756
+BR-DE-020789,"BW 90, K 56 über A 2 im km 172,298 der A 2/",DE914,Walle,K26,A 2,2002,81.0,12.2,prestressed concrete,,2.7,2021,II,5,0,9,10.47256,52.32519
+BR-DE-020790,"BW 84, A 2 über B 214 im km 175,765 der A 2/",DE914,Rothemühle,B214,A 2,1998,91.2,18.4,prestressed concrete,,2.5,2021,II,18,0,9,10.4241,52.33454
+BR-DE-020791,"BW 85, K 53 über A 2 im km 174,655 der A 2/",DE914,Rothemühle,K53,A 2,2002,76.8,11.8,prestressed concrete,,2.7,2021,II,2,1,9,10.43978,52.33186
+BR-DE-020792,"Neubeu Brücke Nr.88a Süd Unterf. der Oker/BW 88a Süd, Unterführung der Oker",DE914,Watenbüttel,A2,,2002,453.1,18.8,prestressed concrete,,2.5,2019,III,2,0,9,10.44466,52.33102
+BR-DE-020793,BW 88a Nord Unterführung der Oker Bau-km 174+310/Unterführung,DE914,Schwülper,A2,,2004,450.0,18.8,prestressed concrete,,2.4,2021,III,2,0,9,10.44466,52.33102
+BR-DE-020794,brug 427 Isenbüttel-Edesbüttel,DE914,,,waterway,,,,,,,,,0,0,9,10.62588,52.41063
+BR-DE-020795,brug 425 Meine-Wedelheine,DE914,,,waterway,,,,,,,,,2,1,9,10.594,52.38785
+BR-DE-020796,"voetbrug 424 Wedelheine, Wedesbüttel",DE914,,,waterway,,,,,,,,,0,0,9,10.58825,52.38405
+BR-DE-020797,brug 428 Isenbüttel-Allerbüttel,DE914,,,waterway,,,,,,,,,3,0,9,10.64142,52.41524
+BR-DE-020798,brug 426 Meine-Martinsbüttel,DE914,,,waterway,,,,,,,,,0,0,9,10.61207,52.40007
+BR-DE-020799,brug 444 Rühen-Grafhorst,DE914,,,waterway,,,,,,,,,0,0,9,10.91037,52.47922
+BR-DE-020800,brug 443 Brome-Brechtorf,DE914,,,waterway,,,,,,,,,0,0,9,10.8893,52.46691
+BR-DE-020801,brug 422 Abbesbüttel Am Berge,DE914,,,waterway,,,,,,,,,0,0,9,10.55379,52.35845
+BR-DE-020802,brug 423 Abbesbüttel Meiner Strasse,DE914,,,waterway,,,,,,,,,0,0,9,10.55838,52.36252
+BR-DE-020803,brug 421 Abbesbüttel Vordorfer Strasse,DE914,,,waterway,,,,,,,,,0,0,9,10.54859,52.35389
+BR-DE-020804,brug 510 Dannenbüttel-Bokensdorf,DE914,,,waterway,,,,,,,,,0,0,9,10.67605,52.49863
+BR-DE-020805,brug 512 Neudorf Platendorf-Stüde,DE914,,,waterway,,,,,,,,,0,0,9,10.66146,52.55662
+BR-DE-020806,brug 511 Westerbeck-Grußendorf,DE914,,,waterway,,,,,,,,,0,0,9,10.6576,52.52762
+BR-DE-020807,brug 521 Wentorf-Wollerstorf,DE914,,,waterway,,,,,,,,,0,0,9,10.6673,52.74421
+BR-DE-020808,spoorbrug 516 Vorhop,DE914,,,waterway,,,,,,,,,1,0,9,10.64807,52.64259
+BR-DE-020809,brug 501 Wasbüttel-Calberlah,DE914,,,waterway,,,,,,,,,0,0,9,10.60872,52.41697
+BR-DE-020810,brug 509 Dannenbüttel-Osloß,DE914,,,waterway,,,,,,,,,0,0,9,10.66786,52.47765
+BR-DE-020811,spoorbrug 519 Hankensbüttel-Wittingen,DE914,,,waterway,,,,,,,,,0,0,9,10.66395,52.72306
+BR-DE-020812,brug 520 Alt Isenhagen,DE914,,,waterway,,,,,,,,,0,0,9,10.66434,52.72727
+BR-DE-020813,brug 518 Emmen-Wunderbüttel,DE914,,,waterway,,,,,,,,,0,0,9,10.65919,52.70062
+BR-DE-020814,brug 517 Oerrel-Knesebeck,DE914,,,waterway,,,,,,,,,0,0,9,10.65095,52.67075
+BR-DE-020815,brug 502 Isenbüttel-Calberlah,DE914,,,waterway,,,,,,,,,1,0,9,10.60498,52.42751
+BR-DE-020816,brug 522 Wierstorf-Gannerwinkel,DE914,,,waterway,,,,,,,,,0,0,9,10.67116,52.76405
+BR-DE-020817,brug 514 Weißes Moor,DE914,,,waterway,,,,,,,,,0,0,9,10.67936,52.59864
+BR-DE-020818,brug 513 Stüde,DE914,,,waterway,,,,,,,,,0,0,9,10.67322,52.57227
+BR-DE-020819,brug 515 Schönewörde-Vorhop,DE914,,,waterway,,,,,,,,,2,0,9,10.64863,52.6417
+BR-DE-020820,"B 6 - km 37,706 - Brücke über den Mühlengraben/",DE916,Othfresen (Posthof),B6,,1963,5.4,17.0,reinforced concrete,,2.3,2023,II,2,1,9,10.37697,52.00015
+BR-DE-020821,"B 6 - km 37,154 - Brücke über den Mühlengraben/",DE916,Othfresen (Posthof),B6,,1963,6.0,23.3,reinforced concrete,,2.2,2023,II,3,0,9,10.37524,52.00496
+BR-DE-020822,"B 6 - km 36,950 - Brücke über den Mühlengraben/",DE916,Othfresen (Posthof),B6,,1963,8.8,21.4,reinforced concrete,,2.7,2023,III,14,0,9,10.37481,52.00677
+BR-DE-020823,"B 243 - km 3,936 - RW-Brücke über den WL Schaller/",DE916,Bornhausen,,,2003,5.1,3.0,timber,,2.4,2024,,3,0,9,10.14855,51.91864
+BR-DE-020824,"Brücke ü. d. Wl Schildaubach i. Z. d. der BAB A 7/Westseite, Rifa Kassel",DE916,Bornhausen Gemarkung: Bornhausen,A7,,2015,14.7,18.6,reinforced concrete,,1.8,2020,I,2,0,9,10.13776,51.9201
+BR-DE-020825,"B 243 - km 3,770 - Brücke über den WL Schildau/",DE916,OT Bornhausen,B243,,1954,6.7,20.1,reinforced concrete,,3.3,2022,II,4,0,9,10.14913,51.9172
+BR-DE-020826,"B 243 - km 3,935 - Brücke über den WL Schaller/",DE916,Bornhausen,B243,,1955,5.4,9.9,reinforced concrete,,2.4,2022,II,3,0,9,10.14855,51.91863
+BR-DE-020827,"B 243 - km 7,327 - Brücke über den WL Zainer-Bach/",DE916,Rhüden,B243,,1962,2.6,20.4,reinforced concrete,,2.2,2024,III,10,1,9,10.13119,51.94507
+BR-DE-020828,"B 82 - km 1,212 - Unterführung eines Wi.-Weges/",DE916,Rhüden,B82,WiWeg.,1961,8.1,14.0,reinforced concrete,,2.3,2022,II,0,0,9,10.14854,51.94654
+BR-DE-020829,"BW 3039a - ü. d. A 7 km 212,445 i. Z. Gemeindestr./",DE916,Klein Rhüden,,A 7,2013,53.4,6.0,prestressed concrete,,1.9,2019,I,2,1,9,10.14105,51.95211
+BR-DE-020830,"BW 3038 - ü. d. A 7 km 213,020 i. Z. B 82 km 0,829/BW3038 - i. Z. d. B82 über die A7 in km 213+017,828",DE916,Klein Rhüden,B82,A 7,2016,55.3,16.6,prestressed concrete,,2.3,2023,I,5,0,9,10.14302,51.94709
+BR-DE-020831,"BW 2100- Brücke ü. d. A 7 in km 216,482 i. Z. d. K 53/",DE916,Bornhausen,K53,A 7,2014,53.1,10.0,prestressed concrete,restriction for heavy traffic,1.4,2020,I,4,0,9,10.13617,51.91704
+BR-DE-020832,"BW 3037 - i. Z. d. A 7 in km 213,387 ü. Gemeindestr./Bw 3037, Bau-km 213+387,171 Westseite",DE916,Rhüden,A7,G,2015,15.4,19.8,reinforced concrete,,2.0,2022,I,5,0,9,10.14427,51.94389
+BR-DE-020833,"BW 3036 - i. Z. d. A 7 in km 214,066 ü. Gemeindestr./Bw 3036 Westseite",DE916,Klein Rhüden,A7,G,2015,12.6,22.8,reinforced concrete,,2.0,2023,I,0,0,9,10.14548,51.93784
+BR-DE-020834,"BW 3034 - i. Z. d. A 7 in km 214,928 ü. d. B 243/Brücke, Rifa Kassel (Westseite)",DE916,Klein Rhüden,A7,B 243,2015,30.0,19.8,prestressed concrete,,1.7,2023,I,10,2,9,10.14409,51.93011
+BR-DE-020835,"BW 2103 - i. Z. d. A 7 km 215,813 ü. Geh- u. Radweg/Wellstahlunterführungsprofil VT 16",DE916,Bornhausen,A7,G+R,2016,5.7,38.0,steel,,1.9,2023,I,5,0,9,10.13953,51.92274
+BR-DE-020836,"BW 2102 - i. Z. d. A 7 in km 215,996 ü. Gemeindestr./Tbw West, Rifa Kassel",DE916,Bornhausen,A7,G,2014,10.2,24.1,reinforced concrete,,2.5,2019,I,4,0,9,10.13845,51.9212
+BR-DE-020837,"BW 2097 - i. Z. d. A 7 in km 218,344 ü. Gemeindestr./Tbw West, Rifa Kassel",DE916,Bilderlahe,A7,G,2014,11.0,31.4,reinforced concrete,,2.2,2019,I,2,0,9,10.13312,51.90053
+BR-DE-020838,"B 248 - km 40,745 - RW-Brücke ü. WL Steimker-Bach/",DE916,Lutter am Bbg.,,,2005,6.9,2.5,timber,,2.4,2024,,0,0,9,10.2533,51.98214
+BR-DE-020839,"B 248 - km 40,722 - RW-Brücke über einen Graben/",DE916,Lutter am Bbg.,,,2005,4.4,2.5,timber,,2.3,2024,,0,0,9,10.25343,51.98234
+BR-DE-020840,"B 248 - km 40,543 - RW-Brücke über einen Graben/",DE916,Lutter am Bbg.,,,2005,4.3,2.5,timber,,1.8,2024,,0,0,9,10.25445,51.98381
+BR-DE-020841,"B 248 - km 51,552 - Brücke über den WL Schildau/Neubau BJ 1862",DE916,Seesen,B248,,1862,9.4,11.5,stone,,2.2,2022,III,2,0,9,10.18525,51.89959
+BR-DE-020842,"B 248 - km 50,750 - Unterführung ehem. DB-Strecke/",DE916,Winkelsmühle,B248,WiWeg.,1961,21.6,17.0,prestressed concrete,,2.2,2022,V,0,0,9,10.19249,51.9052
+BR-DE-020843,"B 248 - km 45,603 - Unterführung der DB-Strecke/",DE916,Hahausen,B248,,1957,13.8,10.5,reinforced concrete,,2.0,2024,II,2,0,9,10.22715,51.94329
+BR-DE-020844,"B 82 - km 5,566 - Unterführung der K 69 (LK GS)/",DE916,Hahausen,B82,K 69,1964,15.1,14.0,reinforced concrete,,2.4,2022,II,1,0,9,10.2079,51.95075
+BR-DE-020845,"B 82 - km 6,850 - UF eines Wirtschaftsweges/",DE916,Hahausen,B82,WiWeg.,1964,7.5,14.0,reinforced concrete,,2.2,2022,II,0,0,9,10.22455,51.9558
+BR-DE-020846,"B 248 - km 43,962 - Unterführung der B 82/",DE916,Hahausen,B248,B 82,1964,56.7,14.0,prestressed concrete,restriction for heavy traffic,3.4,2022,V,5,0,9,10.23327,51.95657
+BR-DE-020847,"B 82 - km 8,930 - Brücke über den WL Steimkerbach/",DE916,Hahausen,B82,,1966,2.3,26.1,reinforced concrete,,2.7,2022,II,1,0,9,10.25441,51.95515
+BR-DE-020848,"B 248 - km 40,754 - Brücke ü. d. WL Steimker Bach/",DE916,Lutter am Bbg.,B248,,1985,5.3,12.0,reinforced concrete,,2.3,2024,II,0,0,9,10.25325,51.98207
+BR-DE-020849,"B 82 - km 6,590 - ÜF eines Wirtschaftswegs/",DE916,Hahausen,,B 82,1967,15.8,6.0,prestressed concrete,,2.4,2022,V,1,0,9,10.22102,51.95499
+BR-DE-020850,"B 82 - km 12,671 - La 1a - UF Äste der B 82/",DE916,Langelsheim,B82,B 82 (Ast),1999,20.1,18.0,prestressed concrete,,2.2,2022,III,1,0,9,10.30646,51.94712
+BR-DE-020851,"B 82 - km 12,906 - La 1 - UF der DB-Strecke/TBW A - Straßenbrücke",DE916,Langelsheim,B82,,1999,36.4,14.8,reinforced concrete,,1.9,2023,III,2,0,9,10.30911,51.9458
+BR-DE-020852,"B 82 - km 13,170 - La 2 - ÜF eines Wirtschaftsweg/",DE916,Langelsheim,,B 82,1998,52.4,6.0,prestressed concrete,,1.9,2022,II,0,0,9,10.31139,51.94389
+BR-DE-020853,"B 82 - km 14,068 - La 3 - ÜF eines Wirtschaftsweg/",DE916,Langelsheim,,B 82,1997,44.7,4.5,reinforced concrete,,2.2,2022,III,0,0,9,10.31423,51.93606
+BR-DE-020854,"B 82 - km 14,626 - La 4 - UF eines Gehweges/",DE916,Langelsheim,B82,Gehweg,1997,3.6,33.9,reinforced concrete,,2.0,2022,II,2,0,9,10.31719,51.93143
+BR-DE-020855,"B 82 - km 14,936 - La 5 - Unterführung der L 515/",DE916,Langelsheim,B82,L 515,1999,269.0,14.5,prestressed concrete,,3.0,2023,II,0,0,9,10.31998,51.92927
+BR-DE-020856,"B 82 - km 15,249 - La 6 - UF eines Wirtschaftsweg/",DE916,Langelsheim,B82,WiWeg.,1997,8.5,30.1,reinforced concrete,,2.8,2023,II,0,0,9,10.32378,51.92785
+BR-DE-020857,"B 82 - km 9,832 - La 0 - Überführung der L 496/BW La0 - ÜF der L496",DE916,Lutter am Barenberge,L496,B 82,2018,16.5,10.6,prestressed concrete,,2.2,2023,I,1,0,9,10.26754,51.95516
+BR-DE-020858,"B 6 - km 48,772 - Go 5a - ÜF eines Geh-/Radweges/Arcachon-Brücke",DE916,Goslar,,B 6,1966,40.4,3.0,reinforced concrete,,2.9,2022,,3,0,9,10.43068,51.92048
+BR-DE-020859,"B 6 - km 51,004 - Go 10 - ÜF eines Geh-/Radweges/Windsor Brücke",DE916,Goslar,,B 6,1985,42.0,4.5,prestressed concrete,,1.9,2022,,3,0,9,10.46114,51.92015
+BR-DE-020860,"B 241 - km 0,010 - Brücke über den WL Abzucht/",DE916,Goslar,B241,,1969,14.0,25.7,reinforced concrete,,3.3,2024,II,0,0,9,10.42138,51.90213
+BR-DE-020861,"B 241 - km 1,910 - Brücke über den WL Abzucht/",DE916,Goslar,B241,,1958,6.5,27.4,reinforced concrete,,2.5,2024,II,4,0,9,10.44048,51.90975
+BR-DE-020862,"B 498 - 0,198 - Go 9 - UF der K 1 (LK GS)/",DE916,Goslar,B498,K 1,1967,32.9,17.0,reinforced concrete,,2.7,2022,III,0,0,9,10.45189,51.9161
+BR-DE-020863,"B 498 - km 0,770 - Brücke über den WL Abzucht/",DE916,Goslar,B498,,1934,9.4,13.5,composite steel and concrete,,3.5,2022,IV,4,0,9,10.45909,51.91345
+BR-DE-020864,"B 498 - km 1,949 - Brücke über den WL Gelmkebach/TBW 1 SÜD - Plattenbrücke",DE916,Oker,B498,,1934,3.0,17.8,reinforced concrete,,2.4,2018,III,8,0,9,10.47444,51.90937
+BR-DE-020865,"B 82 - km 0,427 - Überführung einer Gemeindestraße/",DE916,Klostergut Riechenberg,,B 82,1965,50.1,6.5,prestressed concrete,,2.7,2022,V,4,0,9,10.40537,51.9205
+BR-DE-020866,"B 82 - km 0,405 - Brücke über den WL Mühlbach/",DE916,Klostergut Riechenberg,B82,,1965,3.0,17.0,reinforced concrete,,2.5,2023,III,3,0,9,10.40561,51.92059
+BR-DE-020867,"B 6 - km 47,675 - Go 3 - ÜF ^Hildesheimer-Straße^/***",DE916,Goslar,,B 6,1966,49.0,13.2,prestressed concrete,,3.0,2023,V,7,0,9,10.41488,51.92024
+BR-DE-020868,"B 6 - km 48,097 - Go 4 - ÜF ^Wachtelpforte^/***",DE916,Goslar,,B 6,1966,36.9,12.5,reinforced concrete,,3.0,2022,III,9,0,9,10.42095,51.92048
+BR-DE-020869,"B 6 - km 48,460 - Go 5 - ÜF ^Heinrich-Pieper-Str.^/***",DE916,Goslar,K32,B 6,1966,42.6,16.6,reinforced concrete,,3.0,2022,III,3,0,9,10.42617,51.92063
+BR-DE-020870,"B 6 - km 49,173 - Go 6 - ÜF ^Feldstraße^/TBW 1 OST - RiFB GS-Jürgenohl",DE916,Goslar,,B 6,1967,36.8,10.5,reinforced concrete,,3.0,2022,III,8,0,9,10.43651,51.9205
+BR-DE-020871,"B 6 - km 49,893 - Go 7 - Unterführung der B 82/",DE916,Goslar,B6,B 82,1967,45.6,25.2,prestressed concrete,,2.0,2022,III,3,0,9,10.44607,51.91808
+BR-DE-020872,"B 6 - km 50,173 - Go 8 - ÜF Ast der B 6/",DE916,Goslar,B6,B 6,1967,56.1,10.5,prestressed concrete,,2.0,2022,IV,7,0,9,10.45012,51.91767
+BR-DE-020873,"B 6 - km 45,400 - Brücke über den WL Ohlebach/",DE916,Goslar / OT Jerstedt,B6,,1960,3.4,17.0,reinforced concrete,,2.8,2023,II,2,0,9,10.40251,51.93847
+BR-DE-020874,"B 6 - km 43,374 - Je 2 - UF der K 1 (LK GS)/TBW 1 OST - RiFB Hildesheim",DE916,Goslar / OT Jerstedt,B6,K 1,1970,29.4,11.0,reinforced concrete,,2.4,2023,III,4,0,9,10.38876,51.95193
+BR-DE-020875,"B 6 - km 43,896 - Brücke ü. d. WL Jerstedter-Bach/TBW 1 Gewölbebrücke",DE916,Goslar / OT Jerstedt,B6,,1900,5.9,2.4,reinforced concrete,,2.8,2023,III,1,0,9,10.38988,51.9497
+BR-DE-020876,"B 6 - km 39,247 - Brücke über den WL Dörnter-Bach/",DE916,Kunigunde,B6,,1930,2.9,15.3,reinforced concrete,,3.5,2023,II,4,0,9,10.37783,51.98716
+BR-DE-020877,"B 6 - km 51,974 - Go 11 - Unterführung der B 241/TBW 1 Südost - RiFa Bad Harzburg",DE916,Goslar,B6,B 241,1985,26.0,11.2,prestressed concrete,,2.5,2022,III,4,0,9,10.47086,51.92655
+BR-DE-020878,"B 6 - km 53,188 - Go 13 - Brücke über einen Graben/TBW 1 Oberstrom (Süd)",DE916,Goslar,B6,,1985,2.6,19.8,reinforced concrete,,2.2,2018,II,2,0,9,10.48578,51.93199
+BR-DE-020879,"B 6 - km 53,012 - Go 12 - Überführung der B 241/",DE916,Goslar,B241,B 6,1986,55.0,10.0,prestressed concrete,,2.5,2022,II,2,0,9,10.4833,51.93174
+BR-DE-020880,"B 6 - km 53,870 - Bü 3 - Brücke über den WL Oker/TBW 1 SÜD - RiFB Bad Harzburg",DE916,Probsteiburg,B6,WiWeg.,1986,135.0,11.2,prestressed concrete,,2.9,2022,III,0,0,9,10.49477,51.93025
+BR-DE-020881,"B 82 - km 5,738 - Brücke über den WL Wedde/",DE916,Immenrode,B82,,1989,6.2,27.5,reinforced concrete,,2.5,2023,II,6,0,9,10.48015,51.95728
+BR-DE-020882,"B 82 - km 16,110 - La 7 - ÜF eines Wanderweges/",DE916,Langelsheim,,B 82,1998,46.5,2.5,reinforced concrete,,1.9,2022,,0,0,9,10.33552,51.92922
+BR-DE-020883,"B 82 - km 16,654 - La 8 - ÜF der K 35 (LK GS)/",DE916,Langelsheim,K35,B 82,1999,54.5,12.6,prestressed concrete,,2.3,2022,I,1,0,9,10.34316,51.92874
+BR-DE-020884,"B 82 - km 16,935 - La 9 - UF des WL Töllebachs/",DE916,Langelsheim,B82,Gehweg,1998,9.0,18.7,reinforced concrete,,2.2,2022,II,0,0,9,10.3467,51.92751
+BR-DE-020885,"B 82 - km 17,545 - La 10 - UF WL Scheeptalsgraben/",DE916,Astfeld,B82,,2000,5.0,14.8,reinforced concrete,,2.5,2023,II,1,0,9,10.35267,51.92346
+BR-DE-020886,"B 82 - km 18,198 - Ast 1 - ÜF eines Gemeindeweges/",DE916,Astfeld,,B 82,2001,19.7,10.4,prestressed concrete,restriction for heavy traffic,2.3,2024,I,0,0,9,10.36106,51.92086
+BR-DE-020887,"B 82 - km 19,082 - Ast 2 - UF der DB-Strecke/",DE916,Astfeld,B82,,2001,90.0,14.8,prestressed concrete,restriction for heavy traffic,2.3,2024,III,0,0,9,10.37347,51.91894
+BR-DE-020888,"B 82 - km 19,467 - Ast 3a - UF des ZABA-Kanals/TBW1 : Unterführung des ZABA-Kanals",DE916,Astfeld,B82,,2001,3.2,34.0,reinforced concrete,,2.4,2024,II,1,0,9,10.37887,51.9198
+BR-DE-020889,"B 82 - km 19,510 - Ast 3 - UF des Hüttenweges/",DE916,Astfeld,B82,G+R,2001,12.3,14.8,reinforced concrete,,2.9,2024,II,1,0,9,10.37943,51.91997
+BR-DE-020890,"B 82 - km 19,733 - Ast 4 - UF der K 55 (LK GS)/",DE916,Astfeld,B82,K 55,2001,34.9,18.5,prestressed concrete,restriction for heavy traffic,3.0,2024,II,3,0,9,10.38227,51.92094
+BR-DE-020891,"B 82 - km 20,196 - Ast 5 - UF eines Radwegs/",DE916,Astfeld,B82,Radweg,2000,8.6,14.5,reinforced concrete,,2.3,2022,II,1,0,9,10.38834,51.92254
+BR-DE-020892,B 6 - Ast der B 6 - Go 7b - UF einer Gemeindestr./,DE916,Goslar,B6,G,1996,14.0,9.5,reinforced concrete,,2.9,2023,II,7,0,9,10.4484,51.91799
+BR-DE-020893,"B 6 - km 50,053 - Go 7a - UF einer Gemeindestraße/",DE916,Goslar,B6,G,1996,12.4,22.7,reinforced concrete,,3.0,2023,II,8,0,9,10.44835,51.91774
+BR-DE-020894,"B 4 - km 40,555 - Ha 6 - UF der K 30 (LK GS)/",DE916,Westerode,B4,K 30,1968,30.0,17.5,reinforced concrete,,2.5,2022,III,4,0,9,10.55428,51.90353
+BR-DE-020895,"A 369 - km 37,310 - Vi 6a - ÜF eines Wirtschaftswe/",DE916,Vienenburg,,A 369,1970,59.2,6.2,prestressed concrete,,3.4,2023,V,3,0,9,10.56502,51.93119
+BR-DE-020896,"A 369 - km 37,320 - Vi 6 - ÜF Ast der A 369/",DE916,Vienenburg,A369,A 369,1999,59.7,10.0,prestressed concrete,,2.0,2022,IV,3,0,9,10.56487,51.93111
+BR-DE-020897,"Vi 5, Üf. der K 27 ü. BAB A 36 in km 35,518/",DE916,Vienenburg,K27,A 36,1996,47.0,12.8,prestressed concrete,,2.7,2021,II,0,0,9,10.58449,51.94092
+BR-DE-020898,"Vi 3, Unterführung der L 510 und zwei DB-Strecken/Ost, im Zuge der BAB A 36 in km 34,510",DE916,Vienenburg-Ost,A36,L 510,1971,147.0,11.2,prestressed concrete,,2.9,2021,IV,1,0,9,10.58425,51.94977
+BR-DE-020899,"Vi 4, Uf. WL ""Brümmecke"", BAB A 36 in km 35,034/",DE916,Vienenburg,A36,,1971,2.5,56.6,reinforced concrete,,2.5,2021,III,0,0,9,10.58521,51.94513
+BR-DE-020900,"B 241 - km 11,271 - Brücke über den WL Radau/",DE916,Vienenburg,B241,,2003,15.9,11.5,reinforced concrete,,2.6,2022,II,9,0,9,10.56308,51.9536
+BR-DE-020901,"Vi 1, BAB A 36, km 33,359 ü. B 241, km 26,253/Ostseite, Rifa Braunschweig",DE916,Vienenburg,A36,B 241,1971,212.9,11.2,prestressed concrete,,3.5,2022,V,3,0,9,10.57854,51.95936
+BR-DE-020902,"Vi 2, Auffahrt zur BAB A 36, Rifa Braunschweig/",DE916,Vienenburg,A36,WiWeg.,1971,88.5,10.5,prestressed concrete,,2.5,2021,V,2,0,9,10.57824,51.96057
+BR-DE-020903,"A 369 - km 40,011 - BÜ 13 - Bad Harzburger Dreieck/TBW 1 OST - RiFB Braunschweig",DE916,Gut Radau,A369,A 369 (Ast),1974,55.2,14.5,prestressed concrete,restriction for heavy traffic,2.8,2020,II,1,0,9,10.5539,51.9085
+BR-DE-020904,B 6 - Ast der B 6 - Bü 12 - ÜF eines W-Weges/***,DE916,Westerode,,A 369 (Ast),1976,59.4,6.0,prestressed concrete,,2.4,2022,III,0,0,9,10.55028,51.90891
+BR-DE-020905,"Len 1, Üf. K34 über BAB A 36 in km 29,902/",DE916,Lengde,K34,A 36,1979,27.1,10.0,prestressed concrete,,2.3,2021,II,0,0,9,10.55631,51.9862
+BR-DE-020906,"Len 2, Üf. der A 36 in km 31,126 und der K 34/",DE916,Lengde,,A 36,1980,73.7,9.0,prestressed concrete,,2.5,2021,III,0,0,9,10.56054,51.97565
+BR-DE-020907,"B 6 - km 55,089 - Bü 7 - Unterführung DB-Strecke/TBW 1 NORD - RiFB Goslar",DE916,Harlingerode,B6,WiWeg.,1980,50.0,14.8,prestressed concrete,,2.4,2022,IV,1,0,9,10.50989,51.92444
+BR-DE-020908,"B 6 - km 55,874 - Bü 8 - UF eines Wirtschaftswegs/TBW 1 SÜD - RiFB Bad Harzburg",DE916,Harlingerode,B6,WiWeg.,1981,21.0,13.2,prestressed concrete,,2.2,2022,IV,0,0,9,10.51841,51.91962
+BR-DE-020909,"B 6 - km 56,967 - Bü 10 - Überführung der K 46/",DE916,Harlingerode,K46,B 6,1979,29.7,10.0,prestressed concrete,,2.5,2022,III,0,0,9,10.53064,51.91328
+BR-DE-020910,"B 6 - km 54,650 - Bü 5 - Unterführung der L 518/TBW 1 SÜD - RiFB Bad Harzburg",DE916,Harlingerode,B6,L 518,1982,39.2,14.8,prestressed concrete,,2.5,2022,III,1,0,9,10.50482,51.92647
+BR-DE-020911,"B 6 - km 56,354 - Bü 9 - Unterführung eines Wi-Weg/TBW 1 SÜD - RiFa Bad Harzburg",DE916,Harlingerode,B6,WiWeg.,1980,7.1,13.2,reinforced concrete,,2.2,2022,III,2,0,9,10.52352,51.91655
+BR-DE-020912,"B 6 - km 58,079 - Bü 11 - Unterführung DB-Strecke/TBW 1 SÜD - RiFB Bad Harzburg",DE916,Gut Radau,B6,WiWeg.,1982,81.0,13.2,prestressed concrete,,2.5,2022,IV,0,0,9,10.54539,51.90946
+BR-DE-020913,"B 6 - km 54,338 - Bü 4a - UF eines Wirtschaftsweg/",DE916,Oker / Kläranlage Steinfeld,B6,WiWeg.,1981,4.9,30.0,reinforced concrete,,2.2,2022,III,0,0,9,10.50081,51.92794
+BR-DE-020914,"A 369 - km 36,284 - BW 0 - ÜF eines Wirtschaftsweg/",DE916,Lochtum,,A 369,1999,41.0,5.0,prestressed concrete,,2.0,2022,II,0,0,9,10.57799,51.93558
+BR-DE-020915,"BW 1, Äste der BAB A 36 über B6 in km 35,843/Ost ,RiFa Braunschweig",DE916,AS A36 B6,A36,A 36,2001,40.0,14.2,prestressed concrete,,2.4,2021,III,0,0,9,10.58348,51.93745
+BR-DE-020916,"A 36 - km 35,426 - BW 2 - Überführung der K 27/",DE916,Lochtum,K27,A 36,2000,55.5,12.8,prestressed concrete,restriction for heavy traffic,2.4,2020,II,2,0,9,10.58941,51.9386
+BR-DE-020917,"A 36 - km 34,930 - BW 3 - Brücke ü. d. WL Schamlah/TBW 1 NORD - Rifa Bad Harzburg",DE916,Lochtum,A36,,2000,13.5,14.1,reinforced concrete,,2.0,2020,II,1,0,9,10.59657,51.9391
+BR-DE-020918,"A 36 - km 34,231 - BW 4 - Brücke über den WL Ecker/TBW 1 NORD - RiFB Bad Harzburg",DE916,Lochtum,A36,WiWeg.,2000,187.0,14.1,prestressed concrete,,2.4,2023,III,0,0,9,10.60668,51.93875
+BR-DE-020919,"A 36 - km 33,831 - BW 4a - Amphibienwechsel/",DE916,Lochtum,A36,,2001,2.2,37.0,reinforced concrete,restriction for heavy traffic,2.0,2020,II,2,0,9,10.61252,51.93823
+BR-DE-020920,"B 82 - km 4,588 - Brücke über den Wl. Weddebach/",DE916,Weddingen,B82,,2022,6.6,13.8,reinforced concrete,,1.7,2022,I,3,0,9,10.50077,51.98224
+BR-DE-020921,"B 248 - km 60,593 - Brücke ü. d. WL Rodenbergbach/",DE916,Ildehausen,B248,,1856,2.8,14.0,stone,,2.0,2022,II,1,0,9,10.11605,51.84471
+BR-DE-020922,BW 2083a - Brücke ü. Fernwasserleitung i. Z. d. A 7/,DE916,Ildehausen,A7,,1958,2.3,47.4,reinforced concrete,,2.5,2021,III,2,0,9,10.12304,51.84984
+BR-DE-020923,"B 243 - km 2,801 - Brücke Mü 5 über den WL Markau/",DE916,Kirchberg,B243,,1964,15.4,17.5,reinforced concrete,,2.3,2022,III,0,0,9,10.16127,51.8562
+BR-DE-020924,"B 248 - km 4,448 - Brücke über den WL Nette/",DE916,Ildehausen,B248,,1915,6.8,10.0,composite steel and concrete,,3.3,2024,III,1,0,9,10.13552,51.86489
+BR-DE-020925,"B 243 - km 1,320 - Mü 1a - UF einer Viehtrift/",DE916,Hammerhäuser-Mühle,B243,,1963,5.0,23.4,steel,,2.1,2023,III,1,0,9,10.14653,51.86569
+BR-DE-020926,"B 243 - km 1,500 - Mü 2 - Unterführung der K 61/",DE916,Kirchberg,B243,K 61,1964,46.0,24.0,prestressed concrete,,2.7,2022,III,4,0,9,10.14876,51.86482
+BR-DE-020927,"B 243 - km 1,705 - Brücke über den WL Nette/",DE916,Kirchberg,B243,,1964,6.8,45.5,reinforced concrete,,2.3,2022,III,1,0,9,10.15077,51.86359
+BR-DE-020928,"B 243 - km 2,110 - Mü 4 - Unterführung der K 64/",DE916,Kirchberg,B243,K 64,1964,43.0,17.0,prestressed concrete,,2.7,2022,III,1,0,9,10.15436,51.86063
+BR-DE-020929,"B 243 - km 57,674 - Brücke über d. WL Mühlengraben/Rahmen Oberstrom (Südseite) mit Einstiegsschacht",DE916,OT Schlackenmühle,B243,,1959,3.6,26.4,reinforced concrete,,2.3,2024,III,9,0,9,10.12872,51.86818
+BR-DE-020930,"B 243 - km 0,083 - Brücke über den WL Nette/",DE916,Schlackenmühle,B243,,1966,8.9,17.0,stone,,2.9,2024,III,4,0,9,10.12995,51.86782
+BR-DE-020931,"B 243 - km 2,574 - Mü 4a - ÜF eines W-Wegs/",DE916,Kirchberg,,B 243,1964,40.6,6.5,reinforced concrete,,2.4,2022,V,1,0,9,10.15871,51.85757
+BR-DE-020932,"B 243 - km 55,741 - BW 4 - Brücke über d. WL Nette/Straßenbrücke",DE916,Bilderlahe,B243,,1959,17.2,17.1,reinforced concrete,,2.0,2022,III,0,0,9,10.13445,51.88467
+BR-DE-020933,"B 248 - km 58,265 - Brücke über den WL Ilde/",DE916,Ildehausen,B248,,1976,2.2,26.4,reinforced concrete,,2.5,2024,II,0,0,9,10.13016,51.86156
+BR-DE-020934,"B 243 - km 55,841 - BW 3 - Brücke ü. die Netteflut/",DE916,Bilderlahe,B243,,1959,8.6,17.1,reinforced concrete,,1.9,2022,III,1,0,9,10.1336,51.88394
+BR-DE-020935,"B 243 - km 55,653 - BW 6 - Unterführung der K 58/",DE916,Bilderlahe,B243,K 58,1958,13.7,17.1,reinforced concrete,,2.5,2022,III,0,0,9,10.1352,51.88532
+BR-DE-020936,"B 243 - km 55,274 - BW 7 - UF eines W-Weges/",DE916,Bilderlahe,B243,WiWeg.,1958,7.1,17.1,reinforced concrete,,2.8,2022,III,0,0,9,10.13858,51.88802
+BR-DE-020937,"BW 2096 - Brücke ü. eine Gem.-Straße i. Z. d. BAB A 7/Tbw West, Rifa Kassel",DE916,Bilderlahe,A7,G,2014,14.5,18.0,reinforced concrete,,1.9,2020,I,4,0,9,10.13216,51.8946
+BR-DE-020938,"BW 2095 - Brücke ü. d. WL Nette i. Z. d. BAB A 7/Tbw West, Rifa Kassel",DE916,Bilderlahe,A7,,2014,16.8,24.0,reinforced concrete,,1.8,2020,I,11,0,9,10.13096,51.8889
+BR-DE-020939,"BW 2094 - Brücke ü. d. K 58 i. Z. d. BAB A 7/Tbw West, Rifa Kassel",DE916,Bilderlahe,A7,K 58,2014,12.3,19.7,reinforced concrete,,2.3,2020,I,11,0,9,10.13081,51.88826
+BR-DE-020940,"BW 2092 - Unterführung d. AS Seesen i. Z. d. BAB A7/Tbw West, Rifa Kassel",DE916,Bilderlahe,A7,A 7 (Ast),2014,21.7,19.3,prestressed concrete,,2.0,2020,I,2,0,9,10.12962,51.88383
+BR-DE-020941,"BW 2090 - A 7 in km 220,764 über WiWeg/""Engelader Brücke"" Westseite Rifa Kassel",DE916,Engelade,A7,WiWeg.,2015,8.9,18.5,reinforced concrete,,2.0,2020,I,6,0,9,10.12835,51.87896
+BR-DE-020942,"BW2081 Brücke ü. d. BAB A7 i. Z. d. Wirtschaftsweges/Überführung Gemeindeweg km 224+785,000",DE916,Ildehausen,,A 7,2019,69.2,5.9,reinforced concrete,,2.2,2019,I,4,0,9,10.12067,51.84327
+BR-DE-020943,"BW 2082 - Brücke ü. d. DB-Strecke u. Weg i. Z. d. BAB/""Bahnhofs-Brücke"" bei Ildehausen; Westseite",DE916,Ildehausen,A7,WiWeg.,2020,46.8,17.8,prestressed concrete,,1.7,2021,I,1,0,9,10.122,51.84674
+BR-DE-020944,"BW 2087 - Brücke ü. d. B 64 i. Z. d. BAB A 7/""Schlackenmühlenbrücke"" bei Engelade; Westseite",DE916,Engelade,A7,B 64,2020,22.8,18.5,reinforced concrete,,1.8,2021,I,3,0,9,10.12644,51.86696
+BR-DE-020945,"BW 2083 - Brücke ü. d. B 248 i. Z. d. BAB A 7/""Braunschweiger Brücke"" bei Ildehausen; Westseite",DE916,Ildehausen,A7,B 248,2021,20.6,18.3,reinforced concrete,,1.3,2021,I,4,0,9,10.12292,51.84944
+BR-DE-020946,"BW 2080 - Brücke ü. d. Wl Rodenbergbach i. Z. d. A 7/Westseite, Rifa Kassel",DE916,Ildehausen,A7,,2021,32.0,4.0,reinforced concrete,,2.3,2021,,0,0,9,10.11888,51.8391
+BR-DE-020947,"B 242 - km 3,856 - Brücke über den WL Innerste/",DE916,CLZ / OT Silbernaal,B242,,1958,10.6,11.3,reinforced concrete,,3.0,2022,II,4,0,9,10.29001,51.80197
+BR-DE-020948,"B 242 - km 3,360 - Brücke über den WL Innerste/",DE916,CLZ / OT Silbernaal,B242,,1973,7.0,10.5,reinforced concrete,,2.7,2022,II,0,0,9,10.29693,51.80272
+BR-DE-020949,"B 242 - km 3,155 - Brücke über den WL Zellbach/",DE916,Clausthal-Zellerfeld,B242,,1979,4.8,10.5,reinforced concrete,,2.5,2024,II,0,0,9,10.29978,51.80228
+BR-DE-020950,"B 242 - km 2,324 - Brücke über den WL Zellbach/",DE916,Frankenscharrenhütte,B242,,1965,6.1,15.5,reinforced concrete,,2.8,2022,II,4,0,9,10.30793,51.80499
+BR-DE-020951,"B 243 - km 8,087 - Gi 7 - UF der K 65 (LK GS)/",DE916,Domäne Stauffenburg,B243,K 65,1968,27.3,17.5,prestressed concrete,,2.6,2022,IV,1,0,9,10.18877,51.81533
+BR-DE-020952,"B 242 - km 0,011 - Brücke über den WL Innerste/",DE916,Innerstetal,B242,,1991,13.1,15.5,reinforced concrete,,2.7,2022,II,1,0,9,10.28125,51.81228
+BR-DE-020953,"B 242 - Ast d. B 242 - km 0,265 - Mü 12 - UF B 243/",DE916,Münchehof,B242,B 243,1966,42.0,11.5,prestressed concrete,,2.5,2022,II,1,0,9,10.19143,51.82991
+BR-DE-020954,"B 242 - km 0,492 - Mü 13 - ÜF der K 65 (LK GS)/",DE916,Münchehof,K65,B 242,1965,66.0,10.5,prestressed concrete,,2.2,2022,V,1,0,9,10.1946,51.82961
+BR-DE-020955,"B 243 - km 5,242 - UF der Fernwasserleitung ""Söse""/",DE916,Münchehof,B243,,1965,2.7,17.7,reinforced concrete,,1.9,2022,III,0,0,9,10.18187,51.83861
+BR-DE-020956,"B 243 - km 5,930 - Mü 10 - ÜF einer Gemeindestraße/",DE916,Münchehof,,B 243,1965,79.0,6.5,prestressed concrete,,2.5,2022,V,0,0,9,10.18638,51.83331
+BR-DE-020957,"B 243 - km 6,144 - UF der Fernwasserleitung ""Söse""/",DE916,Münchehof,B243,,1965,4.0,18.4,reinforced concrete,,2.5,2022,III,1,0,9,10.18792,51.83212
+BR-DE-020958,"B 243 - km 6,287 - Mü 11 - UF einer DB-Strecke/TBW 1 SÜD - RiFB Osterode",DE916,Münchehof,B243,WiWeg.,1966,36.7,15.5,reinforced concrete,,2.8,2023,III,0,0,9,10.1901,51.83105
+BR-DE-020959,B 242 - Ast der B 242 - Mü 9 - Unterführung B 243/,DE916,Münchehof,B242,B 243,1964,85.0,11.5,prestressed concrete,,2.5,2022,V,3,0,9,10.1779,51.84352
+BR-DE-020960,"B 242 - km 5,813 - Mü 9a - UF einer Viehtrift/",DE916,Münchehof,B242,,1965,3.7,16.0,steel,,2.3,2024,II,4,0,9,10.17838,51.84518
+BR-DE-020961,"B 243 - km 3,299 - Mü 6 - UF eines Wirtschaftswegs/",DE916,Kirchberg,B243,WiWeg.,1964,7.8,17.0,reinforced concrete,,2.2,2022,III,0,0,9,10.16675,51.8534
+BR-DE-020962,"B 243 - km 3,564 - Mü 7 - Unterführung der L 526/",DE916,Münchehof,B243,L 526,1964,45.0,17.0,prestressed concrete,,2.9,2022,III,1,0,9,10.16959,51.85172
+BR-DE-020963,"B 243 - km 4,037 - Mü 8 - UF einer Gemeindestraße/",DE916,Münchehof,B243,G,1964,27.3,17.0,reinforced concrete,,3.2,2022,III,0,0,9,10.17377,51.84838
+BR-DE-020964,"B 243 - km 4,082 - Mü 8a - Brücke über WL Beente/TBW 1 (Westen): Wirtschaftsweg über WL Beente",DE916,Münchehof,B243,,1964,3.5,15.4,reinforced concrete,,2.7,2024,V,0,0,9,10.17413,51.84801
+BR-DE-020965,"B 242 - km 4,991 - Brücke über den WL Pandelbach/",DE916,Münchehof,B242,,1969,3.6,11.7,reinforced concrete,,2.9,2024,II,2,0,9,10.18023,51.85067
+BR-DE-020966,"B 242 - km 5,715 - Brücke über den WL Markau/",DE916,Münchehof,B242,,1965,2.5,40.5,reinforced concrete,,2.2,2022,II,0,0,9,10.17855,51.84575
+BR-DE-020967,"B 248 - km 53,098 - UF einer Gemeindestraße/",DE916,Seesen,B248,G,1961,11.0,18.7,reinforced concrete,,2.9,2022,II,0,0,9,10.16858,51.8915
+BR-DE-020968,"B 242 - km 0,375 - Unterführung einer DB-Strecke/",DE916,Seesen,B242,,2006,15.7,15.8,prestressed concrete,restriction for heavy traffic,2.3,2023,I,14,0,9,10.1777,51.88876
+BR-DE-020969,"B 498 - km 1,639 - Brücke über den WL Oker/",DE916,Altenau,B498,,1806,4.9,8.6,stone,,2.8,2022,II,0,0,9,10.44469,51.80369
+BR-DE-020970,"B 498 - km 0,160 - A17 - Brücke über den WL Oker/",DE916,Altenau,B498,,1580,6.2,6.9,stone,,2.8,2022,III,0,0,9,10.44679,51.80358
+BR-DE-020971,"B 241 - km 18,478 - Brücke über den WL Zellbach/",DE916,Clausthal-Zellerfeld,B241,,1961,3.7,13.7,reinforced concrete,,2.3,2024,II,13,0,9,10.33826,51.81385
+BR-DE-020972,"B 498 - km 0,209 - Alt 2 - Brücke über den WL Oker/",DE916,Altenau,B498,,1981,21.0,11.5,prestressed concrete,,2.7,2023,III,1,0,9,10.43841,51.81451
+BR-DE-020973,"B 498 - km 0,030 - Alt 1 - WL Schwarzes-Wasser/",DE916,Altenau,B498,,1980,4.8,14.8,reinforced concrete,,2.2,2022,III,1,0,9,10.43829,51.81582
+BR-DE-020974,"B 498 - km 6,856 - Brücke über den WL Oker/",DE916,Romkerhalle,B498,,1955,16.2,11.2,prestressed concrete,,3.0,2023,III,1,0,9,10.47127,51.85886
+BR-DE-020975,"B 241 - km 4,109 - Brücke über den WL Gose/TBW A Neubau",DE916,Wassermeßstelle Gosetal,B241,,1848,8.8,7.6,stone,restriction for heavy traffic,2.9,2022,III,1,0,9,10.40294,51.87882
+BR-DE-020976,"B 241 - km 3,042 - Brücke über den WL Gose/TBW A Neubau 1848",DE916,Campingplatz Sennhütte,B241,,1848,8.8,7.6,stone,,3.0,2022,III,1,0,9,10.39866,51.88764
+BR-DE-020977,"B 498 - km 10,499 - Brücke über den WL Oker/",DE916,Oker,B498,,1953,20.5,10.2,reinforced concrete,,2.7,2023,III,2,0,9,10.47248,51.88476
+BR-DE-020978,"B 498 - km 3,839- Brücke über den Okerstausee/TBW A: ""Widerlager Süd""",DE916,Schulenberg,B498,,2013,296.4,12.3,prestressed concrete,restriction for heavy traffic,2.7,2018,I,0,0,9,10.45009,51.84066
+BR-DE-020979,"B 498 - km 0,211 - A16 - Brücke über die Kl. Oker/Brücke über den WL ""Kleine Oker"", Bauwerk A16",DE916,Altenau,B498,,2014,3.0,12.2,reinforced concrete,,1.0,2022,I,1,0,9,10.44737,51.80319
+BR-DE-020980,"B 4 - km 2,698 - Ha 1 - Gehwegüberführung/",DE916,Bad Harzburg,,B 4,1971,23.8,2.6,prestressed concrete,,3.0,2022,,0,0,9,10.56279,51.88414
+BR-DE-020981,"B 4 - km 3,436 - Ha 5 - Gehwegüberführung/",DE916,Bad Harzburg,,B 4,1971,35.4,2.8,prestressed concrete,,2.3,2022,,2,0,9,10.56429,51.87804
+BR-DE-020982,"B 4 - km 2,049 - Ha 6 - Gehwegüberführung/",DE916,Bad Harzburg,,B 4,1967,74.6,4.2,steel,,3.0,2024,V,0,0,9,10.5614,51.87129
+BR-DE-020983,"B 4 - km 2,730 - Gehwegüberführung/TBW A - Gehwegbrücke",DE916,Forsthaus Radauberg,,B 4,1983,52.2,2.0,prestressed concrete,,2.3,2023,,1,0,9,10.5572,51.86626
+BR-DE-020984,"B 4 - km 4,592 - Brücke über den WL Tiefenbach/",DE916,Whs Radauwasserfall,B4,,1960,4.5,31.5,reinforced concrete,,3.0,2022,III,0,0,9,10.54693,51.85169
+BR-DE-020985,"B 4 - km 4,334 - Brücke über den WL Radau/",DE916,Whs Radauwasserfall,B4,,1964,8.0,17.0,reinforced concrete,,2.5,2023,III,1,0,9,10.54681,51.85397
+BR-DE-020986,"B 4 - km 3,916 - Brücke über den WL Radau/",DE916,Gabbrosteinbruch,B4,,1964,8.1,17.0,reinforced concrete,,3.3,2023,III,2,0,9,10.55129,51.85624
+BR-DE-020987,"B 4 - km 2,968 - Brücke über den WL Radau/",DE916,Forsthaus Radauberg,B4,,1965,14.7,17.0,reinforced concrete,,1.9,2023,III,4,0,9,10.55641,51.86417
+BR-DE-020988,"B 4 - km 1,415 - Ha 5a - Gehwegunterführung/",DE916,Bad Harzburg,B4,Gehweg,1971,3.5,16.5,reinforced concrete,,3.2,2024,II,0,0,9,10.56332,51.87674
+BR-DE-020989,"B 4 - km 3,199 - Ha 4 - ÜF einer Gemeindestraße/",DE916,Bad Harzburg,,B 4,1971,19.8,11.6,prestressed concrete,,3.0,2022,III,2,0,9,10.56519,51.88007
+BR-DE-020990,"B 4 - km 2,937 - Ha 2 - ÜF einer Gemeindestraße/",DE916,Bad Harzburg,,B 4,1968,41.3,9.0,prestressed concrete,,2.9,2022,III,0,0,9,10.56461,51.88235
+BR-DE-020991,"B 4 - km 2,467 - Ha 9 - UF der L 501 und der K 42/",DE916,Bad Harzburg,B4,L 501,1971,208.0,17.5,prestressed concrete,,2.4,2018,V,12,0,9,10.56043,51.88626
+BR-DE-020992,"B 4 - km 1,831 - Ha 8 - UF einer Gemeindestraße/",DE916,Whs. Sonnenhof,B4,G,1968,7.7,17.5,reinforced concrete,,3.4,2022,III,1,0,9,10.55792,51.89172
+BR-DE-020993,"B 4 - km 1,090 - Ha 7 - UF ehemalige Gleisanlage/",DE916,Westerode,B4,,1968,25.0,17.5,prestressed concrete,,2.3,2022,IV,0,0,9,10.55563,51.89818
+BR-DE-020994,"B 241 - km 23,605 - Brücke über den WL Innerste/",DE916,Buntenbock,B241,,1967,5.5,19.3,reinforced concrete,,2.9,2018,III,1,0,9,10.32037,51.77123
+BR-DE-020995,"B 498 - km 4,009 - Brücke über den WL Dammgraben/Neubau der Dammgrabenbrücke***",DE916,Forst Altenau,B498,,1952,4.4,8.8,reinforced concrete,,2.8,2022,III,1,0,9,10.4301,51.77771
+BR-DE-020996,"B 498 - km 0,499 - Alt 20 - UF des WL Große-Oker/",DE916,Altenau,B498,,1976,4.8,12.2,reinforced concrete,,2.8,2022,II,0,0,9,10.4515,51.79537
+BR-DE-020997,"B 498 - km 1,616 - Alt 21 - UF des WL Gerlachsbach/",DE916,Altenau,B498,,1975,5.0,29.2,reinforced concrete,,2.2,2022,II,5,0,9,10.44179,51.7916
+BR-DE-020998,"B 27 - km 30,050 - Brücke über den WL Brunnenbach/",DE916,Braunlage,B27,,1967,9.7,17.8,reinforced concrete,,3.4,2023,II,0,0,9,10.59403,51.71351
+BR-DE-020999,"B 27 - km 33,041 - Brücke über den WL Bode/TBW A Neubau 1897",DE916,Braunlage,B27,,1897,7.2,10.5,stone,,2.7,2023,IV,2,0,9,10.61264,51.72826
+BR-DE-021000,"B 242 - km 14,048 - Brücke über den WL Sieber/Neubau BJ 1946",DE916,Sonnenberg,B242,,1946,3.0,6.0,reinforced concrete,,2.4,2022,II,1,0,9,10.49957,51.76531
+BR-DE-021001,"B 242 - km 1,163 - Brücke über den WL Hühnerbrühe/",DE916,Sonnenberg,B242,,1975,3.0,9.5,reinforced concrete,,2.5,2022,II,2,0,9,10.5271,51.76569
+BR-DE-021002,"B 242 - km 2,028 - UF der Ausflut des Oderteiches/",DE916,Oderteich,B242,,1951,12.8,10.1,reinforced concrete,,2.9,2023,II,1,0,9,10.53887,51.76448
+BR-DE-021003,"B 242 - km 2,047 - UF der Umflut des Oderteiches/",DE916,Oderteich,B242,,1951,3.7,17.5,reinforced concrete,,2.5,2022,III,1,0,9,10.53911,51.76439
+BR-DE-021004,"B 4 - km 14,629 - Brücke über den WL Oder/",DE916,Oderbrück,B4,,1959,4.2,14.6,reinforced concrete,,2.8,2022,II,0,0,9,10.55209,51.77593
+BR-DE-021005,"B 4 - km 23,277 - Brl 5 - Unterführung der B 27/",DE916,Braunlage,B4,B 27,1981,33.0,13.6,prestressed concrete,,2.5,2023,III,0,0,9,10.59956,51.71563
+BR-DE-021006,"B 4 - km 20,422 - Brl 1 - Unterführung Ast der B 4/",DE916,Braunlage,B4,B 4 (Ast),1979,18.0,16.3,prestressed concrete,,3.0,2023,III,1,0,9,10.58902,51.73923
+BR-DE-021007,"B 4 - km 21,645 - Brl 2a - Unterführung eines Wegs/",DE916,Braunlage,B4,WiWeg.,1979,5.7,17.5,reinforced concrete,,2.7,2023,III,0,0,9,10.59112,51.72849
+BR-DE-021008,"B 4 - km 22,249 - Brl 3 - Unterführung eines W-Weg/",DE916,Braunlage,B4,WiWeg.,1980,9.8,16.3,reinforced concrete,,2.4,2023,III,1,0,9,10.59143,51.72307
+BR-DE-021009,"B 4 - km 22,945 - Brl 4 - Überführung eines W-Weg/",DE916,Braunlage,,B 4,1979,30.0,6.0,prestressed concrete,,2.2,2023,III,1,1,9,10.59592,51.71755
+BR-DE-021010,"B 4 - km 21,245 - Brl 2 - Überführung einer Straße/",DE916,Braunlage,,B 4,1980,27.5,6.0,prestressed concrete,,2.2,2023,III,0,0,9,10.59152,51.73208
+BR-DE-021011,"B 27 - km 34,287 - Brücke über den WL Kl.-Bremke/",DE916,Braunlage,B27,,1991,7.1,11.2,reinforced concrete,,1.9,2023,II,0,0,9,10.63556,51.73453
+BR-DE-021012,"B 4 - km 23,665 - Brl 6 - Unterführung eines W-Weg/",DE916,Braunlage,B4,WiWeg.,1994,7.0,16.3,reinforced concrete,,2.3,2023,II,0,0,9,10.60441,51.71408
+BR-DE-021013,"B 4 - km 24,045 - Brl 7 - Überführung eines W-Weg/",DE916,Braunlage,,B 4,1995,28.0,6.0,prestressed concrete,,2.2,2023,II,0,0,9,10.60994,51.71338
+BR-DE-021014,"B 27 - km 7,540 - Brücke über den WL Steigertal/",DE916,Oderhaus,B27,,1950,3.4,13.0,reinforced concrete,,2.5,2022,II,0,0,9,10.57216,51.68214
+BR-DE-021015,"B 4 - km 29,461 - Brücke über den WL Brunnenbach/Neubau Baujahr 1953",DE916,Braunlage,B4,,1953,8.8,10.6,stone,,2.8,2023,II,4,0,9,10.66205,51.69643
+BR-DE-021016,"B 4 - km 31,261 - Brücke über den WL Ebersbach/",DE916,Hohegeiß,B4,,1983,2.3,10.4,reinforced concrete,,2.5,2022,II,0,0,9,10.65447,51.69045
+BR-DE-021544,"B 27 - km 7,111 - Brücke über den WL Oder/",DE916,Odertaler Sägemühle,B27,,1985,13.0,10.0,reinforced concrete,,2.7,2023,II,0,0,9,10.56896,51.67907
+BR-DE-021017,"B 244, Brücke über Katharinenbach",DE917,Velpke,B244,,1958,4.0,9.0,reinforced concrete,,1.8,2019,III,0,0,9,10.94254,52.42625
+BR-DE-021018,"B 244, Brücke über Schomburgriede",DE917,"Velpke/Grafhorst, Kreis Helmstedt",B244,,1995,4.0,19.0,reinforced concrete,,1.9,2019,II,0,0,9,10.94427,52.42951
+BR-DE-021019,"B 244, Brücke über Aller",DE917,Grafhorst,B244,,1929,11.1,7.4,reinforced concrete,,1.8,2019,V,2,0,9,10.94709,52.44995
+BR-DE-021020,"B 244,Brücke über Allerkanal/B 244, Brücke über Allerkanal",DE917,Grafhorst,B244,,1952,3.8,5.8,reinforced concrete,,1.7,2019,III,2,0,9,10.94692,52.45049
+BR-DE-021021,"B 244, Brücke über Bach in Velpke",DE917,Velpke,B244,,1952,2.9,11.0,composite steel and concrete,,1.3,2019,II,0,0,9,10.93389,52.4034
+BR-DE-021022,"K 60 (ehem. L 653) über DB und B 188 in km 1,700/",DE917,Danndorf,K60,B 188,1996,80.0,11.6,prestressed concrete,,1.9,2019,I,0,0,9,10.92756,52.43219
+BR-DE-021023,"B 244 in km 2,944 über B 188(neu)+ DB Hann.-Berlin/B 244, Brücke über DB",DE917,"Velpke/Grafhorst, Kreis Helmstedt",B244,B 188,1995,80.0,13.2,prestressed concrete,,2.0,2019,II,1,0,9,10.94647,52.43238
+BR-DE-021024,"Dan 4b, K 39 in km 2,657 ü. DB / B 188 in km 0,811/",DE917,Grafhorst,K39,B 188,1997,56.5,11.2,prestressed concrete,restriction for heavy traffic,2.3,2021,I,1,0,9,10.95827,52.43399
+BR-DE-021025,"Dan 2a, B 188 in km 4,051 über Wl. Graben/",DE917,Danndorf,B188,,2010,2.2,13.3,reinforced concrete,,2.0,2022,I,1,0,9,10.9239,52.43214
+BR-DE-021026,"B 188, Brücke über den Katharinenbach, km .../Dan 3",DE917,bei Velpke,B188,,2010,8.5,11.6,reinforced concrete,,2.0,2023,I,0,0,9,10.93721,52.43231
+BR-DE-021027,"B 188, Brücke über die Schomburgriede, km .../Dan 4",DE917,bei Velpke,B188,,2010,6.3,11.6,reinforced concrete,,2.0,2022,I,0,0,9,10.94183,52.43239
+BR-DE-021028,"Dan 5, B 188 in km 1,090 über Wl. Aller/Unterführung der Aller im Zuge der B 188",DE917,Grafhorst,B188,,2010,46.2,11.6,reinforced concrete,,2.0,2022,I,2,1,9,10.96211,52.43485
+BR-DE-021029,"B 244, Rad- und Fußwegbrücke über Katharinenbach",DE917,Velpke,,,2001,6.9,2.5,timber,,2.2,2024,,0,0,9,10.94254,52.42625
+BR-DE-021030,"BW 111a, A 2/Äste über L295 im km 161,394 der A 2/Teilbauwerk Süd, Rifa Berlin",DE917,Wendhausen,A2,L 295,1996,58.1,19.9,prestressed concrete,,2.5,2021,III,10,0,9,10.62871,52.30983
+BR-DE-021031,"BW 112, A 2 über Gem.-Str. im km 161.074 der A 2/Teilbauwerk Süd, Rifa Berlin",DE917,Wendhausen,A2,G,1996,7.2,19.9,reinforced concrete,,1.9,2021,II,2,1,9,10.63339,52.30971
+BR-DE-021032,"BW 114, A 2 über L 635 im km 159,448 der A 2/Teilbauwerk Süd, Rifa Berlin",DE917,Essehof,A2,L 635,1996,13.4,19.1,reinforced concrete,,2.0,2021,II,8,0,9,10.65718,52.30958
+BR-DE-021033,"BW 115, A 2 über WL Graben im km 159,195 der A 2/TBW Süden (Einlauf), Rifa Berlin",DE917,Essehof,A2,,1997,3.6,22.3,reinforced concrete,,2.2,2021,II,1,0,9,10.66092,52.30947
+BR-DE-021034,"BW 112a, A 2 über WL Graben im km 160,407 der A 2/TBW Süden (Einlauf), Rifa Berlin",DE917,Wendhausen,A2,,1997,2.2,19.0,reinforced concrete,,1.9,2021,II,1,0,9,10.64316,52.30971
+BR-DE-021035,"BW 118, A 2 über Feldweg im km 157,656/Teilbauwerk Nord, Rifa Hannover der A 2",DE917,Lehre/Essehof,A2,Forstw.,1997,9.1,19.0,reinforced concrete,,2.2,2021,II,1,0,9,10.68343,52.30874
+BR-DE-021036,"BW 120, A 2 über Waldweg im km 156,746/Teilbauwerk Nord, Rifa Hannover der A 2",DE917,Lehre,A2,Forstw.,1997,7.8,18.9,reinforced concrete,,2.3,2021,II,3,0,9,10.69675,52.3083
+BR-DE-021037,"BW 123,A 2 über Waldweg und Bach im km 155,529/Teilbauwerk Süd, Rifa Berlin der A 2",DE917,Lehre,A2,Forstw.,1997,19.5,19.0,prestressed concrete,,2.4,2021,II,4,0,9,10.71456,52.30807
+BR-DE-021038,"BW 130 S, A 2 über Wi.-Weg im km 151,345 der A 2/",DE917,Boimstorf,A2,WiWeg.,1998,7.8,18.9,reinforced concrete,,2.0,2021,II,1,0,9,10.77516,52.31361
+BR-DE-021039,"BW 132, K 6 über A 2 im km 150,399 der A 2/",DE917,Boimstorf,K6,A 2,1995,80.9,11.2,prestressed concrete,,2.4,2021,II,0,0,9,10.78917,52.31337
+BR-DE-021040,"BW 133 S, A 2 über Feldweg und Bach im km 149,798/",DE917,Boimstorf,A2,Forstw.,1997,25.0,18.8,prestressed concrete,,2.0,2021,III,1,0,9,10.79773,52.31269
+BR-DE-021041,"BW 134 S, A 2 ü. WL Scheppau/Feldwege km 149,385/",DE917,Boimstorf,A2,WiWeg.,1997,508.0,18.8,prestressed concrete,,2.2,2020,III,1,0,9,10.80373,52.31219
+BR-DE-021042,"BW 135 S, A 2 über WL Schunter im km 149,012/",DE917,Ochsendorf,A2,WiWeg.,1998,28.0,18.6,prestressed concrete,,2.4,2021,III,3,0,9,10.80914,52.31172
+BR-DE-021043,"BW 136 S, A 2 über L 290 im km 148,533 der A 2/",DE917,Ochsendorf,A2,L 290,1998,15.8,18.8,reinforced concrete,,2.2,2021,II,8,0,9,10.81611,52.31114
+BR-DE-021044,"BW 138 S, A 2 über Wi.-Weg im km 147,418 der A 2/",DE917,Ochsendorf,A2,WiWeg.,1997,13.6,18.8,reinforced concrete,,2.0,2021,II,1,0,9,10.83203,52.309
+BR-DE-021045,"BW 120a, A 2 über WL Teichgraben im km 156,292/Teilbauwerk Süd, Rifa Berlin",DE917,Lehre,A2,,1996,16.0,20.2,reinforced concrete,,2.2,2021,II,2,0,9,10.70338,52.30808
+BR-DE-021046,"BW 118b, A 2 über Graben im km 157,536/TBW Süden, Rifa Berlin (1. BA / Einlauf)",DE917,Essehof,A2,,1997,3.3,21.9,reinforced concrete,,2.3,2021,II,1,0,9,10.68519,52.30868
+BR-DE-021047,"BW 118a, A 2 über DB Neubaustrecke im km 157,600/Teilbauwerk Süd, Rifa Berlin",DE917,Essehof,A2,,1997,47.7,19.0,prestressed concrete,,2.3,2021,II,1,0,9,10.68424,52.30871
+BR-DE-021048,"Fle 4, A 39 ü. WL Schunter in km 148,996 der A 39/Teilbauwerk Ost (2. BA), Rifa Wolfsburg",DE917,Flechtorf,A39,WiWeg.,1981,55.0,13.2,prestressed concrete,,2.8,2021,IV,2,0,9,10.72672,52.35421
+BR-DE-021049,"Fle 5, K 38 über A 39 im km 149,498 der A 39/",DE917,Beienrode,K38,A 39,1980,40.0,10.0,prestressed concrete,,2.3,2021,III,2,0,9,10.7287,52.34987
+BR-DE-021050,"Fle 6, A 39 über Wi.-Weg im km 150,005 der A 39/Teilbauwerk Ost, Rifa Wolfsburg",DE917,Beienrode,A39,WiWeg.,1980,6.3,13.2,reinforced concrete,,1.9,2021,III,2,0,9,10.73064,52.34547
+BR-DE-021051,"Fle 7, Wi.-Weg über A 39 im km 151,213 der A 39/",DE917,Beienrode,,A 39,1981,48.4,6.0,prestressed concrete,,2.4,2021,III,2,0,9,10.73372,52.33478
+BR-DE-021052,"Fle 8, K 58 über A 39 im km 153,318 der A 39/",DE917,Boimstorf,K58,A 39,1982,40.0,11.8,prestressed concrete,,2.0,2021,II,2,0,9,10.73059,52.31604
+BR-DE-021053,"Fle 9, A 39 über A 2 im km 154,665 der A 2/Teilbauwerk Ost außen, Parallelfahrbahn A 39",DE917,Rotenkamp,A39,A 2,1982,58.6,11.5,prestressed concrete,,2.8,2021,IV,12,1,9,10.72724,52.30845
+BR-DE-021054,"BW 128a, K 58 über A 2 im km 152,389 der A 2/",DE917,Boimstorf,K58,A 2,1995,65.8,11.8,prestressed concrete,,2.7,2021,II,1,0,9,10.76002,52.31194
+BR-DE-021055,"BW 128b, A 2 über Wildunterführung im km 152,764/Teilbauwerk Süd, Rifa Berlin der A 2",DE917,Rotenkamp,A2,,1996,16.0,18.8,reinforced concrete,,2.3,2021,II,2,0,9,10.75468,52.31134
+BR-DE-021056,"BW 130 N, A 2 über Wi.-Weg im km 151,345 der A 2/",DE917,Boimstorf,A2,WiWeg.,1996,7.8,18.8,reinforced concrete,,1.9,2021,II,1,0,9,10.77516,52.31361
+BR-DE-021057,"BW 133 N, A 2 über Feldweg und Bach im km 149,797/",DE917,Boimstorf,A2,Forstw.,1996,25.0,18.8,prestressed concrete,,2.8,2021,III,1,0,9,10.79774,52.31269
+BR-DE-021058,"BW 134 N, A 2 ü. WL Scheppau/Feldwege km 149,390/",DE917,Boimstorf,A2,WiWeg.,1996,509.0,18.8,prestressed concrete,,2.9,2020,III,1,0,9,10.80366,52.31219
+BR-DE-021059,"BW 135 N, A 2 über WL Schunter im km 149,012/",DE917,Ochsendorf,A2,WiWeg.,1996,28.0,18.8,prestressed concrete,,2.4,2021,III,3,0,9,10.80914,52.31172
+BR-DE-021060,"BW 136 N, A 2 über L 290 im km 148,533 der A 2/",DE917,Ochsendorf,A2,L 290,1998,15.8,20.0,reinforced concrete,,1.8,2021,II,8,0,9,10.81611,52.31114
+BR-DE-021061,"BW 138 N, A 2 über Wi.-Weg im km 147,424 der A 2/",DE917,Ochsendorf,A2,WiWeg.,1995,13.6,18.8,reinforced concrete,,2.0,2021,II,1,0,9,10.83195,52.30902
+BR-DE-021062,"BW 115b, A 2 über Graben im km 157,936 der A 2/Teilbauwerk Süd, Rifa Berlin der A 2",DE917,Lehre/Essehof,A2,,1997,2.2,19.0,reinforced concrete,,2.4,2021,II,2,0,9,10.67933,52.30887
+BR-DE-021063,"BW 115a, A 2 über Graben im km 158,464 der A 2/Teilbauwerk Süd, Rifa Berlin der A 2",DE917,Lehre/Essehof,A2,,1997,2.4,19.0,reinforced concrete,,2.2,2021,II,1,0,9,10.67162,52.30912
+BR-DE-021064,"CRE 1, A 39 über WL Teichgraben/Teilbauwerk Ost, Rifa Wolfsburg der A 39",DE917,Wohld,A39,,2007,15.2,14.7,prestressed concrete,,1.8,2021,I,3,0,9,10.72267,52.29992
+BR-DE-021065,"BW 140, K 8 über A 2 im km 145,457 der A 2/",DE917,Uhry,K8,A 2,1995,57.4,11.8,prestressed concrete,,2.7,2021,II,0,0,9,10.85775,52.30111
+BR-DE-021066,"BW 142 S, A 2 über Wi.-Weg und Bach im km 145,131/",DE917,Uhry,A2,WiWeg.,1997,46.0,18.8,prestressed concrete,,2.4,2021,II,0,0,9,10.86199,52.29977
+BR-DE-021067,"B 244, Brücke über Lapau",DE917,Querenhorst,B244,,1962,7.5,11.5,reinforced concrete,,1.8,2019,II,0,0,9,10.96357,52.33511
+BR-DE-021068,"B 244, Brücke über Katharinenbach",DE917,Velpke,B244,,1992,3.4,18.6,steel,,1.3,2019,II,2,0,9,10.92784,52.39515
+BR-DE-021069,"B 244, Brücke über Kleine Lapau",DE917,"Groß Sisbeck, Kreis Helmstedt",B244,,1988,3.3,12.1,reinforced concrete,,1.0,2019,II,0,0,9,10.92269,52.35729
+BR-DE-021070,"BW 138a S, A 2 über Graben + Feldweg im km 146,919/",DE917,Ochsendorf,A2,Forstw.,1997,14.0,20.0,reinforced concrete,,2.4,2021,II,6,0,9,10.83864,52.30708
+BR-DE-021071,"BW 142 N, A 2 über Wi.-Weg und Bach im km 145,131/",DE917,Uhry,A2,WiWeg.,1995,46.0,18.8,prestressed concrete,,2.2,2021,II,0,0,9,10.86199,52.29977
+BR-DE-021072,"BW 138a N, A 2 über Graben + Feldweg im km 146,910/",DE917,Ochsendorf,A2,Forstw.,1997,14.0,20.0,reinforced concrete,,2.0,2021,II,6,0,9,10.83876,52.30704
+BR-DE-021073,"B244 HE 1a Geh- und Radwegbrücke/B244, HE 1a",DE917,Helmstedt,,,2007,6.9,2.4,reinforced concrete,,1.0,2024,,0,0,9,10.99045,52.23448
+BR-DE-021074,"B 244, Radwegbrücke über Mühlengraben",DE917,Mariental,,,1998,10.0,2.3,timber,,2.2,2024,,1,1,9,10.98162,52.27457
+BR-DE-021075,B 1 über die Schunter,DE917,Süpplingen,B1,,1935,7.9,10.5,composite steel and concrete,,2.5,2024,IV,0,0,9,10.90983,52.22707
+BR-DE-021076,B 1 über die Lange Welle,DE917,Helmstedt,B1,,1988,3.4,13.3,reinforced concrete,,2.1,2024,II,0,0,9,10.97948,52.22789
+BR-DE-021077,B 1 über die DB-Strecke BS-HE,DE917,Sunstedt,B1,,1988,70.5,13.0,prestressed concrete,,2.3,2018,II,1,0,9,10.85949,52.23092
+BR-DE-021078,"BW 165a S, A2 über Forstweg in km 134,173 der A2/Rifa Berlin",DE917,Helmstedt,A2,WiWeg.,1998,16.0,18.8,prestressed concrete,,2.0,2021,II,2,0,9,10.99824,52.25257
+BR-DE-021079,"BW 164 S, A2 über Wi-weg in km 134,891 der A2/Rifa Berlin",DE917,Helmstedt,A2,WiWeg.,1998,13.2,18.8,reinforced concrete,,2.0,2021,II,4,0,9,10.99255,52.25797
+BR-DE-021080,"BW 161 S, A2 über B244 in km 135,537 der A2/Rifa Berlin",DE917,Marienthal,A2,B 244,1998,38.5,21.9,prestressed concrete,,2.0,2021,III,3,0,9,10.98644,52.26236
+BR-DE-021081,"BW 153 S, A2 in km 138,439 über L297 in km 3,701/Rifa Berlin",DE917,Barmke,A2,L 297,1999,23.2,18.8,prestressed concrete,,2.0,2021,III,0,0,9,10.94807,52.27281
+BR-DE-021082,"BW 155 S, A2 über Wi-weg in km 137,992 der A2/Rifa Berlin",DE917,Barmke,A2,G,1999,54.5,18.8,prestressed concrete,,2.3,2021,III,0,0,9,10.95364,52.27072
+BR-DE-021083,"BW 156 S,A2 über Gleis d. DB in km 137,774 d. A2/Rifa Berlin",DE917,Barmke,A2,,1999,59.3,18.8,prestressed concrete,,2.2,2021,III,2,0,9,10.95669,52.26992
+BR-DE-021084,"BW 145a S, A2 über Wi-weg in km 143,238 der A2/Rifa Berlin",DE917,Rennau,A2,WiWeg.,1998,22.0,18.8,prestressed concrete,,2.3,2021,III,5,0,9,10.88501,52.29025
+BR-DE-021085,"B 244, Brücke über Mühlengraben",DE917,"Mariental, Kreis Helmstedt",B244,,1969,2.2,11.6,reinforced concrete,,2.0,2019,II,1,1,9,10.98162,52.27457
+BR-DE-021086,"B 244, HE 1 über Fauler Bach/B 244, HE 1 über Fauler Bach",DE917,Helmstedt,B244,,1993,7.5,23.2,reinforced concrete,,1.1,2024,II,0,0,9,10.99046,52.23443
+BR-DE-021087,"B 244, HE 2 über den Mühlengraben",DE917,Helmstedt,B244,WiWeg.,1993,17.6,14.6,prestressed concrete,,1.9,2018,II,1,0,9,10.99009,52.23664
+BR-DE-021088,"B 244, HE 3 über L 644, DB und Wirtschaftsweg",DE917,Helmstedt,B244,L 644,1994,51.6,14.6,prestressed concrete,,2.3,2018,II,3,0,9,10.98973,52.24394
+BR-DE-021089,"BW 142a S, A2 in km 144,426 ü. WL. Elendswinkel/Rifa Berlin",DE917,Rennau,A2,,1997,6.8,18.8,reinforced concrete,,2.2,2021,II,1,0,9,10.87062,52.29627
+BR-DE-021090,"BW 145a N, A2 über Wi-weg in km 143,234 der A2/Rifa Hannover",DE917,Rennau,A2,WiWeg.,1995,22.0,18.8,prestressed concrete,,2.2,2021,III,5,0,9,10.88505,52.29023
+BR-DE-021091,"BW 145c, A2 über Graben in km 142,052 der A2/",DE917,Rennau,A2,,1996,2.2,49.0,reinforced concrete,,2.5,2021,II,2,0,9,10.89972,52.28467
+BR-DE-021092,"BW 145d S, A2 in km 141,773 über Wildunterführung/Rifa Berlin",DE917,Rennau,A2,,1997,19.0,18.8,prestressed concrete,,2.3,2021,II,1,0,9,10.90358,52.28377
+BR-DE-021093,"BW 148a, A2 über Graben in km 141,086 der A2/",DE917,Rennau,A2,,1996,2.2,47.5,reinforced concrete,,2.2,2021,II,1,0,9,10.91342,52.28244
+BR-DE-021094,"BW 161b, A2 über Graben in km 135,181 der A2/",DE917,Marienthal,A2,,1997,2.2,56.8,reinforced concrete,,2.2,2021,II,3,0,9,10.99002,52.26005
+BR-DE-021095,"BW 161a, A2 über Graben in km 135,321 der A2/",DE917,Marienthal,A2,,1997,2.2,57.0,reinforced concrete,,1.8,2021,II,5,0,9,10.9887,52.261
+BR-DE-021096,"BW 156a N, A2 in km 137,122 über Wildunterführung/Rifa Hannover",DE917,Barmke,A2,,1998,8.3,18.8,reinforced concrete,,2.3,2021,II,0,0,9,10.96586,52.26863
+BR-DE-021097,BW 150b - Grabendurchlass/Rahmen als Durchlass,DE917,Barmke,A2,,1997,2.3,55.5,reinforced concrete,,2.2,2021,II,1,0,9,10.9304,52.28
+BR-DE-021098,"BW 148b, K14 über A2 in km 140,463 der A2/",DE917,Rennau,K14,A 2,1997,57.3,11.8,prestressed concrete,,2.2,2021,II,5,0,9,10.92242,52.28152
+BR-DE-021099,"BW 165a N, A2 über Wi-weg in km 134,173 der A2/",DE917,Helmstedt,A2,WiWeg.,1997,16.0,18.8,prestressed concrete,,2.2,2021,II,2,0,9,10.99824,52.25257
+BR-DE-021100,"BW 164 N, A2 über Wi-weg in km 134,890 der A2/Rifa Hannover",DE917,Helmstedt,A2,WiWeg.,1996,13.2,18.8,reinforced concrete,,1.9,2021,II,4,0,9,10.99256,52.25796
+BR-DE-021101,"BW 161 N, A2 über B244 in km 135,537 der A2/Rifa Hannover",DE917,Marienthal,A2,B 244,1997,36.5,20.0,prestressed concrete,,2.4,2021,III,3,0,9,10.98644,52.26236
+BR-DE-021102,"BW 156a S,A2 in km 137,122 über Wildunterführung/Rifa Berlin",DE917,Barmke,A2,,1999,8.3,18.8,reinforced concrete,,2.3,2021,II,0,0,9,10.96585,52.26864
+BR-DE-021103,"BW 156 N, A2 in km 137,803 über Gleis der DB/Rifa Hannover",DE917,Barmke,A2,,1997,60.4,18.8,prestressed concrete,,2.3,2021,III,1,0,9,10.95616,52.27003
+BR-DE-021104,"BW 155 N, A2 über Wi-weg in km 137,978 der A2/Rifa Hannover",DE917,Barmke,A2,G,1997,54.8,18.8,prestressed concrete,,2.5,2021,III,0,0,9,10.95382,52.27066
+BR-DE-021105,"BW 153 N, A2 in km 138,439 über L297 in km 3,732/Rifa Hannover",DE917,Barmke,A2,L 297,1997,23.3,18.8,prestressed concrete,,2.3,2021,III,0,0,9,10.94809,52.2728
+BR-DE-021106,"BW 145d N, A2 in km 141,773 über Wildunterführung/Rifa Hannover",DE917,Rennau,A2,,1996,19.0,18.8,prestressed concrete,,2.2,2021,II,1,0,9,10.90358,52.28377
+BR-DE-021107,"BW 142a N, A2 in km 144,426 ü. Wl. Elendswinkel/Rifa Hannover",DE917,Rennau,A2,,1995,6.8,18.8,reinforced concrete,,1.9,2021,II,1,0,9,10.87062,52.29627
+BR-DE-021108,"B 1, HE 4 Brücke über Elzweg/B 1, Brücke über Elzweg",DE917,Helmstedt,B1,WiWeg.,2003,13.7,11.5,reinforced concrete,,2.2,2018,II,0,0,9,10.99223,52.22156
+BR-DE-021109,"B 244, Brücke über Großen Graben",DE917,Helmstedt,B244,,1930,2.5,10.1,composite steel and concrete,,2.2,2024,II,0,0,9,10.99912,52.21478
+BR-DE-021110,"BW 174, B1 in km 44,040 unter A 2 in km 128,500/Nordost, Rifa Dortmund",DE917,Helmstedt,A2,B 1,1979,17.8,35.5,reinforced concrete,,2.5,2021,III,5,0,9,11.05896,52.21891
+BR-DE-021111,"BW 170 S, A2 über K53 in km 130,808 der A2/Rifa Berlin",DE917,Helmstedt,A2,K 53,1986,134.0,20.9,prestressed concrete,,2.4,2021,III,4,0,9,11.03073,52.23026
+BR-DE-021112,"BW 172 N, A2 über Wi-weg in km 130,294 der A2/Rifa Hannover",DE917,Helmstedt,A2,WiWeg.,1996,5.6,18.8,reinforced concrete,,1.7,2021,II,6,0,9,11.03147,52.22993
+BR-DE-021113,"BW 173, A2 über Gehweg in km 129,654 der A2/Rifa Berlin",DE917,Helmstedt,A2,Gehweg,1997,6.9,21.2,reinforced concrete,,2.3,2021,II,8,0,9,11.04468,52.22429
+BR-DE-021114,"BW 173a, A2 in km 129,183 ü. Ausf. TuR Lappwald/Rifa Berlin",DE917,Helmstedt,A2,A 2 (Ast),1978,13.0,20.0,reinforced concrete,,2.7,2021,II,4,0,9,11.05045,52.22208
+BR-DE-021115,"BW 166a S, A2 über Wi-weg in km 132,441 der A2/Rifa Berlin",DE917,Helmstedt Stadt,A2,WiWeg.,1998,6.3,20.6,reinforced concrete,,2.7,2021,II,1,0,9,11.01409,52.2407
+BR-DE-021116,"BW 167S, A2 über K49 in km 132,158 der A2/Rifa Berlin (südl. Bauwerk)",DE917,Helmstedt Stadt,A2,K 49,1986,118.0,29.4,prestressed concrete,,2.4,2021,III,1,0,9,11.01712,52.23896
+BR-DE-021117,"BW 168, A 2 über Gehweg im km 131,749 der A 2/Teilbauwerk Südwest, Rifa Berlin",DE917,Helmstedt,A2,Gehweg,1997,5.6,19.1,reinforced concrete,,2.1,2021,II,5,0,9,11.02076,52.23602
+BR-DE-021118,"BW 169 S, A 2 über ""Am Bötschenberg"" im km 131,201/",DE917,Helmstedt,A2,G,1998,24.0,21.3,prestressed concrete,,2.0,2021,III,5,0,9,11.02614,52.23239
+BR-DE-021119,"BW 166 S,L 644 in km 1,834 unter A 2 in km 132,688/Südwest, Rifa Berlin",DE917,Helmstedt Stadt,A2,L 644,1998,16.1,21.0,reinforced concrete,,2.0,2021,II,3,0,9,11.01147,52.24196
+BR-DE-021120,BW 174a - Nördliche Zufahrt zur Rastanlage/,DE917,Helmstedt,,B 1,1996,17.9,9.5,prestressed concrete,,2.5,2021,II,4,0,9,11.05967,52.21899
+BR-DE-021121,"BW 165b S, Uf. Weg + Graben, BAB A 2 in km 133,861/",DE917,Helmstedt,A2,Forstw.,1998,3.6,18.8,reinforced concrete,,1.7,2021,II,1,0,9,11.00053,52.25015
+BR-DE-021122,"BW 172 S, A2 über Wi-weg in km 130,294 der A2/Rifa Berlin",DE917,Helmstedt,A2,Gehweg,1998,5.6,18.8,reinforced concrete,,1.8,2021,II,6,0,9,11.03147,52.22993
+BR-DE-021123,"BW 170 N, A2 über K53 in km 130,834 der A2/Rifa Hannover (nördl. Bauwerk)",DE917,Helmstedt,A2,K 53,1995,134.1,18.8,prestressed concrete,,2.4,2021,III,4,0,9,11.03074,52.23025
+BR-DE-021124,"BW 169 N, A 2 über ""Am Bötschenberg"" im km 131,204/",DE917,Helmstedt,A2,G,1997,26.8,19.9,prestressed concrete,,2.3,2021,III,5,0,9,11.02611,52.23241
+BR-DE-021125,"BW 167 N, A2 über K49 in km 132,158 der A2/Rifa Hannover (nördl. Bauwerk)",DE917,Helmstedt Stadt,A2,K 49,1996,119.7,18.8,prestressed concrete,,2.3,2021,III,1,0,9,11.01712,52.23896
+BR-DE-021126,"BW 166a N, A2 über Wi-weg in km 132,441 der A2/Rifa Hannover",DE917,Helmstedt Stadt,A2,WiWeg.,1996,6.3,18.8,reinforced concrete,,2.0,2021,II,1,0,9,11.01409,52.2407
+BR-DE-021127,"BW 166 N, L644 in km 1,813 unter A2 in km 132,688/Südwest, Rifa Dortmund",DE917,Helmstedt Stadt,A2,L 644,1999,16.3,20.0,reinforced concrete,,2.4,2021,II,3,0,9,11.01147,52.24196
+BR-DE-021128,"BW 165b N, Uf. Weg + Graben, BAB A 2 in km 133,861/",DE917,Helmstedt,A2,Forstw.,1997,3.6,18.8,reinforced concrete,,1.8,2021,II,1,0,9,11.00053,52.25015
+BR-DE-021129,"B 1 (ehem. B 244), He 7, Betriebsweg der BKB/",DE917,Helmstedt,,B 1,2002,24.0,5.5,prestressed concrete,,2.0,2018,I,2,0,9,11.00597,52.21515
+BR-DE-021130,"B 1,HE 8, Brücke über DB/B 1, Brücke über die DB",DE917,Helmstedt,B1,,2002,21.0,10.5,prestressed concrete,,2.3,2018,II,0,0,9,11.03681,52.21267
+BR-DE-021131,"B 244, Radwegbrücke über Großen Graben/B 244, Radwegbrücke über den Großen Graben",DE917,Helmstedt,,,2009,5.5,2.5,reinforced concrete,,1.1,2024,,0,0,9,10.99906,52.21475
+BR-DE-021132,B 244 über den Tiefenbach,DE917,Hoiersdorf,B244,,1956,5.0,10.0,reinforced concrete,,2.0,2024,II,0,0,9,10.93455,52.1161
+BR-DE-021133,B 244 über den Dillbach,DE917,Hoiersdorf,B244,,1962,3.1,9.5,stone,restriction for heavy traffic,2.1,2024,II,1,0,9,10.94022,52.12196
+BR-DE-021134,"B 244, Brücke über Mißaue/B 244, Brücke über die Mißaue",DE917,Esbeck,B244,,1979,3.2,21.6,steel,,2.1,2024,II,0,0,9,10.9734,52.17012
+BR-DE-021135,Mühlenbachbrücke/,DE917,Sommersdorf,B245,,1890,3.2,6.3,stone,,2.3,2021,II,1,0,9,11.05603,52.16089
+BR-DE-021136,B 244 über den Dammbach,DE917,Söllingen,B244,,1958,7.6,11.5,reinforced concrete,,1.8,2024,II,2,0,9,10.92596,52.09724
+BR-DE-021137,Grabenbrücke - Grenzbrücke zu Niedersachsen/,DE917,Dedeleben,B244,,1994,17.0,11.0,reinforced concrete,restriction for heavy traffic,2.5,2023,II,1,0,9,10.88737,52.05861
+BR-DE-021138,Brücke ü. d. Wl Hillebach i. Z. d. B 64/,DE918,Wenzen Gemarkung: Wenzen,B64,,1968,8.0,13.0,reinforced concrete,,2.4,2021,II,0,0,9,9.81134,51.86981
+BR-DE-021139,Ein 12 - Brücke ü. d. Kohnser Weg i. Z. d. B 3/,DE918,Kohnsen,B3,WiWeg.,1991,7.8,13.1,reinforced concrete,,1.7,2023,II,1,0,9,9.83065,51.82622
+BR-DE-021140,Ein 13/14-Brücke ü. Gemeindeweg/WL Beeke/Wi.-weg i./,DE918,Kohnsen,B3,G,1992,90.0,13.1,prestressed concrete,,2.3,2023,II,0,0,9,9.83043,51.82801
+BR-DE-021141,Ein 15 - Brücke ü. d. Wl Lammerbeker Graben i. Z. B 3/,DE918,Kohnsen,B3,,1991,3.6,17.7,reinforced concrete,,1.8,2023,II,2,0,9,9.83136,51.8317
+BR-DE-021142,"Brücke ü. Gemeindestr.""In der Deene"" B 64, 27,019/",DE918,Brunsen Gemarkung: Brunsen,B64,G,1986,9.6,13.1,reinforced concrete,,2.2,2021,II,1,0,9,9.86551,51.86355
+BR-DE-021143,Brücke ü. d. Wl Mühlenbeek i. Z. d. B 64/,DE918,Brunsen Gemarkung: Brunsen,B64,,1985,3.4,29.5,reinforced concrete,,2.0,2023,II,0,0,9,9.86915,51.86497
+BR-DE-021144,"Brücke ü. d. ""Waldstraße"" i. Z. d. B 3/",DE918,Salzderhelden Gemarkung: Salzderhelden,B3,G,1961,8.8,17.0,reinforced concrete,,2.2,2023,II,1,0,9,9.92445,51.79879
+BR-DE-021145,"Talbrücke Kuventhal/Überbau oben, B 3",DE918,Kuventhal,B3,K 519,1956,184.2,12.6,steel,,3.0,2023,V,1,0,9,9.84345,51.84588
+BR-DE-021146,Brücke ü. d. Wl Greener Bach i. Z. d. B 64/,DE918,Greene bei Kreiensen,B64,,1937,2.3,14.5,reinforced concrete,,2.1,2021,II,1,0,9,9.93275,51.85652
+BR-DE-021147,Brücke ü. d. WL Mühlenbeek i. Z. d. B 64/,DE918,Brunsen Gemarkung: Brunsen,B64,,1986,2.9,41.8,reinforced concrete,,1.2,2023,II,2,0,9,9.87547,51.86635
+BR-DE-021148,"Brücke ü. d. B 3 i. Z. d. B 64 km 26,278/",DE918,Brunsen Gemarkung: Brunsen,B64,B 3,1986,26.2,15.5,prestressed concrete,,2.4,2021,II,4,0,9,9.87512,51.86636
+BR-DE-021149,"Brücke ü. Flutmulde des WL Leine, B 64 km 20,683/",DE918,Greene Gemarkung: Greene,B64,,1969,10.8,14.0,reinforced concrete,,2.2,2021,II,0,0,9,9.94744,51.85873
+BR-DE-021150,"Brücke ü. d. Wl ""Stroiter Bach"" i. Z. d. B 64/",DE918,Brunsen Gemarkung: Brunsen,B64,,1952,8.9,15.8,reinforced concrete,,2.5,2021,II,1,0,9,9.85402,51.86357
+BR-DE-021151,Brücke ü. einen Bach i. Z. d. B 3/,DE918,Brunsen Gemarkung: Brunsen,B3,,1850,2.3,39.0,reinforced concrete,,2.7,2023,II,2,0,9,9.87409,51.86483
+BR-DE-021152,Brücke ü. DB-Strecke/Talbrücke Kreiensen i. Z. d. B64/Tbw über die Leineflut,DE918,Kreiensen,B64,WiWeg.,1969,366.0,14.0,prestressed concrete,,3.3,2023,V,3,0,9,9.95259,51.85815
+BR-DE-021153,Sn 1 - Brücke ü. d. B 3 i. Z. eines Wirtschaftsweges/,DE918,Salzderhelden Gemarkung: Salzderhelden,,B 3,1976,39.9,6.0,prestressed concrete,,2.3,2023,V,1,0,9,9.90927,51.80573
+BR-DE-021154,"Sn 2 - Brücke ü. Leine,DB,K 522,Straße i. Z. d. B 3/",DE918,Salzderhelden Gemarkung: Salzderhelden,B3,Straße,1976,579.0,13.6,prestressed concrete,,2.9,2020,V,0,0,9,9.91624,51.80567
+BR-DE-021155,Brücke ü. d. WL Leine und Mühlgraben i. Z. d. B 64/,DE918,Greene Gemarkung: Greene,B64,,1980,58.1,13.0,prestressed concrete,,2.4,2021,III,0,0,9,9.94452,51.85904
+BR-DE-021156,"Ga 1, Brücke ü. d. Abfahrt der B 64, B64 km 15,901/",DE918,Bad Gandersheim,B64,B 64 (Ast),1978,29.0,13.6,prestressed concrete,,2.4,2021,III,0,0,9,9.99646,51.86931
+BR-DE-021157,Brücke ü. d. Wl Mühlenbeek i. Z. d. B 3/,DE918,Brunsen Gemarkung: Brunsen,B3,,1986,3.6,34.2,reinforced concrete,,2.2,2023,II,4,0,9,9.87501,51.86612
+BR-DE-021158,Ein 1 - Brücke ü. d. L 572 i. Z. d. B 3/,DE918,Salzderhelden,B3,L 487,1989,39.5,13.1,prestressed concrete,,2.3,2023,II,16,1,9,9.89786,51.80463
+BR-DE-021159,Ein 2 - Brücke ü. d. WL Rebbe u. Wanderweg i. Z. d. B3/,DE918,Einbeck,B3,G+R,1990,7.0,13.1,reinforced concrete,,2.3,2023,II,0,0,9,9.88763,51.80455
+BR-DE-021160,Ein 3 - Überführung d. K 503 i. Z. d. B 3/,DE918,Einbeck,K503,B 3,1990,44.0,11.0,prestressed concrete,,2.4,2023,I,0,0,9,9.87382,51.80443
+BR-DE-021161,"Ein 4a - Überführung ""Odagser Stadtweg"" i. Z. d. B 3/",DE918,Einbeck,,B 3,1990,34.0,4.5,prestressed concrete,,2.3,2023,II,0,0,9,9.86701,51.80438
+BR-DE-021162,Ein 4 - Brücke ü. d. Wl Rotte i. Z. d. B 3/,DE918,Einbeck,B3,,1990,6.7,13.1,reinforced concrete,,1.9,2023,II,0,0,9,9.86678,51.80438
+BR-DE-021163,Ein 5 - Brücke ü. d. B 3 i. Z. d. K 510/,DE918,Einbeck,K510,B 3,1990,34.0,11.6,prestressed concrete,,2.3,2023,I,0,0,9,9.852,51.80563
+BR-DE-021164,Ein 6/7 - Brücke ü. d. Wl Ilme u. Mühlenkanal B 3/,DE918,Einbeck,B3,,1991,201.0,13.1,prestressed concrete,,2.4,2022,II,1,0,9,9.84508,51.80894
+BR-DE-021165,Ein 8 - Brücke ü. d. B 3 i. Z. eines Wirtschaftsweg*/,DE918,Einbeck,,B 3,1990,39.6,6.0,reinforced concrete,,2.3,2023,II,0,0,9,9.8418,51.81138
+BR-DE-021166,"Ein 9 - Brücke ü. d. K 511 i. Z. d. B 3, OU Ein/",DE918,Einbeck,B3,K 511,1992,30.0,13.1,prestressed concrete,,2.3,2023,II,2,0,9,9.83762,51.81522
+BR-DE-021167,Ein 11 - Brücke ü. d. B 3 i. Z. d. L 580/,DE918,Einbeck,L580,B 3,1992,44.6,12.5,prestressed concrete,,2.3,2023,I,26,0,9,9.8335,51.82032
+BR-DE-021168,Ein 16 - Brücke ü. d. B 3 i. Z. d. K 658/,DE918,Kohnsen,K658,B 3,1992,38.3,10.0,prestressed concrete,,2.4,2023,I,4,0,9,9.83262,51.83337
+BR-DE-021169,"Brücke ü. d. A 7 in km 225,950 Grünbrücke/""Grünbrücke"" bei Ildehausen; Westseite",DE918,Ildehausen,,A 7,2022,74.0,50.0,prestressed concrete,,1.8,2022,,5,1,9,10.11596,51.83319
+BR-DE-021170,"Brücke ü. d. Wl ""Düderoderbach"" i. Z. d. B 248/",DE918,Düderode,B248,,1958,4.1,12.0,reinforced concrete,,2.7,2023,II,0,0,9,10.09541,51.81136
+BR-DE-021171,Brücke ü. d. Wl Wassergraben i. Z. d. B 248/,DE918,Düderode,B248,,1958,3.4,12.0,reinforced concrete,,2.6,2023,III,4,0,9,10.10522,51.81811
+BR-DE-021172,"B 2077a - Brücke ü. Wl Düderoder Bach i. Z. d. A 7/Westseite, Rifa Kassel",DE918,Oldenrode,A7,,1957,2.4,35.3,reinforced concrete,,2.8,2023,III,0,0,9,10.1069,51.81754
+BR-DE-021173,Brücke ü. d. Wl Eterna i. Z. d. B 64/altes Gewölbe,DE918,Seboldshausen Gemarkung: Seboldshausen,B64,,1918,3.5,11.2,reinforced concrete,,2.6,2023,II,0,0,9,10.05354,51.86538
+BR-DE-021174,"Dan 2 - Brücke ü. WiWeg i. Z. d. B 64 in km 8,387/",DE918,Dannhausen Gemarkung: Dannhausen,B64,WiWeg.,1976,8.1,13.5,reinforced concrete,,2.0,2021,II,0,0,9,10.09747,51.86456
+BR-DE-021175,Dan 3- Brücke ü. d. Abfahrt Dannhausen i. Z. d. B 64/,DE918,Dannhausen Gemarkung: Dannhausen,B64,B 64 (Ast),1976,20.2,13.5,reinforced concrete,,2.5,2021,III,0,0,9,10.09614,51.86393
+BR-DE-021176,"Dan 1 - Brücke ü. d. B 64 i. Z. d. L 489 km 7,960/",DE918,Dannhausen Gemarkung: Dannhausen,L489,B 64,1977,40.2,11.2,reinforced concrete,,2.5,2021,IV,1,0,9,10.10179,51.8672
+BR-DE-021177,Ga 2 - Talbrücke über Gande u. Wi.-Weg i. Z. d. B 64/,DE918,Bad Gandersheim,B64,WiWeg.,1980,156.0,13.6,prestressed concrete,,2.5,2019,V,0,0,9,9.99909,51.8686
+BR-DE-021178,"Ga 3- Brücke ü. DB-Strecke u. WiWeg, B 64 km 15,41/",DE918,Bad Gandersheim,B64,WiWeg.,1980,211.1,13.6,prestressed concrete,,2.8,2019,V,0,0,9,10.00252,51.86719
+BR-DE-021179,Ga 4 - Brücke ü. d. B 64 i. Z. d. Siedlungsstraße/,DE918,Bad Gandersheim,,B 64,1978,48.0,10.5,prestressed concrete,,2.5,2021,III,0,0,9,10.0198,51.86466
+BR-DE-021180,"Ga 5 - Brücke ü. d. B 445 km 13,951 i. Z. d. B 64/",DE918,Bad Gandersheim,B64,B 445,1977,25.6,13.6,prestressed concrete,,2.5,2021,III,5,0,9,10.02224,51.86358
+BR-DE-021181,"Ga 6 - Brücke ü. d. B 64 km 13,652 i. Z. eines Wiweg/",DE918,Bad Gandersheim,,B 64,1980,38.0,6.0,prestressed concrete,,2.5,2021,III,0,0,9,10.02631,51.86275
+BR-DE-021182,Ga 7 - Brücke ü. DB-Strecke u. Gem-str. i. Z. d. B64/,DE918,Bad Gandersheim,B64,G,1980,199.0,13.6,prestressed concrete,,2.5,2019,V,0,0,9,10.03552,51.86531
+BR-DE-021183,Ga 8 - Brücke ü. d. Zufahrt zur B64 i. Z. d. B 64/,DE918,Bad Gandersheim,B64,B 64 (Ast),1978,29.9,13.6,prestressed concrete,,2.7,2021,III,1,0,9,10.03968,51.86633
+BR-DE-021184,KAL 1 - Brücke ü. Wi-Weg u. Bach i. Z. d. B 445/,DE918,Kalefeld,B445,WiWeg.,1987,37.0,11.5,prestressed concrete,restriction for heavy traffic,2.8,2019,II,0,0,9,10.03874,51.80239
+BR-DE-021185,BW 1 - Brücke ü. d. WL Aue i. Z. d. B 445/,DE918,Osterbruch,B445,,2009,18.8,11.6,reinforced concrete,,2.2,2020,I,0,0,9,10.01229,51.82294
+BR-DE-021186,BW 2 - Brücke ü. d. Wl. Aue i. Z. d. B445/,DE918,Sebexen,B445,,2010,48.5,11.6,reinforced concrete,,1.4,2022,I,0,0,9,10.0212,51.81371
+BR-DE-021187,BW 3 - Brücke ü. d. WL Mühlengraben i. Z. d. B 445/,DE918,Sebexen,B445,,2009,19.0,13.1,reinforced concrete,,2.0,2020,I,0,0,9,10.02379,51.813
+BR-DE-021188,"Brücke ü. d. A 7 i. Z. eines Gemeindeweges/""Ritterstieg-Brücke"" bei Oldenrode",DE918,Oldenrode,,A 7,2020,55.4,6.0,prestressed concrete,,1.7,2021,I,2,0,9,10.11308,51.82763
+BR-DE-021189,"BW 2076 - Brücke ü. Wiweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Oldenrode,A7,G,2022,7.5,18.3,reinforced concrete,,2.0,2023,I,1,0,9,10.10437,51.81502
+BR-DE-021190,"BW 2075- ü. Gem-weg Neukrug-Düderode i. Z. d. A7/Ostseite, Rifa Hannover",DE918,Düderode,A7,G,2021,10.8,17.2,reinforced concrete,,1.8,2023,I,1,0,9,10.09828,51.81058
+BR-DE-021191,"BW 2073 - Brücke ü. Wiweg i. Z. d. BAB A7/Westseite, Rifa Kassel",DE918,Düderode,A7,WiWeg.,2022,8.5,28.9,reinforced concrete,,1.8,2023,I,3,0,9,10.0892,51.80296
+BR-DE-021192,"BW 2072 - Brücke ü. Wiweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Oldershausen,A7,WiWeg.,2023,8.5,29.1,reinforced concrete,,1.9,2023,I,1,0,9,10.08627,51.7992
+BR-DE-021193,"Brücke ü. d. WL Ahle i. Z. d. B 497 in km 17,867/",DE918,Neuhaus im Solling,B497,,1966,3.9,10.5,reinforced concrete,,2.2,2022,II,2,0,9,9.51202,51.72755
+BR-DE-021194,"Nom 1 bis 3a, Trog Northeim B 3 in km .../Nom 2 - Überführung Stadtstraße",DE918,Northeim,,B 3,2000,16.4,2.5,reinforced concrete,,2.4,2022,I,6,0,9,9.99243,51.70778
+BR-DE-021195,"Nom 4, B 3 in km 21,66 über Wl. Ruhme/",DE918,Northeim,B3,WiWeg.,1986,136.0,15.0,prestressed concrete,,2.4,2019,II,2,0,9,9.98616,51.71555
+BR-DE-021196,"Nom 4a, Brücke ü. d. WL Qualmwasser i. Z. d. B 3/",DE918,Northeim,B3,,1985,2.8,107.0,reinforced concrete,,2.5,2022,II,1,0,9,9.98712,51.71468
+BR-DE-021197,"Brücke ü. d. WL ""Moore"" im Zuge der B 241/",DE918,Moringen,B241,,1825,3.2,13.5,stone,,2.9,2022,II,3,0,9,9.87104,51.70067
+BR-DE-021198,Brücke ü. d. WL Flaake im Zuge der B 241/,DE918,Moringen,B241,,1950,3.0,15.7,reinforced concrete,,2.7,2022,III,1,0,9,9.87898,51.70321
+BR-DE-021199,Brücke über den WL Krummel i. Z. d. B 241/,DE918,Berwartshausen,B241,,1951,3.0,15.1,reinforced concrete,,2.3,2022,II,6,0,9,9.93727,51.69954
+BR-DE-021200,BW 2044 - Brücke ü. d. B 241 i. Z. d. BAB A 7/Brücke über die B 241; Westseite,DE918,Berwartshausen,A7,B 241,2019,17.8,19.2,prestressed concrete,,2.3,2020,III,2,0,9,9.93795,51.6997
+BR-DE-021201,"BW 2046 - Brücke ü. d. K 406 i. Z. d. BAB A 7/Unterführung K406 Hollenstedt - Höckelheim, Wests.",DE918,Höckelheim,A7,K 406,1981,10.6,19.7,reinforced concrete,,2.3,2020,III,2,0,9,9.93819,51.70481
+BR-DE-021202,"Nom 4b, Brücke ü. d. WL Qualmwasser i. Z. d. B 3/",DE918,Northeim,B3,,1985,2.2,62.5,reinforced concrete,restriction for heavy traffic,2.2,2022,II,2,0,9,9.98571,51.71628
+BR-DE-021203,Brücke ü. d. WL Moore i. Z. d. B 241 bei Höckelheim/,DE918,Höckelheim,B241,,1952,13.0,13.0,reinforced concrete,,2.4,2022,II,2,0,9,9.96515,51.70515
+BR-DE-021204,Brücke ü. d. WL Leine i. Z. d. B 241/,DE918,Höckelheim,B241,,1952,26.7,12.8,prestressed concrete,,2.5,2022,V,2,0,9,9.96643,51.7051
+BR-DE-021205,Brücke ü. d. Wl Leineflut i. Z. d. B 241/,DE918,Höckelheim,B241,,1952,33.6,12.9,reinforced concrete,,2.3,2022,II,2,0,9,9.96786,51.70497
+BR-DE-021206,Brücke ü. Entwässerungsgraben i. Z. d. B 3/,DE918,Northeim,B3,,1958,3.1,15.0,reinforced concrete,,2.3,2022,II,8,0,9,9.98574,51.7176
+BR-DE-021207,"BW 2049 -Brücke ü. d. DB-Strecken (siehe Bem.), A7/Unterführung DB-Strecken H-KS und H-WÜ; Ostseite",DE918,Northeim,A7,Sonstige Straße,2020,94.4,20.6,prestressed concrete,,2.5,2021,IV,4,0,9,9.96823,51.73187
+BR-DE-021208,BW 2050 - Brücke ü. d. B 3 i. Z. d. BAB A 7/Brücke über die B 3; Ostseite,DE918,Northeim,A7,B 3,2020,30.9,19.9,prestressed concrete,,2.5,2020,III,11,0,9,9.97324,51.73373
+BR-DE-021209,Verrohrung eines Grabens i. Z. d. B 3/,DE918,Hohnstedt,B3,,1870,6.8,9.1,stone,,2.8,2019,II,4,0,9,9.96063,51.76306
+BR-DE-021210,Brücke ü. d. Wl Vogelbach i. Z. d. B 3/,DE918,Vogelbeck,B3,,1956,3.3,18.3,reinforced concrete,,2.0,2023,II,2,0,9,9.93584,51.78201
+BR-DE-021211,Brücke ü. d. Wl Ableitungsgraben i. Z. d. B 3/,DE918,Edesheim,B3,,1987,2.4,7.2,reinforced concrete,,2.2,2022,II,1,1,9,9.96346,51.75911
+BR-DE-021212,"BW 2052 - Brücke ü. d. A 7, i. Z. eines Wiweges/""Schliebecksbrücke"", BW2052 - Überführung eines WW",DE918,Edesheim,,A 7,2022,48.0,6.0,reinforced concrete,,2.1,2022,,0,0,9,9.98844,51.73793
+BR-DE-021213,"BW 2051 - Brücke ü. Wiweg,""Landwehrbr"" i. Z. d. A 7/Westseite, Rifa Kassel",DE918,Edesheim,A7,WiWeg.,2022,7.2,21.2,reinforced concrete,,1.5,2022,I,4,0,9,9.97785,51.73546
+BR-DE-021214,"BW 2048 - Brücke ü. d. L 572 i. Z. d. BAB A 7/Unterführung L 572 Hollenstedt-Northeim, Westseite",DE918,Hollenstedt,A7,L 572,2022,16.1,23.9,reinforced concrete,,2.7,2022,I,1,0,9,9.96261,51.72976
+BR-DE-021215,"BW 2047b, Brücke ü. d. Wl Rhume i. Z. A 7 km 243,384/Brücke über die Rhume; Westseite RiFa Kassel",DE918,Northeim,A7,,2020,26.0,18.2,prestressed concrete,,1.7,2022,I,1,0,9,9.95386,51.72613
+BR-DE-021216,"BW 2047a - Brücke ü. d. Wl Leine i. Z. d. A 7 km 243,/Brücke über die Leine; Westseite RF Kassel",DE918,Northeim,A7,WiWeg.,2020,34.7,18.2,prestressed concrete,,1.9,2022,I,3,0,9,9.94963,51.72362
+BR-DE-021217,"BW 2047c, Brücke ü. d. Wl Leine-Rhume-Flutmulde, A7/Brücke über die Leine - Rhume - Flutmulde; West",DE918,Northeim,A7,,2022,280.0,18.2,prestressed concrete,,2.0,2022,I,8,0,9,9.95725,51.72771
+BR-DE-021218,BW 2044a - Brücke ü. d. Wl Krummel i. Z. d. BAB A 7-As/Durchlass für die Krummel,DE918,Berwartshausen,A7,,2021,27.7,2.8,reinforced concrete,,1.3,2021,I,0,0,9,9.936,51.70033
+BR-DE-021219,Brücke über den WL Düne i. Z. d. B 248/,DE918,Wiebrechtshausen,B248,,2000,3.6,12.7,reinforced concrete,,2.2,2022,II,1,0,9,10.02057,51.74371
+BR-DE-021220,Brücke über den WL Düne i. Z. d. B 248/,DE918,Wiebrechtshausen,B248,,2001,2.2,12.0,reinforced concrete,,2.8,2022,II,2,1,9,10.0231,51.744
+BR-DE-021221,BW 2060 - Brücke ü. d. A 7 i. Z. eines Gemeindeweges/,DE918,Eboldshausen,,A 7,1990,47.0,7.0,prestressed concrete,,2.8,2022,II,0,0,9,10.02607,51.77087
+BR-DE-021222,BW 2062 - Brücke ü. d. BAB A 7 i. Z. e. Gemeindeweges/,DE918,Eboldshausen,,A 7,1990,47.5,4.5,reinforced concrete,,2.3,2022,II,2,0,9,10.03104,51.77805
+BR-DE-021223,"Brücke ü. d. WL Aue im Zuge der B 248 in km 10,273/Brücke über die Aue - Steinbrücke -",DE918,Echte,B248,,1797,5.7,7.8,stone,,3.0,2022,IV,9,1,9,10.06608,51.78914
+BR-DE-021224,"Nom 10, UF DB-Strecke, B 241 km 20,852/",DE918,Northeim,B241,G+R,1987,38.0,13.3,prestressed concrete,,2.3,2019,II,0,0,9,10.00935,51.70905
+BR-DE-021225,Nom 12 Brücke ü. d. Wl Ruhmekanal + Kanalstr. B 241/,DE918,Northeim,B241,G,1986,44.0,13.3,prestressed concrete,,2.4,2019,II,0,0,9,10.00952,51.71051
+BR-DE-021226,Nom 13 Brücke ü. den Weg am Sportplatz i. Z. d. B 241/,DE918,Northeim,B241,G+R,1986,4.8,12.8,reinforced concrete,,2.3,2022,II,0,0,9,10.00907,51.7116
+BR-DE-021227,Nom 14 Brücke ü. d. Wl Rhume i. Z. d. B 241/,DE918,Northeim,B241,G+R,1985,84.1,13.3,prestressed concrete,,2.3,2019,II,0,0,9,10.00865,51.71238
+BR-DE-021228,"BW 2067,""Kalefelder Brücke"" ü. d. B445 i. Z. d. A7/Unterführung B 445 ""Kalefelder Brücke""; Westseite",DE918,Echte,A7,B 445,2021,27.8,18.2,prestressed concrete,,2.5,2022,I,3,0,9,10.05807,51.79084
+BR-DE-021229,BW 2068 - Brücke ü. d. A 7 i. Z. d. B 248n/,DE918,Echte,B248,A 7,2019,59.4,13.7,prestressed concrete,,1.9,2019,I,1,0,9,10.0709,51.79247
+BR-DE-021230,"BW 2070 Brücke ü. einen Wirtschaftsw. i. Z. d. A 7/BW 2070 Brücke ü. einen WW Ostseite, RF Kassel",DE918,Oldershausen,A7,WiWeg.,2023,8.5,29.6,reinforced concrete,,1.8,2023,I,1,0,9,10.08317,51.79658
+BR-DE-021231,"BW 2066 - UF Wasserlauf Aue; Flutmulde i. Z. d. A 7/BW 2066, Bau-km 232+904,200",DE918,Echte,A7,,2019,12.4,36.9,reinforced concrete,,1.8,2020,I,1,0,9,10.0533,51.78974
+BR-DE-021232,"BW 2065, Brücke ü. d. Aue und einen WW i. Z. A7/BW 2065, Brücke ü. d. Aue, RF Hannover",DE918,Kalefeld,A7,,2020,29.9,18.2,prestressed concrete,,1.8,2022,I,1,0,9,10.04958,51.78865
+BR-DE-021233,"BW 2058 - Brücke ü. Gemeindeweg i. Z. d. BAB A 7/Hohnstedter Brücke, Westseite, RiFa Kassel",DE918,Imbshausen,A7,G,2022,9.6,18.3,reinforced concrete,,1.8,2022,I,0,0,9,10.0189,51.76371
+BR-DE-021234,"BW 2056 - Brücke ü. einen Wiweg, i. Z. d. BAB A7/Ostseite, Rifa Hannover",DE918,Wiebrechtshausen,A7,G,2021,7.5,25.6,reinforced concrete,,1.8,2022,I,0,0,9,10.00888,51.7475
+BR-DE-021235,"BW 2054 - Brücke ü. d. K 404 i. Z. d. BAB A 7/Unterführung K404 Wiebrechtshsn.-Edesh., Westseite",DE918,Wiebrechtshausen,A7,K 404,2022,14.8,18.7,reinforced concrete,,1.8,2022,I,0,0,9,10.00283,51.74088
+BR-DE-021236,"BW 2063 - Brücke ü. einen Gemeindeweg i. Z. d. BAB A7/Unterf. ""Zur Schnede"" (ex-""Alte-Heerstr.""), Wests.",DE918,Kalefeld,A7,G,2022,10.5,19.5,reinforced concrete,,1.3,2022,I,2,0,9,10.03602,51.78242
+BR-DE-021237,Brücke ü. d. WL Graben i. Z. d. B 241/,DE918,Sohlingen,B241,,2008,3.2,16.3,reinforced concrete,,1.1,2020,I,0,0,9,9.60097,51.66866
+BR-DE-021238,"UF WL Ahle, B 241 km 28,279/",DE918,Uslar,B241,,1935,9.4,10.2,reinforced concrete,,2.6,2019,III,4,0,9,9.62268,51.66453
+BR-DE-021239,"Brücke ü. d. Wl Katzbach i. Z. d. B 241 in km 27,743/",DE918,Uslar,B241,,1997,2.8,62.0,reinforced concrete,,2.2,2022,II,10,0,9,9.62952,51.66415
+BR-DE-021240,"Brücke ü. d. Wl Rehbach i. Z. d B 241 km 23,449/",DE918,Bollensen,B241,,1963,11.2,10.5,reinforced concrete,,2.2,2019,II,2,0,9,9.67906,51.65476
+BR-DE-021241,"Hard 1, Brücke ü. WL Schöttelbach, B 241 km 8,455/",DE918,Hardegsen,B241,WiWeg.,1988,30.5,14.5,prestressed concrete,,2.4,2019,II,0,0,9,9.82331,51.6446
+BR-DE-021242,"Hard 2, Brücke ü. d. B 241 i. Z. d. Gladebergweges/",DE918,Hardegsen,,B 241,1988,31.2,12.1,prestressed concrete,,2.8,2019,I,0,0,9,9.83222,51.64742
+BR-DE-021243,"EL 1, Brücke ü. d. B 241 i. Z. d K 433 OU Ellierode/",DE918,Ellierode,K433,B 241,1998,37.2,9.5,prestressed concrete,,2.3,2019,I,2,0,9,9.78853,51.6327
+BR-DE-021244,"EL 3, Brücke ü. d. B 241 i. Z. eines Wi-weges, OU Ell/",DE918,Ellierode,,B 241,1997,38.3,4.5,prestressed concrete,,2.8,2019,II,0,0,9,9.80132,51.63762
+BR-DE-021245,"EL 4, Brücke ü Viehtrift/Kleinspringbach i. Z. B 241/",DE918,Ellierode,B241,WiWeg.,1997,12.5,14.5,reinforced concrete,,2.1,2019,II,0,0,9,9.80822,51.64123
+BR-DE-021246,"EL 2, Brücke ü. d. Schulweg i. Z. d. B 241, km 10,900/",DE918,Ellierode,B241,WiWeg.,1997,48.4,14.5,prestressed concrete,,2.5,2019,III,0,0,9,9.79326,51.63399
+BR-DE-021247,"US 10, Brücke ü. d. Verbind-Str. AS Volpriehausen/",DE918,Volpriehausen,B241,B 241,2011,24.7,11.6,reinforced concrete,restriction for heavy traffic,1.7,2024,I,2,0,9,9.75654,51.65833
+BR-DE-021248,US 11/12 Talbrücke i. Z. d. B 241 bei Volpriehausen/,DE918,Schlarpe,B241,,2010,407.2,11.6,prestressed concrete,restriction for heavy traffic,2.3,2022,I,1,0,9,9.76427,51.65438
+BR-DE-021249,BW US 14 - Brücke ü. d. K 432 i. Z. d. B 241/,DE918,Schlarpe,B241,B 241 (Ast),2010,20.4,23.8,reinforced concrete,restriction for heavy traffic,2.0,2021,I,0,0,9,9.76494,51.64649
+BR-DE-021250,"US 15, Brücke ü. e. Tal (Osterteich) i. Z. d. B 241/",DE918,Goseplack,B241,,2011,151.0,16.4,prestressed concrete,restriction for heavy traffic,2.0,2022,I,0,0,9,9.76507,51.64362
+BR-DE-021251,"US 16, Brücke ü. d. B 241 i. Z. d. Invalidenweges/",DE918,"Hardegsen, OT Goseplack",,B 241,2010,32.3,6.2,reinforced concrete,,1.3,2021,I,1,0,9,9.76395,51.63982
+BR-DE-021252,"US 17, Talbrücke ü. Wi-Weg u. Graben i. Z. d. B 241/",DE918,"Hardegsen, OT Gloseplack",B241,WiWeg.,2010,80.0,15.6,prestressed concrete,,2.2,2021,I,1,0,9,9.76493,51.6371
+BR-DE-021253,"US18, Brücke ü. d. Gem.-Weg (Twetgenweg)i. Z. d. B 241/",DE918,Gloseplack,B241,G,2009,17.6,16.2,prestressed concrete,,2.2,2021,I,0,0,9,9.76784,51.63538
+BR-DE-021254,"US 8, B 241 in km ... über K 432 in km .../BW US8 - Unterführung der K432 unter B241",DE918,Volpriehausen,B241,K 432,2024,10.4,10.8,reinforced concrete,,1.8,2023,I,2,0,9,9.74054,51.66089
+BR-DE-021255,Wegebrücke ü. d. WL Rodebach neben B 446/,DE918,Rodetal,,,1950,5.5,2.6,steel,,3.4,2022,,0,0,9,9.97604,51.61679
+BR-DE-021256,"Radwegbr. neb. B 446 i. Höhe km 3,216 ü. Wl. Flutmulde/",DE918,Rodetal,,,,16.0,3.8,reinforced concrete,,2.8,2019,,0,0,9,9.97707,51.61656
+BR-DE-021257,"Radweg neben B 446 i. Höhe km 2,594 üb. Wl. Rodebach/",DE918,Rodetal,,,2010,10.0,2.5,steel,,1.9,2022,,1,0,9,9.96828,51.61855
+BR-DE-021258,"Radweg neben B 446 i. Höhe km 2,898 üb. Wl. Rodebach/",DE918,Rodetal,,,2011,13.8,2.5,steel,,2.0,2022,,1,0,9,9.97332,51.61769
+BR-DE-021259,"NÖ6 - Brücke Angerstein WiWeg über B3 km 8,990 +DB/",DE918,Angerstein,,B 3,1985,116.4,8.0,prestressed concrete,,2.7,2022,I,0,0,9,9.92995,51.61518
+BR-DE-021260,"BW 2024 - Brücke ü. einen Wiweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Parensen,A7,WiWeg.,2011,3.8,19.3,reinforced concrete,,1.9,2022,I,2,0,9,9.90703,51.60756
+BR-DE-021261,"BW 2025 - Brücke über die L 555 im Zuge der A 7/Westseite, Rifa Kassel",DE918,Parensen,A7,L 555,2011,20.0,17.8,prestressed concrete,,2.0,2023,I,3,0,9,9.90814,51.6127
+BR-DE-021262,"BW 2026 - Brücke über die Harste im Zuge der A 7/Westseite, Rifa Kassel",DE918,Parensen,A7,,1975,7.7,20.9,reinforced concrete,restriction for heavy traffic,2.2,2023,III,1,0,9,9.90837,51.61384
+BR-DE-021263,Brücke ü. d. Wl Ümmelbach i. Z. d. B 446/,DE918,Lütgenrode,B446,,1938,3.8,14.0,reinforced concrete,,2.4,2022,II,14,0,9,9.91561,51.63002
+BR-DE-021264,"BW 2028 - Brücke ü. d. WL Espolde i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Lütgenrode,A7,,1976,17.5,23.4,reinforced concrete,,2.3,2020,III,8,0,9,9.91696,51.62705
+BR-DE-021265,"BW 2029 - Brücke ü. d. B 446 i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Lütgenrode,A7,B 446,1976,17.7,21.2,reinforced concrete,,2.5,2023,III,14,0,9,9.91855,51.62928
+BR-DE-021266,Brücke ü. d. DB-Strecken NBS/NSS i. Z. d. B446/,DE918,Bhf. Nörten-Hardenberg,B446,,1985,32.0,15.0,prestressed concrete,,2.4,2022,II,8,0,9,9.93279,51.62682
+BR-DE-021267,"BW 2030 - Brücke ü. einen Wirtschaftsweg i. Z. d. A7/Westseite, Rifa Kassel",DE918,Lütgenrode,A7,WiWeg.,1939,6.2,23.8,reinforced concrete,,2.4,2022,III,5,0,9,9.92142,51.64246
+BR-DE-021268,"Brücke i. Z. d. B 241 ü. d. B 446 in km 6,626,/",DE918,Hardegsen,B241,B 446,1969,46.8,13.2,prestressed concrete,,2.2,2020,III,1,0,9,9.8478,51.64613
+BR-DE-021269,"BW 2033 - Brücke ü. einen Forstweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Behrensen,A7,WiWeg.,1979,9.0,21.2,reinforced concrete,,2.2,2022,III,6,0,9,9.91539,51.65774
+BR-DE-021270,Nö 8 - Brücke ü. d. B 446 i. Z. d. B 3/,DE918,Nörten-Hardenberg,B3,B 446,1991,56.4,14.5,prestressed concrete,,2.3,2022,II,22,0,9,9.92765,51.62693
+BR-DE-021271,"BW Nö 9 - Brücke ü. d. Wl Leine, B 446 km 0,641/",DE918,Nörten-Hardenberg,B446,,1990,65.0,18.2,prestressed concrete,,2.5,2022,III,12,0,9,9.92656,51.62725
+BR-DE-021272,"BW 2035 - Brücke ü. einen Wiweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Großenrode,A7,WiWeg.,1939,6.4,19.9,reinforced concrete,,2.2,2020,III,2,0,9,9.91862,51.66537
+BR-DE-021273,Brücke ü. d. Wl Entwässerungsgraben i. Z. d. B 3/,DE918,Sudheim,B3,,1969,2.2,18.8,reinforced concrete,restriction for heavy traffic,2.1,2022,II,1,0,9,9.96527,51.66352
+BR-DE-021274,Brücke ü. d. Wl Entwässerungsgraben i. Z. d. B 3/,DE918,Sudheim,B3,,1966,2.2,15.0,reinforced concrete,restriction for heavy traffic,2.9,2022,III,5,0,9,9.97135,51.67164
+BR-DE-021275,Brücke ü. d. WL Mannebach i. Z. d. B 241/,DE918,Moringen,B241,,1960,4.8,13.6,reinforced concrete,,2.3,2022,III,1,0,9,9.87026,51.6954
+BR-DE-021276,BW 2041 - Brücke ü. d. Bahnstrecke i. Z. d. BAB A 7/Westseite Brücke über Bahnstr. Ottbergen Northeim,DE918,Berwartshausen,A7,,2019,17.8,18.0,prestressed concrete,,2.5,2020,III,0,0,9,9.93573,51.69425
+BR-DE-021277,"BW 2042 - Brücke ü. d. K 422 i. Z. d. BAB A 7/Unterführung K 422, Überbau West",DE918,Berwartshausen,A7,K 422,2020,10.0,14.8,reinforced concrete,,1.9,2020,III,0,0,9,9.93642,51.69532
+BR-DE-021278,"BW 2043 - Brücke ü. d. Wl Moore, i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Berwartshausen,A7,,2019,17.2,22.1,reinforced concrete,,2.3,2020,III,2,0,9,9.93726,51.69705
+BR-DE-021279,"Hard 3, UF WL Espolde, B 241 km 7,184/",DE918,Hardegsen,B241,WiWeg.,1988,41.0,13.5,prestressed concrete,,2.3,2019,II,0,0,9,9.84037,51.6479
+BR-DE-021280,Nö10 - Brücke ü. Wl Beverbach u. Wiweg i. Z. d. B 3/,DE918,Nörten-Hardenberg,B3,WiWeg.,1989,13.8,28.8,reinforced concrete,,2.0,2022,II,0,0,9,9.93286,51.63495
+BR-DE-021281,"Nö 11, UF DB NBS,NSS u. Ausziehgleis, B 3 km 11,59/",DE918,Nörten-Hardenberg,B3,WiWeg.,1989,285.6,14.5,prestressed concrete,,2.3,2019,II,0,0,9,9.93523,51.63734
+BR-DE-021282,"Nö 12-Brücke ü. d. Wiweg ""Unterer Leineweg"" i. Z. B3/",DE918,Nörten-Hardenberg,B3,WiWeg.,1990,7.8,15.9,reinforced concrete,,2.7,2022,II,8,1,9,9.93913,51.63876
+BR-DE-021283,Nö 5 - Brücke ü. d. Wl Sülzebach i. Z. d. B3/,DE918,Nörten-Hardenberg,B3,,1994,3.0,19.0,reinforced concrete,,2.2,2019,II,0,0,9,9.92853,51.60724
+BR-DE-021284,Nö 7 - Brücke ü. d. Wl Rodebach i. Z. d. B 3/,DE918,Nörten-Hardenberg,B3,WiWeg.,1992,15.8,31.8,reinforced concrete,,2.5,2022,II,0,0,9,9.92766,51.62475
+BR-DE-021285,"BW 1059 - Brücke ü. d. WL ""Spring"" i. Z. d. B 241/",DE918,Moringen,B241,,2007,2.5,13.4,reinforced concrete,,2.1,2022,I,1,0,9,9.90233,51.69838
+BR-DE-021286,BW 2027 - Brücke ü. d. A 7 i. Z. einer Gemeindestr./,DE918,Parensen,,A 7,2010,49.7,9.6,prestressed concrete,restriction for heavy traffic,2.4,2021,I,3,0,9,9.90916,51.61586
+BR-DE-021287,"BW 2038 -Brücke ü. einen Wiweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE918,Hillerse,A7,WiWeg.,2021,7.8,19.7,reinforced concrete,,1.3,2022,I,1,0,9,9.92658,51.68024
+BR-DE-021288,Radwegbrücke ü. d. Wl Rhume neben der B 247/,DE918,Katlenburg,,,1987,25.9,2.1,prestressed concrete,,2.2,2022,,0,0,9,10.10299,51.67685
+BR-DE-021289,"Brücke ü. d. Wl Mühlengraben i. Z. d. B 247 km 0,647/",DE918,Katlenburg,B247,,1998,14.9,11.6,reinforced concrete,,2.0,2022,II,0,0,9,10.10149,51.67728
+BR-DE-021290,Brücke ü. d. Wl Rhume i. Z. d. B 247/,DE918,Katlenburg,B247,,1964,25.9,8.5,prestressed concrete,,2.7,2022,V,0,0,9,10.10299,51.67685
+BR-DE-021291,Brücke ü. d. WL Katlenbach i. Z. d. B 241/,DE918,Katlenburg,B247,,1998,3.2,11.4,reinforced concrete,,2.2,2022,II,3,0,9,10.10022,51.6792
+BR-DE-021292,Brücke ü. d. Wl Rhume i. Z. d. B 241,DE918,Katlenburg,B241,,1954,43.3,12.7,reinforced concrete,,1.8,2022,II,1,0,9,10.10387,51.68112
+BR-DE-021293,Brücke ü. d. Wl Flutmulde i. Z. d. B 241/,DE918,Katlenburg,B241,,1953,4.0,14.2,reinforced concrete,,2.3,2022,II,0,0,9,10.10688,51.68125
+BR-DE-021294,Brücke ü. d. Wl Mühlenbach i. Z. d. B 241/,DE918,Hammenstedt,B241,,1952,4.7,13.0,reinforced concrete,,2.2,2022,II,5,0,9,10.05477,51.69772
+BR-DE-021295,"B 444, Brücke über DB",DE91A,"Wehnserhorst, Kreis Peine",B444,,1996,51.9,14.8,prestressed concrete,,2.8,2023,II,0,0,9,10.25861,52.43736
+BR-DE-021296,"B 65, Brücke über Aue/",DE91A,Equord,B65,,1973,7.2,23.6,reinforced concrete,,1.1,2023,II,3,0,9,10.11578,52.30153
+BR-DE-021297,"BW 46, L 412 über A 2 im km 195,193 der A 2/",DE91A,Ambostel,L412,A 2,1998,122.9,12.8,prestressed concrete,,2.7,2021,II,4,1,9,10.15113,52.36112
+BR-DE-021298,"BW 48, K 63 über A 2 im km 194,568 der A 2/",DE91A,Röhrse,K63,A 2,1998,144.6,9.8,prestressed concrete,,2.7,2021,II,4,0,9,10.16022,52.36019
+BR-DE-021299,"BW 44a, A 2 über WL ""Seitengraben"" im km 195,414/Teilbauwerk Nord (Los 2.1a), RiFa Hannover",DE91A,Sievershausen,A2,,1999,2.2,21.0,reinforced concrete,,1.9,2021,II,3,0,9,10.14793,52.36145
+BR-DE-021300,"B 444, Fuß- u. Radwegbrücke über Schwarzwasser/B 444. Fuß- u. Radwegbrücke über Schwarzwasser",DE91A,Edemissen,,,1984,12.5,2.5,timber,,3.0,2024,,2,0,9,10.24932,52.37155
+BR-DE-021301,"B 444, Überführung Krankenhauszufahrt",DE91A,Peine,,B 444,1968,41.7,8.5,prestressed concrete,,2.2,2023,II,1,0,9,10.23309,52.30292
+BR-DE-021302,"B 65, Brücke über Schölke",DE91A,Berkum,B65,,1984,4.8,16.0,reinforced concrete,,1.7,2023,II,0,0,9,10.18513,52.30537
+BR-DE-021303,"B 444, Brücke über den Pisserbach/Teilbauwerk Westen, Bestand",DE91A,Handorf,B444,,1960,4.4,6.1,reinforced concrete,,2.2,2023,III,2,0,9,10.23257,52.2987
+BR-DE-021304,"B 65, oben B 444, Pei 11/TBW West, Rifa Hildesheim",DE91A,Peine,B444,B 65,1972,15.8,14.8,prestressed concrete,,2.2,2023,III,20,0,9,10.23294,52.3056
+BR-DE-021305,"BW 61, A 2 über die DB im km 189,482 der A 2/Teilbauwerk Süd, Rifa Berlin",DE91A,Peine,A2,,1998,17.5,19.0,prestressed concrete,,2.0,2021,II,0,0,9,10.22526,52.33964
+BR-DE-021306,"BW 63, A 2/Äste über B 444 im km 188,564 der A 2/Teilbauwerk Süd, Nebenfahrbahn A 2, Rifa Berlin",DE91A,Peine,A2,B 444,1998,27.4,9.7,prestressed concrete,,2.5,2021,III,24,0,9,10.23789,52.33693
+BR-DE-021307,"BW 67, K 69 über A 2 im km 186,258 der A 2/",DE91A,Essinghausen,K69,A 2,1997,115.4,11.8,prestressed concrete,,2.7,2021,II,6,0,9,10.27166,52.33611
+BR-DE-021308,"BW 68, Gem.-Str. ""Zum Holze"" ü. A 2 im km 185,619/",DE91A,Essinghausen,,A 2,1996,54.0,6.0,prestressed concrete,,2.7,2021,II,5,0,9,10.28098,52.33554
+BR-DE-021309,"BW 70, ""Twieholzweg"" über A 2 im km 184,585/",DE91A,Duttenstedt,,A 2,1997,56.9,6.0,prestressed concrete,,2.7,2021,II,1,0,9,10.29611,52.33516
+BR-DE-021310,"BW 72, K 71 über A 2 im km 183,190 der A 2/",DE91A,Meerdorf,K71,A 2,1995,48.2,11.6,prestressed concrete,,2.7,2021,II,2,0,9,10.31624,52.33738
+BR-DE-021311,"BW 59 N, A 2 über den ""Sundernweg"" im km 190,014/Teilbauwerk Süd, RiFa Berlin",DE91A,Peine,A2,G,1999,91.2,19.0,prestressed concrete,,2.8,2021,III,2,0,9,10.21867,52.34222
+BR-DE-021312,"BW 49, ""Röhrser Weg"" über A 2 im km 194,059/",DE91A,Röhrse,,A 2,1997,55.0,7.0,prestressed concrete,,2.0,2021,II,5,1,9,10.16754,52.35944
+BR-DE-021313,"BW 50, A 2 über WL ""Fuhse"" im km 193,524/BW 50, Teilbauwerk Süd, RiFa Berlin",DE91A,Röhrse,A2,,1999,137.0,18.8,prestressed concrete,,2.7,2021,III,4,0,9,10.17531,52.3587
+BR-DE-021314,"BW 52, A 2 über K 3 im km 193,126 der A 2/BW 52 S, Teilbauwerk Süd, RiFa Berlin",DE91A,Eixe,A2,K 3,1999,18.2,18.8,prestressed concrete,,2.3,2021,II,2,0,9,10.18094,52.35777
+BR-DE-021315,"BW 53, ""Zum Wendesser Moor"" über A 2 im km 192,566/",DE91A,Eixe,,A 2,1999,83.0,7.0,prestressed concrete,,2.7,2021,II,0,0,9,10.18844,52.35572
+BR-DE-021316,"BW 55, A 2 über ""Zum Querhoop"" im km 192,068/BW 55 S, Teilbauwerk Süd, RiFa Berlin",DE91A,Eixe,A2,G,1999,21.4,19.0,prestressed concrete,,2.8,2021,III,4,0,9,10.19449,52.35321
+BR-DE-021317,"B 444, Brücke über Schwarzwasser",DE91A,Edemissen,B444,,1953,4.5,10.6,reinforced concrete,,2.8,2023,III,2,0,9,10.24931,52.37152
+BR-DE-021318,"B 444, Brücke über DB, Pei 4/B 444, RF Hildesheim, westl. TBW",DE91A,Peine,B444,,1972,23.3,11.5,prestressed concrete,,2.9,2023,IV,0,0,9,10.21683,52.31983
+BR-DE-021319,"B 444, Brücke über L 412, Pei 2/RF Hildesheim, westliches Teilbauwerk",DE91A,Peine,B444,L 412,1972,61.0,11.0,prestressed concrete,,2.2,2023,IV,7,0,9,10.21867,52.32301
+BR-DE-021320,"B 444, Brücke über Fuhse, Pei 3/RF Hildesheim, westl. TBW",DE91A,Peine,B444,WiWeg.,1972,33.6,11.5,prestressed concrete,,2.7,2023,IV,0,0,9,10.21764,52.32123
+BR-DE-021321,"B 444, Brücke über Fußweg, Pei 1/B 444, Brücke über Fußweg - RiFa B65, Pei 1",DE91A,Peine,B444,G+R,1971,6.4,16.6,reinforced concrete,,2.2,2023,III,4,0,9,10.22014,52.32507
+BR-DE-021322,"B 444, Brücke über Madamenweg, Pei 6",DE91A,Peine,B444,G,1972,12.0,28.0,reinforced concrete,,2.2,2023,III,0,0,9,10.21599,52.31839
+BR-DE-021323,"B 65, Brücke über WW, Pei 14/B 65, Pei 14",DE91A,Peine,B65,WiWeg.,1976,6.2,21.0,reinforced concrete,,2.1,2023,II,13,0,9,10.21555,52.3085
+BR-DE-021324,"B 65, Brücke über Fuhse, PEI 13/Pei 13",DE91A,Peine,B65,,1977,18.0,13.6,prestressed concrete,,2.0,2023,II,2,0,9,10.2247,52.30575
+BR-DE-021325,"BW 64, A 2 über ""Ostrandstraße"" im km 187,717/",DE91A,Stederdorf,,A 2,1997,85.3,14.0,prestressed concrete,,2.7,2021,II,4,0,9,10.2503,52.33658
+BR-DE-021326,"BW 64a, K 75 über A 2/Äste im km 186,969 der A 2/",DE91A,Peine-Ost,K75,A 2,1996,68.3,15.0,prestressed concrete,,2.7,2021,II,1,0,9,10.26127,52.33664
+BR-DE-021327,"BW 68a, A 2 über WL ""Twieholz"" im km 185,367/Teilbauwerk Nord, Rifa Hannover",DE91A,Essinghausen,A2,,1997,2.2,19.0,reinforced concrete,,1.6,2021,II,2,0,9,10.28466,52.33533
+BR-DE-021328,"BW 68b, A 2 über WL ""Wellengraben"" im km 184,914/Teilbauwerk Nord, Rifa Hannover",DE91A,Essinghausen,A2,,1997,5.6,19.0,reinforced concrete,,2.8,2021,II,2,0,9,10.29129,52.33504
+BR-DE-021329,"BW 70a, A 2 über Graben im km 184,513/Teilbbauwerk Süd, Rifa Berlin",DE91A,Duttenstedt,A2,,1997,2.2,19.0,reinforced concrete,,1.8,2021,II,3,0,9,10.29716,52.33522
+BR-DE-021330,"BW 70b, A 2 über ""Meerdorfer Bach"" im km 184,244/Teilbauwerk Süd, Rifa Berlin",DE91A,Duttenstedt,A2,,1997,3.4,18.5,reinforced concrete,,2.0,2021,II,0,0,9,10.30105,52.33561
+BR-DE-021331,"BW 75, A 2 über K 70 im km 179,762 der A 2/Teilbauwerk Süd, Rifa Berlin",DE91A,Rüper,A2,K 70,1996,19.8,20.2,reinforced concrete,,2.3,2021,II,4,0,9,10.3661,52.33945
+BR-DE-021332,"BW 77: A 2, Rifa Berlin ü. Wi.-Weg im km 178,899/",DE91A,Wendeburg,A2,WiWeg.,1997,16.0,18.8,prestressed concrete,,2.4,2021,II,2,0,9,10.37873,52.33892
+BR-DE-021333,"BW 79, A 2 über L 321 im km 177,825 der A 2/Teilbauwerk Süd, Rifa Berlin",DE91A,Wendeburg,A2,L 321,1997,13.2,18.8,prestressed concrete,,2.3,2021,II,1,0,9,10.39433,52.33763
+BR-DE-021334,"BW 80, A 2 über WL ""Aue"" im km 177,586/Teilbauwerk Süd, Rifa Berlin",DE91A,Wendeburg,A2,Forstw.,1998,95.0,18.8,prestressed concrete,,2.4,2021,III,1,0,9,10.39784,52.33734
+BR-DE-021335,"BW 81, A 2 über DB im km 177,469/Teilbauwerk Süd, Rifa Berlin",DE91A,Wendeburg,A2,,1997,7.2,18.8,reinforced concrete,,2.4,2021,II,3,0,9,10.39953,52.3372
+BR-DE-021336,"BW 82, A 2 über Wi.-Weg im km 177,156 der A 2/Teilbauwerk Süd, Rifa Berlin",DE91A,Wendeburg,A2,WiWeg.,1997,15.7,18.8,reinforced concrete,,2.3,2021,II,1,0,9,10.40406,52.33681
+BR-DE-021337,"BW 73, A 2 über WL ""Schneegraben"" im km 181,610/Teilbauwerk Süd, Rifa Berlin",DE91A,Rüper,A2,,1997,16.0,18.6,reinforced concrete,,2.3,2021,II,2,0,9,10.33904,52.33991
+BR-DE-021338,"BW 78, A 2 über WL ""Vorflutgraben"" im km 178,095/",DE91A,Wendeburg,A2,,1997,2.2,56.8,reinforced concrete,,2.0,2021,II,1,0,9,10.39042,52.33796
+BR-DE-021339,"BW 76, A 2 über WL ""Vorflutgraben"" im km 179,205/",DE91A,Wendeburg,A2,,1996,2.2,46.5,reinforced concrete,,1.9,2021,II,3,0,9,10.37426,52.33917
+BR-DE-021340,"BW 74, A 2 ü. ""Zweidorferholzgraben"" im km 180,328/Teilbauwerk Süd, beide Rifa der A 2",DE91A,Rüper,A2,,1997,2.2,108.0,reinforced concrete,,2.5,2021,II,4,1,9,10.35777,52.33971
+BR-DE-021341,"BW 77: A 2, Rifa Duisburg ü. Wi.-Weg im km 178,899/",DE91A,Wendeburg,A2,WiWeg.,1997,16.0,18.8,prestressed concrete,,1.9,2021,II,2,0,9,10.37873,52.33892
+BR-DE-021342,"B 1, Brücke über Pisserbach/Gewölbeverbreiterung Südosten",DE91A,Vechelde,B1,,1958,3.4,4.5,reinforced concrete,,1.8,2023,III,1,0,9,10.30402,52.24591
+BR-DE-021343,"B 1 (neu), WW über B 1, VED 2/VED 2",DE91A,Vechelde,,B 1,2008,37.5,6.0,prestressed concrete,,1.5,2020,I,0,0,9,10.3634,52.26526
+BR-DE-021344,"B 1 (neu), K 21 über B 1, VED 3/BW VED 3, Überführung K 21 in km .. über B 1 (neu)",DE91A,Vechelde,K21,B 1,2009,46.3,12.2,reinforced concrete,,2.2,2020,I,0,0,9,10.36775,52.26533
+BR-DE-021345,"VED 4, B 1 (neu) in km 8+001,662 über Wl. Aue/VED 4 Unterführung der Aue",DE91A,Vechelde,B1,,2008,17.7,11.5,prestressed concrete,,2.0,2020,I,0,0,9,10.37827,52.26538
+BR-DE-021346,"VED 5, B 1 (neu) in km 8+331,293 über L 475 in km/VED 5",DE91A,Vechelde,B1,L 475,2009,40.6,11.5,reinforced concrete,,2.3,2020,I,1,0,9,10.38268,52.26442
+BR-DE-021347,brug 482 Bortfeld,DE91A,,,waterway,,,,,,,,,0,0,9,10.39599,52.29118
+BR-DE-021348,brug 481 Bortfeld,DE91A,,,waterway,,,,,,,,,0,0,9,10.39509,52.2954
+BR-DE-021349,spoorbrug 488 Broistedt-Gross Gleidingen,DE91A,,,waterway,,,,,,,,,0,0,9,10.41813,52.22503
+BR-DE-021350,spoorbrug 487 Vechelde-Gross Gleidingen,DE91A,,,waterway,,,,,,,,,0,0,9,10.41693,52.22769
+BR-DE-021351,brug 486 Sonnenberg-Gleidingen,DE91A,,,waterway,,,,,,,,,2,0,9,10.41294,52.23644
+BR-DE-021352,brug 484 Vechelde-Denstorf,DE91A,,,waterway,,,,,,,,,1,0,9,10.40363,52.25804
+BR-DE-021353,brug 485 Denstorf,DE91A,,,waterway,,,,,,,,,0,0,9,10.40551,52.25194
+BR-DE-021354,brug 483 Vechelde-Wedtlenstedt,DE91A,,,waterway,,,,,,,,,1,0,9,10.39929,52.27676
+BR-DE-021355,spoorbrug 339 Peine-Vechelde,DE91A,,,waterway,,,,,,,,,0,0,9,10.282,52.30768
+BR-DE-021356,spoorbrug 335 Peine-Ilsede,DE91A,,,waterway,,,,,,,,,0,0,9,10.22982,52.30464
+BR-DE-021357,brug 332 Vöhrum-Berkum,DE91A,,,waterway,,,,,,,,,0,0,9,10.19222,52.31382
+BR-DE-021358,brug 330 Vöhrum-Rosenthal,DE91A,,,waterway,,,,,,,,,0,0,9,10.1697,52.31768
+BR-DE-021359,brug 331 Vöhrum-Rosenthal,DE91A,,,waterway,,,,,,,,,0,0,9,10.17686,52.31676
+BR-DE-021360,brug 405 Sophienthal Spannweg,DE91A,,,waterway,,,,,,,,,0,0,9,10.35372,52.30616
+BR-DE-021361,brug 406 Wendezelle,DE91A,,,waterway,,,,,,,,,0,0,9,10.38097,52.30753
+BR-DE-021362,brug 407 Wendezelle-Bortfeld,DE91A,,,waterway,,,,,,,,,2,0,9,10.40521,52.30873
+BR-DE-021363,brug 326 Hämelerwald-Equord,DE91A,,,waterway,,,,,,,,,0,0,9,10.11365,52.31125
+BR-DE-021364,brug 401 Peine-Woltorf,DE91A,,,waterway,,,,,,,,,9,0,9,10.29295,52.30834
+BR-DE-021365,brug 402 Woltorf,DE91A,,,waterway,,,,,,,,,0,0,9,10.3032,52.30897
+BR-DE-021366,brug 403 Woltorf Meerdorfer Strasse,DE91A,,,waterway,,,,,,,,,10,0,9,10.31518,52.30844
+BR-DE-021367,brug 404 Sophienthal-Fürstenau,DE91A,,,waterway,,,,,,,,,5,0,9,10.32977,52.30711
+BR-DE-021368,brug 334A/B Peine Rosenthaler Landstrasse,DE91A,,,waterway,,,,,,,,,0,0,9,10.21355,52.30747
+BR-DE-021369,voetbrug 336C Peine Hoher Weg,DE91A,,,waterway,,,,,,,,,1,0,9,10.23982,52.30516
+BR-DE-021370,brug 336A/B Peine Ilseder Strasse,DE91A,,,waterway,,,,,,,,,6,0,9,10.23291,52.30474
+BR-DE-021371,brug 337 Peine-Dungelbeck,DE91A,,,waterway,,,,,,,,,0,0,9,10.25368,52.306
+BR-DE-021372,brug 338 Peine-Dungelbeck,DE91A,,,waterway,,,,,,,,,1,0,9,10.27655,52.3074
+BR-DE-021373,brug 328 Schwicheldt,DE91A,,,waterway,,,,,,,,,0,0,9,10.14583,52.31343
+BR-DE-021374,brug 329 Schwicheldt,DE91A,,,waterway,,,,,,,,,0,0,9,10.15167,52.31537
+BR-DE-021375,brug 325 Mehrum-Kraftwerk,DE91A,,,waterway,,,,,,,,,0,0,9,10.09365,52.31078
+BR-DE-021376,"A 39, über (verlegte !) B 1, CRE 8/Richtungsfahrbahn Wolfsburg",DE91B,BS-Cremlingen,A39,B 1,2005,36.7,14.7,prestressed concrete,restriction for heavy traffic,2.4,2021,I,3,0,9,10.65744,52.25545
+BR-DE-021377,"A 39, WW über A 39, CRE 9/Wirtschaftsweg Cre 9",DE91B,BS-Cremlingen,,A 39,2005,36.8,4.5,prestressed concrete,,2.4,2021,I,3,0,9,10.64976,52.25427
+BR-DE-021378,"Cre 11 - A 39 in km 163,852 unter B 1 in km 8,522/",DE91B,Cremlingen,K140,A 39,2004,67.6,13.2,prestressed concrete,restriction for heavy traffic,2.3,2021,II,6,1,9,10.63536,52.2518
+BR-DE-021379,"CRE 12, A 39 unter Wildwechselbrücke in km 165,563/",DE91B,BS-Cremlingen,,A 39,2006,38.0,20.0,reinforced concrete,,2.2,2021,I,0,0,9,10.61144,52.24723
+BR-DE-021380,"CRE 13, A 39 in km 166,308 über L 625 in km 6,205/Richtungsfahrbahn Braunschweig",DE91B,Schöppenstedt,A39,L 625,2004,53.4,14.7,prestressed concrete,restriction for heavy traffic,2.2,2021,III,9,0,9,10.60061,52.24696
+BR-DE-021381,CRE 10 - Weg (Siloweg) über A 39/,DE91B,BS-Cremlingen,,A 39,2008,41.5,5.0,reinforced concrete,,2.2,2021,I,1,0,9,10.64132,52.25292
+BR-DE-021382,"CRE 1a, A 39 in km 155,659 unter L 633 in km 10,29/",DE91B,BS-Wohld,L633,A 39,2006,49.0,11.8,prestressed concrete,,2.7,2021,I,3,0,9,10.72035,52.29598
+BR-DE-021383,"CRE 1b, A 39 unter Wildwechselbrücke in km 156,993/",DE91B,Schandelah,,A 39,2007,38.8,40.0,reinforced concrete,,1.9,2021,,2,0,9,10.71305,52.28487
+BR-DE-021384,"CRE 2, A 39 über Wirtschaftsweg/Teilbauwerk Ost, Rifa Wolfsburg",DE91B,Schandelah,A39,WiWeg.,2007,15.0,14.1,reinforced concrete,restriction for heavy traffic,2.2,2021,I,1,0,9,10.70643,52.2763
+BR-DE-021385,"CRE 4 - A 39 unter K 637 in km 44,342/",DE91B,Schandelah,K637,A 39,2008,40.8,11.8,prestressed concrete,restriction for heavy traffic,2.3,2021,I,3,1,9,10.69628,52.26726
+BR-DE-021386,"CRE 5 - A 39 über Wl. Sandbach/TBW 1, Nordwestlich, RiFa Braunschweig",DE91B,Schandelah,A39,,2007,16.2,14.4,reinforced concrete,restriction for heavy traffic,1.9,2021,I,1,0,9,10.69351,52.26553
+BR-DE-021387,"CRE 6 - A 39 über K 147 in km 160,257/TBW 1, Nordwest, RiFa Braunschweig",DE91B,Schandelah,A39,K 147,2006,20.7,14.4,prestressed concrete,restriction for heavy traffic,2.0,2021,I,1,0,9,10.68529,52.26158
+BR-DE-021388,CRE 7 - Landschaftsbrücke über BAB 39 und K 631/Landschaftsbrücke CRE 7,DE91B,BS-Cremlingen,,A 39,2007,52.0,59.9,reinforced concrete,,2.4,2021,I,0,0,9,10.67138,52.25766
+BR-DE-021389,"Z1^- Brücke ü. WL Innerste i. Z. d. A 39 km 202,888/Rifa Kassel",DE91B,Binder,A39,,1971,220.5,13.0,prestressed concrete,,2.9,2022,V,0,0,9,10.18255,52.10168
+BR-DE-021390,"BW Z 3, Brücke ü. Gem.-weg i. Z. d. A 39 km 202,563/Westseite, RiFa BAB 7",DE91B,Wartjenstedt,A39,Sonstige Straße,1960,7.0,14.7,reinforced concrete,,2.4,2022,III,3,0,9,10.18357,52.10453
+BR-DE-021391,"B 6 - km 18,373 - G 8 - Überführung der K 77/***",DE91B,OT Wartjenstedt,K77,B 6,1961,50.6,9.0,prestressed concrete,,2.5,2022,V,0,0,9,10.18048,52.10736
+BR-DE-021392,"BW Z 4, Brücke ü. d. B6 i. Z. d. BAB A39 km 202,369/Z 4´ Unterführung der B 6",DE91B,Wartjenstedt,A39,B 6,1974,43.2,14.7,prestressed concrete,,2.5,2020,V,3,0,9,10.18463,52.10614
+BR-DE-021393,"BW Z 5, Brücke ü. d. A 39 in km 202,157 i. Z. d. K 77/",DE91B,Wartjenstedt,K77,A 39,1961,34.4,10.0,prestressed concrete,,3.0,2022,V,0,0,9,10.18612,52.10781
+BR-DE-021394,"B 6 - km 19,190 - G 6 - Überführung einer Gem.-Str/***",DE91B,OT Wartjenstedt,,B 6,1962,36.2,6.5,prestressed concrete,,2.9,2022,III,1,0,9,10.19054,52.1036
+BR-DE-021395,"BW Z 6, Brücke ü. d. K 76 i. Z. d. A 39 km 201,495/Tbw West, Rifa BAB A7",DE91B,Wartjenstedt,A39,K 76,1961,12.2,14.1,reinforced concrete,,2.4,2019,III,1,0,9,10.19269,52.11214
+BR-DE-021396,"Li 1, Brücke ü. d. L 474 i. Z. d. A 39 km 199,010/Tbw Nord, Rifa BAB A7",DE91B,Westerlinde,A39,L 474,1987,29.1,13.6,prestressed concrete,,2.4,2022,II,3,0,9,10.22548,52.12037
+BR-DE-021397,"BW Li 2, Brücke ü. d. A 39 km 198,239 i. Z. d. L 474/",DE91B,Westerlinde,L474,A 39,1988,66.0,11.8,prestressed concrete,,2.5,2022,II,2,0,9,10.23358,52.12495
+BR-DE-021398,"B 6 - km 19,669 - G 7 neu - Überführung der K 77/BW G7 - Überführung der K 77",DE91B,Wartjenstedt,K77,B 6,2013,53.3,10.2,reinforced concrete,,1.9,2024,I,1,0,9,10.19711,52.10212
+BR-DE-021399,"OD 1, Uf. L 495 unter BAB A 36 in km 12,200/TBW Westen, Rifa Bad Harzburg",DE91B,Adersheim,A36,L 495,1992,43.0,14.7,prestressed concrete,,2.8,2021,II,24,0,9,10.49188,52.13624
+BR-DE-021400,"OD 1b, Unterführung Wi.-Weg u. A 36 in km 12,438/TBW West, Rifa Bad Harzburg",DE91B,Adersheim,A36,WiWeg.,1992,7.0,13.5,reinforced concrete,,2.0,2021,II,0,0,9,10.49079,52.13422
+BR-DE-021401,"OD 2, Unterführung Wi.-Weg unter A 36 in km 13,416/TBW Westen, Rifa Bad Harzburg",DE91B,Leinde,A36,WiWeg.,1992,7.8,13.0,reinforced concrete,,1.9,2021,II,0,0,9,10.48679,52.12579
+BR-DE-021402,"OD 3, Unterführung Wi.-Weg unter A 36 in km 14,257/TBW West, Rifa Bad Harzburg",DE91B,Cramme,A36,WiWeg.,1992,9.0,13.5,reinforced concrete,,2.0,2021,II,2,0,9,10.48663,52.11826
+BR-DE-021403,"OD 4, Wirtschaftsweg über BAB A 36 in km 15,121/""Mühlenweg""",DE91B,Cramme,,A 36,1993,48.4,6.0,prestressed concrete,,2.2,2021,II,0,0,9,10.48836,52.11058
+BR-DE-021404,"OD 2a, Uf. Wildwechsel BAB A 36 in km 13,748/TWB Westen, Rifa Bad Harzburg",DE91B,Cramme,A36,,1993,6.1,13.5,reinforced concrete,,2.0,2021,II,0,0,9,10.48635,52.12283
+BR-DE-021405,"WF 10, Uf. der K 68 im Zuge der A 36 in km 9,023/TBW Nordwesten, Rifa Bad Harzburg",DE91B,Fümmelse,A36,K 68,1980,23.0,13.2,reinforced concrete,,2.3,2021,IV,3,0,9,10.49452,52.16434
+BR-DE-021406,"WF 11, A 36 in km 9,596 über Graben u. Forstweg/TBW Westen, Rifa Bad Harzburg",DE91B,Fümmelse,A36,Forstw.,1980,20.1,13.2,prestressed concrete,,2.4,2021,IV,0,0,9,10.49181,52.15948
+BR-DE-021407,"WF 9, A 36 in km 8,462 über L 614 in km 3,666/TBW West, Rifa Bad Harzburg",DE91B,Fümmelse,A36,L 614,1977,15.4,13.2,reinforced concrete,,2.5,2021,III,0,0,9,10.4985,52.16875
+BR-DE-021408,"OD 0, Uf. WL. Breite Riede, BAB A 36 in km 11,531/",DE91B,Fümmelse,A36,,1982,3.3,41.6,steel,,1.2,2021,III,2,0,9,10.49344,52.14232
+BR-DE-021409,"OD 1a, Uf. Wirtschaftsweg, BAB A 36 in km 11,833/TBW West, Rifa Bad Harzburg",DE91B,Adersheim,A36,WiWeg.,1982,7.8,15.0,reinforced concrete,,2.4,2021,III,3,0,9,10.49299,52.13946
+BR-DE-021410,"WF 13, BAB A 36 in km 10,430 über K 90/TBW Ost, Rifa Braunschweig",DE91B,Wolfenbüttel,A36,K 90,1982,38.3,14.7,prestressed concrete,,2.4,2021,III,4,0,9,10.49192,52.15204
+BR-DE-021411,B 79 über die Altenau,DE91B,Wendessen,B79,,1967,5.8,13.0,reinforced concrete,,2.1,2024,II,3,0,9,10.5916,52.15154
+BR-DE-021412,"WF 6, BAB A 36 in km 6,273 über K 66/TBW Nordwesten, Rifa Bad Harzburg",DE91B,Stöckheim,A36,K 66,1977,18.8,13.2,prestressed concrete,,2.7,2021,III,2,0,9,10.51446,52.18577
+BR-DE-021413,"WF 5, Uf. d. WL ""Oker"" i. Z. d. A 36 in km 5,645/Südost, Rifa Braunschweig",DE91B,Stöckheim,A36,WiWeg.,1980,245.7,13.2,prestressed concrete,,3.0,2022,V,2,0,9,10.51907,52.19073
+BR-DE-021414,"WF 7, Uf. DB-Gleis i. Z. d. BAB A 36 in km 6,659/TBW Nordwesten, Rifa Bad Harzburg",DE91B,Stöckheim,A36,WiWeg.,1980,36.8,13.2,prestressed concrete,,2.7,2021,IV,2,0,9,10.51162,52.1827
+BR-DE-021415,"WF 8, A 36 in km 7,304 über L 615 in km 1,820/TBW Nordwesten, Rifa Bad Harzburg",DE91B,Stöckheim,A36,L 615,1978,21.1,14.7,prestressed concrete,,2.8,2021,IV,6,0,9,10.507,52.17772
+BR-DE-021416,"B 6 - km 0,594 - Unterführung der DB-Strecke/",DE91B,Haverlah,B6,,1961,10.8,17.5,reinforced concrete,,2.3,2024,III,0,0,9,10.28006,52.06156
+BR-DE-021417,"B 6 - km 23,750 - Brücke über den WL Hengstebach/",DE91B,Baddeckenstedt,B6,,1825,4.0,11.2,stone,,2.9,2023,V,2,0,9,10.24304,52.08478
+BR-DE-021418,"B 6 - km 22,247 - Brücke über den WL Oelberbach/",DE91B,Oelber am weißen Wege,B6,,1978,3.0,17.0,reinforced concrete,,2.3,2023,II,5,0,9,10.22385,52.09086
+BR-DE-021419,"B 6 - km 2,381 - Hav II - Überführung eines W-Weg/***",DE91B,Haverlah,,B 6,1983,59.2,6.0,prestressed concrete,,2.3,2022,III,1,0,9,10.30686,52.06056
+BR-DE-021420,"B 6 - km 1,868 - Hav 1 - Überführung der K 47/",DE91B,Haverlah,K47,B 6,1983,65.5,10.0,prestressed concrete,,2.7,2022,I,0,0,9,10.29853,52.06087
+BR-DE-021421,"OD 5, Uf. Wirtschaftsweg BAB A 36 in km 17,345/TBW West, Rifa Bad Harzburg",DE91B,Groß Flöthe,A36,WiWeg.,1991,7.8,13.5,reinforced concrete,,2.2,2021,II,1,0,9,10.49499,52.09102
+BR-DE-021422,"OD 6, Uf. Wirtschaftsweg, BAB A 36 in km 17,855/TBW West, Rifa Bad Harzburg",DE91B,Klein Flöthe,A36,WiWeg.,1991,7.9,13.5,reinforced concrete,,2.2,2021,II,0,0,9,10.49655,52.08654
+BR-DE-021423,"B 6 - km 5,304 - Unterführung eines Wirtschaftsweg/",DE91B,Haverlah,B6,WiWeg.,1961,7.8,17.5,reinforced concrete,,3.0,2022,III,1,0,9,10.34097,52.0486
+BR-DE-021424,"B 6 - km 4,725 - Überführung einer Gemeindestraße/",DE91B,Haverlah,,B 6,1964,43.5,7.5,prestressed concrete,,2.9,2022,V,1,0,9,10.33561,52.0533
+BR-DE-021425,"B 82 - km 27,295 - Brücke ü. d. Steinfeld der Oker/***",DE91B,Schladen / OT Isingerode,B82,,1930,5.4,10.2,stone,,2.3,2021,IV,0,0,9,10.56453,52.02194
+BR-DE-021426,"B 82 - km 26,752 - Brücke über den WL Eckergraben/***",DE91B,Schladen / OT Isingerode,B82,,1900,8.3,10.0,stone,,2.8,2022,III,1,0,9,10.5724,52.02275
+BR-DE-021427,"B 82 - km 24,385 - Brücke über den WL Kanal-Ilse/***",DE91B,Hornburg,B82,,1993,18.5,12.1,prestressed concrete,,2.5,2022,II,3,0,9,10.60043,52.02996
+BR-DE-021428,"OD 7, Üf. L 512 in km 7,515 ü. A 36 in km 19,084/",DE91B,Klein Flöthe,L512,A 36,1992,49.0,14.5,prestressed concrete,,2.4,2021,II,3,0,9,10.49956,52.07565
+BR-DE-021429,"B 82 - km 16,809 - Brücke über den WL Mühlen-Ilse/***",DE91B,Hornburg,B82,,1970,4.5,12.0,steel,,2.5,2023,II,0,0,9,10.61175,52.04146
+BR-DE-021430,"B 82 - km 1,010 - Überführung eines W-Wegs/",DE91B,Schladen,,B 82,1988,40.0,6.0,prestressed concrete,,2.4,2022,I,8,0,9,10.53531,52.02797
+BR-DE-021431,"B 82 - km 16,554 - Brücke über den WL Schiffgraben/***",DE91B,Hornburg,B82,,1957,6.2,11.1,reinforced concrete,,2.7,2022,III,1,0,9,10.61334,52.04366
+BR-DE-021432,"Schla 1, Üf. der B 82 km 0,081 über A 36 km 24,87/",DE91B,Schladen,B82,A 36,1986,40.0,16.8,prestressed concrete,,2.4,2021,III,21,0,9,10.52241,52.02581
+BR-DE-021433,"Schla 2, ""Vockelahweg"" ü. BAB A 36 in km 25,291/",DE91B,Schladen,,A 36,1987,41.7,5.0,prestressed concrete,,2.4,2021,II,0,0,9,10.5252,52.02244
+BR-DE-021434,"Schla 2a, ""Sandbergweg"" ü. BAB A 36 in km 25,745/",DE91B,Schladen,,A 36,1986,35.8,6.0,prestressed concrete,,2.3,2021,II,0,0,9,10.52853,52.01891
+BR-DE-021435,"Schla 3, ""Wasserweg"" über BAB A 36 in km 26,178/",DE91B,Schladen,,A 36,1986,40.0,9.0,prestressed concrete,,2.3,2021,II,0,0,9,10.53197,52.01564
+BR-DE-021436,"Schla 3a, BAB A 36 über Graben in km 26,089/Teilbauwerk Osten (RiFa Braunschweig)",DE91B,Schladen,A36,,1985,3.4,13.1,reinforced concrete,,1.6,2021,II,0,0,9,10.53124,52.01632
+BR-DE-021437,"Schla 3c, BAB A 36 über WL Ahlerbach in km 26,897/",DE91B,Schladen,A36,,1985,3.0,30.5,reinforced concrete,,2.2,2021,II,0,0,9,10.53803,52.01037
+BR-DE-021438,"Schla 4, Uf. WL Wedde/Wirtschaftsweg u. BAB A 36/Teilbauwerk Nordosten, RiFa Brauschweig",DE91B,Schladen,A36,WiWeg.,1986,14.3,13.2,reinforced concrete,,2.7,2021,II,0,0,9,10.54094,52.00784
+BR-DE-021439,"Schla 5, A 36 in km 27,479 über B 82 in km 0,105/TBW Nordosten, Rifa Braunschweig",DE91B,Schladen,A36,B 82,1986,28.6,14.7,prestressed concrete,,2.0,2021,III,1,0,9,10.54293,52.0061
+BR-DE-021440,"OD 8, BAB A 36 über Wirtschaftsweg in km 19,727/Ost, Rifa Braunschweig",DE91B,Klein Flöthe,A36,WiWeg.,1992,8.0,13.0,reinforced concrete,,2.3,2021,II,0,0,9,10.50101,52.06994
+BR-DE-021441,"Schla 0, Uf. Wirtschaftsweg u. A 36 in km 24,570/",DE91B,Schladen,A36,WiWeg.,1992,7.9,28.0,reinforced concrete,,2.0,2021,II,2,0,9,10.52059,52.02826
+BR-DE-021442,"OD 11, Uf. Wirtschaftsweg im Zuge der BAB A 36/Ost, Rifa Braunschweig",DE91B,Schladen,A36,WiWeg.,1994,8.8,14.0,reinforced concrete,,2.1,2021,II,1,0,9,10.51678,52.03404
+BR-DE-021443,"OD 9 Uf. der K83 i. Z. d. BAB A 36 in km 21,780/Ost, Rifa Braunschweig",DE91B,Klein Flöthe,A36,K 83,1994,66.0,13.7,prestressed concrete,,2.3,2021,II,3,0,9,10.50732,52.05191
+BR-DE-021444,"OD 9a, Überführung Wildwechsel ü. BAB A 36/in km 20,498",DE91B,Klein Flöthe,,A 36,1994,48.0,10.4,reinforced concrete,,2.3,2021,,0,0,9,10.50303,52.06312
+BR-DE-021445,"OD 10, ""Warnetalbrücke"" Üf. A 36 in km 22,900/Ost, Rifa Braunschweig",DE91B,Schladen,A36,WiWeg.,1994,123.0,14.4,prestressed concrete,,2.4,2021,III,2,0,9,10.51181,52.04263
+BR-DE-021446,"B 82 - km 1,182 - BW82/2 - Überführung der L 615/***",DE91B,Schladen,L615,B 82,2001,51.0,11.5,prestressed concrete,,2.4,2024,I,0,0,9,10.53776,52.02834
+BR-DE-021447,"B 82 - km 1,815 - BW82/3 - Brücke über den WL Oker/",DE91B,Schladen,B82,WiWeg.,2001,349.0,13.1,prestressed concrete,,2.4,2024,II,0,0,9,10.54488,52.02839
+BR-DE-021448,"B 82 - km 2,225 - BW82/4 - Unterführung DB-Strecke/***",DE91B,Schladen,B82,WiWeg.,2001,71.6,11.5,prestressed concrete,,2.3,2024,II,0,0,9,10.55226,52.02663
+BR-DE-021449,"Schla 3a1 entlang liegend d. BAB A 36 in km 26,127/",DE91B,Schladen,,,1985,3.1,5.0,reinforced concrete,,2.3,2021,IV,0,0,9,10.53152,52.01605
+BR-DE-021450,B 79 über den Schiffgraben,DE91B,Mattierzoll,B79,,1824,3.9,10.3,reinforced concrete,,2.2,2024,II,0,0,9,10.75972,52.05039
+BR-DE-021451,"B 243 - km 9,742 - Gi 5 - UF einer Gemeindestraße/Teilbauwerk 1: TBW Südwest - RiFa Osterode",DE91C,Gittelde,B243,G,1967,7.2,12.7,reinforced concrete,,2.8,2023,III,0,0,9,10.19244,51.80142
+BR-DE-021452,"B 243 - km 10,062 - Gi 4 - UF der DB-Strecke/Seesen - Herzberg",DE91C,Gittelde,B243,,1968,20.4,17.5,prestressed concrete,,2.6,2021,IV,1,0,9,10.1952,51.79917
+BR-DE-021453,"B 243 - km 8,988 - Gi 6 - UF einer Gemeindestraße/",DE91C,Gittelde,B243,G,1967,20.9,17.5,prestressed concrete,,3.0,2023,IV,0,0,9,10.18776,51.80732
+BR-DE-021454,"B 242 - km 5,428 - Unterführung Eisensteinstollen/",DE91C,Bad Grund,B242,,1990,18.0,9.0,prestressed concrete,,2.5,2023,II,1,0,9,10.25136,51.81674
+BR-DE-021455,"B 241 - km 12,232 - Brücke über den WL Mühlenbach/",DE91C,Dorste,B241,,1954,5.3,10.2,reinforced concrete,,2.7,2018,II,0,0,9,10.15282,51.69999
+BR-DE-021456,"B 241 - km 13,475 - Brücke über WL Feldnickesbach/",DE91C,Dorste,B241,,1964,2.2,11.2,reinforced concrete,,2.2,2024,II,0,0,9,10.16494,51.70721
+BR-DE-021457,"B 241 - km 30,578 - O 18 - ÜF einer Gemeindestraße/",DE91C,Osterode,,B 241,1978,44.0,10.5,prestressed concrete,,2.3,2021,II,4,0,9,10.26263,51.72885
+BR-DE-021458,"B 243 - km 22,400 - O 1 - UF der K 27 (LK OHA)/TBW 1 OST - RiFa Osterode",DE91C,Osterode,B243,K 427,1972,20.0,13.0,prestressed concrete,,2.7,2023,III,6,0,9,10.27632,51.71007
+BR-DE-021459,"B 241 - km 20,367 - O 12 - Unterführung der B 243/",DE91C,Osterode,B241,B 243,1972,64.0,18.0,prestressed concrete,,2.9,2023,IV,18,0,9,10.25804,51.72026
+BR-DE-021460,"B 243 - km 19,307 - O 6 - UF einer Gemeindestraße/",DE91C,Osterode,B243,G,1973,57.5,18.0,prestressed concrete,,2.4,2023,IV,1,0,9,10.24169,51.72645
+BR-DE-021461,"B 243 - km 19,656 - O 5 - Unterführung der B 241/",DE91C,Osterode,B243,B 241,1974,51.3,18.1,prestressed concrete,,3.0,2021,III,8,0,9,10.24524,51.72423
+BR-DE-021462,"B 243 - km 19,909 - O 4 - UF einer Gemeindestraße/",DE91C,Osterode,B243,G,1972,38.1,21.7,prestressed concrete,,2.5,2021,V,2,0,9,10.24839,51.72337
+BR-DE-021463,"B 243 - km 20,244 - O 3 - UF einer Gemeindestraße/",DE91C,Osterode,B243,G,1972,14.6,18.2,reinforced concrete,,3.0,2023,III,0,0,9,10.25305,51.72226
+BR-DE-021464,"B 243 - km 20,502 - O 2 - Gehwegunterführung/TBW 1 - Fußgängertunnel",DE91C,Osterode,B243,Gehweg,1974,5.6,21.2,reinforced concrete,,2.3,2018,III,2,0,9,10.25616,51.721
+BR-DE-021465,"B 241 - km 20,610 - O 13/14 - UF einer Gemeindestr/",DE91C,Osterode,B241,G,1972,238.0,17.8,prestressed concrete,,3.5,2021,V,0,0,9,10.25844,51.72236
+BR-DE-021466,"B 241 - km 21,178 - O 16 - Brücke über WL Söse/TBW 1 WEST - RiFa Osterode (B 243)",DE91C,Osterode am Harz,B241,,1971,15.0,11.8,reinforced concrete,,3.0,2023,IV,10,0,9,10.26202,51.72689
+BR-DE-021467,"B 498 - km 2,442 - Brücke über einen Fabrikgraben/",DE91C,Scheerenberg,B498,,1960,2.7,14.3,reinforced concrete,,2.5,2024,II,1,0,9,10.28857,51.72941
+BR-DE-021468,"B 241 - km 20,923 - O 15 - ÜF einer Gemeindestraße/***",DE91C,Osterode am Harz,,B 241,1971,31.2,10.0,reinforced concrete,,2.8,2022,II,1,0,9,10.26047,51.72482
+BR-DE-021469,"B 243 - km 16,445 - Las4 - UF einer Gemeindestraße/",DE91C,Lasfelde,B243,G,1969,23.2,17.8,reinforced concrete,,2.7,2021,III,1,0,9,10.22382,51.74853
+BR-DE-021470,"B 243 - km 17,011 - Las3 - UF einer Gemeindestraße/",DE91C,Lasfelde,B243,G,1968,14.7,17.9,prestressed concrete,,2.4,2023,III,1,0,9,10.22879,51.74455
+BR-DE-021471,"B 243 - km 17,489 - Las2 - UF einer Gemeindestraße/",DE91C,Petershütte,B243,G,1969,33.2,18.4,prestressed concrete,,2.5,2023,III,1,0,9,10.23008,51.74039
+BR-DE-021472,"B 241 - km 28,910 - Ler 1 - UF eines Geh-/Radweges/",DE91C,Lerbach,B241,G+R,1967,7.1,30.8,reinforced concrete,,2.3,2023,III,1,0,9,10.27728,51.7391
+BR-DE-021473,"B 243 - km 15,749 - Las 5 - UF einer Gemeindestr./",DE91C,Lasfelde,B243,G,1969,7.3,17.5,reinforced concrete,,2.7,2021,III,0,0,9,10.21709,51.75312
+BR-DE-021474,"B 243 - km 15,082 - Ba 1 - UF der K 21 (LK OHA)/",DE91C,Lasfelde,B243,K 421,1967,18.6,17.5,prestressed concrete,,2.4,2023,III,5,1,9,10.2143,51.75841
+BR-DE-021475,"B 243 - km 13,188 - Ba 5 - Brücke ü. d. WL Sülpke/",DE91C,Badenhausen,B243,G,1968,46.5,17.5,reinforced concrete,,2.9,2023,III,1,0,9,10.21312,51.77487
+BR-DE-021476,"B 243 - km 13,451 - Ba 4 - UF eines Wirtschaftsweg/",DE91C,Badenhausen,B243,WiWeg.,1968,7.1,17.5,reinforced concrete,,2.2,2023,III,0,0,9,10.21489,51.77283
+BR-DE-021477,"B 243 - km 13,967 - Ba 2 - UF einer Gemeindestraße/",DE91C,Badenhausen,B243,G,1967,35.0,17.5,prestressed concrete,,3.0,2023,IV,1,0,9,10.21692,51.76839
+BR-DE-021478,"B 243 - km 13,882 - Ba 3 - Fledermausquartier/",DE91C,Badenhausen,B243,,1968,4.5,17.5,reinforced concrete,,2.3,2018,III,0,0,9,10.21673,51.76913
+BR-DE-021479,"B 243 - km 12,017 - Ba 7 - Unterführung der L 524/",DE91C,Teichhütte,B243,L 524,1967,33.5,17.5,reinforced concrete,,2.8,2023,III,3,0,9,10.20116,51.78226
+BR-DE-021480,"B 243 - km 12,795 - Ba 6 - UF einer Gemeindestraße/",DE91C,Badenhausen,B243,G,1968,7.3,18.0,reinforced concrete,,2.3,2023,III,0,0,9,10.20956,51.77765
+BR-DE-021481,"B 243 - km 10,735 - Gi 2 - UF einer Gemeindestraße/",DE91C,Gittelde,B243,G,1967,40.0,17.5,prestressed concrete,,2.9,2023,III,0,0,9,10.19667,51.79322
+BR-DE-021482,"B 243 - km 11,356 - Gi 1 - UF einer Gemeindestraße/",DE91C,Teichhütte,B243,G,1966,4.4,17.5,reinforced concrete,,2.8,2018,III,0,0,9,10.1978,51.78775
+BR-DE-021483,"B 243 - km 10,374 - Gi 3 - UF einer Gemeindestraße/",DE91C,Gittelde,B243,G,1967,6.1,17.0,reinforced concrete,,2.5,2023,III,0,0,9,10.196,51.79644
+BR-DE-021484,B 243 - Ast d. B 243 - Ba 7a - UF WL Schlungwasser/,DE91C,Teichhütte,B243,,1967,4.8,9.0,reinforced concrete,,2.5,2018,II,3,0,9,10.20041,51.78223
+BR-DE-021485,"B 243 - km 18,634 - BW O 7/10 - ^Hochstraße OHA^/TBW A NORD - Widerlager NORD bis Anschlußstelle",DE91C,Osterode,B243,G,1974,254.5,18.0,prestressed concrete,,3.4,2021,V,4,0,9,10.23798,51.73225
+BR-DE-021486,"B 243 - km 18,634 - BW O 7/10 - ^Hochstraße OHA^/TBW C SÜD - Anschlußstelle bis Widerlager SÜD",DE91C,Osterode,B243,G,1974,391.5,18.0,prestressed concrete,,3.5,2021,V,1,0,9,10.23863,51.72949
+BR-DE-021487,"B 243 - km 17,612 - Las 1 - Brücke ü. d. WL Bremke/TBW 1 - westliche Anliegerstraße - K 21",DE91C,Petershütte,B243,,1970,6.5,11.0,reinforced concrete,,2.4,2023,III,0,0,9,10.23027,51.7393
+BR-DE-021488,"B 241 - km 29,803 - O 20 - ÜF einer Gemeindestraße/",DE91C,Freiheit,,B 241,1979,33.0,6.0,prestressed concrete,,2.4,2023,III,0,0,9,10.267,51.7345
+BR-DE-021489,"B 498 - km 9,810 - Brücke Überlauf Sösevorsperre/",DE91C,Vorbecken Sösestausee,B498,,1928,15.2,6.7,reinforced concrete,,3.0,2010,V,3,0,9,10.35175,51.74747
+BR-DE-021490,"B 498 - km 11,710 - Brücke über den WL Söse/",DE91C,Riefensbeek,B498,,1952,7.5,9.2,stone,,1.9,2021,III,0,0,9,10.37241,51.7511
+BR-DE-021491,"B 498 - km 12,009 - UF des WL Alte-Riefensbeek/",DE91C,Riefensbeek,B498,,1830,5.1,9.5,stone,,3.4,2024,II,0,0,9,10.37529,51.7529
+BR-DE-021492,"B 498 - km 12,314 - Brücke über den WL Söse/",DE91C,Riefensbeek,B498,,1958,9.3,10.7,stone,,2.9,2021,III,0,0,9,10.38001,51.75302
+BR-DE-021493,"B 498 - km 12,961 - Brücke über den WL Söse/TBW 1: Stahlbeton / unterstrom",DE91C,Riefensbeek,B498,,1979,9.8,8.5,reinforced concrete,,2.4,2023,II,0,0,9,10.38845,51.75444
+BR-DE-021494,"B 498 - km 9,810 - Sösevorsperre Notinstandsetz/Notinstandsetzung des BW bis zum Ersatzneubau",DE91C,Vorbecken Sösestausee,B498,,2017,15.6,5.2,reinforced concrete,,1.1,2021,IV,3,0,9,10.35175,51.74747
+BR-DE-021495,Brücke ü. d. WL Rodebach i. Z. d. B 446/,DE91C,Reyershausen,B446,,1966,7.5,10.5,stone,,1.5,2023,II,6,0,9,9.9848,51.6145
+BR-DE-021496,Nö 3 - Brücke ü. d. B 3 im Zuge der K 1/,DE91C,Bovenden,K1,B 3,1993,22.4,11.2,prestressed concrete,,2.5,2023,I,1,0,9,9.9271,51.60313
+BR-DE-021497,Nö 1 - Brücke ü. d. Wl Rauschenwasser i. Z. d. B 3/,DE91C,Bovenden,B3,,1993,3.3,34.2,reinforced concrete,,2.2,2023,II,2,0,9,9.92724,51.60087
+BR-DE-021498,"B 247 - km 10,492 - RW-Brücke ü. d. WL Süttenbach/***",DE91C,Bilshausen,,,2006,3.0,2.9,timber,,2.7,2024,,0,0,9,10.20065,51.62534
+BR-DE-021499,"B 247 - km 0,142 - Brücke über den WL Hahle/",DE91C,Gieboldehausen,B247,,1938,17.5,11.1,reinforced concrete,,3.3,2022,II,2,0,9,10.21658,51.60368
+BR-DE-021500,"B 247 - km 14,071 - Brücke ü. einen Entwässerungsg/",DE91C,Gieboldehausen,B247,,1880,2.9,10.2,reinforced concrete,,2.5,2018,II,2,0,9,10.21913,51.59988
+BR-DE-021501,"B 27 - km 26,605 - Brücke über den WL Hahle/",DE91C,Gieboldehausen,B27,,1963,39.9,17.5,prestressed concrete,restriction for heavy traffic,2.4,2022,III,13,0,9,10.21114,51.60931
+BR-DE-021502,"B 247 - km 0,542 - Brücke ü. d. Flutmulde der Suhle/",DE91C,Gieboldehausen,B247,,1938,26.9,11.7,reinforced concrete,,2.5,2022,V,6,0,9,10.21231,51.6061
+BR-DE-021503,"B 247 - km 0,470 - Brücke über den WL Suhle/",DE91C,Gieboldehausen,B247,,1938,18.0,11.7,reinforced concrete,,2.8,2022,III,0,0,9,10.21308,51.60565
+BR-DE-021504,"B 27 - km 0,719 - Brücke über den WL Rhume/",DE91C,Gieboldehausen,B27,,1935,44.6,11.0,reinforced concrete,,2.5,2022,III,1,0,9,10.21125,51.6154
+BR-DE-021505,"B 27 - km 26,731 - Brücke über den WL Rodebach/",DE91C,Elbingen,B27,,1999,3.0,21.4,steel,,2.3,2024,II,3,0,9,10.2341,51.61409
+BR-DE-021506,"B 247 - km 10,492 - Brücke über den WL Süttenbach/",DE91C,Gieboldehausen,B247,,1964,3.0,11.2,stone,,2.9,2024,II,0,0,9,10.20067,51.62531
+BR-DE-021507,"B 27 - km 34,820 - Hb 1 - UF einer DB-Strecke/",DE91C,Herzberg,B27,WiWeg.,1970,58.0,14.0,prestressed concrete,,2.8,2021,III,0,0,9,10.31943,51.64856
+BR-DE-021508,"B 27 - km 35,639 - Hb 2 - UF einer DB-Strecke/",DE91C,Herzberg,B27,WiWeg.,1969,15.2,22.6,prestressed concrete,,2.5,2021,III,0,0,9,10.32994,51.65026
+BR-DE-021509,"B 27 - km 30,162 - Gn 4 - UF einer Gemeindestraße/",DE91C,Auekrug,B27,G,1975,7.6,15.5,reinforced concrete,,2.5,2023,II,0,0,9,10.26627,51.62415
+BR-DE-021510,"B 27 - km 29,441 - Gn 1 - ÜF eines W-Weges/",DE91C,Gieboldehausen,,B 27,1974,35.0,6.0,prestressed concrete,,2.9,2023,III,0,0,9,10.25823,51.62054
+BR-DE-021511,"B 27 - km 30,019 - Gn 3 - ÜF eines W-Weges/Barkebrücke",DE91C,Auekrug,,B 27,1974,59.5,6.0,prestressed concrete,,2.8,2023,III,0,0,9,10.26552,51.62312
+BR-DE-021512,"B 243 - km 25,134 - OH 1 - UF einer Straße/TBW 1 Südwesten - RiFa Herzberg",DE91C,Forsthaus Rehagen,B243,WiWeg.,1977,6.6,13.2,reinforced concrete,,2.7,2023,III,1,0,9,10.29802,51.69016
+BR-DE-021513,"B 243 - km 25,253 - OH 2 - Brücke ü. d. WL Steinau/",DE91C,Forsthaus Rehagen,B243,,1976,7.9,37.6,reinforced concrete,,2.2,2023,III,1,0,9,10.29936,51.68949
+BR-DE-021514,"B 243 - km 26,915 - OH 4 - UF der K 7 (LK OHA)/TBW 1 OST - RiFB Osterode",DE91C,Aschenhütte,B243,K 407,1975,12.3,13.5,reinforced concrete,,2.9,2023,III,6,0,9,10.30995,51.67652
+BR-DE-021515,"B 243 - km 27,471 - OH 5 - Brücke ü. d. WL Steinau/TBW 1 richtung Osterode (Nord)",DE91C,Aschenhütte,B243,,1975,7.8,20.2,reinforced concrete,,2.2,2023,III,1,0,9,10.31316,51.67196
+BR-DE-021516,"B 243 - km 28,682 - Hb 5 - UF einer DB-Strecke/TBW 1 SÜD - RiFB Herzberg",DE91C,Herzberg,B243,G,1978,24.0,11.3,prestressed concrete,,2.2,2021,IV,2,0,9,10.32616,51.66455
+BR-DE-021517,"B 243 - km 28,952 - Hb 5b - UF einer Gem.-Straße/TBW 1 SÜD - RiFB Herzberg",DE91C,Herzberg,B243,K 410,1977,15.0,11.2,reinforced concrete,,2.2,2023,III,6,0,9,10.32944,51.66349
+BR-DE-021518,"B 27 - km 23,739 - UF des WL Totenhäuser-Graben/",DE91C,Gieboldehausen,B27,,1987,5.9,17.4,reinforced concrete,,2.7,2024,II,5,0,9,10.20705,51.60232
+BR-DE-021519,"B 27 - km 30,725 - Brücke über den WL Oder/Neubau Überführung WL Oder - Straße B27",DE91C,Oderklause / Auekrug,B27,,2022,30.0,13.3,reinforced concrete,,2.2,2023,I,3,0,9,10.27183,51.62762
+BR-DE-021520,B 243 - A 35/S1970 - Lau2 - ÜF eines Geh- u. Radweg/,DE91C,Bad Lauterberg im Harz,,B 243,2012,40.8,2.5,steel,,2.2,2023,,0,0,9,10.43788,51.61693
+BR-DE-021521,"B 27 - km 44,245 - BL 4 - ÜF eines Geh- u. Radwege/***",DE91C,Bad Lauterberg im Harz,,B 27,2007,28.0,2.5,prestressed concrete,,2.2,2019,,0,0,9,10.43707,51.62482
+BR-DE-021522,"B 27 - km 38,789 - Sf 10 - UF einer Gemeindestraße/TBW 1: NO RiFB Herzberg",DE91C,Scharzfeld,B27,G,1970,7.0,15.0,reinforced concrete,,2.3,2022,III,0,0,9,10.3646,51.6364
+BR-DE-021523,"B 243 - km 30,015 - Brücke über WL Mühlengraben/",DE91C,Herzberg am Harz,B243,,1974,10.1,22.0,reinforced concrete,,2.2,2023,III,29,0,9,10.33429,51.65503
+BR-DE-021524,"B 27 - km 37,332 - Sf 11 - ÜF einer Gemeindestraße/",DE91C,Herzberg,,B 27,1970,30.0,6.0,prestressed concrete,,2.5,2023,III,1,0,9,10.3508,51.64594
+BR-DE-021525,"B 27 - km 0,442 - Brücke über den WL Sperrlutter/TBW A: Straßenbrücke",DE91C,Bad Lauterberg / OT Odertal,B27,,1982,9.6,17.0,reinforced concrete,,2.4,2021,III,0,0,9,10.49011,51.64462
+BR-DE-021526,"B 27 - km 36,164 - Hb 4 - Gehwegunterführung/",DE91C,Herzberg am Harz,B27,Gehweg,1970,3.8,19.1,reinforced concrete,,2.3,2018,III,7,0,9,10.33753,51.65083
+BR-DE-021527,"B 27 - km 39,112 - Sf 9 - ÜF Ast der B 27/TBW A: Straßenbrücke",DE91C,Scharzfeld,B27,B 27,1973,80.5,9.5,prestressed concrete,,3.0,2023,I,3,0,9,10.367,51.63394
+BR-DE-021528,"B 243 - km 29,685 - Hb 6 - Brücke ü. d. WL Sieber/TBW 1 WEST - RiFB Herzberg (B 27)",DE91C,Herzberg,B243,,1976,31.1,14.2,prestressed concrete,,2.9,2021,III,2,0,9,10.33374,51.6579
+BR-DE-021529,"B 27 - km 39,811 - Sf 8 - UF einer Gemeindestraße/TBW 1 NORD - RiFB Herzberg",DE91C,Scharzfeld,B27,G,1977,95.0,11.0,prestressed concrete,,3.4,2023,II,0,0,9,10.37604,51.63158
+BR-DE-021530,"B 27 - km 40,107 - Sf 7 - UF einer Gemeindestraße/TBW 1 SÜD - RiFB Bad Lauterberg",DE91C,Scharzfeld,B27,G,1976,57.1,10.4,prestressed concrete,,2.9,2022,IV,0,0,9,10.38018,51.63105
+BR-DE-021531,"B 27 - km 40,488 - Sf 6 - UF einer Gemeindestraße/TBW 1 NORD - RiFB Herzberg",DE91C,Scharzfeld,B27,G,1976,23.6,10.9,prestressed concrete,,2.3,2022,IV,0,0,9,10.38549,51.63025
+BR-DE-021532,"B 27 - km 41,169 - Sf 5 - UF einer Gemeindestraße/TBW 1 NORD - RiFB Herzberg",DE91C,Scharzfeld,B27,G,1976,11.2,10.5,reinforced concrete,,2.3,2022,III,0,0,9,10.39501,51.62835
+BR-DE-021533,"B 27 - km 41,607 - Sf 3/4 - UF einer Gemeindestr./TBW 1 SÜD - RiFB Bad Lauterberg",DE91C,Scharzfeld,B27,G,1977,143.0,10.6,prestressed concrete,,2.9,2021,V,0,0,9,10.40011,51.62608
+BR-DE-021534,"B 27 - km 42,546 - Sf 2a - Gehwegunterführung/TBW 1 SÜD - RiFB Bad Lauterberg",DE91C,Barbis,B27,Gehweg,1977,4.1,14.6,reinforced concrete,,2.2,2025,III,0,0,9,10.4125,51.62524
+BR-DE-021535,"B 27 - km 42,902 - Sf 1 - ÜF der B 27/",DE91C,Barbis,B27,B 27,1979,23.3,11.7,prestressed concrete,,3.0,2023,III,0,0,9,10.41763,51.62515
+BR-DE-021536,"B 27 - km 17,674 - Sf 2 - UF ehemalige Bahnlinie/",DE91C,Barbis,B27,,1979,23.6,11.7,reinforced concrete,,2.7,2023,III,0,0,9,10.417,51.62462
+BR-DE-021537,"B 243 - km 10+776,6-11+272,6 - Lau1 - Odertalbrück/BW Lau 1 - Odertalbrücke",DE91C,Bad Lauterberg im Harz,B243,B 27 (Ast),2012,496.0,20.6,steel,,2.4,2024,I,2,0,9,10.4316,51.6233
+BR-DE-021538,B 243 - A035/S1124 - Lau3 - UF Wirtschaftsweg/,DE91C,Barbis,B243,WiWeg.,2011,11.4,29.5,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,10.44876,51.61352
+BR-DE-021539,B 243 - A035/S0000 - Lau4 - UF Ast der B 243/TBW 1 - RiFB Bad Sachsa,DE91C,AS Bad Lauterberg Süd,B243,B 243 (Ast),2012,22.3,10.3,prestressed concrete,,1.9,2018,I,1,0,9,10.4642,51.61037
+BR-DE-021540,B 243 - Lau5 - Talbrücke über die K32/TBW 1 - Talbrücke Lau 5 in Station,DE91C,Bartolfelde,B243,L 531,2013,630.0,10.0,prestressed concrete,,2.5,2018,I,0,0,9,10.47305,51.60752
+BR-DE-021541,"B 27 - km 45,876 - BL 1a - Brücke ü. d. WL Lutter/",DE91C,Bad Lauterberg im Harz,B27,,2002,9.2,22.8,reinforced concrete,,2.8,2020,II,4,0,9,10.45977,51.62477
+BR-DE-021542,"B 27 - km 44,913 - BL 2 - UF eines Wirtschaftswege/",DE91C,Bad Lauterberg im Harz,B27,WiWeg.,2003,12.4,12.3,reinforced concrete,,2.0,2020,II,0,0,9,10.44648,51.6241
+BR-DE-021543,"B 27 - km 44,620 - BL 3 - UF eines Wirtschaftswege/***",DE91C,Bad Lauterberg im Harz,B27,WiWeg.,2006,10.9,12.0,reinforced concrete,restriction for heavy traffic,2.3,2018,I,0,0,9,10.44248,51.62489
+BR-DE-021545,BW 1079 - Brücke ü. d. WL Wallgraben i. Z. d. B 3/,DE91C,Dransfeld,B3,,1959,4.5,14.7,reinforced concrete,,2.5,2024,II,8,0,9,9.7566,51.50259
+BR-DE-021546,Lu 1 - Brücke ü. d. WL Lutter i. Z. d. B 27 u. Wi. Weg/,DE91C,Heberhausen,,,1988,4.6,10.0,reinforced concrete,,2.2,2023,II,9,0,9,9.97742,51.54856
+BR-DE-021547,BW 10 - Brücke ü. d. BAB A 7 i. Z. d. K 34/,DE91C,Rosdorf,K34,A 7,1993,46.5,11.6,reinforced concrete,,2.4,2020,II,4,0,9,9.87813,51.50332
+BR-DE-021548,"BW 2022 - Brücke ü. einen Wiweg i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE91C,Bovenden,A7,WiWeg.,2011,4.8,18.0,reinforced concrete,,2.2,2022,I,1,0,9,9.90414,51.59642
+BR-DE-021549,Brücke ü. einen Wanderweg i. Z. d. B 3/,DE91C,Groß Ellershausen,B3,Gehweg,1852,8.5,7.2,reinforced concrete,,3.3,2020,III,1,0,9,9.8562,51.52175
+BR-DE-021550,BW 1 - Unterführung der B3/Unterführung der B3 (Westseite) - Rifa Kassel,DE91C,Göttingen-Grone,A7,B 3,1972,75.6,19.7,prestressed concrete,,2.9,2023,IV,9,0,9,9.87893,51.52522
+BR-DE-021551,"BW 11041, ÜF Gemeindestraße B 3 km 3,341/",DE91C,Göttingen,,B 3,1989,71.6,8.0,prestressed concrete,,2.8,2020,I,1,0,9,9.91977,51.56496
+BR-DE-021552,"BW 2005 - Brücke ü. d. Wl Flötgraben i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE91C,Grone,A7,,1937,3.2,15.0,reinforced concrete,,2.2,2021,III,0,0,9,9.87921,51.53932
+BR-DE-021553,"BW 2010 - Brücke ü. Gemeindeweg u. Wl Rehbach, A7/Westseite, Rifa Kassel",DE91C,Holtensen,A7,G,2010,7.3,17.8,reinforced concrete,,2.0,2022,I,10,0,9,9.87945,51.56188
+BR-DE-021554,"Göt 3 - Brücke ü. d. K 36 i. Z. d. B 27/Nordseite, Rifa BAB A 7",DE91C,Göttingen,B27,K 36,1972,24.1,10.9,prestressed concrete,,2.3,2023,IV,2,0,9,9.88802,51.55708
+BR-DE-021555,Göt 4 - Brücke ü. d. L554 i. Z. d. B 27/Nordseite Rifa A 7,DE91C,Göttingen,B27,G,1973,53.3,13.2,prestressed concrete,,3.0,2023,IV,3,0,9,9.89546,51.55729
+BR-DE-021556,Göt 5 - Brücke über die B 27 i. Z. d. Europa-Allee/,DE91C,Göttingen,,B 27,1973,49.8,15.9,prestressed concrete,,3.0,2023,I,3,0,9,9.90337,51.5584
+BR-DE-021557,Göt 5a - Brücke ü. d. B 27 i. Z. eines Wiweges/,DE91C,Göttingen,,B 27,1973,72.1,6.0,prestressed concrete,,2.3,2024,III,2,0,9,9.90985,51.55824
+BR-DE-021558,"Göt 6 - Brücke ü. d. Wl. Leine u. Grone i. Z. d. B 27/Tbw Nord, Rifa A 7",DE91C,Göttingen,B27,G+R,1972,390.0,10.6,prestressed concrete,,3.5,2024,IV,2,0,9,9.91308,51.55758
+BR-DE-021559,"Göt 7, UF ""Dragoneranger"" im Zuge der B 27 km 2,82/Tbw Nord",DE91C,Göttingen,B27,G,1971,12.3,16.2,reinforced concrete,,2.4,2021,III,7,0,9,9.91912,51.55626
+BR-DE-021560,"Göt 8 - Brücke ü. d. DB-Anlagen Bahnhof Gö i. Z. B 27/Tbw Nord, Rifa BAB A 7",DE91C,Göttingen,B27,,1972,99.2,10.5,prestressed concrete,,3.0,2020,II,2,0,9,9.92353,51.55622
+BR-DE-021561,"BW 2013 - Brücke ü. Gem.-weg u. Wl Rehbach iZ A 7/Tbw West, Rifa Kassel",DE91C,Holtensen,A7,G,2011,7.0,22.7,reinforced concrete,,1.9,2022,I,1,0,9,9.89168,51.56926
+BR-DE-021562,"BW 2014 - Brücke ü. einen Bach mit Viehtrift A 7/Tbw West, Rifa Kassel",DE91C,Holtensen,A7,,1974,3.9,28.7,reinforced concrete,,2.1,2021,I,0,0,9,9.90143,51.57128
+BR-DE-021563,"BW 2008 - Brücke ü. Wl Entwässerungsgraben A 7/Westseite, Rifa Kassel",DE91C,Elliehausen,A7,,2010,3.7,25.6,reinforced concrete,,2.3,2020,III,3,0,9,9.87952,51.55546
+BR-DE-021564,Lu 2 - Brücke ü. d. WL Lutter i. Z. d. B27/Rahmendurchlaß - alt - der Lutter im Zuge der B 27,DE91C,Herberhausen,B27,,1988,5.8,13.5,reinforced concrete,,2.5,2023,II,4,0,9,9.9812,51.5482
+BR-DE-021565,"Göt 7a -Brücke ü. DB-NBS Hann.-Würzbg. i. Z. d. B 27/Tbw Nord, Rifa West",DE91C,Göttingen,B27,,1987,23.0,10.8,prestressed concrete,,2.4,2020,III,1,0,9,9.92236,51.55612
+BR-DE-021566,"Brücke ü. d. Wl Handweisergraben i. Z. d. B 3 km 7,04/",DE91C,Bovenden,B3,,1994,2.3,18.2,reinforced concrete,,2.0,2021,II,1,0,9,9.92676,51.59787
+BR-DE-021567,Wee 9 - Brücke ü. d. Wl Weende i. Z. d. B 3/,DE91C,Gö.-Weende,B3,,1995,3.0,28.5,reinforced concrete,,1.9,2023,II,0,0,9,9.92219,51.57602
+BR-DE-021568,Wee 14 - Brücke ü. DB-Strecken NBS u. NSS i. Z. d. B3/,DE91C,Bovenden,B3,,1996,29.8,12.8,prestressed concrete,,2.5,2017,II,13,0,9,9.92447,51.58317
+BR-DE-021569,"Wee 1 - Brücke ü. d. B 3 i. Z. d. B 27/Tbw Nord, Rifa BAB A 7",DE91C,Göttingen,B27,B 3,1996,48.8,14.4,prestressed concrete,,2.5,2023,III,11,0,9,9.92008,51.55614
+BR-DE-021570,"Wee 4, UF Dragoneranger OU Weende, B3n 13,221/",DE91C,Weende,B3,G,1996,14.1,14.1,reinforced concrete,,2.7,2021,II,3,0,9,9.91889,51.5566
+BR-DE-021571,"Wee 5 - Brücke ü. d. ""Holtenser Weg"" i. Z. d. B 3/",DE91C,Weende,B3,G+R,1997,4.5,23.5,reinforced concrete,,2.0,2023,II,0,0,9,9.91986,51.56265
+BR-DE-021572,Wee 6 - Brücke ü. d. Wl Mittelangergraben i. Z. d. B3/,DE91C,Weende,B3,,1997,17.7,24.0,reinforced concrete,,2.2,2023,II,0,0,9,9.92035,51.56934
+BR-DE-021573,Wee 2 - Brücke ü. d. Wl Lutter i. Z. d. B 3/,DE91C,Weende,B3,,1997,7.5,135.0,reinforced concrete,,1.7,2023,II,17,0,9,9.91983,51.55541
+BR-DE-021574,Wee 10 - Brücke ü. d. B 3 i. Z. d. Querspange B3/,DE91C,Weende,B3,B 3,1997,48.0,12.8,reinforced concrete,,2.3,2023,II,12,0,9,9.92338,51.58309
+BR-DE-021575,Wee 11 - Brücke ü. d. Wl Ochsenbruchgraben i. Z. d. B3/,DE91C,Bovenden,B3,,1994,2.5,59.7,reinforced concrete,,1.5,2023,II,12,0,9,9.9234,51.58336
+BR-DE-021576,"Wee 17 - Brücke ü. Radweg i. Z. d. B 3, OU Bovenden/",DE91C,Bovenden,B3,Radweg,1995,3.4,16.2,reinforced concrete,,1.7,2023,II,4,0,9,9.9259,51.58332
+BR-DE-021577,"BW 2, Brücke ü. Wl. Rehbach + WiWeg i. Z. d. BAB A 7/Tbw West, Rifa Kassel",DE91C,Grone,A7,WiWeg.,2005,9.9,19.2,reinforced concrete,restriction for heavy traffic,2.3,2023,I,8,1,9,9.87882,51.52168
+BR-DE-021578,"BW 8, Brücke ü. einen Weg (Kampweg) i. Z. d. BAB A 7/Tbw West, Rifa Kassel",DE91C,Rosdorf,A7,WiWeg.,2005,10.0,18.0,reinforced concrete,restriction for heavy traffic,2.0,2023,I,1,0,9,9.87834,51.50889
+BR-DE-021579,"BW 9, Brücke ü. Wl. Lubach in km 270,015 i. Z. d. A7/Tbw West, Rifa Kassel",DE91C,Rosdorf,A7,,2005,5.2,18.6,reinforced concrete,restriction for heavy traffic,2.3,2023,I,2,0,9,9.87824,51.50626
+BR-DE-021580,"BW 2018, L 544 in km 27,648 über A 7 in km 260,152/",DE91C,Bovenden,L544,A 7,2010,55.0,12.8,prestressed concrete,,2.0,2021,I,13,0,9,9.91228,51.5839
+BR-DE-021581,"BW 2017, A 7 in km 260,152 über Wl. Entw. Graben/Tbw West, Rifa Kassel",DE91C,Bovenden,A7,,2010,4.2,20.6,reinforced concrete,restriction for heavy traffic,1.3,2022,I,4,0,9,9.91247,51.58227
+BR-DE-021582,"BW 2016 - Brücke ü. d. Wirtw.+Wl. Dungb i. Z. d. A 7/Tbw West, Rifa Kassel",DE91C,Bovenden,A7,WiWeg.,2010,11.4,16.8,reinforced concrete,restriction for heavy traffic,2.0,2021,I,1,0,9,9.90843,51.57578
+BR-DE-021583,"BW 2015, A 7 in km 261,536 über DB/Tbw West, Rifa Kassel",DE91C,Bovenden,A7,,2011,12.0,18.0,reinforced concrete,restriction for heavy traffic,2.3,2022,I,1,0,9,9.90482,51.57311
+BR-DE-021584,"BW 2011, A 7 in km 263,487 über Wl. Pfingstanger/",DE91C,Holtensen,A7,,2010,3.7,43.6,reinforced concrete,restriction for heavy traffic,2.2,2020,I,9,0,9,9.88102,51.56471
+BR-DE-021585,"Göt 2, Brücke ü. d. A 7 im Zuge der B 27/Tbw Nord, Rifa BAB A7",DE91C,Elliehausen,B27,A 7,2009,74.0,10.6,prestressed concrete,restriction for heavy traffic,2.3,2021,I,6,0,9,9.87924,51.55682
+BR-DE-021586,"Göt 1/BW 2007, K 37 über A 7 in km 264,754/",DE91C,Elliehausen,K37,A 7,2009,60.1,12.2,prestressed concrete,,2.2,2021,I,11,0,9,9.87923,51.5536
+BR-DE-021587,"BW 2006, A 7 in km 266,028 über Wl. Gallwiesengra/",DE91C,Göttingen-Grone,A7,,2010,4.2,41.5,reinforced concrete,restriction for heavy traffic,1.9,2021,I,3,0,9,9.87921,51.54217
+BR-DE-021588,"BW 2004, A 7 in km 266,750 über Gem.-Weg/Rahmen Rifa Kassel (Süd)",DE91C,Elliehausen,A7,G,2010,13.5,18.0,reinforced concrete,restriction for heavy traffic,2.2,2021,I,5,0,9,9.8792,51.5357
+BR-DE-021589,"BW 2003, A 7 in km 267,039 über Wl. Grone/",DE91C,Grone,A7,,2010,5.4,48.0,reinforced concrete,,1.9,2021,I,0,0,9,9.8792,51.5331
+BR-DE-021590,"BW 2002, Weg über A 7 in km 267,318/",DE91C,Grone,,A 7,2007,53.2,6.0,prestressed concrete,,2.0,2023,I,2,0,9,9.87915,51.5307
+BR-DE-021591,BW 2001 - A 7 über Wl. Elstalgraben/II. BA-RIFA Kassel,DE91C,Grone,A7,,2005,4.4,28.4,reinforced concrete,,1.9,2020,I,4,0,9,9.87902,51.52695
+BR-DE-021592,"B 27 - Grünbrücke ü. d. B 27 in km 8,775/",DE91C,Södderich/Waake,,B 27,2013,20.0,50.0,prestressed concrete,,2.8,2019,,1,0,9,10.03322,51.5606
+BR-DE-021593,"B 27 - km 15,398 - E 4 - UF einer Gemindestraße/",DE91C,Ebergötzen,B27,G,1975,7.9,18.0,reinforced concrete,,2.2,2022,III,5,1,9,10.11013,51.56808
+BR-DE-021594,"B 27 - km 16,615 - E 8 - UF einer Gemeindestraße/",DE91C,Ebergötzen,B27,G,1975,8.0,15.5,reinforced concrete,,2.1,2022,II,0,0,9,10.1228,51.575
+BR-DE-021595,"B 27 - km 14,265 - E 1 - Brücke über den WL Aue/",DE91C,Ebergötzen,B27,,1974,6.0,28.6,reinforced concrete,,2.7,2022,II,1,0,9,10.09492,51.5647
+BR-DE-021596,"B 27 - km 15,002 - E 3 - UF einer Viehtrift/",DE91C,Ebergötzen,B27,,1977,4.1,18.0,reinforced concrete,,2.7,2024,III,0,0,9,10.10453,51.56736
+BR-DE-021597,"B 446 - km 15,025 - E 12 - Gehwegunterführung/",DE91C,Ebergötzen,B446,Gehweg,1977,2.8,15.5,reinforced concrete,,2.5,2024,II,2,0,9,10.0971,51.5686
+BR-DE-021598,"B 27 - km 16,415 - E 7 - Brücke über den WL Aue/",DE91C,Ebergötzen,B27,,1975,6.8,42.3,reinforced concrete,,2.6,2022,II,12,0,9,10.12093,51.57363
+BR-DE-021599,"B 446 - km 15,215 - E 14 - Brücke über den WL Aue/",DE91C,Ebergötzen,B446,,1976,5.2,35.0,reinforced concrete,,2.9,2024,III,7,0,9,10.0973,51.56708
+BR-DE-021600,B 27 - Ast der B 27 - E 15 - Brücke über d. WL Aue/,DE91C,Ebergötzen,B27,,1976,4.6,24.0,reinforced concrete,,2.0,2024,II,7,0,9,10.09687,51.56651
+BR-DE-021601,"B 446 - km 15,130 - E 13 - UF einer Gemeindestraße/",DE91C,Ebergötzen,B446,G,1977,57.2,15.5,prestressed concrete,,2.3,2022,III,1,0,9,10.09722,51.56786
+BR-DE-021602,"B 446 - km 14,749 - E 10 - UF eines Wirtschaftsweg/",DE91C,Ebergötzen,B446,WiWeg.,1977,9.6,21.0,reinforced concrete,,2.1,2022,II,0,0,9,10.0972,51.57118
+BR-DE-021603,"B 27 - km 16,312 - E 6 - Unterführung der B 446/",DE91C,Ebergötzen,B27,B 446,1975,50.3,19.0,prestressed concrete,,3.4,2022,IV,16,0,9,10.12014,51.57285
+BR-DE-021604,"B 27 - km 16,013 - E 5 - ÜF eines Wirtschaftsweges/",DE91C,Ebergötzen,,B 27,1977,29.0,6.0,prestressed concrete,,2.8,2022,III,2,0,9,10.11775,51.57064
+BR-DE-021605,"B 27 - km 14,450 - E 2 - Unterführung der B 446/",DE91C,Ebergötzen,B27,B 446,1975,45.0,18.5,prestressed concrete,,3.0,2022,III,1,0,9,10.09729,51.56548
+BR-DE-021606,"B 446 - km 14,380 - E 9 - UF Ast der B 446/",DE91C,Ebergötzen,B446,B 446 (Ast),1977,24.5,15.5,prestressed concrete,,2.5,2023,III,0,0,9,10.09589,51.57417
+BR-DE-021607,"B 446 - km 14,882 - E 11 - ÜF eines Wirtschaftsweg/",DE91C,Ebergötzen,,B 446,1977,87.9,6.0,prestressed concrete,,2.5,2022,III,0,0,9,10.09703,51.57002
+BR-DE-021608,"B 27 - km 18,970 - Wol 1 - UF des WL Ellerbach/",DE91C,Wollbrandshausen,B27,WiWeg.,1979,11.2,13.6,reinforced concrete,,2.3,2022,II,0,0,9,10.14775,51.58693
+BR-DE-021609,"B 27 - km 19,630 - Wol 2 - UF eines Wirtschaftsweg/",DE91C,Wollbrandshausen,B27,G,1979,7.3,13.6,reinforced concrete,,2.4,2022,II,0,0,9,10.1561,51.58976
+BR-DE-021610,"B 446 - km 0,571 - Eb-Se 1 - UF eines W-Weges/",DE91C,Ebergötzen,,B 446,1984,35.0,6.0,prestressed concrete,,2.2,2022,II,1,0,9,10.12643,51.57264
+BR-DE-021611,"B 446 - km 2,009 - Seb 1 - UF einer Gemeindestr./",DE91C,Seeburg,B446,G,1986,107.0,11.5,prestressed concrete,,3.2,2022,II,1,0,9,10.13804,51.56245
+BR-DE-021612,"B 446 - km 2,735 - Seb 2 - UF eines W-Weges/",DE91C,Seeburg,B446,WiWeg.,1985,10.5,11.5,reinforced concrete,,2.2,2022,II,0,0,9,10.14658,51.55883
+BR-DE-021613,"B 446 - km 3,963 - SEU 1 - UF eines W-Weges/",DE91C,Seulingen,B446,WiWeg.,1990,7.9,11.5,reinforced concrete,,2.3,2022,II,1,0,9,10.1591,51.55213
+BR-DE-021614,"B 446 - km 4,606 - SEU 1a - UF einer Gemeindestr./",DE91C,Seulingen,B446,G,1991,7.8,12.7,reinforced concrete,,2.4,2022,II,1,0,9,10.16147,51.54659
+BR-DE-021615,B 27 - A180/S5172 - Waa1 - UF der B 27 alt (Ast)/,DE91C,Waake,B27,B 27 (Ast),2013,15.5,16.6,reinforced concrete,restriction for heavy traffic,1.8,2019,I,1,0,9,10.04442,51.55842
+BR-DE-021616,B 27 - A195/S0183 - Waa2 - Brücke über den WL Aue/,DE91C,Waake,B27,WiWeg.,2014,45.2,16.4,prestressed concrete,restriction for heavy traffic,1.4,2019,I,3,0,9,10.04703,51.55864
+BR-DE-021617,B 27 - A195/S0757 - Waa3 - ÜF Wi-Weg (Holzfuhrweg)/,DE91C,Waake,,B 27,2014,31.5,6.0,prestressed concrete,,1.7,2019,I,0,0,9,10.05369,51.56156
+BR-DE-021618,B 27 - A195/S0989 - Waa4 - ÜF Gemeindeverbin.-Weg/,DE91C,Waake,,B 27,2013,31.4,6.0,reinforced concrete,,1.9,2019,I,1,0,9,10.057,51.56152
+BR-DE-021619,B 27 - A195/S1526 - Waa5 - UF der K 9 (LK GÖ)/,DE91C,Waake,B27,K 9,2014,91.0,17.9,prestressed concrete,,1.2,2019,I,5,0,9,10.06365,51.55929
+BR-DE-021620,"B 247 - km 25,728 - Brücke über d. WL Hahle-Umflut/",DE91C,Duderstadt,B247,,2000,5.4,18.0,reinforced concrete,,3.0,2024,II,15,0,9,10.25633,51.50861
+BR-DE-021621,"B 27 - km 20,562 - Wol 3 - UF einer Gemeindestraße/",DE91C,Wollbrandshausen,B27,B 27 (Ast),1979,21.3,13.6,prestressed concrete,,2.3,2022,III,2,0,9,10.16944,51.5894
+BR-DE-021622,"B 446 - km 31,985 - Brücke über den WL Hahle/",DE91C,Duderstadt,B446,,1964,36.7,14.8,prestressed concrete,,3.4,2022,II,2,0,9,10.24486,51.51618
+BR-DE-021623,"B 247 - km 24,565 - Brücke über den WL Sulbig/",DE91C,Duderstadt,B247,,1996,5.5,14.9,reinforced concrete,,2.5,2024,II,3,0,9,10.2506,51.51694
+BR-DE-021624,"B 247 - km 20,758 - UF des WL Betzelföhrbeek/",DE91C,Mingerode,B247,,2000,5.4,13.2,reinforced concrete,restriction for heavy traffic,2.8,2024,II,2,1,9,10.24189,51.54511
+BR-DE-021625,"B 247 - km 19,085 - Brücke über einen Graben/",DE91C,Obernfeld,B247,,1955,3.6,11.2,reinforced concrete,,2.8,2024,V,1,0,9,10.23246,51.55829
+BR-DE-021626,"B 247 - km 19,669 - Brücke über einen Graben/",DE91C,Obernfeld,B247,,1955,4.0,10.6,reinforced concrete,,3.5,2018,II,1,0,9,10.23454,51.55344
+BR-DE-021627,"B 247 - km 16,259 - Brücke über einen Graben/",DE91C,Rollshausen,B247,,1880,3.2,10.4,stone,,2.3,2018,II,1,0,9,10.2192,51.58085
+BR-DE-021628,"B 247 - km 15,321 - Brücke über einen Graben/",DE91C,Gieboldehausen,B247,,1963,3.8,11.0,reinforced concrete,,2.5,2018,II,1,0,9,10.22188,51.58881
+BR-DE-021629,"B 247 - km 25,095 - UF des WL Hartmannkanal/",DE91C,Duderstadt,B247,,1978,10.3,12.5,reinforced concrete,,2.3,2021,II,7,0,9,10.2518,51.51285
+BR-DE-021630,"B 446 - km 5,086 - SEU 2 - UF eines Wirtschaftsweg/",DE91C,Seulingen,B446,WiWeg.,1990,8.1,11.5,reinforced concrete,,2.2,2022,II,0,0,9,10.16672,51.5439
+BR-DE-021631,"B 446 - km 5,205 - SEU 3 - Brücke über d. WL Suhle/",DE91C,Seulingen,B446,,1992,33.5,11.5,prestressed concrete,,1.9,2022,II,0,0,9,10.16821,51.5434
+BR-DE-021632,"B 446 - km 5,323 - SEU 4 - UF einer Gemeindestr./",DE91C,Seulingen,B446,G,1992,52.5,11.5,prestressed concrete,,2.5,2022,II,1,0,9,10.16966,51.54286
+BR-DE-021633,"B 446 - km 6,714 - ESP 1 - ÜF eines Wi.-Weges/",DE91C,Esplingerode,,B 446,2002,30.9,6.0,reinforced concrete,,2.7,2020,II,0,0,9,10.18224,51.53402
+BR-DE-021634,"B 446 - km 7,245 - ESP 2 - UF des WL Hörgraben/",DE91C,Esplingerode,B446,,2002,2.8,17.0,reinforced concrete,,2.0,2020,II,0,0,9,10.18865,51.53168
+BR-DE-021635,"B 446 - km 7,615 - ESP 3 - ÜF der K 105 (LK GÖ)/",DE91C,Esplingerode,K105,B 446,2002,35.6,9.5,reinforced concrete,,2.0,2020,I,1,0,9,10.19256,51.52949
+BR-DE-021636,"B 446 - km 8,811 - ESP 4 - ÜF eines Wi-Weges/",DE91C,Esplingerode,,B 446,2002,30.0,6.0,reinforced concrete,,2.2,2020,II,0,0,9,10.20963,51.52835
+BR-DE-021637,B 247 - A 8/S0609 - DUD 1 - Brücke ü. d. WL Wippe/,DE91C,OT Westerode,B247,WiWeg.,2014,13.0,12.4,reinforced concrete,,2.0,2019,I,0,0,9,10.21655,51.52252
+BR-DE-021638,B 247 - A 8/S0127 - DUD 2 - Brücke ü. d. WL Nathe/,DE91C,OT Westerode,B247,,2013,11.3,15.1,reinforced concrete,,2.3,2019,I,2,0,9,10.21807,51.51828
+BR-DE-021639,B 247 - A 8/S0000 - DUD 3 - Unterführung L 569/,DE91C,OT Westerode,B247,L 569,2014,17.8,11.6,prestressed concrete,,2.3,2019,I,5,0,9,10.21858,51.51719
+BR-DE-021640,B 247 - A 8/S1185 - DUD 4 - Unterführung WiWeg/,DE91C,OT Westerode,B247,WiWeg.,2014,9.5,15.1,reinforced concrete,,1.9,2019,I,1,0,9,10.22581,51.51175
+BR-DE-021641,"B 247 - km 25,731 - Schind 1 - Brücke ü. WL Hahle/BW Schind 1",DE91C,Duderstadt,B247,,2019,11.8,16.7,reinforced concrete,,1.1,2024,I,15,0,9,10.25633,51.50861
+BR-DE-021642,B 243 - A 25/S2700 - Lau6 - UF eines Wi-Weges/TBW 1 NORD - RiFB Herz / TBW 2 SÜD - RiFB Nordhsn,DE91C,Osterhagen,B243,WiWeg.,2009,6.4,20.1,reinforced concrete,restriction for heavy traffic,2.2,2020,I,0,0,9,10.48689,51.59695
+BR-DE-021643,B 243 - A25/S1225 - Lau7 - ÜF eines Wi-Weges/,DE91C,Osterhagen,,B 243,2010,47.5,6.0,prestressed concrete,,2.3,2023,I,0,0,9,10.49965,51.59006
+BR-DE-021644,"B 243 - km 28,988 - Brücke über den WL Steina/",DE91C,Nüxei,,,1963,14.4,14.0,prestressed concrete,,2.7,2022,III,0,0,9,10.52216,51.56586
+BR-DE-021645,B 243 - A 20/S2057 - BSa1 - Unterführung der L 604/,DE91C,AS Bad Sachsa,B243,L 604,2012,15.5,23.8,prestressed concrete,,2.7,2023,I,0,0,9,10.5129,51.58298
+BR-DE-021646,"B 243n - km __,___ - BSa2 - UF der DB-Strecke 1810/B 243n-km___,___ -BSa2 - UF der DB-Strecke 1810",DE91C,Steina,B243,WiWeg.,2011,23.4,16.4,prestressed concrete,,2.0,2024,I,0,0,9,10.51375,51.58147
+BR-DE-021647,B 243 - A20/S1456 - BSa3 - UF Verbindungsweg/,DE91C,Steina,B243,Sonstige Straße,2010,7.4,16.4,reinforced concrete,,2.0,2023,I,0,0,9,10.51516,51.57777
+BR-DE-021648,"B 243n - km __,___ - BSa4 - Unterf. Steinaer Bach/BSa 4 - Unterführung Steina und Wirtschaftsweg",DE91C,Nüxei,B243,WiWeg.,2017,23.4,13.1,prestressed concrete,,2.3,2023,I,0,0,9,10.52186,51.56598
+BR-DE-021649,"B 243n - km __,___ - BSa5 - Unterf. B 243alt -/BSa 5 - Unterführung B243 alt",DE91C,Nüxei,B243,WiWeg.,2017,10.0,13.1,reinforced concrete,,2.3,2023,I,0,0,9,10.52293,51.56565
+BR-DE-021650,"B 243n - km __,___ - BSa8 - UF Bach vom Steinberg/BSa 8",DE91C,Tettenborn,B243,,2018,15.5,21.8,reinforced concrete,,1.2,2023,I,0,0,9,10.54095,51.56154
+BR-DE-021651,"B 243n - km __,___ - BSa9 - Unterf. L 604 -/BSa9 Überführung der L604",DE91C,Tettenborn,L604,B 243,2017,21.5,10.6,prestressed concrete,,2.0,2022,I,0,0,9,10.5473,51.55721
+BR-DE-021652,B 243n - km 20+925/BSa6 - ÜF Grünbrücke bleibt Baulast Bund,DE91C,Nüxei,,B 243,2017,13.8,50.0,reinforced concrete,,1.7,2022,,0,0,9,10.52692,51.56506
+BR-DE-021653,"B 243n - km __,___ - BSa8a - UF Bach vom Steinberg/BSa 8a",DE91C,Tettenborn,,,2018,13.0,4.5,reinforced concrete,,1.3,2023,I,0,0,9,10.54099,51.56151
+BR-DE-021654,"Brücke ü. d. WL Vogelsangbach,i. Z. d. B 496 km 29,413/",DE91C,Hann. Münden,B496,,1971,2.2,11.9,reinforced concrete,,2.7,2021,II,21,0,9,9.65048,51.41104
+BR-DE-021655,"BW 1068 Brücke ü. d. WL Fuldakanal/Fulda-Altarm,/",DE91C,Hann. Münden,B496,,1993,192.0,18.4,steel,,2.5,2019,III,10,0,9,9.64626,51.41496
+BR-DE-021656,"Brücke ü. d. WL Weser, i. Z. d. B 3 km 0,160/",DE91C,Hann. Münden,B3,WiWeg.,1960,208.2,18.2,prestressed concrete,,3.5,2018,V,8,0,9,9.64386,51.42353
+BR-DE-021657,Brücke ü. d. Wl Thielebach i. Z. d. B3/,DE91C,Volkmarhausen,B3,,1976,2.2,24.1,reinforced concrete,,2.2,2023,III,7,0,9,9.65769,51.43819
+BR-DE-021658,Brücke ü. eine Viehtrift i. Z. d. B 80/,DE91C,Hilwartshausen,B80,,1959,5.7,15.0,reinforced concrete,,2.2,2023,II,0,0,9,9.6367,51.44966
+BR-DE-021659,UF Rattbach/UF Rattbach Fahrtrichtung Wilhelmshausen,DE91C,Wahnhausen,B3,,2004,8.2,3.7,reinforced concrete,,1.8,2021,I,2,0,9,9.60935,51.40562
+BR-DE-021660,Rad- und Gehwegbrücke über den Rattbach/Rad- u. Gehwegbrücke über den Rattbach-Landesgrenz,DE91C,Wilhelmshausen,,,2019,8.2,2.5,steel,,2.9,2024,,2,0,9,9.60939,51.40563
+BR-DE-021661,Rad- und Gehweg ü. d. WL Flutmulde entlang der B 3/Rad- und Gehwegbrücke,DE91C,Bonaforth,,,2023,5.4,2.5,steel,,1.1,2023,,0,0,9,9.62421,51.40426
+BR-DE-021662,BW 152 - Überführung der K 226/,DE91C,Laubach,K226,A 7,1975,39.2,9.5,steel,,3.5,2023,V,4,0,9,9.70826,51.40245
+BR-DE-021663,Brücke ü. d. WL Ilksbach i. Z. d. B 80/,DE91C,Lippoldshausen,B80,,1967,6.9,13.8,reinforced concrete,,2.2,2023,II,1,0,9,9.70888,51.40937
+BR-DE-021664,"BW 149, UF Wirtschaftsweg BAB A 7 km 289,001/Unterführung Wirtschaftsweg (Nordseite)",DE91C,Lippoldshausen,A7,WiWeg.,1993,8.2,19.0,reinforced concrete,,1.9,2020,II,3,0,9,9.73145,51.40795
+BR-DE-021665,"BW 148, UF Gemeindestraße BAB A 7 km 287,315/Unterführung einer Gemeindestraße (Nordseite)",DE91C,Lippoldshausen,A7,G,1993,10.2,19.0,reinforced concrete,,2.0,2020,II,0,0,9,9.75381,51.40284
+BR-DE-021666,"BW 33, ÜF K 29 BAB A 7 km 281,747/",DE91C,Mollenfelde,K29,A 7,1986,50.8,9.5,reinforced concrete,,2.8,2020,III,3,0,9,9.82481,51.40969
+BR-DE-021667,Brücke ü. d. WL Schedebach i. Z. d. B 3/,DE91C,Volkmarshausen,B3,,1984,16.8,15.4,reinforced concrete,,2.5,2023,II,1,0,9,9.66927,51.44785
+BR-DE-021668,Brücke ü. d. WL Entwässerungsgraben i. Z. d. B 3/,DE91C,Volkmarshausen,B3,,1971,2.2,16.3,reinforced concrete,,1.9,2023,II,0,0,9,9.67212,51.44882
+BR-DE-021669,"Brücke ü. d. WL Entwässerungsgraben i. Z. d B3 21,372/",DE91C,Mielenhausen,B3,,2006,3.4,8.6,stone,,2.7,2024,II,2,0,9,9.70688,51.45294
+BR-DE-021670,Brücke ü. d. WL Schedebach i. Z. d. B 3/,DE91C,Scheden,B3,,1993,14.0,7.6,prestressed concrete,,2.3,2023,II,0,0,9,9.72024,51.46166
+BR-DE-021671,"BW 151/Ü1 - Werratalbrücke i. Z. d. A 7; RFB Kassel/Werratalbrücke, Richtungsfahrbahn Kassel",DE91C,Lippoldshausen; Gemarkung: Lippoldshausen,A7,B 80,1993,415.9,17.0,composite steel and concrete,,2.4,2021,III,2,0,9,9.71344,51.4045
+BR-DE-021672,"BW 151/Ü2 - Werratalbrücke i. Z. d. A7; RFB Hannover/Werratalbrücke, Richtungsfahrbahn Hannover",DE91C,Lippoldshausen; Gemarkung: Lippoldshausen,A7,B 80,1993,415.9,16.9,composite steel and concrete,,3.0,2021,III,2,0,9,9.71344,51.4045
+BR-DE-021673,"BW 1076, Brücke über Entwässerungsgraben i. Z. d. B3/",DE91C,Dankelshausen,B3,,2006,2.5,11.6,reinforced concrete,,2.5,2023,II,1,0,9,9.7249,51.4713
+BR-DE-021674,"BW 1077, BW über Entwässerungsgraben i. Z. d. B3/",DE91C,Dankelshausen,B3,,2006,2.5,10.8,reinforced concrete,,2.5,2023,I,0,0,9,9.72445,51.47517
+BR-DE-021675,"BW 3813, Geh- u. Radwegbrücke ü. d. A 38 in km 3,00/",DE91C,Elkershausen,,A 38,2003,56.5,2.8,prestressed concrete,,2.4,2020,,1,0,9,9.88723,51.43072
+BR-DE-021676,"BW 32 - Brücke ü. einen Entwässerungsgraben A 7/Tbw West, Rifa KS",DE91C,Mollenfelde,A7,,1987,2.2,18.4,reinforced concrete,,2.1,2023,II,0,0,9,9.83882,51.41763
+BR-DE-021677,"BW 31 - Brücke ü. einen Wiweg i. Z. d. A7/Tbw West, Rifa KS",DE91C,Dahlenrode / Mollenfelde,A7,WiWeg.,1987,8.8,22.8,reinforced concrete,,2.4,2023,II,0,0,9,9.8421,51.42088
+BR-DE-021678,"BW 30 - ÜF Gemeindestraße , A7 km 279,436/",DE91C,Dahlenrode,,A 7,1987,65.7,6.0,prestressed concrete,,2.9,2020,II,2,0,9,9.84465,51.42568
+BR-DE-021679,"BW 28 - Brücke ü. einen Feldweg i. Z. d. BAB A 7/Tbw West, Rifa Kassel",DE91C,Dahlenrode,A7,WiWeg.,1988,8.8,23.2,reinforced concrete,,2.2,2023,II,1,0,9,9.8497,51.43796
+BR-DE-021680,"BW 27 - Brücke ü. d. Wl. Dramme i. Z. d. BAB A 7/Tbw West, Rifa KS",DE91C,Mariengarten,A7,,1936,8.0,50.0,composite steel and concrete,,2.9,2023,III,0,0,9,9.85385,51.44249
+BR-DE-021681,"Bw 3809, Brücke ü. d. A7 i. Z. d. A38 Göttingen-Halle/Tbw Nord, Rifa KS",DE91C,Volkerode / Mariengarten,A38,A 7,2003,78.2,12.5,prestressed concrete,,2.7,2020,III,7,0,9,9.8644,51.45314
+BR-DE-021682,"BW 3810 - Brücke ü. das Drammetal i. Z. d. A 38/Tbw Nord, Rifa GÖ",DE91C,Dramfeld,A38,L 564,1964,240.0,17.0,prestressed concrete,,2.4,2021,V,2,0,9,9.87183,51.44818
+BR-DE-021683,"BW 18, Brücke ü. Entwässerungsgrabens i. Z. d. A 7/Tbw West, Rifa KS",DE91C,Sieboldshausen,A7,,2005,3.0,11.3,reinforced concrete,,2.0,2023,III,1,0,9,9.87264,51.47401
+BR-DE-021684,"BW 17, Brücke ü. d. A 7 i. Z. einer Gemeindestraße/",DE91C,Lemshausen,,A 7,2004,51.0,6.0,prestressed concrete,,3.0,2020,II,2,0,9,9.87414,51.48022
+BR-DE-021685,"BW 3815 - Brücke ü. einen Wiweg i. Z. d. A 38/Tbw Nord, Rifa GÖ",DE91C,Elkershausen,A38,WiWeg.,2003,10.1,17.0,reinforced concrete,,1.9,2020,II,0,0,9,9.89599,51.42404
+BR-DE-021686,"Bw 3812, Brücke ü. d. K29 i. Z. d. A 38/Tbw Nord, Rifa GÖ",DE91C,Klein Schneen,A38,K 29,2003,12.3,15.0,reinforced concrete,restriction for heavy traffic,2.4,2020,II,4,0,9,9.88303,51.43541
+BR-DE-021687,"BW 3811, Brücke ü. einen Wiweg i. Z. d. BAB A 38/Tbw Nord, Rifa GÖ",DE91C,Kl. Schneen,A38,WiWeg.,2002,7.8,15.0,reinforced concrete,,2.0,2020,II,1,0,9,9.87824,51.44025
+BR-DE-021688,"BW 3814 - Brücke ü. einen Fußweg i. Z. d. BAB A 38/Tbw Nord, Rifa GÖ",DE91C,Elkershausen,A38,Gehweg,2003,2.2,19.9,reinforced concrete,,1.9,2020,III,0,0,9,9.89223,51.4264
+BR-DE-021689,"BW 3820 - Brücke ü. die DB i. Z. d. BAB A 38/Tbw Nord, Rifa GÖ",DE91C,Marzhausen,A38,WiWeg.,2005,93.2,15.0,composite steel and concrete,restriction for heavy traffic,2.4,2020,III,1,0,9,9.91435,51.40482
+BR-DE-021690,"BW 3821, Brücke ü. Gehweg (Flutbr.) i. Z. d. A 38/Tbw Nord, Rifa GÖ",DE91C,Reckershausen,A38,Gehweg,2004,41.0,15.0,prestressed concrete,restriction for heavy traffic,2.2,2020,III,1,0,9,9.92656,51.40041
+BR-DE-021691,"BW 3822, Brücke ü. d. WL Leine u. 2 Wiwege i. Z. A38/Tbw Süd, Rifa GÖ",DE91C,Reckershausen,A38,WiWeg.,2004,63.6,15.0,prestressed concrete,restriction for heavy traffic,2.4,2020,III,1,0,9,9.93379,51.39947
+BR-DE-021692,"BW 3814a, Brücke ü. Graben i. Z. d. BAB A 38/Tbw Nord, Rifa GÖ",DE91C,Elkershausen,A38,,2003,2.2,50.0,reinforced concrete,,3.4,2020,II,0,0,9,9.8942,51.42509
+BR-DE-021693,"BW 3815a, Brücke ü. Graben i. Z. d. BAB A 38/Tbw Süd, Rifa GÖ",DE91C,Elkershausen,A38,,2003,2.2,39.0,reinforced concrete,,2.8,2020,II,0,0,9,9.89857,51.42252
+BR-DE-021694,"BW 16, Brücke ü. Graben i. Z. d. A 7 in km 272,903/Tbw West, Rifa KS",DE91C,Lemshausen,A7,,2005,4.5,18.0,reinforced concrete,restriction for heavy traffic,1.9,2023,I,2,0,9,9.8742,51.48046
+BR-DE-021695,"BW 14 Brücke ü. d. WL Wartangergraben km 272,239, A7/Tbw West, Rifa KS",DE91C,Mengershausen,A7,,2005,4.1,18.0,reinforced concrete,restriction for heavy traffic,2.0,2023,I,10,0,9,9.87564,51.4864
+BR-DE-021696,"BW 15, Brücke ü. d. WL Graben in km 272 i. Z. d. A 7/Tbw West, Rifa KS",DE91C,Mengershausen,A7,,2005,4.5,18.0,reinforced concrete,restriction for heavy traffic,1.7,2023,I,3,0,9,9.87505,51.48398
+BR-DE-021697,Bw 25 Wiweg-Brücke über die A 7/,DE91C,Mariengarten,,A 7,2004,51.0,5.2,prestressed concrete,,2.3,2020,II,2,0,9,9.85931,51.44802
+BR-DE-021698,"BW 11, Brücke ü. d. Wl. Rase i. Z. d. A7 in km 270,977/Tbw West, Rifa KS",DE91C,Rosdorf,A7,Gehweg,2005,11.6,12.0,reinforced concrete,restriction for heavy traffic,2.2,2023,II,8,0,9,9.87783,51.49768
+BR-DE-021699,BW 20 - Brücke ü. d. Wl Horlgraben i. Z. d. BAB A 7/,DE91C,Sieboldshausen,A7,,2003,4.3,44.4,reinforced concrete,,1.9,2020,II,3,0,9,9.87066,51.46591
+BR-DE-021700,"BW 21, Brücke ü. d. A 7 i. Z. Wiweg in km 275,110/",DE91C,Volkerode,,A 7,2002,60.0,6.0,prestressed concrete,,2.4,2020,II,3,0,9,9.86926,51.46076
+BR-DE-021701,"Bw 24, Brücke ü. d. K31 i. Z. d. BAB A7/Tbw West, RiFa KS",DE91C,Mariengarten,A7,K 31,2003,11.2,18.0,reinforced concrete,restriction for heavy traffic,2.0,2020,II,6,0,9,9.86315,51.45187
+BR-DE-021702,"Bw 26 - Brücke ü. d. L564 i. Z. d. BAB A7/Tbw West, Rifa KS",DE91C,Mariengarten,A7,L 564,2003,18.5,18.0,reinforced concrete,restriction for heavy traffic,2.4,2020,II,1,0,9,9.85478,51.44344
+BR-DE-021703,"Bw 19, Brücke ü. d. A 7 i. Z. d. K 30/",DE91C,Volkerode,K30,A 7,2004,58.0,10.5,prestressed concrete,,2.7,2020,I,4,0,9,9.87132,51.46858
+BR-DE-021704,"BW 3896-Brücke ü. d. A 7 i. Z. d. L 573 km 271,697/",DE91C,Mengershausen,L573,A 7,2004,74.7,12.2,prestressed concrete,restriction for heavy traffic,2.3,2020,II,9,0,9,9.87678,51.49124
+BR-DE-021705,"BW 199, Brücke ü. e. Entwässerungsgraben A 7 km 301/Westseite, Rifa Kassel",DE91C,Landwehrhagen,A7,,1935,3.4,30.9,reinforced concrete,,2.2,2023,III,0,0,9,9.59779,51.34296
+BR-DE-021706,"BW 198, Brücke ü. e. Wiweg i. Z. d. A 7 km 301,782/Tbw West, Rifa Kassel",DE91C,Landwehrhagen,A7,WiWeg.,1989,7.2,19.0,reinforced concrete,,1.8,2020,II,0,0,9,9.59821,51.34324
+BR-DE-021707,"BW 197, Brücke ü. e. Wiweg i. Z. d. A 7 km 301,410/Tbw West, Rifa Kassel",DE91C,Landwehrhagen,A7,WiWeg.,1989,9.8,19.2,reinforced concrete,,2.0,2020,II,0,0,9,9.6016,51.34579
+BR-DE-021708,"BW 196, Brücke ü. d. A 7 i. Z. e. Wiweges km 300,783/",DE91C,Landwehrhagen,,A 7,1988,57.0,6.0,prestressed concrete,,2.2,2020,III,0,0,9,9.60676,51.35097
+BR-DE-021709,"BW 195, Brücke ü. d. L 533 i. Z. d. A 7 km 300,206/Westseite, Rifa Kassel",DE91C,Landwehrhagen,A7,L 533,1989,9.0,29.0,reinforced concrete,,2.7,2020,II,1,0,9,9.61076,51.35499
+BR-DE-021710,BW 194 - Brücke ü. d. WL Wellebach i. Z. d. BAB A 7/Mittelteil (Gewölbe),DE91C,Lutterberg,A7,,1937,3.0,40.6,reinforced concrete,,2.5,2023,II,0,0,9,9.61534,51.35958
+BR-DE-021711,"BW 192, Brücke ü. Feldweg i. Z. d. A 7 km 298,873/Unterführung eines Feldweges (Nordseite)",DE91C,Lutterberg,A7,WiWeg.,1988,7.6,21.0,reinforced concrete,,2.1,2020,II,0,0,9,9.62267,51.36414
+BR-DE-021712,"BW 191, Brücke ü. d. A 7 i. Z. d B 496 km 297,748/",DE91C,Lutterberg,B496,A 7,1988,57.0,14.6,prestressed concrete,,3.0,2020,II,3,1,9,9.63703,51.36879
+BR-DE-021713,"BW 190, Brücke ü. d. WL Schlupfgraben A 7 km 297,35/Unterführung Schlupfgraben (Westseite)",DE91C,Lutterberg,A7,,1935,3.7,51.0,reinforced concrete,,2.0,2020,II,4,0,9,9.64202,51.37041
+BR-DE-021714,"Brücke ü. d. Weg ""Viehtrift"" i. Z. d. B 496 km 36,895/",DE91C,Lutterberg,B496,WiWeg.,1968,4.7,13.6,reinforced concrete,,2.8,2023,II,1,0,9,9.62533,51.37646
+BR-DE-021715,BW 189 - Rinderstallbrücke i. Z. d. A 7/Rinderstallbrücke (Westseite),DE91C,Hann. Münden,A7,WiWeg.,1990,79.0,19.0,prestressed concrete,,2.5,2023,III,1,0,9,9.65418,51.37545
+BR-DE-021716,"BW 187, ÜF Wirtschaftsweg BAB A 7 km 295,318/",DE91C,Hann. Münden,,A 7,1990,51.0,6.0,prestressed concrete,,2.3,2020,III,2,1,9,9.65996,51.38378
+BR-DE-021717,"BW 186 - Unterführung Eselsbach i. Z. d. der BAB A 7/Westseite, Rifa Kassel",DE91C,Hann. Münden,A7,,1935,2.8,24.5,reinforced concrete,,2.6,2023,II,0,0,9,9.66039,51.38453
+BR-DE-021718,Brücke ü. d. WL Steinbach i. Z. d. B 496/Franzosenbrücke,DE91C,Hann. Münden,B496,,1969,42.0,11.6,reinforced concrete,,3.0,2020,II,0,0,9,9.62996,51.38833
+BR-DE-021719,"BW 185 - Unterführung Wildbach i. Z. d. BAB A 7/Westseite, Rifa Kassel",DE91C,Hann. Münden,A7,,1935,3.4,13.2,reinforced concrete,,2.8,2023,II,3,0,9,9.66302,51.38889
+BR-DE-021720,BW 184 - Unterführung Königsbach i. Z. d. BAB A 7/RiFa Kassel und RiFa Hannover,DE91C,Hann. Münden,A7,,1936,3.4,84.5,reinforced concrete,,2.9,2023,II,0,0,9,9.66498,51.39205
+BR-DE-021721,"Hed 2, UF WL Rischenbach, B 80 km 7,645/",DE91C,Hedemünden,,,1993,3.8,15.6,reinforced concrete,,2.2,2021,,0,0,9,9.741,51.39332
+BR-DE-021722,"Hed 3, UF WL Rischenbach, Parkplatz B 80 km 7,857/",DE91C,Hedemünden,,,1993,3.5,12.5,reinforced concrete,,2.2,2021,,4,0,9,9.74395,51.39315
+BR-DE-021723,Brücke ü. d. WL Entwässerungsgraben i. Z. d. B 80/,DE91C,Hedemünden,B80,,1958,3.0,14.2,reinforced concrete,,2.3,2023,II,0,0,9,9.78806,51.39092
+BR-DE-021724,"BW 183, UF Wirtschaftsweg BAB A 7 km 293,833/",DE91C,Hann. Münden,,A 7,1988,48.7,6.0,prestressed concrete,,2.9,2020,III,3,0,9,9.66892,51.39576
+BR-DE-021725,"BW 154, ÜF Gemeindestraße BAB A 7 km 292,485/",DE91C,Hann. Münden,,A 7,1989,46.5,6.0,reinforced concrete,,2.0,2020,II,1,0,9,9.68673,51.39767
+BR-DE-021726,"BW 147, UF B 80 BAB A 7 km 286,363/Unterführung B 80 (Nordseite)",DE91C,Laubach,A7,B 80,1993,23.0,20.2,prestressed concrete,,2.5,2020,III,6,0,9,9.76507,51.39798
+BR-DE-021727,"BW 41 - Unterführung eines Weges im Zuge der A 7/Westseite, Rifa Kassel",DE91C,Hedemünden,A7,WiWeg.,1936,4.9,31.0,reinforced concrete,,2.8,2023,II,2,0,9,9.77606,51.39512
+BR-DE-021728,BW 39 - Unterführung der L 564 im Zuge der A 7/Unterführung der L 564 (Nordseite),DE91C,Hedemünden,A7,L 564,1992,57.8,19.0,prestressed concrete,,2.7,2023,III,4,0,9,9.78291,51.39596
+BR-DE-021729,"BW 38, UF W-Weg BAB A 7 km 284,700/Nordseite, Rifa Kassel",DE91C,Hedemünden,A7,WiWeg.,1936,5.7,37.3,reinforced concrete,,2.4,2020,II,0,0,9,9.78709,51.39738
+BR-DE-021730,"HED 10 - Brücke Wi-weg ""Am Rischenbach"" ü. B 80/",DE91C,Hedemünden,,B 80,1993,21.0,9.0,prestressed concrete,,2.0,2020,I,1,0,9,9.75222,51.39614
+BR-DE-021731,"HED 1, UF WL Rischenbach, B 80 km 7,657/",DE91C,Hedemünden,B80,,1994,5.2,16.5,reinforced concrete,,2.1,2021,II,0,0,9,9.73967,51.39336
+BR-DE-021732,"HED 4, UF WL Rischenbach, B 80 km 7,985/",DE91C,Hedemünden,B80,,1994,3.2,18.7,reinforced concrete,,2.2,2021,II,3,0,9,9.74656,51.3934
+BR-DE-021733,HED 7/8 - Brücke ü. d. WL Rischenbach i. Z. d. B 80/,DE91C,Hedemünden,B80,,1994,3.2,34.4,reinforced concrete,,2.3,2020,II,1,0,9,9.75118,51.39586
+BR-DE-021734,HED 11 - Brücke ü. d. Autobahn-Zubringer i. Z. d. B80/,DE91C,Hedemünden,K211,B 80,1994,29.0,16.0,prestressed concrete,,2.4,2020,I,5,0,9,9.76485,51.3959
+BR-DE-021735,HED 12 - Unterführung Holzabfuhrweg im Z. der B 80/Brücke über einen Holzabfuhrweg,DE91C,Hedemünden,B80,WiWeg.,1994,4.5,13.5,reinforced concrete,,2.3,2023,II,2,0,9,9.77526,51.39452

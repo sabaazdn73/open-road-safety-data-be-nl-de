@@ -1,0 +1,1176 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-022912,"BW 7332 - Uf Viehtrift unter A27, Ab 200, St 3323/BW 7332 Unterführung einer Viehtrift",DE932,Bramstedt,A27,,1976,4.5,29.6,reinforced concrete,,2.4,2021,III,0,0,9,8.57902,53.3999
+BR-DE-022913,"BW 7333 - Uf Drepte unter A27, Ab 200, St 3349/BW 7333 Unterführung der Drepte",DE932,Schwegen,A27,,1976,15.0,29.6,reinforced concrete,,2.5,2021,III,1,0,9,8.57907,53.40013
+BR-DE-022914,"BW 7334 - Üf K54 über A27, Ab 200, St 4361/BW 7334 Überführung der K 54",DE932,Driftsethe/Hagen,K54,A 27,1974,61.0,9.5,prestressed concrete,,2.4,2021,III,1,0,9,8.58033,53.40919
+BR-DE-022915,"BW 7337 - Üf Wirtschaftsw. üb. A27, Ab 200, St 7379/BW 7337 Überführung des Weges Holte-Stotel",DE932,Stotel,,A 27,1974,51.6,6.0,prestressed concrete,,2.0,2021,III,3,0,9,8.58163,53.4363
+BR-DE-022916,"BW 7338 - Üf B437 über A27, Ab 210, St 0/BW 7338 Überführung der B 437 Holte-Stotel",DE932,Stotel,B437,A 27,1974,69.2,17.0,prestressed concrete,,3.3,2021,IV,15,0,9,8.58328,53.44187
+BR-DE-022917,"BW 7339 - Üf Wirtschaftsw. über A27, Ab 210, St 882/BW 7339 Überführung WW ""Työrgenstraße""",DE932,Stotel,,A 27,1975,46.0,6.0,prestressed concrete,,1.8,2021,III,2,0,9,8.58708,53.44946
+BR-DE-022918,"BW 7340 - Üf Wirtschaftsw. üb. A27, Ab 210, St 2147/BW 7340 Überführung der Fleester Straße",DE932,Stotel,,A 27,1975,60.6,6.0,prestressed concrete,,1.9,2021,III,2,0,9,8.59545,53.45962
+BR-DE-022919,"Moorbrücke iZd. der B 6 Ab. 10 - Stat. 2160/B6 über Moorgelände, Überbau Ostseite",DE932,Nesse,B6,,1975,95.9,14.3,reinforced concrete,,2.9,2019,III,12,0,9,8.60057,53.46549
+BR-DE-022920,"BW 7341 - Uf Lune u. B6 unter A27, Ab 210, St 2723/Rifa Bremen",DE932,Stotel/Loxstedt,A27,B 6,1977,301.0,19.5,prestressed concrete,,3.0,2020,IV,1,0,9,8.6003,53.4639
+BR-DE-022921,"BW 7341 N - Uf Wi.-Weg unter A 27, Ab 220, St 378/BW 7341 N Unterführung Feldweg Kuhmede",DE932,Nesse,A27,WiWeg.,1974,7.6,41.1,reinforced concrete,,2.4,2021,III,4,0,9,8.60477,53.46732
+BR-DE-022922,"BW 7342 - Üf Wirtschaftsw. üb. A27, Ab 220, St 1140/BW 7342 Überführung des Weges Surhalge Helmer",DE932,Loxstedt,,A 27,1973,63.6,6.5,prestressed concrete,,2.7,2021,III,0,0,9,8.6117,53.47277
+BR-DE-022923,"BW 7343 - Uf Flethgraben u. A 27, Ab 220, St 1972/BW 7343 Unterführung WL Flethgraben",DE932,Loxstedt,A27,,1973,4.7,37.1,reinforced concrete,,2.2,2021,III,6,0,9,8.61791,53.47925
+BR-DE-022924,"BW 7344 - Üf Gemeindestr. über A27, Ab 220, St 2521/BW 7344 Überführung Zur Siedewurt",DE932,Loxstedt,,A 27,1973,47.5,10.0,prestressed concrete,,2.4,2021,III,0,0,9,8.62098,53.48382
+BR-DE-022925,"ÜF der B 71 ü. d. DB CUX-HB in Abs 7, Stat 482/",DE932,Bremerhaven,B71,,1975,50.0,13.8,prestressed concrete,,2.3,2020,III,2,0,9,8.63432,53.49462
+BR-DE-022926,"ÜF d. B 71 ü. d. K 56 in Abs. 7, Stat. 708/",DE932,Hohewurth,B71,K 56,1975,13.1,13.8,reinforced concrete,,1.9,2020,II,1,0,9,8.6376,53.49405
+BR-DE-022927,"BW 7341c - Zubringer A27/B6, A27, Ab 210NP, St 194/BW 7341c ""Verbindungsrampe L 135/ 7341a""",DE932,Stotel/Loxstedt,A27,,1977,194.9,16.5,prestressed concrete,,2.7,2020,IV,0,0,9,8.59812,53.46483
+BR-DE-022928,"BW 7341a - Zubringer A27/B6, A27, Ab 210NP, St 347/BW 7341a_A ""Moorbrücke"" / Auffahrt Rifa Bremen",DE932,Stotel/Loxstedt,A27,WiWeg.,1977,125.0,10.8,prestressed concrete,,2.9,2020,IV,2,0,9,8.59887,53.46369
+BR-DE-022929,"BW 7334a - Uf Wl unter A27, Ab 200, St 4680/BW 7334a Durchlaß unter A 27",DE932,Loxstedt,A27,,1974,2.4,29.0,steel,,2.9,2021,III,3,0,9,8.58052,53.41206
+BR-DE-022930,"B437 - Unterführung eines Graben, km 26,387/Gesamtbauwerk",DE932,Dedesdorf,B437,,2002,2.1,26.7,steel,,1.8,2021,II,1,0,9,8.51226,53.43753
+BR-DE-022931,"UF d. B 437 u. d. L 121 in Abs. 275, Stat. 0/",DE932,Oldendorf,L121,B 437,2002,49.0,12.8,prestressed concrete,,2.0,2020,I,0,0,9,8.5169,53.4376
+BR-DE-022932,"ÜF d. B 437 ü. e. Graben in Abs 275, Stat 425/",DE932,Stotel,B437,,2002,2.9,21.3,steel,,2.0,2020,II,3,0,9,8.52329,53.43768
+BR-DE-022933,"ÜF d. B 437 ü. e. Graben in Abs. 275, Stat. 841/",DE932,Stotel,B437,,2002,2.9,17.5,steel,,2.0,2020,II,1,0,9,8.52955,53.43764
+BR-DE-022934,"UF B 437 ud. Weg Burmesters Helmer Ab 275, St 1002/",DE932,Maihausen,,B 437,2003,53.5,4.5,prestressed concrete,,2.4,2020,II,0,0,9,8.53195,53.43744
+BR-DE-022935,"ÜF d. B 437 ü. e. Graben Abs. 275, Stat. 1600/",DE932,Esenshamm-Rode,B437,,2002,2.9,18.0,steel,restriction for heavy traffic,2.0,2020,II,3,0,9,8.54047,53.43577
+BR-DE-022936,"ÜF d. B 437 ü. e. Graben in Abs. 275, Stat. 2425/",DE932,Esenshamm-Rode,B437,,2002,2.9,17.5,steel,,2.0,2020,II,0,0,9,8.55218,53.4335
+BR-DE-022937,"ÜF d. B 437 ü. d. Lune in Abs. 275, Stat. 3320/Vorlandbrücke West",DE932,Stotel,B437,Sonstige Straße,2003,122.2,14.5,composite steel and concrete,,2.9,2019,II,2,1,9,8.56476,53.43611
+BR-DE-022938,"UF d. B 437 u. Speckjer Straße. Abs 275, Stat 3758/",DE932,Stotel,,B 437,2002,59.0,9.5,prestressed concrete,restriction for heavy traffic,2.2,2020,I,1,0,9,8.57032,53.43819
+BR-DE-022939,"ÜF d. B 437 ü. e. Graben in Abs. 275, Stat. 4161/",DE932,Stotel,B437,,2002,2.9,31.0,steel,restriction for heavy traffic,2.0,2020,II,1,0,9,8.57558,53.43989
+BR-DE-022940,BW 8393 - Uf Radweg unter Abfahrt AS Stotel/,DE932,Stotel,A27,Radweg,2000,4.5,17.5,reinforced concrete,,1.9,2018,II,6,0,9,8.58527,53.4414
+BR-DE-022941,"ÜF d. B 437 ü. e. Graben in Abs. 275, Stat. 1037/",DE932,Maihausen,B437,,2002,2.9,20.0,steel,restriction for heavy traffic,2.0,2020,II,0,0,9,8.53247,53.43738
+BR-DE-022942,"ÜF GRW iZd B 71 ü. d. Dohrener Bach, Ab 25, St 2144/",DE932,Heerstedt,,,1988,9.9,2.4,timber,,2.0,2023,,1,0,9,8.7788,53.45883
+BR-DE-022943,"ÜF d. B 71 üd. Dohrener Bach in Abs. 25, Stat 2144/",DE932,Heerstedt,B71,,1956,5.5,11.6,reinforced concrete,,2.2,2020,II,1,0,9,8.7788,53.45883
+BR-DE-022944,"ÜF d. B 71 üd. Beverstedter Bach Abs 35, Stat 404/",DE932,Beverstedt,B71,,2004,7.8,11.5,reinforced concrete,restriction for heavy traffic,2.1,2020,II,0,0,9,8.82156,53.43885
+BR-DE-022945,"ÜF e. GRW iZd. B 71 üd. Lune Abs 55, Stat 3210/",DE932,Kirchwistedt,,,1972,14.6,2.6,reinforced concrete,,2.0,2020,,0,0,9,8.88731,53.42614
+BR-DE-022946,"ÜF d. B 71 ü. d. Lune in Abs. 55, Stat. 3210/",DE932,Kirchwistedt,B71,,1954,7.6,11.8,reinforced concrete,,2.2,2020,II,0,0,9,8.88731,53.42614
+BR-DE-022947,"UF d. B 71 u. e. Wirtschaftsweg in Abs. 45, St. 718/",DE932,Beverstedt,,B 71,2003,21.3,6.0,prestressed concrete,,2.0,2020,II,0,0,9,8.83666,53.43679
+BR-DE-022948,"BW 7328 - Üf L134 über A27, Ab 190, St 3400/BW 7328 Überführung der L 134 Hagen-Uthlede",DE932,Hagen,L134,A 27,1976,39.2,13.5,prestressed concrete,,1.9,2021,III,0,0,9,8.61043,53.33819
+BR-DE-022949,"BW 7329 - Üf Wirtschaftsw. üb. A27, Ab 190, St 6779/BW 7329 Überführung WW Driftsether Gruft",DE932,Sandstedt,,A 27,1976,42.2,6.5,prestressed concrete,,2.2,2021,III,1,0,9,8.58157,53.36315
+BR-DE-022950,"BW 7331 - Üf Wirtschaftsw. üb. A27, Ab 200, St 2055/BW 7331 Überführung Driftsether Damm",DE932,Rechtenfleth,,A 27,1976,49.8,6.0,prestressed concrete,,2.2,2021,III,0,0,9,8.57606,53.38864
+BR-DE-022951,"BW 7322 - Üf K48 über A27, Ab 190, St 0/Überführung K 48 Lehnstedt-Uthlede",DE932,Wulsbüttel,K48,A 27,1977,46.8,16.2,prestressed concrete,,2.8,2021,IV,1,0,9,8.61901,53.3088
+BR-DE-022952,"BW 7330 - Üf K51 über A27, Ab 200, St 0/BW 7330 Überführung der K 51",DE932,Driftsethe,K51,A 27,1976,47.6,17.2,prestressed concrete,,2.4,2021,III,2,0,9,8.57676,53.37035
+BR-DE-022953,A 27 / Überführung Wirtschaftsweg Kuhlmoor/,DE932,Seedorf,,A 27,1977,46.9,6.0,prestressed concrete,,2.3,2014,III,1,1,9,8.61888,53.30572
+BR-DE-022954,"BW 7323 - Üf Wirtschaftsw. über A27, Ab 190, St 523/BW 7323",DE932,Wulsbüttel,,A 27,1977,53.0,6.0,prestressed concrete,,2.0,2021,III,0,0,9,8.61972,53.31348
+BR-DE-022955,"BW 7324 - Uf Kuhfleth unter A27, Ab 190, St 807/BW 7324 TBW 1 Durchlaß unter A 27, Kuhfleth",DE932,Hagen,A27,,1976,2.4,36.8,reinforced concrete,,2.3,2021,III,1,0,9,8.62007,53.31603
+BR-DE-022956,"BW 7328b - Uf Wl unter A27, Ab 190, St 5640/Rifa HB",DE932,Kassebruch,,,1976,3.0,23.2,reinforced concrete,,2.0,2021,II,1,0,9,8.59103,53.35464
+BR-DE-022957,"BW 7331a - Uf Wl unter A27, Ab 200, St 2486/BW 7331a Durchlaß unter A 27",DE932,Sandstedt,A27,,1975,2.4,55.1,steel,,2.8,2021,III,0,0,9,8.5772,53.39245
+BR-DE-022958,A 27 / Überführung Philosophenweg/,DE932,Seedorf,,A 27,1976,46.5,6.0,prestressed concrete,,2.3,2023,III,0,0,9,8.62134,53.29604
+BR-DE-022959,B 3 über DB HH-CUX/Überführung der B3 neu über die DB,DE933,Neu Wulmstorf,B3,,2010,56.8,15.2,prestressed concrete,restriction for heavy traffic,2.0,2021,I,1,0,9,9.77129,53.47208
+BR-DE-022960,"ÜF d. B 3 ü. e. Fußgängertunnel in Ab 1450, St 2175/",DE933,Neu Wulmstorf,B3,G+R,2011,5.5,22.0,steel,,2.2,2022,I,0,0,9,9.77383,53.47359
+BR-DE-022961,"UF Vorflut in Abs. 100, Stat. 2730/Rifa Stade",DE933,Neu Wulmstorf / Rübke,A26,,2017,9.0,15.0,reinforced concrete,,1.8,2022,I,0,0,9,9.76291,53.4861
+BR-DE-022962,"ÜF WiWeg ""Brockmannsweg"" in Abs. 100, Stat. 2785/",DE933,Neu Wulmstorf,,A 26,2019,65.5,8.6,prestressed concrete,,1.9,2024,I,1,0,9,9.76373,53.48615
+BR-DE-022963,"UF Wl. Moorbeck-Schulbeck in Abs 100, Stat 3135/Rifa Stade",DE933,Neu Wulmstorf / Rübke,A26,,2017,10.0,15.0,reinforced concrete,,1.8,2022,I,0,0,9,9.76894,53.48665
+BR-DE-022964,"UF Wl. Wiesengraben in Abs. 100, Stat. 3855/Rifa Stade (Nord)",DE933,Neu Wulmstorf,A26,,2018,8.4,16.5,reinforced concrete,,1.2,2023,I,0,0,9,9.77918,53.48873
+BR-DE-022965,ÜF der L 235 über die A 26 in Abs. 100 Stat. 3982/,DE933,AS Neu Wulmstorf (10),L235,A 26,2019,47.0,13.3,reinforced concrete,,2.4,2024,I,0,0,9,9.7809,53.48924
+BR-DE-022966,Talbrücke Mühlenbach/Überbau Ost (Rifa Flensburg),DE933,Bezirk Harburg / Sinstorf,A7,G,1974,162.0,14.7,prestressed concrete,,2.7,2021,II,1,0,9,9.97291,53.41947
+BR-DE-022967,Marmstorfer Poststraße/Rahmen Nord,DE933,Bezirk Harburg / Marmstorf,A7,G,1973,28.9,15.3,reinforced concrete,,2.2,2021,IV,12,0,9,9.95786,53.42675
+BR-DE-022968,"BW 7407 - Uf Gemeindestr. unter A7, Ab 650, St 656/Fahrtrichtung Hamburg",DE933,Emmelndorf,A7,G,1974,12.8,19.5,reinforced concrete,,2.2,2024,III,1,0,9,9.99331,53.39843
+BR-DE-022969,"BW 7408 - Uf Gemeindestr. unt. A7, Ab 650, St 1213/Fahrtrichtung Hamburg",DE933,Fleestedt,A7,G,1974,8.7,19.5,reinforced concrete,,2.2,2024,III,2,0,9,9.98825,53.40244
+BR-DE-022970,"BW 7409 - Uf Gemeindestr. unt. A7, Ab 650, St 1602/Teilbauwerk Nordosten, RiFa Hamburg",DE933,Fleestedt,A7,G,1974,11.2,23.3,reinforced concrete,,2.2,2024,III,2,0,9,9.98521,53.40543
+BR-DE-022971,"BW 7410 - Uf DB und Weg unter A7, Ab 650, St 1999/Fahrtrichtung Hamburg",DE933,Fleestedt,A7,G,1974,33.2,25.8,reinforced concrete,,3.0,2023,III,5,0,9,9.98255,53.40864
+BR-DE-022972,"BW 7411 - Üf L213 über A7, Ab 660, St 0/Von Nord Nach Süd/Auffahrt Ri Hannover",DE933,Fleestedt,L213,A 7,1974,74.5,12.1,prestressed concrete,,2.4,2024,IV,2,0,9,9.98086,53.41095
+BR-DE-022973,"BW 7412 - Üf Gemeindestr. über A7, Ab 660, St 370/",DE933,Fleestedt,,A 7,1974,47.1,11.5,reinforced concrete,,2.5,2024,III,2,0,9,9.97857,53.41397
+BR-DE-022974,"BW 7500 - Uf Gemeindstr. unt. A261, Ab 20, St 1462/Fahrtrichtung Hamburg",DE933,Neu-Leversen,A261,G,1982,19.2,15.4,prestressed concrete,,3.0,2017,III,2,0,9,9.9194,53.41124
+BR-DE-022975,"BW 7501 - Uf Wirtsch. w. unt. A261, Ab 20, St 1155/Fahrtrichtung Hamburg",DE933,Neu-Leversen,A261,WiWeg.,1981,6.3,16.6,reinforced concrete,,2.5,2017,III,1,0,9,9.9168,53.409
+BR-DE-022976,"BW 7502 - Üf K52 über A261, Ab 20, St 0/",DE933,Tötensen,K52,A 261,1982,45.0,15.5,prestressed concrete,,2.5,2017,I,5,0,9,9.90455,53.40186
+BR-DE-022977,Hauptwettern,DE933,Im Zuge A1 über Hauptwettern,A1,,1937,5.2,43.4,stone,,2.5,2020,,29,0,9,10.0297,53.44455
+BR-DE-022978,"BW 429 - Uf Wirtschaftsw. unter A1, Ab 370, St 941/Fahrtrichtung Bremen",DE933,Maschen,A1,WiWeg.,1966,8.8,17.0,reinforced concrete,,2.0,2024,III,4,0,9,10.02618,53.39928
+BR-DE-022979,"BW 428 - Üf Gemeindestr. über A1, Ab 370, St 1398/",DE933,Maschen,,A 1,1965,42.0,7.5,composite steel and concrete,,2.2,2024,V,5,0,9,10.02726,53.40336
+BR-DE-022980,"BW 427 - Uf Mühlenbach unter A1, Ab 370, St 2216/",DE933,Glüsingen,A1,,1936,4.4,41.0,reinforced concrete,,2.9,2020,III,7,1,9,10.02903,53.41065
+BR-DE-022981,"BW 425 - Üf Gemeindestr. über A1, Ab 370, St 2165/",DE933,Glüsingen,,A 1,1965,42.0,7.5,composite steel and concrete,,2.8,2020,V,4,0,9,10.02892,53.4102
+BR-DE-022982,"BW 424 - UF Gemeindestr. unter A1, Ab 370, St 3343/Fahrtrichtung Bremen",DE933,Meckelfeld,A1,G,1966,11.2,19.0,reinforced concrete,,2.3,2024,III,9,0,9,10.0321,53.42063
+BR-DE-022983,"BW 423 - Uf DB unter A1, Ab 370, St 3525/Fahrtrichtung Bremen",DE933,Meckelfeld,A1,,1966,40.7,18.6,prestressed concrete,,2.8,2024,II,7,0,9,10.03288,53.4222
+BR-DE-022984,"BW 422 - UF K 29 unter A1, Ab 370, St 3645/Fahrtrichtung Bremen",DE933,Meckelfeld,A1,K 29,1966,12.1,21.6,reinforced concrete,,2.3,2024,III,8,0,9,10.03339,53.42324
+BR-DE-022985,"BW 421 - Uf Wl u. Weg unter A1, Ab 370, St 3748/Fahrtrichtung Bremen",DE933,Meckelfeld,A1,G,1966,26.3,17.0,composite steel and concrete,,3.0,2020,V,5,0,9,10.03384,53.42413
+BR-DE-022986,"BW 420 - Üf Gemeindestr. über A1, Ab 370, St 5432/",DE933,Rönneburg,,A 1,1965,42.0,7.5,composite steel and concrete,,2.7,2020,V,10,1,9,10.03101,53.439
+BR-DE-022987,"BW 425a - Üf Radweg über A1, Ab 370, St 2156/",DE933,Maschen,,A 1,1980,42.0,2.5,prestressed concrete,,2.0,2020,,5,0,9,10.0289,53.41012
+BR-DE-022988,"B 404 km 42,576 Rö 1/",DE933,Rönne,,B 404,1976,18.2,6.0,prestressed concrete,,2.3,2019,II,3,0,9,10.33188,53.40694
+BR-DE-022989,B 404 / Elbe (Wehrbrücke)/,DE933,Geesthacht,B404,waterway,1966,409.5,15.5,steel,,3.0,2016,II,1,0,9,10.33644,53.42472
+BR-DE-022990,"B 404 km 41,161 / L217 km 13,872/",DE933,Marschacht,B404,L 217,1965,44.0,14.2,prestressed concrete,,1.8,2019,II,6,0,9,10.33788,53.41886
+BR-DE-022991,"B 404 Elbevorlandbrücke 40,883/Elbevorlandbrücke",DE933,Marschacht,B404,,1966,237.0,15.5,prestressed concrete,,2.5,2024,I,1,0,9,10.33777,53.42107
+BR-DE-022992,"BW 125b - Uf Zufl. Aue 2 unter A1, Ab 280, St 6250/Tbw 1 - Rifa Hamburg",DE933,Heidenau,A1,,2011,8.0,18.0,reinforced concrete,restriction for heavy traffic,1.7,2023,I,2,0,9,9.58624,53.32241
+BR-DE-022993,"BW 122 - Üf K15 über A1, Ab 290, St 0/BW 122 - Überführung der K 15 über die A 1",DE933,Hollinde,K15,A 1,2009,51.4,12.2,prestressed concrete,restriction for heavy traffic,1.8,2023,,2,0,9,9.63578,53.33789
+BR-DE-022994,"BW 123 - Uf Aue unter A1, Ab 280, St 7687/Tbw 1 - Rifa Hamburg",DE933,Heidenau,A1,,2011,9.5,18.0,reinforced concrete,restriction for heavy traffic,1.6,2023,I,1,0,9,9.60455,53.32918
+BR-DE-022995,"BW 124 - Üf Gemeindestr. über A1, Ab 280, St 6984/",DE933,Heidenau,,A 1,2011,51.5,8.6,prestressed concrete,,1.8,2023,,1,0,9,9.59529,53.32617
+BR-DE-022996,"B 75 km 4,658 Brücke über den WL Este/",DE933,Kakenstorf,B75,,1953,10.5,14.5,reinforced concrete,,2.3,2019,II,0,0,9,9.75302,53.30444
+BR-DE-022997,"B 75 km 2,958 DB Buchholz-Bremervörde (alt)/",DE933,Kakenstorf,B75,,1958,8.4,14.0,prestressed concrete,,2.0,2019,III,0,0,9,9.77124,53.31493
+BR-DE-022998,"B 3 km 83,592 über Wl. Sprötzer Bach/",DE933,Sprötze,B3,,1846,4.0,13.7,stone,,2.4,2021,II,10,0,9,9.80326,53.31017
+BR-DE-022999,"BW 120 - Üf L141 über A1, Ab 300, St 0/BW 120 - Überführung L 141/AS Hollenstedt",DE933,Hollenstedt,L141,A 1,1992,61.0,15.2,prestressed concrete,,2.4,2023,,11,0,9,9.71052,53.35864
+BR-DE-023000,"BW 108 - Üf Gemeindestr. über A1, Ab 310, St 1392/BW 108 Brücke",DE933,Dibbersen,,A 1,1998,57.5,6.0,prestressed concrete,,2.3,2023,,4,0,9,9.82557,53.37184
+BR-DE-023001,"BW 114 - Uf Aarbach unter A1, Ab 300, St 2041/Tbw 1 - Rifa Hamburg",DE933,Hollenstedt,A1,,2011,8.9,23.4,reinforced concrete,restriction for heavy traffic,1.2,2023,I,8,1,9,9.73834,53.36634
+BR-DE-023002,"BW 121a - Uf Heidbach unter A1, Ab 290, St 4232/Tbw 1 - RF Hamburg, BA I",DE933,Hollenstedt,A1,,2009,7.0,18.2,reinforced concrete,restriction for heavy traffic,1.8,2023,I,2,0,9,9.69342,53.3539
+BR-DE-023003,"BW 109 - Üf B3 über A1, Ab 310, St 0/BW 109 - Überführung der B 3 über die A1",DE933,Mienenbüttel,B3,A 1,2009,56.2,13.2,prestressed concrete,,2.0,2023,I,5,0,9,9.80469,53.37118
+BR-DE-023004,"BW 110 - Uf K 63 unter A1, Ab 300, St 6010/TBW 1 - RF Hamburg - Bremen, BA I",DE933,Mienenbüttel,A1,K 63,2009,15.6,18.2,reinforced concrete,,2.0,2023,I,2,0,9,9.7969,53.37093
+BR-DE-023005,"BW 111 - Uf Gemeindestr. unter A1, Ab 300, St 4753/Tbw 1 - Rifa Hamburg",DE933,Oldendorf,A1,G,2011,5.5,18.1,reinforced concrete,restriction for heavy traffic,1.8,2023,I,1,0,9,9.77805,53.37034
+BR-DE-023006,"BW 112 - Üf Gemeindestr. über A1, Ab 300, St 3354/",DE933,Oldendorf,,A 1,2011,51.2,8.1,prestressed concrete,,2.0,2023,,2,0,9,9.75706,53.36966
+BR-DE-023007,"BW 113 - Uf Waldweg unter A1, Ab 300, St 2655/Tbw 1 - Rifa Hamburg",DE933,Oldendorf,A1,Forstw.,2011,5.5,17.7,reinforced concrete,restriction for heavy traffic,1.8,2023,I,5,0,9,9.74676,53.36859
+BR-DE-023008,"BW 115 - Üf Gemeindestr. über A1, Ab 300, St 1842/",DE933,Hollenstedt,,A 1,2011,59.4,9.1,prestressed concrete,,1.8,2023,,8,0,9,9.73563,53.36559
+BR-DE-023009,"BW 116 - Uf Rebeck unter A1, Ab 300, St 1202/Tbw 1 - Rifa Hamburg",DE933,Hollenstedt,A1,,2011,8.2,22.3,reinforced concrete,restriction for heavy traffic,1.7,2023,I,4,0,9,9.7269,53.36317
+BR-DE-023010,"BW 117 - Uf K40 unter A1, Ab 300, St 866/Tbw 1 - Rifa Hamburg",DE933,Hollenstedt,A1,K 40,2011,13.6,18.3,reinforced concrete,restriction for heavy traffic,1.8,2023,I,3,0,9,9.72232,53.36191
+BR-DE-023011,"BW 119 - Uf Este unter A1, Ab 300, St 364/Tbw 1 - Rifa Hamburg",DE933,Hollenstedt,A1,,2011,24.9,19.0,reinforced concrete,restriction for heavy traffic,1.9,2023,I,2,0,9,9.71548,53.36002
+BR-DE-023012,"BW 121 - Üf Gemeindestr. über A1, Ab 290, St 2268/BW 121 - Überführung der Gemeindestraße ü. d. A1",DE933,Hollinde,,A 1,2009,49.7,7.5,prestressed concrete,,1.8,2023,,0,0,9,9.66666,53.34647
+BR-DE-023013,"B 3 km 82,803 DB Bremen - Harburg/Stabbogenbrücke",DE933,Sprötze,B3,,2018,56.0,13.3,steel,,2.2,2023,I,2,0,9,9.79971,53.30348
+BR-DE-023014,"B 75 km 88,467 Niederschlagswasser/",DE933,Buchholz,B75,,,2.4,14.1,stone,,2.1,2021,II,3,0,9,9.8478,53.341
+BR-DE-023015,"B 75 km 88,956 Niederschlagswasser/",DE933,Buchholz,B75,,,2.4,19.2,stone,,2.4,2021,II,2,0,9,9.85184,53.34479
+BR-DE-023016,"Brücke über ""Am Sööl n"" (BW 106)/Fahrtrichtung Bremen",DE933,Dibbersen,A1,G,1935,4.7,30.5,reinforced concrete,,2.5,2019,III,0,0,9,9.8721,53.37235
+BR-DE-023017,"BW 105a - Üf Gemeindestr. über A1, Ab 330, St 0/",DE933,Dibbersen,,A 1,1975,58.6,17.2,prestressed concrete,,2.9,2024,I,3,0,9,9.88274,53.37123
+BR-DE-023018,"BW 104 - Uf K12 unter A1, Ab 330, St 1466/Fahrtrichtung Bremen",DE933,Nenndorf,A1,K 12,1937,12.6,15.2,prestressed concrete,,2.4,2024,III,3,0,9,9.9045,53.37272
+BR-DE-023019,"BW 103 - Uf Gemeindestr. unter A1, Ab 330, St 2958/Fahrtrichtung Hamburg",DE933,Klecken,A1,G,1937,8.4,15.2,reinforced concrete,,2.7,2024,III,1,0,9,9.92661,53.37504
+BR-DE-023020,"BW 102E - Uf DB unter A1, Ab 330, St 3408/Fahrtrichtung Bremen",DE933,Klecken,A1,,1969,44.0,15.0,composite steel and concrete,,3.0,2020,IV,0,0,9,9.93328,53.37573
+BR-DE-023021,"BW 101U - Uf K39 unter A1, Ab 330, St 5708/Fahrtrichtung Hamburg",DE933,Hittfeld,A1,K 39,1937,10.4,15.2,reinforced concrete,,2.3,2024,III,2,0,9,9.96732,53.3793
+BR-DE-023022,"BW 102W - Uf Wirtschaftsw. unt. A1, Ab 330, St 3368/Fahrtrichtung Hamburg",DE933,Klecken,A1,WiWeg.,1937,5.2,15.0,reinforced concrete,,3.0,2020,III,0,0,9,9.93268,53.37568
+BR-DE-023023,"BW 7503 - Uf Gemeindestr. unt. A261, Ab 10, St 3231/Fahrtrichtung Hamburg",DE933,Nenndorf,A261,G,1982,14.6,14.8,reinforced concrete,,2.4,2017,III,2,0,9,9.88898,53.39472
+BR-DE-023024,"BW 7504 - Uf Wirtsch. weg. unt. A261, Ab 10, St 2300/Fahrtrichtung Hamburg",DE933,Nenndorf,A261,WiWeg.,1981,8.1,22.4,reinforced concrete,,2.1,2017,III,0,0,9,9.87964,53.38854
+BR-DE-023025,"BW 7505 - Üf K26 über A261, Ab 10, St 1562/",DE933,Emsen,K26,A 261,1981,61.3,11.2,prestressed concrete,,3.0,2017,I,0,0,9,9.87286,53.38328
+BR-DE-023026,"BW 7506 - Üf K13 über A261, Ab 10, St 618/",DE933,Emsen,K13,A 261,1981,51.5,11.2,prestressed concrete,,3.3,2017,I,1,0,9,9.86275,53.37732
+BR-DE-023027,"BW 107 - Üf K13 über A1, Ab 320, St 741/BW 107 - Überführung der K 13 über die A1",DE933,Emsen,K13,A 1,2009,59.5,12.2,prestressed concrete,restriction for heavy traffic,2.0,2023,,2,0,9,9.86561,53.37294
+BR-DE-023028,"BW 7507 - Uf A261 unter A1, Ab 320, St 0/TBW 1 - RF Hamburg - Bremen, BA I",DE933,Dibbersen,A1,A 261 (Ast),2009,66.0,18.2,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,9.85449,53.37275
+BR-DE-023029,B 75 Überf. der K 13 Bu 1a/BU 1a,DE933,Dibbersen,K13,B 75,2013,23.6,11.8,prestressed concrete,,2.2,2024,I,7,0,9,9.873,53.36199
+BR-DE-023030,"B 75 Überf. der K 13, Bu 1b/BU 1b",DE933,Dibbersen,K13,B 75,2013,23.6,10.1,prestressed concrete,,2.0,2024,I,7,0,9,9.87391,53.36241
+BR-DE-023031,"B 75 Gem.-Str. ""Kirchweg"" Bu 2/Bu 2 - UF Dibberser Kirchweg i. Z. der B 75n",DE933,Dibbersen,B75,G,2013,15.5,7.5,reinforced concrete,,2.0,2024,I,1,0,9,9.88102,53.36585
+BR-DE-023032,"B 75 über A1 in km 25+801,655 Bu 3/Bauwerk Bu 3 - Unterführung der BAB A1",DE933,Dibbersen,B75,A 1,2013,50.4,13.1,prestressed concrete,,2.3,2024,I,0,0,9,9.88679,53.3711
+BR-DE-023033,"BW 100 W - Üf K77 über A1, Ab 340, St 474/",DE933,Hittfeld / Lindhorst,K77,A 1,2011,60.0,16.6,prestressed concrete,,2.4,2024,I,4,0,9,9.98806,53.38091
+BR-DE-023034,"BW 101 - ÜF L213 über A1, Ab 340, St 0/",DE933,Hittfeld,L213,A 1,2020,61.1,16.6,prestressed concrete,,1.0,2020,I,4,0,9,9.98097,53.38047
+BR-DE-023035,"BW 24009 - Uf Forstweg unter A7, Ab 580, St 7400/alte Bahnunterführung Rifa HH",DE933,Thieshope,A7,Forstw.,1939,11.4,19.0,reinforced concrete,,2.3,2020,II,1,0,9,10.07331,53.3028
+BR-DE-023036,"BW 24008 - Uf L215 unter A7, Ab 590, St 0/",DE933,Thieshope,A7,L 215,1938,12.0,38.2,reinforced concrete,,2.5,2020,II,4,0,9,10.0712,53.30873
+BR-DE-023037,"BW 24007 - Uf K22 unter A7, Ab 590, St 1240/",DE933,Stelle/Brackel,A7,K 22,1939,12.3,37.0,reinforced concrete,,2.5,2020,II,0,0,9,10.06188,53.31822
+BR-DE-023038,"BW 24005 - UF K9 unter A7, Ab 600, St 0/",DE933,Ramelsloh,A7,K 9,1939,11.2,39.9,stone,,3.4,2023,II,8,0,9,10.03879,53.34304
+BR-DE-023039,"BW 24004 - ÜF Gemeindestr. über A7,Ab 600,St 696/",DE933,Ramelsloh,,A 7,1984,58.0,6.0,prestressed concrete,,2.2,2023,III,3,0,9,10.03812,53.34928
+BR-DE-023040,"BW 24002 - ÜF Gemeindestr. üb. A7, Ab 600,St 2743/",DE933,Seevetal,,A 7,1985,59.2,6.0,prestressed concrete,,2.2,2024,III,6,0,9,10.03311,53.36717
+BR-DE-023041,"BW 24001 - Üf K10 über A7, Ab 610, St 390/",DE933,Seevetal,K10,A 7,1974,115.3,12.2,composite steel and concrete,,3.8,2024,V,4,0,9,10.0274,53.37043
+BR-DE-023042,"BW 100 - Uf Seeve unter A1, Ab 350AD, St 61/Fahrtrichtung Bremen",DE933,Maschen,A1,,1937,36.5,19.2,prestressed concrete,,2.2,2024,III,3,0,9,10.0088,53.38057
+BR-DE-023043,"BW 431 - Uf A1 unter A39, Ab 430, St 0/Fahrtrichtung Harburg (Überbau Nord)",DE933,Seevetal,A39,A 1,1966,64.1,16.5,composite steel and concrete,,2.7,2022,II,15,0,9,10.02264,53.39109
+BR-DE-023044,"BW 430G - Uf Graben unter A1, Ab 370, St 404/",DE933,Seevetal - Maschen,A1,,1936,3.1,72.0,reinforced concrete,,2.5,2020,III,7,0,9,10.0242,53.3946
+BR-DE-023045,"BW 430 - Uf WL Seeve u. Weg unt. A1, Ab 370, St 669/Fahrtrichtung Hamburg",DE933,Maschen,A1,WiWeg.,1950,52.8,20.8,reinforced concrete,,2.4,2020,IV,5,0,9,10.02523,53.39691
+BR-DE-023046,"BW MA 1 - Uf Gemeindestr. unt. A39, Ab 420, St 1285/Rifa Hamburg",DE933,Seevetal,A39,G,1968,12.8,15.7,prestressed concrete,,2.9,2023,III,4,0,9,10.0266,53.39058
+BR-DE-023047,"BW 7402 - Uf Weg u. Seeve unter A7, Ab 630, St 65/Fahrtrichtung Hamburg",DE933,Maschen,A7,G,1974,64.0,15.2,prestressed concrete,,2.5,2017,IV,0,0,9,10.01513,53.37491
+BR-DE-023048,"BW 7400 - Uf A7 unter Ast A7, Ab 600BC, St 1203/Brücke",DE933,Seevetal,A7,A 7,1974,89.5,15.0,composite steel and concrete,,3.0,2022,IV,1,0,9,10.02321,53.37271
+BR-DE-023049,"BW 7406I - Uf Gemeindestr. unt. A39, Ab 430CD, St 46/Überbau Nord",DE933,Seevetal,A39,G,1974,14.2,15.4,reinforced concrete,,2.8,2023,III,0,0,9,10.00632,53.39284
+BR-DE-023050,"BW 7404 - Uf K 77 unter A7, Ab 640, St 440/Fahrtrichtung Hamburg",DE933,Seevetal,A7,K 77,1973,12.5,15.2,reinforced concrete,,2.4,2024,III,6,0,9,10.00328,53.38464
+BR-DE-023051,"BW 7403 - Uf A1 unter A7, Ab 640, St 0/TBW Ost - Fahrtrichtung Hamburg",DE933,Hittfeld,A7,A 1,1974,65.2,21.5,composite steel and concrete,,2.8,2025,IV,3,0,9,10.00585,53.38102
+BR-DE-023052,"BW 434 - Uf A1 unter Tangente A7, Ab 350EB, St 854/",DE933,Seevetal,A1,A 1 (Ast),1970,30.9,11.5,composite steel and concrete,,2.7,2020,V,3,0,9,10.01678,53.38024
+BR-DE-023053,"BW 435 - Uf A1 unter Tangente A7, Ab 350EB, St 650/",DE933,Seevetal,A1,A 1 (Ast),1970,61.5,11.5,steel,,2.7,2020,V,1,0,9,10.01661,53.38203
+BR-DE-023054,"BW 432a - Üf K79 über A1, Ab 360, St 710/Brücke",DE933,Maschen,K79,A 1,1972,85.2,12.6,composite steel and concrete,restriction for heavy traffic,3.5,2022,V,4,0,9,10.02048,53.38629
+BR-DE-023055,"BW 7405 - Üf Gemeindestr. über A7, Ab 640, St 1149/",DE933,Hittfeld,,A 7,1973,47.2,13.5,prestressed concrete,,3.0,2024,III,1,0,9,10.00063,53.39077
+BR-DE-023056,"BW 7406 II - UF Seeve unter A39, Ab 430, St 672/Unterführung WL Seeve/ Überbau Nord",DE933,Seevetal,A39,,1974,55.5,14.5,prestressed concrete,,3.0,2023,IV,0,0,9,10.01276,53.39234
+BR-DE-023057,"BW 7406 III - Uf K79 unter A39, Ab 430, St 537/Überbau Nord",DE933,Seevetal,A39,K 79,1974,13.7,18.5,reinforced concrete,,2.8,2023,III,7,0,9,10.01474,53.39209
+BR-DE-023058,"BW 7406 - Uf A7 unt. Tangente A39, Ab 430EF, St 689/",DE933,Hittfeld,A39,A 7,1974,94.0,14.8,composite steel and concrete,,2.5,2020,IV,0,0,9,9.99886,53.39356
+BR-DE-023059,"BW ML 1 - Üf K10 über A39, Ab 420, St 515/",DE933,Seevetal,K10,A 39,1984,44.0,11.8,prestressed concrete,,2.8,2023,I,2,0,9,10.04278,53.3877
+BR-DE-023060,"BW ML 1a - Üf Zubringer über A39, Ab 420, St 0/",DE933,AS Maschen,A39,A 39,1984,44.3,13.6,prestressed concrete,,2.8,2023,III,2,0,9,10.04556,53.3883
+BR-DE-023061,"BW ML 2 - Uf Wirtschaftsw. unt. A39, Ab 410, St 7025/Überbau Nord",DE933,Seevetal,A39,WiWeg.,1985,7.8,13.2,reinforced concrete,,2.3,2023,III,0,0,9,10.06451,53.38694
+BR-DE-023062,"BW ML 4 - Uf DB u. Weg unter A39, Ab 410, St 5496/ML 4-Unterführung DB Buchholz-Maschen/Überbau Nord",DE933,Stelle,A39,WiWeg.,1985,32.5,13.2,prestressed concrete,,2.2,2023,III,1,0,9,10.08383,53.3803
+BR-DE-023063,"BW ML 6 - Üf K22 über A39, Ab 410, St 4094/",DE933,Stelle,K22,A 39,1985,40.0,12.8,prestressed concrete,,2.5,2023,II,2,0,9,10.09967,53.37202
+BR-DE-023064,"BW ML 8 - Üf Gemeindestr. über A39, Ab 410, St 2477/",DE933,Stelle,,A 39,1986,46.0,10.0,prestressed concrete,,2.5,2023,II,0,0,9,10.11408,53.36036
+BR-DE-023065,"BW ML 9 - Uf Mühlenbach unter A39, Ab 410, St 2132/",DE933,Stelle/Ashausen,A39,,1986,4.0,65.2,reinforced concrete,,2.0,2022,II,0,0,9,10.11733,53.35797
+BR-DE-023066,"BW ML 1b - Üf Gemeindestr. üb. A39, Ab 410, St 8007/",DE933,Seevetal,,A 39,1985,44.0,6.0,prestressed concrete,,2.9,2023,II,4,0,9,10.04977,53.38804
+BR-DE-023067,"BW ML 10 - Üf Gemeindestr. üb. A39, Ab 410, St 1610/",DE933,Stelle,,A 39,1986,48.4,6.0,prestressed concrete,,2.4,2023,III,2,0,9,10.12333,53.35497
+BR-DE-023068,"BW ML 5 - Üf Wirtschaftsw. üb. A39, Ab 410, St 4852/",DE933,Stelle,,A 39,1986,39.0,6.0,prestressed concrete,,2.4,2023,II,0,0,9,10.09085,53.37633
+BR-DE-023069,"BW ML 11 - Uf K8 unter A39, Ab 410, St 0/Überbau Nord",DE933,Scharmbeck,A39,K 8,1987,54.6,13.2,prestressed concrete,,2.4,2023,III,7,0,9,10.14641,53.35108
+BR-DE-023070,"BW 433 - Uf A1 unter A7, Ab 610, St 1707/Tbw 1 - Rifa Hamburg",DE933,Seevetal,A1,A 1 (Ast),2014,48.2,15.9,reinforced concrete,,2.0,2020,I,3,0,9,10.01727,53.38032
+BR-DE-023071,"BW ML 13a - Uf Graben unter A39, Ab 400, St 2778/",DE933,Scharmbeck,A39,,1989,2.8,39.2,reinforced concrete,,2.8,2022,II,3,0,9,10.17443,53.34415
+BR-DE-023072,"BW ML 17 - Uf OHE unter A39, Ab 400, St 211/ML 17 - Unterführung OHE-Strecke/Überbau Nord",DE933,Winsen/Luhe,A39,,1990,10.7,13.5,reinforced concrete,,2.0,2024,II,1,0,9,10.21126,53.33801
+BR-DE-023073,"BW ML 14a - Üf Gemeindestr. üb. A39, Ab 400, St 2058/",DE933,Roydorf,,A 39,1989,41.0,6.3,prestressed concrete,,2.5,2023,II,1,0,9,10.18422,53.34142
+BR-DE-023074,"BW ML 15 - Uf Wl Luhe unter A39, Ab 400, St 1454/Überbau Nord",DE933,Roydorf,A39,,1990,51.5,13.2,prestressed concrete,,1.9,2023,II,0,0,9,10.19285,53.33976
+BR-DE-023075,"BW ML 16 - Uf L234 unter A39, Ab 400, St 808/Überbau Nord",DE933,Winsen/Luhe,A39,L 234,1989,31.7,13.0,prestressed concrete,,1.9,2023,II,2,0,9,10.20236,53.33863
+BR-DE-023076,"BW ML 18 - Uf K84 unter A39, Ab 400, St 0/Überbau Nord",DE933,Winsen/Luhe,A39,K 84,1990,53.0,14.7,prestressed concrete,,2.5,2023,III,5,0,9,10.21441,53.3379
+BR-DE-023077,"BW ML 19 - Uf Wirtsch. weg unt. A39, Ab 390, St 7400/Überbau Nord Unterführung Heidlandweg",DE933,Borstel,A39,WiWeg.,1991,10.0,13.2,reinforced concrete,,2.3,2023,II,2,0,9,10.23505,53.33669
+BR-DE-023078,"BW ML 20 - Uf DB u. Viehtr. unt. A39, Ab 390, St 6577/ML 20 - U DB-Strecke und Viehtrift / Überbau Nord",DE933,Borstel,A39,,1993,157.0,13.2,prestressed concrete,,2.7,2022,III,0,0,9,10.24718,53.33533
+BR-DE-023079,"BW ML 20a - Uf Wilddurchl. unt. A39, Ab 390, St 5849/Überbau Nord",DE933,Borstel,A39,,1992,5.0,13.2,reinforced concrete,,2.1,2023,II,0,0,9,10.25772,53.33359
+BR-DE-023080,"BW ML 21a - Uf Graben unter A39, Ab 390, St 4549/Möhrengraben / Überbau Nord",DE933,Radbruch,A39,,1992,8.0,13.2,reinforced concrete,,2.1,2023,II,1,0,9,10.2762,53.32986
+BR-DE-023081,"BW ML 12 - Üf Gemeindestr. üb. A39, Ab 400, St 3962/",DE933,Scharmbeck,,A 39,1989,41.0,10.8,prestressed concrete,,2.3,2023,I,0,0,9,10.15858,53.34895
+BR-DE-023082,"B 404 über K 81+Ilau, Rö 3 km 45,268/--",DE933,Eichholz,B404,K 81,1978,102.0,13.6,prestressed concrete,,2.4,2019,III,0,0,9,10.34436,53.38495
+BR-DE-023083,"B 404 über Weg/B404+OHE, Rö 4 km 46,807/--",DE933,Oldershausen,,B 404,1980,46.0,6.0,prestressed concrete,,2.5,2019,III,0,0,9,10.34719,53.37181
+BR-DE-023084,"B 404 über Wl. Neetze, Rö 5 km 47,009/--",DE933,Oldershausen,B404,,1979,21.8,13.6,prestressed concrete,,2.3,2019,III,0,0,9,10.34679,53.37014
+BR-DE-023085,"B 404 über Weg, Rö 6 km 47,811/--",DE933,Oldershausen,B404,WiWeg.,1980,7.1,13.6,reinforced concrete,,2.0,2019,II,1,0,9,10.34484,53.36302
+BR-DE-023086,"B 404 über Gleis, Rö 7 km 48,144/--",DE933,Oldershausen,B404,,1980,17.8,13.6,reinforced concrete,,2.4,2019,II,2,0,9,10.34398,53.36026
+BR-DE-023087,"B 75 km 16,365 über WL Wümme/--",DE933,Wistedt,B75,,1954,12.5,14.6,reinforced concrete,,2.1,2019,II,0,0,9,9.61241,53.24424
+BR-DE-023088,"B 75 km 14,186 über WL. Oste, Ostebrücke/--",DE933,Wistedt,B75,,1955,5.0,14.8,reinforced concrete,,2.1,2019,II,0,0,9,9.64019,53.25428
+BR-DE-023089,"B 3 km 72,078 über WL. Este, Estebrücke Wintermoor/--",DE933,Wintermoor/Welle,B3,,1935,2.2,16.9,reinforced concrete,,2.2,2019,III,0,0,9,9.81911,53.21184
+BR-DE-023090,"B 3 km 75,765 über WL. Este, Estebrücke Welle/--",DE933,Welle,B3,,1974,4.5,13.3,reinforced concrete,,2.2,2019,II,0,0,9,9.80337,53.24269
+BR-DE-023091,"B 3 km 81,177 über Vorflut/--",DE933,Tostedt/Todtglüsingen,B3,,1935,2.2,15.6,reinforced concrete,,2.5,2019,III,2,0,9,9.79289,53.28946
+BR-DE-023092,"BW 24021 - Üf L212 über A7, Ab 570, St 2454/",DE933,Garlstorf / Egestorf,L212,A 7,1997,73.3,11.8,prestressed concrete,,2.4,2020,I,1,0,9,10.07696,53.21509
+BR-DE-023093,"BW 24020 - Uf Gemeindestr. unt. A7, Ab 570, St 3184/Fahrtrichtung Hamburg",DE933,Garlstorf,A7,G,1957,10.2,18.2,reinforced concrete,,2.2,2020,III,1,0,9,10.07578,53.22161
+BR-DE-023094,"BW 24019 - Üf Gemeindestr. über A7, Ab 570, St 4381/",DE933,Garlstorf,,A 7,1998,64.5,6.0,prestressed concrete,,1.9,2020,II,6,0,9,10.07717,53.2323
+BR-DE-023095,"BW 24017 - Üf L216 über A7, Ab 580, St 0/",DE933,Garlstorf,L216,A 7,1990,56.0,12.4,prestressed concrete,,2.4,2020,I,4,0,9,10.07969,53.23799
+BR-DE-023096,"BW 24016 - Uf Gemeindeweg unter A7, Ab 580, St 587/Fahrtrichtung Hamburg",DE933,Garlstorf,A7,G,1956,7.6,20.2,reinforced concrete,,2.2,2020,II,3,0,9,10.08245,53.243
+BR-DE-023097,"BW 24015 - Uf Gemeindestr. unt. A7, Ab 580, St 1485/Teilbauwerk Südosten, RiFa Hamburg",DE933,Toppenstedt,A7,G,1957,6.5,19.0,reinforced concrete,,2.2,2020,II,4,0,9,10.0866,53.25065
+BR-DE-023098,"BW 24014 - Uf Gemeindew. unter A7, Ab 580, St 2570/Teilbauwerk Osten, RiFa Hamburg",DE933,Toppenstedt,A7,G,1957,6.5,19.0,reinforced concrete,,2.0,2020,II,0,0,9,10.08806,53.26033
+BR-DE-023099,"BW 24013 - Uf Gemeindestr. unt. A7, Ab 580, St 3541/RiFa Hamburg",DE933,Toppenstedt,A7,G,1956,11.3,19.0,reinforced concrete,,2.3,2020,II,2,0,9,10.08512,53.26886
+BR-DE-023100,"BW 24011 - Uf Gemeindew. unter A7, Ab 580, St 5198/Fahrtrichtung Hamburg",DE933,Tangendorf,A7,G,1956,8.5,19.0,reinforced concrete,,2.6,2020,II,1,0,9,10.07968,53.28338
+BR-DE-023101,"BW 24027 - Uf OHE unter A7, Ab 550, St 8255/Fahrtrichtung Hamburg",DE933,Döhle,A7,,1958,6.1,18.2,reinforced concrete,,2.3,2020,III,3,0,9,10.04932,53.15459
+BR-DE-023102,"BW 24026 - Uf K36 unter A7, Ab 550, St 8358/Fahrtrichtung Hamburg",DE933,Evendorf,A7,K 36,1957,8.7,18.2,reinforced concrete,,2.3,2020,III,2,0,9,10.05066,53.15505
+BR-DE-023103,"BW 24024 - Üf L212 über A7, Ab 560, St 0/",DE933,Evendorf,L212,A 7,1996,59.1,12.6,prestressed concrete,,2.4,2020,I,5,0,9,10.06365,53.16124
+BR-DE-023104,"BW 24023a - Uf Gemeindew. unt. A7, Ab 560, St 2634/Fahrtrichtung Hamburg",DE933,Egestorf,A7,G,1957,7.1,18.2,reinforced concrete,,2.0,2020,III,0,0,9,10.08219,53.18188
+BR-DE-023105,"BW 24023 - Uf OHE - Gleis unt. A7, Ab 560, St 3028/Fahrtrichtung Hamburg",DE933,Lübberstedt,A7,,1957,6.5,18.2,reinforced concrete,,1.9,2020,III,2,0,9,10.08333,53.18535
+BR-DE-023106,"BW 24022 - Uf K5 unter A7, Ab 570, St 0/Fahrtrichtung Hamburg",DE933,Egestorf,A7,K 5,1957,15.1,19.2,reinforced concrete,,2.2,2020,III,6,0,9,10.08249,53.19333
+BR-DE-023107,"B 216 über Wl. Mühlenbach, km 40,499/--",DE934,Metzingen,B216,,1969,4.0,18.4,reinforced concrete,,2.3,2021,II,1,0,9,10.9609,53.13007
+BR-DE-023108,"B 191 km 48,110 Geh- und Radwegbrücke, BW4/--",DE934,Quickborn,,,2001,3.6,3.2,reinforced concrete,,2.0,2022,,1,0,9,11.19266,53.1114
+BR-DE-023109,"B 191 Geh- und Radwegbrücke km 48,860, BW 6/--",DE934,Quickborn,,,2002,16.2,2.8,timber,,2.4,2023,,0,0,9,11.20167,53.1155
+BR-DE-023110,"B 191 km 48,110 über Quickborner Entwässerungsgrab/--",DE934,Quickborn,B191,,1992,4.1,11.6,reinforced concrete,,2.0,2022,II,1,0,9,11.19266,53.1114
+BR-DE-023111,"B 191 km 50,030 über Wl. Dannerberger Marsch, BW9/--",DE934,Quickborn,B191,,2002,4.4,14.4,reinforced concrete,,2.2,2022,II,0,0,9,11.21476,53.12217
+BR-DE-023112,"B 191 km 51,749-52,719 über Wl. Elbe 3TB bei Dömit/B191 km 51,749-52,452 ü. Wl. Elbe Vorlandbr. Süd (A)",DE934,Dömitz,B191,,1992,703.2,15.4,prestressed concrete,,2.9,2021,II,0,0,9,11.22619,53.13928
+BR-DE-023113,"B 191 km 47,902 Überführung Gemeinde Verb., BW2/--",DE934,Quickborn,,B 191,2002,12.3,6.1,reinforced concrete,,1.8,2022,III,0,0,9,11.1902,53.11027
+BR-DE-023114,"B 191 RW über Wl. Mühlenbach km 38,384/--",DE934,Dannenberg (Prisser),,,2011,8.6,2.5,steel,,2.2,2022,,1,0,9,11.06742,53.08529
+BR-DE-023115,"B 191 km 41,248 Geh- u. Radweg über Wl. Alte Jeetz/--",DE934,Dannenberg,,,1976,22.0,2.2,steel,,2.8,2022,V,1,0,9,11.10375,53.09548
+BR-DE-023116,"B 248 Geh-u. Radwegbr. ü. Wl. Mü km 7,797/",DE934,Platenlaase,,,2008,6.1,2.6,timber,,1.9,2023,,0,0,9,11.09027,53.02402
+BR-DE-023117,"B 248 über Wl. Bach km 7,797/--",DE934,Platenlaase,B248,,1955,2.7,12.0,reinforced concrete,,2.2,2022,II,0,0,9,11.09025,53.02405
+BR-DE-023118,"B 248 über Wl. Bach km 6,526/--",DE934,Platenlaase,B248,,1964,3.1,14.0,reinforced concrete,,2.2,2021,II,1,0,9,11.08002,53.03349
+BR-DE-023119,"B 248 über Wl. Mühlenbach km 5,594/--",DE934,Jameln,B248,,1965,5.9,14.0,reinforced concrete,,2.0,2021,II,1,0,9,11.07503,53.04164
+BR-DE-023120,"B 191 über Wl. Mühlenbach km 38,384/--",DE934,Prisser,B191,,1937,3.8,10.0,reinforced concrete,,2.5,2021,III,1,0,9,11.06742,53.08529
+BR-DE-023121,"B 248 über Wl. Mühlenbach km 1,468/--",DE934,Dannenberg (Prisser),B248,,1986,5.3,11.5,reinforced concrete,,2.3,2021,II,1,0,9,11.06905,53.0885
+BR-DE-023122,"B 191 über Wl. Jeetzel-Kanal km 39,480/--",DE934,Dannenberg,B191,,1956,28.0,13.5,reinforced concrete,,2.3,2022,III,7,0,9,11.08352,53.08736
+BR-DE-023123,"B 216 über Wl. Jeetzel-Kanal km 49,621/--",DE934,Dannenberg - Lüggau,B216,G+R,1955,40.0,14.0,reinforced concrete,,2.4,2020,II,0,0,9,11.07793,53.09542
+BR-DE-023124,"B 191 über Wl. Alte Jeetzel km 41,266/--",DE934,Dannenberg,B191,,1978,14.8,11.0,prestressed concrete,,2.2,2022,II,1,0,9,11.104,53.09554
+BR-DE-023125,"B 493 über Wl. Seege km 47,125/--",DE934,Gartow,B493,,1955,26.8,10.6,reinforced concrete,,2.4,2020,II,0,0,9,11.46791,53.02457
+BR-DE-023126,"B 71 km 26,865 über Wl. Schnegaer Mühlengraben/--",DE934,Bergen - Wöhningen,B71,,1967,6.9,13.0,reinforced concrete,,2.0,2022,II,0,0,9,10.92916,52.90012
+BR-DE-023127,B 248 über Wl. Entwässerungsgraben Lü 1/Lü 1,DE934,Lüchow-Plate,B248,,2007,4.9,18.3,reinforced concrete,,1.0,2018,I,0,0,9,11.13713,52.97689
+BR-DE-023128,B 248 über Wl. Lübelner Mühlenbach Lü 2/Lü 2,DE934,Lüchow-Plate,B248,,2008,41.2,11.5,prestressed concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,11.13812,52.9772
+BR-DE-023129,"B 248 über Gem.-Str ""Plater Allee"" Lü 2a/Lü 2a",DE934,Lüchow-Plate,B248,G,2009,6.3,11.5,reinforced concrete,,1.7,2020,I,0,0,9,11.14158,52.97828
+BR-DE-023130,B 248 über Wl. Umleitungsgraben Lü 3/Lü 3,DE934,Lüchow-Plate,B248,,2007,5.4,14.5,reinforced concrete,,1.0,2018,I,0,0,9,11.14014,52.97785
+BR-DE-023131,B 248 über Wl. Drawehner Jeetzel Lü 4/Lü 4,DE934,Lüchow-Plate,B248,,2008,21.2,17.0,prestressed concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,11.1434,52.97876
+BR-DE-023132,B 248 Brücke über Wl. Jeetzel Lü 5/Lü 5,DE934,Lüchow,B248,,2008,48.9,11.5,composite steel and concrete,,2.0,2019,I,0,0,9,11.15281,52.98028
+BR-DE-023133,B 248 Wl. Entwässerungsgraben Lü 6/,DE934,Lüchow,B248,,2009,7.0,27.5,reinforced concrete,,1.2,2020,I,1,0,9,11.15577,52.98043
+BR-DE-023134,"B 248 über Gleis Linie Lüchwo-D. Lü 10/LÜ 10, Unterführung Bahnlinie Lüchow-Dannenberg",DE934,Lüchow,B248,G+R,2008,147.0,11.5,prestressed concrete,,2.3,2019,I,0,0,9,11.15972,52.98023
+BR-DE-023135,"B 248 km 18,331 über Wl. Königshorster Kanal/--",DE934,Lüchow (Saasse),B248,,1970,10.8,13.0,reinforced concrete,,2.0,2022,II,1,0,9,11.16998,52.95434
+BR-DE-023136,"B 493 km 25,000 über Wl. Königshorster Kanal/--",DE934,Lüchow (Loge),B493,,1970,11.8,13.0,reinforced concrete,,2.3,2022,II,0,0,9,11.18493,52.96013
+BR-DE-023137,"B 493 km 25,769 über Wl. Abzugsgraben/--",DE934,Woltersdorf,B493,,1985,2.3,13.2,reinforced concrete,,2.3,2021,II,0,0,9,11.1957,52.95876
+BR-DE-023138,"B 493 km 30,125 über Wl. Graben H1/--",DE934,Woltersdorf,B493,,1983,11.0,12.8,reinforced concrete,,2.2,2022,II,0,0,9,11.25215,52.96216
+BR-DE-023139,B 248 über Wl. Entwässerungsgraben Lü 8/Lü 8,DE934,Lüchow,B248,,2007,7.6,11.5,reinforced concrete,,2.2,2018,I,1,0,9,11.16888,52.95967
+BR-DE-023140,B 248 Geh.- u. Radweg über B 248 Lü 7/Lü 7,DE934,Lüchow-Vierhausen,,B 248,2010,81.5,3.0,reinforced concrete,,2.2,2021,,2,1,9,11.16986,52.97572
+BR-DE-023141,"B 71 über Wl. Dumme km 29,830/--",DE934,Bergen - Dumme,B71,,1974,18.8,12.5,prestressed concrete,,2.3,2022,II,2,0,9,10.96762,52.88994
+BR-DE-023142,"BW ML 22a - Uf Wl unter Weg A39, Ab 390, St 3783/",DE935,Rottorf,,,1993,3.9,15.5,reinforced concrete,,1.8,2022,IV,2,0,9,10.2869,53.32734
+BR-DE-023143,"BW ML 21 - Üf Gemeindestr. üb. A39, Ab 390, St 5297/",DE935,Sangenstedt,,A 39,1992,48.0,6.0,prestressed concrete,,2.2,2023,I,1,0,9,10.2656,53.33207
+BR-DE-023144,"BW ML 22 - Uf Bach unter A39, Ab 390, St 3785/Hausbach / Überbau Nord",DE935,Rottorf,A39,,1993,10.2,13.2,reinforced concrete,,2.3,2023,II,2,0,9,10.28688,53.32735
+BR-DE-023145,"BW ML 23 - Uf Bach unter A39, Ab 390, St 3441/",DE935,Radbruch,A39,,1993,2.4,42.0,reinforced concrete,,1.9,2022,II,0,0,9,10.29149,53.32597
+BR-DE-023146,"BW ML 24 - Üf K43 über A39, Ab 390, St 2923/",DE935,Radbruch,K43,A 39,1992,52.5,11.5,prestressed concrete,,2.3,2023,I,2,0,9,10.29812,53.32355
+BR-DE-023147,"BW ML 25 - Uf Roddau unter A39, Ab 390, St 2201/Überbau Nord",DE935,Radbruch,A39,,1994,7.6,13.2,reinforced concrete,,2.3,2023,II,0,0,9,10.30696,53.31979
+BR-DE-023148,"BW ML 26 - Üf Gemeindew. über A39, Ab 390, St 1876/""Wittorfer Weg""",DE935,Wittorf,,A 39,1993,42.0,6.0,prestressed concrete,,2.3,2024,I,2,0,9,10.31088,53.31806
+BR-DE-023149,"BW ML 27 - Uf Bach unter A39, Ab 390, St 1444/""Düsternhopenbach""",DE935,Bardowick,A39,,1994,2.9,30.5,reinforced concrete,,1.9,2020,II,2,0,9,10.31605,53.31572
+BR-DE-023150,"BW ML 27a - Uf Bornbach unter A39, Ab 390, St 254/Verbreiterung Nordosten, Ast RiFa Hamburg",DE935,Bardowick,A39,,2001,2.9,10.7,reinforced concrete,,2.4,2020,II,4,0,9,10.32977,53.30888
+BR-DE-023151,"BW Rö 15 - UF Bornbach unter A39, Ab 380AB, St 632/",DE935,Handorf,A39,,2001,2.8,30.2,reinforced concrete,,2.0,2022,II,1,0,9,10.32913,53.3067
+BR-DE-023152,"BW Rö 16 - Uf Bach unt. Tang. A39, Ab 380BD, St 971/",DE935,Handorf,A39,,2001,3.1,14.5,reinforced concrete,,1.9,2022,II,4,0,9,10.32954,53.30847
+BR-DE-023153,"B 209 km 8,829 über Wl. Neetzekanal/--",DE935,Brietlingen,B209,,1953,8.8,13.4,reinforced concrete,,2.3,2019,II,2,0,9,10.43802,53.32133
+BR-DE-023154,"B 209 km 12,137 über Wl. Neetze/--",DE935,Lüdershausen,B209,,1988,18.8,12.3,reinforced concrete,,2.4,2019,II,2,0,9,10.45835,53.34781
+BR-DE-023155,"B 209 km 13,518 über Wl. Scheidegraben/--",DE935,Artlenburg,B209,,1953,4.4,13.6,reinforced concrete,,2.3,2021,II,4,1,9,10.47008,53.35694
+BR-DE-023156,"B 404 über Wl. Ilmenau, Rö 8 km 48,463/--",DE935,Handorf,B404,WiWeg.,1980,122.0,13.6,prestressed concrete,,2.5,2021,III,0,0,9,10.34284,53.35735
+BR-DE-023157,"B 404 über Ableiter, Rö 8a km 47,744/",DE935,Handorf,B404,,1979,3.7,35.3,steel,,2.1,2021,II,2,0,9,10.34134,53.35496
+BR-DE-023158,"B 404 über K49, Rö 9 km 48,825/--",DE935,Handorf,B404,K 49,1980,22.5,13.6,reinforced concrete,,2.5,2019,III,1,0,9,10.34093,53.35438
+BR-DE-023159,"B 404 unter Weg, Rö 9b 49,963/--",DE935,Handorf,,B 404,1979,32.3,6.0,reinforced concrete,,2.7,2019,III,0,0,9,10.33581,53.34444
+BR-DE-023160,"B 404 km 50,914 / K46 11,082, Rö 10/--",DE935,Handorf,B404,K 46,1979,38.0,13.6,prestressed concrete,,2.5,2019,II,1,0,9,10.33455,53.33572
+BR-DE-023161,"BW ML 28b - Uf Graben unter A39, Ab 380, St 4621/Teilbauwerk Nordosten",DE935,Bardowick,A39,,1994,2.9,13.3,reinforced concrete,,1.8,2020,II,0,0,9,10.3432,53.30074
+BR-DE-023162,"BW ML 28a - Uf Graben unter A39, Ab 380, St 5107/",DE935,Bardowick,A39,,1994,3.1,26.6,reinforced concrete,,2.2,2020,II,2,0,9,10.33773,53.30363
+BR-DE-023163,"BW ML 28 - Üf Wirtschaftsw. üb. A39, Ab 380, St 5302/",DE935,Bardowick,,A 39,1994,46.0,6.0,prestressed concrete,,2.3,2024,I,2,0,9,10.33574,53.30491
+BR-DE-023164,"B 404 Wilddurchlass, Rö 10a km 51,428/--",DE935,Handorf,B404,,2001,2.2,19.0,reinforced concrete,,1.3,2022,II,0,0,9,10.335,53.33111
+BR-DE-023165,"B 404 km 51,528 über Graben, Rö 10b/--",DE935,Handorf,B404,,2001,2.2,17.1,reinforced concrete,,1.5,2022,II,0,0,9,10.33531,53.33023
+BR-DE-023166,"B 404 km 51,988 über Graben, Rö 10c/--",DE935,Handorf,B404,,2001,2.2,17.1,reinforced concrete,,1.2,2022,II,0,0,9,10.33826,53.3265
+BR-DE-023167,"B 404 km 52,296 über Graben, Rö 10d/--",DE935,Wittorf,B404,,2001,2.2,15.1,reinforced concrete,,2.0,2022,II,2,0,9,10.34004,53.32396
+BR-DE-023168,"B 404 km 52,319 Wiweg, Rö 11/--",DE935,Handorf,,B 404,2000,34.0,4.5,reinforced concrete,,2.4,2022,III,2,0,9,10.34014,53.32376
+BR-DE-023169,"B 404 km 52,661 Wilddurchlass, Rö 12/--",DE935,Handorf,B404,,2001,4.5,11.0,reinforced concrete,,2.2,2022,II,1,0,9,10.34072,53.32072
+BR-DE-023170,"B 404 km 52,194 über Graben, Rö 12a/--",DE935,Wittorf,B404,,2001,2.2,19.1,reinforced concrete,,1.7,2022,II,1,1,9,10.34021,53.31847
+BR-DE-023171,"B 404 km 53,443 über Graben, Rö 12b/--",DE935,Bardowick,B404,,2001,2.2,17.1,reinforced concrete,,1.2,2022,II,0,0,9,10.33755,53.314
+BR-DE-023172,"B 404 km 53,711 über Graben, Rö 12c/--",DE935,Bardowick,B404,,2001,2.2,19.1,reinforced concrete,,1.4,2022,II,1,0,9,10.33598,53.31178
+BR-DE-023173,"BW Rö 13 - Uf Weg unt. Tang. A39, Ab 380GH, St 178/",DE935,Handorf,A39,Forstw.,2001,12.2,20.0,reinforced concrete,,2.5,2020,II,2,0,9,10.3343,53.3097
+BR-DE-023174,"BW Rö 14 - Üf Tangente über A39, Ab 390, St 0/",DE935,Handorf,A39,A 39,2002,53.0,13.4,prestressed concrete,,2.2,2020,III,6,0,9,10.33221,53.30712
+BR-DE-023175,"B209 km 1,038 über Gemeindeweg/--",DE935,Hohnstorf,B209,G,1951,11.3,10.1,reinforced concrete,,2.0,2019,III,2,0,9,10.55915,53.36543
+BR-DE-023176,"B209 km 16,195 über Großen Wiesenweg - West/--",DE935,Artlenburg,B209,G,1970,7.2,19.5,reinforced concrete,,2.0,2019,II,2,0,9,10.499,53.36815
+BR-DE-023177,"B209 km 16,529 über Großen Wiesenweg - Ost/--",DE935,Artlenburg,B209,G,1970,7.2,20.9,reinforced concrete,,2.0,2019,II,1,0,9,10.50396,53.36831
+BR-DE-023178,"B 195 G+R über Wl. Graben in km 86,472/",DE935,Niendorf,,,2009,10.8,2.8,timber,,2.2,2023,,1,0,9,10.87307,53.31138
+BR-DE-023179,"B 195 G+R über Wl. Graben in km 83,930/",DE935,Niendorf,,,2009,10.8,2.8,timber,,2.0,2023,,1,0,9,10.88759,53.30086
+BR-DE-023180,"B195 km 86,472 über Wl. Graben/--",DE935,Niendorf,B195,,1995,5.4,11.0,reinforced concrete,,2.4,2021,II,1,0,9,10.87254,53.31134
+BR-DE-023181,"B 195 km 83,930 über Wl. Graben/--",DE935,Niendorf,B195,,1996,4.0,11.3,reinforced concrete,,2.0,2022,II,1,0,9,10.88759,53.30086
+BR-DE-023182,"B4/209 km 2,570 Überführung Radweg, Lbg 3/",DE935,Lüneburg,,B 4,1985,37.5,3.0,prestressed concrete,,2.4,2019,,6,0,9,10.43443,53.26806
+BR-DE-023183,"B4/209 km 3,245 Überführung Radweg, Lbg 6/",DE935,Lüneburg,,B 4,1985,34.0,3.0,prestressed concrete,,2.0,2019,,2,0,9,10.44206,53.2647
+BR-DE-023184,"BW ML 31a - Üf RW ü. Wl neb. A39, Ab 380, St 1264/",DE935,Bardowick,,,2019,6.0,2.8,reinforced concrete,,2.0,2019,,0,0,9,10.38562,53.28466
+BR-DE-023185,"B4 km 1,292 über Wl. Ilmenau u. Wirtschaftsweg/",DE935,Lüneburg,B4,WiWeg.,1968,137.1,19.5,prestressed concrete,,2.9,2021,III,2,0,9,10.41819,53.27309
+BR-DE-023186,"BW ML 32 - Üf Gemeindew. über A39, Ab 380, St 662/""Bernsteinweg""",DE935,Ochtmissen,,A 39,1992,60.5,8.5,prestressed concrete,,2.2,2024,I,1,0,9,10.3925,53.28116
+BR-DE-023187,"BW ML 33 - Üf L216 über A39, Ab 380, St 0/AS Lüneb. Nord",DE935,Ochtmissen,L216,A 39,1992,53.4,14.4,prestressed concrete,,2.5,2024,I,11,0,9,10.40076,53.27788
+BR-DE-023188,"B216 km 4,032 über L221 km 0,387/FR Lüneburg",DE935,Lüneburg,B216,L 221,1974,22.0,11.2,prestressed concrete,,2.7,2019,IV,1,0,9,10.4738,53.2382
+BR-DE-023189,"B 4/209 km 3,674 unter K53 km 1,085, Lbg 7/",DE935,Lüneburg,K53,B 4,1984,29.0,16.8,prestressed concrete,,2.3,2019,II,2,0,9,10.44238,53.26084
+BR-DE-023190,"B 4/209 km 4,813 Überführ. d. Bleckeder L. str. Lbg10/",DE935,Lüneburg,,B 4,1983,61.5,18.2,prestressed concrete,,2.4,2019,III,17,0,9,10.44548,53.2508
+BR-DE-023191,"B216 km 2,789 über B4/209 km 6,047, Lbg12/--",DE935,Kaltenmoor,B216,B 4,1983,49.4,20.2,prestressed concrete,,2.7,2019,IV,11,0,9,10.45594,53.24198
+BR-DE-023192,"B216 km 3,031 über Lilienthalstraße, Lbg 13/FR Lüneburg",DE935,Kaltenmoor,B216,G,1983,24.1,12.8,prestressed concrete,,2.4,2019,IV,9,0,9,10.45959,53.24128
+BR-DE-023193,"BW ML 30 - Üf K32 über A39, Ab 380, St 1991/BAB 39",DE935,Bardowick,K32,A 39,1985,40.0,10.0,prestressed concrete,,2.4,2024,I,1,1,9,10.37725,53.28884
+BR-DE-023194,"B209 km 2,797 über B4 km 2,198, Lbg 1/",DE935,Lüneburg,B209,B 4,1985,47.0,22.0,prestressed concrete,,2.8,2019,III,29,0,9,10.42895,53.26827
+BR-DE-023195,"B209 km 2,672 über Wl. Raderbach, Lbg 2/--",DE935,Lüneburg,B209,,1985,4.4,51.5,reinforced concrete,,2.2,2021,II,13,0,9,10.42876,53.26734
+BR-DE-023196,"B4/209 km 2,913 über Wl. Raderbach, Lbg 5/Rifa Uelzen außen",DE935,Lüneburg,B4,,1984,4.4,12.9,reinforced concrete,,2.2,2021,II,1,0,9,10.43931,53.26704
+BR-DE-023197,"B4/209 km 4,070 über Gütergleis LG-Bleckede, Lbg 8/FR Nordhausen",DE935,Adendorf,B4,WiWeg.,1984,22.5,14.2,prestressed concrete,,2.8,2019,III,0,0,9,10.44269,53.25727
+BR-DE-023198,"B4/209 km 4,199 über Gleisanlage, Lbg9/FR Nordhausen",DE935,Adendorf,B4,,1985,17.8,10.8,prestressed concrete,,2.3,2019,II,0,0,9,10.44295,53.25613
+BR-DE-023199,"B4/209 km 5,518 Überführung d. Zeppelinstr., Lbg11/",DE935,Kaltenmoor,,B 4,1984,36.0,10.0,prestressed concrete,,2.5,2019,,1,0,9,10.45234,53.24616
+BR-DE-023200,"B4/209 km 6,909 Überführung der Apfelallee, Lbg14/--",DE935,Lüneburg-Hagen,,B 4,1985,36.1,8.5,prestressed concrete,,2.5,2019,I,0,0,9,10.45347,53.23456
+BR-DE-023201,"B4/209 km 7,601 Überführung der K37, Lbg15/--",DE935,Kaltenmoor,K37,B 4,1985,46.1,12.8,prestressed concrete,,2.5,2019,I,1,0,9,10.45149,53.22848
+BR-DE-023202,"B209 km 3,770 Überführung eines Weges, Lbg24/--",DE935,Häcklingen,,B 209,1991,40.0,6.0,prestressed concrete,,2.0,2019,II,0,0,9,10.38929,53.2003
+BR-DE-023203,"B4 km 5,375 über B4/209 km 12,120, Lbg 23/--",DE935,Häcklingen,B4,B 4,1987,44.0,20.2,prestressed concrete,,2.2,2019,III,5,0,9,10.40526,53.20405
+BR-DE-023204,"B 4/209 km 11,392 über Wl. Ilmenau, Lbg 22, 2TBW/FR Nordhausen",DE935,Deutsch Evern,B4,,1988,110.3,11.2,prestressed concrete,,2.5,2019,III,2,0,9,10.4146,53.20712
+BR-DE-023205,"B 4/209 km 11,217 über Tiergartenstr., Lbg21, 2TBW/FR Nordhausen",DE935,Deutsch Evern,B4,G,1987,18.6,11.2,prestressed concrete,,2.7,2019,II,4,0,9,10.41728,53.20756
+BR-DE-023206,"B 4/209 km 10,323 über DB H-HH +Weg, Lbg19/20, 3TB/FR Nordhausen",DE935,Deutsch Evern,B4,G,1987,107.9,11.2,prestressed concrete,,2.5,2021,III,0,0,9,10.43034,53.20944
+BR-DE-023207,"B 4/209 km 9,453 Überf. Zubringer z K37, Lbg18/--",DE935,Deutsch Evern,B4,B 4,1987,40.7,16.0,prestressed concrete,,2.5,2019,III,2,0,9,10.44154,53.21327
+BR-DE-023208,"B 4/209 km 8,984 über Wl. Göxer Bach, Lbg17/--",DE935,Wendisch Evern,B4,,1987,5.0,52.9,steel,,2.5,2021,II,1,0,9,10.44526,53.21676
+BR-DE-023209,"B 4/209 km 8,713 über DB LG-DAN, Lbg 16, 2TBW/FR Nordhausen",DE935,Wendisch Evern,B4,,1986,12.2,11.2,prestressed concrete,,2.2,2019,II,0,0,9,10.44608,53.21922
+BR-DE-023210,"B 4 km 5,917 über Wirtschaftsweg, Lbg 23a/--",DE935,Häcklingen,B4,WiWeg.,1990,8.5,21.0,reinforced concrete,,2.1,2019,II,1,0,9,10.4052,53.19935
+BR-DE-023211,"B 209 km 3,041 über Betriebstunnel, Lbg 24a/--",DE935,Häcklingen,B209,,1992,3.3,21.9,steel,,1.1,2021,II,1,0,9,10.39975,53.20219
+BR-DE-023212,"BW ML 31 - Graben unter A39, Ab 380, St 1311/WL Landwehrgraben",DE935,Bardowick,A39,,1994,4.2,35.0,reinforced concrete,,1.9,2020,II,0,0,9,10.3851,53.28495
+BR-DE-023213,"BW ML 29 - Uf Radweg unter A39, Ab 380, St 2312/ML 29 - Verlängerung Geh- und Radwegtunnel",DE935,Bardowick,A39,G+R,1994,6.7,35.0,reinforced concrete,,2.3,2017,II,9,0,9,10.37319,53.29039
+BR-DE-023214,"B 195 km 82,001 über Wl. Knickgraben/--",DE935,Sumte,B195,,1991,2.6,15.6,reinforced concrete,,1.9,2021,II,1,0,9,10.89451,53.28683
+BR-DE-023215,"B 195 km 79,982 über Wl. Krainke/Krainkebrücke",DE935,Neuhaus,B195,,2006,26.5,12.0,prestressed concrete,,2.3,2024,I,0,0,9,10.92113,53.28392
+BR-DE-023216,"B 209 km 17,826 über Wl. Lopau/--",DE935,Amelinghausen,B209,Gehweg,1977,12.9,17.2,reinforced concrete,,2.2,2019,II,0,0,9,10.22903,53.13479
+BR-DE-023217,"B 209 km 8,231 über K10, Lbg 28/--",DE935,Embsen,B209,K 10,1990,36.0,13.1,prestressed concrete,,2.3,2019,II,9,0,9,10.33023,53.18698
+BR-DE-023218,"B 4 km 9,644 über Wl. Mühlenbach/--",DE935,Melbeck,B4,,1958,3.4,22.9,reinforced concrete,,2.1,2021,II,2,0,9,10.42522,53.17098
+BR-DE-023219,"B 4 km 8,280 über Wl. Mühlenbach/--",DE935,Melbeck,B4,,1977,6.7,17.0,reinforced concrete,,2.2,2019,II,6,0,9,10.41028,53.17934
+BR-DE-023220,"B 209 km 6,870 über K17, Lbg 26/--",DE935,Embsen,B209,K 17,1991,18.0,13.1,prestressed concrete,,2.0,2019,II,11,0,9,10.347,53.19362
+BR-DE-023221,"B 209 km 4,641 über OHE-Gleis + Weg, Lbg 25/--",DE935,Häcklingen,B209,WiWeg.,1991,85.0,13.1,prestressed concrete,,2.4,2021,II,0,0,9,10.37837,53.19616
+BR-DE-023222,"B 209 km 7,224 ü. Wl. Hasenburger Mühlenb., Lbg27/--",DE935,Embsen,B209,,1991,5.3,14.8,steel,,2.3,2019,II,1,0,9,10.34193,53.19271
+BR-DE-023223,"B 216 km 28,377 über die DB-Strecke LG-DAN/--",DE935,Oldendorf / Göhrde,B216,,2004,33.8,13.2,reinforced concrete,,2.5,2021,II,0,0,9,10.79915,53.16206
+BR-DE-023224,"B 216 Überführung der K35, Dah1 km 22,281/--",DE935,Dahlenburg,K35,B 216,2003,33.0,10.0,reinforced concrete,,2.3,2020,I,1,0,9,10.71957,53.19503
+BR-DE-023225,"B 216 über Wl. Neetze, km 22,846, Dah 2/--",DE935,Dahlenburg,B216,,2002,12.4,13.1,reinforced concrete,,2.0,2020,II,0,0,9,10.72729,53.19686
+BR-DE-023226,"B 216 Überführung Marienauer Weg, km 23,054, Dah3/--",DE935,Dahlenburg,,B 216,2003,31.8,11.2,prestressed concrete,,2.3,2020,I,1,0,9,10.73038,53.19692
+BR-DE-023227,"B 216 km 23,933 Überführung des Wiesenweges, Dah4/--",DE935,Dahlenburg,,B 216,2003,33.1,4.5,prestressed concrete,,2.0,2020,II,0,0,9,10.74321,53.19551
+BR-DE-023228,"B 216 km 24,690 Überführung L 222 km 11,570, Dah5/--",DE935,Dahlenburg,L222,B 216,2002,34.1,11.8,prestressed concrete,,2.8,2020,I,1,0,9,10.75329,53.19252
+BR-DE-023229,"B 216 km 25,368 Überführung L232 km 19,493, Dah6/--",DE935,Dahlenburg,L232,B 216,2003,27.1,11.8,prestressed concrete,,2.2,2020,I,0,0,9,10.76016,53.18813
+BR-DE-023230,"B 216 Überführung Mücklinger Weg, km 26,492 Dah7/--",DE935,Mücklingen,,B 216,2003,32.2,4.5,prestressed concrete,,1.7,2020,II,0,0,9,10.76613,53.17871
+BR-DE-023231,"B 195 in km 59,043 über Wl. Krainke/",DE935,Tripkau,B195,,2011,16.1,12.6,prestressed concrete,,1.3,2022,I,0,0,9,11.12502,53.18203
+BR-DE-023232,"B 195 km 54,625 über Wl. Löcknitz/--",DE935,Wehningen,B195,,1971,10.8,10.0,prestressed concrete,restriction for heavy traffic,2.9,2020,IV,0,0,9,11.17332,53.16626
+BR-DE-023233,brug 567 Echem,DE935,,,waterway,,,,,,,,,0,0,9,10.49817,53.3386
+BR-DE-023234,brug 568 Artlenburg,DE935,,,waterway,,,,,,,,,1,0,9,10.50225,53.36578
+BR-DE-023235,brug 569 Artlenburg-Hohnstorf,DE935,,,waterway,,,,,,,,,0,0,9,10.50194,53.36837
+BR-DE-023236,brug 558 Wendisch Evern-Barendorf,DE935,,,waterway,,,,,,,,,4,2,9,10.4922,53.22168
+BR-DE-023237,spoorbrug 565 Scharnebeck,DE935,,,waterway,,,,,,,,,1,0,9,10.49074,53.30838
+BR-DE-023238,brug 559 Lüneburg-Barendorf,DE935,,,waterway,,,,,,,,,1,0,9,10.48847,53.23475
+BR-DE-023239,aspoorbrug 557 Wendisch Evern,DE935,,,waterway,,,,,,,,,0,0,9,10.49328,53.21787
+BR-DE-023240,brug 566 Brietlingen-Scharnebeck,DE935,,,waterway,,,,,,,,,0,0,9,10.49182,53.31408
+BR-DE-023241,brug 561 Lüneburg-Steinhöhe,DE935,,,waterway,,,,,,,,,1,0,9,10.4859,53.25014
+BR-DE-023242,brug 560 Lüneburg-Sülbeck,DE935,,,waterway,,,,,,,,,1,0,9,10.48598,53.24978
+BR-DE-023243,"ÜF d. B 74 üd. Giehler Bach in Abs. 170, Sta. 2845/",DE936,Giehlermühlen,B74,,1965,7.5,13.0,reinforced concrete,,2.2,2020,II,0,0,9,8.91358,53.3467
+BR-DE-023244,A 27 / Überführung Stundenweg/,DE936,Leuchtenburg,,A 27,1976,46.6,10.0,prestressed concrete,,2.2,2023,III,1,1,9,8.66249,53.20809
+BR-DE-023245,A 27 / Überführung Gemeindeweg Löhnhorst-Brundorf/,DE936,Brundorf,,A 27,1976,51.8,6.0,prestressed concrete,,2.2,2023,III,0,0,9,8.65199,53.21565
+BR-DE-023246,A 27 / Unterführung Garlstedter Abzugsgraben/,DE936,Schwanewede,A27,,1976,2.8,40.9,reinforced concrete,,1.9,2017,III,0,0,9,8.63546,53.27376
+BR-DE-023247,A 27 / Unterführung einer Viehtrift/Unterführung einer Viehtrift FaRi Walsrode,DE936,Schwanewede,A27,,1976,4.5,14.7,reinforced concrete,,2.5,2023,III,1,0,9,8.63993,53.23338
+BR-DE-023248,A 27 / Unterführung einer Viehtrift/Unterführung einer Viehtrift FaRi Cuxhaven,DE936,Schwanewede,A27,,1976,4.5,14.7,reinforced concrete,,2.5,2023,III,0,0,9,8.63679,53.2431
+BR-DE-023249,A 27 / AS Schwanewede/Überführung Betonstraße L 149,DE936,Schwanewede,L149,A 27,1977,47.1,17.2,prestressed concrete,,2.3,2023,III,3,0,9,8.64277,53.22754
+BR-DE-023250,A 27 / Überführung Graftenweg (Eggestedt-Brundorf)/,DE936,Schwanewede,,A 27,1977,56.9,6.0,prestressed concrete,,2.3,2023,III,2,0,9,8.63909,53.23547
+BR-DE-023251,A 27 / Unterführung Am Hahnenberg/Unterführung Am Hahnenberg FaRi Walsrode,DE936,Schwanewede,A27,G,1976,11.8,14.7,reinforced concrete,,2.7,2017,III,2,0,9,8.63539,53.25377
+BR-DE-023252,A 27 / Überführung Schafkoben-Rutenhof/,DE936,Schwanewede,,A 27,1976,46.3,6.0,prestressed concrete,,2.5,2018,III,1,0,9,8.63573,53.26201
+BR-DE-023253,A 27 / Überführung Brakland-Garlstedt/,DE936,Schwanewede,,A 27,1976,46.8,6.0,prestressed concrete,,2.4,2017,III,0,0,9,8.63422,53.27757
+BR-DE-023254,A 27 / Überführung Meyenburg-Lehnstedt/,DE936,Schwanewede,,A 27,1977,48.4,6.0,prestressed concrete,,2.5,2023,III,2,0,9,8.63159,53.28233
+BR-DE-023255,A 27 / Unterführung Blumenthaler Aue/Unterführung Blumenthaler Aue,DE936,Schwanewede,A27,WiWeg.,1976,7.8,41.1,reinforced concrete,,1.9,2018,III,7,0,9,8.6441,53.22527
+BR-DE-023256,"ÜF d. B 74 ü. d. L 149 in Abs. 120, Stat. 0/",DE936,Osterholz-Scharmbeck,B74,L 149,1971,20.6,12.0,prestressed concrete,,2.0,2020,III,13,1,9,8.77442,53.23018
+BR-DE-023257,"ÜF d. B 74 üd. Bahrenwinkler Weg Ab. 110, Sta. 558/",DE936,Osterholz-Scharmbeck,B74,G,1971,15.7,11.5,reinforced concrete,,1.9,2020,II,3,0,9,8.77624,53.21884
+BR-DE-023258,"ÜF d. B 74 üd. Garteler Weg in Abs. 110, St. 1489/",DE936,Osterholz-Scharmbeck,B74,G,1970,7.0,11.5,reinforced concrete,,2.6,2020,II,1,0,9,8.7747,53.22717
+BR-DE-023259,"ÜF d. B 74 ü. d. Beckstraße in Abs. 120, Stat. 520/",DE936,Osterholz-Scharmbeck,B74,G,1971,8.8,11.5,reinforced concrete,,1.9,2020,II,1,0,9,8.77655,53.23462
+BR-DE-023260,"ÜF d. B 74 ü. e. Viehtrift in Abs. 120, Stat. 796/",DE936,Osterholz-Scharmbeck,B74,,1973,4.0,41.3,reinforced concrete,,2.0,2020,II,1,0,9,8.77924,53.2365
+BR-DE-023261,"UF d. B 74 u. d. K 46 in Abs. 130, Stat. 0/",DE936,Osterholz-Scharmbeck,K46,B 74,1972,20.9,13.5,prestressed concrete,,2.7,2020,I,3,0,9,8.78354,53.23825
+BR-DE-023262,"ÜF d. B 74 ü. e. Weg, Im Grünnen, Abs. 130, St. 953/",DE936,Osterholz-Scharmbeck,B74,G,1972,6.8,12.0,reinforced concrete,,2.5,2020,II,0,0,9,8.79678,53.24144
+BR-DE-023263,"ÜF d. B 74 ü. d. DB CUX-HB, OHZ 9, Ab 130, St 1775/",DE936,Osterholz-Scharmbeck,B74,,1971,17.5,11.3,reinforced concrete,,2.5,2020,II,0,0,9,8.80705,53.24549
+BR-DE-023264,"ÜF d. B 74 ü. e. Gemeindeweg, Abs. 130, St. 2122/",DE936,Osterholz-Scharmbeck,B74,G,1970,9.2,11.5,reinforced concrete,,2.6,2020,II,0,0,9,8.8109,53.24757
+BR-DE-023265,"UF d. B 74 u. e. Gemeindeweg, Abs. 130, Sta. 561/",DE936,Osterholz-Scharmbeck,,B 74,1971,34.3,8.5,reinforced concrete,,2.2,2020,II,0,0,9,8.79132,53.24014
+BR-DE-023266,A 27 / Unterführung Bentloger Straße/Unterführung Bentloger Straße FaRi Walsrode,DE936,Leuchtenburg,A27,G,1975,7.8,14.7,reinforced concrete,,2.7,2023,III,1,0,9,8.67931,53.20082
+BR-DE-023267,A 27 / Unterführung eines Feldweges/Unterführung eines Feldweges FaRi Walsrode,DE936,Leuchtenburg,A27,WiWeg.,1975,4.9,14.7,reinforced concrete,,2.5,2023,III,2,0,9,8.66921,53.20472
+BR-DE-023268,A 27 / Unterführung Schönebecker Aue/,DE936,Ihlpohl,A27,,1975,4.5,52.8,reinforced concrete,,1.9,2023,III,1,0,9,8.68161,53.20001
+BR-DE-023269,"ÜF d. B 74 ü. e. Gemeindestr. in Abs 130, Stat 2368/",DE936,Pennigbüttel,B74,G,1985,13.7,19.1,reinforced concrete,,2.0,2020,II,2,0,9,8.81308,53.24934
+BR-DE-023270,"UF d. B 74 u. e. Stadtstraße, Abs. 80, Stat. 71/",DE936,Ritterhude,,B 74,1985,35.0,7.0,reinforced concrete,,2.2,2020,III,0,0,9,8.72559,53.18122
+BR-DE-023271,"ÜF der B 74 üd. Mühlgraben in Abs. 80, Stat. 1238/",DE936,Ritterhude,B74,,1986,2.9,23.4,reinforced concrete,,2.0,2020,II,11,0,9,8.7411,53.18532
+BR-DE-023272,"ÜF d. B 74 ü. e. GRW-Tunnel in Abs. 80, Stat. 699/Stahlbeton-Rahmenkostruktion",DE936,Ritterhude,B74,G+R,1987,3.8,13.4,reinforced concrete,,2.2,2020,II,13,0,9,8.73465,53.18266
+BR-DE-023273,A 27 / Überführung Im Bördel (Stendorfer Weg)/,DE936,Ihlpohl,,A 27,1977,46.0,6.0,prestressed concrete,,2.3,2023,III,0,0,9,8.69735,53.19359
+BR-DE-023274,A 27 / AS Ihlpohl/Unterführung Heidkamp FaRi Walsrode,DE936,Ihlpohl,A27,K 37,1971,42.1,19.4,reinforced concrete,,2.6,2018,III,6,1,9,8.70403,53.1875
+BR-DE-023275,A 27 / Brückenstrang Ihlpohl/Brückenstrang Ihlpohl FaRi Walsrode,DE936,Ihlpohl,A27,B 74,1974,722.0,15.2,prestressed concrete,,2.8,2022,V,17,0,9,8.70851,53.18125
+BR-DE-023276,A 27 / Unterführung Mönchstraße/Unterführung Mönchstraße FaRi Walsrode,DE936,Ihlpohl,A27,G,1974,8.3,14.7,reinforced concrete,,2.5,2023,III,3,0,9,8.68705,53.19813
+BR-DE-023277,Brücke A 270 / Gehweg im Ihletal/Unterführung Geh- und Radweg Ihlpohl,DE936,Bremen-Burglesum,A270,G+R,1986,6.4,22.4,reinforced concrete,,2.2,2020,II,18,0,9,8.7093,53.17898
+BR-DE-023278,A 270 /Unterführung Tannenhügel/Brücke Tannenhügel Süd,DE936,Bremen-Burglesum,A270,G,1984,13.6,11.0,reinforced concrete,,2.3,2020,III,0,0,9,8.70683,53.17733
+BR-DE-023279,Mehebrücke im Zuge d. B495 ü. d. Mehe/,DE937,Alfstedt,B495,,2016,13.0,13.4,reinforced concrete,,1.9,2021,I,0,0,9,9.07247,53.55353
+BR-DE-023280,"ÜF d. B 74 ü. d. Elmer Beeke in Ab. 220, St. 5164/",DE937,Elm,B74,,1962,2.6,14.2,reinforced concrete,,2.1,2019,II,0,0,9,9.20574,53.51847
+BR-DE-023281,"ÜF d. B 71 üd. Volkmarster Lune in Ab. 60,St. 3364/",DE937,Volkmarst,B71,,1952,4.3,13.0,reinforced concrete,,2.2,2019,II,1,0,9,8.95092,53.4294
+BR-DE-023282,"ÜF d. B 71/74 üd. Poggenmühlenbach Ab. 80, St. 120/",DE937,Kluste,B71,,1977,2.7,22.7,reinforced concrete,,2.5,2019,II,0,0,9,9.0106,53.4537
+BR-DE-023283,"ÜF d. B 71/74 üd. Turbineneinl. II Ab 115, St 1543/",DE937,Bremervörde,B71,,1952,5.7,20.2,reinforced concrete,,2.4,2019,II,4,0,9,9.15519,53.48357
+BR-DE-023284,"ÜF d. B 71/74 üd. Turbineneinl. I Ab 115, St 1586/",DE937,Bremervörde,B71,,1952,10.4,15.4,reinforced concrete,,2.5,2019,II,4,0,9,9.15573,53.48336
+BR-DE-023285,"ÜF d. B 71/74 ü. d. Oste in Abs. 115, Stat. 1750/",DE937,Bremervörde,B71,,1951,42.3,16.6,prestressed concrete,restriction for heavy traffic,2.8,2019,III,13,0,9,9.15805,53.48312
+BR-DE-023286,"ÜF d. B 71/74 ü. e. GRW-Tunnel in Ab. 115, St. 1466/Geh- und Radwegunterführung unter der B71/74",DE937,Bremervörde,B71,G+R,1991,5.4,14.7,reinforced concrete,,2.0,2019,II,6,0,9,9.15457,53.48414
+BR-DE-023287,"ÜF d. B 71 ü. d. Fischgraben in Ab. 140, Stat. 1395/",DE937,Bremervörde,,,1983,9.5,2.5,reinforced concrete,,1.9,2019,,0,0,9,9.16987,53.46828
+BR-DE-023288,"ÜF e. GRW iZd. B 71 in Abs. 165, Stat. 3032/",DE937,Deinstedt,,,1985,13.8,2.2,reinforced concrete,,2.0,2019,,1,0,9,9.19751,53.40464
+BR-DE-023289,"B 71 über den Duxbach in Abs. 165, Stat. 3031/",DE937,Deinstedt,B71,,1954,6.7,11.7,reinforced concrete,,2.2,2019,II,1,0,9,9.1975,53.40465
+BR-DE-023290,"ÜF d. B 71 ü. d. Bever in Abs. 150, Stat. 559/",DE937,Bevern,B71,,1981,25.7,15.0,reinforced concrete,,2.8,2019,II,0,0,9,9.17632,53.43892
+BR-DE-023291,"ÜF d. B 71 ü. d. Fischgraben in Ab. 140, Stat. 1395/",DE937,Bremervörde,B71,,1952,3.0,10.2,reinforced concrete,,2.0,2019,II,0,0,9,9.16987,53.46828
+BR-DE-023292,"ÜF d. B 74 üd. Oste-Schwinge-Kanal Ab 220, St 2322/",DE937,Bremervörde,B74,,2021,4.7,16.9,steel,,1.0,2021,I,5,0,9,9.18353,53.49664
+BR-DE-023293,"ÜF d. B 71 ü. d. Oste in Abs. 213, Stat. 98/",DE937,Brauel,B71,,1955,30.3,11.6,reinforced concrete,,2.7,2019,II,6,0,9,9.27155,53.32111
+BR-DE-023294,"ÜF d. B 71 ü. d. Twiste in Abs. 210, Stat. 5144/",DE937,Brauel,B71,,1954,12.2,12.2,reinforced concrete,,2.0,2019,II,4,0,9,9.25581,53.32955
+BR-DE-023295,"ÜF d. B 71 ü. d. Selsinger Bach in Ab. 180, St. 531/",DE937,Selsingen,B71,,1977,3.0,17.2,reinforced concrete,,1.7,2019,II,0,0,9,9.21589,53.37564
+BR-DE-023296,"UF d. B 71 u. e. Panzerstraße in Ab. 210, Sta. 4091/",DE937,Seedorf,,B 71,1976,17.0,12.0,prestressed concrete,,2.7,2019,I,6,0,9,9.24549,53.33664
+BR-DE-023297,"ÜF d. B 71 ü. d. Duxbach in Abs. 170, Stat. 2315/",DE937,Parnewinkel,B71,,2023,4.6,17.7,steel,,1.2,2023,I,1,0,9,9.21772,53.38648
+BR-DE-023298,"BW 125a - Uf Zufl. Aue 1 unter A1, Ab 280, St 5806/Tbw 1 - Rifa Hamburg",DE937,Heidenau,A1,,2011,7.7,18.0,reinforced concrete,restriction for heavy traffic,1.7,2023,I,3,0,9,9.58084,53.32007
+BR-DE-023299,"BW 126 - Üf K149 über A1, Ab 280, St 2537/BW 126 - Überführung der K 149 über die A 1",DE937,Kalbe,K149,A 1,2009,51.0,12.2,prestressed concrete,restriction for heavy traffic,1.9,2023,,3,0,9,9.54105,53.3029
+BR-DE-023300,"ÜF d. B 71 ü. d. Aue-Mehde in Abs. 245, Stat. 1612/",DE937,Zeven,B71,,1955,9.6,13.4,reinforced concrete,,2.2,2019,II,0,0,9,9.27569,53.27629
+BR-DE-023301,"ÜF d. B 71 ü. d. Aue-Mehde in Abs. 235, Sta. 226/",DE937,Zeven,B71,,1999,20.0,12.4,prestressed concrete,,2.0,2019,II,12,0,9,9.27489,53.2937
+BR-DE-023302,"BW 145 - Uf Aue unter A1, Ab 265, St 4082/Tbw 1 - Rifa Hamburg",DE937,Gyhum,A1,,2011,8.2,18.0,reinforced concrete,restriction for heavy traffic,2.0,2023,I,5,0,9,9.32585,53.22321
+BR-DE-023303,"BW 146 - Üf K141 über A1, Ab 265, St 3083/",DE937,Gyhum,K141,A 1,2011,52.1,11.4,prestressed concrete,,1.9,2023,,2,0,9,9.31718,53.21589
+BR-DE-023304,"BW 147 - Üf Gemeindestr. über A1, Ab 265, St 2206/",DE937,Gyhum,,A 1,2011,49.5,8.3,prestressed concrete,,1.8,2023,,2,0,9,9.30936,53.20957
+BR-DE-023305,"BW 134a - Uf Graben unter A1, Ab 275, St 10423",DE937,Gr. Meckelsen,A1,,2012,3.0,45.8,reinforced concrete,,1.3,2023,I,3,0,9,9.47159,53.28037
+BR-DE-023306,"BW 131 - Uf Ramme unter A1, Ab 275, St 11722/TBW 1 - RF Bremen - Hamburg, BA I",DE937,Sittensen,A1,,2010,20.1,17.6,reinforced concrete,restriction for heavy traffic,2.5,2023,I,1,0,9,9.48716,53.28726
+BR-DE-023307,"BW 133 - Üf L142 über A1, Ab 275, St 10715/BW 133 - Überführung der L 142 über die A 1",DE937,Gr. Meckelsen,L142,A 1,2009,48.5,11.8,prestressed concrete,restriction for heavy traffic,1.9,2023,,1,0,9,9.47472,53.28221
+BR-DE-023308,"BW 134 - Üf Gemeindestr. über A1, Ab 275, St 9817/",DE937,Gr. Meckelsen,,A 1,2011,49.1,8.3,prestressed concrete,,1.8,2023,,4,0,9,9.4651,53.27657
+BR-DE-023309,"BW 135 - Üf Gemeindestr. über A1, Ab 275, St 7863/",DE937,Gr. Meckelsen,,A 1,2011,49.1,8.3,prestressed concrete,,1.8,2023,,0,0,9,9.44419,53.26427
+BR-DE-023310,"BW 137 - Uf Oste unter A1, Ab 275, St 6955/Tbw 1 - Rifa Hamburg",DE937,Volkensen,A1,,2011,24.0,17.9,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,9.43446,53.25855
+BR-DE-023311,"BW 138 - Üf K142 über A1, Ab 275, St 5488/BW 138 - Überführung der K 142 über die A 1",DE937,Hatzte,K142,A 1,2009,49.5,11.2,prestressed concrete,restriction for heavy traffic,2.3,2023,,0,0,9,9.41841,53.24958
+BR-DE-023312,"BW 138K - Üf Gemeindestr. über A1, Ab 275, St 4295/BW 138K - Überführung einer Gemeindestraße ü. d. A1",DE937,Hatzte,,A 1,2009,49.5,6.7,prestressed concrete,restriction for heavy traffic,1.9,2023,,6,0,9,9.40361,53.24358
+BR-DE-023313,"BW 139 - ÜF Gemeindestr. über A1, Ab 275, St 3420/BW 139 - Überführung der Gemeindestraße ü. d. A 1",DE937,Hatzte,,A 1,2009,49.5,8.2,prestressed concrete,,1.8,2023,,4,1,9,9.39188,53.24014
+BR-DE-023314,"BW 140 - ÜF Gemeindestr. über A1, Ab 275, St 2743/BW 140 - ÜF der Gemeindestraße ""Eschenweg"" ü. d. A1",DE937,Ehestorf,,A 1,2009,49.5,8.2,prestressed concrete,,2.0,2023,,1,0,9,9.38206,53.23861
+BR-DE-023315,"BW 142n - ÜF Gemeindestr. über A1, Ab 275, St 880/",DE937,Elsdorf,,A 1,2011,49.6,8.6,prestressed concrete,,2.0,2023,,2,0,9,9.35483,53.23507
+BR-DE-023316,"BW 141n - Üf L131 über A1, Ab 275, St 0/",DE937,Elsdorf,L131,A 1,2011,62.0,11.6,prestressed concrete,,1.9,2023,,7,0,9,9.3428,53.23185
+BR-DE-023317,"BW 143 - Uf EVB-Strecke unter A1, Ab 265, St 5006/Tbw 1 - Rifa Hamburg",DE937,Elsdorf,A1,,2011,15.2,17.8,reinforced concrete,restriction for heavy traffic,1.7,2023,I,2,0,9,9.33534,53.22923
+BR-DE-023318,"BW 144 - Uf Gemeindestr. unter A1, Ab 265, St 4780/Tbw 1 - Rifa Hamburg",DE937,Elsdorf,A1,G,2011,6.1,17.8,reinforced concrete,,1.7,2023,I,1,0,9,9.3328,53.22788
+BR-DE-023319,"BW Wümmebrücke - Uf Wl unter B75, Ab 430, St 3712/Unterführung der Wümme bei Lauenbrück",DE937,Lauenbrück,B75,,1935,15.5,14.3,reinforced concrete,,2.2,2019,IV,1,0,9,9.53288,53.20104
+BR-DE-023320,"BW Wümmebrücke - Uf Wl unter B75, Ab 460, St 76/Unterführung WL Wümme bei Stemmerfeld",DE937,Stemmerfeld,B75,,1930,12.6,14.0,reinforced concrete,,2.1,2019,III,0,0,9,9.58055,53.22748
+BR-DE-023321,"BW 130 - Üf Gemeindestr. über A1, Ab 275, St 12594/BW 130 - Überführung Gemeindeweg bei Sittensen",DE937,Sittensen,,A 1,1994,49.0,10.6,prestressed concrete,,2.4,2023,,6,2,9,9.4993,53.29016
+BR-DE-023322,"BW 127 - Üf Gemeindestr. über A1, Ab 280, St 1518/BW 127 - Überführung der Gemeindestraße ü. d. A1",DE937,Tiste,,A 1,2009,52.0,10.5,prestressed concrete,restriction for heavy traffic,1.8,2023,,1,0,9,9.52861,53.29758
+BR-DE-023323,"BW 129 - Üf L130 über A1, Ab 280, St 0/BW 129 - Überführung der L 130 über die A 1",DE937,Sittensen,L130,A 1,2009,59.0,15.2,prestressed concrete,restriction for heavy traffic,1.9,2023,,3,0,9,9.50776,53.29215
+BR-DE-023324,"BW Wiestebrücke - Uf Wl unter B 75, Ab 320, St 683/Unterführung WL Wieste",DE937,Stuckenborstel,B75,,1996,8.8,11.8,reinforced concrete,,1.8,2019,II,0,0,9,9.21594,53.11136
+BR-DE-023325,"BW 157 - Üf K201 über A1, Ab 260, St 2833/BW 157 - Überführung der K 201 bei Reeßum",DE937,Reeßum,K201,A 1,1992,63.6,11.6,prestressed concrete,,2.4,2023,,2,0,9,9.2172,53.13217
+BR-DE-023326,"BW Weidebachbr. - Uf Wl unter B71, Ab 310, St 3268/Unterführung WL Weidebachbrücke",DE937,Mulmshorn,B71,,1983,2.9,16.6,reinforced concrete,,2.1,2019,II,0,0,9,9.32244,53.15971
+BR-DE-023327,"BW 151 - Üf K227 über A1, Ab 260, St 8801/BW 151 - Überführung der K 227 bei Horstedt",DE937,Horstedt,K227,A 1,1995,50.0,10.2,prestressed concrete,,2.5,2023,,2,0,9,9.2626,53.17787
+BR-DE-023328,"BW Glindbachbr. - Uf Bach unt. B71, Ab 310, St 379/Überf. d. B 71 über d. WL Glindbach",DE937,Mulmshorn,B71,,1984,4.4,14.1,reinforced concrete,,2.2,2019,II,5,0,9,9.29146,53.17616
+BR-DE-023329,"BW 148 - Üf B71 über A1, Ab 265, St 0/BW 148 - Überführung der B 71 über die A 1",DE937,Bockel,B71,A 1,2009,92.1,13.2,prestressed concrete,restriction for heavy traffic,2.2,2023,I,5,0,9,9.28712,53.19493
+BR-DE-023330,"BW 149 - Uf Wieste unter A1, Ab 260, St 10597/Tbw 1 - RiFa Bremen, BA II",DE937,Bockel,A1,,2010,9.2,18.0,reinforced concrete,restriction for heavy traffic,1.8,2023,I,2,0,9,9.27994,53.1902
+BR-DE-023331,"BW 150 - Üf Gemeindestr. über A1, Ab 260, St 10330/BW 150 - Überführung einer Gemeindestraße ü. d. A1",DE937,Bockel,,A 1,2009,49.0,8.5,prestressed concrete,,1.9,2023,,2,0,9,9.27728,53.18841
+BR-DE-023332,"BW 152 - Uf Clündersbeek unter A1, Ab 260, St 8780/Tbw1 - RiFa Bremen, BA II",DE937,Horstedt,A1,,2010,6.9,18.0,reinforced concrete,restriction for heavy traffic,2.0,2023,I,1,0,9,9.26239,53.17774
+BR-DE-023333,"BW 154 - Üf Gemeindestr. über A1, Ab 260, St 7477/BW 154 - Überführung einer Gemeindestraße ü. d. A 1",DE937,Mulmshorn,,A 1,2009,49.7,7.0,prestressed concrete,,1.8,2023,,2,0,9,9.24961,53.1689
+BR-DE-023334,"BW 155 - Üf K202 über A1, Ab 260, St 5810/BW 155 - Überführung der K 202 über die A 1",DE937,Bittstedt,K202,A 1,2009,50.8,11.0,prestressed concrete,,1.9,2023,,3,0,9,9.23619,53.15629
+BR-DE-023335,"BW 156 - Üf Gemeindestr. über A1, Ab 260, St 3435/",DE937,Reeßum,,A 1,2011,50.1,7.1,prestressed concrete,,1.7,2023,,3,0,9,9.22014,53.13728
+BR-DE-023336,"BW 158 - Üf K204 über A1, Ab 260, St 2025",DE937,Reeßum,K204,A 1,2011,54.9,10.8,prestressed concrete,,1.8,2023,,1,0,9,9.21327,53.12531
+BR-DE-023337,"BW 159 - Üf Gemeindestr. über A1, Ab 260, St 1213/",DE937,Sottrum,,A 1,2011,48.1,12.4,prestressed concrete,,1.7,2023,,2,0,9,9.20915,53.11845
+BR-DE-023338,"BW 160 - ÜF B75 über A1, Ab 260, St 0/BW 160 - Überführung der B 75 über die A 1",DE937,Stuckenborstel,B75,A 1,2010,65.4,13.2,prestressed concrete,restriction for heavy traffic,1.9,2023,I,17,0,9,9.19972,53.10916
+BR-DE-023339,"BW 161 - Uf Wieste unter A1, Ab 250, St 4018/TBW 1 - RF Hamburg - Bremen, BA I",DE937,Stuckenborstel,A1,,2009,15.9,18.0,reinforced concrete,restriction for heavy traffic,2.5,2023,I,9,0,9,9.19755,53.10717
+BR-DE-023340,"BW 162 - Uf Wirtschaftsw. unter A1, Ab 250, St 3443/Tbw 1 - RiFa Bremen, BA I",DE937,Stuckenborstel,A1,WiWeg.,2009,6.0,18.0,reinforced concrete,restriction for heavy traffic,1.8,2023,I,5,0,9,9.19284,53.10285
+BR-DE-023341,"BW 163 - Uf DB unter A1, Ab 250, St 3067/Tbw 1, RiFa Hamburg, BA I",DE937,Stuckenborstel,A1,,2010,15.7,17.8,reinforced concrete,restriction for heavy traffic,1.9,2023,I,2,0,9,9.18976,53.10002
+BR-DE-023342,"BW Radwegbrücke - Üf Radw. über B215, Ab 405, St 79/Radwegbrücke Weicheler Damm",DE937,Rotenburg,,B 215,2018,36.3,2.5,composite steel and concrete,,1.9,2024,,5,0,9,9.39471,53.11815
+BR-DE-023343,"BW Ro 16 - Üf Stadtstr. über B75, Ab 370, St 583/Ro 16 - Überführung Forstverbindungsstraße",DE937,Rotenburg,,B 75,1985,45.4,9.5,prestressed concrete,,2.4,2019,II,0,0,9,9.37788,53.12152
+BR-DE-023344,"BW Amtsbrücke - Uf Wl unter B215, Ab 395, St 720/Amtsbrücke Unterführung WL Wümme",DE937,Rotenburg,B215,G+R,1952,39.6,15.0,reinforced concrete,,2.8,2019,III,21,0,9,9.39545,53.10959
+BR-DE-023345,"BW Mühlenbrücke - Uf Wl unter B215, Ab 395, St 284/Wiedaubrücke",DE937,Rotenburg,B215,,1991,24.3,16.6,reinforced concrete,,2.0,2019,II,15,0,9,9.39773,53.10606
+BR-DE-023346,"BW DB Brücke - Uf DB unter B215, Ab 395, St 1147/Unterführung DB-Strecke Hamburg-Bremen",DE937,Rotenburg,B215,Gehweg,1992,81.7,13.6,prestressed concrete,,2.3,2019,II,6,0,9,9.39377,53.11301
+BR-DE-023347,"BW Veersebrücke - Uf Wl unter B75, Ab 405, St 197/Unterführung WL Veersebach",DE937,Veersebrück,B75,,1929,13.5,9.6,reinforced concrete,,2.3,2019,IV,2,0,9,9.46165,53.14909
+BR-DE-023348,"BW Ro 1 - Uf B75 unter B71, Ab 320, St 2250/Ro 1 - Unterführung der B 75",DE937,Rotenburg,B71,B 75,1978,20.2,15.4,prestressed concrete,,2.2,2019,III,0,0,9,9.36964,53.12308
+BR-DE-023349,"BW Ro 5 - Üf B71 über B75, Ab 390, St 0/Ro 5 - Überführung B 71",DE937,Rotenburg,B71,B 75,1982,23.9,17.1,prestressed concrete,,2.3,2019,III,0,0,9,9.42119,53.12933
+BR-DE-023350,"BW Ro 6 - Uf Wümme unter B75, Ab 390, St 457/Ro 6 - Unterführung Wümme",DE937,Rotenburg,B75,,1983,81.2,17.1,prestressed concrete,,2.5,2019,IV,0,0,9,9.4279,53.1301
+BR-DE-023351,"BW Ro 7 - Üf Wirtschaftsw. üb. B75, Ab 390, St 1760/Ro 7 - Überführung Gemeindestr. über B 75",DE937,Wohlsdorf,,B 75,1982,23.0,6.0,prestressed concrete,,2.0,2019,III,2,0,9,9.44573,53.13441
+BR-DE-023352,"BW Ro 9 - Uf Wümme unter B71, Ab 350, St 616/Ro 9 - Unterführung Wümme",DE937,Rotenburg,B71,,1983,80.3,13.6,prestressed concrete,,2.3,2019,III,0,0,9,9.42446,53.12742
+BR-DE-023353,"BW Ro 10 - Uf DB und Weg unter B71, Ab 350, St 923/Ro 10 - Unterführung DB-Strecke HB - HH",DE937,Rotenburg,B71,G,1982,47.7,17.1,prestressed concrete,,2.8,2019,III,0,0,9,9.42776,53.1255
+BR-DE-023354,"BW Ro 4 - Üf B215 über B75, Ab 380, St 0/Ro 4 - Überführung B 215",DE937,Rotenburg,B215,B 75,1983,17.1,13.4,prestressed concrete,,2.3,2019,II,2,0,9,9.39341,53.1212
+BR-DE-023355,"BW Ro 11 - Uf Stadtstr. unter B215, Ab 395, St 1284/Ro 11 - Unterführung Rönnebrocksweg",DE937,Rotenburg,B215,G,1983,17.3,23.8,reinforced concrete,,1.8,2019,II,6,0,9,9.39362,53.11422
+BR-DE-023356,"BW Ro 3 - Uf Wl unter B75, AB 370, St 1262/Ro 3 - Unterführung WL Treddeswiesengraben",DE937,Rotenburg/Wü.,B75,,1985,2.2,18.5,reinforced concrete,,1.8,2019,II,1,0,9,9.38747,53.11998
+BR-DE-023357,"BW Ro 15 - Uf Radweg unter B215, Ab 370CD, St 286/Ro 15 - Unterführung Radweg unter der B71",DE937,Rotenburg/Wü.,B75,G+R,1985,3.7,27.0,steel,,2.0,2019,II,1,0,9,9.39428,53.12099
+BR-DE-023358,"BW Ro 12 - Uf Wl unter B75, Ab 380, St 1708/Ro 12 - Unterführung Mühlenbach",DE937,Rotenburg/Wü.,B75,,1982,5.1,20.0,reinforced concrete,,1.9,2019,II,2,1,9,9.41531,53.12864
+BR-DE-023359,"BW Ro 17 - Üf Weg über B75, Ab 380, St 1206/Ro 17 - Überführung Wirtschaftsweg über B75",DE937,Rotenburg,,B 75,1982,18.8,6.0,prestressed concrete,,2.0,2019,III,1,0,9,9.40812,53.12738
+BR-DE-023360,"BW Ro 14 - Uf Graben unter B215, Ab 405, St 13/Ro 14 - Unterführung Rönnebrocksgraben",DE937,Rotenburg,B215,,1986,2.2,25.0,reinforced concrete,,1.7,2019,IV,6,0,9,9.3947,53.11756
+BR-DE-023361,"BW 170 - Uf Rotlake unter A1, Ab 250, St 564/Tbw 1 - RiFa Bremen, BA I",DE937,Everinghausen,A1,,2009,21.0,17.7,prestressed concrete,restriction for heavy traffic,2.2,2023,I,1,0,9,9.16515,53.08351
+BR-DE-023362,"BW 171 - Uf Amtmannsw. gr. unter A1, Ab 250, St 364/Tbw 1 - RiFa Bremen, BA I",DE937,Everinghausen,A1,,2009,24.0,18.8,prestressed concrete,restriction for heavy traffic,2.2,2023,I,3,0,9,9.16256,53.08261
+BR-DE-023363,"BW Auebrücke - Uf Aue unter B215, Ab 370, St 263/Unterführung der Aue",DE937,Ahausen-Eversen,B215,,1953,8.2,14.4,reinforced concrete,,2.3,2019,II,0,0,9,9.327,53.0479
+BR-DE-023364,"BW 164 - Uf Wirtschaftsw. unter A1, Ab 250, St 2737/Tbw 1 - RiFa Bremen, BA I",DE937,Stuckenborstel-Fünfhausen,A1,WiWeg.,2009,7.0,18.0,reinforced concrete,restriction for heavy traffic,1.7,2023,I,1,0,9,9.18706,53.09754
+BR-DE-023365,"BW 165 - Üf Gemeindestr. über A1, Ab 250, St 1255/BW 165 - Üf Gemeindestraße über A1",DE937,Sottrum-Everinghausen,,A 1,2009,69.5,10.0,prestressed concrete,restriction for heavy traffic,1.8,2023,,8,1,9,9.17361,53.08704
+BR-DE-023366,"BW 168 - Uf Wümmeflut II unter A1, Ab 250, St 844/Tbw 1 - RiFa Bremen, BA I",DE937,Everinghausen,A1,,2009,46.0,18.0,prestressed concrete,,1.9,2023,I,2,0,9,9.16872,53.08482
+BR-DE-023367,"BW 169 - Uf Wümme unter A1, Ab 250, St 731/Tbw 1 - RiFa Bremen, BA I",DE937,Everinghausen,A1,,2009,38.5,18.2,prestressed concrete,restriction for heavy traffic,1.9,2023,I,2,0,9,9.16729,53.08428
+BR-DE-023368,"BW Radwegbr.- Uf Wl unt. Radw. B215, Ab 390, St 2041/Unterführung Ahbeek-Radwegbrücke",DE937,Rotenburg,,,1972,8.6,2.2,reinforced concrete,,1.2,2019,,5,0,9,9.37506,53.09522
+BR-DE-023369,"BW Dahnhorstb. br.- Uf Wl unt. B440, Ab 30, St 2510/Unterführung WL Dahnhorstbach",DE937,Wittorf,B440,,1957,3.5,13.7,reinforced concrete,,1.8,2019,III,0,0,9,9.49757,53.03
+BR-DE-023370,"BW Fuhlbachbr. - Uf Wl unter B215, Ab 370, St 954/Unterführung WL Ahauser Bach",DE937,Eversen,B215,,1937,8.2,14.0,reinforced concrete,,2.2,2019,III,0,0,9,9.33367,53.05263
+BR-DE-023371,"BW Hasselbachbr. - Uf Wl unt. B440, Ab 20, St 2026/Unterführung WL Hasselbach",DE937,Hassel,B440,,1962,5.0,14.0,reinforced concrete,,2.0,2019,II,1,0,9,9.46371,53.05572
+BR-DE-023372,"BW Ahbeekbr. - Uf Wl unter B215, Ab 390, St 2041/Unterführung WL Ahbeekbrücke",DE937,Rotenburg,B215,,1930,2.4,13.7,reinforced concrete,,2.0,2019,III,5,0,9,9.37506,53.09522
+BR-DE-023373,"BW Ahlersbeekbr. - Uf Wl unt. B71, Ab 360, St 4867/Unterführung WL Ahlersbeek",DE937,Hemsbünde,B71,,1964,2.4,14.7,reinforced concrete,,1.9,2019,II,0,0,9,9.43864,53.0971
+BR-DE-023374,"BW DB-Brücke - Uf DB unter B215, Ab 380, St 1030/Überführung der B215",DE937,Unterstedt,B215,,2010,60.2,14.3,composite steel and concrete,restriction for heavy traffic,2.3,2022,I,1,0,9,9.34838,53.06757
+BR-DE-023375,"BW Fed. lohmüh. b. br.- Uf Wl unt. B440, Ab 20, St 784/Unterführung des Federlohmühlenbaches unter B 440",DE937,Hastedt,B440,,2018,8.4,12.6,reinforced concrete,,1.9,2023,I,6,0,9,9.45138,53.06402
+BR-DE-023376,"BW Radwegbr. - Uf Wl unt. Radw. B71, Ab 440, St 2134/Radwegbrücke über den Trochelbach",DE937,Hemslingen,,,1977,10.9,1.8,reinforced concrete,,2.1,2019,,0,0,9,9.56671,53.08991
+BR-DE-023377,"BW Grapenmüh. b. br.- Uf Wl unt. B440, Ab 50, St 1301/Unterführung WL Grapenmühlenbach",DE937,Graphenmühlen,B440,,1956,5.8,12.0,reinforced concrete,,2.5,2019,III,1,0,9,9.53551,53.00059
+BR-DE-023378,"BW Bruchwies. b. br. - Uf Wl unt. B71, Ab 450, St 749/Unterführung WL Bruchwiesenbach",DE937,Hemslingen,B71,,1935,2.9,11.4,reinforced concrete,,1.9,2019,II,0,0,9,9.60266,53.08188
+BR-DE-023379,"BW Trochelb. br. - Uf Wl unt. B71, Ab 440, St 2133/Unterführung WL Trochelbach",DE937,Hemslingen,B71,,1951,4.4,11.1,reinforced concrete,,2.2,2019,II,0,0,9,9.5667,53.08991
+BR-DE-023380,"BW RW-Br.-Uf Wl. Warnau u. RW,neb. B440,Ab 110,St 566/Warnau- Radwegbrücke",DE937,Ottingen,,,2019,5.8,2.7,steel,,1.9,2024,,1,0,9,9.6323,52.96408
+BR-DE-023381,"BW Warnaubrücke - Uf Wl unter B440, Ab 110, St 566/Unterführung WL Warnau",DE937,Ottingen,B440,,1935,3.5,8.6,stone,,1.8,2019,II,1,0,9,9.6323,52.96408
+BR-DE-023382,"BW Radwegbr. - Uf Wl unt. Radw. B3, Ab 1275, St 2125/Graben-Radwegbrücke",DE938,Heber,,,1981,3.9,2.2,reinforced concrete,,1.7,2020,,1,0,9,9.85641,53.10023
+BR-DE-023383,"BW Grabenbr. - Uf Graben unt. B3, Ab 1275, St 2125/Grabenbrücke",DE938,Heber,B3,,1951,3.4,13.1,stone,,2.3,2020,III,1,0,9,9.85641,53.10023
+BR-DE-023384,"BW 24034 - Üf der L211 über A7, Ab 550, St 0/",DE938,Behringen,L211,A 7,1997,51.0,12.6,prestressed concrete,,2.7,2020,,1,0,9,9.97715,53.10092
+BR-DE-023385,"BW 24033 - Uf Brunau unter A7, Ab 550, St 721/",DE938,Behringen,A7,,1957,8.2,64.2,reinforced concrete,,2.9,2020,III,3,0,9,9.98118,53.10692
+BR-DE-023386,"BW 24032a - Uf Gemeindestr. unt. A7, Ab 550, St 796/Fahrtrichtung Hamburg",DE938,Behringen,A7,Betriebsweg,1957,11.1,25.2,reinforced concrete,,2.3,2020,III,1,0,9,9.9816,53.10755
+BR-DE-023387,"BW 24032 - Uf K34 unter A7, Ab 550, St 2936/Fahrtrichtung Hamburg",DE938,Volkwardingen,A7,K 34,1957,12.0,18.2,reinforced concrete,,2.8,2020,III,3,0,9,9.98969,53.12608
+BR-DE-023388,"BW 24031 - Uf K34 unter A7, Ab 550, St 4041/Fahrtrichtung Hamburg",DE938,Volkwardingen,A7,K 34,1957,7.6,18.2,reinforced concrete,,2.3,2020,III,2,0,9,9.99654,53.13507
+BR-DE-023389,"BW Wümmebrücke - Uf Wl unter B3, Ab 1285, St 3738/Wümmebrücke",DE938,Barrl,B3,,1952,3.9,12.9,stone,,2.3,2020,II,0,0,9,9.84245,53.16009
+BR-DE-023390,"BW 24029 - Üf Wirtschaftsw. üb. A7, Ab 550, St 5849/",DE938,Hörpel,,A 7,1997,53.2,6.0,prestressed concrete,,2.4,2020,II,2,0,9,10.01655,53.14572
+BR-DE-023391,"BW 24028 - Üf Gemeindestr. üb. A7, Ab 550, St 6999/",DE938,Hörpel,,A 7,1997,49.0,6.5,prestressed concrete,,2.3,2020,II,1,0,9,10.03225,53.14991
+BR-DE-023392,"BW 24030 - UF Schmale Aue unt. A7, Ab 550, St 5472/Fahrtrichtung Hamburg",DE938,Hörpel,A7,,1999,5.3,18.2,reinforced concrete,,2.3,2020,II,0,0,9,10.01166,53.14403
+BR-DE-023393,"BW Radwegbr. - Uf Wl unt. Radw. B71, Ab 520, St 6404/Wiesenbach-Radwegbrücke",DE938,Wiedingen,,,1973,8.0,2.3,reinforced concrete,,1.8,2020,,0,0,9,9.81241,53.00161
+BR-DE-023394,"BW Wiesenb. br. - Uf Wl unter B71, Ab 520, St 6405/Wiesenbachbrücke",DE938,Wiedingen,B71,,1936,4.8,10.0,reinforced concrete,,2.5,2020,II,0,0,9,9.81242,53.0016
+BR-DE-023395,"BW Hahnenb. br. - Uf Wl unter B71, Ab 500, St 146/Hahnenbachbrücke",DE938,Neuenkirchen,B71,,1937,4.2,20.0,reinforced concrete,,2.1,2020,II,0,0,9,9.70804,53.03624
+BR-DE-023396,"BW Mehlandsbachbr.- Uf Wl unt. B71, Ab 480, St 352/Mehlandsbachbrücke",DE938,Tewel,B71,,1942,5.0,12.5,reinforced concrete,,2.4,2020,III,1,0,9,9.6705,53.06437
+BR-DE-023397,"BW 24056 - Uf B71 unter A7, Ab 490, St 0/- RiFa Hannover + Verbreiterung",DE938,Oeningen,A7,B 71,1956,18.8,16.8,reinforced concrete,,2.3,2021,III,4,0,9,9.92884,52.99906
+BR-DE-023398,"BW 24055a - Uf Gemeindestr. unt. A7, Ab 490, St 1544/- Rifa Hannover",DE938,Dittmern,A7,G,1957,6.0,19.0,reinforced concrete,,2.6,2021,III,2,0,9,9.93136,53.01274
+BR-DE-023399,"BW 24055 - Uf Gemeindestr. unt. A7, Ab 490, St 2759/- Rifa Hannover",DE938,Deimern,A7,G,1956,8.2,19.0,reinforced concrete,,2.7,2021,III,0,0,9,9.9385,53.02277
+BR-DE-023400,"BW 24053 - Uf Gemeindeweg unt. A7, Ab 490, St 3698/Bauwerk 24053 - Rifa Hannover",DE938,Dittmern,A7,G,1956,4.1,19.0,reinforced concrete,,2.0,2021,III,1,0,9,9.9441,53.0305
+BR-DE-023401,"BW 24052 - Uf Gemeindeweg unt. A7, Ab 535, St 1355/- RIFA Hannover",DE938,Harmelingen,A7,G,1956,4.0,24.7,reinforced concrete,,2.0,2021,III,0,0,9,9.94949,53.04328
+BR-DE-023402,"BW 24051 - Uf Gemeindeweg unter A7, Ab 530, St 0/- Rifa Hamburg",DE938,Harmelingen,A7,G,1956,4.0,26.8,reinforced concrete,,1.9,2021,II,1,0,9,9.95181,53.04352
+BR-DE-023403,"BW 24050 - Uf Gemeindeweg unt. A7, Ab 535, St 2378/BW 24050 BAB A7 Rifa Hannover",DE938,Timmerloh,A7,G,1956,8.0,18.8,reinforced concrete,,2.5,2021,III,1,0,9,9.9525,53.05231
+BR-DE-023404,"BW 24049 - Uf Gemeindeweg unter A7, Ab 530, St 964/- Rifa Hamburg",DE938,Timmerloh,A7,WiWeg.,1956,8.0,22.4,reinforced concrete,,2.5,2021,II,1,0,9,9.95324,53.05225
+BR-DE-023405,"BW 24037 - Uf K2 unter A7, Ab 538, St 288/Bauwerk 24037 Unterführung der K2 - Rifa Hannover",DE938,Timmerloh,A7,K 2,1997,19.8,18.6,reinforced concrete,,2.5,2021,II,0,0,9,9.95413,53.05888
+BR-DE-023406,"BW 24038 - Uf OHE unter A7, Ab 538, St 61/Bauwerk 24038 über OHE Soltau-Lüneburg",DE938,Timmerloh,A7,,1957,10.4,48.0,reinforced concrete,,2.0,2021,II,0,0,9,9.95381,53.05685
+BR-DE-023407,"BW 24036 - Uf B3 unter A7, Ab 545, St 3/Unterführung der B 3 - Rifa Hannover - West",DE938,Bispingen,A7,B 3,1997,12.5,19.2,reinforced concrete,,2.0,2021,II,6,0,9,9.96371,53.08102
+BR-DE-023408,"BW 24035 - Uf Wirtschaftsw. unt. A7, Ab 545, St 759/BW 24035 - Rifa Hannover",DE938,Bispingen,A7,WiWeg.,1997,8.0,18.2,reinforced concrete,,1.9,2021,III,2,1,9,9.96804,53.08733
+BR-DE-023409,"BW 24034a - Uf Viehtrift unter A7, Ab 545, St 1624/Unterführung einer Viehtrift bei Bispingen - West",DE938,Bispingen,A7,,1957,3.4,18.2,reinforced concrete,,2.7,2021,II,1,0,9,9.97286,53.09452
+BR-DE-023410,"BW Panzerstr. West - Uf K49 unt. B71, Ab 615, St 0/Brücke über die Panzerstraße West",DE938,Ilster,B71,K 49,1961,17.7,17.0,reinforced concrete,,2.9,2024,II,3,0,9,10.05001,53.00589
+BR-DE-023411,"BW 24074 - Uf Wl unter A7, Ab 470, St 1595/BW 24074 - Unterführung Forellenbach",DE938,Dorfmark,A7,,1939,4.0,32.7,reinforced concrete,,2.5,2021,III,4,0,9,9.78511,52.90135
+BR-DE-023412,"BW 24073 - Üf Gemeindestr. üb. A7, Ab 470, St 1867/",DE938,Dorfmark,,A 7,2001,58.9,10.0,prestressed concrete,,2.3,2021,II,10,0,9,9.78749,52.90332
+BR-DE-023413,"BW Bomlitzbrücke - Uf Wl unt. B440, Ab 140, St 189/Bomlitzbrücke",DE938,Kroge,B440,,1967,8.8,16.0,reinforced concrete,,2.5,2020,II,1,0,9,9.69304,52.92505
+BR-DE-023414,"BW 24072 - Uf Gemeindestr. unt. A7, Ab 470, St 4787/- Rifa Hamburg + Verbreiterung",DE938,Dorfmark,A7,G,1954,10.0,15.0,reinforced concrete,,2.5,2024,III,2,0,9,9.81594,52.92288
+BR-DE-023415,"BW 24071 - Uf Wl unter A7, Ab 470, St 5251/- Gewölbebrücke + dreifeldrige Verbreiterung",DE938,Fuhrhop,A7,,1984,3.9,30.0,reinforced concrete,,2.7,2021,III,2,0,9,9.82182,52.92506
+BR-DE-023416,"BW 24070 - Üf Wirtschaftsw. üb. A7, Ab 470, St 5939/",DE938,Jettebruch,,A 7,2001,59.4,6.0,prestressed concrete,,2.3,2021,II,3,0,9,9.83063,52.9282
+BR-DE-023417,"BW Radwegbr. - Uf Wl unt. Radw. B71, Ab 540, St 2616/Nordseitige Aue-Radwegbrücke",DE938,Harber,,,2011,7.4,2.4,reinforced concrete,,2.0,2020,,0,0,9,9.88341,52.98739
+BR-DE-023418,"BW 6145 - Üf K41 über B3, Ab 1220, St 0/Überführung der K41",DE938,Wietzendorf,K41,B 3,1967,41.0,11.5,prestressed concrete,,3.2,2024,I,1,0,9,9.90983,52.92319
+BR-DE-023419,"BW 24069 - Uf Wirtschaftsw. unt. A7, Ab 470, St 7129/- Rifa Hannover + Verbreiterung",DE938,Brock,A7,WiWeg.,1954,6.6,15.0,reinforced concrete,,2.7,2024,III,3,0,9,9.84587,52.93363
+BR-DE-023420,"BW 24068 - Uf Beck unter A7, Ab 470, St 7165/BW 24068 Unterführung Wassergraben",DE938,Brock,A7,,1954,2.7,46.8,reinforced concrete,,2.8,2021,III,3,0,9,9.84633,52.9338
+BR-DE-023421,"BW 24067 - Uf Beck unter A7, Ab 470, St 7414/- Stb-Rahmen",DE938,Brock,A7,,1953,2.8,45.6,reinforced concrete,,2.9,2021,III,5,0,9,9.84952,52.93493
+BR-DE-023422,"BW 24066 - Üf Gemeindestr. über A7, Ab 470, St 7987/BW 24066 Überführung Gemeindestraße",DE938,Brock,,A 7,1954,52.4,5.5,reinforced concrete,,2.9,2024,V,0,0,9,9.85681,52.93758
+BR-DE-023423,"BW 24064 - Uf B3 unter A7, Ab 480, St 0/- Rifa Hannover (Nord)",DE938,Soltau,A7,B 3,1996,15.0,19.2,reinforced concrete,,2.7,2021,II,8,0,9,9.87581,52.94794
+BR-DE-023424,"BW 24063 - Uf OHE u. Weg unter A7, Ab 480, St 713/BW 24063 Unterführung OHE Soltau-Celle Rifa H",DE938,Penzhorn,A7,G+R,1955,10.5,15.3,reinforced concrete,,2.4,2021,III,4,0,9,9.88292,52.9527
+BR-DE-023425,"BW 24062 - Uf Beckbach unter A7, Ab 480, St 1195/BW 24062 Unterführung Wl Beckbach",DE938,Penzhorn,A7,,1956,2.6,48.5,reinforced concrete,,2.8,2021,III,5,0,9,9.88782,52.95587
+BR-DE-023426,"BW 24061 - Üf Gemeindestr. über A7, Ab 480, St 1505/BW 24061 Überführung Gemeindestr.",DE938,Penzhorn,,A 7,1956,31.6,6.0,reinforced concrete,,3.0,2021,V,2,0,9,9.89103,52.95787
+BR-DE-023427,"BW 24060 - Uf Aue unter A7, Ab 480, St 3448/BW 24060 Unterführung WL Aue",DE938,Abelbeck,A7,,1956,3.5,34.0,reinforced concrete,,2.8,2021,III,3,0,9,9.91123,52.97035
+BR-DE-023428,"BW 24059 - Üf Gemeindestr. über A7, Ab 480, St 4123/BW 24059 Überführung Gemeindestr.",DE938,Abelbeck,,A 7,1956,55.0,6.5,reinforced concrete,,3.0,2021,V,2,0,9,9.91825,52.9747
+BR-DE-023429,"BW Böhmebrücke - Uf Wl unter B71, Ab 530, St 225/Böhmebrücke Soltau",DE938,Soltau,B71,,1938,14.5,15.0,reinforced concrete,,2.8,2020,IV,19,0,9,9.84088,52.9867
+BR-DE-023430,"BW DB Brücke - Uf DB unter B71, Ab 540, St 1016/Brücke über die DB, Soltau",DE938,Soltau,B71,,1980,21.6,3.0,reinforced concrete,,2.3,2024,II,8,0,9,9.85967,52.98668
+BR-DE-023431,"BW Auebrücke - Uf Wl unter B71, Ab 540, St 2304/Auebrücke, Soltau",DE938,Soltau,B71,,1915,2.9,14.1,reinforced concrete,,2.3,2020,II,0,0,9,9.87879,52.98713
+BR-DE-023432,"BW Auebrücke - Uf Wl unter B71, Ab 540, St 2616/Auebrücke, Harber",DE938,Harber,B71,,1954,3.5,11.7,reinforced concrete,,2.0,2020,II,0,0,9,9.88341,52.98739
+BR-DE-023433,"BW 24058 - Uf K10 unter A7, Ab 480, St 5660/BW 24058 Unterführung der K 10",DE938,Harber,A7,K 10,1956,11.9,30.7,reinforced concrete,,2.3,2021,III,1,0,9,9.92892,52.98657
+BR-DE-023434,"BW 24057 - Uf DB unter A7, Ab 480, St 5902/",DE938,Harber,A7,,1956,22.7,29.4,prestressed concrete,,2.7,2021,V,6,0,9,9.92915,52.98874
+BR-DE-023435,"BW Hollmoorb. br. - Uf Wl unt. B71, Ab 630, St 1696/Hollmoorbachbrücke",DE938,Munster-Dethlingen,B71,,1968,3.3,17.0,reinforced concrete,,2.7,2020,II,1,0,9,10.11497,52.96128
+BR-DE-023436,"BW Örtzebrücke - Uf Wl unter B71, Ab 630, St 2543/Örtzebrücke",DE938,Dethlingen,B71,,1954,15.0,12.2,reinforced concrete,,2.7,2020,II,1,0,9,10.12154,52.95514
+BR-DE-023437,"BW Panzerstr. Ost - Uf Str. unter B71, Ab 630, St 0/Brücke über Panzerstraße Ost",DE938,Munster,B71,Sonstige Straße,1959,12.4,17.0,reinforced concrete,,2.8,2024,II,1,0,9,10.10273,52.97448
+BR-DE-023438,"Kl. Örtze Brücke - Uf Wl unt. B71, Ab 640, St 3539/Kleine Örtze - Brücke",DE938,Oerrel,B71,,1963,4.8,18.9,reinforced concrete,,2.0,2020,II,1,0,9,10.1804,52.95613
+BR-DE-023439,"BW Radwegbr. - Uf Wl unt. Radw. B209, Ab 90, St 1828/Vehlow-Radwegbrücke",DE938,Groß Eilstorf,,,1978,10.0,2.5,reinforced concrete,,2.0,2020,,0,0,9,9.43613,52.80862
+BR-DE-023440,"BW Vehlowbrücke - Uf Wl unter B209, Ab 90, St 1828/Vehlowbrücke",DE938,Groß Eilstorf,B209,,1936,3.9,10.0,reinforced concrete,,1.9,2020,II,0,0,9,9.43613,52.80862
+BR-DE-023441,"BW 3343 - Üf Gemeindeweg über A27, Ab 30, St 5176/Brücke",DE938,Vethem,,A 27,1963,54.6,6.5,reinforced concrete,,2.3,2021,V,3,0,9,9.49409,52.87721
+BR-DE-023442,"BW 3341 - Uf K124 unter A27, Ab 30, St 7821/Fahrtrichtung Hannover",DE938,Hamwiede,A27,K 124,1963,12.5,15.0,reinforced concrete,,2.8,2021,III,2,1,9,9.45745,52.88578
+BR-DE-023443,"BW 3338 a - Uf Wl unter A27, Ab 30, St 10242/Brücke",DE938,Owe,A27,,1964,3.9,57.2,reinforced concrete,,2.5,2021,III,0,0,9,9.42596,52.89623
+BR-DE-023444,"BW 3339 - Üf Privatweg über A27, Ab 30, St 10196/Brücke",DE938,Hamwiede,,A 27,1964,62.4,5.5,reinforced concrete,,2.2,2021,V,0,0,9,9.42654,52.89601
+BR-DE-023445,"BW 3340 - Uf K125 unter A27, Ab 30, St 8939/Fahrtrichtung Hannover",DE938,Hamwiede,A27,K 125,1963,11.9,15.0,reinforced concrete,,2.7,2021,III,1,0,9,9.44249,52.89014
+BR-DE-023446,"BW 3361I - Uf Wl unter A27, Ab 10, St 2408/Südbrücke - Rifa Hannover",DE938,Krelingen,A27,,1964,4.9,15.0,reinforced concrete,,2.3,2021,III,1,0,9,9.63785,52.80307
+BR-DE-023447,"BW 3362 - Üf Gemeindestr. über A27, Ab 10, St 2046/Brücke",DE938,Krelingen,,A 27,1964,62.0,6.5,prestressed concrete,,2.5,2021,V,0,0,9,9.64189,52.80094
+BR-DE-023448,"BW 3361 - Üf Gemeindeweg über A27, Ab 10, St 3366/Brücke",DE938,Düshorn,,A 27,1964,57.4,6.5,reinforced concrete,,2.7,2021,III,1,0,9,9.62788,52.80919
+BR-DE-023449,"BW 3360I - Üf Gemeindeweg über A27, Ab 10, St 3778/Brücke",DE938,Düshorn,,A 27,1964,52.6,6.5,reinforced concrete,,2.7,2021,V,1,0,9,9.62398,52.81205
+BR-DE-023450,"BW 3360a - Uf Beberbach unter A27, Ab 10, St 4113/Brücke",DE938,Düshorn,A27,,1963,2.3,33.8,reinforced concrete,,2.5,2021,III,0,0,9,9.62094,52.81443
+BR-DE-023451,"BW 3360 - Uf Mühlenbach unter A27, Ab 10, St 4584/Brücke",DE938,Düshorn,A27,,1963,2.2,34.0,reinforced concrete,,2.7,2021,III,0,0,9,9.6169,52.81788
+BR-DE-023452,"BW 3359 - Üf Gemeindeweg über A27, Ab 10, St 4883/Brücke",DE938,Düshorn,,A 27,1963,62.4,6.5,prestressed concrete,,2.4,2021,V,2,1,9,9.61439,52.8201
+BR-DE-023453,"BW 3358 - Uf Imbesbach unter A27, Ab 10, St 5183/",DE938,Düshorn,A27,,1963,2.7,33.8,reinforced concrete,,2.5,2021,III,0,0,9,9.61189,52.82233
+BR-DE-023454,"BW 3357 - Üf L163 über A27, Ab 10, St 5324/Brücke",DE938,Düshorn,L163,A 27,1963,54.8,12.1,reinforced concrete,,2.8,2021,II,0,0,9,9.61071,52.82337
+BR-DE-023455,"BW 3356 - Üf Gemeindeweg über A27, 10, St 5856/Brücke",DE938,Düshorn,,A 27,1964,54.6,10.0,reinforced concrete,,2.7,2021,III,0,0,9,9.60617,52.82728
+BR-DE-023456,"BW Jordanb. br. - Uf Wl unter B209, Ab 105, St 1146/Jordanbachbrücke",DE938,Sindorf,B209,,1953,2.4,22.0,reinforced concrete,,2.1,2020,II,0,0,9,9.502,52.83515
+BR-DE-023457,"BW 3351 - Uf Kleinbahn unter A 27, Ab 20, St 415/",DE938,Benzen,A27,,1962,10.7,35.6,reinforced concrete,,2.5,2021,III,2,0,9,9.58944,52.83847
+BR-DE-023458,"BW 3352 - Uf Böhme unter A27, Ab 20, St 261/Fahrtrichtung Hannover",DE938,Walsrode,A27,,1963,71.7,16.0,prestressed concrete,,3.5,2021,V,6,0,9,9.59115,52.83756
+BR-DE-023459,"BW 3353/54 - Uf L190 u. DB unter A27, Ab 20, St 0/Fahrtrichtung Hannover",DE938,Walsrode-Düshorn,A27,L 190,1964,38.0,16.0,prestressed concrete,,2.9,2021,V,3,0,9,9.59398,52.83596
+BR-DE-023460,"BW 3355 - Uf Gemeindeweg unter A27, Ab 10, St 6792/Fahrtrichtung Hannover",DE938,Düshorn,A27,G,1963,5.7,15.0,reinforced concrete,,2.4,2021,III,1,0,9,9.5974,52.8338
+BR-DE-023461,"BW 3348N - Üf Gemeindeweg über A27, Ab 20, St 2200/Brücke",DE938,Walsrode,,A 27,1963,54.6,5.5,reinforced concrete,,2.5,2021,V,0,0,9,9.56742,52.84765
+BR-DE-023462,"BW 3349 - Üf Gemeindeweg über A27, Ab 20, St 1595/Brücke",DE938,Walsrode,,A 27,1963,52.9,6.5,reinforced concrete,,2.7,2021,V,2,0,9,9.57536,52.84475
+BR-DE-023463,"BW 3350 - Uf K118 unter A27, Ab 20, St 1055/Fahrtrichtung Hannover",DE938,Benzen,A27,K 118,1962,12.3,15.0,reinforced concrete,,2.7,2021,III,1,0,9,9.58203,52.84206
+BR-DE-023464,"BW 3347 - Üf Gemeindeweg über A27, Ab 30, St 773/Brücke",DE938,Walsrode,,A 27,1963,55.0,6.5,reinforced concrete,,2.7,2021,V,1,0,9,9.54883,52.85602
+BR-DE-023465,"BW 3348 - Uf B209 unter A27, Ab 30, St 0/Fahrtrichtung Hannover",DE938,Walsrode,A27,B 209,1963,20.2,16.0,prestressed concrete,,2.7,2021,V,0,0,9,9.55769,52.85161
+BR-DE-023466,"BW Ochs. m. gr. br. - Uf Wl unt. B209, Ab 140, St 1109/Ochsenmoorgrabenbrücke (Viehtrift)",DE938,Walsrode,B209,,1910,2.8,20.5,stone,,2.2,2020,II,2,0,9,9.57249,52.85597
+BR-DE-023467,"BW 3344 - Üf Gemeindeweg über A27, Ab 30, St 3062/3344 - Brücke",DE938,Vethem - Walsrode,,A 27,1963,57.2,6.5,reinforced concrete,,2.3,2021,V,1,0,9,9.52205,52.86864
+BR-DE-023468,"BW 3344b - Uf Viehtrift unter A27, Ab 30, St 2783/",DE938,Fulde,A27,,1963,2.4,35.3,reinforced concrete,,2.3,2021,III,1,0,9,9.52553,52.86727
+BR-DE-023469,"BW 3344a - Uf Wl unter A27, Ab 30, St 2293/Brücke",DE938,Fulde,A27,,1963,3.0,30.5,reinforced concrete,,2.5,2021,III,1,0,9,9.53148,52.86474
+BR-DE-023470,"BW 3345 - Üf Gemeindeweg über A27, Ab 30, St 1801/Brücke",DE938,Fulde,,A 27,1964,73.2,6.5,prestressed concrete,,2.7,2021,V,0,0,9,9.53727,52.86204
+BR-DE-023471,"BW 3346 - Üf K121 über A27, Ab 30, St 1446/Brücke",DE938,Fulde,K121,A 27,1964,81.1,10.5,prestressed concrete,,3.0,2021,V,2,0,9,9.54132,52.86
+BR-DE-023472,"BW Fuldebrücke - Uf Wl unter B209, Ab 140, St 2142/Fuldebrücke",DE938,Walsrode,B209,,1952,5.4,18.5,reinforced concrete,,2.2,2020,III,9,0,9,9.58541,52.86092
+BR-DE-023473,"BW Böhmebrücke - Uf Wl unter B209, Ab 205, St 72/Böhmebrücke",DE938,Walsrode,B209,,1988,13.3,12.0,reinforced concrete,,2.2,2020,II,18,0,9,9.59693,52.86196
+BR-DE-023474,"BW Böhmefl. br. - Uf Wl unter B209, Ab 205, St 125/Böhmeflutbrücke",DE938,Walsrode,B209,,1989,24.7,12.1,prestressed concrete,,2.4,2020,II,15,0,9,9.59758,52.86223
+BR-DE-023475,"BW 24085 - Üf B209 über A7, Ab 460, St 0/Spannbeton - Überführung",DE938,Fallingbostel,B209,A 7,1983,48.5,13.6,prestressed concrete,,2.0,2024,II,19,0,9,9.69417,52.8503
+BR-DE-023476,"BW 24083 - Uf DB unter A7, Ab 460, St 956/Gewölbe mit beidseitiger Stb-Verbreiterung",DE938,Fallingbostel,A7,,1940,6.0,30.0,reinforced concrete,,2.4,2018,III,2,0,9,9.70442,52.85611
+BR-DE-023477,"BW 24082 - Uf Gemeindestr. unt. A7, Ab 460, St 1504/BW 24082 Rifa Hamburg mit Verbreiterung",DE938,Bad Fallingbostel,A7,G,1941,12.4,28.5,reinforced concrete,restriction for heavy traffic,2.8,2024,III,1,0,9,9.71164,52.85839
+BR-DE-023478,"BW Wegunterführ. - Uf Weg unt. B209, Ab 260, St 336/Unterführung Gemeindeweg",DE938,Bad Fallingbostel,B209,G,1956,5.6,11.0,reinforced concrete,,2.0,2020,II,0,0,9,9.68403,52.85884
+BR-DE-023479,"BW 24081 - Uf Wl unter A7, Ab 460, St 2418/BW 24081 Unterführung Wasserlauf",DE938,Fallingbostel,A7,,1939,4.0,49.8,reinforced concrete,,2.9,2021,III,0,0,9,9.7237,52.86216
+BR-DE-023480,"BW 24079 - Uf Gemeindestr. unt. A7, Ab 460, St 4060/BW 24079 Rifa Hamburg",DE938,Vierde,A7,G,1982,8.3,14.0,reinforced concrete,,2.3,2024,III,5,0,9,9.74206,52.87171
+BR-DE-023481,"BW 24078 - Uf Steinbach unter A7, Ab 460, St 6164/Gewölbe mit beidseitiger Verbreiterung",DE938,Dorfmark,A7,,1938,3.5,32.5,reinforced concrete,,2.8,2021,III,6,0,9,9.76105,52.88672
+BR-DE-023482,"BW 24077 - Uf Wasserabzug unt. A7, Ab 460, St 6550/BW 24077 Unterführung Wasserabzug",DE938,Dorfmark,A7,,1939,2.6,29.9,reinforced concrete,,2.4,2021,III,3,0,9,9.76436,52.88902
+BR-DE-023483,"BW Fischend. Bach - Uf Wl unt. B440, Ab 170, St 356/Brücke über Fischendorfer Bach",DE938,Dorfmark,B440,,1956,3.4,15.9,reinforced concrete,,2.2,2020,II,0,0,9,9.76261,52.89681
+BR-DE-023484,"BW Böhmebrücke - Uf Wl unter B440, Ab 170, St 222/Böhmebrücke",DE938,Dorfmark,B440,,1952,11.0,8.6,reinforced concrete,,2.0,2024,III,1,0,9,9.76179,52.8979
+BR-DE-023485,"BW 24075 - Uf Weg u. Wl unter A7, Ab 470, St 761/Zweifeldbauwerk - Rifa Hamburg + Verbreiterung",DE938,Dorfmark,A7,G,1940,18.6,26.7,reinforced concrete,,2.5,2024,III,3,0,9,9.77675,52.89582
+BR-DE-023486,"BW 24076 - Üf B440 über A7, Ab 470, St 0/Überführung der B440 über die BAB A7",DE938,Dorfmark,B440,A 7,2013,62.8,13.3,prestressed concrete,,1.8,2019,I,8,0,9,9.7685,52.89115
+BR-DE-023487,"BW 24084 - Uf Straße TÜP unter A7, Ab 460, St 654/Tbw 1 - Rifa Hannover",DE938,Fallingbostel,A7,G,2018,13.4,18.3,reinforced concrete,,2.5,2024,I,5,0,9,9.70071,52.85461
+BR-DE-023488,"BW 24087 - Uf Gemeindestr. unt. A7, Ab 455, St 3376/Tbw 1 - Rifa Hannover",DE938,Bockhorn,A7,G,2018,9.9,18.3,reinforced concrete,,1.8,2024,I,1,0,9,9.68455,52.82639
+BR-DE-023489,"BW 24088 - Uf Wl unter A7, Ab 455, St 2054/Tbw 1 - Rifa Hannover",DE938,Krelingen,A7,,2018,13.0,20.6,reinforced concrete,,2.4,2022,I,5,0,9,9.68138,52.8147
+BR-DE-023490,"BW 24089 - Uf Gemeindestr. unt. A7, Ab 455, St 1027/Tbw 1 - Rifa Hannover",DE938,Krelingen,A7,G,2018,9.9,18.3,reinforced concrete,,1.7,2024,I,5,0,9,9.67837,52.80566
+BR-DE-023491,"BW 24090 - Uf Gemeindestr. unter A7, Ab 455, St 299/Tbw 1 - Rifa Hannover",DE938,Krelingen,A7,G,2018,8.6,18.3,reinforced concrete,,1.5,2024,I,6,0,9,9.67622,52.79926
+BR-DE-023492,"BW Radw. br. - Uf Wl unter Radw. B209, Ab 60, St 83/Alpe-Radwegbrücke (Oberstrom)",DE938,Rethem,,,1966,18.2,2.9,reinforced concrete,,2.1,2020,,11,0,9,9.37993,52.78522
+BR-DE-023493,"BW Radw. br. - Uf Wl unter Radw. B209, Ab 60, St 83/Alpe-Radwegbrücke (Unterstrom)",DE938,Rethem,,,1966,18.2,2.9,reinforced concrete,,2.1,2020,,11,0,9,9.37993,52.78522
+BR-DE-023494,"BW Umflut.-Br. - Uf Wl unt. B209, Ab 40, St 5465/Alpe-Wölpe-Umflut-Brücke",DE938,Stöcken,B209,,1976,17.1,15.4,reinforced concrete,,1.7,2020,II,0,0,9,9.36583,52.77497
+BR-DE-023495,"BW Alpebrücke - Uf Wl unter B209, Ab 60, St 82/Alpebrücke",DE938,Rethem,B209,,1926,15.5,9.0,reinforced concrete,,2.1,2020,II,11,0,9,9.37991,52.78522
+BR-DE-023496,"BW Allerbrücke - Uf Wl unter B209, Ab 70, St 379/Allerbrücke",DE938,Rethem,B209,,1957,93.0,11.8,prestressed concrete,,3.0,2020,III,1,0,9,9.38668,52.78624
+BR-DE-023497,"BW Kl. Seebr. - Uf See unter B209, Ab 80, St 348/Kleine Seebrücke (Flutmulde)",DE938,Rethem,B209,,1955,25.1,11.8,prestressed concrete,,2.0,2020,V,0,0,9,9.39382,52.7884
+BR-DE-023498,"BW Gr. Seebr. - Uf See unter B209, Ab 80, St 1265/Große Seebrücke (Flutmulde)",DE938,Rethem,B209,,1955,109.0,11.8,prestressed concrete,,2.4,2020,III,0,0,9,9.40599,52.79206
+BR-DE-023499,"BW Wölpebrücke - Uf Wl unter B209, Ab 40, St 2240/Wölpebrücke",DE938,Stöcken,B209,,1970,7.0,13.5,reinforced concrete,,2.2,2020,II,0,0,9,9.34148,52.7518
+BR-DE-023500,"BW 3363 - Üf Gemeindeweg über A27, Ab 10, St 1609/Brücke Krelingen-Krusenhausen",DE938,Krelingen,,A 27,1964,58.5,6.5,reinforced concrete,,2.7,2021,V,0,0,9,9.64688,52.79843
+BR-DE-023501,"BW 3364 - Üf Gemeindeweg über A27, Ab 10, St 746/Brücke",DE938,Krelingen,,A 27,1964,61.3,6.5,prestressed concrete,,2.7,2021,V,0,0,9,9.65686,52.79357
+BR-DE-023502,"BW 106 West - Uf Wl unter A7, Ab 380, St 1148/BW 106 West, U WL Kassbeeke: Rifa Hannover",DE938,Westenholz,A7,,1956,2.4,22.1,reinforced concrete,,2.5,2021,II,2,0,9,9.66539,52.75213
+BR-DE-023503,"BW 3365 - Üf K146 über A27, Ab 10, St 217",DE938,Krelingen,K146,A 27,2016,87.1,11.8,prestressed concrete,,1.7,2022,I,1,0,9,9.66296,52.79059
+BR-DE-023504,"BW 119 - Uf Wl unter A7, Ab 360, St 1726/",DE938,Essel,A7,,1957,6.8,39.6,reinforced concrete,,2.3,2024,II,3,0,9,9.6844,52.70837
+BR-DE-023505,"BW 118 - Üf K149 über A7, Ab 360, St 2518/BW 118 Überführung K 149",DE938,Essel,K149,A 7,1990,127.0,12.6,prestressed concrete,,2.4,2024,II,3,0,9,9.68256,52.7154
+BR-DE-023506,"BW 117 - Uf Bruchgraben unter A7, Ab 360, St 3038/BW 117 Unterführung WL Bruchgraben",DE938,Essel,A7,,1957,4.6,40.7,reinforced concrete,,2.7,2021,II,1,0,9,9.68103,52.71998
+BR-DE-023507,"BW 116a - Uf Wl unter A7, Ab 360, St 3295/BW 116a Unterführung WL Wegegraben",DE938,Essel,A7,,1957,2.6,46.8,reinforced concrete,,2.2,2021,II,0,0,9,9.68018,52.72223
+BR-DE-023508,"BW 116 - Uf Meiße unter A7, Ab 360, St 3603/- Plattenbrücke bei Essel",DE938,Essel,A7,,1957,11.5,42.5,reinforced concrete,,2.4,2024,II,2,0,9,9.67908,52.72492
+BR-DE-023509,"BW 115 - Uf Wl u. Torfbahn unt. A7, Ab 360, St 3820/- Rifa Hamburg + Verbreiterung",DE938,Essel,A7,,1957,12.8,18.8,reinforced concrete,,2.3,2024,II,10,1,9,9.67825,52.7268
+BR-DE-023510,"BW 113 - Uf Moorgraben unter A7, Ab 360, St 4279/",DE938,Westenholz,A7,,1956,2.6,43.5,reinforced concrete,,2.3,2021,II,4,0,9,9.6763,52.73075
+BR-DE-023511,"BW 112 - Uf Röpersgraben unter A7, Ab 370, St 233/BW 112 Unterführung WL Röpersgraben",DE938,Westenholz,A7,,1956,2.6,44.9,reinforced concrete,,2.3,2021,II,3,0,9,9.67431,52.73403
+BR-DE-023512,"BW 111 West - Uf Wl unter A7, Ab 370, St 780/BW 111 West Unterführung WL Meierbach - Rifa H",DE938,Westenholz,A7,,1956,4.6,21.7,reinforced concrete,,2.3,2021,II,4,0,9,9.6715,52.73864
+BR-DE-023513,"BW 111 Ost - Uf Wl unter A7, Ab 365, St 785/BW 111 Ost Unterführung WL Meierbach - Rifa HH",DE938,Westenholz,A7,,1956,4.6,21.8,reinforced concrete,,2.5,2021,II,4,0,9,9.6719,52.73873
+BR-DE-023514,"BW 110 West - Uf Wl unter A7, Ab 370, St 1058/- Rifa Hannover",DE938,Westenholz,A7,,1956,6.2,21.5,reinforced concrete,,2.0,2024,II,1,0,9,9.67015,52.741
+BR-DE-023515,"BW 110 Ost - Uf Wl unter A7, Ab 365, St 1063/- Rifa Hamburg",DE938,Westenholz,A7,,1956,6.1,21.8,reinforced concrete,restriction for heavy traffic,2.2,2024,II,2,0,9,9.67056,52.74108
+BR-DE-023516,"BW 109 - Üf Gemeindestr. über A7, Ab 365, St 1197/BW 109 Überführung Gemeindestraße",DE938,Westenholz,,A 7,1985,56.1,6.0,prestressed concrete,,2.3,2024,III,2,0,9,9.66996,52.74222
+BR-DE-023517,"BW 108 West - Uf Wl unter A7, Ab 380, St 133/BW 108 West, U WL Zehnfußgraben: Rifa Hannover",DE938,Westenholz,A7,,1956,2.4,22.1,reinforced concrete,,2.5,2024,II,2,0,9,9.669,52.74328
+BR-DE-023518,"BW 108 Ost - Uf Wl unter A7, Ab 365, St 1325/BW 108 Ost, U WL Zehnfußgraben: Rifa Hamburg",DE938,Westenholz,A7,,1956,2.4,22.4,reinforced concrete,,2.5,2021,II,2,0,9,9.66943,52.74332
+BR-DE-023519,"BW 106 Ost - Uf Wl unter A7, Ab 365, St 2336/BW 106 Ost, U WL Kassbeeke: Rifa Hamburg",DE938,Westenholz,A7,,1956,2.4,22.8,reinforced concrete,,2.5,2021,II,2,0,9,9.66639,52.75217
+BR-DE-023520,"BW 101 - Üf L191 über A7, Ab 405, St 3/BW 101 Überführung der L 191; AS Westenholz",DE938,Westenholz,L191,A 7,1985,52.5,12.6,prestressed concrete,,2.4,2024,II,7,0,9,9.66799,52.77555
+BR-DE-023521,"BW 3368 - Üf Tangente A27 über A7, Ab 405, St 1134/",DE938,Krelingen,A27,A 7,1963,130.4,14.5,composite steel and concrete,,3.0,2019,V,3,0,9,9.67168,52.78546
+BR-DE-023522,"BW 3366 - ÜF Tangente A27 üb. A27, Ab 0AB, St 1578/",DE938,Krelingen,A27,A 27 (Ast),1964,197.0,14.5,prestressed concrete,,3.5,2018,V,0,0,9,9.66711,52.78845
+BR-DE-023523,"BW 3367 - Üf Tangente A27 über A7, Ab 435, St 424/",DE938,Krelingen,A27,A 7,1963,120.0,14.6,composite steel and concrete,,3.0,2019,V,2,0,9,9.67299,52.7893
+BR-DE-023524,"BW Sielgrabenbr. - Uf Wl unt. B214, Ab 610, St 4441/Brücke über den WL Sielgraben",DE938,Suderbruch,B214,,1953,3.2,13.1,steel,,2.7,2019,II,0,0,9,9.54145,52.67661
+BR-DE-023525,"BW Varrenbr. gr. br.- Uf Wl unt. B214, Ab 660, St 670/Brücke über den WL Varrenbruchgraben",DE938,Schwarmstedt,B214,,1965,2.6,18.2,reinforced concrete,,2.4,2019,II,3,0,9,9.63049,52.67996
+BR-DE-023526,"BW 130 - Uf Wl unter A7, Ab 340, St 3446/- Rifa Hannover (West)",DE938,Marklendorf,A7,,1958,4.2,18.5,reinforced concrete,,2.2,2021,II,6,1,9,9.71598,52.63768
+BR-DE-023527,"BW 129 - Uf Bäsgraben unter A7, Ab 340, St 6473/BW 129 Unterführung WL Bäsgraben",DE938,Marklendorf,A7,,1957,4.4,40.0,reinforced concrete,,2.7,2021,II,6,0,9,9.69862,52.66273
+BR-DE-023528,"BW 127 - Uf Gemeindestr. unter A7, Ab 340, St 7259/- Rifa Hamburg + Verbreiterung",DE938,Marklendorf,A7,G,1957,7.2,18.5,reinforced concrete,,2.2,2024,II,6,0,9,9.69524,52.66947
+BR-DE-023529,"BW 126 - Uf B214 unter A7, Ab 350, St 0/- Rifa Hamburg + Verbreiterung",DE938,Buchholz,A7,B 214,1957,15.5,18.8,reinforced concrete,,3.0,2024,II,8,0,9,9.69337,52.67376
+BR-DE-023530,"BW Entwäs. grab. br - Uf Wl unt. B214, Ab 690, St 345/Brücke über einen Entwässerungsgraben",DE938,Marklendorf,B214,,1935,3.0,14.0,composite steel and concrete,,2.0,2019,II,1,0,9,9.69817,52.6727
+BR-DE-023531,"BW 125 - Uf Bäsgraben unter A7, Ab 350, St 809/Teilbauwerk Osten, RiFa Hamburg",DE938,Buchholz,A7,,1957,4.3,20.9,reinforced concrete,,2.8,2021,II,5,0,9,9.69076,52.68083
+BR-DE-023532,"BW 124 - Uf Gemeindestr. unter A7, Ab 350, St 1084/Rifa Hamburg + Verbreiterung",DE938,Buchholz,A7,G,1957,6.6,18.8,reinforced concrete,,2.2,2024,II,4,0,9,9.68998,52.68327
+BR-DE-023533,"BW 123 - Uf Aller unter A7, Ab 350, St 1415/BW 123 Unterführung WL Aller - Rifa Hamburg - Ost",DE938,Buchholz,A7,,1988,175.6,18.8,composite steel and concrete,,2.3,2019,II,6,0,9,9.68914,52.6862
+BR-DE-023534,"BW 122 - Uf Gemeindeweg unter A7, Ab 350, St 1624/- Rifa Hamburg + Verbreiterung",DE938,Buchholz,A7,G,1957,6.0,18.8,reinforced concrete,,2.0,2024,II,3,0,9,9.68865,52.68805
+BR-DE-023535,"BW 121 - Üf L180 über A7, Ab 360, St 0/BW 121 Überführung L 180",DE938,Engehausen,L180,A 7,1987,90.7,14.4,prestressed concrete,,2.5,2024,II,7,0,9,9.68751,52.69298
+BR-DE-023536,"ÜF B 495 üd. Neulander Fleth in Abs 140, Sta 2197/",DE939,Hamelwörden-Wischhafen,B495,,1966,12.5,13.1,reinforced concrete,,1.9,2024,II,3,0,9,9.3191,53.7685
+BR-DE-023537,"ÜF d. B 495 üd. WL. Moorkanal in Abs 150, Stat 188/",DE939,Hamelwörden-Wi.,B495,,1972,5.9,13.3,reinforced concrete,,2.1,2024,II,5,0,9,9.31959,53.77478
+BR-DE-023538,"ÜF d. B 495 üd. Wisch. Schleusenfl. Ab 150, St 477/",DE939,Wischhafen,B495,,1966,12.8,13.1,reinforced concrete,,2.3,2024,II,0,0,9,9.3213,53.77716
+BR-DE-023539,"ÜF d. B 73 ü. d. Horsterbeck in Abs. 260, Stat. 315/",DE939,Himmelpforten,B73,,1951,6.5,11.7,reinforced concrete,,2.7,2022,III,1,0,9,9.30213,53.61396
+BR-DE-023540,"ÜF d. B 74 ü. d. Grenzgraben in Abs. 240, St. 517/",DE939,Hagenah,B74,,1959,2.9,21.0,reinforced concrete,,2.1,2022,II,1,0,9,9.32978,53.54224
+BR-DE-023541,"UF d. B 73 u. e. GRW-Brücke in Abs. 325, St. 1522/",DE939,Stade,,B 73,1982,73.2,4.0,prestressed concrete,,2.5,2022,,4,0,9,9.49526,53.58205
+BR-DE-023542,"ÜF d. B 73 ü. e. GRW-Tunnel in Abs. 310, Stat. 2174/",DE939,Stade,B73,G+R,1957,4.6,46.8,reinforced concrete,,2.2,2022,II,1,0,9,9.46467,53.58469
+BR-DE-023543,"ÜF d. B 73 ü. d. L 124 in Abs. 325, Stat. 0/",DE939,Stade,B73,L 124,1940,10.5,14.8,reinforced concrete,,2.7,2022,V,17,1,9,9.47244,53.58362
+BR-DE-023544,"ÜF d. B 73 ü. e. Gleisanlage in Abs. 325, St. 743/",DE939,Stade,B73,,1939,6.6,17.6,reinforced concrete,,2.8,2024,V,0,0,9,9.48358,53.58285
+BR-DE-023545,"ÜF d. B 73 ü. e. Anschlußbahn in Ab. 325, Stat. 879/",DE939,Stade,B73,,1938,6.4,14.2,reinforced concrete,,3.0,2024,V,2,0,9,9.48562,53.58271
+BR-DE-023546,"ÜF d. B 73 ü. e. GRW in Abs. 325, Stat. 707/",DE939,Stade,B73,G+R,1978,4.5,14.8,reinforced concrete,,2.0,2022,II,0,0,9,9.48304,53.58289
+BR-DE-023547,"ÜF e. B73-Zubr. ü. e. GRW-Tunnel Ab. 310AB, St. 132/",DE939,Stade,B73,G+R,1982,4.5,16.0,reinforced concrete,,2.0,2022,II,16,0,9,9.47111,53.58312
+BR-DE-023548,"ÜF d. B 73 ü. d. Schwinge in Abs. 310, St. 935/Seite Nord - RiFa Cuxhaven",DE939,Stade,B73,,2004,24.8,10.4,composite steel and concrete,,2.0,2022,II,5,0,9,9.44867,53.59019
+BR-DE-023549,"ÜF d. B 73 ü. d. Aue in Abs. 350, Stat. 961/",DE939,Horneburg,B73,,1946,15.0,10.5,reinforced concrete,,2.3,2022,III,0,0,9,9.58185,53.50267
+BR-DE-023550,"ÜF d. B 73 ü. e. GRW in Abs. 340, Stat. 3755/Geh- und Radwegunterführung",DE939,Horneburg,B73,G+R,1994,4.8,15.4,reinforced concrete,,2.3,2022,II,0,0,9,9.56829,53.51025
+BR-DE-023551,"ÜF Kreisverkehr WEST Abs. 50, Stat. 344/",DE939,Stade,,A 26,2007,34.4,11.0,prestressed concrete,restriction for heavy traffic,1.9,2024,I,16,0,9,9.50076,53.58167
+BR-DE-023552,"ÜF Kreisverkehr OST Abs. 50, Stat. 420/",DE939,Stade,,A 26,2007,38.4,11.0,prestressed concrete,restriction for heavy traffic,2.2,2024,I,6,0,9,9.5019,53.58159
+BR-DE-023553,"UF DB CUX-HH in Abs. 50, Stat. 661/Rifa Stade, Überbau Nord",DE939,Stade,A26,WiWeg.,2007,107.6,14.7,prestressed concrete,restriction for heavy traffic,2.3,2020,I,1,0,9,9.50562,53.58132
+BR-DE-023554,"ÜF L 111 in Abs. 60, Stat. 0/",DE939,AS Stade Ost (5),L111,A 26,2006,67.6,12.8,prestressed concrete,,2.5,2023,I,11,0,9,9.51863,53.57979
+BR-DE-023555,"UF Wf. Agath. Moorwettern Abs 60, Stat 1561/Rifa Stade",DE939,Agathenburg,A26,,2005,12.2,14.7,reinforced concrete,,2.5,2022,I,4,0,9,9.54005,53.57405
+BR-DE-023556,"ÜF WiWeg ""Kochsmoorweg"" in Abs. 60, Stat. 1842/",DE939,Agathenburg,,A 26,2006,48.0,6.0,prestressed concrete,,2.5,2023,I,0,0,9,9.54372,53.57278
+BR-DE-023557,"ÜF L 125 in Abs. 70, Stat. 0/",DE939,AS Dollern (6),L125,A 26,2006,60.0,16.0,prestressed concrete,,2.2,2023,I,2,1,9,9.57023,53.54483
+BR-DE-023558,"UF Wf. Schw. Graben in Abs. 70, Stat. 1845/Rifa Stade",DE939,Horneburg,A26,,2005,6.3,14.7,reinforced concrete,restriction for heavy traffic,2.5,2022,I,2,0,9,9.57957,53.52941
+BR-DE-023559,"ÜF WiWeg ""Altländer Mühlenweg"" in Abs. 70, Stat. 2/",DE939,Dollern,,A 26,2005,60.0,6.0,prestressed concrete,,2.2,2022,I,0,0,9,9.58476,53.52099
+BR-DE-023560,"UF K 36 und Lühe in Abs. 70, Stat. 3740 ""Lühebrüc/8081 Nord, RiFa Stade",DE939,AS Horneburg (7),A26,K 36,2006,176.8,14.7,prestressed concrete,restriction for heavy traffic,2.3,2023,I,9,0,9,9.59358,53.51504
+BR-DE-023561,"UF Wf. Neuenschleusener Wettern in Abs.80,Stat 1647/Überbau NORD Rifa Stade",DE939,Horneburg,A26,,2012,7.3,14.8,reinforced concrete,restriction for heavy traffic,1.9,2023,I,1,0,9,9.61844,53.51191
+BR-DE-023562,"ÜF WiWeg ""Niedriger Hinterdeich"" in Abs.80 Stat./2581",DE939,Horneburg,,A 26,2012,52.0,6.0,prestressed concrete,,2.3,2023,I,0,0,9,9.63193,53.50974
+BR-DE-023563,"UF Wf. Vorflut in Abs. 80, Stat. 3564/NORD - Rifa Stade",DE939,Horneburg,A26,,2012,3.8,14.8,reinforced concrete,restriction for heavy traffic,1.2,2023,I,1,0,9,9.64517,53.50581
+BR-DE-023564,"ÜF K26 in Abs. 90, Stat. 0/",DE939,AS Jork (8) Buxtehude,K26,A 26,2012,52.0,13.3,prestressed concrete,restriction for heavy traffic,2.4,2023,I,2,0,9,9.66033,53.50083
+BR-DE-023565,"ÜF e. GRW iZd. B 73 ü. d. Aue in Ab. 350, St. 963/",DE939,Horneburg,,,1977,18.3,2.5,prestressed concrete,,2.1,2022,,0,0,9,9.58188,53.50266
+BR-DE-023566,"ÜF d. B 73 ü. d. Mühlenbach in Abs. 380, Stat. 541/",DE939,Neukloster,B73,,1979,2.2,16.4,reinforced concrete,,1.2,2022,II,4,0,9,9.632,53.48249
+BR-DE-023567,"ÜF d. B 73 ü. d. L 141 in Abs. 420, Stat. 0/",DE939,Buxtehude,B73,L 141,1960,16.3,17.5,reinforced concrete,,2.7,2022,II,17,0,9,9.6962,53.46089
+BR-DE-023568,"ÜF d. B 73 ü. e. Stadtstraße in Ab. 420, St. 2124/",DE939,Buxtehude,B73,G,1960,13.9,17.5,reinforced concrete,,2.8,2022,II,2,0,9,9.72535,53.45641
+BR-DE-023569,"ÜF d. B 73 ü. e. Gemeindestraße Ab 420, Stat. 2487/",DE939,Buxtehude,B73,G,1961,4.9,17.5,reinforced concrete,,2.0,2022,II,4,0,9,9.72981,53.45457
+BR-DE-023570,"ÜF d. B 73 ü. e. Stadtstraße in Abs. 400, Stat. 215/",DE939,Buxtehude,B73,G,1959,10.8,17.5,reinforced concrete,,2.0,2022,II,3,0,9,9.67375,53.46844
+BR-DE-023571,"UF d. B 73 u. e. Stadtstraße in Abs. 400, St. 556/",DE939,Buxtehude,,B 73,1959,21.2,12.0,prestressed concrete,,2.7,2022,V,12,0,9,9.6776,53.4664
+BR-DE-023572,"UF d. B 73 u. d. L 127 in Abs. 410, Stat. 0/",DE939,Buxtehude,L127,B 73,1959,23.4,10.0,prestressed concrete,,2.5,2022,V,15,1,9,9.68022,53.46543
+BR-DE-023573,"ÜF d. B 73 ü. e. GW-Unterführung Abs 410, Sta 320/",DE939,Buxtehude,B73,Gehweg,1961,5.7,24.4,reinforced concrete,,2.4,2022,II,2,0,9,9.68457,53.46418
+BR-DE-023574,"ÜF d. B 73 ü. d. Estetalstraße in Ab. 410, St. 674/",DE939,Buxtehude,B73,G,1958,12.8,17.5,reinforced concrete,,2.7,2022,II,7,0,9,9.68935,53.46277
+BR-DE-023575,"UF d. B 73 u. d. Holzbergenweg Abs. 420, Stat. 816/",DE939,Buxtehude,,B 73,1962,46.3,7.5,reinforced concrete,,2.7,2022,III,1,0,9,9.70823,53.4613
+BR-DE-023576,"Uf Wl. Vorfluter in Abs. 90, Stat. 1063/FR Stade",DE939,Buxtehude,A26,,2013,3.8,14.8,reinforced concrete,,1.0,2024,I,0,0,9,9.67539,53.49755
+BR-DE-023577,"ÜF WiWeg ""Bremersweg"" in Abs. 90, Stat. 1401/",DE939,Buxtehude,,A 26,2013,68.4,6.0,prestressed concrete,,1.8,2024,I,1,0,9,9.68009,53.49638
+BR-DE-023578,UF Wf. Vogelsanger Wettern in Abs. 90. Stat. 2403/Rifa Stade,DE939,Buxtehude,A26,,2009,10.0,14.7,reinforced concrete,,1.6,2020,I,0,0,9,9.6933,53.49204
+BR-DE-023579,UF Wf. Neulander Wettern in Abs. 90. Stat. 2946/Rifa Stade,DE939,Buxtehude,A26,,2009,7.6,14.7,reinforced concrete,,1.2,2020,I,0,0,9,9.70094,53.49028
+BR-DE-023580,"UF K 39, K83 und Wf. Este in Abs. 90, Stat.3601/Überbau NORD - Rifa Stade",DE939,Estebrücke Buxtehude,A26,K 39,2017,200.7,14.9,steel,,2.0,2023,I,0,0,9,9.70981,53.48774
+BR-DE-023581,"UF WiWe Viehtrifft in Abs. 90, Stat. 3286/Nordseite Rifa Stade",DE939,Buxtehude,A26,Grundstücksanbindung / Grundstückszufahrt,2010,5.0,13.8,reinforced concrete,,2.4,2021,I,0,0,9,9.70561,53.48903
+BR-DE-023582,UF Wl. Weidbeck in Abs.90 Stat. 4066/Überbau Nord - Rifa Stade,DE939,Buxtehude,A26,,2018,23.0,15.4,prestressed concrete,,2.5,2023,I,0,0,9,9.71634,53.48626
+BR-DE-023583,"ÜF Zubringer in Abs. 100, Stat. 0/BW 8092, Überführung Zubringer AS Buxtehude",DE939,AS Buxtehude (9),A26,A 26,2020,45.5,11.6,reinforced concrete,,1.8,2020,I,0,0,9,9.7221,53.48636
+BR-DE-023584,"UF Wf. Weidbeck, AS Buxtehude, Ast Abs.90EF,/Stat. 820",DE939,Buxtehude,A26,,2018,23.0,18.8,prestressed concrete,,2.3,2023,I,0,0,9,9.72162,53.48433
+BR-DE-023585,"ÜF WiWeg in Abs. 100, Stat. 672/",DE939,Buxtehude,,A 26,2019,52.0,8.6,prestressed concrete,,1.8,2024,I,0,0,9,9.73208,53.48737
+BR-DE-023586,"UF Wf. Randkanal in Abs. 100, Stat. 1045/Überbau Nord - Rifa Stade",DE939,Buxtehude,A26,,2016,13.4,11.5,reinforced concrete,,1.1,2021,I,0,0,9,9.73769,53.48744
+BR-DE-023587,UF d. A26 - Vorflut in Abs. 110 Stat. 301/TBW1 Nord Rifa Stade,DE939,Neu Wulmstorf,A26,,2018,9.0,16.6,reinforced concrete,,1.3,2023,I,0,0,9,9.72654,53.48692
+BR-DE-023588,"ÜF d. B 73 ü. d. Este in Abs. 410, Stat. 900/",DE939,Buxtehude,B73,,2017,41.6,15.5,prestressed concrete,,2.2,2023,I,2,0,9,9.69237,53.46184
+BR-DE-023589,"B 4 km 14,461 Überführung Geh- und Radweg/--",DE93A,Bienenbüttel,,B 4,1985,35.2,2.5,prestressed concrete,,2.3,2019,,0,0,9,10.47762,53.14198
+BR-DE-023590,"B 4 km 15,333 über Wl. Mühlenbach, 2TBW/Rahmenbrücke",DE93A,Bienenbüttel,B4,,1985,21.7,4.3,reinforced concrete,,2.4,2019,II,1,0,9,10.48846,53.13715
+BR-DE-023591,"B 4 km 12,297 über Wl. Graben/--",DE93A,Grünhagen,B4,,1958,3.0,19.8,reinforced concrete,,2.1,2021,II,0,0,9,10.45495,53.15536
+BR-DE-023592,"B 4 km 12,383 über Wl. Forellenbach/--",DE93A,Grünhagen,B4,,1969,12.5,17.0,reinforced concrete,,2.4,2019,II,1,0,9,10.4559,53.15491
+BR-DE-023593,"B 4 km 15,238 über Geh- u. Radweg, 3TBW/Geh- u. Radwegtunnel",DE93A,Bienenbüttel,B4,G+R,1993,5.8,10.7,reinforced concrete,,1.9,2021,II,6,0,9,10.48714,53.13773
+BR-DE-023594,"B 4 km 29,324 über Wl. Graben/Richtungsfahrbahn Lüneburg",DE93A,Emmendorf,B4,,1995,2.9,9.9,reinforced concrete,,1.8,2021,II,1,0,9,10.5384,53.02163
+BR-DE-023595,"B 4 Seedorfer Kreuz L252 4,568 / B4 22,791/B4 Seedorf",DE93A,Bevensen,L252,B 4,1979,40.4,15.5,prestressed concrete,,2.8,2021,II,7,0,9,10.53051,53.07943
+BR-DE-023596,"B 4 km 24,903 über K 11, Barumer Kreuz/--",DE93A,Barum,B4,K 11,2000,28.6,20.5,reinforced concrete,,2.2,2020,II,1,0,9,10.53478,53.06096
+BR-DE-023597,B 4 über Geh und Radweg Ki 1/,DE93A,Kirchweyhe,B4,G+R,2012,4.6,16.4,reinforced concrete,restriction for heavy traffic,2.4,2018,I,0,0,9,10.53863,53.01128
+BR-DE-023598,B4 Überf der Gem.-Str.(Emmendorfer Str.) Ki 2/,DE93A,Kirchweyhe,,B 4,2013,44.2,6.0,reinforced concrete,,1.9,2024,I,1,0,9,10.54232,53.00392
+BR-DE-023599,B 4 Unterf. des Westerweyher Graben Ki 3/Richtungsfahrbahn Lüneburg,DE93A,Kirchweyhe,B4,,2012,8.2,10.6,reinforced concrete,restriction for heavy traffic,1.3,2018,I,0,0,9,10.54133,53.00117
+BR-DE-023600,"B 191 Geh- u. Radwegbrücke neben B 191 in km 13,01/--",DE93A,Neumühle,,,2011,14.1,2.8,steel,,2.2,2021,,0,0,9,10.73128,53.01394
+BR-DE-023601,"B 191 km 13,010 über Wl. Wipperau/--",DE93A,Neumühle,B191,,1953,5.2,9.6,reinforced concrete,,2.2,2021,II,0,0,9,10.73113,53.01382
+BR-DE-023602,"B 71 Geh + Radweg Gerdau 16,557/B71 Weg Gerdau 16,557",DE93A,Eimke,,,1988,13.2,2.5,reinforced concrete,,2.5,2021,,2,0,9,10.32331,52.9668
+BR-DE-023603,"B 71 Wl. Gerdau 16,557/B71 Gerdau 16,557",DE93A,Eimke,B71,,1955,6.6,11.3,reinforced concrete,,2.2,2021,II,2,0,9,10.32331,52.9668
+BR-DE-023604,"B 71 über Wl. Häsebach km 11,215/--",DE93A,Gerdau,B71,,1958,5.5,14.0,reinforced concrete,,2.3,2021,II,1,0,9,10.40011,52.96623
+BR-DE-023605,"B71 über Wl. Gerdau km 6,285/B71 Gerdau 6,285",DE93A,Bohlsen,B71,,1935,16.7,12.2,reinforced concrete,,2.2,2021,II,2,0,9,10.46286,52.96119
+BR-DE-023606,"B 71 über DB HH-H; Saw-Ue km 1,271/--",DE93A,Veerßen,B71,,1965,94.0,14.0,prestressed concrete,,2.5,2021,III,0,0,9,10.53139,52.95494
+BR-DE-023607,"B 191 über WL. Kl.-Liederner Bach km 1,859/Massivplatte - Unterstrom",DE93A,Uelzen,B191,,1975,4.6,12.0,reinforced concrete,,2.8,2021,III,0,0,9,10.5907,52.96964
+BR-DE-023608,"B 4 über DB H-HH km 0,287; Uel 1/RF Braunschweig",DE93A,Uelzen,B4,G,1972,53.7,16.0,prestressed concrete,,3.3,2021,IV,0,0,9,10.55159,52.98653
+BR-DE-023609,"B 4 über Stadtstraße km 0,653; Uel 2/RF Braunschweig, Überbau Süd",DE93A,Uelzen,B4,G,1972,20.1,14.5,prestressed concrete,,2.3,2021,IV,2,0,9,10.55701,52.98615
+BR-DE-023610,"B 71 über B 4 km 1,956; Uel 9/--",DE93A,Uelzen,B71,B 4,1975,52.8,13.0,prestressed concrete,,2.5,2021,III,5,0,9,10.58882,52.96113
+BR-DE-023611,"B 191 über die B 4 km 1,340; Uel 8/--",DE93A,Uelzen,B191,B 4,1975,54.8,20.6,prestressed concrete,,2.4,2021,III,16,0,9,10.58566,52.96618
+BR-DE-023612,"B 4 über Wirtschaftsweg km 11,755; Uel 18/--",DE93A,Holdenstedt,B4,WiWeg.,2001,7.7,14.5,reinforced concrete,,1.2,2022,II,2,0,9,10.52013,52.91269
+BR-DE-023613,"B 4 Überführung der K 17 km 10,925; Uel 17/--",DE93A,Holdenstedt,K17,B 4,2001,41.0,15.5,prestressed concrete,,2.3,2022,I,5,0,9,10.5306,52.91672
+BR-DE-023614,"B 4 über Wirtschaftsweg, km 9,085; Uel 16/--",DE93A,Holdenstedt,B4,WiWeg.,2001,6.5,14.5,reinforced concrete,,1.8,2022,II,0,0,9,10.54716,52.92998
+BR-DE-023615,"B 4 über DB km 8,014; Uel 15/B4/B191 Holden - B4 Uelzen-No",DE93A,Uelzen,B4,WiWeg.,2002,51.0,14.5,prestressed concrete,,2.3,2024,II,0,0,9,10.56042,52.9353
+BR-DE-023616,"B 4 über Wl. Stederau km 7,739; Uel 14/--",DE93A,Uelzen,B4,,2002,106.0,14.0,prestressed concrete,,2.7,2019,II,1,0,9,10.56358,52.93687
+BR-DE-023617,"B 4 Überführung Wirtschaftsw. km 7,220; Uel 13/--",DE93A,Halligdorf,,B 4,2001,49.7,6.2,prestressed concrete,,2.2,2022,II,0,0,9,10.56919,52.94007
+BR-DE-023618,"B 4 Überführung K 7 km 6,620; Uel 12/--",DE93A,Uelzen,K7,B 4,2001,39.5,12.2,prestressed concrete,,2.2,2022,I,1,0,9,10.57595,52.9436
+BR-DE-023619,"B 4 Überf. der L 270 km 5,734; Uel 11/--",DE93A,Uelzen,L270,B 4,2000,51.0,16.2,prestressed concrete,,2.2,2022,I,5,0,9,10.58548,52.94905
+BR-DE-023620,"B 4 Überführung eines Wiweges km 4,965; Uel 10/--",DE93A,Uelzen,,B 4,2000,35.0,4.5,reinforced concrete,,2.0,2019,III,1,0,9,10.5896,52.95539
+BR-DE-023621,"B 4 über Wl. Wipperau km 3,030; Uel 7/Brückenbauwerk",DE93A,Uelzen,B4,G+R,1998,26.9,14.2,reinforced concrete,,2.4,2021,II,0,0,9,10.58142,52.97184
+BR-DE-023622,"B 4 über K 3 km 2,020; Uel 6/Brückenbauwerk",DE93A,Uelzen,B4,G,1998,118.0,14.5,prestressed concrete,,2.2,2022,III,3,0,9,10.57075,52.97818
+BR-DE-023623,B 4 über Wirtschaftsweg; Uel 5/--,DE93A,Uelzen,B4,WiWeg.,1998,120.0,16.8,prestressed concrete,,2.5,2022,III,1,0,9,10.56676,52.98276
+BR-DE-023624,"B 4 über L 250 km 1,280; Uel 3/--",DE93A,Uelzen,B4,L 250,1996,40.0,17.8,prestressed concrete,,2.8,2021,II,8,0,9,10.56534,52.98378
+BR-DE-023625,"B 71 km 0,776 ü. Wl. Ilmenau; Südbrücke/Brücke ü. d. Ilmenau im Zuge der B71",DE93A,Uelzen,B71,G+R,2013,74.2,14.4,prestressed concrete,,1.9,2018,I,13,0,9,10.5586,52.95952
+BR-DE-023626,"B 71 km 1,150 über DB/B71 km 1,150 über DB",DE93A,Uelzen / Veerßen,B71,,2013,10.8,25.4,reinforced concrete,,2.2,2021,I,0,0,9,10.53351,52.95537
+BR-DE-023627,"B 493 km 10,831 über Wl. Wipperau/--",DE93A,Rosche,B493,,1985,7.4,11.5,reinforced concrete,,2.2,2021,II,1,0,9,10.7577,52.98744
+BR-DE-023628,"B 4 km 51,721 über Radweg/--",DE93A,Breitenhees,B4,Radweg,1982,2.8,14.8,reinforced concrete,,1.9,2021,II,2,0,9,10.4869,52.83549
+BR-DE-023629,voetbrug 527 Bodenteich,DE93A,,,waterway,,,,,,,,,2,0,9,10.66614,52.83953
+BR-DE-023630,brug 526 Reinstorf-Bodenteich,DE93A,,,waterway,,,,,,,,,0,0,9,10.6679,52.83248
+BR-DE-023631,brug 544 Walmstorf-Heitbrack,DE93A,,,waterway,,,,,,,,,0,0,9,10.58357,53.02854
+BR-DE-023632,brug 543 Emmendorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.571,53.01243
+BR-DE-023633,brug 551 Bad Bevensen-Secklendorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.59142,53.09342
+BR-DE-023634,voetbrug 552 Medingen-Secklendorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.58537,53.09984
+BR-DE-023635,brug 550 Bad Bevensen-Römstedt,DE93A,,,waterway,,,,,,,,,0,0,9,10.59872,53.08551
+BR-DE-023636,brug 553 Bruchtorf-Secklendorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.57889,53.10945
+BR-DE-023637,brug 544 Edendorf-Altenmedingen,DE93A,,,waterway,,,,,,,,,0,0,9,10.5652,53.13943
+BR-DE-023638,brug 555 Hohnstorf-Solchstorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.55104,53.15199
+BR-DE-023639,brug 541 Uelzen-Ripdorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.57022,52.99045
+BR-DE-023640,brug 540 Oldenstadt,DE93A,,,waterway,,,,,,,,,1,0,9,10.57675,52.98089
+BR-DE-023641,brug 538 Uelzen-Oldenstadt,DE93A,,,waterway,,,,,,,,,10,0,9,10.58644,52.96678
+BR-DE-023642,brug 537 Uelzen-Groß Liedern,DE93A,,,waterway,,,,,,,,,5,0,9,10.59044,52.96068
+BR-DE-023643,brug 528 Häcklingen,DE93A,,,waterway,,,,,,,,,0,0,9,10.66416,52.85036
+BR-DE-023644,spoorbrug 542 Uelzen-Molzen,DE93A,,,waterway,,,,,,,,,0,0,9,10.56795,52.99724
+BR-DE-023645,brug 529 Kuckstorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.66116,52.86366
+BR-DE-023646,brug 556 Niendorf-Wulfstorf,DE93A,,,waterway,,,,,,,,,0,0,9,10.51804,53.17193
+BR-DE-023647,brug 535 Uelzen-Esterholz,DE93A,,,waterway,,,,,,,,,2,0,9,10.607,52.92582
+BR-DE-023648,brug 533 sluis Uelzen,DE93A,,,waterway,,,,,,,,,0,0,9,10.61374,52.91244
+BR-DE-023649,brug 524 Lüder,DE93A,,,waterway,,,,,,,,,0,0,9,10.67356,52.80999
+BR-DE-023650,brug 525 Lüder-Bodenteich,DE93A,,,waterway,,,,,,,,,0,0,9,10.67232,52.81461
+BR-DE-023651,brug 523 Lüder-Langenbrügge,DE93A,,,waterway,,,,,,,,,0,0,9,10.67562,52.80338
+BR-DE-023652,brug 530 Wieren,DE93A,,,waterway,,,,,,,,,0,0,9,10.64211,52.87801
+BR-DE-023653,brug 536 Hambrock-Groß Liedern,DE93A,,,waterway,,,,,,,,,0,0,9,10.59391,52.95217
+BR-DE-023654,brug 531 Nettelkamp-Wieren,DE93A,,,waterway,,,,,,,,,0,0,9,10.63048,52.88479
+BR-DE-023655,brug 534 Stederdorf-Esterholz,DE93A,,,waterway,,,,,,,,,0,0,9,10.61121,52.9172
+BR-DE-023656,brug 548 Bad Bevensen-Klein Hesebeck,DE93A,,,waterway,,,,,,,,,0,0,9,10.60202,53.06491
+BR-DE-023657,brug 549 Bad Bevensen-Groß Hesebeck,DE93A,,,waterway,,,,,,,,,1,0,9,10.60318,53.0759
+BR-DE-023658,"BW 3302 - Üf Gemeindestr. über A27, Ab 70, St 2912/Brücke",DE93B,Achim,,A 27,1960,31.7,6.5,reinforced concrete,,2.3,2021,V,5,0,9,8.99345,53.03602
+BR-DE-023659,"BW 3302a - Uf Graben unter A27, Ab 70, St 2559/",DE93B,Bierden,A27,,1961,2.4,33.7,reinforced concrete,,2.5,2018,III,3,0,9,8.99753,53.03402
+BR-DE-023660,A 1 / Überführung Bollener Landstraße/,DE93B,Bremen-Hemelingen,K1,A 1,1960,42.7,9.1,prestressed concrete,,2.8,2023,V,0,0,9,8.95151,53.02805
+BR-DE-023661,A 1 / AS Uphusen/Unterführung Uphusener Heerstraße FaRi Hamburg,DE93B,Uphusen,A1,L 158,1959,19.4,20.0,prestressed concrete,,3.2,2011,I,14,0,9,8.96211,53.03139
+BR-DE-023662,A 1 / Unterführung DB Bremen-Hannover/Unterführung DB Bremen-Hannover FaRi Hamburg,DE93B,Bremen-Hemelingen,A1,WiWeg.,1960,35.2,19.2,reinforced concrete,,2.5,2019,III,10,0,9,8.9656,53.03328
+BR-DE-023663,"A 1 / A 27, AK Bremer Kreuz/Bremer Kreuz , Nebenfahrbahn FaRi Cuxhaven",DE93B,Bremen-Hemelingen,A27,A 1,1960,58.2,11.2,prestressed concrete,,2.9,2024,V,14,0,9,8.96211,53.03139
+BR-DE-023664,"A 1 / A 27, AK Bremer Kreuz/Bremer Kreuz , Hauptfahrbahn FaRi Cuxhaven",DE93B,Bremen-Hemelingen,A27,A 1,1960,58.2,15.2,prestressed concrete,,2.8,2024,V,12,0,9,8.98362,53.04152
+BR-DE-023665,A 1 / Brücke über den Embser Mühlengraben/,DE93B,Bremen-Hemelingen,A1,,1961,3.4,68.0,reinforced concrete,,2.9,2023,III,9,1,9,8.98919,53.04364
+BR-DE-023666,A 27 / Unterführung AS Bremen-Sebaldsbrück/FaRi Walsrode,DE93B,Bremen-Osterholz,A27,L 168,1970,28.2,18.4,prestressed concrete,,2.0,2019,IV,16,0,9,8.96845,53.05806
+BR-DE-023667,"BW 3312 - Uf K7 unter A27, Ab 55, St 3508/Fahrtrichtung Hannover",DE93B,Etelsen,A27,K 7,1962,12.1,15.0,reinforced concrete,,2.9,2021,III,0,0,9,9.13087,53.01347
+BR-DE-023668,"BW 3313 - Uf Gemeindestr. unt. A27, Ab 55, St 3101/Fahrtrichtung Walsrode",DE93B,Giersberg,A27,G,1962,8.4,15.0,reinforced concrete,,1.9,2021,III,0,0,9,9.1368,53.01271
+BR-DE-023669,"BW 3305 - Üf Gemeindestr. über A27, Ab 60, St 1553/Brücke",DE93B,Achim,,A 27,1961,56.2,12.1,reinforced concrete,,2.5,2021,II,1,0,9,9.04284,53.02234
+BR-DE-023670,"BW 3306 - Üf Gemeindestr. über A27, Ab 60, St 765/Brücke",DE93B,Achim,,A 27,1961,75.2,6.5,prestressed concrete,,2.7,2021,V,0,0,9,9.05435,53.02093
+BR-DE-023671,"BW 3307 - Üf L156 über A27, Ab 60, St 0/Brücke",DE93B,Achim-Baden,L156,A 27,1962,58.9,11.5,prestressed concrete,,2.7,2021,II,3,0,9,9.06528,53.019
+BR-DE-023672,"BW 3308 - Üf K6 über A27, Ab 55, St 6703/Brücke",DE93B,Baden,K6,A 27,1962,58.8,11.5,reinforced concrete,,2.7,2021,IV,11,1,9,9.08344,53.01466
+BR-DE-023673,"BW 3309 - Üf Gemeindestr. über A27, Ab 55, St 6026/BW 3309 - Ü Gemeindeweg",DE93B,Baden,,A 27,1962,60.4,7.0,reinforced concrete,restriction for heavy traffic,2.5,2021,V,0,0,9,9.09344,53.01403
+BR-DE-023674,"BW 3311 - Üf Wirtschaftsw. über A27, Ab 55, St 4559/Brücke",DE93B,Etelsen,,A 27,1963,52.6,6.5,reinforced concrete,,2.7,2021,V,0,0,9,9.11529,53.01423
+BR-DE-023675,"BW 3303 - Uf Wirtschaftsw. unter A27, Ab 70, St 500/Fahrtrichtung Walsrode",DE93B,Achim,A27,WiWeg.,1960,6.7,15.0,reinforced concrete,,2.2,2021,III,1,0,9,9.02443,53.02528
+BR-DE-023676,"BW 3304 - Üf L167 über A27, Ab 70, St 0/Brücke",DE93B,Achim,L167,A 27,1961,48.8,13.1,prestressed concrete,,2.7,2021,V,6,0,9,9.03152,53.0239
+BR-DE-023677,"BW 182 - Üf L167 über A1, Ab 240, St 0/BW 182 - Üf L 167 über die A 1",DE93B,Oyten,L167,A 1,1993,56.0,14.1,prestressed concrete,,2.5,2023,,4,0,9,9.03074,53.05252
+BR-DE-023678,"BW 173 - Üf L155 über A1, Ab 250, St 0/BW 173 - Überführung der L 155 bei Wümmingen",DE93B,Posthausen/Ottersberg,L155,A 1,1988,41.5,12.6,reinforced concrete,,2.5,2023,,9,0,9,9.15786,53.08098
+BR-DE-023679,"BW 178a - Uf Wl unt. Weg neb. A1, Ab 240, St 3564/BW 178a - Uf Wl unt. Weg neb. A1, Ab 240, St 3563",DE93B,Bassen,,,2012,6.5,4.5,reinforced concrete,,1.6,2023,I,2,0,9,9.08325,53.05727
+BR-DE-023680,"BW 174 - Uf Graben unter A1, Ab 240, St 8638/TBW 1 - RiFa Bremen, BA I",DE93B,Wümmingen,A1,,2009,5.4,17.8,reinforced concrete,,1.8,2023,I,2,0,9,9.15014,53.07828
+BR-DE-023681,"BW 175 - ÜF Wirtschaftsw. über A1, Ab 240, St 6639/",DE93B,Tüchten,,A 1,2011,47.1,10.1,prestressed concrete,,1.9,2023,,2,0,9,9.12433,53.06928
+BR-DE-023682,"BW 176 - Üf Gemeindestr. über A1, Ab 240, St 4809/",DE93B,Bassen,,A 1,2011,43.8,9.0,prestressed concrete,,1.9,2023,,8,0,9,9.10066,53.06109
+BR-DE-023683,"BW 178 - Uf Wl unter A1, Ab 240, St 3563/Tbw 1 - Rifa Hamburg",DE93B,Bassen,A1,,2011,6.5,16.8,reinforced concrete,restriction for heavy traffic,2.1,2023,I,2,0,9,9.08324,53.05727
+BR-DE-023684,"BW 180 - Üf Wirtschaftsw. über A1, Ab 240, St 2307/",DE93B,Lindheim,,A 1,2011,43.5,8.0,prestressed concrete,,1.8,2023,,0,0,9,9.06479,53.05526
+BR-DE-023685,"BW 181 - Üf Wirtschaftsw. über A1, Ab 240, St 1697/BW 181 - ÜF Wirtschaftsweg ""Lindheimer Straße""/A1",DE93B,Oyten-Schaphusen,,A 1,2009,42.5,8.5,prestressed concrete,,2.2,2023,,4,0,9,9.05584,53.05431
+BR-DE-023686,"BW 183 - Uf Gemeindestr. unter A1, Ab 230, St 2696/TBW 1 - RF von Hamburg nach Bremen, BA II",DE93B,Oyten,A1,G,2010,12.5,16.0,reinforced concrete,restriction for heavy traffic,1.8,2023,I,3,0,9,9.01937,53.05214
+BR-DE-023687,"BW 184 - Uf Gemeindestr. unter A1, Ab 230, St 1694/TBW 1 - RiFa Hamburg, BA I",DE93B,Oyten,A1,G,2009,11.5,18.0,reinforced concrete,restriction for heavy traffic,1.8,2023,I,0,0,9,9.00515,53.04968
+BR-DE-023688,"BW 3315 - Üf K9 über A27, Ab 55, St 0/Bw 3315",DE93B,Daverden/Langwedeler Moor,K9,A 27,1962,60.6,8.9,reinforced concrete,,3.0,2021,IV,5,0,9,9.17811,53.00054
+BR-DE-023689,"BW 3331 - Uf K21 unter A27, Ab 30, St 19162/TBW 1 - Rifa Hannover",DE93B,Kirchlinteln,A27,K 21,1962,11.6,15.0,reinforced concrete,,2.7,2021,III,1,0,9,9.3064,52.9288
+BR-DE-023690,"BW 3332 - Uf Gibbach unter A 27, Abs 30, St 19004/Brücke",DE93B,Weitzmühlen,A27,,1962,3.0,64.1,reinforced concrete,,2.2,2021,III,0,0,9,9.30874,52.92869
+BR-DE-023691,"BW 3329 - Uf Waldweg unter A27, Ab 40, St 518/Fahrtrichtung Walsrode",DE93B,Scharnhorst,A27,WiWeg.,1962,3.9,15.0,reinforced concrete,,2.0,2018,III,3,0,9,9.2752,52.9357
+BR-DE-023692,"BW 3330 - Üf L171 über A27, Ab 40, St 0/3330 - Überführung der L171 über die BAB A27",DE93B,Kirchlinteln,L171,A 27,1963,80.5,14.6,prestressed concrete,,2.7,2021,V,5,0,9,9.28168,52.93319
+BR-DE-023693,"BW Halsebachbr. - UF Wl unter B215, Ab 320, St 179/B215 über Wl. Halsebach",DE93B,Verden OT Daulsen,B215,,1935,6.5,18.9,reinforced concrete,,2.7,2020,V,13,0,9,9.23263,52.94288
+BR-DE-023694,"BW 3328 - Uf K28 unter A27, Ab 40, St 2033/Fahrtrichtung Walsrode",DE93B,Scharnhorst,A27,K 28,1962,8.0,15.0,reinforced concrete,,2.6,2021,III,0,0,9,9.25973,52.94551
+BR-DE-023695,"BW 3326 - Uf Gemeindestr. unt. A27, Ab 40, St 2489/Richtungsfahrbahn Walsrode",DE93B,Neumühlen,A27,G,1962,8.4,15.0,reinforced concrete,,2.2,2021,III,1,0,9,9.25591,52.9489
+BR-DE-023696,"BW 3327 - Uf Wl unter A27, Ab 40, St 2321/Brücke",DE93B,Scharnhorst,A27,,1962,6.6,59.1,reinforced concrete,,2.4,2018,III,2,0,9,9.25729,52.94765
+BR-DE-023697,"BW 3323I - Uf DB unter B215, Ab 330, St 1101/3323I DB (Uelzen-Bremen)",DE93B,Verden-Dauelsen,B215,,1962,13.0,14.0,reinforced concrete,,2.8,2020,II,16,0,9,9.24333,52.9575
+BR-DE-023698,"BW 3323 - Üf B215 über A27, Ab 45, St 0/BW 3323",DE93B,Verden OT Daulsen,B215,A 27,1962,66.0,14.0,prestressed concrete,,2.5,2021,II,10,0,9,9.2451,52.95932
+BR-DE-023699,"BW 3324 - Uf DB-Strecke unter A27, Ab 40, St 3596/Richtungsfahrbahn Walsrode",DE93B,Dauelsen,A27,,1962,13.8,15.0,reinforced concrete,,2.3,2021,III,2,0,9,9.24718,52.95734
+BR-DE-023700,"BW 3325 - Uf Gemeindestr. unt. A27, Ab 40, St 3281/Fahrtrichtung Walsrode",DE93B,Dauelsen,A27,G,1962,8.0,15.1,reinforced concrete,,2.2,2021,III,6,0,9,9.24965,52.95493
+BR-DE-023701,"BW 3321 - Üf Gemeindestr. über A27, Ab 45, St 733/Brücke",DE93B,Dauelsen,,A 27,1962,59.3,6.5,reinforced concrete,,2.5,2021,V,1,0,9,9.23896,52.96476
+BR-DE-023702,"BW 3319 - Uf L155 unter A27, Ab 45, St 1850/Richtungsfahrbahn Walsrode",DE93B,Holtebüttel,A27,L 155,1962,17.7,15.0,reinforced concrete,,2.8,2021,III,4,0,9,9.22885,52.97273
+BR-DE-023703,"BW 3320 - Uf Gemeindestr. unt. A27, Ab 45, St 1712/Richtungsfahrbahn Walsrode",DE93B,Nindorf,A27,G,1961,9.6,15.0,reinforced concrete,,2.3,2021,III,0,0,9,9.23015,52.97177
+BR-DE-023704,"BW 3318a - Uf Viehtrift unter A27, Abs 45, St 2256/",DE93B,Holtebüttel,A27,,1961,3.8,33.5,reinforced concrete,,2.8,2018,III,0,0,9,9.22494,52.97551
+BR-DE-023705,"BW 3318 - Üf Wirtschaftsw. über A27, Ab 45, St 3039/BW 3318",DE93B,Holtebüttel,,A 27,1961,68.5,6.5,reinforced concrete,,2.5,2021,V,1,0,9,9.2171,52.98071
+BR-DE-023706,"BW 3318b - Uf Graben unter A27, Ab 45, St 2654/",DE93B,Holtebüttel,A27,,1961,3.1,40.7,reinforced concrete,,2.9,2018,III,0,0,9,9.22101,52.97818
+BR-DE-023707,"BW 3317 - Üf K10 über A27, Ab 45, St 3829/BW 3317 - Ü K10",DE93B,Langwedel,K10,A 27,1961,54.2,12.1,reinforced concrete,restriction for heavy traffic,2.2,2021,V,2,1,9,9.20877,52.98573
+BR-DE-023708,"BW 3316a - Uf Mühlenbach unter A27, Ab 45, St 4920/BW 3316a - Uf WL Mühlenbach",DE93B,Langwedel,A27,,1962,5.6,36.8,reinforced concrete,,2.2,2021,III,2,1,9,9.1966,52.99221
+BR-DE-023709,"BW 3337 - Üf Gemeindestr. über A27, Ab 30, St 12175/Gemeindestraßenüberführung",DE93B,Verdenermoor,,A 27,1963,59.6,6.5,prestressed concrete,,2.7,2021,V,0,0,9,9.40063,52.90437
+BR-DE-023710,"BW 3337I - Üf Gemeindestr. üb. A27, Ab 30, St 11264/Brücke",DE93B,Verdenermoor,,A 27,1963,57.9,6.5,reinforced concrete,,2.7,2021,V,0,0,9,9.41286,52.90087
+BR-DE-023711,"BW 3338 - Uf Lehrde unter A27, Ab 30, St 11027/Fahrtrichtung Hannover",DE93B,Hamwiede,A27,,1963,10.9,15.0,reinforced concrete,,2.3,2021,III,2,0,9,9.41596,52.89985
+BR-DE-023712,"BW 3336 - Üf K13 über A27, Ab 30, St 14491/Brücke",DE93B,Kükenmoor,K13,A 27,1963,58.4,11.0,reinforced concrete,,2.5,2021,IV,4,0,9,9.36957,52.91329
+BR-DE-023713,"BW 3334 - Uf Gohbach unter A27, Ab 30, St 16378/Brücke",DE93B,Bamelsen,A27,,1963,12.9,44.8,reinforced concrete,,2.3,2021,III,0,0,9,9.34588,52.92237
+BR-DE-023714,"BW 3335 - Uf Wirtschaftsw. unt. A27, Ab 30, St 16225/Fahrtrichtung Hannover",DE93B,Weitzmühlen,A27,WiWeg.,1963,6.7,15.0,reinforced concrete,,2.2,2021,III,0,0,9,9.34784,52.92167
+BR-DE-023715,"BW 3335 I - Üf Gemei. str. über A27, Ab 30, St 15250/BW 3335 I",DE93B,Armsen,,A 27,1964,52.7,6.5,reinforced concrete,,2.0,2021,V,1,0,9,9.36005,52.91695
+BR-DE-023716,"BW 3333 - Üf Gemeindweg über A27, Ab 30, St 17284/Brücke",DE93B,Specken,,A 27,1963,65.8,8.5,prestressed concrete,,2.7,2021,III,0,0,9,9.33378,52.92593
+BR-DE-023717,"BW 6495 - Üf Gemeindew. über B215, Ab 240, St 3387/Verbindungsstraße über B215",DE93B,Barme,,B 215,1970,42.6,11.8,prestressed concrete,,2.3,2020,III,0,0,9,9.20951,52.83034
+BR-DE-023718,brug 55 Hutbergen,DE93B,,,waterway,,,,,,,,,1,0,9,9.17522,52.92556
+BR-DE-023719,brug 56 Uesen,DE93B,,,waterway,,,,,,,,,1,0,9,9.05209,52.99479
+BR-DE-023720,brug 54 Dörverden-Lohhof,DE93B,,,waterway,,,,,,,,,0,0,9,9.2141,52.85819
+BR-DE-023721,brug 58 Langwedel-Daverden,DE93B,,,waterway,,,,,,,,,2,0,9,9.15629,52.96923
+BR-DE-023722,brug 60 Achim-Baden,DE93B,,,waterway,,,,,,,,,0,0,9,9.08943,52.99272
+BR-DE-023723,brug 59 Achim-Etelsen,DE93B,,,waterway,,,,,,,,,0,0,9,9.10891,52.98727
+BR-DE-023724,voetbrug 53 Dörverden,DE93B,,,waterway,,,,,,,,,0,0,9,9.21649,52.85247
+BR-DE-023725,"B213 über den Genossenschaftsweg Nr.102, km 1,707/Gesamtbauwerk",DE941,Delmenhorst,B213,WiWeg.,1959,4.2,32.5,reinforced concrete,,1.7,2020,III,22,0,9,8.58716,53.03675
+BR-DE-023726,"Del4 / A28 - Überführung der B213, km 111,630/Gesamtbauwerk",DE941,Delmenhorst,B213,A 28,1995,43.8,18.4,prestressed concrete,,2.8,2023,II,14,0,9,8.58919,53.03792
+BR-DE-023727,"Del5 / A28 Überf. Brauenkamper Str., km 112,430/Gesamtbauwerk",DE941,Delmenhorst,,A 28,1969,29.5,9.0,composite steel and concrete,,2.8,2021,V,8,0,9,8.59988,53.03488
+BR-DE-023728,"Del6 / A28 über die Kleine Delme, km 112,753/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,,1996,6.4,15.0,reinforced concrete,,2.1,2023,II,1,0,9,8.60463,53.03432
+BR-DE-023729,"Del7 / A28 über den Wiekhorngraben, km 113,053/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,,1996,10.8,14.8,reinforced concrete,,2.2,2023,II,1,0,9,8.60908,53.03429
+BR-DE-023730,"Del8 / A28 über die Delme, km 113,245/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,,1996,15.6,14.3,reinforced concrete,,2.2,2023,II,3,0,9,8.61194,53.03438
+BR-DE-023731,"Del9 / A28 über Weg ""Im Delmegrund"", km 113,533/Gesamtbauwerk",DE941,Delmenhorst,A28,G+R,1995,4.0,28.5,reinforced concrete,,1.9,2023,II,4,0,9,8.61624,53.03473
+BR-DE-023732,"Del10 / A28 über den Hoyers Graben, km 113,773/Gesamtbauwerk",DE941,Delmenhorst,A28,,1995,6.0,41.0,reinforced concrete,,2.1,2023,II,2,0,9,8.61961,53.03497
+BR-DE-023733,"Del11 / A28 über die L776, km 114,070/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,L 776,1994,24.7,14.1,prestressed concrete,,2.4,2023,III,38,0,9,8.62411,53.03468
+BR-DE-023734,"Del12 / A28 über die Moorkampstraße, km 114,479/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,G,1994,13.1,14.8,reinforced concrete,,2.2,2023,II,4,0,9,8.62988,53.03353
+BR-DE-023735,"Del13 / A28 über die Jägerstraße, km 114,833/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,G,1996,14.3,14.4,reinforced concrete,,2.3,2023,II,1,0,9,8.63507,53.0328
+BR-DE-023736,"Del14 / A28 über die Düsternortstraße, km 115,132/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,G,1996,21.0,14.4,prestressed concrete,,2.4,2023,III,7,0,9,8.63943,53.0324
+BR-DE-023737,"Del15 / A28 über EB und Thorner Str., km 115,502/Rifa Oldenburg, nördl. TBW",DE941,Delmenhorst,A28,G,1996,18.3,14.1,prestressed concrete,,2.3,2023,II,3,0,9,8.6449,53.03194
+BR-DE-023738,"Del17 / A28 über die Annenriede, km 116,226/TBW - Verbreiterung Südseite",DE941,Delmenhorst,A28,,2005,5.7,15.0,reinforced concrete,restriction for heavy traffic,1.8,2023,III,10,0,9,8.65561,53.03115
+BR-DE-023739,"Del3 / A28 über Gem.-Str., km 110,987/RF Oldenburg, nordöstl. TBW",DE941,Ganderkesee,A28,G,1996,5.8,15.0,reinforced concrete,,2.2,2023,II,1,0,9,8.5824,53.042
+BR-DE-023740,"Del18 / A28 über die Annenheider Allee, km 116,521/Rifa Oldenburg",DE941,Delmenhorst,A28,G,2007,30.8,21.0,reinforced concrete,,2.7,2024,I,11,0,9,8.66,53.03125
+BR-DE-023741,"Del16 / A28 über Hasporter Damm, km 116,143/Rifa Oldenburg, Nord, I. Bauabschnitt",DE941,Delmenhorst,A28,G,2006,24.2,18.1,prestressed concrete,,2.5,2023,I,16,0,9,8.65438,53.0312
+BR-DE-023742,"B75 (Südliche Äste) über die Heidbäke, km ~35,045/Gesamtbauwerk",DE941,Delmenhorst,B75,,1962,9.2,18.2,reinforced concrete,,1.7,2020,II,1,0,9,8.67946,53.036
+BR-DE-023743,"B75 - Unterführung der L875, km 35,270/Gesamtbauwerk",DE941,Delmenhorst,B75,L 875,1962,35.9,18.0,prestressed concrete,,2.9,2020,III,21,0,9,8.68032,53.03819
+BR-DE-023744,"B75 über die Heidkruger Bäke, km 35,312/Gesamtbauwerk",DE941,Delmenhorst,B75,,1963,6.6,36.7,reinforced concrete,,2.7,2020,III,21,0,9,8.6807,53.03849
+BR-DE-023745,"B75 über den Wz. Nr.5 (Emshooper Fleth), km 36,689/Gesamtbauwerk",DE941,Delmenhorst,B75,,1963,3.5,18.0,reinforced concrete,,2.4,2020,III,1,0,9,8.69709,53.04556
+BR-DE-023746,"Del19 / A28 - Überf. der Rifa HB u. A1, km 117,344/Rifa Bremen, östliches Bauwerk",DE941,Delmenhorst,A28,A 28,2006,81.8,9.8,reinforced concrete,,2.3,2024,I,3,0,9,8.67217,53.03079
+BR-DE-023747,"Del20 / A28 über 2 Wasserläufe, km 117,526/Gesamtbauwerk",DE941,Delmenhorst,A28,,2007,16.0,76.4,reinforced concrete,,1.9,2024,I,3,0,9,8.67457,53.03005
+BR-DE-023748,"Del21 / A28 über Dauelsberger Weg, km 117,676/Rifa Oldenburg, östliches TBW",DE941,Delmenhorst,A28,G,2006,4.1,22.8,reinforced concrete,restriction for heavy traffic,2.3,2024,I,2,0,9,8.67634,53.02924
+BR-DE-023749,"Del23 / A28 - Überführung Ast, km ~ 117,200/Gesamtbauwerk, B75 in Rtg A1",DE941,Delmenhorst,A28,A 28 (Ast),2006,24.7,9.2,prestressed concrete,restriction for heavy traffic,2.3,2024,I,3,0,9,8.67089,53.0325
+BR-DE-023750,"Del24 / A28 Überf. ""Bei der Klenkerei"", km 118,083/Gesamtbauwerk",DE941,Delmenhorst,,A 28,2006,45.5,6.0,prestressed concrete,,2.0,2024,I,2,0,9,8.6806,53.02663
+BR-DE-023751,"B75 - Überführung des Emshoopweg, km 36,262/Gesamtbauwerk",DE941,Delmenhorst,,B 75,2016,37.3,6.0,reinforced concrete,,1.1,2021,I,0,0,9,8.69126,53.04406
+BR-DE-023752,BW 443 - Straßenbrücke über die Varreler Bäke/TBW 1 - Brücke ü. d. Varreler Bäke RiFa Bremen,DE941,Bremen-Huchting,B75,,2022,17.5,11.0,reinforced concrete,,1.2,2023,I,4,0,9,8.70922,53.04722
+BR-DE-023753,"BW1 / A31 - Überführung eines Radweg, km 240,136/Gesamtbauwerk",DE942,Emden,,A 31,1996,45.0,3.0,prestressed concrete,,2.3,2022,,1,0,9,7.1708,53.36918
+BR-DE-023754,A 31 / Rad- und Füßwegüberführung - Emd 4/1 Teilbauwerk,DE942,Emden,,A 31,2001,39.6,3.0,prestressed concrete,,2.0,2023,,0,0,9,7.18772,53.38673
+BR-DE-023755,"Ne17, B210, km 0,421, B210 über mehrere Wl./",DE942,Emden,B210,,1974,304.0,15.5,prestressed concrete,,3.4,2022,V,0,0,9,7.22621,53.35878
+BR-DE-023756,"Ne13 / A31 über die Stinkende Riede, km 229,083/Rifa Leer, südl. TBW",DE942,Emden,A31,,1976,11.9,14.2,reinforced concrete,,2.4,2022,III,0,0,9,7.29415,53.36605
+BR-DE-023757,"Ne16, B210, km 1,250, WiWeg über B210/",DE942,Emden,,B 210,1975,41.6,6.0,prestressed concrete,,2.2,2022,III,0,0,9,7.23671,53.36357
+BR-DE-023758,"Ne15 / A31 über das Neue Tief, km 231,051/Rifa Leer, südl. TBW",DE942,Emden,A31,,1977,15.8,14.0,reinforced concrete,,2.2,2022,III,0,0,9,7.26477,53.36458
+BR-DE-023759,"Ne14 / A31 - Überführung Schwagerweg, km 230,661/Gesamtbauwerk",DE942,Emden,,A 31,1977,58.3,6.0,prestressed concrete,,2.8,2022,III,2,0,9,7.27062,53.36454
+BR-DE-023760,"Emd1 / A31 über die Gorch-Fock-Str., km 235,036/Rifa Bottrop",DE942,Emden,A31,G,1981,11.0,11.2,reinforced concrete,,2.2,2022,III,0,0,9,7.22674,53.38637
+BR-DE-023761,"Emd2 / A31 ü. d. Trecktief + Gem.-Str., km 234,742/Rifa. Leer",DE942,Emden,A31,G,1981,41.0,11.4,prestressed concrete,restriction for heavy traffic,2.7,2022,IV,0,0,9,7.23045,53.38492
+BR-DE-023762,"Emd3 / A31 über den Nordermeeden Weg, km 233,996/Rifa Leer, westliches TBW",DE942,Emden,A31,WiWeg.,1980,7.8,16.2,reinforced concrete,,2.0,2016,III,0,0,9,7.23758,53.37979
+BR-DE-023763,"Emd4 / A31 über K39 u. Ems-Jade-Kanal, km 233,396/Rifa Leer, westl TBW",DE942,Emden,A31,K 39,1981,391.0,11.5,prestressed concrete,restriction for heavy traffic,2.5,2022,IV,2,0,9,7.24084,53.37479
+BR-DE-023764,"Emd5 / A31- Überführung der ""B210"", km 232,607/Gesamtbauwerk",DE942,Emden,A31,A 31,1980,59.5,12.0,prestressed concrete,restriction for heavy traffic,2.3,2022,IV,4,0,9,7.24284,53.36786
+BR-DE-023765,"BW3 / A31 - Überf. Neuer Weg (K241), km 238,183/Gesamtbauwerk",DE942,Emden,,A 31,1995,85.1,12.0,prestressed concrete,,2.3,2022,II,0,0,9,7.18076,53.38486
+BR-DE-023766,"BW2o / A31 über das Larrelter Tief, km 239,278/Gesamtbauwerk, Rifa Leer",DE942,Emden,A31,G+R,1994,75.5,12.0,prestressed concrete,,2.7,2022,III,1,0,9,7.17183,53.3768
+BR-DE-023767,"BW2w / A31 über das Larrelter Tief, km 239,278/Gesamtbauwerk, Rifa BAB-Ende",DE942,Emden,A31,G+R,1997,75.5,12.0,prestressed concrete,,2.2,2022,III,1,0,9,7.17183,53.3768
+BR-DE-023768,"Emd6 Nordbauwerk / A31 (Harsweg), km 236,670/Rifa Emden (Nordbauwerk)",DE942,Emden,A31,B 210,1970,967.9,11.8,prestressed concrete,restriction for heavy traffic,2.7,2022,V,7,0,9,7.20266,53.38778
+BR-DE-023769,"Emd6 Südbauwerk / A31 (Harsweg), km 236,670/Rifa Leer (Südbauwerk)",DE942,Emden,A31,B 210,2002,967.6,12.0,prestressed concrete,,2.4,2019,III,7,0,9,7.20266,53.38778
+BR-DE-023770,"Ol52 / A28 über die Bahnhofsallee, km 84,151/Gesamtbauwerk",DE943,Oldenburg-Osternburg,A28,G,1976,14.6,32.5,reinforced concrete,,2.8,2023,III,5,0,9,8.23645,53.12371
+BR-DE-023771,"Ol51 / A28 über DB und Stadtstraße, km 84,282/Rifa Leer, nördl. TBW",DE943,Oldenburg-Osternburg,A28,G,1978,81.0,13.2,prestressed concrete,,2.5,2023,,4,0,9,8.2384,53.1238
+BR-DE-023772,"Ki1.1 / A28 über den Uhlenweg, km 84,590/Gesamtbauwerk",DE943,Oldenburg-Osternburg,A28,G,1976,5.6,44.0,reinforced concrete,,2.0,2023,III,4,0,9,8.24306,53.12388
+BR-DE-023773,"Ol54 / A28 über die Hausbäke + RW, km 81,405/Gesamtbauwerk",DE943,Oldenburg-Eversten,A28,G+R,1977,9.1,34.0,reinforced concrete,,2.0,2023,III,12,0,9,8.198,53.12915
+BR-DE-023774,"Ol59 / A28 über Stadtstraßen, km 79,714/Rifa Leer, östliches TBW, 5617a",DE943,Oldenburg-Haarentor,A28,L 865,1963,308.7,14.2,prestressed concrete,,3.0,2021,IV,8,0,9,8.19079,53.14303
+BR-DE-023775,"Ol56 / A28 über die Gneisenaustraße, km 80,123/RiFa Leer, östl. TBW",DE943,Oldenburg-Eversten,A28,G,1987,11.9,13.2,reinforced concrete,,2.0,2023,II,5,0,9,8.19047,53.13942
+BR-DE-023776,"Ol25 / A28 über die Ofendieker Bäke, km 77,799/Gesamtbauwerk",DE943,Oldenburg,A28,,1971,5.5,51.6,reinforced concrete,restriction for heavy traffic,1.9,2023,III,9,0,9,8.18323,53.15467
+BR-DE-023777,"OL24 / A28 über den Johann-Justus-Weg, km 78,208/Rifa Leer, nördl. TBW",DE943,Oldenburg,A28,G,1971,21.5,14.8,prestressed concrete,restriction for heavy traffic,2.1,2023,IV,18,0,9,8.18894,53.1535
+BR-DE-023778,"Ol27 / A28 über die Jägerstraße, km 78,803/Rifa Leer (östlich)",DE943,Oldenburg,A28,G,1970,21.5,18.2,prestressed concrete,,2.7,2023,IV,53,1,9,8.19363,53.15098
+BR-DE-023779,"Ol29 / A28 über die Hamelmannstraße, km 79,291/Rifa Leer, östliches TBW",DE943,Oldenburg-Haarentor,A28,G,1987,11.4,16.0,reinforced concrete,,2.1,2023,II,9,0,9,8.19279,53.14662
+BR-DE-023780,"OL28 / A28 über die DB OL - Leer, km 79,009/Rifa Leer, östl TBW",DE943,Oldenburg (Oldenburg),A28,Betriebsweg,1972,35.8,16.2,prestressed concrete,,2.5,2023,III,21,0,9,8.19331,53.14916
+BR-DE-023781,"OL22-23 / A28 über A293 / Dietrichsweg, km 78,549/Nordrampenbrücke",DE943,Oldenburg,A28,G,1971,168.0,11.2,prestressed concrete,restriction for heavy traffic,2.2,2020,IV,14,0,9,8.19288,53.15325
+BR-DE-023782,"Ol21 / A293 über die Str. Rauhehorst, km 0,737/Rifa Bremen, nordwestl. TBW",DE943,Oldenburg,A293,G,1970,23.0,11.5,prestressed concrete,restriction for heavy traffic,2.4,2023,IV,12,0,9,8.19737,53.15761
+BR-DE-023783,"Ol1 / A293 über eine DB-Strecke, km 1,045/Rifa Bremen, nordwestl. TBW",DE943,Oldenburg,A293,G+R,2000,17.2,15.5,prestressed concrete,restriction for heavy traffic,2.3,2017,II,6,0,9,8.20063,53.15955
+BR-DE-023784,"Ol3 / A293 über den Hakenweg, km 1,796/Rifa Bremen, nordwestl. TBW",DE943,Oldenburg,A293,G,1972,20.9,16.1,prestressed concrete,,2.3,2023,IV,5,0,9,8.2098,53.16321
+BR-DE-023785,"Ol4 / A293 über den Scheideweg, km 2,280/Rifa Bremen, nördl. TBW",DE943,Oldenburg,A293,G,1970,27.0,15.5,prestressed concrete,,2.0,2023,IV,1,0,9,8.21669,53.16444
+BR-DE-023786,"Ol5 / A293 über die B69, km 2,435/Rifa Bremen, nordwestl TBW",DE943,Oldenburg,A293,A 293 (Ast),1969,21.4,15.8,prestressed concrete,restriction for heavy traffic,2.2,2023,IV,1,0,9,8.21852,53.16529
+BR-DE-023787,"Ol6 / A293 über die Kreyenstraße, km 2,645/Rifa Bremen, nordwestl. TBW",DE943,Oldenburg,A293,G,1970,23.0,21.1,prestressed concrete,restriction for heavy traffic,1.9,2023,IV,4,1,9,8.22038,53.1668
+BR-DE-023788,"Ol7 / A293 über den Eßkamp, km 3,068/Rifa Bremen, westl .TBW",DE943,Oldenburg,A293,G,1970,23.0,11.5,prestressed concrete,restriction for heavy traffic,2.2,2023,IV,1,0,9,8.22268,53.17033
+BR-DE-023789,"Ol9 / A293 über den Gebkenweg, km 3,445/Rifa Bremen, westl TBW",DE943,Oldenburg,A293,G,1970,20.0,11.5,prestressed concrete,restriction for heavy traffic,1.9,2023,IV,1,0,9,8.22427,53.17358
+BR-DE-023790,"Ol8 / A293 über die Weißenmoorstraße, km 3,805/Rifa Bremen, westl. TBW",DE943,Oldenburg,A293,G,1970,23.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2023,IV,5,0,9,8.22555,53.17672
+BR-DE-023791,"Ol10 / A293 - Überführung des Langenweg, km 4,711/Gesamtbauwerk",DE943,Oldenburg,,A 293,1970,51.9,15.0,prestressed concrete,,2.4,2023,III,9,0,9,8.22651,53.18479
+BR-DE-023792,"Ol11 / A293 - Stadtstr. Sieben Berge, km 5,480/Gesamtbauwerk",DE943,Oldenburg,,A 293,1974,50.0,10.5,prestressed concrete,,2.3,2023,III,0,0,9,8.22388,53.19153
+BR-DE-023793,"Ol26 / A28 über die K348, km 76,824/Rifa Leer, nördl. TBW",DE943,Oldenburg,A28,K 348,1973,38.5,18.5,prestressed concrete,,2.2,2023,III,10,0,9,8.1695,53.15756
+BR-DE-023794,"Ki2.1 / A28 über den Müllersweg, km 85,878/Rifa Leer Auffahrt A 29 / Auf-&Abfahrt Müllersweg",DE943,Oldenburg-Osternburg,A28,L 868,1974,17.1,16.4,prestressed concrete,,2.7,2023,III,13,0,9,8.26089,53.11999
+BR-DE-023795,"Ki3 / A28 über Drielaker Kanal + Weg, km 86,202/Gesamtbauwerk",DE943,Oldenburg-Osternburg,A28,WiWeg.,1974,5.2,62.8,reinforced concrete,,2.1,2023,III,2,0,9,8.2648,53.11825
+BR-DE-023796,"Ki2 / A28 über die Bremer Straße, km 85,212/Rifa Leer, nördl. TBW,",DE943,"Oldenburg, Osternburg",A28,G,1975,74.5,17.2,prestressed concrete,,2.8,2023,IV,2,0,9,8.25202,53.12267
+BR-DE-023797,"A28 über den Hayengraben, km 85,075/Gesamtbauwerk",DE943,Osternburg,A28,,1975,2.4,52.4,reinforced concrete,,1.7,2023,III,3,0,9,8.25009,53.12307
+BR-DE-023798,"Ki1 / A28 über den Eylersweg, km 84,867/Gesamtbauwerk",DE943,"Oldenburg, Osternburg",A28,G,1975,13.2,39.4,reinforced concrete,,2.2,2023,III,3,0,9,8.24706,53.12356
+BR-DE-023799,"A29 über den Weg - Kleine Hammheide, km 39,601/Rifa Wilhelmshaven, östl. TBW",DE943,Oldenburg-Ohmstede,A29,WiWeg.,1976,5.0,16.4,reinforced concrete,,2.2,2023,III,1,0,9,8.26417,53.17981
+BR-DE-023800,"A29 über Fliehweg, km 39,025/Gesamtbauwerk",DE943,Oldenburg-Ohmstede,A29,G,1976,9.8,31.6,reinforced concrete,,2.1,2023,III,3,0,9,8.26691,53.17491
+BR-DE-023801,"A29 über die Elsflether Straße, km 38,412/Rifa Wilhelmshaven, östl. TBW",DE943,Oldenburg-Ohmstede,A29,L 865,1976,17.8,14.8,prestressed concrete,,2.9,2023,III,6,0,9,8.26937,53.1696
+BR-DE-023802,"A29 über den Holtmannsweg + Graben, km 32,770/Gesamtbauwerk",DE943,Oldenburg-Osternburg,A29,G,1977,11.0,44.7,reinforced concrete,,2.2,2017,III,4,0,9,8.27451,53.1193
+BR-DE-023803,"A29 - Überführung eines Wirtschaftsweg, km 40,999/Gesamtbauwerk",DE943,Oldenburg-Ohmstede,,A 29,1977,48.4,6.0,prestressed concrete,,2.3,2023,III,0,0,9,8.25404,53.19074
+BR-DE-023804,"Oldenburg-Ostkreuz / A29 über A28, km 86,995/Rifa Wilhelmshaven, Parallelspur",DE943,Oldenburg-Osternburg,A28,A 28,1976,72.4,11.5,prestressed concrete,,3.0,2017,II,13,0,9,8.27296,53.1131
+BR-DE-023805,"A29 über Tweelbäker Tredde, km 30,864/RF Wilhelmshaven, östl. TBW",DE943,Oldenburg-Osternburg,A29,G,1976,9.0,13.2,reinforced concrete,,2.9,2017,III,1,0,9,8.26882,53.10253
+BR-DE-023806,"A29 über DB Oldb.-HB und Weg, km 33,714/Rifa Wilhelmshaven, östl. TBW",DE943,Oldenburg-Osternburg,A29,WiWeg.,1977,19.6,14.8,prestressed concrete,,2.3,2017,II,2,0,9,8.27585,53.12774
+BR-DE-023807,"A29 - Überführung der K143, km 41,955/Gesamtbauwerk",DE943,Oldenburg-Ohmstede,K143,A 29,1977,35.3,12.0,prestressed concrete,,2.3,2023,IV,1,0,9,8.24389,53.19677
+BR-DE-023808,"A29 - Überführung des Ellerholtweg, km 40,393/Gesamtbauwerk",DE943,Oldenburg-Ohmstede,,A 29,1977,37.9,7.5,prestressed concrete,,2.2,2023,III,1,0,9,8.25914,53.18625
+BR-DE-023809,"Ol52b / A28 über die Burmesterstraße, km 83,677/Rifa Leer, nördl. TBW",DE943,Oldenburg-Osternburg,A28,G,1976,16.2,17.0,reinforced concrete,,2.3,2023,III,1,0,9,8.22939,53.12341
+BR-DE-023810,"A29 über die Bremer Heerstraße (L868), km 31,657/Richtungsfahrbahn Whv, Parallel-u. Ausfahrtspur",DE943,Oldenburg-Osternburg,A28,L 868,1977,22.8,15.9,prestressed concrete,,2.5,2017,IV,4,0,9,8.27179,53.10943
+BR-DE-023811,"A29 über den Hemmelsbäker Kanal, km 33,237/Rifa Wilhelmshaven, östl. TBW",DE943,Oldenburg-Osternburg,A29,,1977,61.9,14.8,prestressed concrete,,2.5,2017,I,2,1,9,8.27528,53.12347
+BR-DE-023812,"A29 über die L865, km 37,839/Rifa Wilhelmshaven, östl. TBW",DE943,Oldenburg-Ohmstede,A29,L 865,1978,66.0,16.0,prestressed concrete,,2.9,2023,II,8,0,9,8.27132,53.16458
+BR-DE-023813,"Ol53 / A28 - Bauteil 1 (Rifa DEL), km 82,940/Rifa Delmenhorst",DE943,Oldenburg-Osternburg,A28,L 870,1979,721.0,13.5,prestressed concrete,,2.7,2021,V,36,1,9,8.21886,53.12452
+BR-DE-023814,"Ol53 / A28 - Bauteil 2, km 82,464/Rifa Leer",DE943,Oldenburg-Osternburg,A28,G,1979,232.0,16.7,prestressed concrete,,2.5,2021,V,9,0,9,8.21324,53.12701
+BR-DE-023815,"Ol53 / A28 - Bauteil 3, km 82,098/Rifa Leer",DE943,Oldenburg-Eversten,A28,G,1979,491.5,13.2,prestressed concrete,,2.5,2021,V,4,0,9,8.2082,53.12824
+BR-DE-023816,"Ol55 / A28 - Auffahrtsrampe Hauptstraße/Rampe IV, RiFa Leer: Auffahrt Hauptstraße",DE943,Oldenburg-Eversten,A28,G,1981,85.0,9.5,prestressed concrete,,2.2,2021,IV,12,0,9,8.19241,53.13549
+BR-DE-023817,"Ol55 / A28 - Abfahrtsrampe Hauptstraße/Rampe III, RiFa Del: Abfahrt Hauptstraße",DE943,Oldenburg-Eversten,A28,G,1981,115.0,9.5,prestressed concrete,,2.2,2021,IV,7,0,9,8.19164,53.13521
+BR-DE-023818,"Ol55 / A28 - Richtungsfahrbahn DEL, km 80,854/Rifa Delmenhorst",DE943,Oldenburg-Eversten,A28,B 401,1981,784.0,13.5,prestressed concrete,,2.5,2021,IV,42,0,9,8.1932,53.13311
+BR-DE-023819,"Ol55 / A28 - Richtungsfahrbahn Leer, km 80,854/Rifa Leer",DE943,Oldenburg-Eversten,A28,L 828,1981,778.1,13.5,prestressed concrete,,2.3,2021,IV,42,0,9,8.1932,53.13311
+BR-DE-023820,"Ol55 / A28 - Auffahrtsrampe II/Rampe II, RiFa Del: Auffahrt von Hundsmühler Str.",DE943,Oldenburg-Eversten,A28,G,1981,50.9,9.5,prestressed concrete,,2.2,2021,IV,3,0,9,8.19499,53.13054
+BR-DE-023821,"Ol55 / A28 - Abfahrtsrampe I/Rampe I, RiFa Leer: Abfahrt Hundsmühler Straße",DE943,Oldenburg-Eversten,A28,G,1981,54.5,9.5,prestressed concrete,,1.7,2021,IV,3,0,9,8.19555,53.13077
+BR-DE-023822,"A29 über den Krummer Graben, km 34,996/Gesamtbauwerk",DE943,Oldenburg-Osternburg,A29,,1975,2.2,51.0,reinforced concrete,,2.3,2023,III,1,0,9,8.27626,53.13926
+BR-DE-023823,"A29 über den Armenhausgraben, km 31,245/Gesamtbauwerk",DE943,Oldenburg-Osternburg,A29,,1976,3.4,47.7,steel,,2.1,2023,III,2,0,9,8.27033,53.10573
+BR-DE-023824,"A29 über den Kummerkampgraben, km 40,116/Unterhalb der A29",DE943,Oldenburg,A29,,2018,2.5,76.5,reinforced concrete,,1.8,2023,III,3,0,9,8.26109,53.18405
+BR-DE-023825,"A28 über den Popankenweg, km 77,345/Rifa Oldenburg",DE943,Oldenburg-Wechloy,A28,G,2006,16.5,18.2,reinforced concrete,,2.0,2023,I,13,0,9,8.17692,53.15618
+BR-DE-023826,"Ol2 / A293 über die Alexanderstr., km 1,466/Rifa Bremen / Nordwest",DE943,Oldenburg,A293,L 824,2019,79.0,14.4,prestressed concrete,,2.4,2024,I,35,0,9,8.20525,53.16211
+BR-DE-023827,"Ol53 - Rampe II / Abfahrt CLP-.Str., km ~ 82,800/Rifa DEL (neben BT 1)",DE943,Oldenburg-Osternburg,A28,,1979,114.0,9.5,prestressed concrete,,1.9,2021,V,6,0,9,8.21688,53.1251
+BR-DE-023828,"Ol53 - Rampe I / Auffahrt CLP-.Str., km ~ 82,785/Rifa Leer (neben BT 1)",DE943,Oldenburg-Osternburg,A28,,1979,133.4,11.0,prestressed concrete,,1.9,2021,V,6,0,9,8.21737,53.1256
+BR-DE-023829,"Ol53 / A28 - Bauteil 1 (Rifa Leer), km 82,940/Rifa Leer",DE943,Oldenburg-Osternburg,A28,L 866,1979,702.2,13.5,prestressed concrete,,2.4,2021,V,36,1,9,8.21886,53.12452
+BR-DE-023830,"Ol53 - Rampe III / Auffahrt Marschweg, km ~ 82,035/Rifa DEL / (neben BT 3)",DE943,Oldenburg-Eversten,A28,G+R,1979,120.5,9.5,prestressed concrete,,2.3,2021,V,3,0,9,8.20723,53.12812
+BR-DE-023831,"Ol53 - Rampe IV / Abfahrt Marschweg, km ~ 82,040/Rifa Leer / (neben BT 3)",DE943,Oldenburg-Eversten,A28,G+R,1979,120.5,9.5,prestressed concrete,,1.9,2021,V,3,0,9,8.20731,53.12852
+BR-DE-023832,"A29 - Überführung des Sprungweg, km 29,864/Gesamtbauwerk",DE943,Hatten,,A 29,1977,39.9,9.5,prestressed concrete,restriction for heavy traffic,3.5,2017,III,3,0,9,8.26384,53.09407
+BR-DE-023833,"A29 über die Hunte + Weg, km 36,554/Rifa Ahlhorn",DE943,Oldenburg,A29,G,1978,441.0,14.8,prestressed concrete,,3.2,2023,IV,5,0,9,8.27456,53.15311
+BR-DE-023834,Cacilienbrug,DE943,,,waterway,,,,,,,,,15,0,9,8.21987,53.13325
+BR-DE-023835,spoorbrug Oldenburg,DE943,,,waterway,,,,,,,,,2,0,9,8.23407,53.1402
+BR-DE-023836,brug Hundsmühlen,DE943,,,waterway,,,,,,,,,11,0,9,8.19339,53.1144
+BR-DE-023837,Amalienbrücke Oldenburg,DE943,,,waterway,,,,,,,,,8,0,9,8.22489,53.13858
+BR-DE-023838,"A1 / L595 ""AS OS-Hafen""/A1 / L595, FR Köln",DE944,Osnabrück,A1,L 595,1967,25.8,19.2,prestressed concrete,,2.4,2023,II,4,0,9,7.94436,52.30341
+BR-DE-023839,"Überführung einer Gemeindestr. über A1 km 222,228",DE944,Osnabrück Pye,,A 1,1966,40.1,6.5,prestressed concrete,,2.3,2022,V,2,0,9,7.9695,52.32477
+BR-DE-023840,"Brücke A1 km 221,165 über K 10/RiFa Dortmund (westl. TBW)",DE944,Osnabrück Pye,A1,K 10,1966,12.5,18.2,reinforced concrete,,2.3,2022,III,3,0,9,7.9829,52.32962
+BR-DE-023841,"Brücke A1 km 220,807 über eine Gemeindestraße",DE944,Osnabrück Pye,A1,G,1966,7.5,45.0,reinforced concrete,,1.9,2022,III,2,0,9,7.98758,52.33108
+BR-DE-023842,"Brücke A1, km 220,161, unter Gemeindeweg/über A1 km 220,163",DE944,Osnabrück Pye,,A 1,1967,58.9,8.5,prestressed concrete,,2.3,2022,IV,3,0,9,7.9962,52.3335
+BR-DE-023843,"Brücke A1, km219,763, unter Gemeindeweg/über A1 km 219,763",DE944,Osnabrück Pye,,A 1,1967,39.0,6.5,prestressed concrete,restriction for heavy traffic,2.3,2022,V,1,0,9,8.00165,52.33482
+BR-DE-023844,"B 68, Abs.170, St.1084, Brü, Lec 4/km 4,542, über Wirtschaftsweg, RiFa Osnabrück",DE944,Osnabrück-Haste,B68,WiWeg.,1974,6.6,13.2,reinforced concrete,,2.2,2022,III,1,0,9,8.03549,52.31264
+BR-DE-023845,"B 68, Abs.160, St. 655, Brü, Lec 1/km 3,491, über Wl. Krümpelgr.",DE944,Osnabrück-Haste,B68,,1977,2.6,37.0,reinforced concrete,,1.7,2022,III,37,1,9,8.0346,52.30263
+BR-DE-023846,"B 68, Abs.170, St. 634, Brü, Lec 2/km 4,092, unter Wirtschaftsweg",DE944,Osnabrück-Haste,,B 68,1977,37.5,6.0,prestressed concrete,,2.7,2022,III,1,0,9,8.03485,52.30862
+BR-DE-023847,"B 68, Abs.170, St. 914, Brü, Lec 3/km 4,372, über Viehtrift, RiFa Osnabrück",DE944,Osnabrück-Haste,B68,,1977,3.6,13.2,reinforced concrete,,2.0,2022,III,0,0,9,8.03522,52.31112
+BR-DE-023848,"A 30 über WL Düte im km 67,192, Os 1.3/TBW Nord, Rifa Amsterdam",DE944,Osnabrück Hellern,A30,,1968,12.8,18.2,reinforced concrete,,2.3,2021,III,11,0,9,7.96621,52.26828
+BR-DE-023849,"Gemeindestraße über A 30 im km 68,171 der A 30/Os 1.5",DE944,Osnabrück Hellern,,A 30,1966,51.5,9.0,prestressed concrete,,2.4,2021,IV,11,0,9,7.98052,52.26905
+BR-DE-023850,"A 30 über K 6 im km 68,692 der A 30, Os 1.6/Talbrücke Hakenhof, TBW Nord, Rifa Rheine",DE944,Osnabrück Hellern,A30,K 6,1969,144.0,14.2,prestressed concrete,,3.0,2021,III,7,0,9,7.98818,52.26882
+BR-DE-023851,"Fußweg ""Am Kronenpohl"" / A1",DE944,Osnabrück,,A 1,1966,69.4,2.5,prestressed concrete,,2.4,2023,,0,0,9,7.93929,52.28707
+BR-DE-023852,"A1 / K9 ""Bahnhofstr.""/A1 / K9 ""Bahnhofstr."", FR Köln",DE944,Osnabrück,A1,K 9,1967,10.0,18.0,reinforced concrete,,2.7,2023,I,0,0,9,7.94059,52.2913
+BR-DE-023853,"A1 / TB Düte/A1 / Düte u. DB(2), FR Köln",DE944,Osnabrück,A1,Sonstige Straße,2021,302.8,19.1,reinforced concrete,,2.2,2025,I,2,0,9,7.94161,52.29632
+BR-DE-023854,"Überführung Fuß-/Radweg über A30,km 75,082; Os 2.8/Os 2.8",DE944,Osnabrück/Nahne,,A 30,1968,55.5,2.8,prestressed concrete,,2.7,2021,,14,0,9,8.06528,52.24496
+BR-DE-023855,"Überführung Waldfrieden über A30 km 76,408; E 5.3/E 5.3",DE944,Osnabr. Sandfort,,A 30,1972,65.4,7.5,prestressed concrete,,2.9,2021,IV,9,0,9,8.08415,52.2468
+BR-DE-023856,"Brücke A30 km 73,051 über K1; Os 2.5/Fahrtrichtung Bundesgrenze NL",DE944,OS-Sutthausen,A30,K 1,1969,49.8,14.3,prestressed concrete,,2.4,2021,V,7,0,9,8.03571,52.24443
+BR-DE-023857,"Überführung Paradiesweg über A30 km 74,024; Os 2.6/Os 2.6",DE944,Osnabrück/Nahne,,A 30,1967,42.0,8.5,prestressed concrete,,2.3,2021,V,1,0,9,8.04988,52.24424
+BR-DE-023858,"Überführung B51 über A30 km 74,813/Os 2.7",DE944,Osnabrück/Nahne,B51,A 30,1969,65.0,32.2,prestressed concrete,,2.3,2021,III,8,0,9,8.06145,52.2446
+BR-DE-023859,"B 51, Abs. 10, St. 32, Brü, Os 2.9/km 4,700, unter K46",DE944,Osnabrück-Nahne,K46,B 51,1969,24.0,8.8,prestressed concrete,,2.5,2024,III,2,0,9,8.06031,52.23747
+BR-DE-023860,"A 33 über ""Am Mühlenkamp"" in km 67,635 der A 33/TBW Osten, RiFa Diepholz",DE944,Osnabrück-Voxtrup,A33,G,1981,10.0,13.2,reinforced concrete,,2.5,2021,III,3,0,9,8.08947,52.24998
+BR-DE-023861,"Überführung Frankfurter Heerstr. Über A30 km 75,34/Os 3.1",DE944,Osnabrück/Nahne,,A 30,1967,54.2,8.5,prestressed concrete,restriction for heavy traffic,2.3,2021,V,3,0,9,8.06906,52.24548
+BR-DE-023862,"Überführung Schäferskamp über A30 km 75,742/Os 3.2",DE944,Osnabrück/Nahne,,A 30,1967,42.0,7.0,prestressed concrete,,2.4,2021,V,5,1,9,8.07462,52.24655
+BR-DE-023863,"Brücke A30 km 76,205 über Langenkamp; E 5.2/Fahrtrichtung Bundesgrenze NL",DE944,Osnabr. Sandfort,A30,G,1972,17.5,18.5,prestressed concrete,,2.3,2021,III,9,0,9,8.08121,52.2471
+BR-DE-023864,"A33 über A30 in km 68,105 der A33, Südkreuz/TBW Osten, RiFa Diepholz",DE944,Osnabrück-Voxtrup,A33,A 30,1980,69.6,14.7,prestressed concrete,,3.0,2021,V,20,0,9,8.08773,52.2459
+BR-DE-023865,"Überführung Wirtschaftsweg über A30 km 77,305/E 5.4",DE944,Osnabr. Voxtrup,,A 30,1970,42.0,6.0,prestressed concrete,,2.5,2021,IV,2,0,9,8.09636,52.2438
+BR-DE-023866,"Brücke A30 km 77,547 über K 20; E 5.5/Fahrtrichtung Bundesgrenze NL",DE944,Osnabr. Voxtrup,A30,K 20,1970,23.8,14.6,prestressed concrete,,2.5,2021,V,0,0,9,8.09984,52.24336
+BR-DE-023867,"Brücke A 30 km 78,465 über Wl. Sandfortgraben/TBW Nord, RiFa Osnabrück, E 5.5a",DE944,Osnabr. Voxtrup,A30,,1970,2.4,29.5,reinforced concrete,,2.0,2021,III,0,0,9,8.11317,52.24293
+BR-DE-023868,"Brücke A30 km 78,534 über Wirtschaftsweg; E 5.6/Fahrtrichtung Bundesgrenze NL",DE944,Osnabr. Voxtrup,A30,WiWeg.,1970,6.6,14.2,reinforced concrete,,2.0,2021,III,0,0,9,8.11418,52.24298
+BR-DE-023869,"Brücke A30 km 78,829 über Wl. Voxtr. Mühlenbach/TBW Nord, RiFa Osnabrück, E 5.6a",DE944,Osnabr. Voxtrup,A30,,1970,3.8,27.0,reinforced concrete,,1.9,2021,III,1,0,9,8.11844,52.24331
+BR-DE-023870,"Brücke A30 km 78,980 über Wirtschaftsweg; E 5.7/Fahrtrichtung Bundesgrenze NL",DE944,Osnabr. Voxtrup,A30,WiWeg.,1970,6.6,14.5,reinforced concrete,,1.8,2021,III,3,0,9,8.12062,52.2435
+BR-DE-023871,"Brücke A30, km 71,324, über DB/TBW Nordosten, RiFa Bundesgrenze NL",DE944,Osnabrück/Hörne,A30,,1966,62.0,14.2,prestressed concrete,,2.7,2021,V,3,0,9,8.01704,52.25405
+BR-DE-023872,"Überführung Burenkamp über A30 km 72,486; Os 2.4/Os 2.4",DE944,Osnabrück/Hörne,,A 30,1967,42.0,6.0,prestressed concrete,,2.2,2021,V,2,0,9,8.02798,52.24623
+BR-DE-023873,"A 33 über Eichenallee im km 67,223 der A33; Os 3.5/TBW Südosten, RiFa Diepholz",DE944,Osnabrück-Voxtrup,A33,G,1983,8.5,13.4,reinforced concrete,,2.3,2021,III,3,0,9,8.09159,52.25344
+BR-DE-023874,"Überführung Wirtschaftsweg über A30 km 70,378/Os 2.2",DE944,Osnabrück/Hörne,,A 30,1967,42.0,6.0,prestressed concrete,,2.3,2021,V,6,0,9,8.00874,52.26086
+BR-DE-023875,"OS 3.7, Rampe A33 über Wiesenbach (km 66,934 A33)/",DE944,Osnabrück,A33,,1967,3.0,16.5,reinforced concrete,,2.0,2021,III,7,0,9,8.09177,52.25629
+BR-DE-023876,"A33 über K53 im km 66,902 der A33; Os 3.6/Teilbauwerk Südosten, RiFa Bramsche",DE944,Osnabrück-Voxtrup,A33,K 53,1980,55.2,15.3,prestressed concrete,,2.5,2021,IV,12,0,9,8.09339,52.25611
+BR-DE-023877,"A33 über Gemeindeweg in km 66,516/Teilbauwerk Südosten, RiFa Bramsche",DE944,Osnabrück-Voxtrup,A33,G,1979,5.8,13.4,reinforced concrete,,2.3,2021,III,2,0,9,8.09531,52.25938
+BR-DE-023878,"A33 über Wellmannsweg in km 66,095; Os 4.1/TBW Osten, RiFa Bramsche",DE944,Osnabrück-Schinkel,A33,G,1966,55.2,18.3,prestressed concrete,,2.3,2021,V,4,0,9,8.09813,52.26272
+BR-DE-023879,"Brücke A30 km 69,586 über K7; Os 1.9/TBW Norden, RiFa Rheine / Bundesgrenze NL",DE944,Osnabr. Hellern,A30,K 7,1968,16.3,18.5,reinforced concrete,,2.3,2021,III,6,0,9,7.99995,52.2655
+BR-DE-023880,"Brücke A30 km 69,952 über L89; Os 2.1/Fahrtrichtung Bundesgrenze NL",DE944,Osnabrück/Hörne,A30,L 89,1968,52.8,15.1,prestressed concrete,,2.2,2021,V,11,0,9,8.00423,52.26344
+BR-DE-023881,"A33 über Wl. Hase im km 65,881; Os 4.3/TBW Südosten, RiFa Diepholz",DE944,Osnabrück,A33,WiWeg.,1980,23.8,13.5,prestressed concrete,,2.3,2021,V,1,0,9,8.09979,52.26436
+BR-DE-023882,"Brücke A33, km 65,505, über L90/Fahrtrichtung Diepholz",DE944,Osnabrück-Schi.,A33,L 90,1982,154.0,16.8,prestressed concrete,,2.8,2021,V,3,0,9,8.10242,52.26731
+BR-DE-023883,"A33 über ""Scharfe Hegge"" im km 64,768; Os 4.5/TBW Osten, RiFa Diepholz",DE944,Osnabrück,A33,G,1982,13.3,13.7,reinforced concrete,,2.3,2021,III,0,0,9,8.10504,52.27376
+BR-DE-023884,"A33 über Gretescher Weg in km 63,799 der A33/TBW Osten, RiFa Bramsche",DE944,Osnabrück,A33,G,1966,41.0,18.6,reinforced concrete,,2.4,2021,III,2,0,9,8.1082,52.28224
+BR-DE-023885,"K17 über A33 im km 64,364 der A33/Os 4.6",DE944,Osnabrück-Schinkel,K17,A 33,1979,35.8,16.0,reinforced concrete,,2.5,2021,II,0,0,9,8.10576,52.27737
+BR-DE-023886,"Brücke A33 km 67,370 über WL. Graben/Unterführung WL. Graben",DE944,Osnabrück,A33,,1982,2.2,26.0,reinforced concrete,,2.0,2021,III,3,0,9,8.09092,52.25244
+BR-DE-023887,"Br. A33 Anschlramp, km 67,05, über Graben/Unterführung WL Anschlußrampe Fledder",DE944,Osnabrück,A33,,1982,2.2,22.3,reinforced concrete,,2.0,2021,III,2,0,9,8.09104,52.25538
+BR-DE-023888,"BW 1, A 33 in km 63,150 über Gem-Str.(Nordstr.)/RiFa Bielefeld",DE944,OS-Schinkel,A33,G,2017,58.3,14.3,prestressed concrete,restriction for heavy traffic,2.3,2023,I,3,0,9,8.10955,52.28785
+BR-DE-023889,"BW 3, B 51A (Bremer Str) über A33 km 62,034/BW 3, B 51A (Bremer Str) über A33",DE944,OS-Schinkel/Belm,K6,A 33,2017,78.9,18.4,prestressed concrete,,2.3,2023,I,8,0,9,8.10736,52.29765
+BR-DE-023890,spoorbrug 81 Osnabrück-Eversburg,DE944,,,waterway,,,,,,,,,0,0,9,8.00191,52.31031
+BR-DE-023891,brug 79 Osnabrück-Eversburg,DE944,,,waterway,,,,,,,,,2,0,9,7.99784,52.3111
+BR-DE-023892,brug 80 Osnabrück-Eversburg,DE944,,,waterway,,,,,,,,,0,0,9,8.0017,52.31033
+BR-DE-023893,brug 81A Osnabrück-Eversburg,DE944,,,waterway,,,,,,,,,1,0,9,8.02024,52.30286
+BR-DE-023894,brug 83 Osnabrück,DE944,,,waterway,,,,,,,,,8,0,9,8.0268,52.29482
+BR-DE-023895,brug 78 Osnabrück-Pye,DE944,,,waterway,,,,,,,,,0,0,9,7.975,52.31637
+BR-DE-023897,brug 82 sluis Haste,DE944,,,waterway,,,,,,,,,1,0,9,8.02044,52.30252
+BR-DE-023898,"B210, km 54,275, B210 über Wl. Maade/",DE945,Wilhelmshaven,B210,,1940,18.0,17.6,reinforced concrete,,2.5,2017,III,10,0,9,8.05635,53.52597
+BR-DE-023899,"A29 - Überführung der L814, km 86,654/Gesamtbauwerk",DE945,Wilhelmshaven,L814,A 29,1978,34.6,12.8,reinforced concrete,,2.3,2018,II,1,0,9,8.03454,53.54026
+BR-DE-023900,"A29 - Unterf. des Fedderwarder Tiefs, km 89,489/Rifa Wilhelmshaven",DE945,Wilhelmshaven,A29,,1978,13.6,14.8,reinforced concrete,,2.2,2018,III,0,0,9,8.06847,53.55574
+BR-DE-023901,"A29 - Überf. der Fr.-Paffrath-Straße, km 90,350/Gesamtbauwerk",DE945,Wilhelmshaven,,A 29,1978,32.9,18.8,prestressed concrete,,2.4,2018,II,4,0,9,8.07977,53.55952
+BR-DE-023902,"A29 - Überführung der K338, km 88,516/Gesamtbauwerk",DE945,Wilhelmshaven,K338,A 29,1980,40.0,12.8,prestressed concrete,,2.5,2018,II,0,0,9,8.05703,53.55028
+BR-DE-023903,"A29 - Überführung der L810, km 87,810/Gesamtbauwerk",DE945,Wilhelmshaven,L810,A 29,1981,40.0,17.5,prestressed concrete,,2.3,2018,IV,2,0,9,8.04873,53.54629
+BR-DE-023904,"BW1 Nord/ A29 - Unterf. Geh und Radweg, km 92,647/Nordbauwerk / Rifa OL",DE945,Wilhelmshaven,A29,G+R,2009,5.8,14.2,reinforced concrete,restriction for heavy traffic,2.5,2018,I,0,0,9,8.10789,53.57088
+BR-DE-023905,"BW2 / A29 über K 291 (Flutstr.), km 93,306/Rifa Oldenburg",DE945,Wilhelmshaven,A29,K 291,2010,26.2,11.0,prestressed concrete,restriction for heavy traffic,2.4,2018,I,6,0,9,8.11391,53.57549
+BR-DE-023906,"BW3 Nord/ A29 über Gem-Str.+DB-Strecke, km 93,572/Nordbauwerk / Rifa OL",DE945,Wilhelmshaven,A29,G,2010,48.0,11.0,prestressed concrete,restriction for heavy traffic,2.4,2018,I,0,0,9,8.11753,53.57651
+BR-DE-023907,"BW3 Süd/ A29 über Gem-Str.+DB-Strecke, km 93,572/Gesamtbauwerk - Rifa Hafen",DE945,Wilhelmshaven,A29,G,2011,48.1,10.2,prestressed concrete,restriction for heavy traffic,1.4,2018,I,0,0,9,8.11753,53.57651
+BR-DE-023908,"A29 über den Voslapper Zuggraben, km 93,470/Gesamtbauwerk",DE945,Wilhelmshaven,A29,,2011,2.2,47.0,reinforced concrete,,1.6,2018,I,0,0,9,8.11612,53.57616
+BR-DE-023909,"A29 über die Preußen- u. Möwenstraße, km 92,061/Rifa Wilhelmshaven",DE945,Wilhelmshaven,A29,L 811,1976,352.8,11.2,prestressed concrete,,2.4,2017,IV,0,0,9,8.10213,53.56685
+BR-DE-023910,"A29 - Unterführung der Alte Maade, km 91,006/Gesamtbauwerk",DE945,Wilhelmshaven,A29,,1976,2.5,65.5,reinforced concrete,,1.6,2018,III,0,0,9,8.08897,53.56165
+BR-DE-023911,"BW1 Süd / A 29 über Geh und Radweg, km 92,647/Südbauwerk - Rifa WHV / Hafen",DE945,Wilhelmshaven,A29,G+R,1974,5.5,11.0,reinforced concrete,,1.1,2018,III,0,0,9,8.10789,53.57088
+BR-DE-023912,"A29 - Unterführung der Wapel, km 59,359/Gesamtbauwerk",DE946,Wapeldorf,A29,,1973,7.4,38.2,reinforced concrete,,2.2,2018,III,1,0,9,8.1348,53.33267
+BR-DE-023913,"A29 - Überführung der K130, km 57,771/Gesamtbauwerk",DE946,Wapeldorf,K130,A 29,1973,47.7,12.5,prestressed concrete,,2.9,2018,IV,4,0,9,8.13962,53.31874
+BR-DE-023914,"A29 - Überführung der L820, km 58,807/Gesamtbauwerk",DE946,Rastede,L820,A 29,1974,47.2,12.0,prestressed concrete,,2.0,2018,III,2,0,9,8.13687,53.32791
+BR-DE-023915,"A29 - Überführung des Bekhausermoorweg, km 56,232/Gesamtbauwerk",DE946,Rastede,,A 29,1973,47.7,6.5,prestressed concrete,,2.3,2018,III,0,0,9,8.14493,53.3053
+BR-DE-023916,"A29 / Überführung des Bekhauser Esch, km 55,450/Gesamtbauwerk",DE946,Rastede,,A 29,1973,68.6,7.5,prestressed concrete,,2.2,2018,III,0,0,9,8.1462,53.29832
+BR-DE-023917,"We10 / A28 über die Gr. Süderbäke + Weg, km 56,902/Rifa Leer, nördl. TBW",DE946,Westerstede,A28,WiWeg.,1970,15.7,14.8,reinforced concrete,,2.3,2023,II,2,0,9,7.94476,53.25748
+BR-DE-023918,"We12 / A28 über eine Gem.-Straße, km 57,284/Rifa Leer, nördl. TBW",DE946,Westerstede,A28,G,1970,12.5,14.8,reinforced concrete,,2.0,2023,II,1,0,9,7.9493,53.25544
+BR-DE-023919,"We13 / A28 - Überführung K123, km 58,685/Gesamtbauwerk",DE946,Westerstede,K123,A 28,1970,90.5,11.0,prestressed concrete,,2.4,2023,II,0,0,9,7.96943,53.25255
+BR-DE-023920,"A28, Überführung einer Gem.-Str.,km 55,004/Gesamtbauwerk",DE946,Westerstede,,A 28,1991,38.0,10.8,prestressed concrete,,2.4,2023,II,2,0,9,7.92519,53.26974
+BR-DE-023921,"A28 über die Kleine Norderbäke, km 55,313/Rifa Leer, nördliches BW",DE946,Westerstede,A28,,1966,4.2,22.9,reinforced concrete,,2.2,2023,III,0,0,9,7.92869,53.2679
+BR-DE-023922,"A28 über einen Geh- und Radweg, km 55,580/Rifa Leer, TBW Nord",DE946,Westerstede,A28,Gehweg,1991,3.6,13.6,reinforced concrete,,1.8,2023,II,1,0,9,7.93171,53.26632
+BR-DE-023923,"A28 über die Gem.-Straße ""Am Esch"", km 55,860/Rifa Leer, nördliches TBW",DE946,Westerstede,A28,G,1991,16.9,13.2,prestressed concrete,,2.0,2023,II,13,0,9,7.93488,53.26465
+BR-DE-023924,"A28 über die L815 und DB, km 56,362/Rifa Leer, nordöstl. TBW",DE946,Westerstede,A28,L 815,1991,42.7,14.7,prestressed concrete,,2.4,2023,III,4,0,9,7.93983,53.26127
+BR-DE-023925,"A28 über die K115, km 53,612/Rifa Leer, nördl. TBW",DE946,Westerstede,A28,K 115,1991,11.8,13.2,reinforced concrete,,1.4,2023,II,0,0,9,7.909,53.27767
+BR-DE-023926,"Zw1 / A28 - Überführung Raschenstraße, km 60,002/Gesamtbauwerk",DE946,Westerstede,,A 28,1973,53.6,8.5,prestressed concrete,,2.3,2023,III,4,0,9,7.98898,53.25098
+BR-DE-023927,"A28 - Unterführung der K114, km 49,788/Rifa Leer, nördl. TBW",DE946,Westerstede,A28,K 114,1986,51.0,13.2,prestressed concrete,,2.3,2022,II,1,0,9,7.85537,53.28884
+BR-DE-023928,"A28 über die Gem.-Str. ""Zu den Wiesen"", km 52,346/Rifa Leer, nördl. TBW",DE946,Westerstede,A28,G,1985,9.8,13.2,reinforced concrete,,2.2,2022,II,3,0,9,7.89233,53.28311
+BR-DE-023929,"A28 über die Große Norderbäke, km 52,604/Rifa Leer, nördliches BW",DE946,Westerstede,A28,,1985,5.8,21.4,reinforced concrete,restriction for heavy traffic,1.9,2022,II,2,0,9,7.89587,53.28217
+BR-DE-023930,"A28 über die L24 (K347), km 53,007/Rifa Leer, nördl. TBW",DE946,Westerstede,A28,L 24,1986,26.7,14.7,prestressed concrete,,2.7,2022,III,5,0,9,7.90124,53.28054
+BR-DE-023931,"A29 - Überführung der L825, km 53,426/Gesamtbauwerk",DE946,Rastede,L825,A 29,1974,47.2,17.2,prestressed concrete,,2.2,2018,III,3,0,9,8.15452,53.28092
+BR-DE-023932,"Zw3 / A28 - Unterführung der K346, km 64,886/Rifa Leer, Nordöstl. TBW",DE946,Bad Zwischenahn,A28,K 346,1973,14.0,14.2,reinforced concrete,,2.3,2023,III,0,0,9,8.04139,53.22342
+BR-DE-023933,"Zw5 / A28 - Überführung Gem.-Str., km 67,671/Gesamtbauwerk",DE946,Bad Zwischenahn,,A 28,1973,39.2,8.5,prestressed concrete,,2.2,2023,III,2,0,9,8.07312,53.20768
+BR-DE-023934,"Zw4a / A28 über den Auebach (WZ20), km 65,883/Gesamtbauwerk",DE946,Bad Zwischenahn,A28,,1972,3.6,61.0,reinforced concrete,,1.8,2023,III,8,0,9,8.051,53.21658
+BR-DE-023935,"Zw5a / A28 über die Halfsteder Bäke, km 67,272/Gesamtbauwerk",DE946,Bad Zwischenahn,A28,,1972,5.5,28.5,reinforced concrete,,1.8,2023,III,3,0,9,8.06783,53.20935
+BR-DE-023936,"Zw2 / A28 - Überführung Gem.-Str., km 64,072/Gesamtbauwerk",DE946,Bad Zwischenahn,,A 28,1973,42.0,6.0,prestressed concrete,,2.4,2023,III,1,0,9,8.03458,53.22948
+BR-DE-023937,"Zw1b / A28 über die Heller Bäke, km 63,212/Gesamtbauwerk",DE946,Bad Zwischenahn,A28,,1973,3.1,34.6,reinforced concrete,,2.0,2023,III,2,0,9,8.02801,53.23613
+BR-DE-023938,"Zw1a / A28 über die Otterbäke, km 61,913/Gesamtbauwerk",DE946,Bad Zwischenahn,A28,,1973,3.0,43.4,reinforced concrete,,2.2,2023,III,1,0,9,8.01544,53.24492
+BR-DE-023939,"A29 - Überführung der Wemkenstraße, km 52,040/Gesamtbauwerk",DE946,Rastede,,A 29,1974,47.0,6.5,prestressed concrete,,2.5,2024,III,2,0,9,8.16165,53.26922
+BR-DE-023940,"A29 - Unterführung ""Am Waldrand"", km 52,739/Rifa Wilhelmshaven",DE946,Rastede,A29,G,1972,4.6,15.2,reinforced concrete,,2.3,2024,III,1,0,9,8.1583,53.27518
+BR-DE-023941,"A29 - Überführung des Meenheitsweges, km 54,460/Gesamtbauwerk",DE946,Rastede,,A 29,1973,50.1,6.5,prestressed concrete,,2.4,2018,III,1,0,9,8.14909,53.2896
+BR-DE-023942,"A29 über die Wahnbäke, km 42,428/Gesamtbauwerk",DE946,Rastede,A29,,1976,2.4,54.0,reinforced concrete,,2.1,2023,III,0,0,9,8.23833,53.19941
+BR-DE-023943,"A29 - Überführung Str. Am Eichenwall, km 50,980/Gesamtbauwerk",DE946,Rastede,,A 29,1974,47.2,6.0,prestressed concrete,,2.4,2018,III,0,0,9,8.16812,53.26052
+BR-DE-023944,"Ol12 / A293 über Stadtstr. ""Am Ende"", km 6,653/Rifa Bremen, westl. TBW",DE946,Oldenburg,A293,G,1974,12.9,14.5,reinforced concrete,restriction for heavy traffic,2.5,2023,III,0,0,9,8.22075,53.20186
+BR-DE-023945,"A29 - Überführung der L826, km 48,967/Gesamtbauwerk",DE946,Rastede,L826,A 29,1973,47.2,18.0,prestressed concrete,,2.4,2018,III,8,0,9,8.17627,53.24321
+BR-DE-023946,"A29 über den Knickweg, km 45,431/Gesamtbauwerk",DE946,Rastede,A29,G,1975,7.7,31.2,reinforced concrete,,2.0,2018,III,1,0,9,8.20989,53.22014
+BR-DE-023947,"A29 - Unterführung eines Schulweges, km 47,627/Gesamtbauwerk",DE946,Rastede,A29,G,1974,4.1,31.0,reinforced concrete,,2.3,2024,III,2,0,9,8.18412,53.23234
+BR-DE-023948,"A29 - Überführung Voßbargstraße, km 48,466/Gesamtbauwerk",DE946,Rastede,,A 29,1972,47.1,10.5,prestressed concrete,,2.3,2018,III,1,0,9,8.1779,53.23882
+BR-DE-023949,"A29 - Unterführung einer Viehtrift, km 49,294/Rifa Wilhelmshaven",DE946,Rastede,A29,,1973,3.8,15.2,reinforced concrete,,2.5,2024,III,2,0,9,8.17556,53.2461
+BR-DE-023950,"A29 - Unterführung des Stellmoorweges, km 50,067/Rifa Wilhelmshaven",DE946,Rastede,A29,G,1972,5.3,15.2,reinforced concrete,,2.3,2024,III,0,0,9,8.17309,53.2529
+BR-DE-023951,"A29 über die K 134, km 46,878/Rifa Wilhelmshaven",DE946,Rastede,A29,K 134,1975,16.0,14.8,reinforced concrete,,2.8,2018,III,1,0,9,8.19244,53.22779
+BR-DE-023952,"A29 über die DB Strecke OL-WHV, km 46,178/Rifa Wilhelmshaven",DE946,Rastede,A29,,1975,16.4,14.8,reinforced concrete,,2.4,2018,III,0,0,9,8.201,53.22419
+BR-DE-023953,"A29 - Überführung der K135, km 44,638/Gesamtbauwerk",DE946,Neusüdende,K135,A 29,1975,48.5,12.8,prestressed concrete,,2.3,2023,IV,0,0,9,8.2179,53.21489
+BR-DE-023954,"A29 über den Hohlweg, km 42,711/Gesamtbauwerk",DE946,Oldenburg-Etzhorn,A29,G,1975,7.7,40.2,reinforced concrete,,1.9,2023,III,0,0,9,8.23512,53.20107
+BR-DE-023955,"Kreuz Oldenburg-Nord / A293 über die A29/Rifa Oldenburg, westl. TBW",DE946,Wahnbek,A293,A 29,1977,64.3,15.8,prestressed concrete,,3.4,2023,III,3,0,9,8.22332,53.2101
+BR-DE-023956,"A29 über die K131, km 43,319/Rifa Wilhelmshaven, nordöstl. TBW",DE946,Rastede,A29,K 131,1977,24.2,16.0,prestressed concrete,,2.3,2023,II,1,0,9,8.22904,53.20511
+BR-DE-023957,"Ol13 / A293 über die K131, km 8,223/Rifa Oldenburg, westl. TBW",DE946,Wahnbek,A293,K 131,1977,17.8,16.0,prestressed concrete,restriction for heavy traffic,3.0,2023,III,0,0,9,8.22727,53.21464
+BR-DE-023958,"B211 über das Gestrandtief, km 13,508/Gesamtbauwerk",DE946,Loy,B211,,2013,6.8,15.4,reinforced concrete,,1.6,2021,I,0,0,9,8.27434,53.23354
+BR-DE-023959,"Zw7 / A28 - Überf. des Düwelhoper Weg, km 71,575/Gesamtbauwerk",DE946,"Bad Zwischenahn, Westerholtsfelde",,A 28,1973,40.5,6.0,prestressed concrete,,2.4,2023,III,0,0,9,8.11007,53.18147
+BR-DE-023960,"Zw6 / A28 - Überführung L815, km 70,579/Gesamtbauwerk",DE946,Westerholtsfelde,L815,A 28,1973,53.7,17.0,prestressed concrete,restriction for heavy traffic,2.3,2023,III,2,0,9,8.10318,53.18941
+BR-DE-023961,"Zw10 / A28, Brücke über die K 137, km 74,782/RF Leer, nördl. TBW",DE946,"Bad Zwischenahn, Ofen",A28,K 137,1973,12.7,15.0,reinforced concrete,restriction for heavy traffic,2.3,2023,III,4,0,9,8.1393,53.16026
+BR-DE-023962,"Zw12 / A28 über den Drögen-Hasen-Weg, km 75,888/RF Leer, nördl. TBW",DE946,Oldenburg,A28,G,1973,16.3,15.0,prestressed concrete,,2.4,2023,III,0,0,9,8.15566,53.15881
+BR-DE-023963,"Zw11 / A 28 über die Ofener Bäke, km 75,243/Gesamtbauwerk",DE946,"Bad Zwischenahn, Ofen",A28,,1973,3.4,55.3,steel,restriction for heavy traffic,2.2,2023,III,1,0,9,8.14613,53.15966
+BR-DE-023964,"Zw9 / A28 Überführung des Woldweges, km 73,453/Gesamtbauwerk",DE946,"Bad Zwischenahn, Wehnen",,A 28,1973,41.3,8.5,prestressed concrete,,1.9,2023,III,2,0,9,8.1231,53.16652
+BR-DE-023965,"Zw8 / A28 über die Putthaaren, km 72,559/Gesamtbauwerk",DE946,"Bad Zwischenahn, Wehnen",A28,,2020,2.3,34.9,steel,,2.0,2023,I,2,0,9,8.11687,53.17363
+BR-DE-023966,"Zw6b / A28 über die Haaren, km 70,377/Rifa Leer",DE946,Wiefelstede,A28,,1972,2.9,22.3,reinforced concrete,,2.0,2023,III,5,0,9,8.10174,53.19101
+BR-DE-023967,"Zw6a / A28 Überführung Gem.-Str., km 70,117/Gesamtbauwerk",DE946,Wiefelstede,,A 28,1973,42.0,6.0,prestressed concrete,,2.3,2023,III,2,0,9,8.09979,53.19303
+BR-DE-023968,"Radweg B401 über die Vehne, km 53,272/Gesamtbauwerk",DE946,Jeddeloh II,,,1987,10.1,2.5,steel,,2.0,2019,,4,0,9,8.06399,53.09
+BR-DE-023969,brug 11 Jeddeloh,DE946,,,waterway,,,,,,,,,18,0,9,8.0559,53.08979
+BR-DE-023970,brug 12 Husbäke,DE946,,,waterway,,,,,,,,,3,0,9,7.99226,53.08453
+BR-DE-023971,"NOR 1, OU Norden, B 72 Bau km 1+008 - UF d. Tunnel/Brücke Norden 1",DE947,Norden-Flüthörn,B72,G,2006,11.5,16.0,reinforced concrete,,2.0,2021,I,10,0,9,7.16029,53.62246
+BR-DE-023972,"NOR 2, OU Norden, B 72 Bau km 2+248 über Wl. Norder/Nor2",DE947,Norden-Flüthörn,B72,,2008,2.3,15.7,reinforced concrete,,1.6,2021,I,0,0,9,7.17356,53.61482
+BR-DE-023973,"NOR 3, OU Norden, B 72 Bau km 5+135 über Wl. Judas/Nor3",DE947,Norden-Ekel,B72,,2008,4.4,14.6,reinforced concrete,,1.2,2021,I,0,0,9,7.21429,53.61155
+BR-DE-023974,"NOR 4, OU Norden, B 72 Bau km 6+374,00 über Wl. Nor/Brücke Norden 4",DE947,Norden-Ekel,B72,,2009,38.0,11.5,composite steel and concrete,,2.2,2021,I,0,0,9,7.22876,53.60452
+BR-DE-023975,"B72, km 9,566, B72 über Osteeler Schlicktief/TBW Westen",DE947,Osteel,B72,,1966,2.9,10.6,reinforced concrete,,1.7,2021,II,0,0,9,7.25486,53.55001
+BR-DE-023976,"B72, km 11,486, B72 über Wl. Addingaster Tief/",DE947,Norden-Süderneuland,B72,,1969,9.6,12.0,reinforced concrete,,2.0,2021,III,24,0,9,7.24514,53.56588
+BR-DE-023977,"B72, km 53926, B72 über Speckweg/",DE947,Nordbrockmer La,B72,G,1977,5.5,13.6,reinforced concrete,,1.9,2021,II,6,0,9,7.28054,53.52153
+BR-DE-023978,"B72, km 6,145, B72 über Kirchweg/",DE947,Brookmerland,B72,G,1977,15.6,13.6,reinforced concrete,,2.2,2021,II,0,0,9,7.28023,53.52349
+BR-DE-023979,"NOR 5, OU Norden, B 72 Bau km 6+638 ÜF Wirtschafts/NOR 5",DE947,Norden-Bargebur,,B 72,2009,21.5,4.5,prestressed concrete,,2.0,2021,I,0,0,9,7.23162,53.58835
+BR-DE-023980,"NOR 8, OU Norden, B 72 Bau km 9+300 über Wl. Graben/UF eines Wirtschaftsgrabens, TBW Osten",DE947,Norden-Süderneuland I,B72,,2009,3.4,8.7,reinforced concrete,,2.2,2021,I,6,0,9,7.2282,53.58327
+BR-DE-023981,"NOR 7, OU Norden, B 72 Bau km 9+438 ü. Wl. Berumerf/UF Berumerfehnkanal, TBW Westen",DE947,Norden-Süderneuland I,B72,,2009,6.2,6.1,reinforced concrete,,1.9,2021,I,0,0,9,7.22912,53.58218
+BR-DE-023982,"B210, km 5,179, B210 über Wl. Gr. Brandschloot/",DE947,Plaggenburg,B210,,1959,2.4,15.5,reinforced concrete,,1.8,2021,II,0,0,9,7.52071,53.50713
+BR-DE-023983,"B210, Abs. 130 St. 2205, B210 über Wl. Burgschloot/",DE947,Middels-Osterloog,B210,,2018,3.2,18.6,reinforced concrete,,2.0,2018,I,0,0,9,7.64149,53.54927
+BR-DE-023984,"B210, km 20,869, Wirtschaftweg über B210/",DE947,Suurhusen,,B 210,1991,53.1,6.0,prestressed concrete,,2.3,2021,I,2,0,9,7.22146,53.41038
+BR-DE-023985,"B210, km 19,048, B210 über Wl. Twixel/",DE947,Loppersum,B210,,1959,2.4,14.0,reinforced concrete,,2.2,2021,III,6,0,9,7.23641,53.42343
+BR-DE-023986,"B210, km 17,418, B210 über Wl. Knockster Tief/",DE947,Loppersum,B210,,1975,8.9,15.4,reinforced concrete,,2.8,2021,II,0,0,9,7.25064,53.43544
+BR-DE-023987,"B210, km 14,000, B210 über Wl. Marscher Tief/",DE947,Viktorbur,B210,,1984,8.7,15.4,reinforced concrete,,2.5,2021,II,0,0,9,7.28342,53.45916
+BR-DE-023988,"B72, km 0,335, B72 über Wl. Abelitz-Moordorf-Kanal/B69 Schneiderkrug - Norddeich",DE947,Uthwerdum,B72,,1967,6.7,17.0,reinforced concrete,,2.2,2021,II,3,0,9,7.3217,53.4778
+BR-DE-023989,"B72, km 2,503, B72 über Wl. Maar/",DE947,Südbrookmerland,B72,,1982,3.8,19.5,reinforced concrete,,1.3,2021,II,0,0,9,7.30478,53.4947
+BR-DE-023990,"B72, km 7,320, B72 über Wl. Ringkanal/",DE947,Victorbur,B72,,1937,4.8,14.5,composite steel and concrete,,2.4,2021,IV,4,0,9,7.37527,53.47828
+BR-DE-023991,"B72, km 3,809, B72 über Wl. Argeschloot/",DE947,Aurich-Walle,B72,,1845,2.7,16.6,stone,,2.3,2021,II,0,0,9,7.42641,53.47344
+BR-DE-023992,"B72, km 2,363, B72 über Wl. Sandhorster Ehe/",DE947,Aurich-Walle,B72,,1845,5.4,15.6,stone,,2.3,2021,III,3,0,9,7.44808,53.4723
+BR-DE-023993,"B210, km 2,288, B210 über Wl. Sandhorster Ehe/",DE947,Aurich,B210,,1978,5.1,27.5,reinforced concrete,,1.7,2021,III,10,0,9,7.49595,53.48794
+BR-DE-023994,"B210, km 2,686, B210 über Wl. Tannenhausener Ehe/",DE947,Sandhorst,B210,,1963,3.1,21.2,reinforced concrete,,2.1,2021,III,6,0,9,7.49624,53.49152
+BR-DE-023995,"B72, km 8,795, B72 über Wl. Flumm/",DE947,Holtrop,B72,,1945,6.5,17.5,stone,,2.8,2021,II,9,0,9,7.56095,53.40885
+BR-DE-023996,"B72, km 5,142, B72 über Wl. Krummes Tief/B69 Schneiderkrug - Norddeich",DE947,Aurich-Schirum,B72,,1955,2.7,13.2,reinforced concrete,,2.9,2021,II,1,0,9,7.52731,53.43436
+BR-DE-023997,"B72, km 2,358, B72 über Wl. Ems-Jade-Kanal/",DE947,Aurich-Middelb.,B72,,1977,34.7,17.2,prestressed concrete,,2.3,2021,III,9,0,9,7.50213,53.45325
+BR-DE-023998,"B72, km 9,161, B72 über Wl. Sauteler Kanal/B69 Schneiderkrug - Norddeich",DE947,Großefehn,B72,,1983,7.3,19.5,reinforced concrete,,2.2,2021,II,0,0,9,7.56393,53.40596
+BR-DE-023999,"B210, Abs.90_St.840, B210 über Wl. Indu-Nord/",DE947,Sandhorst,B210,,2010,2.2,37.5,reinforced concrete,,1.5,2021,I,0,0,9,7.50408,53.49615
+BR-DE-024000,"B436, km 9,429, B436 über Nordgeorgsfehnkanal/",DE947,Wiesmoor,B436,,1967,24.0,19.0,prestressed concrete,,2.0,2024,V,14,1,9,7.73398,53.41356
+BR-DE-024001,"Ne12 / A31 über Vaskemer Zugschloot, km 226,992/Rifa Leer, südl. TBW",DE947,Ihlow,A31,,1975,14.6,14.0,reinforced concrete,,2.2,2022,III,1,0,9,7.32398,53.37013
+BR-DE-024002,"Ne7 / A31 - Überführung der K111, km 222,599/Gesamtbauwerk",DE947,Ihlow,K111,A 31,1970,50.0,10.5,prestressed concrete,,2.8,2022,IV,1,0,9,7.3883,53.36207
+BR-DE-024003,"Ne5 / A31 - Überf. der Ibelikenmeerstr.,km 221,157/Gesamtbauwerk",DE947,Ihlow,,A 31,1971,56.8,6.0,prestressed concrete,,2.5,2022,V,1,0,9,7.40686,53.35551
+BR-DE-024004,"Ne10 / A31 - Überführung L1, km 225,379/Gesamtbauwerk",DE947,Ihlow,L1,A 31,1970,67.4,10.5,prestressed concrete,,2.5,2022,III,1,0,9,7.34778,53.36759
+BR-DE-024005,"Ne18 / A31 über den Vorfluter A, km 226,386/Rifa Leer, südl. TBW",DE947,Ihlow,A31,,1975,6.0,14.0,reinforced concrete,,2.2,2022,III,0,0,9,7.3328,53.3688
+BR-DE-024006,"Ne6 / A31 über das Sengelsiel, km 221,795/Rifa Leer",DE947,Ihlow,A31,,2018,23.4,14.8,prestressed concrete,,1.5,2024,I,0,0,9,7.39911,53.35887
+BR-DE-024007,"Ne8 / A31 über die Neue Blitz, km 223,688/Rifa Leer",DE947,Ihlow,A31,,2018,20.1,14.8,prestressed concrete,,1.5,2024,I,0,0,9,7.37283,53.36522
+BR-DE-024008,"B72, km 16,553, Radweg diagonal zur B72/B69 Schneiderkrug - Norddeich",DE947,Bagband,,,1992,10.6,2.2,reinforced concrete,,3.0,2021,,5,0,9,7.60543,53.34512
+BR-DE-024009,"B72, km 16,565, B72 über Wl. Bagbander Tief/",DE947,Bagband,B72,,1955,7.0,22.0,reinforced concrete,,2.0,2021,III,5,0,9,7.60549,53.34502
+BR-DE-024010,"B72, km 13,110, B72 über Wl. Spetzerfehnkanal/",DE947,Ulbaren,B72,,1968,7.2,17.0,reinforced concrete,,2.2,2021,II,1,0,9,7.58501,53.37331
+BR-DE-024011,"B72, km 13,506, B72 über Wl. Kayentief/",DE947,Ulbargen/Grfehn,B72,,1945,2.4,19.8,stone,,1.9,2021,II,0,0,9,7.58696,53.36998
+BR-DE-024012,"B72, km 10.102, B72 über Wl. Großefehnkanal/",DE947,Großefehn,B72,,1979,5.8,16.8,reinforced concrete,,2.0,2021,III,9,0,9,7.56858,53.39799
+BR-DE-024013,"B 72, Abs.140, St.2637, Fs 22/km 47,563, über die K 145",DE948,Saterland,B72,K 145,1975,15.3,15.5,reinforced concrete,,2.3,2021,III,0,0,9,7.64768,53.16019
+BR-DE-024014,"B 72, Abs.130, St.5116, Fs 20/km 43,395, über Kirchweg",DE948,Saterland,B72,G,1975,9.8,15.5,reinforced concrete,,2.0,2021,II,1,0,9,7.65955,53.1244
+BR-DE-024015,"B 72, Abs.130, St.3713, Fs 19/km 41,992, über die K 316",DE948,Saterland,B72,K 316,1975,11.7,17.5,reinforced concrete,,2.5,2021,III,0,0,9,7.6653,53.11228
+BR-DE-024016,"B 72, Abs.130, St.5727, Fs 20a/km 44,006, über den Utender Damm",DE948,Saterland,B72,G,1975,7.8,15.5,reinforced concrete,,2.5,2021,II,0,0,9,7.65756,53.12975
+BR-DE-024017,"B 72, Abs.140, St. 0, Fs 21/km 44,925, über die B 438",DE948,Saterland,B72,B 438,1975,20.4,23.1,prestressed concrete,,2.0,2021,IV,1,0,9,7.65875,53.13795
+BR-DE-024018,"B 72, Abs.130, St.2476, Fs 16/km 40,749",DE948,Saterland,B72,,1974,4.4,42.3,reinforced concrete,,2.0,2021,II,0,0,9,7.67126,53.1018
+BR-DE-024019,"B 72, Abs.130, St.2711, Fs 17/km 40,993, ü. d. Fordeweg",DE948,Saterland,B72,G,1974,10.6,15.5,reinforced concrete,,1.0,2021,III,1,0,9,7.66967,53.10368
+BR-DE-024020,"B 72, Abs.130, St.3427, Fs 18/km 41,721",DE948,Saterland,B72,,1975,2.8,43.5,reinforced concrete,,2.1,2021,II,0,0,9,7.66648,53.10981
+BR-DE-024021,"B 72, Abs.110, St.2840, Fry 5/km 26,330, über den Birkhahnweg",DE948,Friesoythe,B72,G,1968,9.0,17.5,reinforced concrete,,2.2,2021,II,0,0,9,7.81577,53.02421
+BR-DE-024022,"B 401, Abs. 90, St.3015/km 27,930, über Wl. Sagter Ems",DE948,Friesoythe,B401,,1970,19.9,12.8,prestressed concrete,,2.7,2021,II,0,0,9,7.74239,53.02688
+BR-DE-024023,"B 72, Abs.120, St. 0, Nr.19a/km 29,963 über die B 401 und den Küstenkanal",DE948,Sedelsberg,B72,B 401,1967,142.6,17.5,prestressed concrete,,2.7,2024,IV,1,0,9,7.76317,53.02898
+BR-DE-024024,"B 72, Abs.120, St.2536, Fs 6/km 32,544, über Moorgutsweg",DE948,Sedelsberg,B72,G,1971,12.3,15.5,reinforced concrete,,2.4,2021,II,0,0,9,7.73067,53.04046
+BR-DE-024025,"B 72, Abs.120, St.1690, Fs 5/km 31,719, über Sagter Ems",DE948,Sedelsberg,B72,,1971,20.4,15.5,prestressed concrete,,2.5,2021,III,0,0,9,7.74058,53.03596
+BR-DE-024026,"B 72, Abs.120, St.1307/km 31,318, über die K 147",DE948,Sedelsberg,B72,K 147,1967,12.4,17.5,reinforced concrete,,2.3,2021,III,1,0,9,7.74581,53.03457
+BR-DE-024027,"B 72, Abs.120, St.4494, Fs 8a/km 34,503, ü. d. Ginsterstraße",DE948,Saterland,B72,G,1971,3.9,15.5,reinforced concrete,,2.5,2021,II,1,0,9,7.71841,53.05641
+BR-DE-024028,"B 72, Abs.120, St.2875, Fs 7/km 32,884, über Schulweg",DE948,Sedelsberg,B72,G,1971,9.8,15.5,reinforced concrete,,2.4,2021,II,0,0,9,7.72829,53.04314
+BR-DE-024029,"B 72, Abs.120, St.3914, Fs 8/km 33,924, über Moorstraße",DE948,Sedelsberg,B72,G,1971,6.3,15.5,reinforced concrete,,2.5,2021,II,0,0,9,7.72198,53.05167
+BR-DE-024030,"B 72, Abs.120, St.6101, Fs 10/km 36,109, über Eschstraße",DE948,Saterland,B72,G,1971,7.0,15.5,reinforced concrete,,2.3,2021,II,0,0,9,7.70022,53.06541
+BR-DE-024031,"B 72, Abs.120, St.5310, Fs 9/km 35,319",DE948,Saterland,B72,G,1971,27.6,15.5,prestressed concrete,,2.7,2021,III,0,0,9,7.71042,53.06184
+BR-DE-024032,"B 72, Abs.120, St.7138, Fs 12/km 37,146, über Bätholterstraße",DE948,Saterland,B72,G,1971,15.4,15.5,reinforced concrete,,2.5,2021,II,0,0,9,7.69003,53.07218
+BR-DE-024033,"B 72, Abs.120, St.6947, Fs 11/km 36,959 über Sagter Ems",DE948,Saterland,B72,,1971,25.0,15.5,prestressed concrete,,2.7,2021,III,0,0,9,7.69129,53.07065
+BR-DE-024034,"B 401, Abs.140, St. 36, KA 1, Nr.41/km 36,796, uber Wl. Elisabethfehn Kanal",DE948,Friesoythe,B401,,1977,6.8,18.8,reinforced concrete,,2.9,2021,II,2,0,9,7.82614,53.08143
+BR-DE-024035,"B 401, Abs.140, St. 308, KA 2/km 37,066",DE948,Kampe,B401,,1981,28.0,15.4,prestressed concrete,,2.8,2021,III,0,0,9,7.82942,53.08286
+BR-DE-024036,"B 72, Abs.130, St.1533, Fs 15/km 39,813, Moorgutsweg",DE948,Saterland,B72,G,1975,13.2,15.5,reinforced concrete,,2.7,2021,II,1,0,9,7.67997,53.09516
+BR-DE-024037,"B 72, Abs.130, St.1008, Fs 14/km 39,288, Möhlenschledde",DE948,Saterland,B72,G,1974,8.8,15.5,reinforced concrete,,2.5,2021,II,1,0,9,7.6834,53.09094
+BR-DE-024038,"B 72, Abs.130, St. 0, Fs 13/km 38,282, überführt den Grotangeweg",DE948,Saterland,,B 72,1975,45.3,11.0,prestressed concrete,,2.5,2021,I,0,0,9,7.68645,53.08207
+BR-DE-024039,"B 72, Abs.115, St. 0/km 27,724; K 343 über die B 72",DE948,Friesoythe,K343,B 72,2013,19.7,15.6,reinforced concrete,,2.0,2021,I,1,0,9,7.79397,53.02469
+BR-DE-024040,"B 72, Abs.105, St. 602, Fry 2/km 22,905, BW ü. d. Pehmertanger Weg",DE948,Friesoythe,B72,G,1969,11.2,17.5,reinforced concrete,,2.3,2021,II,0,0,9,7.85817,53.01244
+BR-DE-024041,"B 72, Abs.105, St. 447, Fry 1/km 22,734, uber Wl. Soeste",DE948,Friesoythe,B72,,1969,9.3,17.5,reinforced concrete,,2.2,2021,II,0,0,9,7.85972,53.01141
+BR-DE-024042,"B 72, Abs.110, St. 673, Fry 4/km 24,162, über Clauener Weg",DE948,Friesoythe,B72,G,1969,6.1,17.5,reinforced concrete,,2.3,2021,II,0,0,9,7.84728,53.02166
+BR-DE-024043,"B 72, Abs.110, St. 0, Fry 3/km 23,489, über L 831",DE948,Friesoythe,B72,K 146,1968,34.7,18.0,prestressed concrete,,2.3,2021,III,21,0,9,7.85359,53.01703
+BR-DE-024044,"B 72, Abs.105, St. 1/km 22,288, Überführung einer Gemeindestraße",DE948,Friesoythe,L831,B 72,2004,24.0,16.8,prestressed concrete,,2.4,2021,I,2,0,9,7.86353,53.00814
+BR-DE-024045,"B 213, Abs.395, St.1346, Las 5/km 1,347, Überführung Geh- Radweg",DE948,Lastrup,,B 213,2007,40.1,2.5,reinforced concrete,,2.0,2019,,0,0,9,7.86968,52.8029
+BR-DE-024046,"B 68, Abs.440, St.2210/km 57,547, über Löninger Mühlenbach",DE948,Stapelfeld,B68,,1953,3.5,16.8,reinforced concrete,,2.1,2019,II,1,0,9,7.97783,52.79945
+BR-DE-024047,"B 213, Abs.395, St. 0, Las 3/km 0,000, Überführung der L 837",DE948,Lastrup,L837,B 213,2008,29.5,12.2,prestressed concrete,,2.2,2019,I,4,0,9,7.85111,52.80154
+BR-DE-024048,"B 213, Abs.395, St. 945, Las 4/km 0,944, Überführung der L 834",DE948,Lastrup,L834,B 213,2007,24.9,12.2,prestressed concrete,,2.0,2019,I,0,0,9,7.86383,52.80356
+BR-DE-024049,"B 213, Abs.405, St. 1, Las 6/km 0,001, Überführung einer Gemeindestraße",DE948,Lastrup,L837,B 213,2009,28.5,10.5,prestressed concrete,,2.2,2019,I,3,0,9,7.88299,52.80394
+BR-DE-024050,"B 213, Abs.435, St.1353, Cl 1.10/km 49,941, Stadtaußenseite, Nord",DE948,Cloppenburg,B213,B 72,1977,17.1,15.0,prestressed concrete,,2.5,2019,III,2,0,9,8.03085,52.85532
+BR-DE-024051,"B 72, Abs. 50, St. 0, Cl 1.15/km 47,765, Stadtaußenseite",DE948,Cloppenburg,B72,B 213,1978,33.0,14.7,prestressed concrete,,2.3,2019,III,17,1,9,8.06087,52.86056
+BR-DE-024052,"B 213, Abs.435, St. 819, Cl 1.8/km 50,480",DE948,Cloppenburg,K153,B 213,1978,27.8,13.5,reinforced concrete,,2.4,2019,I,1,0,9,8.02679,52.85123
+BR-DE-024053,"B 72, Abs. 50, St.1075, Cl 1.13/km 48,846,",DE948,Cloppenburg,,B 72,1978,27.3,12.0,prestressed concrete,,2.3,2019,II,0,0,9,8.04503,52.85974
+BR-DE-024054,"B 72, Abs. 50, St.1860, Cl 1.12/km 49,635, Stadtaußenseite, Nord-West",DE948,Cloppenburg,B72,G,1977,12.4,14.5,reinforced concrete,,2.3,2019,III,3,0,9,8.03429,52.85711
+BR-DE-024055,"B 213, Abs.435, St.1130, Cl 1.9/km 50,168, Stadtaußenseite",DE948,Cloppenburg,B213,G,1977,10.8,13.0,reinforced concrete,,2.4,2019,III,1,0,9,8.02882,52.85373
+BR-DE-024056,"B 213, Abs.450, St. 567, Cl.1.17/km 47,629",DE948,Cloppenburg,B213,G+R,1979,12.7,13.5,reinforced concrete,,2.5,2019,II,0,0,9,8.06436,52.86348
+BR-DE-024057,"B 213, Abs.435, St. 3, Cl 1.6/km 51,302, Stadtaußenseite, über L 836",DE948,Cloppenburg,B213,L 836,1978,16.1,13.2,reinforced concrete,,2.2,2019,III,5,0,9,8.02468,52.84403
+BR-DE-024058,"B 213, Abs.430, St. 495, Cl 1.5/Stadtaußenseite km 51,818",DE948,Cloppenburg,B213,G,1979,16.2,26.5,reinforced concrete,,2.4,2019,III,2,0,9,8.02381,52.83945
+BR-DE-024059,"B 213, Abs.420, St.1082, Cl 1.3/Stadtaußenseite km 53,144",DE948,Cloppenburg,B213,G,1979,7.7,26.5,reinforced concrete,,2.4,2019,III,6,0,9,8.01181,52.83055
+BR-DE-024060,"B 72, Abs. 40, St.1680, Cl 1.16/km 47,515, Stadtaußenseite",DE948,Cloppenburg,B72,G,1978,11.6,13.2,reinforced concrete,,2.4,2019,III,1,0,9,8.06547,52.86023
+BR-DE-024061,"B 72, Abs. 50, St. 243, Cl 1.14/km 48,014, Stadtaußenseite",DE948,Cloppenburg,B72,G,1978,32.0,14.8,prestressed concrete,,2.6,2019,III,2,0,9,8.05727,52.86063
+BR-DE-024062,"B 213, Abs.430, St. 0, Cl 1.4/km 52,311",DE948,Cloppenburg,B213,B 213,1979,30.6,11.5,reinforced concrete,,2.5,2019,II,1,0,9,8.02113,52.83533
+BR-DE-024063,"B 72, Abs. 40, St. 438, Cl 2.1/km 46,221",DE948,Cloppenburg,B72,G,1983,21.9,13.6,prestressed concrete,,2.5,2019,III,1,0,9,8.08279,52.85658
+BR-DE-024064,"B 72, Abs. 40, St. 0, Cl 2.2/km 45,746",DE948,Emstek,B72,K 168,1983,44.4,19.0,prestressed concrete,,2.5,2019,III,2,0,9,8.08825,52.85444
+BR-DE-024065,"B 72, Abs. 30, St.2385, Cl 2.4/km 44,524",DE948,Emstek,B72,,1983,2.5,26.7,steel,,1.4,2019,II,1,0,9,8.10171,52.84662
+BR-DE-024066,"B 72, Abs. 30, St. 852, Cl 2.5/km 42,990",DE948,Emstek,B72,G,1983,19.0,13.6,reinforced concrete,,2.5,2019,II,2,0,9,8.11478,52.83537
+BR-DE-024067,"B 72, Abs. 30, St. 0, Cl 2.6/km 42,139",DE948,Emstek,B72,L 836,1983,24.0,19.0,prestressed concrete,,2.5,2019,III,10,0,9,8.12164,52.82894
+BR-DE-024068,"B 72, Abs. 20, St.5264, Cl 2.7/km 41,787",DE948,Emstek,B72,G,1983,7.8,16.3,reinforced concrete,,2.3,2019,II,0,0,9,8.12466,52.82634
+BR-DE-024069,"B 72, Abs. 20, St.4865, Cl 3.1/km 41,385",DE948,Emstek,B72,,1985,4.5,27.5,reinforced concrete,,1.8,2019,II,1,0,9,8.12839,52.82357
+BR-DE-024070,"B 72, Abs. 20, St.4595, Cl 3.2/km 41,114",DE948,Emstek,,B 72,1985,17.3,9.0,prestressed concrete,,2.0,2019,II,1,0,9,8.13121,52.82176
+BR-DE-024071,"B 72, Abs. 20, St.3746, Cl 3.2b/km 40,281",DE948,Emstek,,B 72,1985,23.2,9.0,prestressed concrete,,2.3,2019,II,0,0,9,8.14107,52.8173
+BR-DE-024072,"B 72, Abs. 20, St.3382, Cl 3.3/km 39,900",DE948,Emstek,K359,B 72,1985,21.5,9.0,prestressed concrete,,2.5,2019,II,1,0,9,8.14621,52.81588
+BR-DE-024073,"B 72, Abs. 20, St.2605, Cl 3.4/km 39,132",DE948,Emstek,,B 72,1985,20.0,9.0,prestressed concrete,,2.2,2019,II,0,0,9,8.15732,52.81438
+BR-DE-024074,"B 72, Abs. 65, St.1083, Cl 1.11 a/km 2,867, Überführung Wirtschaftsweg",DE948,Varrelbusch,,B 72,2009,27.7,8.8,prestressed concrete,,2.0,2019,I,5,1,9,8.02431,52.8703
+BR-DE-024075,"B 72, Abs. 65, St. 0, Cl 1.11/Bauwerk 2 - ÜF Bührener Ring",DE948,Cloppenburg,,B 72,2012,22.2,12.3,reinforced concrete,,2.0,2019,I,0,0,9,8.02617,52.86067
+BR-DE-024076,"B 213, Abs.435, St. 292, Cl 1.7/Cl 1.7 - FR Lingen",DE948,Cloppenburg,B213,G+R,2016,16.0,13.8,reinforced concrete,,2.4,2021,I,3,1,9,8.0251,52.8467
+BR-DE-024077,"Brücke A1, km 163,469, unter Gemeindestr./01127",DE948,Bühren,,A 1,1965,39.1,7.5,prestressed concrete,,2.2,2022,IV,4,0,9,8.20861,52.80611
+BR-DE-024078,"Brücke A1, km 163,177, über die Palmpohler Straße/RF Osnabrück (westl. TBW)",DE948,Bühren,A1,G,1964,6.6,18.0,reinforced concrete,,1.8,2022,III,3,0,9,8.20941,52.80864
+BR-DE-024079,"A1 - Überführung der B72 (B69), km 162,690/Gesamtbauwerk",DE948,Emstek,B69,A 1,1965,59.8,22.5,prestressed concrete,,3.5,2024,V,5,1,9,8.21069,52.813
+BR-DE-024080,"A1 - Überführung des ""Hoher Weg"", km 161,285/Gesamtbauwerk",DE948,Emstek,,A 1,1965,43.0,6.5,prestressed concrete,,2.4,2024,V,4,0,9,8.21406,52.82544
+BR-DE-024081,"A1 - Überführung der Garther Straße, km 160,310/Gesamtbauwerk",DE948,Emstek,,A 1,1964,42.4,10.5,prestressed concrete,,3.0,2024,V,1,0,9,8.21679,52.83402
+BR-DE-024082,"A1 - Überführung des ""Alter Schulweg"", km 159,787/Gesamtbauwerk",DE948,Emstek,,A 1,1964,45.7,6.5,prestressed concrete,,2.7,2024,V,1,0,9,8.21861,52.83858
+BR-DE-024083,"A1 - Unterführung der A 29, km 158,140/Rifa Osnabrück",DE948,Emstek,A1,A 29,1965,30.7,18.0,reinforced concrete,,3.0,2018,II,1,0,9,8.22703,52.85242
+BR-DE-024084,"A1 - Unterführung der L870, km 157,749/Rifa Osnabrück",DE948,Emstek,A1,L 870,1964,69.2,19.5,prestressed concrete,,2.7,2024,IV,2,0,9,8.22967,52.85558
+BR-DE-024085,"A1 - Überführung eines Feldweges, km 155,929/Gesamtbauwerk",DE948,Großenkneten,,A 1,1966,41.0,10.5,prestressed concrete,,3.0,2024,V,5,0,9,8.24462,52.86917
+BR-DE-024086,"A29, Überführung der B213, km 6,618/Gesamtbauwerk",DE948,Emstek,B213,A 29,1980,36.0,18.8,prestressed concrete,,3.0,2017,II,6,0,9,8.16753,52.89693
+BR-DE-024087,"B 213, Abs.475, St.3822, über Wl. Lethe/km 39,494",DE948,Ahlhorn,B213,,1980,5.6,32.0,reinforced concrete,,2.3,2024,II,12,0,9,8.17023,52.89753

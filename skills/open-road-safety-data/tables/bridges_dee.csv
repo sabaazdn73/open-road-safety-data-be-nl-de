@@ -1,0 +1,1296 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-037524,Landgrabenbrücke Orangeriestraße/,DEE01,Mosigkau,B185,,2008,2.6,11.5,reinforced concrete,,1.4,2020,,0,0,9,12.14516,51.8036
+BR-DE-037525,Wullenbachbrücke Orangeriestr./,DEE01,Mosigkau,B185,,1995,5.1,12.6,reinforced concrete,,1.9,2024,,4,0,9,12.15186,51.8043
+BR-DE-037526,Rosselbrücke Südstraße/,DEE01,Dessau-Roßlau,B187,,1952,7.0,20.2,reinforced concrete,,2.4,2020,,0,0,9,12.25416,51.88652
+BR-DE-037527,Brücke über den Scholitzer See,DEE01,Mildensee,B185,,1997,57.1,18.4,prestressed concrete,,2.3,2020,II,1,0,9,12.2906,51.82962
+BR-DE-037528,Neue Rehsumpfbrücke/,DEE01,Dessau-Roßlau,B185,,2006,90.4,18.5,reinforced concrete,,2.3,2023,II,5,0,9,12.26804,51.83201
+BR-DE-037529,Ertüchtigte Brücke über die Jonitzer Mulde/,DEE01,Dessau-Roßlau,B185,,2006,209.2,18.0,reinforced concrete,,2.4,2023,II,2,0,9,12.26227,51.83287
+BR-DE-037530,Kapenstraßenbrücke/,DEE01,Mildensee,B185,Gemeindestraße,1938,11.5,17.8,reinforced concrete,,2.4,2019,II,2,0,9,12.29889,51.82746
+BR-DE-037531,Flutrinnenbrücke/,DEE01,Dessau-Roßlau,B185,,1935,3.5,17.8,reinforced concrete,,2.4,2019,II,0,0,9,12.27254,51.83107
+BR-DE-037532,Radweg-Holzbrücke westlich der B 184N/,DEE01,Dessau-Roßlau,,,2002,8.2,2.5,timber,restriction for heavy traffic,2.9,2025,,1,0,9,12.22566,51.8043
+BR-DE-037533,Rad-Fußweg - Holzbrücke östlich B 184N/,DEE01,Dessau-Roßlau,,,2002,8.1,2.5,timber,restriction for heavy traffic,2.7,2025,,1,0,9,12.22975,51.80304
+BR-DE-037534,Taubebrücke,DEE01,Dessau-Roßlau,B184,,2002,10.0,11.5,reinforced concrete,,2.0,2019,II,1,0,9,12.23118,51.80037
+BR-DE-037535,Brücke über einen Graben/RFB Berlin,DEE01,Mildensee,A9,,1999,3.1,20.6,reinforced concrete,,1.7,2023,II,5,0,9,12.31958,51.83307
+BR-DE-037536,Brücke über einen Graben/RFB Berlin,DEE01,Mildensee,A9,,1999,2.6,18.0,reinforced concrete,,1.7,2023,II,1,0,9,12.31855,51.8318
+BR-DE-037537,Brücke über einen Graben/RFB Berlin,DEE01,Mildensee,A9,,1999,2.6,18.2,reinforced concrete,,1.8,2023,II,2,0,9,12.31334,51.82655
+BR-DE-037538,Brücke über einen Graben/RFB Berlin,DEE01,Mildensee,A9,,1999,2.6,18.2,reinforced concrete,,1.8,2023,II,2,0,9,12.29158,51.80877
+BR-DE-037539,Brücke über die NE-Bahn/RFB Berlin,DEE01,Mildensee,A9,WiWeg.,1999,14.4,18.0,prestressed concrete,,2.4,2023,II,5,0,9,12.30915,51.82236
+BR-DE-037540,AS Dessau-Ost (Brücke über die B185)/RFB Berlin,DEE01,Mildensee,A9,B 107,2000,23.9,19.2,prestressed concrete,,2.3,2023,III,6,0,9,12.30801,51.82122
+BR-DE-037541,Brücke über die BAB A 9/,DEE01,Mildensee,L135,A 9,1999,62.6,12.8,prestressed concrete,,2.3,2023,II,1,0,9,12.29715,51.8121
+BR-DE-037542,Brücke über den Wirtschaftsweg Nr.9/RFB Berlin 2.BA,DEE01,Kleutsch,A9,WiWeg.,1998,7.1,24.0,reinforced concrete,,1.9,2023,II,0,0,9,12.2828,51.80163
+BR-DE-037543,Muldebrücke/RFB Berlin,DEE01,Kleutsch,A9,,1999,431.5,16.9,prestressed concrete,,2.7,2022,III,0,0,9,12.2804,51.79878
+BR-DE-037544,"Bachdurchlass ""Kalkgraben""/RFB Berlin 2.BA",DEE01,Kleutsch,A9,,1998,2.3,30.5,reinforced concrete,,1.8,2022,II,2,0,9,12.28344,51.80238
+BR-DE-037545,"BW 20A, Zufahrt Grundstück/RFB Dessau Westseite",DEE01,Dessau-Roßlau,B184,Gehweg,2008,10.8,11.0,reinforced concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,12.23621,51.86388
+BR-DE-037546,Schumann-Brücke/RiFa Dessau Westseite,DEE01,Dessau-Roßlau,B184,,2008,44.5,11.2,prestressed concrete,restriction for heavy traffic,2.3,2019,I,1,0,9,12.23606,51.86474
+BR-DE-037547,Fährseebrücke/Rifa Dessau Westseite,DEE01,Dessau-Roßlau,B184,,2008,32.0,10.8,prestressed concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,12.23586,51.86627
+BR-DE-037548,Prinzwiesenbrücke/Prinzwiesenbrücke Westseite,DEE01,Dessau-Roßlau,B184,,2011,68.5,13.0,prestressed concrete,,2.3,2022,I,1,0,9,12.23563,51.86881
+BR-DE-037549,Muldebrücke/Muldebrücke Westseite,DEE01,Dessau-Roßlau,B184,,2010,114.2,13.0,prestressed concrete,restriction for heavy traffic,2.4,2022,I,1,0,9,12.23555,51.87133
+BR-DE-037550,"Brücke über die Flutwiesen/Flutwiesenbrücke Rifa Dessau, Westseite",DEE01,Dessau-Roßlau,B184,,2008,76.0,11.4,prestressed concrete,restriction for heavy traffic,2.4,2019,I,3,0,9,12.2359,51.87332
+BR-DE-037551,"Elbekolkbrücke/Rifa Dessau, Westseite",DEE01,Dessau-Roßlau,B184,,2008,40.0,11.4,prestressed concrete,restriction for heavy traffic,2.4,2019,I,3,0,9,12.23769,51.8769
+BR-DE-037552,Elbebrücke Rosslau,DEE01,Dessau-Roßlau,B184,waterway,1960,287.3,15.4,steel,,2.8,2020,V,3,0,9,12.23943,51.88102
+BR-DE-037553,Brücke über die Peisker/RFB Dessau Westseite,DEE01,Dessau-Roßlau,B184,G+R,2001,118.4,13.0,prestressed concrete,,2.5,2024,II,4,0,9,12.23789,51.85962
+BR-DE-037554,Bahnhofsbrücke/Brücke,DEE01,Dessau-Roßlau,B184,,2003,82.5,29.8,steel,,2.2,2019,,8,0,9,12.23558,51.84115
+BR-DE-037555,Brücke des Friedens/,DEE01,Dessau-Roßlau,B185,,2017,84.0,24.5,composite steel and concrete,,2.0,2022,,12,0,9,12.25201,51.83369
+BR-DE-037556,Südtangentenbrücke/Überbau Süd,DEE01,Dessau-Roßlau,B185,,1998,258.0,10.4,composite steel and concrete,,2.8,2019,,3,0,9,12.2496,51.81443
+BR-DE-037557,Westtangentenbrücke/Richtungsfahrbahn Ziebigk,DEE01,Dessau-Roßlau,B184,,1999,81.6,11.8,composite steel and concrete,,2.0,2023,,1,0,9,12.21446,51.83085
+BR-DE-037558,Brücke Heinrich-Deist-Straße,DEE01,Dessau-Roßlau,B184,,2008,23.3,9.2,reinforced concrete,restriction for heavy traffic,2.0,2020,,4,0,9,12.23388,51.84024
+BR-DE-037559,Rad-/Fußweg-/Busunterführung am Wörlitzer Platz/Unterführung,DEE01,Dessau-Roßlau,B184,G,2003,8.8,50.2,reinforced concrete,,2.0,2019,II,16,0,9,12.23729,51.84066
+BR-DE-037560,Taubebrücke B 185/,DEE01,Dessau-Roßlau,B185,,2006,4.8,15.2,reinforced concrete,restriction for heavy traffic,1.8,2023,,15,0,9,12.21043,51.80946
+BR-DE-037561,Brücke über eine kommunale Straße/RFB Berlin 2. BA,DEE01,Dessau-Roßlau,A9,WiWeg.,1999,7.1,18.0,reinforced concrete,,1.9,2023,II,3,0,9,12.27241,51.78871
+BR-DE-037562,42Ü1 - Brücke über die BAB A 9/BW 42Ü1,DEE01,Dessau-Roßlau,K2050,A 9,1998,59.8,10.0,prestressed concrete,,2.4,2021,I,2,0,9,12.26954,51.78418
+BR-DE-037563,Wildpfadbrücke/RFB Berlin 2. BA,DEE01,Dessau-Roßlau,A9,,1998,4.4,20.3,reinforced concrete,,1.6,2022,II,1,0,9,12.27413,51.79121
+BR-DE-037564,spoorbrug Roßlau,DEE01,,,waterway,,,,,,,,,0,0,9,12.23671,51.88115
+BR-DE-037565,Brücke über Berliner Straße/RF Bitterfeld,DEE02,Halle (Saale),B100,G,2013,26.1,11.6,prestressed concrete,,2.4,2024,I,2,0,9,12.02588,51.50174
+BR-DE-037566,Bahnbrücke/RF Bitterfeld,DEE02,Halle (Saale),B100,,2013,41.6,11.6,prestressed concrete,,2.3,2024,I,2,0,9,12.02499,51.50184
+BR-DE-037567,Brücke über eine Gemeindestraße/RFB Halle,DEE02,Tornau,A14,G,1997,15.6,14.7,reinforced concrete,,2.4,2020,II,2,0,9,12.01477,51.53681
+BR-DE-037568,Brücke Kreuzung Zscherben/,DEE02,Halle (Saale),K2147,B 80,2020,81.0,13.0,reinforced concrete,,2.3,2025,I,8,0,9,11.88502,51.47932
+BR-DE-037569,Kleine Elsterflutbrücke/RFB Merseburg,DEE02,Halle (Saale),B91,,2016,47.0,13.4,composite steel and concrete,restriction for heavy traffic,2.4,2024,I,2,0,9,11.98354,51.42174
+BR-DE-037570,Brücke über die L 163 (Lauchstädter Str.)/RFB Eisleben,DEE02,Halle (Saale),B80,L 163,2012,31.0,14.5,composite steel and concrete,restriction for heavy traffic,2.3,2023,I,8,0,9,11.91828,51.46607
+BR-DE-037571,Elsterstrombrücke/RFB Merseburg,DEE02,Halle (Saale),B91,,2012,44.6,12.7,composite steel and concrete,,2.2,2023,I,4,0,9,11.98385,51.42281
+BR-DE-037572,Brücke über die S-Bahn/RF Eisleben,DEE02,Halle (Saale),B80,,2013,23.7,16.6,composite steel and concrete,restriction for heavy traffic,2.3,2019,I,1,0,9,11.91569,51.4671
+BR-DE-037573,Saalebrücke/RFB Merseburg,DEE02,Schkopau,B91,,2019,80.2,13.4,steel,,2.7,2024,I,7,0,9,11.97743,51.40604
+BR-DE-037574,Große Elsterflutbrücke/RFB Merseburg,DEE02,Halle (Saale),B91,,2018,93.7,13.1,composite steel and concrete,,2.3,2025,I,0,0,9,11.9828,51.41728
+BR-DE-037575,Saalebrücke/RFB Halle,DEE02,Schkopau,B91,waterway,1952,80.6,15.9,steel,,2.5,2023,III,8,0,9,11.9773,51.40597
+BR-DE-037576,Saaleflutbrücke/RFB Merseburg,DEE02,Schkopau,B91,,2008,145.0,13.2,prestressed concrete,,2.4,2022,I,0,0,9,11.98017,51.4078
+BR-DE-037577,43Ü7 neu - AS Halle-Ost - L 165 über die BAB 14/Südliches BW / RF Queis,DEE02,Halle (Saale),L165,A 14,2008,59.6,12.2,prestressed concrete,,2.4,2024,I,7,0,9,12.07727,51.47846
+BR-DE-037578,43Ü8 neu - WW Reideburg-Zwebendorf über BAB 14/Bauwerk 43Ü8,DEE02,Halle (Saale),,A 14,2008,51.6,4.5,prestressed concrete,,1.9,2024,I,1,0,9,12.06351,51.48996
+BR-DE-037579,brug Böllberg-Rabeninsel Halle,DEE02,,,waterway,,,,,,,,,10,0,9,11.94622,51.45948
+BR-DE-037580,leidingbrug Böllberg,DEE02,,,waterway,,,,,,,,,0,0,9,11.95373,51.46825
+BR-DE-037581,Peißnitzbrücke Halle,DEE02,,,waterway,,,,,,,,,3,0,9,11.95,51.49332
+BR-DE-037582,Genzner Brücke Halle,DEE02,,,waterway,,,,,,,,,4,0,9,11.95952,51.47688
+BR-DE-037583,neue Schieferbrücke Halle,DEE02,,,waterway,,,,,,,,,17,0,9,11.96051,51.48172
+BR-DE-037584,brug Halle,DEE02,,,waterway,,,,,,,,,7,0,9,11.95986,51.48047
+BR-DE-037585,brug Halle,DEE02,,,waterway,,,,,,,,,7,0,9,11.95982,51.48025
+BR-DE-037586,Giebichensteinbrücke Halle,DEE02,,,waterway,,,,,,,,,29,0,9,11.95218,51.50414
+BR-DE-037587,Forstwerderbrücke Halle,DEE02,,,waterway,,,,,,,,,0,0,9,11.95433,51.51234
+BR-DE-037588,leidingbrug Halle/Trotha,DEE02,,,waterway,,,,,,,,,0,0,9,11.93914,51.52067
+BR-DE-037589,Schleuse Planena,DEE02,,,waterway,,,,,,,,,0,0,9,11.9548,51.41641
+BR-DE-037590,Hafenbahnbrücke Halle,DEE02,,,waterway,,,,,,,,,1,0,9,11.95678,51.4714
+BR-DE-037591,Tramm-Bahn Halle,DEE02,,,waterway,,,,,,,,,17,0,9,11.96051,51.48156
+BR-DE-037592,spoorbrug Böllberg,DEE02,,,waterway,,,,,,,,,0,0,9,11.93012,51.45132
+BR-DE-037593,brug Röpzig,DEE02,,,waterway,,,,,,,,,0,0,9,11.94509,51.43525
+BR-DE-037594,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE03,Barleben,A2,WiWeg.,1999,11.3,24.3,reinforced concrete,,2.2,2023,II,2,0,9,11.647,52.20098
+BR-DE-037595,Schrotebachbrücke/RFB Hannover,DEE03,Magdeburg,A2,WiWeg.,1996,11.4,18.0,reinforced concrete,,2.2,2020,II,1,0,9,11.66038,52.20866
+BR-DE-037596,Brücke über AS Rothensee/RFB Hannover,DEE03,Magdeburg,A2,K 1170,1996,40.3,19.2,prestressed concrete,,2.5,2020,III,8,0,9,11.66574,52.21174
+BR-DE-037597,Brücke über den Elbeabstiegskanal/RFB Hannover,DEE03,Magdeburg,A2,waterway,1995,91.6,19.3,composite steel and concrete,,2.2,2024,III,0,0,9,11.67799,52.21774
+BR-DE-037598,Brücke über die Große Sülze/,DEE03,Magdeburg,B71,,2005,6.0,13.0,reinforced concrete,restriction for heavy traffic,2.2,2022,I,2,0,9,11.60397,52.16868
+BR-DE-037599,AS Kannenstieg - BW51Ü3 - Bücke über die BAB A 2/,DEE03,Ebendorf,B71,A 2,1998,53.5,13.2,prestressed concrete,,2.0,2021,II,4,0,9,11.58574,52.17787
+BR-DE-037600,51Ü4 - L 48 über BAB A 2/,DEE03,Ebendorf,L48,A 2,1999,61.1,11.0,prestressed concrete,,2.8,2023,II,0,0,9,11.57036,52.17381
+BR-DE-037601,Brücke Osterweddinger Chaussee / Magdeburger Ring,DEE03,Magdeburg,L50,B 81,1975,52.0,9.0,prestressed concrete,,3.5,2022,,2,0,9,11.56781,52.07448
+BR-DE-037602,Brücke Beyendorfer Weg / Magdeburger Ring/Wirtschaftswegbrücke,DEE03,Magdeburg,,B 81,1974,41.2,7.5,prestressed concrete,,3.2,2024,,0,0,9,11.5866,52.0809
+BR-DE-037603,AS Wanzleben - 124Ü0 - L50 über die BAB A14/Überführung der L 50,DEE03,Magdeburg,L50,A 14,1996,43.2,13.2,prestressed concrete,,2.4,2019,II,4,0,9,11.54002,52.08334
+BR-DE-037604,Brücke über die Langenweddinger Heerstraße/RFB Halle,DEE03,Magdeburg,A14,Gemeindestraße,1995,7.8,21.6,reinforced concrete,,2.3,2020,II,4,0,9,11.55107,52.07434
+BR-DE-037605,AS Sudenburg - 122Ü0 - BAB A14 über die B81/RFB Halle,DEE03,Magdeburg,A14,B 81,1996,51.1,26.2,prestressed concrete,,2.3,2019,III,6,0,9,11.55613,52.07129
+BR-DE-037606,Sülzetalbrücke/Sülzetalbrücke - RFB Halle,DEE03,Beyendorf-Sohlen,A14,,1997,196.0,14.7,prestressed concrete,,3.0,2020,III,0,0,9,11.63006,52.04432
+BR-DE-037607,brug Rothensee-Glindenberg,DEE03,,,waterway,,,,,,,,,0,0,9,11.67954,52.21617
+BR-DE-037608,brug sluis Rothensee,DEE03,,,waterway,,,,,,,,,0,0,9,11.66963,52.22385
+BR-DE-037609,spoorbrug Herrenkrug Magdeburg,DEE03,,,waterway,,,,,,,,,0,0,9,11.6668,52.14939
+BR-DE-037610,spoorbrug Magdeburg,DEE03,,,waterway,,,,,,,,,0,0,9,11.63641,52.12018
+BR-DE-037611,voet/fietsbrug Magdeburg-Herrenkrug,DEE03,,,waterway,,,,,,,,,0,0,9,11.67371,52.15434
+BR-DE-037612,südliche Jerusalembrücke Magdeburg,DEE03,,,waterway,,,,,,,,,9,0,9,11.65418,52.13669
+BR-DE-037613,Strombrücke Magdeburg,DEE03,,,waterway,,,,,,,,,7,0,9,11.64354,52.12874
+BR-DE-037614,Sternbrücke Magdeburg,DEE03,,,waterway,,,,,,,,,2,0,9,11.63658,52.11664
+BR-DE-037615,nordliche Jerusalembrücke Magdeburg,DEE03,,,waterway,,,,,,,,,8,0,9,11.65464,52.13709
+BR-DE-037616,Landgrabenbrücke,DEE04,Hoyersburg,B248,,1990,3.3,13.3,steel,,2.6,2022,II,0,0,9,11.17932,52.90127
+BR-DE-037617,"B 248 km 24,312 über Wl. Lüchower Landgraben/--",DEE04,Lübbow,B248,,1997,19.2,12.8,prestressed concrete,,2.0,2022,II,1,1,9,11.17909,52.90186
+BR-DE-037618,Katerhorster Grabenbrücke/,DEE04,Chüttlitz,,,1995,3.5,2.5,timber,,3.3,2024,,0,0,9,11.10934,52.86342
+BR-DE-037619,Brücke über Radweg BÜM Salzwedel/Brücke über Radweg Schillerstraße,DEE04,Salzwedel,B71,G+R,2005,5.6,19.3,reinforced concrete,restriction for heavy traffic,2.3,2022,I,12,0,9,11.1645,52.8519
+BR-DE-037620,Brücke über die Hoyersburgerstraße (Radweg)/Bauwerk B 71-04,DEE04,Salzwedel,B71,G+R,2007,6.8,11.0,reinforced concrete,,1.9,2024,I,0,0,9,11.1561,52.85918
+BR-DE-037621,Jeetzebrücke OU Salzwedel/,DEE04,Salzwedel,B71,,2006,22.9,11.5,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,11.152,52.85986
+BR-DE-037622,Brücke über Pagenbergstraße/Bauwerk B71-02,DEE04,Salzwedel,B71,G+R,2007,13.4,12.8,reinforced concrete,restriction for heavy traffic,2.5,2019,I,2,0,9,11.14773,52.86034
+BR-DE-037623,Neue Jeetze-Brücke/,DEE04,Kricheldorf,B248,,2002,13.6,12.5,reinforced concrete,,2.3,2020,II,3,0,9,11.17466,52.82602
+BR-DE-037624,"Brücke über DB-AG, BÜM Salzwedel, BW B248 - 02/Brücke über die DB-AG, BW B248 - 02",DEE04,Salzwedel,B71,G,2005,130.0,13.2,prestressed concrete,,2.5,2023,I,2,0,9,11.17104,52.85671
+BR-DE-037625,Brücke über einen Graben/,DEE04,Salzwedel,B248,,2005,5.5,11.5,reinforced concrete,,2.2,2022,I,1,0,9,11.17592,52.86104
+BR-DE-037626,Brücke über Graben BÜM Salzwedel/,DEE04,Salzwedel,B248,,2005,9.7,11.5,reinforced concrete,restriction for heavy traffic,2.2,2022,I,0,0,9,11.17431,52.86656
+BR-DE-037627,Brücke über einen Graben BÜM Salzwedel/,DEE04,Salzwedel,B248,,2005,7.8,11.5,reinforced concrete,restriction for heavy traffic,2.3,2022,I,1,0,9,11.1686,52.8682
+BR-DE-037628,"B 190, Brücke über den Flötgraben bei Ritzleben/",DEE04,Ritzleben,B190,,1994,9.0,14.8,reinforced concrete,,2.7,2024,II,0,0,9,11.35682,52.85362
+BR-DE-037629,Zehrengrabenbrücke/,DEE04,Höwisch,B190,,1986,4.2,8.5,reinforced concrete,,2.8,2024,II,2,1,9,11.61524,52.88344
+BR-DE-037630,Neue Hartaubrücke/,DEE04,Rohrberg,B248,,2009,10.5,11.8,reinforced concrete,,2.3,2020,I,1,0,9,11.04484,52.7092
+BR-DE-037631,Brücke über die Zichtauer Bäke bei Wiepke,DEE04,Wiepke,B71,,2022,7.4,13.3,reinforced concrete,,1.2,2022,,0,0,9,11.32442,52.60443
+BR-DE-037632,Mühlgrabenbrücke/,DEE04,Kakerbeck,B71,,1992,3.2,14.0,reinforced concrete,,2.2,2022,II,1,0,9,11.28139,52.66173
+BR-DE-037633,Moorgrabenbrücke/,DEE04,Cheinitz,B71,,1982,2.6,16.0,reinforced concrete,,2.9,2024,II,1,0,9,11.26093,52.69426
+BR-DE-037634,Brücke über die Obere Milde/,DEE04,Cheinitz,B71,,1982,2.6,17.0,reinforced concrete,,2.3,2024,II,0,0,9,11.2587,52.69744
+BR-DE-037635,Brücke über einen WW/STRAßENBRÜCKE B 71 Ü. WW,DEE04,Zienau,B71,WiWeg.,1996,8.7,13.1,reinforced concrete,,2.4,2019,II,0,0,9,11.43421,52.51849
+BR-DE-037636,Brücke über DB-AG,DEE04,Zienau,B71,,1996,77.0,14.8,prestressed concrete,,2.8,2024,II,2,0,9,11.43506,52.52153
+BR-DE-037637,Brücke über Nebenbahn,DEE04,Gardelegen,B71,,1996,68.0,14.8,prestressed concrete,,2.3,2019,II,0,0,9,11.43452,52.52367
+BR-DE-037638,Laugebachbrücke/,DEE04,Gardelegen,B71,,1996,4.6,74.4,reinforced concrete,,1.8,2019,II,0,0,9,11.43294,52.52671
+BR-DE-037639,Brücke über die Stendaler Chaussee (alte B 188)/,DEE04,Gardelegen,B71,Sonstige Straße,1996,46.0,16.3,prestressed concrete,,2.9,2019,II,1,0,9,11.43283,52.52851
+BR-DE-037640,Brücke über die B 188/Brücke über die B 188n,DEE04,Gardelegen,B71,B 71,2000,44.2,11.5,reinforced concrete,,3.0,2023,II,1,0,9,11.43266,52.53127
+BR-DE-037641,Radwegbrücke über die B 188/Radwegbrücke,DEE04,Weteritz,,B 188,1997,33.7,3.0,timber,,3.0,2024,,0,0,9,11.33625,52.5166
+BR-DE-037642,Brücke über die B71/Brücke über die B71a,DEE04,Ackendorf,B71,B 71,2000,24.3,16.2,prestressed concrete,,2.3,2023,II,0,0,9,11.37336,52.53585
+BR-DE-037643,Brücke über einen Graben,DEE04,Ackendorf,B71,,2000,3.7,35.5,reinforced concrete,,2.0,2023,II,1,0,9,11.37551,52.5371
+BR-DE-037644,Brücke über die Milde/Brücke über die Milde - BW 03,DEE04,Gardelegen,B71,,2000,16.3,16.2,prestressed concrete,,2.3,2023,II,0,0,9,11.3902,52.54131
+BR-DE-037645,Brücke über einen Radweg und Graben/Brücke ü. einen Graben und Radweg i. Z. d. B 71,DEE04,Gardelegen,B71,G+R,2000,6.6,16.2,reinforced concrete,,2.8,2023,II,0,0,9,11.39355,52.5415
+BR-DE-037646,Brücke über die L 27,DEE04,Gardelegen,B71,L 27,2000,24.8,16.2,prestressed concrete,,2.3,2023,II,1,0,9,11.41013,52.53975
+BR-DE-037647,Brücke ü. d. B 188/ Zufahrt zum Flugplatz/Brücke als Wirtschaftsweg,DEE04,Gardelegen,,B 188,2000,24.8,8.5,prestressed concrete,,3.0,2023,,0,0,9,11.35936,52.52595
+BR-DE-037648,Brücke über den Bullengraben,DEE04,Miesterhorst,B188,,1925,2.4,10.2,stone,,2.9,2019,II,1,0,9,11.14712,52.46342
+BR-DE-037649,Brücke über den Friedrichskanal,DEE04,Miesterhorst,B188,,1983,11.9,10.0,prestressed concrete,,2.7,2019,III,2,0,9,11.15846,52.46911
+BR-DE-037650,Radwegholzbrücke über den Bullengraben/RADWEGBR. Ü. D. BULLENGRABEN,DEE04,Miesterhorst,,,1996,8.0,2.5,timber,restriction for heavy traffic,3.2,2024,,0,0,9,11.14721,52.46346
+BR-DE-037651,Radwegholzbrücke über den Friedrichskanal/RADWEGBR. ÜB. D. FRIEDRICHSKANAL,DEE04,Miesterhorst,,,1996,13.0,2.5,timber,restriction for heavy traffic,2.5,2024,,2,0,9,11.15844,52.4691
+BR-DE-037652,Brücke über einen Geh-/ Radweg/,DEE04,Miesterhorst,B188,G+R,1994,4.2,12.8,reinforced concrete,,2.3,2024,II,1,0,9,11.12528,52.46945
+BR-DE-037653,Brücke über die DB-AG,DEE04,Miesterhorst,B188,G+R,1994,73.2,11.0,prestressed concrete,,2.3,2024,II,0,0,9,11.1283,52.46769
+BR-DE-037654,Ohrebrücke Taterberg,DEE04,Taterberg,B188,,1999,19.3,10.2,prestressed concrete,,2.7,2022,II,0,0,9,11.08837,52.46332
+BR-DE-037655,Brücke über den Wilhelmskanal/,DEE04,Taterberg,B188,,2001,9.9,13.2,reinforced concrete,,2.3,2019,II,1,0,9,11.10164,52.46596
+BR-DE-037656,Brücke ü. Gleise der DB-AG/,DEE04,Mieste,B188,,1994,69.5,13.1,prestressed concrete,,2.4,2023,II,0,0,9,11.19595,52.48169
+BR-DE-037657,Brücke Sichauer-Beeke/,DEE04,Mieste,B188,,1995,6.0,13.1,reinforced concrete,,2.3,2024,II,0,0,9,11.2146,52.48842
+BR-DE-037658,Brücke über B 188 östlich von Wernitz/,DEE04,Wernitz,K1112,B 188,1994,32.0,11.0,prestressed concrete,,2.3,2019,,0,0,9,11.23752,52.49099
+BR-DE-037659,Brücke über einen Graben/,DEE05,Schora,B184,,1976,2.6,15.6,reinforced concrete,,2.5,2023,II,0,0,9,12.01368,52.01482
+BR-DE-037660,Brücke über die Boner Nuthe,DEE05,Zerbst/Anhalt,B184,,1991,16.2,13.5,prestressed concrete,,2.7,2023,III,0,0,9,12.0969,51.9663
+BR-DE-037661,Brücke über einen Graben/,DEE05,Zerbst/Anhalt,B184,,1991,3.5,28.6,reinforced concrete,,2.2,2025,III,13,0,9,12.09401,51.96702
+BR-DE-037662,Brücke über die Nuthe,DEE05,Zerbst/Anhalt,B184,,1947,5.5,14.3,composite steel and concrete,,3.0,2023,III,1,0,9,12.0743,51.96779
+BR-DE-037663,Brücke über die Nuthe,DEE05,Zerbst/Anhalt,B184,,1960,4.8,20.1,reinforced concrete,,2.5,2024,III,6,0,9,12.07303,51.96833
+BR-DE-037664,Brücke über den Flutgraben,DEE05,Zerbst/Anhalt,B184,,1960,3.5,31.0,reinforced concrete,,2.5,2024,III,5,0,9,12.07012,51.97144
+BR-DE-037665,Brücke über den Steutzer Graben/BW 0081 im Zuge der B187A bei Steutz,DEE05,Steutz,B187,,2009,6.2,10.0,reinforced concrete,,2.5,2020,I,0,0,9,12.07448,51.8748
+BR-DE-037666,Brücke über den Taube-Landgraben/,DEE05,Aken (Elbe),B187,,2006,15.0,11.2,reinforced concrete,restriction for heavy traffic,2.5,2023,I,3,0,9,12.0304,51.84451
+BR-DE-037667,Ziethebrücke/,DEE05,Köthen (Anhalt),B185,,1994,14.0,13.2,reinforced concrete,,1.9,2022,II,0,0,9,11.98482,51.76138
+BR-DE-037668,Ziethebrücke,DEE05,Kleinpaschleben,B6,,2014,16.7,16.4,reinforced concrete,restriction for heavy traffic,1.9,2025,I,1,0,9,11.8744,51.77974
+BR-DE-037669,Brücke i. Z. der K2087 über die B 6N,DEE05,Kleinpaschleben,K2087,B 6,2012,30.2,10.1,reinforced concrete,,1.9,2023,,0,0,9,11.8787,51.77838
+BR-DE-037670,WW-Brücke über die B 6N,DEE05,Großpaschleben,,B 6,2011,33.3,6.0,reinforced concrete,,2.2,2022,,0,0,9,11.9162,51.75983
+BR-DE-037671,Westliche Bahnbrücke DB Bernburg-Köthen/B6N Bw 110 Westliche Bahnbrücke DB Bernburg-Köthen,DEE05,Köthen (Anhalt),B6,,2014,25.5,16.4,prestressed concrete,,2.0,2019,I,0,0,9,11.93552,51.74351
+BR-DE-037672,B 6N über neuen Radweg/B6N Bw 111 über neuen Radweg,DEE05,Köthen (Anhalt),B6,Radweg,2014,7.2,16.4,reinforced concrete,,1.4,2025,I,0,0,9,11.96958,51.73635
+BR-DE-037673,Brücke über die B 6N (BW 112Ü)/Brücke über die B 6N,DEE05,Köthen (Anhalt),K2074,B 6,2014,19.0,12.3,reinforced concrete,,2.2,2025,,3,0,9,11.98025,51.73533
+BR-DE-037674,Östliche Bahnbrücke DB Halle-Magdeburg - BW 113A/Östliche Bahnbrücke DB Halle-Magdeburg,DEE05,Köthen (Anhalt),B6,,2013,68.0,16.4,composite steel and concrete,restriction for heavy traffic,2.4,2019,I,1,0,9,11.99704,51.73284
+BR-DE-037675,Brücke im Zuge der K 2080 über die B 6N (119 Ü-1)/,DEE05,Meilendorf,,B 6,2018,25.2,10.1,reinforced concrete,,2.0,2024,,0,0,9,12.10069,51.71313
+BR-DE-037676,Kreuzungsbauwerk B 6N / B 183 / B 185 (BW 114A)/Kreuzungsbauwerk B 6N / B 183 / B 185,DEE05,Köthen (Anhalt),B6,B 183,2014,25.8,16.4,prestressed concrete,,2.3,2025,I,4,0,9,12.00707,51.73378
+BR-DE-037677,Brücke i. Z. der B 6N über die A 9/,DEE05,Thurland,B6,A 9,2017,63.5,16.4,steel,,1.9,2022,I,3,0,9,12.21222,51.70762
+BR-DE-037678,Brücke Hinsdorfer Straße über die B 6N (120Ü)/,DEE05,Tornau vor der Heide,,B 6,2018,24.7,4.5,reinforced concrete,,2.0,2024,,0,0,9,12.1662,51.70827
+BR-DE-037679,Muldeflutbrücke/RFB Berlin,DEE05,Dessau-Roßlau,A9,,1999,154.0,16.9,prestressed concrete,,2.5,2022,III,3,0,9,12.27593,51.79342
+BR-DE-037680,Brücke über den Taube-Graben/RFB Berlin 2. BA,DEE05,Dessau-Roßlau,A9,,1999,6.4,18.0,reinforced concrete,,1.9,2023,II,2,0,9,12.26561,51.78038
+BR-DE-037681,Brücke über den Klingborngraben/RFB Berlin 2. BA,DEE05,Dessau-Roßlau,A9,WiWeg.,1999,10.1,18.0,reinforced concrete,,1.9,2023,II,1,0,9,12.25895,51.7765
+BR-DE-037682,Brücke über die DB-AG/RFB Berlin 2. BA,DEE05,Dessau-Roßlau,A9,WiWeg.,1999,30.0,18.0,prestressed concrete,,2.5,2022,III,1,0,9,12.24725,51.77024
+BR-DE-037683,45Ü1 - AS Dessau Süd - B184 über die BAB A9/,DEE05,Lingenau,B184,A 9,1998,72.7,16.5,composite steel and concrete,,3.0,2022,II,13,0,9,12.22756,51.7519
+BR-DE-037684,Überführung eines Feldweges/,DEE05,Lingenau,,A 9,1938,75.8,8.2,steel,,2.4,2019,III,2,0,9,12.21664,51.7309
+BR-DE-037685,Brücke über die BAB A 9/,DEE05,Thurland,L136,A 9,1937,75.8,10.2,steel,,2.9,2020,III,1,0,9,12.21427,51.7184
+BR-DE-037686,Brücke über die DB-AG/BW 0046 Brücke über die Strecke der DB AG/ELS,DEE05,Burgkemnitz,B100,,2016,53.8,13.0,prestressed concrete,,1.5,2021,I,0,0,9,12.42274,51.69954
+BR-DE-037687,Brücke über die Fuhne,DEE05,Radegast,B183,,1997,13.5,13.1,reinforced concrete,,2.4,2020,II,1,0,9,12.09721,51.64911
+BR-DE-037688,Fussgängerunterführung,DEE05,Bitterfeld-Wolfen,B183,G+R,1975,8.0,18.7,prestressed concrete,,2.0,2020,III,2,0,9,12.30658,51.62534
+BR-DE-037689,Säurekreuzung Bitterfeld/,DEE05,Sandersdorf,B183,,1995,7.1,21.0,prestressed concrete,,2.8,2019,II,7,0,9,12.28319,51.62382
+BR-DE-037690,Brücke über die DBAG/,DEE05,Bitterfeld-Wolfen,B183,WiWeg.,2003,19.8,13.0,prestressed concrete,,2.3,2020,II,1,0,9,12.27844,51.63529
+BR-DE-037691,Brücke über einen WW/,DEE05,Bitterfeld-Wolfen,B183,WiWeg.,2003,13.8,11.5,reinforced concrete,,2.4,2020,II,1,0,9,12.25184,51.64446
+BR-DE-037692,Brücke über die DB-AG/BW 0161 Überführung der B184 über die Bahn(RBB),DEE05,Bitterfeld-Wolfen,B184,,2010,15.0,15.0,reinforced concrete,,2.4,2021,I,2,0,9,12.27963,51.63904
+BR-DE-037693,Leinebrücke/,DEE05,Bitterfeld-Wolfen,B100,,1996,26.5,18.5,reinforced concrete,,2.5,2024,II,3,0,9,12.3299,51.62769
+BR-DE-037694,Brücke über einen WW/,DEE05,Thalheim,B183,WiWeg.,1997,8.0,13.1,reinforced concrete,,2.3,2020,II,0,0,9,12.21935,51.63866
+BR-DE-037695,BW 49Ü3 - AS Wolfen - B 183 über die BAB A 9/,DEE05,Rödgen,B183,A 9,1997,54.0,16.6,prestressed concrete,,2.4,2020,II,6,0,9,12.19688,51.6355
+BR-DE-037696,Brücke über die Planstraße A/,DEE05,Rödgen,B183,Gemeindestraße,1997,11.5,13.1,reinforced concrete,,2.4,2020,II,0,0,9,12.19113,51.63581
+BR-DE-037697,Brücke über die L 140/RFB Berlin,DEE05,Salzfurtkapelle,A9,L 140,1994,11.9,19.0,reinforced concrete,,2.7,2024,II,2,0,9,12.2101,51.69643
+BR-DE-037698,Fuhnebrücke/RFB Berlin,DEE05,Salzfurtkapelle,A9,,1994,15.0,18.8,stone,,2.4,2024,II,0,0,9,12.20842,51.68759
+BR-DE-037699,Brödelgrabenbrücke/RFB Berlin,DEE05,Reuden,A9,,1995,5.6,19.3,stone,restriction for heavy traffic,1.8,2024,II,3,0,9,12.20667,51.67837
+BR-DE-037700,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE05,Zschepkau,A9,WiWeg.,1995,9.8,19.0,reinforced concrete,,2.4,2024,II,0,0,9,12.20479,51.66842
+BR-DE-037701,Brücke über die DB-AG und die K 2069/Richtungsfahrbahn Berlin,DEE05,Großzöberitz,A9,K 2069 T,2004,40.0,18.0,prestressed concrete,,2.2,2022,III,0,0,9,12.19224,51.62428
+BR-DE-037702,50Ü1 - Brücke über die BAB A 9/,DEE05,Großzöberitz,K2058,A 9,2003,52.1,10.0,prestressed concrete,,2.4,2020,I,1,0,9,12.18787,51.61373
+BR-DE-037703,Brücke über die BAB A 9 BW 49Ü1/,DEE05,Zschepkau,K2056,A 9,1937,75.8,9.2,steel,,2.3,2019,III,3,1,9,12.20242,51.65592
+BR-DE-037704,49Ü2 - Brücke über die BAB A 9/,DEE05,Rödgen,K2055,A 9,1937,75.8,9.2,steel,restriction for heavy traffic,2.8,2020,III,3,1,9,12.20028,51.64543
+BR-DE-037705,Brücke über die DB-AG Zörbiger Überbau/,DEE05,Bitterfeld-Wolfen,B183,,1999,137.4,13.5,prestressed concrete,,2.4,2021,II,0,0,9,12.31747,51.62732
+BR-DE-037706,Brücke über ehemalige Gleise/,DEE05,Bitterfeld-Wolfen,B184,,1900,12.8,14.3,stone,restriction for heavy traffic,3.0,2020,II,2,0,9,12.29978,51.60974
+BR-DE-037707,Fuhnebrücke,DEE05,Bitterfeld-Wolfen,B184,,1880,3.2,15.4,reinforced concrete,,2.7,2020,II,4,0,9,12.27581,51.67002
+BR-DE-037708,Brücke über die DB-AG Brehnaer Überbau/Brehnaer Überbau,DEE05,Bitterfeld-Wolfen,B100,,1999,92.0,14.2,prestressed concrete,,2.8,2020,II,2,0,9,12.31566,51.61634
+BR-DE-037709,Überführung eines Hauptwirtschaftsweges,DEE05,Glebitzsch,,A 9,2004,61.4,6.0,prestressed concrete,,2.8,2021,II,3,0,9,12.18302,51.59956
+BR-DE-037710,Brücke über den Schmerzbach/Linker Teil (Anbau neben Straße / Radweg ),DEE05,Gossa,B100,,1800,3.4,10.3,stone,,3.5,2020,II,1,0,9,12.44469,51.67125
+BR-DE-037711,Einlaufbauwerk des Muldenstausees/Rad- und Fußwegbrücke Pouch,DEE05,Pouch,B100,,1996,453.5,2.5,steel,restriction for heavy traffic,3.5,2023,III,1,0,9,12.41891,51.62106
+BR-DE-037712,Hamco-Rohr über den Flutungskanal/Flutungskanal bei Mühlbeck,DEE05,Friedersdorf,B100,,1997,4.5,20.0,steel,,2.3,2022,II,2,0,9,12.35749,51.63869
+BR-DE-037713,Wilddurchlass unter ehem. Kohlebahnbrücke/BW0120,DEE05,Roitzsch,B184,,2011,4.2,56.0,steel,,1.9,2022,I,0,0,9,12.28292,51.58211
+BR-DE-037714,Brücke über die Regionalbahn/Regionalbahnbrücke,DEE05,Bitterfeld-Wolfen,B100,,1996,9.1,52.9,reinforced concrete,,2.7,2019,II,8,0,9,12.28021,51.59805
+BR-DE-037715,Brücke über ein ehemaliges Gleis/,DEE05,Zscherndorf,B100,,1927,12.9,31.9,reinforced concrete,,3.0,2020,III,1,0,9,12.27426,51.59485
+BR-DE-037716,Brücke über die DB-AG/Brücke über die DB Halle-Berlin,DEE05,Brehna,B183,,1999,55.0,11.0,prestressed concrete,,2.5,2024,II,0,0,9,12.22895,51.55722
+BR-DE-037717,Strengbachbrücke,DEE05,Brehna,B183,,2000,6.6,11.0,reinforced concrete,,2.3,2022,II,0,0,9,12.22673,51.56204
+BR-DE-037718,Überführung eines WW/,DEE05,Brehna,,B 183 A,1999,35.0,6.0,prestressed concrete,,1.5,2024,,1,0,9,12.22547,51.56526
+BR-DE-037719,"B 100 OU Brehna, BW 9 - AS Brehna Ost/BW 9 - AS Brehna Ost",DEE05,Brehna,B183,B 100,2004,35.4,11.5,prestressed concrete,restriction for heavy traffic,2.4,2022,I,2,0,9,12.22223,51.56839
+BR-DE-037720,Brücke über die K 2060/südlicher Überbau,DEE05,Brehna,B100,K 2060,2004,11.6,10.4,reinforced concrete,,2.3,2023,I,7,0,9,12.20512,51.56765
+BR-DE-037721,Gemeindewegbrücke über die B 100/,DEE05,Brehna,,B 100,2004,43.5,11.5,prestressed concrete,,2.2,2023,,1,0,9,12.19616,51.56411
+BR-DE-037722,"B 100 ü. A 9-Zubringer Richtg. Berlin,OU Brehna BW 3/RFB Bitterfeld",DEE05,Brehna,B100,A 9 (Ast),2005,38.2,14.2,composite steel and concrete,,2.2,2022,I,10,0,9,12.1899,51.55672
+BR-DE-037723,50Ü5a - AS Halle - B 100 über BAB A 9/RFB Bitterfeld,DEE05,Brehna,B100,A 9,2005,92.1,14.0,prestressed concrete,restriction for heavy traffic,2.3,2022,I,3,0,9,12.18802,51.55539
+BR-DE-037724,Brücke BW 1 im Zuge eines WW über die B 100/,DEE05,Landsberg,,B 100,2006,51.0,4.5,prestressed concrete,,3.0,2023,,1,0,9,12.18012,51.54801
+BR-DE-037725,Radwegbrücke über die BAB A 9/BW 7,DEE05,Brehna,,A 9,2009,82.5,4.0,steel,restriction for heavy traffic,2.3,2023,,3,0,9,12.18957,51.55118
+BR-DE-037726,50Ü4 - Brücke über die BAB A 9/,DEE05,Beyersdorf,K2056,A 9,2003,52.5,10.0,prestressed concrete,,2.4,2020,I,4,0,9,12.18544,51.59176
+BR-DE-037727,50Ü5 neu - GVS Quetzdölsdorf-Brehna über BAB A9/50Ü5,DEE05,Brehna,,A 9,2005,56.9,10.5,prestressed concrete,restriction for heavy traffic,2.3,2021,I,1,0,9,12.18851,51.56632
+BR-DE-037728,Überflieger B100-A 9 (Halle-Berlin) incl. Stützwand/Überflieger,DEE05,Brehna,A9,A 9,2005,87.3,13.2,prestressed concrete,,2.0,2022,I,3,0,9,12.18859,51.55383
+BR-DE-037729,Brücke über Bahnstrecke Halle - Berlin/RFB Berlin,DEE05,Brehna,A9,WiWeg.,1998,34.5,18.2,prestressed concrete,,2.7,2021,III,2,0,9,12.19266,51.54291
+BR-DE-037730,Brücke über die Elbe/Vorlandbrücke Ost,DEE06,Tangermünde,B188,,2001,1090.0,14.6,prestressed concrete,,2.3,2024,II,1,0,9,11.99279,52.5619
+BR-DE-037731,Radwegbrücke neben BW-ASB 3538613/Radwegebrücke,DEE06,Blockdamm,,,2015,5.5,5.3,reinforced concrete,,2.2,2019,,0,0,9,12.11039,52.44839
+BR-DE-037732,Radwegbrücke neben BW-ASB 3538614/,DEE06,Redekin,,,2015,5.5,2.9,reinforced concrete,,2.3,2019,,1,0,9,12.08542,52.4643
+BR-DE-037733,Brücke über die DB AG/RFB Burg,DEE06,Genthin,B1,,1996,14.6,11.1,prestressed concrete,,2.8,2019,II,0,0,9,12.14178,52.40384
+BR-DE-037734,Mühlgrabenbrücke/RFB Burg/Magdeburg,DEE06,Genthin,B1,,1998,26.2,10.0,prestressed concrete,,2.9,2021,II,1,0,9,12.14322,52.40527
+BR-DE-037735,Brücke über den Seedorfer Abzugsgraben/,DEE06,Blockdamm,B107,,2006,5.6,11.5,reinforced concrete,restriction for heavy traffic,2.7,2023,I,0,0,9,12.11041,52.44838
+BR-DE-037736,Schaugrabenbrücke/,DEE06,Redekin,B107,,2006,5.6,11.5,reinforced concrete,restriction for heavy traffic,2.7,2023,I,1,0,9,12.08542,52.4643
+BR-DE-037737,Parchener Bachbrücke/,DEE06,Parchen,B1,,1989,8.7,11.2,reinforced concrete,,2.7,2023,II,1,0,9,12.08439,52.35389
+BR-DE-037738,Tuchheimer-Bachbrücke/,DEE06,Dretzel,B107,,1953,8.0,8.3,composite steel and concrete,,2.8,2023,III,2,0,9,12.13581,52.31387
+BR-DE-037739,Parchener-Hauptkanalbrücke/,DEE06,Fienerode,B107,,1990,11.0,10.6,prestressed concrete,,2.3,2023,III,1,1,9,12.16167,52.34909
+BR-DE-037740,Brücke über den Hohlweg/,DEE06,Schermen,B1,G,1998,13.1,13.1,reinforced concrete,,2.3,2021,II,1,0,9,11.82269,52.22784
+BR-DE-037741,Brücke über den Tinzelweg/,DEE06,Schermen,,B 1,1998,13.3,9.0,reinforced concrete,,2.5,2021,,0,0,9,11.82388,52.23256
+BR-DE-037742,Brücke über die Beeke/,DEE06,Möser,B1,,1997,6.0,15.2,reinforced concrete,,2.7,2021,II,7,0,9,11.80253,52.22189
+BR-DE-037743,43Ü3 - Brücke über die BAB A 2 (AS Lostau)/,DEE06,Hohenwarthe,L52,A 2,1997,54.3,10.0,prestressed concrete,,2.5,2020,III,9,0,9,11.71785,52.22234
+BR-DE-037744,HWW-Brücke über die BAB A 2/,DEE06,Hohenwarthe,,A 2,1995,53.2,6.0,prestressed concrete,,2.3,2020,II,2,0,9,11.73728,52.22449
+BR-DE-037745,HWW-Brücke über die BAB A 2/,DEE06,Möser,,A 2,1996,53.2,6.0,prestressed concrete,,2.4,2020,II,1,1,9,11.75997,52.22862
+BR-DE-037746,Brücke über die DB AG/RFB Hannover,DEE06,Schermen,A2,,1997,30.0,17.9,prestressed concrete,,2.3,2021,III,1,0,9,11.79295,52.22768
+BR-DE-037747,Brücke über die Beeke/RFB Hannover,DEE06,Schermen,A2,,1998,19.2,17.9,prestressed concrete,,2.0,2021,II,4,2,9,11.79982,52.22725
+BR-DE-037748,40Ü1 - AS Burg Zentrum/,DEE06,Schermen,B1,A 2,1997,52.3,16.6,prestressed concrete,,2.3,2020,III,3,0,9,11.82183,52.22584
+BR-DE-037749,Hohlwegbrücke/RFB Hannover,DEE06,Schermen,A2,G+R,1997,13.6,17.6,reinforced concrete,,2.2,2021,II,8,0,9,11.82608,52.22558
+BR-DE-037750,Brücke über die B1 alt/RFB Hannover,DEE06,Schermen,A2,Sonstige Straße,1998,17.2,18.0,prestressed concrete,,2.2,2021,II,1,0,9,11.80775,52.22674
+BR-DE-037751,Wildwechsel über die BAB A2/westlicher Überbau,DEE06,Möser,,A 2,1998,54.2,20.0,prestressed concrete,,2.0,2021,III,9,0,9,11.77454,52.22886
+BR-DE-037752,Brücke über Bundeswehr Anschlussgleis/Straßenbrücke,DEE06,Burg,B246,,1939,5.8,12.8,reinforced concrete,,2.9,2024,II,3,0,9,11.87099,52.2523
+BR-DE-037753,Brücke über Bundeswehr Anschlußgleis/,DEE06,Burg,B1,,1940,5.8,13.0,reinforced concrete,,3.5,2023,III,3,1,9,11.83674,52.25262
+BR-DE-037754,Ihlebrücke/,DEE06,Burg,B1,G+R,1979,17.7,12.8,reinforced concrete,,2.8,2022,II,0,0,9,11.86877,52.27084
+BR-DE-037755,Brücke über einen HWW/RFB Hannover,DEE06,Pietzpuhl,A2,WiWeg.,1997,17.0,18.0,reinforced concrete,,2.3,2021,II,4,1,9,11.85025,52.22766
+BR-DE-037756,AS Burg-Ost (A2 über die B246)/RFB Hannover,DEE06,Madel,A2,B 246 A,1996,15.0,18.9,reinforced concrete,,2.3,2019,II,2,0,9,11.89235,52.23264
+BR-DE-037757,HWW-Brücke über die BAB A 2/,DEE06,Madel,,A 2,1995,54.2,6.0,prestressed concrete,,2.3,2024,II,4,0,9,11.9229,52.23437
+BR-DE-037758,Brücke Stegelitzerweg über die BAB A 2/BW 37-Ü1,DEE06,Grabow,,A 2,1995,58.9,6.0,prestressed concrete,,2.0,2019,II,2,0,9,11.94535,52.23498
+BR-DE-037759,Brücke über den Kammerforthgraben/BW 37 - RFB Hannover (nördliches Teilbauwerk),DEE06,Grabow,A2,,1997,20.9,18.0,prestressed concrete,,2.4,2024,III,2,0,9,11.95093,52.23513
+BR-DE-037760,Brücke i. Z. der BAB A2 über den Ihlegraben/RFB Hannover (nördliches Teilbauwerk),DEE06,Grabow,A2,,1997,20.9,18.0,prestressed concrete,,2.0,2024,III,3,1,9,11.95254,52.23517
+BR-DE-037761,Brücke i. Z. des Jürgenmühlenweg über die BAB A 2/BW 35-Ü6,DEE06,Grabow,,A 2,1995,55.8,6.0,prestressed concrete,,2.3,2024,II,6,0,9,11.95559,52.23526
+BR-DE-037762,Brücke i. Z. der K6 über die BAB A2/BW 35-Ü5,DEE06,Grabow,K1006,A 2,1995,54.2,11.8,prestressed concrete,,2.5,2024,II,11,2,9,11.97041,52.23566
+BR-DE-037763,Brücke Kähnertscherweg über die BAB A 2/BW 35-Ü3,DEE06,Kähnert,,A 2,1993,58.0,6.0,prestressed concrete,,2.2,2022,II,4,0,9,11.9992,52.23505
+BR-DE-037764,Brücke Stresowerweg über die BAB A 2/BW 35Ü2,DEE06,Kähnert,,A 2,1996,54.2,6.0,prestressed concrete,,2.0,2019,II,4,0,9,12.01285,52.23445
+BR-DE-037765,35Ü1 - Brücke i. Z. d. K1012 über die BAB A2/,DEE06,Theeßen,K1012,A 2,1995,56.8,9.5,prestressed concrete,,2.5,2024,II,0,0,9,12.04517,52.23302
+BR-DE-037766,BW 35 - Brücke über die L 52 - AS Theeßen/RFB Hannover,DEE06,Küsel,A2,L 52,1997,20.2,18.0,prestressed concrete,,2.4,2019,III,8,0,9,12.06555,52.23379
+BR-DE-037767,Bache Brücke/RFB Hannover,DEE06,Küsel,A2,,1998,7.6,18.0,reinforced concrete,,2.2,2021,II,2,1,9,12.07682,52.23523
+BR-DE-037768,Brücke Krüssauerweg über die BAB A2/BW 33-Ü3,DEE06,Küsel,,A 2,1996,66.3,6.0,prestressed concrete,,2.3,2019,II,3,0,9,12.08507,52.23628
+BR-DE-037769,HWW-Brücke über die BAB A 2/,DEE06,Küsel,,A 2,1995,54.5,6.0,prestressed concrete,,2.5,2024,II,3,0,9,12.09788,52.23792
+BR-DE-037770,Wüstenjerichower Bachbrücke/RFB Hannover,DEE06,Ringelsdorf,A2,,1998,5.9,18.0,reinforced concrete,,2.2,2021,II,2,0,9,12.12308,52.24113
+BR-DE-037771,Drewitzer Bachbrücke/RFB Hannover,DEE06,Ringelsdorf,A2,,1998,23.3,18.0,prestressed concrete,,2.3,2021,III,3,1,9,12.13751,52.24297
+BR-DE-037772,Brücke Ringelsdorferweg über die BAB A 2/BW 31Ü3,DEE06,Ringelsdorf,,A 2,1994,57.6,6.0,prestressed concrete,,2.3,2023,II,6,1,9,12.14523,52.24395
+BR-DE-037773,Brücke über den Kietzer Bach/,DEE06,Tucheim,B107,,2002,4.8,11.2,reinforced concrete,,2.1,2019,II,1,0,9,12.18915,52.28958
+BR-DE-037774,Große Mühlbachbrücke/,DEE06,Tucheim,B107,,1993,9.9,11.3,reinforced concrete,,2.0,2023,II,2,0,9,12.18016,52.29102
+BR-DE-037775,31Ü2 - Brücke über die BAB A 2/BW 31Ü2,DEE06,Reesdorf,K1212,A 2,1998,65.8,10.5,prestressed concrete,restriction for heavy traffic,2.4,2020,I,5,0,9,12.1691,52.24698
+BR-DE-037776,Überführung Triftweg über die BAB A 2/BW 31 Ü1,DEE06,Reesdorf,,A 2,1996,54.2,6.0,prestressed concrete,,2.3,2019,II,1,0,9,12.18098,52.24848
+BR-DE-037777,Gloinebrücke/RFB Hannover,DEE06,Reesdorf,A2,,1998,6.4,18.0,reinforced concrete,,2.3,2021,II,2,0,9,12.18453,52.24894
+BR-DE-037778,Dreibachbrücke/RFB Hannover,DEE06,Reesdorf,A2,,1998,6.5,18.0,reinforced concrete,,2.3,2021,II,3,0,9,12.19415,52.25016
+BR-DE-037779,Tuchheimerweg-Brücke/RFB Hannover,DEE06,Schopsdorf,A2,WiWeg.,1998,13.2,18.0,reinforced concrete,,2.2,2021,II,2,0,9,12.21214,52.25238
+BR-DE-037780,Schopsdorferweg-Brücke/RFB Hannover,DEE06,Schopsdorf,A2,WiWeg.,1998,8.3,18.0,reinforced concrete,,2.0,2021,II,2,0,9,12.22549,52.25188
+BR-DE-037781,Paplitzweg-Brücke/RFB Hannover,DEE06,Schopsdorf,A2,WiWeg.,1998,12.7,18.0,reinforced concrete,,2.4,2021,II,1,0,9,12.24127,52.25049
+BR-DE-037782,Brücke über die Polstriene/,DEE06,Königsborn,B246,,1962,5.0,11.6,reinforced concrete,,2.2,2024,II,1,0,9,11.76827,52.1356
+BR-DE-037783,Elbe-Umflut-Kanalbrücke/Richtung Magdeburg,DEE06,Heyrothsberge,B1,,2010,415.0,12.8,prestressed concrete,restriction for heavy traffic,2.3,2020,I,1,0,9,11.72618,52.13655
+BR-DE-037784,Bullengrabenbrücke/Teilbauwerk West,DEE06,Gerwisch,B1,,1968,19.3,9.7,reinforced concrete,,3.0,2023,II,0,0,9,11.74212,52.16802
+BR-DE-037785,Mühlgrabenbrücke/,DEE06,Körbelitz,B1,,1967,5.7,11.8,reinforced concrete,,2.8,2023,II,0,0,9,11.76379,52.18846
+BR-DE-037786,Ehle-Freigraben-Brücke/,DEE06,Möckern,B246,,1928,9.6,7.8,composite steel and concrete,,3.0,2023,III,0,0,9,11.95647,52.13417
+BR-DE-037787,Fließgrabenbrücke/,DEE06,Zeddenick,B246,,1998,2.2,13.1,reinforced concrete,,1.9,2021,II,0,0,9,11.88881,52.13068
+BR-DE-037788,Neue Ehlebrücke/,DEE06,Vehlitz,B246,,2001,11.6,11.8,reinforced concrete,,2.2,2024,II,0,0,9,11.88499,52.10924
+BR-DE-037789,Neue Ehlebrücke/,DEE06,Möckern,B246,,1995,3.2,20.0,reinforced concrete,,2.4,2023,II,2,0,9,11.95235,52.13792
+BR-DE-037790,Brücke über einen Graben/,DEE06,Zeppernick,B246,,1958,4.8,10.3,composite steel and concrete,,2.5,2023,II,0,0,9,12.0198,52.12447
+BR-DE-037791,Brücke über den Ehle-Freigraben/,DEE06,Loburg,B246,,2001,11.1,13.2,reinforced concrete,,2.5,2024,II,0,0,9,12.06651,52.11576
+BR-DE-037792,Ehlebrücke (Schillerbrücke)/,DEE06,Gommern,B246,,1963,11.5,11.4,reinforced concrete,,2.9,2023,II,3,0,9,11.82308,52.07211
+BR-DE-037793,Klietzengrabenbrücke/,DEE06,Gommern,B184,,2006,3.4,36.2,reinforced concrete,,1.4,2023,I,0,0,9,11.81795,52.08591
+BR-DE-037794,Bahnbrücke Gommern/BW 02A - OU Gommern,DEE06,Gommern,B184,,2007,69.0,11.5,composite steel and concrete,restriction for heavy traffic,2.0,2018,I,0,0,9,11.82028,52.08553
+BR-DE-037795,Grabenbrücke Gommern,DEE06,Klein Gommern,B184,,2006,3.3,14.9,reinforced concrete,,1.3,2023,I,0,0,9,11.84669,52.08012
+BR-DE-037796,WW-Brücke (WW 6) über die B 184,DEE06,Dannigkow,,B 184,2006,30.3,6.0,reinforced concrete,,2.3,2023,,0,0,9,11.86234,52.07692
+BR-DE-037797,Ehlebrücke Dannigkow/BW 5 - Brücke i. Z. der B184n über die Ehle,DEE06,Dannigkow,B184,,2006,68.5,11.5,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,11.87468,52.07532
+BR-DE-037798,Grabenbrücke Dannigkow/,DEE06,Dannigkow,B184,,2006,4.8,14.6,reinforced concrete,,2.4,2023,I,0,0,9,11.88518,52.06883
+BR-DE-037799,brug Neuderben,DEE06,,,waterway,,,,,,,,,0,0,9,11.9933,52.39052
+BR-DE-037800,voetbrug sluis Parey,DEE06,,,waterway,,,,,,,,,0,0,9,11.97883,52.40333
+BR-DE-037801,spoorbrug Derben,DEE06,,,waterway,,,,,,,,,0,0,9,11.999,52.38963
+BR-DE-037802,brug sluis Niegripp,DEE06,,,waterway,,,,,,,,,1,0,9,11.74168,52.24876
+BR-DE-037803,brug Parey Werderbrücke,DEE06,,,waterway,,,,,,,,,0,0,9,11.99969,52.38434
+BR-DE-037804,spoorbrug Güsen-Jerichow,DEE06,,,waterway,,,,,,,,,0,0,9,11.97072,52.35261
+BR-DE-037805,brug Güsen,DEE06,,,waterway,,,,,,,,,1,0,9,11.98081,52.35906
+BR-DE-037806,brug sluis Zerben,DEE06,,,waterway,,,,,,,,,1,0,9,11.9642,52.34663
+BR-DE-037807,brug Ihleburg,DEE06,,,waterway,,,,,,,,,0,0,9,11.94253,52.32885
+BR-DE-037808,brug Genthin,DEE06,,,waterway,,,,,,,,,2,0,9,12.15307,52.41019
+BR-DE-037809,voetbrug Genthin (Henkelwerke),DEE06,,,waterway,,,,,,,,,0,0,9,12.16461,52.41076
+BR-DE-037810,spoorbrug Genthin-Jerichow,DEE06,,,waterway,,,,,,,,,0,0,9,12.17693,52.40964
+BR-DE-037811,Friedensbrücke Genthin,DEE06,,,waterway,,,,,,,,,0,0,9,12.17968,52.40841
+BR-DE-037812,brug Parchau,DEE06,,,waterway,,,,,,,,,2,0,9,11.87429,52.30577
+BR-DE-037813,brug Schartau-Detershagen,DEE06,,,waterway,,,,,,,,,1,0,9,11.7997,52.2661
+BR-DE-037814,brug Blumenthal,DEE06,,,waterway,,,,,,,,,0,0,9,11.84777,52.28183
+BR-DE-037815,brug Burg,DEE06,,,waterway,,,,,,,,,2,0,9,11.82567,52.27556
+BR-DE-037816,brug Niegripp-Detershagen,DEE06,,,waterway,,,,,,,,,0,0,9,11.77494,52.2556
+BR-DE-037817,brug Mühlenweg,DEE06,,,waterway,,,,,,,,,0,0,9,11.75821,52.24966
+BR-DE-037818,brug Kade,DEE06,,,waterway,,,,,,,,,0,0,9,12.28405,52.39673
+BR-DE-037819,Amtsbrücke,DEE06,,,waterway,,,,,,,,,0,0,9,12.13728,52.41511
+BR-DE-037820,brug sluis Hohenwarthe,DEE06,,,waterway,,,,,,,,,0,0,9,11.74078,52.24222
+BR-DE-037821,brug Hohenwarthe-Niegripp,DEE06,,,waterway,,,,,,,,,1,0,9,11.72851,52.23657
+BR-DE-037822,Brücke über die Mühlenaller/,DEE07,Oebisfelde,B188,,2010,71.5,11.6,prestressed concrete,restriction for heavy traffic,2.8,2021,I,1,1,9,10.96327,52.43528
+BR-DE-037823,Aller-Entlastungskanalbrücke OU Oebisfelde/,DEE07,Oebisfelde,B188,,2010,12.0,11.6,reinforced concrete,restriction for heavy traffic,1.9,2021,I,0,0,9,10.96588,52.43678
+BR-DE-037824,Haubegrabenbrücke OU Oebisfelde/,DEE07,Oebisfelde,B188,,2010,8.0,11.5,reinforced concrete,,2.2,2021,I,0,0,9,10.98757,52.44614
+BR-DE-037825,Brücke über den Haubegraben/,DEE07,Niendorf,B188,,2018,13.8,11.6,reinforced concrete,,1.3,2023,I,1,1,9,11.04075,52.4514
+BR-DE-037826,Wirtschaftswegbrücke über die B 188/,DEE07,Bergfriede,,B 188,2019,23.0,8.6,reinforced concrete,,1.9,2025,,0,0,9,11.0541,52.45402
+BR-DE-037827,Brücke über den Allerkanal/,DEE07,Bergfriede,B188,,2020,19.1,11.6,reinforced concrete,,1.2,2021,,0,0,9,11.05494,52.45419
+BR-DE-037828,Brücke über einen Wirtschaftsweg/,DEE07,Bergfriede,B188,WiWeg.,2020,6.3,11.6,reinforced concrete,,1.8,2021,,0,0,9,11.07112,52.45718
+BR-DE-037829,Brücke über den Mittellandkanal/,DEE07,Bergfriede,B188,,2020,117.0,11.6,composite steel and concrete,,1.8,2021,,0,0,9,11.07293,52.45754
+BR-DE-037830,Brücke über den Mittelgraben/,DEE07,Bergfriede,B188,,2020,13.4,16.6,reinforced concrete,,1.4,2025,,2,0,9,11.07913,52.45974
+BR-DE-037831,BW 19Ü - WW-Brücke über A 14N/BW 19Ü - im Zuge Verbindungsweges W05 über BAB 14,DEE07,Dolle,,A 14,2020,38.1,8.6,composite steel and concrete,,1.5,2025,I,0,0,9,11.64142,52.40957
+BR-DE-037832,"BW 20A - Brücke über Dollgraben/BW 20A, A 14N über Dollgrabenniederung, Rifa Süd",DEE07,Dolle,A14,,2020,96.3,15.1,prestressed concrete,,1.9,2021,I,0,0,9,11.64441,52.41736
+BR-DE-037833,BW 18.1Ü-AS Burgstall über die BAB 14/BW 18.1Ü - Brücke Zu- und Abfahrt zur AS Burgstall,DEE07,Dolle,,A 14,2018,42.8,11.5,composite steel and concrete,,2.0,2024,I,0,0,9,11.63794,52.40411
+BR-DE-037834,BW 22Ü/BW 22Ü - Brücke im Zuge der L31 über die BAB 14,DEE07,Dolle,L31,A 14,2020,43.2,11.5,steel,,1.5,2025,I,0,0,9,11.64478,52.41902
+BR-DE-037835,BW 22.2A im Zuge der BAB 14 über einen Fahrweg/RFB Magdeburg,DEE07,Dolle,A14,,2020,6.4,15.1,reinforced concrete,,2.0,2021,I,0,0,9,11.64525,52.42699
+BR-DE-037836,Heidewassergrabenbrücke/,DEE07,Neuenhofe,B71,,1992,3.3,19.0,reinforced concrete,,2.7,2019,II,1,1,9,11.45154,52.3382
+BR-DE-037837,Straßenbrücke Benitz über die B 71/,DEE07,Haldensleben,,B 71,1996,27.1,10.0,prestressed concrete,,2.5,2020,,1,0,9,11.42603,52.30715
+BR-DE-037838,Fledermausbrücke (BW 16)/BW 16Ü - Fledermausbrücke über A 14 und B 189,DEE07,Colbitz,,A 14,2019,60.5,26.6,reinforced concrete,,2.5,2019,,0,0,9,11.60888,52.34859
+BR-DE-037839,BW 13Ü - WW-Brücke über A 14N / Fledermausüberf./Fledermausüberführung mit WW Nr 12 über A 14 N,DEE07,Colbitz,,A 14,2013,36.4,28.8,reinforced concrete,,2.2,2024,I,1,0,9,11.63016,52.31453
+BR-DE-037840,Radweg über A 14 BW 14.0Ü/Bauwerk 14.0Ü,DEE07,Colbitz,,A 14,2012,56.0,2.8,steel,restriction for heavy traffic,1.2,2023,,0,0,9,11.62344,52.32614
+BR-DE-037841,BW 14.1A - Brücke über K1174 AS Colbitz/RFB Magdeburg,DEE07,Colbitz,A14,K 1174 O,2014,32.2,15.8,prestressed concrete,restriction for heavy traffic,2.0,2019,I,10,0,9,11.61634,52.33195
+BR-DE-037842,BW 17Ü - Grünbrücke über A 14N u. B 189/BW 17Ü - Grünbrücke über BAB 14 und L 38,DEE07,Cröchern,,A 14,2019,60.6,55.2,reinforced concrete,,2.2,2025,I,0,0,9,11.61303,52.36428
+BR-DE-037843,"BW 18A - A 14 über K 1178/BW 18A, A 14N über K 1178, Rifa Süd / Magdeburg",DEE07,Cröchern,,A 14,2018,19.0,15.0,reinforced concrete,,2.3,2023,I,1,0,9,11.62293,52.38384
+BR-DE-037844,Allerbrücke/,DEE07,Alleringersleben,B1,,1994,9.4,9.8,stone,,3.0,2023,II,0,0,9,11.13423,52.21244
+BR-DE-037845,BW 81Ü3 - HWW über die BAB A 2/,DEE07,Harbke Autobahn,,A 2,1997,53.4,4.5,prestressed concrete,,1.5,2021,II,3,0,9,11.0725,52.21694
+BR-DE-037846,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Morsleben,A2,WiWeg.,1998,9.0,26.6,reinforced concrete,,2.5,2024,II,6,0,9,11.10067,52.21194
+BR-DE-037847,Brücke über den Johannesteichgraben/RFB Hannover,DEE07,Morsleben,A2,,1998,18.3,26.6,reinforced concrete,,2.0,2024,II,5,0,9,11.10116,52.21181
+BR-DE-037848,BW 79Ü1 - K1656 über BAB A2/,DEE07,Morsleben,K1656,A 2,1998,59.5,10.0,prestressed concrete,,2.0,2021,I,3,0,9,11.11241,52.209
+BR-DE-037849,Brücke über ein ehemaliges Gleis/RFB Hannover,DEE07,Bahnhof Marienborn,A2,,1998,8.0,18.6,prestressed concrete,,2.2,2022,II,10,0,9,11.11967,52.20814
+BR-DE-037850,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Bahnhof Marienborn,A2,WiWeg.,1998,8.0,20.2,reinforced concrete,,2.3,2022,II,7,0,9,11.12668,52.20766
+BR-DE-037851,AS Alleringersleben - BAB A2 über die L40/RFB Hannover,DEE07,Alleringersleben,A2,L 40,1998,26.3,20.2,prestressed concrete,,2.2,2022,III,3,0,9,11.13366,52.20723
+BR-DE-037852,Brücke über die Aller/RFB Hannover,DEE07,Alleringersleben,A2,,1998,43.4,18.6,prestressed concrete,,2.7,2022,III,1,0,9,11.13892,52.2074
+BR-DE-037853,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Alleringersleben,A2,WiWeg.,1998,8.0,18.9,reinforced concrete,,2.2,2022,II,2,0,9,11.14628,52.20806
+BR-DE-037854,Brücke über einen Hauptwirtschaftsweg/RFB Hannover,DEE07,Ostingersleben,A2,WiWeg.,1998,8.9,18.9,prestressed concrete,,2.1,2022,II,1,0,9,11.15757,52.20849
+BR-DE-037855,Tunnelbauwerk auf dem Rastplatz Marienborn/Tunnel Raststätte Marienborn,DEE07,Harbke Autobahn,,,1971,2.2,12.0,reinforced concrete,,2.8,2023,III,0,0,9,11.08436,52.21618
+BR-DE-037856,"Unterführ.""Kreipe""/Wirtschaftsweg/Wildquerung BW1/",DEE07,Bebertal I,B245,WiWeg.,2014,21.0,11.6,reinforced concrete,restriction for heavy traffic,2.0,2019,I,0,0,9,11.31552,52.23584
+BR-DE-037857,Neue Bebertalbrücke/,DEE07,Bebertal I,B245,,2002,6.4,11.7,reinforced concrete,,2.3,2019,II,2,0,9,11.31524,52.2321
+BR-DE-037858,"Unterführ. W9""alter Kutschweg""als Geh-u. Radweg BW3/",DEE07,Bebertal I,B245,G+R,2014,4.5,14.3,reinforced concrete,restriction for heavy traffic,2.2,2019,I,4,0,9,11.32706,52.24759
+BR-DE-037859,Brücke über einen Graben/,DEE07,Brumby,B1,,2000,3.6,13.5,reinforced concrete,,1.8,2023,II,0,0,9,11.3032,52.209
+BR-DE-037860,Brücke über die K1146/RFB Hannover,DEE07,Ostingersleben,A2,K 1146 O,1998,11.2,18.8,prestressed concrete,,2.4,2022,II,0,0,9,11.1672,52.20743
+BR-DE-037861,Brücke über die K 1654/RFB Hannover,DEE07,Vorwerk Eimersleben,A2,K 1654 O,1998,26.0,18.9,prestressed concrete,,2.3,2022,III,3,0,9,11.2016,52.20201
+BR-DE-037862,Brücke über einen Hauptwirtschaftsweg/RFB Hannover,DEE07,Vorwerk Eimersleben,A2,WiWeg.,1998,8.0,18.9,reinforced concrete,,2.0,2022,II,7,0,9,11.22058,52.20109
+BR-DE-037863,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Vorwerk Eimersleben,A2,WiWeg.,1998,6.6,22.7,reinforced concrete,,1.9,2022,II,3,1,9,11.22965,52.20065
+BR-DE-037864,Brücke über einen HWW/RFB Hannover,DEE07,Uhrsleben,A2,WiWeg.,1998,8.1,18.7,reinforced concrete,,2.0,2022,II,0,0,9,11.2387,52.20004
+BR-DE-037865,Brücke über die Beber/B71n - OU Wedringen,DEE07,Haldensleben,B71,,2018,15.2,16.5,reinforced concrete,,1.7,2024,I,0,0,9,11.45002,52.27454
+BR-DE-037866,Brücke über die L 42/Richtung A 14,DEE07,Wedringen,B71,L 42,2019,16.8,11.0,reinforced concrete,,2.3,2024,I,0,0,9,11.45304,52.27123
+BR-DE-037867,"Brücke über einen Graben/Brücke i. Z. d. B71n über einen Graben, Bauwerk 03",DEE07,Wedringen,B71,,2021,6.7,16.6,reinforced concrete,,1.4,2021,I,0,0,9,11.45812,52.26684
+BR-DE-037868,Wirtschaftswegbrücke über die B 71N,DEE07,Wedringen,,B 71,2021,23.2,7.3,reinforced concrete,,1.7,2021,I,0,0,9,11.46547,52.2641
+BR-DE-037869,Brücke über die B 71N/,DEE07,Vahldorf,B71,B 71,2019,42.5,13.3,composite steel and concrete,,2.2,2021,I,4,0,9,11.48148,52.26017
+BR-DE-037870,Brücke über einen Vorflutergraben,DEE07,Vahldorf,B71,B 71,2021,9.5,13.3,reinforced concrete,,2.4,2021,I,3,0,9,11.48334,52.25916
+BR-DE-037871,"Unterführung ""Sülzgraben"" BW 5/",DEE07,Bebertal II,B245,,2014,5.4,18.0,reinforced concrete,,1.3,2019,I,0,0,9,11.3581,52.24922
+BR-DE-037872,Otto - Brücke/,DEE07,Haldensleben,B71,G,1995,17.7,13.1,prestressed concrete,,2.8,2020,II,3,0,9,11.4339,52.28515
+BR-DE-037873,Ohrebrücke bei Haldensleben,DEE07,Haldensleben,B71,Radweg,1996,25.4,14.8,prestressed concrete,,2.7,2019,II,0,0,9,11.43507,52.28698
+BR-DE-037874,Wahrenberggrabenbrücke/,DEE07,Haldensleben,B71,,1996,2.8,19.0,reinforced concrete,,2.1,2019,II,10,0,9,11.43031,52.29559
+BR-DE-037875,Brücke über die B 71/Überführung K 1106,DEE07,Haldensleben,K1106,B 71,1996,27.5,12.8,prestressed concrete,,2.7,2019,,9,0,9,11.42971,52.29667
+BR-DE-037876,Brücke über die DBAG/,DEE07,Vahldorf,B71,,2005,14.1,13.2,reinforced concrete,restriction for heavy traffic,2.3,2024,II,1,0,9,11.49868,52.25279
+BR-DE-037877,BW 11Ü - B 189 über A 14N - AS Wolmirstedt/,DEE07,Mose,B189,A 14,2013,104.1,13.0,prestressed concrete,,2.2,2024,I,11,0,9,11.62278,52.28857
+BR-DE-037878,BW 12A - WW Nr.21 unter A 14N / Fledermausunterf./RiFa MD,DEE07,Lindhorst,A14,WiWeg.,2013,6.9,13.1,reinforced concrete,,2.2,2024,I,0,0,9,11.62758,52.29535
+BR-DE-037879,Mönchsgrabenbrücke/Brücke,DEE07,Groß Ammensleben,B71,,2002,3.9,15.0,reinforced concrete,,2.3,2019,II,1,0,9,11.53743,52.222
+BR-DE-037880,Westerwiesenbachbrücke/,DEE07,Groß Ammensleben,B71,,2003,3.2,14.2,reinforced concrete,,2.7,2020,II,0,0,9,11.50846,52.24421
+BR-DE-037881,Straßenkreuzungsbauwerk B 71 / L 44/,DEE07,Groß Ammensleben,B71,L 44,1968,38.3,10.6,reinforced concrete,,2.9,2019,I,3,0,9,11.52386,52.23575
+BR-DE-037882,Unterführung Florenne/,DEE07,Meitzendorf,B71,,2000,6.6,11.5,reinforced concrete,,2.7,2024,II,0,0,9,11.5471,52.21014
+BR-DE-037883,AS Dahlenwahrsleben - 141Ü1 - B 71 über A 14/,DEE07,Meitzendorf,B71,A 14,2000,48.0,12.2,prestressed concrete,,2.3,2023,III,5,0,9,11.54857,52.20103
+BR-DE-037884,B 189 über DB-AG u. WW - AS Ostfalenpark/RFB Magdeburg,DEE07,Barleben,B189,G,1996,47.8,15.0,reinforced concrete,,2.8,2019,II,0,0,9,11.60676,52.20797
+BR-DE-037885,Brücke über die B 189 - AS Barleben Nord/,DEE07,Barleben,L47,B 189,1998,45.0,12.8,prestressed concrete,,2.8,2021,,1,0,9,11.60666,52.21834
+BR-DE-037886,"Tunnel unter ML-Kanal OU Wolmirstedt Bw.1+2/Zufahrt ""Zur Siedlung"" über die B 189",DEE07,Elbeu,,B 189,2001,21.6,8.5,prestressed concrete,,2.2,2020,,1,0,9,11.6042,52.23014
+BR-DE-037887,Brücke über die B 189N - AS WMS Süd/,DEE07,Wolmirstedt,K1167,B 189,2000,42.8,11.0,prestressed concrete,,2.4,2023,,0,0,9,11.60083,52.24275
+BR-DE-037888,Ohrebrücke/RFB Magdeburg,DEE07,Wolmirstedt,B189,,2001,37.7,14.8,prestressed concrete,,2.4,2024,III,0,0,9,11.60181,52.24617
+BR-DE-037889,Brücke über die L 44 - AS WMS-Zentrum/RFB Magdeburg,DEE07,Wolmirstedt,B189,L 44,2000,20.7,14.8,prestressed concrete,,2.4,2024,II,3,0,9,11.6046,52.25275
+BR-DE-037890,Überführung des Lindhorster Weges über die B 189N/,DEE07,Wolmirstedt,,B 189,2001,35.6,6.0,prestressed concrete,,2.8,2019,,1,0,9,11.61733,52.26169
+BR-DE-037891,Brücke über die B 189 - AS WMS Nord/,DEE07,Wolmirstedt,B189,B 189,2002,50.0,11.5,prestressed concrete,,2.8,2019,II,3,1,9,11.62586,52.26374
+BR-DE-037892,Brücke über die DB AG/RFB Hannover,DEE07,Barleben,A2,,1999,37.6,18.0,composite steel and concrete,,2.5,2024,III,4,0,9,11.64582,52.20031
+BR-DE-037893,BW 11.1A - B 189 über Wiepgraben/Wilddurchlass/Brücke über den Wiepgraben / Wilddurchlass,DEE07,Mose,B189,,2013,15.8,13.0,reinforced concrete,,2.3,2024,I,0,0,9,11.62423,52.2855
+BR-DE-037894,Brücke über die K 1170/RFB Hannover,DEE07,Magdeburg,A2,K 1170 O,1995,12.2,23.4,reinforced concrete,,2.2,2020,II,3,0,9,11.68093,52.21852
+BR-DE-037895,Elbebrücke Hohenwarthe/Elbeflutbrücke RFB Hannover,DEE07,Hohenwarthe,A2,WiWeg.,1996,832.2,21.2,prestressed concrete,,2.4,2020,III,4,0,9,11.69583,52.22031
+BR-DE-037896,Elbebrücke Hohenwarthe/Trennpfeiler zw. Flut- und Strombrücke RF Hannover,DEE07,Hohenwarthe,A2,WiWeg.,1997,326.7,21.2,composite steel and concrete,,2.7,2020,III,6,0,9,11.70348,52.22101
+BR-DE-037897,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Magdeburg,A2,WiWeg.,1997,4.6,23.8,reinforced concrete,,1.8,2020,II,4,0,9,11.68935,52.21971
+BR-DE-037898,Brücke über den Vogelbach/,DEE07,Badeleben,B245,,1998,4.9,11.4,reinforced concrete,,2.2,2022,II,0,0,9,11.12933,52.14765
+BR-DE-037899,Wildquerung über die B 245 (Wildspange)/Wildbrücke,DEE07,Badeleben,,B 245,2013,15.9,8.8,reinforced concrete,,1.4,2024,,0,0,9,11.1393,52.15015
+BR-DE-037900,Brücke über den Mühlengraben/,DEE07,Völpke,B245,,2005,6.5,10.7,reinforced concrete,restriction for heavy traffic,2.2,2024,I,0,0,9,11.09522,52.13516
+BR-DE-037901,Brücke über die Aller/,DEE07,Ummendorf,B245,,1994,5.0,16.5,reinforced concrete,,2.4,2019,II,0,0,9,11.18885,52.1545
+BR-DE-037902,Brücke über stillgelegte DB-AG u. HWW/RFB Hannover,DEE07,Uhrsleben,A2,WiWeg.,1999,15.3,18.9,prestressed concrete,,2.0,2022,II,2,0,9,11.25389,52.19809
+BR-DE-037903,Brücke über die L 25 (alte B 245)/RFB Hannover,DEE07,Uhrsleben,A2,L 25,1998,14.6,19.1,reinforced concrete,,2.2,2022,II,5,0,9,11.26319,52.19685
+BR-DE-037904,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Groppendorf,A2,WiWeg.,1998,12.3,18.9,reinforced concrete,,2.3,2022,II,1,0,9,11.29564,52.19251
+BR-DE-037905,Brücke über die K1153/RFB Hannover,DEE07,Groppendorf,A2,K 1153 O,1998,14.6,18.9,reinforced concrete,,2.0,2022,II,3,0,9,11.30222,52.19171
+BR-DE-037906,Brücke über den Angergraben/RFB Hannover,DEE07,Groppendorf,A2,Gehweg,1998,6.6,22.0,reinforced concrete,,1.8,2022,II,2,0,9,11.31132,52.19088
+BR-DE-037907,BW 60Ü4 - HWW über die BAB A 2,DEE07,Tundersleben,,A 2,1998,53.2,6.0,prestressed concrete,,2.0,2021,II,2,0,9,11.33252,52.189
+BR-DE-037908,AS Eilsleben - BAB A2 über die B245/RFB Hannover,DEE07,Uhrsleben,A2,B 245,1999,18.3,20.2,prestressed concrete,,2.5,2022,II,2,1,9,11.26992,52.19595
+BR-DE-037909,Olbe-Brücke/,DEE07,Eichenbarleben,B1,,1995,2.8,13.4,reinforced concrete,,2.7,2020,II,2,0,9,11.40741,52.16849
+BR-DE-037910,AS Bornstedt - BW60Ü1/1 - Brücke über die BAB A2/,DEE07,Bornstedt,B1,A 2,1998,62.1,13.2,prestressed concrete,,2.5,2021,III,4,0,9,11.36351,52.18708
+BR-DE-037911,Brücke über einen Hauptwirtschaftsweg/RFB Hannover,DEE07,Schackensleben,A2,WiWeg.,1998,13.2,18.9,reinforced concrete,,2.3,2022,II,1,0,9,11.39029,52.18724
+BR-DE-037912,Brücke über die K 1155/RFB Hannover,DEE07,Schackensleben,A2,K 1155 O,1998,11.7,18.9,reinforced concrete,,2.2,2022,II,5,1,9,11.41164,52.18787
+BR-DE-037913,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Schackensleben,A2,WiWeg.,1998,11.3,18.9,prestressed concrete,,2.2,2022,II,4,0,9,11.42122,52.18818
+BR-DE-037914,Brücke über die Olbe/RFB Hannover,DEE07,Schackensleben,A2,,1998,26.0,18.9,prestressed concrete,,2.3,2022,III,0,0,9,11.42794,52.18838
+BR-DE-037915,Brücke über einen Wirtschaftsweg/RFB Hannover,DEE07,Groß Santersleben,A2,WiWeg.,1998,11.4,19.9,prestressed concrete,,2.3,2022,II,6,0,9,11.44617,52.18602
+BR-DE-037916,Wegebrücke über die BAB A 2/BW 55 Ü3,DEE07,Groß Santersleben,,A 2,1998,53.2,6.0,prestressed concrete,,2.0,2021,II,8,1,9,11.45746,52.18281
+BR-DE-037917,55Ü2 - Brücke über die BAB A 2/,DEE07,Hermsdorf,K1163,A 2,1998,53.2,10.0,prestressed concrete,,2.3,2021,I,4,0,9,11.47479,52.17788
+BR-DE-037918,AS Irxleben - BW55Ü1 - L47 über die BAB A 2/,DEE07,Irxleben,L47,A 2,1998,65.5,12.8,prestressed concrete,,2.4,2021,III,5,0,9,11.48896,52.17283
+BR-DE-037919,Brücke über die Kleine Sülze/,DEE07,Ebendorf,B71,,1964,4.2,11.5,reinforced concrete,,2.2,2024,III,8,0,9,11.57122,52.18551
+BR-DE-037920,Brücke über den Telzgrabens/RFB Halle,DEE07,Dahlenwarsleben,A14,,2000,8.8,19.2,reinforced concrete,,1.5,2024,II,0,0,9,11.55134,52.19448
+BR-DE-037921,Brücke über die BAB A 14/,DEE07,Dahlenwarsleben,K1165,A 14,2000,48.9,10.0,prestressed concrete,,2.4,2023,I,0,0,9,11.55141,52.19025
+BR-DE-037922,Brücke über die Kleine Sülze/RFB Halle,DEE07,Dahlenwarsleben,A14,,2000,7.6,17.0,reinforced concrete,,1.5,2024,II,2,0,9,11.54794,52.18159
+BR-DE-037923,Brücke über einen Wirtschaftsweg/RFB Halle,DEE07,Dahlenwarsleben,A14,WiWeg.,1999,7.9,26.4,reinforced concrete,,2.7,2022,II,0,0,9,11.54616,52.17533
+BR-DE-037924,"Rampe West über den nördlichen Unterflieger A14/A2/Brücke über die Rampe 10 West, RFB Hannover",DEE07,Magdeburg,A2,A 2 (Ast),1998,39.9,20.2,prestressed concrete,,2.4,2022,III,4,0,9,11.53856,52.16741
+BR-DE-037925,Überführung der A 14 über die Rampe 10/RFB Halle,DEE07,Magdeburg,A14,A 2 (Ast),1999,51.6,16.0,prestressed concrete,restriction for heavy traffic,2.4,2022,III,0,0,9,11.54504,52.16503
+BR-DE-037926,Brücke über die Große Sülze/,DEE07,Magdeburg,B1,,1996,3.1,14.5,reinforced concrete,,2.0,2019,II,0,0,9,11.53648,52.15308
+BR-DE-037927,Kreuzungsbauwerk A14 über A2/RFB Dresden,DEE07,Magdeburg,A14,A 2,1999,64.8,14.5,prestressed concrete,restriction for heavy traffic,2.5,2022,III,3,0,9,11.54541,52.16841
+BR-DE-037928,Brücke über den Schnarslebener Weg/,DEE07,Magdeburg,B1,WiWeg.,1996,14.0,11.0,reinforced concrete,,2.5,2019,II,0,0,9,11.53669,52.14918
+BR-DE-037929,HWW-Brücke über die BAB A 14,DEE07,Magdeburg,,A 14,1998,61.2,6.0,prestressed concrete,,2.0,2021,II,4,0,9,11.54447,52.15971
+BR-DE-037930,134Ü0 - Brücke über die BAB A 14/Überführung der L 48 über die BAB A 14,DEE07,Magdeburg,L48,A 14,1998,46.6,12.8,prestressed concrete,,1.8,2021,II,0,0,9,11.5442,52.15716
+BR-DE-037931,51Ü1 - K1177 über die BAB A2/,DEE07,Barleben,,A 2,1999,72.8,14.0,prestressed concrete,,2.9,2023,I,7,0,9,11.62475,52.18851
+BR-DE-037932,AS MD Zentrum - BW51Ü1a - B189 über die BAB A 2/RFB Magdeburg,DEE07,Barleben,B189,A 2,1997,72.8,14.5,prestressed concrete,,2.4,2020,II,3,0,9,11.6178,52.18634
+BR-DE-037933,Brücke über die Kleine Sülze/RFB Magdeburg,DEE07,Barleben,B189,G+R,1997,17.3,15.0,reinforced concrete,,2.8,2020,II,0,0,9,11.61195,52.19045
+BR-DE-037934,Brücke über die B 189 - AS Barleben/RFB Ebendorf,DEE07,Barleben,L48,B 189,1996,67.8,11.2,prestressed concrete,,3.0,2019,,8,0,9,11.60711,52.19628
+BR-DE-037935,Brücke über die K 1150/RFB Hannover,DEE07,Hohenwarsleben,A2,K 1150 O,1998,11.5,18.9,reinforced concrete,restriction for heavy traffic,2.0,2022,II,2,0,9,11.51601,52.16479
+BR-DE-037936,Brücke über einen Hauptwirtschaftsweg/RFB Hannover,DEE07,Hohenwarsleben,A2,WiWeg.,1998,7.9,19.7,reinforced concrete,,2.4,2022,II,0,0,9,11.52344,52.16518
+BR-DE-037937,HWW-Brücke über die BAB A 2/,DEE07,Ebendorf,,A 2,1998,52.9,6.0,prestressed concrete,,1.9,2021,II,6,0,9,11.55817,52.17059
+BR-DE-037938,Brücke (Guericke-Allee) über BAB A 2/,DEE07,Barleben,,A 2,1998,61.2,11.8,prestressed concrete,,2.9,2023,I,3,0,9,11.60322,52.18249
+BR-DE-037939,Brücke über die Große Sülze/RFB Hannover,DEE07,Barleben,A2,,1999,16.1,25.5,reinforced concrete,,2.3,2023,II,3,0,9,11.6298,52.19111
+BR-DE-037940,Brücke über die K1169/RFB Hannover,DEE07,Barleben,A2,K 1169,1999,13.4,20.2,reinforced concrete,,2.4,2023,II,8,1,9,11.63198,52.19236
+BR-DE-037941,Brücke über die Große Sülze/RFB Halle,DEE07,Magdeburg,A14,,1996,3.2,21.6,reinforced concrete,restriction for heavy traffic,2.0,2025,II,5,0,9,11.54377,52.15326
+BR-DE-037942,Brücke über die BAB A 14/,DEE07,Magdeburg,,A 14,1996,61.2,6.0,prestressed concrete,,2.0,2019,II,2,0,9,11.54344,52.1509
+BR-DE-037943,AS MD-Stadtfeld - 131Ü0 - B1N über A14/RFB Irxleben,DEE07,Magdeburg,B1,A 14,1996,45.5,11.8,prestressed concrete,,2.3,2019,II,7,0,9,11.54164,52.1441
+BR-DE-037944,Brücke (Neuer Weg) über die BAB A 14/,DEE07,Magdeburg,,A 14,1996,53.2,6.0,prestressed concrete,,2.7,2020,II,2,0,9,11.53848,52.13757
+BR-DE-037945,129Ü0 - Brücke über die BAB A 14/,DEE07,Niederndodeleben,L49,A 14,1996,47.6,12.8,prestressed concrete,,2.5,2020,II,5,0,9,11.53585,52.1334
+BR-DE-037946,Schrotetalbrücke und über DB-AG/Rifa Halle,DEE07,Niederndodeleben,A14,,1997,492.0,14.8,composite steel and concrete,,2.5,2020,III,1,0,9,11.53077,52.12458
+BR-DE-037947,Brücke (Otterslebener Weg) über die BAB A 14/,DEE07,Niederndodeleben,,A 14,1996,53.2,6.0,prestressed concrete,,1.8,2020,II,3,0,9,11.5287,52.11855
+BR-DE-037948,Stadtwegbrücke/RFB Halle,DEE07,Hohendodeleben,A14,G+R,1997,7.9,14.8,reinforced concrete,,2.5,2020,II,1,1,9,11.52782,52.10839
+BR-DE-037949,125Ü0 - Brücke über die BAB A 14/Überführung der K 1223,DEE07,Hohendodeleben,K1223,A 14,1997,47.3,12.8,prestressed concrete,,2.4,2020,I,2,0,9,11.5287,52.10278
+BR-DE-037950,Brücke über den Faulen Graben/,DEE07,Neuwegersleben,B245,,1922,11.6,12.8,composite steel and concrete,,2.7,2020,II,0,0,9,11.0941,52.03297
+BR-DE-037951,Brücke über den großen Graben/,DEE07,Neuwegersleben,B245,,1962,12.0,12.8,reinforced concrete,,2.3,2020,II,0,0,9,11.09426,52.03354
+BR-DE-037952,Brücke über einen Graben/,DEE07,Neuwegersleben,B245,,1935,5.7,13.5,reinforced concrete,,2.3,2020,II,0,0,9,11.09437,52.03391
+BR-DE-037953,Brücke über den Osterbach/,DEE07,Hamersleben,B245,,2005,6.1,10.7,reinforced concrete,,2.3,2022,I,0,0,9,11.08557,52.06166
+BR-DE-037954,Neue Brücke über den Pfefferbach/Straßenbrücke,DEE07,Oschersleben (Bode),B246,,2011,7.0,11.6,reinforced concrete,restriction for heavy traffic,2.0,2022,I,0,0,9,11.26782,52.02432
+BR-DE-037955,Goldbach-Brücke/,DEE07,Hornhausen,B246,,1979,4.2,12.6,reinforced concrete,,2.9,2025,II,3,0,9,11.16791,52.04379
+BR-DE-037956,Brücke über den Geesgraben/,DEE07,Klein Oschersleben,B246,,2017,11.3,13.8,reinforced concrete,,2.3,2023,I,3,0,9,11.31821,52.01422
+BR-DE-037957,Brücke über den Mühlgraben/,DEE07,Remkersleben,B246,,1974,2.6,20.5,reinforced concrete,,2.7,2019,III,2,0,9,11.35791,52.08738
+BR-DE-037958,Sarre-Brücke OU Wanzleben/,DEE07,Wanzleben,B246,,1998,6.2,19.2,steel,,2.8,2024,II,0,0,9,11.44932,52.05383
+BR-DE-037959,Brücke über die B 81/Brücke über die B 81 ( am Körling ),DEE07,Schwaneberg,K1263,B 81,2010,47.8,10.6,prestressed concrete,restriction for heavy traffic,2.3,2021,,0,0,9,11.49474,52.00065
+BR-DE-037960,Brücke über die B 81/,DEE07,Langenweddingen,K1163,B 81,1980,55.2,9.5,prestressed concrete,,3.0,2019,,2,0,9,11.51838,52.03733
+BR-DE-037961,Feldweg über die B 81/,DEE07,Langenweddingen,,B 81,1980,51.2,7.5,prestressed concrete,,3.4,2024,,0,0,9,11.54279,52.05761
+BR-DE-037962,Brücke über die DBAG/RiFa Halberstadt,DEE07,Langenweddingen,B81,,2009,14.9,11.7,reinforced concrete,,2.2,2021,I,1,0,9,11.51893,52.04378
+BR-DE-037963,Brücke über die B 81/,DEE07,Altenweddingen,B246,B 81,2004,46.2,11.5,prestressed concrete,restriction for heavy traffic,2.2,2022,I,1,0,9,11.50687,52.01481
+BR-DE-037964,121Ü0 - Brücke über die BAB A 14/Überführung der K 1224 über die BAB A 14,DEE07,Magdeburg,K1224,A 14,1996,56.0,11.8,prestressed concrete,,2.5,2020,I,5,0,9,11.57238,52.06415
+BR-DE-037965,Überführung Zubringerstraße zum Gewerbegebiet/Überführung Zubringerstraße über BAB A 14,DEE07,Anker,,A 14,1997,49.0,11.0,prestressed concrete,,2.4,2020,I,1,0,9,11.60433,52.05572
+BR-DE-037966,AS MD-Reform - 119Ü0 - L50 über BAB A14/,DEE07,Anker,L50,A 14,1997,53.0,13.2,prestressed concrete,,2.3,2021,II,6,0,9,11.61355,52.05342
+BR-DE-037967,118Ü0 - Brücke über die BAB A 14/Überführung der K 1226,DEE07,Beyendorf-Sohlen,K1226,A 14,1997,44.9,11.8,prestressed concrete,,2.0,2021,I,2,0,9,11.62128,52.05083
+BR-DE-037968,Brücke über die Bodeflut/,DEE07,Kloster Gröningen,B81,,2003,10.8,11.5,reinforced concrete,,2.3,2020,II,0,0,9,11.19595,51.94524
+BR-DE-037969,OU Gröningen BW 2A Sommerdeich/,DEE07,Gröningen,B81,,2003,10.8,11.5,reinforced concrete,,2.2,2020,II,0,0,9,11.2034,51.94617
+BR-DE-037970,"Brücke über den Flutgraben v.""Fauler See""/",DEE07,Gröningen,B81,,2002,11.1,24.3,reinforced concrete,,1.5,2020,II,0,0,9,11.20538,51.94624
+BR-DE-037971,Brücke über einen WW/,DEE07,Gröningen,B81,WiWeg.,2003,7.8,11.5,reinforced concrete,,2.0,2020,II,0,0,9,11.20763,51.94629
+BR-DE-037972,Bodebrücke im Zuge der B 81n/,DEE07,Gröningen,B81,,2003,28.1,11.5,prestressed concrete,,2.4,2020,II,0,0,9,11.20892,51.9463
+BR-DE-037973,Brücke über den 2.Flutgraben/,DEE07,Gröningen,B81,,2002,3.6,11.5,reinforced concrete,,2.5,2019,II,0,0,9,11.22161,51.94557
+BR-DE-037974,Brücke über den 3.Flutgraben/,DEE07,Gröningen,B81,,2002,3.6,11.5,reinforced concrete,,2.2,2019,II,1,0,9,11.22446,51.94518
+BR-DE-037975,Kalkwegbrücke über die B 81,DEE07,Kroppenstedt,,B 81,2008,21.7,6.0,reinforced concrete,,2.3,2019,,2,1,9,11.31646,51.94756
+BR-DE-037976,"Brücke über den Landgraben I/Brücke ü. d. Landgraben III, BW 11",DEE07,Kroppenstedt,B81,,2008,3.2,11.5,reinforced concrete,,2.0,2020,I,0,0,9,11.30962,51.94822
+BR-DE-037977,Brücke über den Landgraben II/Brücke über den Landgraben II i. Z. der B 81n,DEE07,Kroppenstedt,B81,,2008,3.6,4.3,reinforced concrete,,2.2,2019,I,1,0,9,11.32002,51.94611
+BR-DE-037978,Brücke über den Landgraben III/,DEE07,Kroppenstedt,B81,,2008,3.2,11.5,reinforced concrete,,2.2,2019,I,0,0,9,11.32686,51.9414
+BR-DE-037979,brug 472 Haldensleben-Süplingen,DEE07,,,waterway,,,,,,,,,14,0,9,11.3945,52.28506
+BR-DE-037980,voetbrug 471 Haldensleben-Flora,DEE07,,,waterway,,,,,,,,,0,0,9,11.38356,52.29241
+BR-DE-037981,brug 469 Haldensleben-Bülstringen,DEE07,,,waterway,,,,,,,,,0,0,9,11.37111,52.30157
+BR-DE-037982,brug 457 Sachau-Mannhausen,DEE07,,,waterway,,,,,,,,,0,0,9,11.22627,52.4227
+BR-DE-037983,brug 455 Kolonie Etingen-Etingen,DEE07,,,waterway,,,,,,,,,0,0,9,11.16288,52.42626
+BR-DE-037984,brug 450 Buchhorst-Wassendorf,DEE07,,,waterway,,,,,,,,,0,0,9,11.02079,52.47566
+BR-DE-037985,brug 454 Miesterhorst-Rätzlingen,DEE07,,,waterway,,,,,,,,,0,0,9,11.13696,52.43042
+BR-DE-037986,brug 458 Ohrewiesen-Velsdorf,DEE07,,,waterway,,,,,,,,,0,0,9,11.2458,52.41909
+BR-DE-037987,brug 478 Wedringen-Gutenswegen/Glüsig,DEE07,,,waterway,,,,,,,,,0,0,9,11.46466,52.26329
+BR-DE-037988,brug 460 Calvörde-Velsdorf,DEE07,,,waterway,,,,,,,,,1,0,9,11.28176,52.40026
+BR-DE-037989,brug 477 Wedringen-Haldensleben Ost,DEE07,,,waterway,,,,,,,,,1,0,9,11.4463,52.26936
+BR-DE-037990,brug 473 Haldensleben-Bebertal,DEE07,,,waterway,,,,,,,,,6,0,9,11.39922,52.28262
+BR-DE-037991,brug 479 Vahldorf-Gr. Ammensleben,DEE07,,,waterway,,,,,,,,,2,0,9,11.49857,52.25178
+BR-DE-037992,brug 465 Uthmöden-Wieglitz,DEE07,,,waterway,,,,,,,,,1,0,9,11.32407,52.36045
+BR-DE-037993,brug 463 Calvörde-Flechtingen,DEE07,,,waterway,,,,,,,,,2,0,9,11.29584,52.38741
+BR-DE-037994,brug 462 Calvörde-Wegenstedt,DEE07,,,waterway,,,,,,,,,0,0,9,11.28652,52.39403
+BR-DE-037995,brug 600 Samswegen-Gross Ammensleben,DEE07,,,waterway,,,,,,,,,0,0,9,11.5296,52.24133
+BR-DE-037996,brug 464 Gewerbegebiet Calvörde,DEE07,,,waterway,,,,,,,,,0,0,9,11.30738,52.38151
+BR-DE-037997,brug 467 Uthmöden-Bülstringen,DEE07,,,waterway,,,,,,,,,0,0,9,11.33364,52.34031
+BR-DE-037998,brug 466 Uthmöden-Ellersell,DEE07,,,waterway,,,,,,,,,0,0,9,11.32601,52.35308
+BR-DE-037999,brug 468 Bülstringen,DEE07,,,waterway,,,,,,,,,0,0,9,11.34918,52.32041
+BR-DE-038000,brug 456 Mieste-Mannhausen,DEE07,,,waterway,,,,,,,,,0,0,9,11.19262,52.425
+BR-DE-038001,brug 448 Wolmirshorst-Breitenrode,DEE07,,,waterway,,,,,,,,,0,0,9,11.00002,52.48107
+BR-DE-038002,brug 453 Miesterhorst-Bergfriede,DEE07,,,waterway,,,,,,,,,0,0,9,11.07641,52.45579
+BR-DE-038003,brug 451 Weddendorf Nord-Weddendorf Süd,DEE07,,,waterway,,,,,,,,,0,0,9,11.05877,52.46296
+BR-DE-038004,Kanalbrücke Magdeburg,DEE07,,,waterway,,,,,,,,,0,0,9,11.70126,52.23089
+BR-DE-038005,spoorbrug 449 Salzwedel-Oebisfelde,DEE07,,,waterway,,,,,,,,,0,0,9,11.01705,52.47664
+BR-DE-038006,spoorbrug 470 Magdeburg-Oebisfelde,DEE07,,,waterway,,,,,,,,,5,0,9,11.3793,52.29598
+BR-DE-038007,brug 474 Haldesleben I- Haldesleben II,DEE07,,,waterway,,,,,,,,,2,0,9,11.42144,52.27475
+BR-DE-038008,brug 476 Dammühlenwegbrücke,DEE07,,,waterway,,,,,,,,,1,0,9,11.43277,52.27244
+BR-DE-038009,spoorbrug 480 Haldensleben-Magdeburg,DEE07,,,waterway,,,,,,,,,0,0,9,11.51461,52.24506
+BR-DE-038010,brug 602 Jersleben-Meitzendorf,DEE07,,,waterway,,,,,,,,,0,0,9,11.56503,52.23258
+BR-DE-042008,"spoorbrug 452 Berlin-Oebisfelde, Stamm-Strecke",DEE07,,,waterway,,,,,,,,,0,0,9,11.0728,52.45728
+BR-DE-038011,Herrentalgrabenbrücke/,DEE08,Kahlwinkel,B176,,1994,3.2,12.6,reinforced concrete,,1.9,2021,II,0,0,9,11.48239,51.2155
+BR-DE-038012,Lossabrücke,DEE08,Billroda,B176,,1993,5.4,11.0,reinforced concrete,,2.1,2023,II,1,0,9,11.45834,51.20172
+BR-DE-038013,Brücke über den Biberbach/,DEE08,Bad Bibra,B250,,1998,10.2,10.5,reinforced concrete,,2.3,2021,II,1,0,9,11.59006,51.20813
+BR-DE-038014,Saubachbrücke/Fußgängerbrücke über den Saubach,DEE08,Bad Bibra,B176,,1960,7.0,2.4,reinforced concrete,,3.2,2020,III,0,0,9,11.57874,51.20613
+BR-DE-038015,Saubachbrücke/Neue Saubachbrücke,DEE08,Bad Bibra,B176,,2004,10.0,10.5,reinforced concrete,,2.3,2021,II,0,0,9,11.55763,51.20711
+BR-DE-038016,Saubachbrücke/Neue Saubachbrücke,DEE08,Saubach,B176,,2004,10.0,10.5,reinforced concrete,,2.7,2021,II,1,0,9,11.54891,51.21269
+BR-DE-038017,Brücke über den Steinbach/,DEE08,Bad Bibra,B176,,2014,5.3,80.6,reinforced concrete,restriction for heavy traffic,2.2,2025,I,1,0,9,11.58351,51.2052
+BR-DE-038018,Brücke über einen Flutgraben/,DEE08,Bad Bibra,B250,,1992,3.0,10.0,reinforced concrete,,2.4,2021,II,0,0,9,11.58556,51.21124
+BR-DE-038019,Flutgrabenbrücke/,DEE08,Wippach,B250,,1994,5.6,13.2,reinforced concrete,,2.3,2023,II,1,0,9,11.56222,51.25112
+BR-DE-038020,Unstrutbrücke/Unstrutfeld,DEE08,Nebra (Unstrut),B250,,2017,95.0,12.0,reinforced concrete,,2.2,2022,I,0,0,9,11.57223,51.28463
+BR-DE-038021,Wiesengrabenbrücke/,DEE08,Birkigt,B250,,2010,7.5,11.0,reinforced concrete,,2.4,2021,I,0,0,9,11.57236,51.2511
+BR-DE-038022,Stützwand am Saubach mit Brücke Waldzufahrt/Brücke Waldzufahrt,DEE08,Bad Bibra,B176,,2019,7.1,8.1,reinforced concrete,,2.0,2024,,0,0,9,11.55704,51.20725
+BR-DE-038023,Fussgängerunterführung/,DEE08,Freyburg (Unstrut),B180,G+R,1996,3.4,14.0,reinforced concrete,,2.7,2025,II,2,0,9,11.76232,51.22226
+BR-DE-038024,Brücke über den Hasselbach mit 2 langen Flügeln/,DEE08,Balgstädt,B176,,1997,7.0,8.7,reinforced concrete,,2.5,2019,III,6,0,9,11.73528,51.20418
+BR-DE-038025,Steingrabenbrücke/,DEE08,Balgstädt,B176,,2006,5.2,12.0,reinforced concrete,restriction for heavy traffic,2.3,2023,I,4,0,9,11.72791,51.20788
+BR-DE-038026,Appelbrücke am Glockenmuseum/,DEE08,Laucha an der Unstrut,B176,,1999,6.5,12.6,reinforced concrete,,2.5,2022,II,2,0,9,11.68365,51.22338
+BR-DE-038027,Brücke über die Zufahrt zum Schloß Neuenburg/,DEE08,Freyburg (Unstrut),B176,,1998,10.0,16.6,reinforced concrete,,2.2,2021,II,0,0,9,11.78436,51.22401
+BR-DE-038028,WW-Brücke über B 176/,DEE08,Freyburg (Unstrut),,B 176,1998,24.7,5.0,prestressed concrete,,2.5,2022,,0,0,9,11.79428,51.21607
+BR-DE-038029,Unstruttalbrücke/,DEE08,Freyburg (Unstrut),B176,WiWeg.,2001,402.5,11.5,prestressed concrete,,2.5,2024,II,0,0,9,11.77377,51.20225
+BR-DE-038030,Brücke über Zufahrt Gewerbegebiet/RFB Zeitz,DEE08,Burgwerben,B91,B 91 (Ast),1996,22.0,14.2,prestressed concrete,,2.8,2020,II,1,0,9,11.97216,51.22647
+BR-DE-038031,Überführung Burgwerbener-Straße über B 91/,DEE08,Weißenfels,L182,B 91,1997,24.9,18.4,reinforced concrete,,2.7,2020,,2,0,9,11.97636,51.22016
+BR-DE-038032,Saaletalbrücke/RFB Zeitz,DEE08,Weißenfels,B91,Sonstige Straße,1997,791.7,16.4,prestressed concrete,restriction for heavy traffic,3.0,2019,III,0,0,9,11.98758,51.21775
+BR-DE-038033,OU WSF 4:Anbindung an B 91,DEE08,Weißenfels,B91,B 91,1995,45.8,13.1,prestressed concrete,,2.5,2019,II,2,0,9,11.99722,51.21439
+BR-DE-038034,Brücke über die B 91/,DEE08,Weißenfels,L189,B 91,1993,46.4,17.0,prestressed concrete,,3.0,2022,,13,0,9,11.99685,51.19935
+BR-DE-038035,"Überführung Röntgenweg/OU Weißenfels 2.2, Röntgenweg",DEE08,Weißenfels,,B 91,1996,49.7,13.2,prestressed concrete,,2.7,2019,,2,0,9,11.97851,51.21894
+BR-DE-038036,"Wirtschaftswegbrücke über die B 91/B 91, Ortsumgehung Weißenfels, Überführung WW 1",DEE08,Weißenfels,,B 91,1995,47.7,6.0,prestressed concrete,,2.7,2024,,0,0,9,11.99751,51.20553
+BR-DE-038037,WW-Brücke über die BAB A 38/,DEE08,Reichardtswerben,,A 38,2002,53.2,6.0,prestressed concrete,,2.2,2025,II,2,0,9,11.97614,51.26994
+BR-DE-038038,88Ü0 - AS Leuna - B 91 über BAB A 38/RFB Weißenfels,DEE08,Reichardtswerben,B91,A 38,1997,72.0,12.0,prestressed concrete,,2.8,2020,III,8,0,9,11.97867,51.26652
+BR-DE-038039,Brücke über einen Wirtschaftsweg/RFB Göttingen,DEE08,Schkortleben,A38,WiWeg.,1997,8.3,15.7,reinforced concrete,,2.3,2020,II,0,0,9,11.99715,51.25741
+BR-DE-038040,WW-Brücke über die BAB A 9/,DEE08,Rippach,,A 9,1997,52.6,6.2,prestressed concrete,,2.5,2021,II,4,0,9,12.0537,51.2316
+BR-DE-038041,Pörstentalbrücke/RFB Berlin,DEE08,Pörsten,A9,,1994,180.0,18.0,composite steel and concrete,,2.5,2023,III,8,0,9,12.04908,51.22691
+BR-DE-038042,Brücke über die L 188 (ex B 87)/RFB Berlin,DEE08,Pörsten,A9,L 188,1994,31.3,19.1,composite steel and concrete,,2.5,2023,II,6,0,9,12.0469,51.2247
+BR-DE-038043,Brücke über DB-AG und WW/RFB Berlin,DEE08,Pörsten,A9,,1993,24.0,19.1,composite steel and concrete,,2.5,2023,II,7,0,9,12.0463,51.2241
+BR-DE-038044,79Ü1 neu Brücke i. Z. d. Verb.-Weges Lösau-Nellschüt/Wegbrücke über die BAB A 9,DEE08,Lösau,,A 9,2008,60.0,6.0,prestressed concrete,restriction for heavy traffic,3.3,2025,I,2,0,9,12.03632,51.21403
+BR-DE-038045,Überführung eines WW/,DEE08,Großkorbetha,,A 38,1997,42.5,4.5,prestressed concrete,,2.4,2020,II,1,0,9,12.01983,51.24902
+BR-DE-038046,Saalebrücke Schkortleben/Saalebrücke Schkortleben RFB Göttingen,DEE08,Oeglitzsch,A38,L 182,1999,860.0,14.8,prestressed concrete,,2.9,2020,III,2,0,9,12.02214,51.24686
+BR-DE-038047,Überführung eines WW/,DEE08,Oeglitzsch,,A 38,1997,45.0,6.0,prestressed concrete,,2.5,2020,II,2,0,9,12.04622,51.2374
+BR-DE-038048,"Überflieger A 38, AK Rippachtal/Abbieger München - Göttingen",DEE08,Rippach,A9,A 38,1997,173.0,11.0,prestressed concrete,,2.3,2020,III,0,0,9,12.05411,51.23741
+BR-DE-038049,Überführung eines WW/,DEE08,Großgöhren,,A 38,1997,42.5,6.0,prestressed concrete,,2.4,2020,II,0,0,9,12.0775,51.23656
+BR-DE-038050,A38 über die L 188 und Radweg/RFB Göttingen,DEE08,Röcken,A38,L 188,2000,41.2,15.0,prestressed concrete,,2.4,2023,III,1,0,9,12.09501,51.2351
+BR-DE-038051,Überführung eines HWW über die A 38/,DEE08,Röcken,,A 38,1999,43.7,6.0,prestressed concrete,,2.7,2023,II,4,0,9,12.11515,51.23492
+BR-DE-038052,Brücke über die BAB A 38 - AS Lützen/,DEE08,Lützen,B87,A 38,1999,44.5,11.5,prestressed concrete,,2.2,2023,II,2,0,9,12.13835,51.23863
+BR-DE-038053,Wegbrücke über die BAB A 9/Letzte erhaltene Originalbrücke in Sachsen-Anhalt,DEE08,Kleben,,A 9,1937,74.8,6.2,reinforced concrete,restriction for heavy traffic,2.7,2024,III,12,0,9,12.02268,51.2029
+BR-DE-038054,L 184 über die BAB A 38/,DEE08,Lützen,L184,A 38,1999,47.2,10.5,prestressed concrete,,2.2,2023,II,1,0,9,12.15618,51.24063
+BR-DE-038055,BW 32.2A - Brücke über den Flossgraben/BW 32.2.1 (Überbau Nord - RFB Göttingen),DEE08,Meuchen,A38,,2000,16.3,15.0,reinforced concrete,,2.7,2023,II,0,0,9,12.15819,51.2406
+BR-DE-038056,"Brücke über die A 9,AK Rippach/Hauptbauwerk RFB Göttingen",DEE08,Rippach,A38,A 9,1997,81.0,15.2,prestressed concrete,,2.7,2020,III,6,0,9,12.05946,51.23742
+BR-DE-038057,"Überflieger A 9, AK Rippachtal/Abbieger München - Göttingen",DEE08,Rippach,,A 9,1997,150.0,11.0,prestressed concrete,,2.5,2021,III,4,0,9,12.05676,51.2347
+BR-DE-038058,BW 33.1Ü - WW über die BAB A38/BW 33.1,DEE08,Meuchen,,A 38,2000,51.2,10.0,prestressed concrete,,2.2,2023,I,4,0,9,12.17783,51.23732
+BR-DE-038059,Kochelbachbrücke/,DEE08,Taugwitz,B87,,2007,7.7,14.4,reinforced concrete,,2.4,2023,I,0,0,9,11.63078,51.1264
+BR-DE-038060,Neue Lißbachbrücke Poppel/,DEE08,Poppel,B87,,2006,8.2,10.5,reinforced concrete,,2.4,2023,I,0,0,9,11.62804,51.12594
+BR-DE-038061,Gutschbachbrücke/Brücke über den Gutschbach,DEE08,Steinbach,B250,,2007,7.4,11.4,reinforced concrete,,2.3,2024,I,0,0,9,11.58258,51.19402
+BR-DE-038062,"Brücke über die ""Kleine Saale""/",DEE08,Schulpforte,B87,,2011,9.0,11.4,reinforced concrete,restriction for heavy traffic,2.4,2022,I,3,0,9,11.74962,51.14207
+BR-DE-038063,Brücke über die Kleine Saale/,DEE08,Naumburg (Saale),B87,,2001,12.6,11.0,reinforced concrete,,2.7,2019,II,7,0,9,11.76999,51.1504
+BR-DE-038064,"Saalebrücke/Neue Saalebrücke, RFB Naumburg",DEE08,Roßbach,B180,G+R,2010,84.4,7.5,reinforced concrete,,2.4,2021,II,1,0,9,11.78285,51.16667
+BR-DE-038065,"Brücke über die ""Kleine Saale""/",DEE08,Bad Kösen,B87,,2014,10.0,46.3,reinforced concrete,restriction for heavy traffic,2.2,2019,I,10,0,9,11.72177,51.13745
+BR-DE-038066,Saalebrücke/,DEE08,Bad Kösen,B87,,1998,121.6,10.8,stone,,2.8,2021,II,3,0,9,11.71991,51.13626
+BR-DE-038067,Bahnbrücke/,DEE08,Naumburg (Saale),B180,Sonstige Straße,2017,71.8,13.6,composite steel and concrete,,2.3,2022,I,1,0,9,11.79166,51.16092
+BR-DE-038068,Mausabrücke/,DEE08,Naumburg (Saale),B180,,2002,5.6,11.5,reinforced concrete,,2.3,2020,II,0,0,9,11.78777,51.16416
+BR-DE-038069,Flutgrabenbrücke/,DEE08,Naumburg (Saale),B180,,2004,3.8,11.8,steel,,1.5,2020,II,1,0,9,11.78435,51.16584
+BR-DE-038070,Saaleflutbrücke/,DEE08,Roßbach,B180,,2003,32.2,12.5,composite steel and concrete,,2.3,2020,II,5,0,9,11.78143,51.16772
+BR-DE-038071,Radwegbrücke über die Mausa/,DEE08,Naumburg (Saale),,,2017,6.2,3.0,reinforced concrete,,2.0,2022,,0,0,9,11.78797,51.16407
+BR-DE-038072,Wethaubrücke/,DEE08,Wethau,B87,,2003,48.0,12.0,prestressed concrete,,2.3,2021,II,0,0,9,11.86131,51.13524
+BR-DE-038073,Bahnbrücke/,DEE08,Weißenfels,B87,,1952,10.2,10.8,reinforced concrete,,3.2,2022,II,4,0,9,11.95149,51.1939
+BR-DE-038074,Brauereizufluss/Brücke über den Brauereizufluss in Weißenfels,DEE08,Weißenfels,B87,,2011,7.2,27.2,reinforced concrete,restriction for heavy traffic,2.0,2022,I,3,0,9,11.96711,51.19495
+BR-DE-038075,Brücke über die Bahn/,DEE08,Görschen,B180,,2005,11.1,13.1,reinforced concrete,restriction for heavy traffic,2.7,2021,I,0,0,9,11.90734,51.115
+BR-DE-038076,Feldwegbrücke Langendorf-Nessa/RFB Berlin,DEE08,Kößlitz-Wiedebach,A9,Forstw.,1992,10.3,19.0,reinforced concrete,,2.5,2020,II,2,0,9,11.99395,51.16527
+BR-DE-038077,Wegbrücke Nessa/RFB Berlin,DEE08,Nessa,A9,WiWeg.,1992,10.5,18.9,reinforced concrete,,2.0,2020,II,6,0,9,11.98232,51.15206
+BR-DE-038078,Brücke über die DB-AG und einen Weg/RFB Berlin,DEE08,Nessa,A9,,1992,37.2,19.2,reinforced concrete,,2.5,2020,II,6,0,9,11.97971,51.14911
+BR-DE-038079,OVW Prittitz-Nessa über A 9/BW 84 Ü1,DEE08,Nessa,,A 9,2008,57.7,6.0,prestressed concrete,,2.0,2025,I,3,0,9,11.97452,51.1432
+BR-DE-038080,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Krauschwitz,A9,WiWeg.,1993,10.5,19.0,reinforced concrete,,2.3,2021,II,7,1,9,11.96436,51.13166
+BR-DE-038081,Brücke über einen Graben/RFB Berlin,DEE08,Krauschwitz,A9,,1993,3.3,21.2,reinforced concrete,,2.0,2021,II,1,0,9,11.95825,51.12387
+BR-DE-038082,Brücke über die DB-AG/RFB Berlin,DEE08,Reußen,A9,,1992,41.8,19.0,reinforced concrete,,2.5,2021,II,2,0,9,11.95593,51.11598
+BR-DE-038083,Brücke über die K 2203/RFB Berlin,DEE08,Reußen,A9,K 2203,1993,12.2,20.2,reinforced concrete,,2.7,2024,II,6,0,9,11.95585,51.11066
+BR-DE-038084,"Brücke über einen Radweg/OU WSF, W3",DEE08,Zorbau,B91,Radweg,1995,4.2,12.8,reinforced concrete,,2.3,2023,II,7,0,9,11.99958,51.18222
+BR-DE-038085,Brücke über einen Wirtschaftsweg/III. PA Deuben-Werschen; Bw 5,DEE08,Wildschütz,B91,WiWeg.,2022,9.0,12.1,reinforced concrete,,1.8,2022,,1,0,9,12.06832,51.12265
+BR-DE-038086,Brücke über eine Gemeindestraße/,DEE08,Oberwerschen,B91,Straße,2022,11.4,16.6,reinforced concrete,,1.3,2023,,9,0,9,12.06012,51.12828
+BR-DE-038087,"Brücke über einen Rad- und Gehweg/III. PA Deuben-Werschen, Bw 3",DEE08,Oberwerschen,B91,G+R,2022,7.0,16.6,reinforced concrete,,1.3,2023,,1,0,9,12.05728,51.13022
+BR-DE-038088,"Brücke über die Rippach/III. PA Deuben-Werschen, Bw 2",DEE08,Oberwerschen,B91,,2022,5.7,25.6,reinforced concrete,,1.2,2023,,1,0,9,12.05706,51.13036
+BR-DE-038089,"Brücke über den Mittelgraben/III. PA Deuben-Werschen, Bw 1",DEE08,Oberwerschen,B91,,2022,5.7,23.5,reinforced concrete,,1.3,2023,,0,0,9,12.05605,51.13105
+BR-DE-038090,Brücke über einen Wirtschaftsweg/BW 3,DEE08,Kössuln,B91,WiWeg.,2009,12.0,16.2,reinforced concrete,restriction for heavy traffic,2.3,2020,I,0,0,9,12.04178,51.14336
+BR-DE-038091,Brücke über die Nessa/,DEE08,Wernsdorf,B91,G+R,2009,17.0,16.2,reinforced concrete,restriction for heavy traffic,2.2,2020,I,1,0,9,12.03194,51.15197
+BR-DE-038092,Radwegbrücke über die Nessa/Radwegbrücke,DEE08,Wernsdorf,,,2009,10.7,3.5,reinforced concrete,,2.1,2020,,1,0,9,12.03198,51.15194
+BR-DE-038093,Kohlebahnbrücke/,DEE08,Naundorf,B91,,2012,18.0,9.2,composite steel and concrete,restriction for heavy traffic,2.2,2023,I,0,0,9,12.08674,51.11108
+BR-DE-038094,79Ü3 - Überführung der L 189/,DEE08,Zorbau,L189,A 9,2003,59.2,11.5,prestressed concrete,,2.3,2020,II,4,0,9,12.01532,51.19468
+BR-DE-038095,"Brücke über ein Werksgleis der MIBRAG/Ortsumfahrung Theißen, BW1",DEE08,Naundorf,B91,,2020,16.6,11.6,reinforced concrete,,1.7,2024,I,0,0,9,12.09733,51.10319
+BR-DE-038096,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Zorbau,A9,WiWeg.,1992,12.1,19.0,reinforced concrete,,2.7,2022,II,3,0,9,12.00973,51.18656
+BR-DE-038097,Brücke über die B 91 AS Weißenfels/RFB Berlin,DEE08,Zorbau,A9,B 91,2006,53.1,18.6,prestressed concrete,restriction for heavy traffic,2.3,2024,I,5,0,9,12.0032,51.17702
+BR-DE-038098,"Überführungsbauwerk i. Z. der Anbindung B 87 / B 91/OU WSF, Bw 6",DEE08,Zorbau,,B 91,1994,48.3,14.8,prestressed concrete,,2.4,2023,III,7,0,9,11.99967,51.18255
+BR-DE-038099,"Überführung Wirtschaftsweg/OU Bw, W2",DEE08,Weißenfels,,B 91,1994,42.7,6.0,prestressed concrete,,2.5,2023,II,0,0,9,12.00368,51.19061
+BR-DE-038100,Schwelereiableiter/,DEE08,Profen,B2,,1935,2.9,12.9,reinforced concrete,,3.0,2019,II,7,0,9,12.20921,51.12289
+BR-DE-038101,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Pretzsch,A9,WiWeg.,1993,9.0,19.0,reinforced concrete,,2.2,2022,II,4,0,9,11.95572,51.09846
+BR-DE-038102,89Ü1 - AS Naumburg - B 180 über BAB A 9/,DEE08,Pretzsch,B180,A 9,2002,60.5,11.5,prestressed concrete,,2.4,2025,II,4,0,9,11.95568,51.09186
+BR-DE-038103,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Schleinitz,A9,WiWeg.,1991,11.5,19.2,reinforced concrete,,2.3,2021,II,4,0,9,11.95557,51.0846
+BR-DE-038104,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Schleinitz,A9,WiWeg.,1991,8.8,18.9,reinforced concrete,,2.2,2021,II,9,0,9,11.95553,51.08113
+BR-DE-038105,Brücke über einen Graben und Weg/RFB Berlin,DEE08,Schleinitz,A9,WiWeg.,1991,5.6,26.6,reinforced concrete,,2.2,2021,II,5,1,9,11.9544,51.06893
+BR-DE-038106,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Waldau,A9,WiWeg.,1991,28.3,19.0,reinforced concrete,,2.0,2020,II,3,0,9,11.95315,51.06569
+BR-DE-038107,Brücke über einen Graben/RFB Berlin,DEE08,Weickelsdorf,A9,,1991,4.8,34.5,reinforced concrete,,2.7,2021,II,3,0,9,11.94872,51.05832
+BR-DE-038108,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Weickelsdorf,A9,WiWeg.,1991,10.4,19.0,reinforced concrete,,2.0,2021,II,0,0,9,11.9472,51.05596
+BR-DE-038109,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Roda,A9,WiWeg.,2001,26.8,19.0,prestressed concrete,,2.0,2023,III,3,0,9,11.94324,51.04992
+BR-DE-038110,Brücke (Gemeinde Str.) über die A 9/,DEE08,Roda,,A 9,2002,62.0,6.0,prestressed concrete,,2.4,2020,II,5,0,9,11.94167,51.0463
+BR-DE-038111,AS Droyßig - BAB A9 über die L 198/RFB Berlin Bauabschnitt 2,DEE08,Roda,A9,L 198,2001,26.0,20.2,prestressed concrete,,2.0,2023,III,4,0,9,11.94108,51.04063
+BR-DE-038112,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE08,Kleinhelmsdorf,A9,WiWeg.,1999,6.6,19.1,reinforced concrete,,2.0,2023,II,5,0,9,11.93966,51.03448
+BR-DE-038113,Brücke über einen Graben/RFB Berlin,DEE08,Roda,A9,,1936,5.0,30.2,reinforced concrete,,1.9,2022,II,3,0,9,11.94372,51.05067
+BR-DE-038114,Mühlgrabenbrücke/Brücke,DEE08,Zeitz,B2,,2012,14.7,15.5,reinforced concrete,restriction for heavy traffic,1.8,2023,I,1,0,9,12.12873,51.05136
+BR-DE-038115,Brücke über den Maibach/DL 16,DEE08,Theißen,B91,,2018,51.7,3.2,reinforced concrete,,1.2,2019,,1,0,9,12.11504,51.09036
+BR-DE-038116,Thierbachbrücke/,DEE08,Döschwitz,B180,,2011,6.6,11.2,reinforced concrete,,2.3,2022,I,2,0,9,12.05964,51.06317
+BR-DE-038117,Hasselbachbrücke/,DEE08,Näthern,B180,,1999,13.5,16.1,reinforced concrete,,2.5,2021,II,6,0,9,12.09035,51.05568
+BR-DE-038118,"Brücke über eine Gemeindestraße/Ortsumfahrung Theißen, BW05",DEE08,Theißen,B91,G,2019,11.0,19.5,reinforced concrete,,1.3,2019,I,1,0,9,12.11549,51.0899
+BR-DE-038119,"Brücke über die DB-AG/Ortsumfahrung Theißen, BW04",DEE08,Theißen,B91,,2019,20.7,11.6,reinforced concrete,,1.8,2019,I,0,0,9,12.11415,51.09135
+BR-DE-038120,"Brücke über die L 191/OU Theißen, BW03",DEE08,Theißen,B91,L 191,2018,26.5,11.6,composite steel and concrete,,1.7,2023,I,0,0,9,12.11294,51.09327
+BR-DE-038121,"Brücke über ein Werksgleis der MIBRAG/Ortsumfahrung Theißen, BW02",DEE08,Nonnewitz,B91,,2019,20.6,11.6,reinforced concrete,,1.3,2024,I,0,0,9,12.1113,51.09592
+BR-DE-038122,Grabenbrücke/,DEE08,Droßdorf,B2,,1810,3.0,23.6,stone,,2.3,2025,II,1,0,9,12.12327,51.0091
+BR-DE-038123,Elsterbrücke/,DEE08,Zeitz,B2,,1996,107.9,12.5,prestressed concrete,,2.0,2019,II,5,0,9,12.12783,51.05514
+BR-DE-038124,Hasselbachbrücke/,DEE08,Zeitz,B180,,1976,8.7,11.3,reinforced concrete,,2.8,2025,II,5,0,9,12.10541,51.05326
+BR-DE-038125,Floßgrabenbrücke/,DEE08,Grana,B180,,1958,4.7,9.0,reinforced concrete,,3.0,2019,II,9,0,9,12.10228,51.05501
+BR-DE-038126,"Brücke über exK2220 und WW/OU ZZ, B91-B2, Bw 4",DEE08,Zeitz,B2,G,2006,80.0,11.8,prestressed concrete,restriction for heavy traffic,2.3,2023,I,1,0,9,12.11234,51.03875
+BR-DE-038127,"Mühlgrabenbrücke/BW3 - Brücke i. Z. d. B2/B91,OU Zeitz - Theißen",DEE08,Großosida,B2,,2007,52.0,11.5,prestressed concrete,restriction for heavy traffic,2.4,2024,I,1,0,9,12.10849,51.04061
+BR-DE-038128,"Weiße-Elster-Brücke/OU ZZ, L 193-B2, Bw 2",DEE08,Kleinosida,B2,,2007,98.8,11.5,prestressed concrete,,2.4,2024,I,0,0,9,12.10516,51.04229
+BR-DE-038129,"Südzuckerbrücke/OU ZZ, L 193-B 2, Bw 1",DEE08,Kleinosida,B2,L 193,2006,79.2,11.6,prestressed concrete,,2.9,2023,I,2,0,9,12.10214,51.04431
+BR-DE-038130,"Floßgrabenbrücke/OU ZZ, B 91-B 180 (L 193), Bw 5",DEE08,Kleinosida,B2,WiWeg.,1998,34.8,14.8,prestressed concrete,,2.5,2021,II,1,0,9,12.09917,51.04715
+BR-DE-038131,"WW-Brücke/OU ZZ, B 91-B 180, Bw 4",DEE08,Grana,B2,WiWeg.,1999,10.0,11.5,reinforced concrete,,2.4,2022,II,0,0,9,12.09733,51.05092
+BR-DE-038132,"Brücke über die B 180/OU ZZ, Bw 3",DEE08,Grana,B2,B 180,1998,27.6,11.5,prestressed concrete,,2.3,2020,II,2,0,9,12.0982,51.05502
+BR-DE-038133,Floßgrabenbrücke/,DEE08,Grana,B2,,2000,358.0,11.5,composite steel and concrete,,2.3,2024,II,0,0,9,12.09924,51.05745
+BR-DE-038134,"WW-Brücke über die B 2/OU ZZ, B 91-B 180 (L 193), Bw 1Ü",DEE08,Zeitz,,B 2,1999,28.0,6.0,prestressed concrete,,2.2,2022,,0,0,9,12.10875,51.06923
+BR-DE-038135,Überführung ehem. B91 über B2/(ehem. B 91 0014),DEE08,Theißen,,B 2,2003,31.1,10.5,prestressed concrete,,2.4,2020,,3,0,9,12.11595,51.07634
+BR-DE-038136,Brücke i. Z. einer GV-Straße über die B 2/,DEE08,Zeitz,,B 2,2002,30.5,10.0,prestressed concrete,,2.5,2019,,1,0,9,12.14592,51.07841
+BR-DE-038137,Brücke über einen Schienenweg/,DEE08,Zeitz,B2,,2004,8.9,11.5,reinforced concrete,,2.3,2020,II,0,0,9,12.15027,51.07952
+BR-DE-038138,"Floßgrabenbrücke/OU ZZ, B 91-B 2, Bw 4",DEE08,Zeitz,B2,,2003,28.0,11.5,prestressed concrete,,2.4,2020,II,0,0,9,12.15474,51.08037
+BR-DE-038139,Brücke über die DB-AG/,DEE08,Zeitz,B2,,2002,23.2,11.8,prestressed concrete,,2.5,2020,II,1,0,9,12.15831,51.08047
+BR-DE-038140,Maibachbrücke/,DEE08,Bornitz,B2,,1999,3.0,13.4,steel,,2.6,2022,II,0,0,9,12.16492,51.08382
+BR-DE-038141,WW - Brücke über die B 2/,DEE08,Zeitz,,B 2,2002,28.1,4.5,prestressed concrete,,1.9,2020,,0,0,9,12.12606,51.07901
+BR-DE-038142,Neue Brücke über die Hessesche Aue/,DEE09,Hessen,B79,,2006,5.8,10.0,reinforced concrete,restriction for heavy traffic,2.4,2023,I,1,0,9,10.783,52.0184
+BR-DE-038143,Brücke über den Oberen Beiläufer/,DEE09,Dedeleben,B244,,1994,2.5,9.5,reinforced concrete,,2.5,2024,II,0,0,9,10.88608,52.05626
+BR-DE-038144,Marienbachbrücke/,DEE09,Dedeleben,B244,,1986,2.6,11.5,reinforced concrete,,2.0,2021,II,2,0,9,10.89288,52.03107
+BR-DE-038145,Amphibiendurchlass/Rifa Wernigerode,DEE09,Abbenrode,A36,,2000,2.2,11.0,reinforced concrete,,2.1,2023,II,1,0,9,10.61908,51.93759
+BR-DE-038146,K 1332 über die A 36 (Bw 5Ü)/,DEE09,Abbenrode,K1332,A 36,1999,32.0,10.0,prestressed concrete,,2.3,2022,I,0,0,9,10.6255,51.93687
+BR-DE-038147,AS Abbenrode - K 1336 über A 36/,DEE09,Abbenrode,K1336,A 36,1999,52.2,10.0,prestressed concrete,,2.0,2023,III,1,0,9,10.63747,51.93428
+BR-DE-038148,Brücke im Zuge des Schauener Stieges über A 36/,DEE09,Abbenrode,,A 36,1999,50.0,6.0,prestressed concrete,,2.4,2022,II,0,0,9,10.64685,51.93021
+BR-DE-038149,Brücke über die Stimmecke/RFB West-Ost,DEE09,Abbenrode,A36,,2001,13.0,14.2,reinforced concrete,restriction for heavy traffic,2.3,2022,II,2,0,9,10.65148,51.92716
+BR-DE-038150,Radwegbrücke über die Aue/,DEE09,Zilly,,,2007,11.0,3.0,reinforced concrete,,2.3,2024,,0,0,9,10.82717,51.95747
+BR-DE-038151,Brücke über die Bahn/,DEE09,Langeln,B244,,1945,9.0,9.0,composite steel and concrete,,3.0,2021,II,0,0,9,10.80042,51.92374
+BR-DE-038152,Auebrücke/,DEE09,Zilly,B244,,1973,4.2,9.7,reinforced concrete,,2.3,2021,III,0,0,9,10.82721,51.95751
+BR-DE-038153,Brücke über den Kalbkebach/,DEE09,Deersheim,B79,,2001,8.2,12.0,reinforced concrete,,2.2,2019,II,0,0,9,10.80981,51.99601
+BR-DE-038154,Brücke über die K 1334 mit Stützwand/Brücke über die K 1334,DEE09,Dardesheim,B79,K 1334,1995,63.4,13.1,prestressed concrete,,1.9,2024,II,0,0,9,10.82202,51.97666
+BR-DE-038155,Thiemühlenbrücke,DEE09,Dardesheim,,B 79,1995,24.0,6.0,prestressed concrete,,2.3,2024,,0,0,9,10.82296,51.98059
+BR-DE-038156,Brücke über die DBAG/Richtungsfahrbahn Vienenburg - Wernigerode,DEE09,Stapelburg,A36,,2001,46.0,14.4,prestressed concrete,restriction for heavy traffic,2.3,2019,III,1,0,9,10.67443,51.90827
+BR-DE-038157,AS Stapelburg - L 88 über A 36/,DEE09,Stapelburg,L88,A 36,1998,46.6,10.0,prestressed concrete,,2.3,2021,II,1,0,9,10.68011,51.90489
+BR-DE-038158,Brücke über einen Graben/,DEE09,Aspenstedt,B79,,1993,2.7,13.6,reinforced concrete,,2.5,2019,II,1,0,9,10.9599,51.92448
+BR-DE-038159,Brockenblickbrücke/,DEE09,Athenstedt,B79,,1900,2.8,11.2,stone,,2.7,2019,III,0,0,9,10.89668,51.94449
+BR-DE-038160,Brücke über einen Graben/,DEE09,Dardesheim,B79,,1994,2.2,28.0,reinforced concrete,,2.0,2019,II,0,0,9,10.85034,51.97014
+BR-DE-038161,Brücke über einen Bach/,DEE09,Dardesheim,B79,,1995,4.0,20.0,reinforced concrete,,2.0,2021,II,2,0,9,10.83534,51.96985
+BR-DE-038162,Brücke über die B 79 und den Kalbkebach/,DEE09,Dardesheim,K1334,B 79,1995,64.8,11.8,prestressed concrete,,2.3,2024,,5,0,9,10.83255,51.9701
+BR-DE-038163,Brücke über den Dentalbach/,DEE09,Athenstedt,B79,,2006,9.2,11.9,reinforced concrete,,2.7,2023,I,1,0,9,10.9218,51.93634
+BR-DE-038164,Limbachbrücke/,DEE09,Schwanebeck,B245,,1900,5.1,10.5,stone,,2.9,2022,II,0,0,9,11.12106,51.96584
+BR-DE-038165,Brücke über die Tintelene/,DEE09,Halberstadt,B79,,2003,4.4,18.8,reinforced concrete,,2.0,2020,II,0,0,9,11.02922,51.89994
+BR-DE-038166,Brücke über die Holtemme/,DEE09,Groß Quenstedt,B245,,1998,14.8,10.0,reinforced concrete,,1.9,2021,II,0,0,9,11.1085,51.92305
+BR-DE-038167,"Neue Wehrstedter Brücke über die Stadtstraße, BW1/",DEE09,Halberstadt,B81,B 81 (Ast),2004,13.0,15.0,reinforced concrete,,2.8,2022,II,11,0,9,11.06876,51.89976
+BR-DE-038168,Neue Wehrstedter Brücke über die DBAG/,DEE09,Halberstadt,B81,,2005,125.0,19.0,composite steel and concrete,restriction for heavy traffic,2.4,2022,II,7,0,9,11.07003,51.90013
+BR-DE-038169,Grabenbrücke/,DEE09,Halberstadt,B81,,1870,2.6,15.1,stone,,2.7,2023,II,1,0,9,11.11526,51.91188
+BR-DE-038170,Grabenbrücke/,DEE09,Halberstadt,B81,,1870,2.6,15.1,stone,,2.8,2023,II,1,0,9,11.11536,51.9119
+BR-DE-038171,Grabenbrücke/,DEE09,Emersleben,B81,,1870,2.7,15.2,stone,,3.0,2023,III,0,0,9,11.13667,51.91738
+BR-DE-038172,Zillierbachbrücke Westerntor/,DEE09,Wernigerode,B244,,2001,9.9,16.2,reinforced concrete,,2.4,2019,II,14,0,9,10.78047,51.83224
+BR-DE-038173,Ernst-Wilhelm-Deistel-Brücke/,DEE09,Wernigerode,B244,,2004,10.4,11.5,reinforced concrete,restriction for heavy traffic,2.2,2021,II,9,0,9,10.78424,51.83068
+BR-DE-038174,Holtemmebrücke,DEE09,Wernigerode,B244,,2008,10.1,17.2,reinforced concrete,restriction for heavy traffic,2.5,2019,I,11,0,9,10.77883,51.83433
+BR-DE-038175,Brücke über die Holtemme/,DEE09,Wernigerode,B244,,2001,9.8,13.0,reinforced concrete,,2.5,2025,II,4,0,9,10.79164,51.84716
+BR-DE-038176,Brücke über den Kohlgartengraben/,DEE09,Wernigerode,A36,,2001,2.3,34.0,reinforced concrete,,2.5,2020,II,9,0,9,10.81857,51.85031
+BR-DE-038177,Holtemmebrücke in Wernigerode/Brücke i. Z. d. B244 ü. d. Holtemme,DEE09,Wernigerode,B244,,2006,16.1,12.4,reinforced concrete,,2.3,2023,I,1,0,9,10.78072,51.83788
+BR-DE-038178,K1332 über A 36/,DEE09,Veckenstedt,K1332,A 36,1999,64.4,10.0,prestressed concrete,,2.3,2022,III,1,0,9,10.7006,51.89772
+BR-DE-038179,Brücke ü. d. A 36 i. Z. eines Wirtschaftsweges/Brücke ü. d. B6n i. Z. eines Wirtschaftsweges,DEE09,Veckenstedt,,A 36,1999,44.1,6.0,prestressed concrete,,2.5,2022,II,1,0,9,10.70698,51.8942
+BR-DE-038180,Brücke über den Ablaufgraben/RFB West-Ost,DEE09,Veckenstedt,A36,,1999,8.6,14.4,reinforced concrete,,2.4,2022,II,0,0,9,10.7074,51.89391
+BR-DE-038181,Ellerbachbrücke/RFB West-Ost,DEE09,Veckenstedt,A36,,1999,11.5,14.4,reinforced concrete,,2.4,2022,II,0,0,9,10.70949,51.89225
+BR-DE-038182,Ilsebrücke/RFB West-Ost,DEE09,Ilsenburg (Harz),A36,,1999,60.2,14.2,prestressed concrete,restriction for heavy traffic,2.4,2022,III,0,0,9,10.71136,51.89053
+BR-DE-038183,AS Ilsenburg - K1335 über A 36/Brücke über die B 6N AS Ilenburg,DEE09,Ilsenburg (Harz),K1355,A 36,1999,45.0,10.0,prestressed concrete,,2.4,2022,III,1,0,9,10.71376,51.88827
+BR-DE-038184,Brücke über den Nonnenbach/RFB West-Ost,DEE09,Ilsenburg (Harz),A36,,1999,13.2,14.2,reinforced concrete,restriction for heavy traffic,2.3,2022,II,0,0,9,10.72588,51.88205
+BR-DE-038185,WW-Brücke über die A 36/,DEE09,Ilsenburg (Harz),,A 36,1999,45.0,6.5,prestressed concrete,,2.4,2022,III,0,0,9,10.73149,51.88069
+BR-DE-038186,Brücke über den Rammelsbach/RFB West-Ost,DEE09,Ilsenburg (Harz),A36,,1999,19.5,14.3,reinforced concrete,,2.3,2022,II,1,0,9,10.73878,51.87853
+BR-DE-038187,WW-Brücke über die A 36/,DEE09,Schmatzfeld,,A 36,1999,43.3,6.5,prestressed concrete,,2.4,2022,III,0,0,9,10.754,51.87292
+BR-DE-038188,Brücke über den Schneibeckebach/RFB West-Ost,DEE09,Schmatzfeld,A36,,1999,6.0,14.4,reinforced concrete,,2.2,2023,II,0,0,9,10.75498,51.87271
+BR-DE-038189,AS Wernigerode Nord - B 244 über A36/,DEE09,Schmatzfeld,B244,A 36,1998,96.0,11.5,prestressed concrete,,2.5,2022,II,1,0,9,10.7628,51.87187
+BR-DE-038190,B 244 über die A 36/,DEE09,Reddeber,B244,A 36,2000,51.0,13.2,prestressed concrete,,2.3,2024,II,1,0,9,10.77799,51.87157
+BR-DE-038191,L 86 über die A 36/,DEE09,Reddeber,L86,A 36,2001,41.9,13.2,prestressed concrete,,2.3,2024,II,2,1,9,10.79954,51.8611
+BR-DE-038192,Talbrücke Holtemme/RFB West-Ost,DEE09,Reddeber,A36,,2002,116.2,14.2,prestressed concrete,,2.3,2019,III,1,0,9,10.80638,51.85609
+BR-DE-038193,WW-brücke über die A 36/,DEE09,Wernigerode,,A 36,2001,42.0,6.0,prestressed concrete,,2.3,2025,II,2,0,9,10.80967,51.8542
+BR-DE-038194,AS Wernigerode Mitte - L 82 über A 36/,DEE09,Wernigerode,L82,A 36,2001,50.1,13.2,prestressed concrete,,2.3,2024,II,9,0,9,10.81907,51.85015
+BR-DE-038195,Amphibiendurchlass/,DEE09,Schmatzfeld,A36,,1999,2.2,40.0,reinforced concrete,,2.2,2022,II,0,0,9,10.74401,51.87628
+BR-DE-038196,Neue Bahnbrücke Blankenburg/,DEE09,Blankenburg (Harz),B81,,2010,26.8,13.8,prestressed concrete,,2.3,2021,I,0,0,9,10.94309,51.80887
+BR-DE-038197,Brücke über den Wolfsholzgraben/,DEE09,Wernigerode,A36,,2001,2.3,39.4,reinforced concrete,,2.5,2020,II,1,0,9,10.83982,51.84514
+BR-DE-038198,Brücke über den Goldbach/,DEE09,Heimburg,B81,,1961,5.3,11.6,prestressed concrete,,2.3,2024,II,1,0,9,10.93349,51.82208
+BR-DE-038199,"Brücke über A 36, BW 33/",DEE09,Wernigerode,,A 36,2001,40.5,6.0,prestressed concrete,,2.8,2024,II,1,0,9,10.84192,51.84474
+BR-DE-038200,K 1346 über die A 36/,DEE09,Benzingerode,K1346,A 36,2003,44.4,10.0,prestressed concrete,,2.8,2020,II,4,0,9,10.86946,51.84064
+BR-DE-038201,Überführung eines WW (A 36 BW 35)/,DEE09,Benzingerode,,A 36,2003,48.0,6.0,prestressed concrete,,2.7,2020,II,2,0,9,10.89164,51.83916
+BR-DE-038202,L 84 über die A 36/,DEE09,Heimburg,L84,A 36,2003,51.0,10.5,prestressed concrete,,2.8,2020,II,1,0,9,10.92316,51.82577
+BR-DE-038203,"AS Halberstadt - A 36 über L 85/RFB Aschersleben, westl. Überbau",DEE09,Heimburg,A36,L 85,2004,37.5,15.0,prestressed concrete,,2.3,2023,III,2,0,9,10.92506,51.82402
+BR-DE-038204,Brücke über einen Wirtschaftsweg/Richtungsfahrbahn West-Ost,DEE09,Heimburg,A36,WiWeg.,2004,6.3,17.6,reinforced concrete,restriction for heavy traffic,1.8,2022,II,1,0,9,10.92959,51.81979
+BR-DE-038205,Talbrücke Birkental/RFB Bernburg,DEE09,Blankenburg (Harz),A36,,2004,143.0,14.4,composite steel and concrete,,2.3,2021,III,0,0,9,10.93589,51.81504
+BR-DE-038206,AS Blankenburg Mitte - B 81 über A 36/,DEE09,Blankenburg (Harz),B81,A 36,2003,62.7,11.5,prestressed concrete,,2.8,2020,II,7,0,9,10.94198,51.81174
+BR-DE-038207,Wirtschaftswegbrücke über die A 36/B 6N BW 41,DEE09,Blankenburg (Harz),,A 36,2004,41.5,6.0,prestressed concrete,,2.3,2021,III,2,0,9,10.94628,51.80996
+BR-DE-038208,Wirtschaftswegbrücke über die A 36/,DEE09,Blankenburg (Harz),,A 36,2003,42.0,6.0,prestressed concrete,,2.3,2021,II,0,0,9,10.95905,51.80654
+BR-DE-038209,WW-Brücke über die A 36 und Stollengraben/,DEE09,Blankenburg (Harz),,A 36,2004,44.5,10.0,prestressed concrete,,2.2,2021,I,0,0,9,10.97738,51.80514
+BR-DE-038210,AS Blankenburg Ost - Brücke über A 36/,DEE09,Blankenburg (Harz),A36,A 36,2005,45.2,12.0,prestressed concrete,,2.4,2022,I,3,0,9,10.99822,51.80466
+BR-DE-038211,Knickgrabenbrücke/RFB West-Ost,DEE09,Heimburg,A36,,2003,2.3,15.0,reinforced concrete,,1.7,2020,II,1,0,9,10.90777,51.83507
+BR-DE-038212,Brücke über den Hellbach/RFB West-Ost,DEE09,Benzingerode,A36,,2002,3.3,15.2,reinforced concrete,restriction for heavy traffic,1.8,2020,II,0,0,9,10.89579,51.83848
+BR-DE-038213,Brücke über einen Wildwechsel Bau-Nr: 35.2/RF Ost,DEE09,Heimburg,A36,,2003,10.9,12.5,reinforced concrete,,2.2,2020,II,1,0,9,10.91451,51.83194
+BR-DE-038214,Heimburger Grabenbrücke/RFB Wernigerode - Blankenburg,DEE09,Heimburg,A36,,2004,2.5,31.0,reinforced concrete,,1.5,2021,II,4,0,9,10.92656,51.82259
+BR-DE-038215,Brücke im Zuge eines WW über die A 36/Brücke im Zuge eines WW über die B 6N,DEE09,Blankenburg (Harz),,A 36,2004,41.3,6.0,prestressed concrete,,2.0,2023,I,1,0,9,10.98694,51.8049
+BR-DE-038216,WW-Brücke über den Knickgraben parallel zur A 36/,DEE09,Heimburg,,,2003,2.7,4.5,reinforced concrete,,2.2,2020,I,1,0,9,10.9076,51.83514
+BR-DE-038217,WW-Brücke über den Hellbach parallel zur A 36,DEE09,Benzingerode,,,2002,3.3,7.4,reinforced concrete,,1.3,2025,I,0,0,9,10.89579,51.83848
+BR-DE-038218,Brücke über den Mühlgraben/,DEE09,Halberstadt,B79,,1964,3.1,14.6,reinforced concrete,,1.9,2019,II,4,0,9,11.03474,51.89565
+BR-DE-038219,Brücke über die Holtemme/,DEE09,Halberstadt,B79,,1978,12.0,12.0,prestressed concrete,,3.4,2022,III,3,0,9,11.03373,51.89718
+BR-DE-038220,Überführung Wirtschaftsweg (WW 02)/,DEE09,Harsleben,,B 79,2018,34.8,6.0,reinforced concrete,,1.9,2024,,0,0,9,11.09492,51.85732
+BR-DE-038221,Brücke über den Reitweg/,DEE09,Harsleben,B79,WiWeg.,2018,13.6,12.2,reinforced concrete,,1.7,2024,I,0,0,9,11.08857,51.86355
+BR-DE-038222,Überführung Wirtschaftsweg (WW07)/,DEE09,Harsleben,,B 79,2018,33.9,6.0,reinforced concrete,,1.8,2024,,1,0,9,11.08608,51.86717
+BR-DE-038223,Brücke über den Goldbach/Brücke,DEE09,Harsleben,B79,Gehweg,2018,13.6,24.7,reinforced concrete,,2.2,2023,I,9,0,9,11.08547,51.87206
+BR-DE-038224,Fußgängersteg über dern Goldbach/,DEE09,Harsleben,,,2018,7.5,2.3,reinforced concrete,,1.0,2023,,9,0,9,11.08549,51.87216
+BR-DE-038225,Brücke über die B 79,DEE09,Harsleben,L24,B 79,2018,28.8,15.0,reinforced concrete,,2.2,2023,,0,0,9,11.08632,51.87462
+BR-DE-038226,Brücke über den Sauteichsgraben/Brücke,DEE09,Harsleben,B79,,2019,11.1,11.6,reinforced concrete,,1.9,2024,,0,0,9,11.09089,51.87962
+BR-DE-038227,Brücke über einen Wirtschaftsweg/,DEE09,Halberstadt,B79,WiWeg.,2019,9.5,15.3,reinforced concrete,,2.0,2024,I,0,0,9,11.1091,51.88877
+BR-DE-038228,Brücke über die DB-AG und WW/,DEE09,Halberstadt,B79,WiWeg.,2019,34.0,11.6,reinforced concrete,,1.8,2024,I,0,0,9,11.1105,51.8907
+BR-DE-038229,Brücke über den Frevelgraben/,DEE09,Halberstadt,B79,,2019,11.1,11.6,reinforced concrete,,2.2,2024,I,0,0,9,11.11154,51.89581
+BR-DE-038230,Wirtschaftswegbrücke über den Frevelgraben/,DEE09,Halberstadt,,,2019,11.2,6.0,reinforced concrete,,1.3,2024,,0,0,9,11.11154,51.89578
+BR-DE-038231,K 1348 (westlicher) über die A 36/,DEE09,Blankenburg (Harz),K1348,A 36,2005,43.1,10.0,prestressed concrete,restriction for heavy traffic,2.4,2022,I,1,0,9,11.00251,51.8047
+BR-DE-038232,K1348 (östlicher) über die A 36/Brücke über die B 6N,DEE09,Börnecke,K1348,A 36,2005,45.8,10.0,prestressed concrete,restriction for heavy traffic,2.0,2022,I,2,0,9,11.04291,51.81412
+BR-DE-038233,K 1332 über die A 36 (BW 49)/Brücke im Zuge der K2359 über die B6n Bw 49-Ü,DEE09,Westerhausen,K1322,A 36,2006,44.0,10.0,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,11.06498,51.8177
+BR-DE-038234,Brücke über einen WW/RiFa Bernburg,DEE09,Westerhausen,A36,WiWeg.,2005,12.3,14.5,reinforced concrete,restriction for heavy traffic,2.4,2022,I,1,0,9,11.0814,51.81667
+BR-DE-038235,WW-Brücke über die A 36/,DEE09,Quedlinburg,,A 36,2005,39.0,4.5,prestressed concrete,,1.9,2023,I,0,0,9,11.11693,51.81137
+BR-DE-038236,AS Quedlinburg Mitte - B 79 über A 36/,DEE09,Quedlinburg,B79,A 36,2006,48.9,13.2,prestressed concrete,,2.3,2023,I,4,0,9,11.1279,51.81229
+BR-DE-038237,"Brücke i. Z. d. A 36 über den Wegelebener Weg/südliches Teilbauwerk, RFB West-Ost",DEE09,Quedlinburg,A36,Sonstige Straße,2006,9.0,14.4,reinforced concrete,restriction for heavy traffic,2.4,2023,I,0,0,9,11.15053,51.81509
+BR-DE-038238,"AS Thale - L 240 über A36/Brücke über die B 6N, BW 47.1",DEE09,Börnecke,A36,A 36,2005,46.4,11.5,prestressed concrete,,2.4,2022,I,5,0,9,11.02904,51.80971
+BR-DE-038239,Grünbrücke über die A 36/Grünbrücke an der Schichtrippe,DEE09,Börnecke,,A 36,2006,42.9,33.0,reinforced concrete,,2.0,2023,I,0,0,9,11.04424,51.8145
+BR-DE-038240,Börnecker Bachbrücke BW 48.2 A/RFB West-Ost,DEE09,Westerhausen,A36,Radweg,2005,9.6,17.2,reinforced concrete,restriction for heavy traffic,1.8,2022,I,1,0,9,11.04854,51.81561
+BR-DE-038241,Brücke im Zuge des Ditfurter Weges über die A 36/,DEE09,Quedlinburg,,A 36,2006,38.8,4.5,prestressed concrete,,2.0,2023,I,0,0,9,11.17105,51.81303
+BR-DE-038242,BW 55A Überführung der A 36 über den Mühlengraben/RFB West-Ost,DEE09,Quedlinburg,A36,,2006,27.1,14.3,prestressed concrete,restriction for heavy traffic,2.3,2023,I,1,0,9,11.17693,51.81132
+BR-DE-038243,Brücke über die DB-AG Thale-Wegeleben/RFB West-Ost,DEE09,Quedlinburg,A36,,2006,12.0,14.2,reinforced concrete,restriction for heavy traffic,2.3,2023,I,1,0,9,11.18656,51.80845
+BR-DE-038244,"Bodebrücke, A 36 BW 57/Teilbauwerk Süd (RF Bernburg)",DEE09,Quedlinburg,A36,WiWeg.,2007,130.0,14.4,composite steel and concrete,,2.3,2024,I,0,0,9,11.18955,51.80755
+BR-DE-038245,AS Quedlinburg Ost - L 66 über A 36/,DEE09,Quedlinburg,L66,A 36,2006,49.2,12.8,prestressed concrete,,2.3,2023,I,1,0,9,11.19516,51.80588
+BR-DE-038246,Brücke i. Z. eines Verbindungsweges über die A 36/,DEE09,Morgenrot,,A 36,2006,42.8,6.0,prestressed concrete,,2.3,2023,I,0,0,9,11.20579,51.80288
+BR-DE-038247,Lagerwegbrücke BW 55.1 A/RFB West-Ost,DEE09,Quedlinburg,A36,WiWeg.,2007,6.3,14.9,reinforced concrete,restriction for heavy traffic,2.3,2024,I,0,0,9,11.18182,51.80986
+BR-DE-038248,Brücke i. Z. d. A 36 über einen WW u. Flutgelände/Brücke Bw 57.1 A i. Z. d. B6n zur BAB14,DEE09,Quedlinburg,A36,WiWeg.,2006,6.2,14.4,reinforced concrete,restriction for heavy traffic,2.2,2023,I,0,0,9,11.192,51.80682
+BR-DE-038249,Bodebrücke/,DEE09,Elend,B27,,1994,9.9,13.4,reinforced concrete,,2.2,2023,II,2,0,9,10.68276,51.74421
+BR-DE-038250,Brücke über die Wormke,DEE09,Königshütte (Harz),B27,,1953,3.7,33.2,reinforced concrete,,2.4,2024,II,0,0,9,10.72623,51.7434
+BR-DE-038251,Steinbachbrücke,DEE09,Königshütte (Harz),B27,,1959,3.6,9.7,reinforced concrete,,2.8,2024,II,1,0,9,10.74777,51.75019
+BR-DE-038252,Westliche Radwegbrücke über den Mühlgraben,DEE09,Elbingerode (Harz),,,2002,5.0,2.5,timber,restriction for heavy traffic,2.7,2024,,1,0,9,10.82243,51.76704
+BR-DE-038253,Östliche Radwegbrücke über den Mühlgraben,DEE09,Elbingerode (Harz),,,2002,5.0,2.5,timber,restriction for heavy traffic,2.7,2024,,2,0,9,10.82483,51.76678
+BR-DE-038254,Brücke über den Mühlgraben/,DEE09,Rübeland,B27,,2009,4.6,19.6,reinforced concrete,,2.3,2020,I,0,0,9,10.82836,51.76405
+BR-DE-038255,Brücke über einen Graben/,DEE09,Rübeland,B27,,2009,4.7,19.7,reinforced concrete,,2.8,2020,I,0,0,9,10.83021,51.76224
+BR-DE-038256,"unter der ""Wasserstraße"" längs geführter Bach/u. d. Wasserstraße von Torstraße bis Markt",DEE09,Elbingerode (Harz),B27,,1974,2.5,115.0,reinforced concrete,,2.6,2023,II,5,0,9,10.80303,51.76957
+BR-DE-038257,unter Wasserstr. und Rohrbachstr. längs geführ. Bach/Kanal im Zuge der Wasserstraße,DEE09,Elbingerode (Harz),B27,,2013,5.1,5.5,reinforced concrete,,2.5,2023,I,1,0,9,10.80468,51.76979
+BR-DE-038258,Warme Bode Brücke/,DEE09,Tanne,B242,,1997,22.7,9.5,reinforced concrete,,2.5,2019,II,0,0,9,10.72743,51.69906
+BR-DE-038259,Brücke über den Mühlgraben mit Stützwand/Brücke über Mühlgraben,DEE09,Rübeland,B27,,2009,6.1,11.5,reinforced concrete,restriction for heavy traffic,2.8,2020,I,0,0,9,10.83305,51.76185
+BR-DE-038260,Brücke über den Graben I/,DEE09,Rübeland,B27,,1996,5.1,12.6,reinforced concrete,,2.5,2019,II,0,0,9,10.83833,51.75685
+BR-DE-038261,Bodebrücke Wendefurth/,DEE09,Wendefurth,B81,,1955,14.4,11.5,reinforced concrete,,2.9,2023,II,3,0,9,10.92198,51.74072
+BR-DE-038262,Jordansbachbrücke,DEE09,Cattenstedt,B81,,1996,3.0,9.8,reinforced concrete,,2.2,2019,II,0,0,9,10.96807,51.77807
+BR-DE-038263,"Stützwand an der Getel/BW 9, Brücke über einen Graben",DEE09,Ballenstedt,B185,,2016,2.5,13.5,reinforced concrete,,1.3,2021,I,1,0,9,11.24841,51.72524
+BR-DE-038264,Flutgrabenbrücke/,DEE09,Ermsleben,B185,,2002,5.5,10.4,reinforced concrete,,1.4,2020,II,2,1,9,11.33713,51.73366
+BR-DE-038265,Flutgrabenbrücke/,DEE09,Ermsleben,B185,,1963,4.2,8.5,reinforced concrete,,2.5,2019,II,1,0,9,11.34818,51.73225
+BR-DE-038266,Selkebrücke Ermsleben/,DEE09,Ermsleben,B185,,2002,22.0,10.0,prestressed concrete,,2.3,2020,II,0,0,9,11.33471,51.73477
+BR-DE-038267,Rappbode-Brücke/,DEE09,Trautenstein,B242,,1898,11.8,9.5,reinforced concrete,,2.3,2021,II,1,0,9,10.7819,51.68468
+BR-DE-038268,Warme Bode Brücke/,DEE09,Sorge,B242,,1990,12.3,10.5,reinforced concrete,,2.4,2021,II,3,0,9,10.67253,51.69846
+BR-DE-038269,Tiefenbachbrücke,DEE09,Rotacker,B81,,1998,8.0,14.3,reinforced concrete,,2.8,2021,II,3,0,9,10.81444,51.63934
+BR-DE-038270,Hasselbrücke/,DEE09,Hasselfelde,B242,,1881,3.9,7.0,stone,restriction for heavy traffic,3.0,2021,III,3,0,9,10.87542,51.68094
+BR-DE-038271,Sellebrücke/,DEE09,Hasselfelde,B242,,1981,5.1,9.3,prestressed concrete,,3.4,2021,II,2,0,9,10.85738,51.68831
+BR-DE-038272,Hasselbrücke Hasselfelde/,DEE09,Hasselfelde,B81,,2000,8.5,17.1,reinforced concrete,,2.3,2023,II,1,0,9,10.85763,51.69284
+BR-DE-038273,Grabenbrücke II,DEE09,Rotacker,B81,,1998,4.2,12.5,reinforced concrete,,2.4,2021,II,1,0,9,10.83416,51.67278
+BR-DE-038274,Grabenbrücke III,DEE09,Hasselfelde,B81,,1960,2.9,15.2,reinforced concrete,,2.0,2021,II,4,0,9,10.84084,51.68598
+BR-DE-038275,Selkebrücke Mägdesprung/,DEE09,Mägdesprung,B185,,2002,12.9,11.0,reinforced concrete,restriction for heavy traffic,2.4,2020,II,0,0,9,11.13184,51.66949
+BR-DE-038276,Selkebrücke/,DEE09,Alexisbad,B185,,1972,12.9,10.0,reinforced concrete,,3.0,2019,II,1,0,9,11.11699,51.65413
+BR-DE-038277,Selkebrücke,DEE09,Mägdesprung,B185,,2002,22.2,12.2,prestressed concrete,,2.8,2019,II,0,0,9,11.12735,51.66414
+BR-DE-038278,Selkebrücke/,DEE09,Alexisbad,B242,,1820,12.6,10.8,stone,,2.7,2021,II,2,0,9,11.10871,51.64423
+BR-DE-038279,Selkebrücke/,DEE09,Mägdesprung,B185,,1998,22.1,12.2,prestressed concrete,,2.3,2022,II,1,0,9,11.13152,51.66615
+BR-DE-038280,Brücke über den Uhlenbach/,DEE09,Siptenfelde,B242,,1999,3.5,15.9,reinforced concrete,,2.0,2022,II,1,0,9,11.07034,51.64668
+BR-DE-038281,Elbingstalbachbrücke/,DEE09,Güntersberge,B242,,1964,5.7,11.5,reinforced concrete,,2.5,2019,II,0,0,9,11.00957,51.65073
+BR-DE-038282,"Brücke 180N über L 229/OU Aschersleben, Bw 04",DEE0A,Quenstedt,B180,L 229,2022,36.0,11.6,composite steel and concrete,,4.0,2022,I,0,0,9,11.4451,51.70046
+BR-DE-038283,Talbachbrücke/,DEE0A,Mansfeld,B86,,2011,5.5,12.0,reinforced concrete,restriction for heavy traffic,1.5,2022,I,4,0,9,11.4643,51.60458
+BR-DE-038284,Wipperbrücke/,DEE0A,Mansfeld,B86,,2004,19.5,12.8,reinforced concrete,,2.4,2020,II,0,0,9,11.47194,51.60562
+BR-DE-038285,Talbachbrücke/,DEE0A,Mansfeld,B242,,1999,6.4,9.0,stone,,3.0,2022,II,0,0,9,11.46349,51.60566
+BR-DE-038286,Wipperbrücke/,DEE0A,Mansfeld,B242,,2000,14.8,13.0,reinforced concrete,,2.3,2023,II,1,0,9,11.4629,51.60662
+BR-DE-038287,Brücke über WW Mansfeld-Halde/Bw 4A (Zufahrt Wurzel-Bau),DEE0A,Klostermansfeld,B180,WiWeg.,2007,12.2,23.3,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,11.49226,51.59938
+BR-DE-038288,Brücke über einen WW/Bw 5A,DEE0A,Mansfeld,B180,WiWeg.,2008,6.2,32.0,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,11.48309,51.60453
+BR-DE-038289,Brücke ü. Wipper u. Gemeindestraße/BW 6A,DEE0A,Mansfeld,B180,G,2009,231.0,16.2,prestressed concrete,,2.5,2020,I,1,0,9,11.47903,51.60706
+BR-DE-038290,Brücke über WW und Schindgraben/OU Hettstedt BW 6A,DEE0A,Rödgen,B180,,2005,13.4,11.5,reinforced concrete,,2.2,2022,I,1,0,9,11.46977,51.61567
+BR-DE-038291,"Brücke WW Örner Weg/BW 7Ü, Brücke im Zuge des Örner Weges",DEE0A,Rödgen,,B 180,2005,30.1,6.0,reinforced concrete,,2.7,2022,,1,0,9,11.47019,51.62023
+BR-DE-038292,Stockbachtalbrücke/Bauwerk 8-A OU Hettstett,DEE0A,Großörner,B180,,2006,150.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,11.47742,51.6261
+BR-DE-038293,"WW-Brücke/OU Hettstedt, 1.PA, Bw 9Ü",DEE0A,Großörner,,B 180,2005,22.7,4.5,reinforced concrete,,2.2,2022,,0,0,9,11.47844,51.63436
+BR-DE-038294,"Hadebornbachbrücke/OU Hettstedt, 2.PA, Bw 1A",DEE0A,Meisberg,B180,,2005,164.0,11.5,prestressed concrete,,2.9,2022,II,0,0,9,11.47493,51.64257
+BR-DE-038295,"Brücke WW Walbeck-Ritterode/OU Hettstedt, 2.PA, Bw 2Ü",DEE0A,Walbeck,,B 180,2004,27.5,6.0,reinforced concrete,,2.2,2020,,0,0,9,11.45962,51.65518
+BR-DE-038296,"Ölgrundbachbrücke/OU Hettstedt, 2.PA, Bw 3A",DEE0A,Walbeck,B180,,2004,94.0,11.5,prestressed concrete,,2.4,2021,I,1,0,9,11.45489,51.65709
+BR-DE-038297,"Brücke über den Grünen Grund/OU Hettstedt, 2.PA, Bw 4A",DEE0A,Walbeck,B180,WiWeg.,2004,12.4,11.5,reinforced concrete,,3.0,2020,II,1,0,9,11.45329,51.65951
+BR-DE-038298,"Zoowegbrücke/OU Hettstedt, 2.PA, Bw 5A",DEE0A,Walbeck,B180,,2004,6.5,22.0,reinforced concrete,,1.8,2020,II,1,0,9,11.46032,51.66783
+BR-DE-038299,Brücke über den Talbach II,DEE0A,Mansfeld,B86,,2010,5.2,9.0,reinforced concrete,restriction for heavy traffic,2.3,2021,I,0,0,9,11.45666,51.59612
+BR-DE-038300,Brücke über WW OU Riestedt,DEE0A,Riestedt,B86,WiWeg.,2007,7.1,18.9,reinforced concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,11.37297,51.50726
+BR-DE-038301,Talbrücke/,DEE0A,Emseloh,B86,,2008,108.0,11.5,prestressed concrete,,2.3,2019,I,1,0,9,11.3767,51.50376
+BR-DE-038302,Brücke über ein Gleis der Mansfelder Bergwerksbahn/,DEE0A,Hübitz,B180,,2019,27.5,16.4,composite steel and concrete,,2.0,2024,I,2,0,9,11.53676,51.58507
+BR-DE-038303,Brücke ü. Rad-u. Gehweg zw. Klostermansfeld/Thondorf/,DEE0A,Thondorf,B180,G+R,2019,5.7,16.4,reinforced concrete,,1.7,2024,I,1,0,9,11.533,51.58494
+BR-DE-038304,Brücke über den Salzgraben/,DEE0A,Lutherstadt Eisleben,B180,,2002,9.3,15.0,reinforced concrete,,2.3,2025,II,1,0,9,11.59292,51.49864
+BR-DE-038305,Brücke über die B 80/,DEE0A,Lutherstadt Eisleben,B180,B 80,2001,35.7,11.5,prestressed concrete,,2.5,2024,II,3,0,9,11.59578,51.50601
+BR-DE-038306,Brücke über die K 2316/,DEE0A,Lutherstadt Eisleben,B180,K 2316,1999,46.0,11.5,prestressed concrete,,2.8,2022,II,0,0,9,11.59146,51.51576
+BR-DE-038307,Talbrücke über die Böse Sieben/,DEE0A,Unterrißdorf,B180,G+R,2000,77.3,11.5,prestressed concrete,,2.4,2023,II,2,0,9,11.58725,51.52137
+BR-DE-038308,Brücke über Freßbach und 2 WW/,DEE0A,Unterrißdorf,B180,,2000,48.7,11.5,prestressed concrete,,2.5,2023,II,0,0,9,11.58324,51.52752
+BR-DE-038309,Brücke über die B 180/,DEE0A,Lutherstadt Eisleben,L151,B 180,1999,41.0,11.0,prestressed concrete,,2.8,2023,,1,0,9,11.56048,51.54198
+BR-DE-038310,Brücke über einen Wirtschaftsweg/NOT Eisleben (Bw 6),DEE0A,Volkstedt,B180,WiWeg.,2000,11.7,11.5,reinforced concrete,,2.3,2022,II,0,0,9,11.54858,51.55284
+BR-DE-038311,Brücke über den Wilden Graben mit Wildschleuse/,DEE0A,Volkstedt,B180,,1999,15.7,17.4,reinforced concrete,,2.2,2022,II,1,0,9,11.54725,51.55432
+BR-DE-038312,WW über die B 180/,DEE0A,Lutherstadt Eisleben,,B 180,2000,21.0,6.0,prestressed concrete,,2.8,2023,,1,0,9,11.56818,51.53638
+BR-DE-038313,"Brücke über WW und Bach ""Regenbeek""/OU Hettstedt, 3.BA, Bw 3",DEE0A,Klostermansfeld,B180,WiWeg.,2008,15.1,16.2,reinforced concrete,restriction for heavy traffic,2.3,2024,I,0,0,9,11.50278,51.59019
+BR-DE-038314,Brücke über die B 180/,DEE0A,Klostermansfeld,K2321,B 180,2007,30.6,10.5,reinforced concrete,,2.3,2024,,0,0,9,11.51159,51.5863
+BR-DE-038315,Brücke über den Bachmühlengraben/Bruchmühle,DEE0A,Lüttchendorf,B80,,1996,2.6,12.9,stone,,2.0,2019,II,4,0,9,11.61172,51.50231
+BR-DE-038316,Brücke über den Salzgraben/Bruchmühle,DEE0A,Lüttchendorf,B80,,1996,6.2,13.0,stone,,2.2,2025,II,4,0,9,11.61269,51.50209
+BR-DE-038317,WW-Brücke über die BAB A 38/WW-Brücke über die BAB A 38,DEE0A,Bösenrode,,A 38,2005,53.0,6.1,prestressed concrete,restriction for heavy traffic,2.1,2022,I,2,0,9,10.9738,51.46917
+BR-DE-038318,Thyratalbrücke über die L 236 und Bahn/Brücke,DEE0A,Bösenrode,A38,L 236,2005,1115.0,29.5,composite steel and concrete,,2.5,2022,III,0,0,9,10.98999,51.47155
+BR-DE-038319,Solgrabenbrücke/,DEE0A,Kelbra (Kyffhäuser),B85,,1845,44.4,6.8,stone,,2.2,2023,,1,0,9,11.03931,51.4379
+BR-DE-038320,Weidenmühlengrabenbrücke/,DEE0A,Kelbra (Kyffhäuser),B85,,1845,7.8,6.8,stone,restriction for heavy traffic,2.7,2020,I,2,0,9,11.03672,51.43936
+BR-DE-038321,Brücke über die Helme/,DEE0A,Kelbra (Kyffhäuser),B85,,2010,25.7,6.8,stone,,2.4,2020,I,2,0,9,11.03622,51.43987
+BR-DE-038322,Brücke über die Helmeflut/,DEE0A,Kelbra (Kyffhäuser),B85,,2010,7.6,7.1,stone,,2.4,2020,I,0,0,9,11.0343,51.44081
+BR-DE-038323,Brücke über ein Kerbtal/RFB Göttingen,DEE0A,Roßla,A38,,2005,30.5,15.0,prestressed concrete,restriction for heavy traffic,2.4,2023,III,0,0,9,11.08847,51.4717
+BR-DE-038324,Radwegbrücke über den Solgraben/,DEE0A,Kelbra (Kyffhäuser),,,2006,8.2,4.2,reinforced concrete,,2.3,2023,,1,0,9,11.03917,51.438
+BR-DE-038325,Radwegbrücke über den Mühlgraben/,DEE0A,Kelbra (Kyffhäuser),,,2007,18.0,2.7,composite steel and concrete,,2.3,2024,,2,0,9,11.03675,51.43934
+BR-DE-038326,Radwegbrücke über die Helme,DEE0A,Kelbra (Kyffhäuser),,,2007,32.5,2.7,composite steel and concrete,,1.9,2024,,2,0,9,11.0363,51.4398
+BR-DE-038327,Brücke über den Verbindungsweg 9/RFB Göttingen,DEE0A,Rosperwenda,A38,WiWeg.,2005,10.6,17.2,reinforced concrete,restriction for heavy traffic,2.3,2023,II,1,0,9,11.01344,51.46667
+BR-DE-038328,Brücke über die B 85n/RFB Göttingen,DEE0A,Rosperwenda,A38,B 85,2004,21.0,16.0,reinforced concrete,,2.0,2023,III,7,0,9,11.02472,51.4642
+BR-DE-038329,Brücke über den Saubach/RFB Göttingen,DEE0A,Rosperwenda,A38,,2004,7.6,16.0,reinforced concrete,restriction for heavy traffic,2.0,2023,II,6,0,9,11.02584,51.46412
+BR-DE-038330,Brücke über den Graben 23/RFB Göttingen,DEE0A,Rosperwenda,A38,,2004,9.4,15.0,reinforced concrete,restriction for heavy traffic,2.2,2023,II,4,0,9,11.03149,51.4642
+BR-DE-038331,WW-Brücke über die BAB A 38/WW-Brücke über die BAB A38,DEE0A,Roßla,,A 38,2005,53.2,6.0,prestressed concrete,,2.3,2023,I,1,0,9,11.04102,51.4661
+BR-DE-038332,Brücke über einen WW und das Kerbtal mit Blendschz/RFB Göttingen,DEE0A,Roßla,A38,,2005,52.6,15.0,prestressed concrete,restriction for heavy traffic,2.5,2023,I,0,0,9,11.05003,51.47037
+BR-DE-038333,Brücke über den Taubentalsbach/RFB Göttingen,DEE0A,Roßla,A38,,2005,263.0,14.7,prestressed concrete,restriction for heavy traffic,2.3,2022,III,0,0,9,11.0586,51.4737
+BR-DE-038334,Brücke über Bauerngraben und Wanderweg/RFB Göttingen,DEE0A,Roßla,A38,Forstw.,2004,13.6,15.7,reinforced concrete,restriction for heavy traffic,1.8,2023,II,0,0,9,11.07514,51.47466
+BR-DE-038335,Brücke über die L 234 und Weidengraben/RFB Göttingen,DEE0A,Roßla,A38,L 234,2005,352.0,14.7,prestressed concrete,,2.0,2022,III,1,1,9,11.0819,51.47336
+BR-DE-038336,AS Roßla - BAB A 38 über die L233/RFB Göttingen,DEE0A,Dittichenrode,A38,L 233,2004,26.8,15.7,prestressed concrete,,2.3,2020,III,3,0,9,11.09605,51.47007
+BR-DE-038337,Dittichenroder Talbrücke/RFB Göttingen,DEE0A,Dittichenrode,A38,,2003,116.6,15.8,prestressed concrete,,2.3,2020,III,0,0,9,11.10183,51.46932
+BR-DE-038338,WW-Brücke über die BAB A 38/,DEE0A,Bennungen,,A 38,2003,46.5,6.0,prestressed concrete,,2.3,2020,III,1,0,9,11.11235,51.46862
+BR-DE-038339,Brücke über die L 231 und die Leine/RFB Göttingen,DEE0A,Bennungen,A38,L 231,2004,31.1,15.0,prestressed concrete,,2.2,2021,III,2,0,9,11.12529,51.46673
+BR-DE-038340,Brücke über den Mühlgraben/RFB Göttingen,DEE0A,Bennungen,A38,,2004,11.5,17.9,reinforced concrete,,2.0,2021,II,1,0,9,11.12726,51.46612
+BR-DE-038341,WW-Brücke über die BAB A 38/,DEE0A,Bennungen,,A 38,2003,51.7,9.5,prestressed concrete,,2.4,2020,I,1,0,9,11.13329,51.46405
+BR-DE-038342,WW-Brücke über die BAB A 38/,DEE0A,Hohlstedt,,A 38,2003,49.7,6.0,prestressed concrete,,2.3,2020,III,2,0,9,11.16106,51.46255
+BR-DE-038343,WW-Brücke über die BAB A 38/WW-Brücke über die BAB A 38,DEE0A,Roßla,,A 38,2005,44.0,6.0,prestressed concrete,,2.3,2022,I,2,0,9,11.066,51.47489
+BR-DE-038344,WW-Brücke über die B 86/,DEE0A,Sangerhausen,,B 86,2000,37.5,4.5,reinforced concrete,,2.2,2023,,0,0,9,11.31459,51.46123
+BR-DE-038345,Brücke über den WW 2/,DEE0A,Sangerhausen,B86,WiWeg.,2000,6.5,11.5,reinforced concrete,,2.4,2023,II,1,0,9,11.32338,51.46355
+BR-DE-038346,Brücke über die Gonna/RFB Göttingen,DEE0A,Sangerhausen,A38,,2000,15.4,16.0,reinforced concrete,,2.2,2023,II,0,0,9,11.26479,51.44819
+BR-DE-038347,VKE 4311/01A/RiFa Sangerhausen,DEE0A,Niederröblingen (Helme),A71,WiWeg.,2013,10.0,15.0,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,11.32936,51.43456
+BR-DE-038348,"VKE...20/01, Brücke über L 219/RiFa Sangerhausen",DEE0A,Niederröblingen (Helme),A71,L 219,2013,19.3,15.0,reinforced concrete,restriction for heavy traffic,1.8,2023,I,0,0,9,11.3271,51.4314
+BR-DE-038349,"VKE 4311 BW 03A, Br. über die Helme/RiFa Süd",DEE0A,Niederröblingen (Helme),A71,,2012,255.5,15.0,prestressed concrete,,2.3,2023,I,1,0,9,11.32153,51.42411
+BR-DE-038350,"VKE...20/45, Bachbrücke/Richtungsfahrbahn Sangerhausen",DEE0A,Niederröblingen (Helme),A71,,2013,10.8,15.0,reinforced concrete,restriction for heavy traffic,1.8,2023,I,1,0,9,11.31977,51.4203
+BR-DE-038351,Autobahnbrücke über den Graben 32 u. Radweg/Richtungsfahrbahn Sangerhausen,DEE0A,Niederröblingen (Helme),A71,G+R,2012,11.7,15.1,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,11.3192,51.41885
+BR-DE-038352,"VKE 4311/06A/RIFA Sangerhausen, Teilbauwerk Ost",DEE0A,Edersleben,A71,WiWeg.,2013,25.0,15.1,prestressed concrete,,1.9,2023,I,0,0,9,11.31644,51.41332
+BR-DE-038353,"VKE 4311/07A/RIFA Sangerhausen, Teilbauwerk Ost",DEE0A,Edersleben,A71,,2013,24.6,15.2,prestressed concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,11.31375,51.40977
+BR-DE-038354,Brücke über L 151 (ex B80) und DB und Stützwand/RFB Göttingen,DEE0A,Hohlstedt,A38,L 151,2004,124.5,15.0,composite steel and concrete,,2.3,2021,III,0,0,9,11.18486,51.46134
+BR-DE-038355,Brücke über den Mühlgraben/RFB Göttingen,DEE0A,Wallhausen,A38,,1999,20.4,15.0,prestressed concrete,,2.3,2023,III,0,0,9,11.19644,51.4561
+BR-DE-038356,Überführung der K 2298 über die BAB A 38/,DEE0A,Wallhausen,K2298,A 38,2000,36.6,10.0,prestressed concrete,,2.4,2023,I,0,0,9,11.20095,51.45438
+BR-DE-038357,Brücke über einen Graben und Schaftrift/RFB Göttingen,DEE0A,Wallhausen,A38,,2000,11.3,15.0,reinforced concrete,,2.2,2021,II,1,0,9,11.21146,51.45257
+BR-DE-038358,Brücke über den Mühlgraben/RFB Göttingen,DEE0A,Wallhausen,A38,,2000,9.8,15.0,reinforced concrete,,2.4,2021,II,1,0,9,11.22143,51.45255
+BR-DE-038359,Überführung einer Ortsverbindungsstraße/,DEE0A,Wallhausen,,A 38,2000,52.0,10.0,prestressed concrete,,2.4,2023,I,1,0,9,11.2228,51.45252
+BR-DE-038360,Brücke über den Sachsgraben/RFB Göttingen,DEE0A,Martinsrieth,A38,,2000,6.8,15.0,reinforced concrete,,2.2,2023,II,1,0,9,11.24922,51.44985
+BR-DE-038361,Überführung eines HWW über die BAB A 38/,DEE0A,Martinsrieth,,A 38,2000,53.2,6.0,prestressed concrete,,2.2,2023,II,1,0,9,11.24994,51.44977
+BR-DE-038362,AS SGH-West - L221 über die BAB A 38/,DEE0A,Martinsrieth,L221,A 38,2000,52.0,11.0,prestressed concrete,,2.2,2023,II,0,0,9,11.26095,51.44855
+BR-DE-038363,Brücke über die DB-Strecke/RFB Göttingen,DEE0A,Sangerhausen,A38,WiWeg.,1999,46.6,14.8,prestressed concrete,,2.3,2023,III,0,0,9,11.29124,51.45103
+BR-DE-038364,Brücke über ein Anschlußgleis/RFB Göttingen,DEE0A,Sangerhausen,A38,,1999,20.3,14.8,prestressed concrete,,2.3,2023,III,0,0,9,11.29247,51.45125
+BR-DE-038365,Brücke über die BAB A 38 AS SGH - Süd/,DEE0A,Sangerhausen,B86,A 38,1997,52.0,17.8,prestressed concrete,,2.3,2021,II,5,0,9,11.30428,51.45173
+BR-DE-038366,Brücke über einen Wirtschaftsweg/RFB Göttingen,DEE0A,Oberröblingen,A38,WiWeg.,2002,7.7,23.1,reinforced concrete,,1.7,2020,II,0,0,9,11.31298,51.44999
+BR-DE-038367,Brücke über den Einzinger Bach/RFB Göttingen,DEE0A,Oberröblingen,A38,,2002,332.5,16.0,prestressed concrete,,2.4,2024,III,1,0,9,11.32702,51.44298
+BR-DE-038368,Brücke über die DBAG/(ehem. B 80 0270),DEE0A,Riestedt,B86,,1992,38.1,13.1,prestressed concrete,,2.5,2022,II,2,0,9,11.33796,51.48522
+BR-DE-038369,WW-Brücke über die B 86 (ehemals B 80 0262U)/,DEE0A,Riestedt,,B 86,2002,51.7,6.0,prestressed concrete,,2.2,2025,,1,0,9,11.35505,51.48828
+BR-DE-038370,Brücke ü. d. Riestedter Bach (ehemals B 80 0252)/,DEE0A,Riestedt,B86,,2002,6.0,11.5,reinforced concrete,,2.3,2019,II,1,0,9,11.35552,51.4882
+BR-DE-038371,Brücke ü. d. Riestedter Bach (ehemals B 80 0242)/,DEE0A,Riestedt,B86,,2002,4.2,15.5,reinforced concrete,,2.2,2019,II,1,0,9,11.37833,51.49141
+BR-DE-038372,Kreuzungsbauwerk BAB A38 über A71/RFB Göttingen,DEE0A,Oberröblingen,A38,A 38 (Ast),2002,29.1,15.0,prestressed concrete,,2.3,2020,III,2,0,9,11.33343,51.44095
+BR-DE-038373,Brücke ü. d. BAB A38 i. Z. einer Gemeindestraße/,DEE0A,Einzingen,,A 38,2002,51.0,9.5,prestressed concrete,,2.3,2020,I,4,0,9,11.35181,51.43679
+BR-DE-038374,Brücke über die BAB A 38 - AS Allstedt/,DEE0A,Nienstedt,L222,A 38,2002,48.4,10.5,prestressed concrete,,2.4,2020,II,2,0,9,11.39233,51.42926
+BR-DE-038375,Brücke und Stützwand über Westerbach und GVS/RFB Göttingen,DEE0A,Wolferstedt,A38,Gemeindestraße,2002,15.4,15.0,reinforced concrete,,2.0,2020,II,5,0,9,11.41188,51.43154
+BR-DE-038376,Brücke über Schaftrift und Graben/RFB Göttingen,DEE0A,Wolferstedt,A38,,2002,6.7,16.8,reinforced concrete,,2.5,2020,II,5,1,9,11.41806,51.43269
+BR-DE-038377,Überführung eines HWW über die BAB A38/,DEE0A,Wolferstedt,,A 38,2002,49.6,6.0,prestressed concrete,,2.3,2020,II,1,0,9,11.43429,51.43568
+BR-DE-038378,Brücke über eine GV/RFB Göttingen,DEE0A,Mittelhausen,A38,Gemeindestraße,2002,10.1,15.0,reinforced concrete,,2.3,2025,II,0,0,9,11.46179,51.44074
+BR-DE-038379,Brücke über die BAB A 38/,DEE0A,Einsdorf,L218,A 38,2002,50.0,10.5,prestressed concrete,,2.4,2019,II,6,0,9,11.4846,51.44426
+BR-DE-038380,BAB A38 über einen Schaftrift/RFB Göttingen,DEE0A,Kleinosterhausen,A38,,2003,3.4,17.0,reinforced concrete,,1.4,2020,II,1,0,9,11.52558,51.44206
+BR-DE-038381,Brücke über den Hauptwirtschaftsweg 5(HWW 5)/,DEE0A,Rothenschirmbach,B180,WiWeg.,2001,8.1,11.6,reinforced concrete,,2.3,2024,II,2,0,9,11.53801,51.45786
+BR-DE-038382,Sportplatzzufahrt über B 180N/,DEE0A,Rothenschirmbach,,B 180,2002,49.0,4.5,prestressed concrete,,2.3,2025,,1,0,9,11.54308,51.46309
+BR-DE-038383,WW 7 über die B 180N/NOT Eisleben (Bw 5),DEE0A,Bischofrode,,B 180,2002,46.0,4.5,prestressed concrete,,2.4,2025,,0,0,9,11.5615,51.48345
+BR-DE-038384,Brücke über die DBAG/,DEE0A,Lutherstadt Eisleben,B180,,2002,13.6,15.5,prestressed concrete,,2.3,2025,II,1,0,9,11.57792,51.49134
+BR-DE-038385,Brücke über den HWW 2 Erdeborner Weg/,DEE0A,Lutherstadt Eisleben,B180,WiWeg.,2002,8.0,11.5,reinforced concrete,,1.8,2025,II,1,1,9,11.58559,51.49394
+BR-DE-038386,Rohnetalbrücke/RFB Göttingen,DEE0A,Osterhausen,A38,,2002,55.0,15.0,prestressed concrete,,2.3,2025,III,0,0,9,11.49964,51.44202
+BR-DE-038387,Brücke über WW und Rainbach/RFB Göttingen,DEE0A,Kleinosterhausen,A38,WiWeg.,2002,16.9,15.0,prestressed concrete,,2.3,2020,II,1,0,9,11.50578,51.44102
+BR-DE-038388,BW 14Ü - AS Eisleben - B 180 über die BAB A 38/,DEE0A,Rothenschirmbach,B180,A 38,2002,52.8,13.2,prestressed concrete,,2.8,2020,III,6,0,9,11.54385,51.44372
+BR-DE-038389,WW-Brücke über die BAB A 38/Neubau der BAB A38 Göttingen - Halle,DEE0A,Hornburg,,A 38,2007,48.5,6.0,prestressed concrete,restriction for heavy traffic,1.5,2025,I,1,0,9,11.58607,51.44711
+BR-DE-038390,Mittelgrabenbrücke/RFB Eisleben,DEE0A,Amsdorf,B80,,2019,30.0,11.3,composite steel and concrete,,1.8,2024,I,0,0,9,11.72235,51.47451
+BR-DE-038391,Brücke über den Ringkanal/RFB Eisleben,DEE0A,Wansleben am See,B80,,1980,18.9,11.0,prestressed concrete,,2.8,2023,IV,5,0,9,11.74804,51.472
+BR-DE-038392,Brücke über die Plötze/Brücke über die Plötze (RFB Halle),DEE0B,Edlau,A14,,1996,206.0,14.7,prestressed concrete,restriction for heavy traffic,2.5,2020,III,1,0,9,11.82705,51.65108
+BR-DE-038393,WW-Brücke über die BAB A 14,DEE0B,Dalena,,A 14,1996,53.2,6.0,prestressed concrete,,1.7,2024,II,1,0,9,11.83591,51.64505
+BR-DE-038394,K 2110 über die BAB A 14/,DEE0B,Dalena,K2110,A 14,1996,50.3,11.2,prestressed concrete,,2.3,2024,II,1,0,9,11.84348,51.64092
+BR-DE-038395,AS Löbejün über L 137/RFB Halle,DEE0B,Domnitz,A14,L 137,1997,19.2,16.0,prestressed concrete,restriction for heavy traffic,2.4,2019,II,1,0,9,11.85627,51.6338
+BR-DE-038396,Brücke über die DBAG/RFB Halle,DEE0B,Domnitz,A14,,1997,26.0,14.7,prestressed concrete,,2.5,2020,III,0,0,9,11.86229,51.62861
+BR-DE-038397,WW-Brücke über die BAB A 14/,DEE0B,Kleinmerbitz,,A 14,1999,53.2,6.0,prestressed concrete,,2.4,2022,III,2,0,9,11.86882,51.61851
+BR-DE-038398,Brücke über die K2125/Rifa Magdeburg - Halle,DEE0B,Nauendorf,A14,K 2125,2017,12.8,12.5,reinforced concrete,,1.9,2022,II,2,0,9,11.87039,51.60307
+BR-DE-038399,Brücke über die L 50 (ehem. B 6)/Rifa MD - HAL und HAL - MD auf gemeinsamen Überbau,DEE0B,Nauendorf,A14,L 50,2017,35.9,29.5,reinforced concrete,,2.0,2022,III,1,0,9,11.87091,51.59973
+BR-DE-038400,GV Straßen-Brücke über die BAB A 14 (13Ü)/,DEE0B,Lettewitz,,A 14,1999,65.6,6.2,prestressed concrete,,1.8,2022,III,2,1,9,11.8763,51.58945
+BR-DE-038401,63Ü0 - L 161 über die BAB A 14 (12Ü)/,DEE0B,Görbitz,L161,A 14,1999,58.0,11.0,prestressed concrete,,2.2,2022,III,2,0,9,11.88191,51.58389
+BR-DE-038402,AS Halle-Trotha - BW61Ü0 - L 50 über die A 14/,DEE0B,Sylbitz,L50,A 14,1999,63.2,14.8,prestressed concrete,,2.3,2022,III,3,0,9,11.90354,51.57311
+BR-DE-038403,GVS über die BAB A 14/,DEE0B,Sylbitz,,A 14,1999,45.5,10.0,prestressed concrete,,2.3,2022,I,2,1,9,11.91258,51.57103
+BR-DE-038404,Götschetalbrücke und über DB-AG/RFB Halle,DEE0B,Dachritz,A14,L 145,2000,730.5,14.7,prestressed concrete,,2.8,2022,III,1,0,9,11.94891,51.5691
+BR-DE-038405,Teufelsgrundbrücke/RFB Halle,DEE0B,Nehlitz,A14,,1999,134.0,14.7,prestressed concrete,restriction for heavy traffic,2.4,2022,III,2,0,9,11.96166,51.56943
+BR-DE-038406,Sandgrubenweg-Brücke über die BAB A 14/,DEE0B,Räthern,,A 14,1998,61.2,6.0,prestressed concrete,,2.2,2021,III,3,0,9,11.97414,51.56944
+BR-DE-038407,WW-Brücke über die BAB A 14/,DEE0B,Räthern,,A 14,1998,61.2,6.0,prestressed concrete,,2.0,2021,III,1,0,9,11.98573,51.56751
+BR-DE-038408,Strengbachbrücke/RFB Bitterfeld,DEE0B,Petersdorf,B100,,2007,4.2,11.8,reinforced concrete,,3.0,2023,I,1,0,9,12.14133,51.53625
+BR-DE-038409,Brücke L 168 über B 100/BW 0163U,DEE0B,Hohenthurm,L168,B 100,2009,35.0,10.5,composite steel and concrete,,2.5,2020,,4,0,9,12.09928,51.52812
+BR-DE-038410,Überführung L 143 über die B 100/,DEE0B,Landsberg,L143,B 100,2016,50.4,13.3,prestressed concrete,,2.7,2021,,1,0,9,12.15552,51.54066
+BR-DE-038411,"Fußgängerunterführung Einkaufpark Peißen/Fuß- und Radweg-Tunnel unter B 100, RFB Bitterfeld",DEE0B,Peißen,B100,G+R,2000,4.5,35.5,reinforced concrete,,2.2,2024,II,0,0,9,12.05247,51.50886
+BR-DE-038412,Fußgängerbrücke Metro-Knoten,DEE0B,Zöberitz,,B 100,2014,35.0,4.7,composite steel and concrete,,2.5,2019,,6,0,9,12.03497,51.50324
+BR-DE-038413,Stangenwegüberführung A 14/Stangenweg,DEE0B,Mötzlich,,A 14,2024,59.6,11.3,composite steel and concrete,,1.9,2024,I,1,0,9,12.02807,51.51931
+BR-DE-038414,WW-Brücke über die BAB A 14/,DEE0B,Oppin,,A 14,1998,70.0,6.0,prestressed concrete,,2.3,2022,II,0,0,9,11.99976,51.56117
+BR-DE-038415,54Ü0 - Brücke über die BAB A 14/,DEE0B,Oppin,K2134,A 14,1998,65.0,10.0,prestressed concrete,,2.3,2024,I,3,0,9,12.00591,51.55545
+BR-DE-038416,Kiesgrubenweg-Brücke über die BAB A 14/,DEE0B,Oppin,,A 14,1998,50.3,10.0,prestressed concrete,,2.0,2022,I,0,0,9,12.00888,51.55039
+BR-DE-038417,AS Tornau - BAB A14 über die L 141/RFB Halle,DEE0B,Tornau,A14,L 141,1998,27.4,16.0,prestressed concrete,,2.4,2021,III,22,0,9,12.01285,51.54125
+BR-DE-038418,Brücke über einen WW/RFB Halle,DEE0B,Maschwitz,A14,WiWeg.,1997,8.3,14.7,reinforced concrete,,2.3,2020,II,1,0,9,12.01724,51.53135
+BR-DE-038419,Brücke über eine Gemeindestraße/Rifa Dresden,DEE0B,Zöberitz,A14,WiWeg.,1992,10.5,16.0,reinforced concrete,,2.5,2023,II,4,0,9,12.03834,51.51076
+BR-DE-038420,Brücke über die DB-AG HAL-MD/RFB Dresden,DEE0B,Zöberitz,A14,G+R,1998,30.1,15.0,prestressed concrete,,2.3,2022,III,0,0,9,12.04107,51.50847
+BR-DE-038421,AS Halle-Peißen - BAB A 14 über die B 100/Hauptbauwerk RFB. Dresden,DEE0B,Zöberitz,A14,B 100,1998,76.9,15.0,prestressed concrete,,2.3,2021,III,1,0,9,12.04384,51.50611
+BR-DE-038422,Brücke über die DBAG Halle-Berlin/RFB Dresden,DEE0B,Stichelsdorf,A14,,2000,47.7,26.5,prestressed concrete,restriction for heavy traffic,2.5,2022,II,2,0,9,12.04773,51.50293
+BR-DE-038423,"Brücke über DB-Strecke Halle-Eilenburg/Bw A 45 - West, RF Dresden",DEE0B,Stichelsdorf,A14,,2000,51.3,16.0,composite steel and concrete,,2.8,2023,III,8,1,9,12.05058,51.50056
+BR-DE-038424,Brücke über den Zöberitzer Bach/Rifa Dresden,DEE0B,Zöberitz,A14,,1998,2.6,45.9,reinforced concrete,,2.3,2021,II,0,0,9,12.0405,51.50896
+BR-DE-038425,Brücke über die L 167/RF Dresden,DEE0B,Stichelsdorf,A14,L 167,2000,17.9,16.0,prestressed concrete,,2.2,2023,II,8,1,9,12.0514,51.49987
+BR-DE-038426,52Ü1 - K2148 über die BAB A 9/,DEE0B,Sietzsch,K2148,A 9,2002,54.6,10.0,prestressed concrete,,2.2,2019,I,1,0,9,12.20167,51.49994
+BR-DE-038427,Weitschkebrücke/,DEE0B,Farnstädt,B180,,1880,2.8,9.4,stone,,2.5,2025,II,1,0,9,11.56869,51.42592
+BR-DE-038428,"Brücke ü. e. WW m. Wilddurchlass, VKE 4616 BW 02A/RFB Göttingen",DEE0B,Alberstedt,A38,,2006,9.0,18.4,reinforced concrete,restriction for heavy traffic,1.5,2024,I,1,0,9,11.605,51.44328
+BR-DE-038429,"Brücke über die BAB A38, VKE 4616 BW 03Ü/Überführung einer Kreisstraße (K2269)",DEE0B,Alberstedt,K2269,A 38,2007,52.0,11.0,prestressed concrete,restriction for heavy traffic,2.0,2024,I,2,0,9,11.61324,51.43863
+BR-DE-038430,Brücke über den Weitzschkerbach/RFB Göttingen,DEE0B,Alberstedt,A38,WiWeg.,2006,600.0,14.7,prestressed concrete,restriction for heavy traffic,2.4,2023,I,1,0,9,11.62288,51.43025
+BR-DE-038431,AS Querfurt - L 176 über die BAB A 38/,DEE0B,Kuckenburg,L176,A 38,2005,50.7,11.5,prestressed concrete,restriction for heavy traffic,2.0,2023,I,0,0,9,11.64907,51.41898
+BR-DE-038432,Brücke über die Weida/RFB GÖTTINGEN,DEE0B,Esperstedt,A38,Forstw.,2007,453.0,14.7,prestressed concrete,restriction for heavy traffic,2.9,2024,I,1,0,9,11.66461,51.41634
+BR-DE-038433,Würdebachbrücke/RFB Eisleben,DEE0B,Köchstedt,B80,WiWeg.,2011,60.0,11.1,prestressed concrete,restriction for heavy traffic,2.5,2021,I,0,0,9,11.8087,51.47914
+BR-DE-038434,Fußgängertunnel/RFB Eisleben,DEE0B,Langenbogen,B80,Gehweg,2020,6.5,13.4,reinforced concrete,,1.4,2025,,7,0,9,11.78038,51.47831
+BR-DE-038435,"Brücke über einen Wilddurchlass VKE 4616 BW08A/RFB Göttingen, Teilbauwerk Nord",DEE0B,Asendorf,A38,,2006,8.7,18.0,reinforced concrete,restriction for heavy traffic,1.4,2024,I,1,0,9,11.70186,51.40388
+BR-DE-038436,"WW- Brücke über die BAB A 38/Überführung des WW ""Hohe Strasse""",DEE0B,Esperstedt,,A 38,2006,53.0,6.0,composite steel and concrete,restriction for heavy traffic,1.9,2024,I,1,0,9,11.68208,51.40989
+BR-DE-038437,"Brücke über die K 2267, VKE 4616 BW09A/RFB Göttingen, Teilbauwerk Nord",DEE0B,Asendorf,A38,K 2267,2006,20.4,16.5,reinforced concrete,,1.9,2024,I,0,0,9,11.70419,51.40336
+BR-DE-038438,WW-Brücke über die BAB A 38/Überführung eines Verbindungsweges,DEE0B,Dornstedt,,A 38,2006,53.0,6.0,composite steel and concrete,restriction for heavy traffic,1.9,2024,I,2,0,9,11.73393,51.3996
+BR-DE-038439,WW- Brücke über die BAB A 38/Überführung eines Verbindungsweges,DEE0B,Dornstedt,,A 38,2006,53.0,6.0,composite steel and concrete,restriction for heavy traffic,1.9,2024,I,1,0,9,11.75245,51.39978
+BR-DE-038440,Brücke über die BAB A 38 - AS Schafstädt/,DEE0B,Schafstädt,L177,A 38,2004,52.0,11.5,composite steel and concrete,restriction for heavy traffic,2.2,2021,I,3,0,9,11.76968,51.40114
+BR-DE-038441,"WW-Brücke ""Kohlenweg"" über die BAB A 38/",DEE0B,Schafstädt,,A 38,2005,52.0,6.0,composite steel and concrete,restriction for heavy traffic,1.9,2022,I,1,0,9,11.78728,51.40258
+BR-DE-038442,WW-Brücke über die BAB A 38/,DEE0B,Großgräfendorf,,A 38,2005,52.0,6.0,composite steel and concrete,restriction for heavy traffic,2.0,2022,I,1,0,9,11.82372,51.40508
+BR-DE-038443,"Brücke über einen Wilddurchlass/VKE 4617 02A, RFA Gö",DEE0B,Schafstädt,A38,,2007,8.3,15.0,reinforced concrete,restriction for heavy traffic,1.9,2019,I,2,0,9,11.77948,51.40193
+BR-DE-038444,Geh- und Radwegbrücke über B 91/Rad- und Gehwegbrücke über die B91,DEE0B,Schkopau,,B 91,2007,33.0,4.0,composite steel and concrete,,2.3,2024,,5,0,9,11.97392,51.40124
+BR-DE-038445,Schaftunnel/RFB Eisleben,DEE0B,Bennstedt,B80,G+R,1980,2.6,12.9,reinforced concrete,,2.7,2022,II,0,0,9,11.83366,51.47812
+BR-DE-038446,Brücke über Wilddurchlass/RFB Bad Lauchstädt A 38,DEE0B,Delitz am Berge,A143,,2002,8.5,15.0,reinforced concrete,,2.2,2025,II,0,0,9,11.86192,51.41602
+BR-DE-038447,"Unterführung der Sauren Breite im Zuge der A 143/Unterführung der Sauren Breite, RFB Süd",DEE0B,Zscherben,A143,,2004,6.6,35.6,reinforced concrete,,2.3,2021,II,1,0,9,11.86317,51.44981
+BR-DE-038448,"Brücke über einen WW - VKE 4221 BW 07A/VKE 4221 BW 07A, Richtungsfahrbahn Süd",DEE0B,Bennstedt,A143,WiWeg.,2004,9.1,18.4,reinforced concrete,,2.2,2021,II,1,0,9,11.84682,51.47896
+BR-DE-038449,"AD Halle-Süd - BAB A143 über die BAB A38/RFB Halle Leipzig, westl. Überbau",DEE0B,Goethestadt Bad Lauchstädt,A143,A 38,2003,64.6,15.0,prestressed concrete,,2.5,2019,II,6,0,9,11.85668,51.40407
+BR-DE-038450,Brücke über die BAB A 143/,DEE0B,Delitz am Berge,,A 143,2002,53.2,6.0,prestressed concrete,,2.2,2019,II,1,0,9,11.86136,51.41421
+BR-DE-038451,Brücke über die BAB A 143 - AS Holleben/Brücke über die BAB A 143 VKE 4221 BW 01Ü,DEE0B,Delitz am Berge,K2150,A 143,2003,52.8,10.0,prestressed concrete,,2.3,2021,I,4,0,9,11.86431,51.42656
+BR-DE-038452,Brücke über die BAB 143 VKE 4221 BW 02 Ü/Brücke über die BAB A 143 VKE 4221 BW 02 Ü,DEE0B,Holleben,,A 143,2003,52.8,9.5,prestressed concrete,,2.3,2021,I,1,0,9,11.86452,51.44061
+BR-DE-038453,Überführung der L 164 - AS Teutschenthal/Überführung d. L 164 neu ü. d. A 143 VKE 4221 BW 04Ü,DEE0B,Zscherben,L164,A 143,2003,52.8,11.0,prestressed concrete,,2.5,2021,II,14,0,9,11.8628,51.45163
+BR-DE-038454,Überführung der K2147/,DEE0B,Zscherben,K2147,A 143,2004,55.2,10.0,prestressed concrete,,2.4,2020,I,0,0,9,11.85872,51.46337
+BR-DE-038455,"Brücke über DB Halle-Eisleben/VKE 4221 BW 06A, RFB Süd",DEE0B,Zscherben,A143,,2004,36.2,16.0,prestressed concrete,,2.4,2021,II,0,0,9,11.85612,51.46817
+BR-DE-038456,"Überführung der A143 über die B 80/Unterführung der B 80, VKE 4221, BW 08A, RFB Süd",DEE0B,Bennstedt,A143,B 80,2004,45.0,16.0,prestressed concrete,,2.4,2021,II,1,0,9,11.84454,51.48091
+BR-DE-038457,Überführung der L173 über die BAB A 38/,DEE0B,Schotterey,L173,A 38,2004,52.0,10.5,composite steel and concrete,,2.3,2022,I,2,0,9,11.84279,51.40477
+BR-DE-038458,Überführung eines WW/,DEE0B,Goethestadt Bad Lauchstädt,,A 38,2003,58.0,6.0,prestressed concrete,,2.3,2019,II,0,0,9,11.86966,51.40337
+BR-DE-038459,62Ü0 - K2155 über BAB A 38/,DEE0B,Goethestadt Bad Lauchstädt,K2155,A 38,2002,45.0,10.5,prestressed concrete,,2.3,2020,I,1,0,9,11.88366,51.40172
+BR-DE-038460,43Ü6 neu - K2139 über die BAB A14/,DEE0B,Naundorf,K2139,A 14,2008,52.1,11.0,prestressed concrete,,2.2,2024,I,4,0,9,12.08906,51.46863
+BR-DE-038461,43Ü5 neu - L168 über die BAB A 14/,DEE0B,Osmünde,L168,A 14,2008,60.0,10.5,prestressed concrete,,2.8,2021,II,2,0,9,12.11814,51.45188
+BR-DE-038462,43Ü4 neu - K2143 über die BAB A14/43Ü4 neu,DEE0B,Gottenz,K2143,A 14,2008,52.8,12.0,prestressed concrete,,2.2,2024,I,2,0,9,12.12928,51.44683
+BR-DE-038463,43Ü3 neu - L 169 über die BAB A 14 - AS Gröbers/,DEE0B,Schwoitsch,L169,A 14,2008,65.0,11.5,prestressed concrete,restriction for heavy traffic,3.5,2019,I,3,0,9,12.1438,51.44025
+BR-DE-038464,43Ü2 neu - WW-Brücke über die BAB A 14/,DEE0B,Rabutz-Beuditz,,A 14,2003,56.0,6.2,prestressed concrete,,2.3,2020,II,4,1,9,12.17057,51.43254
+BR-DE-038465,BW 52Ü2 - K2141 über die BAB A 9/,DEE0B,Sietzsch,K2141,A 9,2002,57.5,10.0,prestressed concrete,,2.2,2019,I,1,0,9,12.20372,51.49397
+BR-DE-038466,Brücke über den Schmoner Bach/,DEE0B,Liederstädt,B250,,2011,4.3,11.0,reinforced concrete,restriction for heavy traffic,1.6,2022,I,0,0,9,11.58428,51.30796
+BR-DE-038467,Brücke über den Schmoner Bach/,DEE0B,Liederstädt,B250,,2000,6.4,15.5,steel,restriction for heavy traffic,2.3,2023,II,0,0,9,11.58455,51.30747
+BR-DE-038468,Brücke über den Schmoner Bach/,DEE0B,Schmon,B250,,2005,12.2,12.2,reinforced concrete,restriction for heavy traffic,2.0,2022,I,2,0,9,11.56788,51.34331
+BR-DE-038469,Brücke i. Z. d. B180 ü. d. DB-AG Querfurt-Röblinge/Brückenbauwerk,DEE0B,Querfurt,B180,,2004,12.0,11.5,reinforced concrete,,2.7,2021,II,0,0,9,11.62295,51.39033
+BR-DE-038470,"Brücke i. Z. des Obhäuser Weg über die B 180N/OU QFT, Bw 3",DEE0B,Querfurt,,B 180,2004,33.7,4.5,reinforced concrete,,2.5,2020,,1,0,9,11.62948,51.38715
+BR-DE-038471,"Brücke über die Querne/OU QFT, Bw 4",DEE0B,Querfurt,B180,,2003,13.6,11.5,reinforced concrete,,2.3,2020,II,0,0,9,11.63458,51.3839
+BR-DE-038472,Brücke über den Nemsdorfer Weg (WW)/,DEE0B,Querfurt,B180,WiWeg.,2005,9.3,11.7,reinforced concrete,,2.2,2022,I,0,0,9,11.63097,51.3756
+BR-DE-038473,WW-Brücke über die B 180/,DEE0B,Querfurt,,B 180,2004,16.6,6.0,reinforced concrete,,2.3,2021,I,1,0,9,11.61939,51.3695
+BR-DE-038474,Brücke am Klinikum/,DEE0B,Querfurt,,B 180,2004,26.0,11.5,reinforced concrete,,2.3,2021,,3,0,9,11.609,51.36815
+BR-DE-038475,Überführung WW 2 OU Querfurt,DEE0B,Querfurt,B0,B 250,2004,24.0,4.5,reinforced concrete,,2.0,2021,,0,0,9,11.60374,51.36661
+BR-DE-038476,Brücke über einen Graben/,DEE0B,Querfurt,B180,,2004,13.4,20.7,reinforced concrete,,2.3,2020,II,0,0,9,11.6212,51.39111
+BR-DE-038477,Grabenbrücke/OU Querfurt Bw D1,DEE0B,Querfurt,B180,,2005,2.8,22.6,reinforced concrete,restriction for heavy traffic,2.8,2019,I,0,0,9,11.63077,51.37515
+BR-DE-038478,Weidabrücke/,DEE0B,Barnstädt,B180,,2007,6.9,23.3,steel,restriction for heavy traffic,2.0,2024,I,1,0,9,11.64012,51.34018
+BR-DE-038479,Geiselbrücke/RFB WSF,DEE0B,Merseburg,B91,,2014,15.0,13.3,reinforced concrete,,2.3,2021,II,1,0,9,11.98474,51.34696
+BR-DE-038480,Brücke über B 91 Zufahrt zum Buna-F-Tor/,DEE0B,Schkopau,L171,B 91,2016,32.4,18.1,composite steel and concrete,,2.8,2022,,2,0,9,11.97344,51.39807
+BR-DE-038481,Werkszufahrt Leuna/RFB Zeitz,DEE0B,Spergau,B91,Grundstücksanbindung / Grundstückszufahrt,2020,28.3,11.8,composite steel and concrete,,1.6,2025,,2,0,9,11.98638,51.30245
+BR-DE-038482,Brücke über L 182 (ex K2176)/RFB Weißenfels,DEE0B,Merseburg,B91,B 91 (Ast),2010,18.4,13.2,prestressed concrete,restriction for heavy traffic,2.5,2021,I,0,0,9,11.9928,51.3367
+BR-DE-038483,"Fußgängerunterführung am Bunawerk/Fußgängerunterführung (Bunatunnel), RFB Merseburg",DEE0B,Schkopau,B91,G+R,1975,6.5,30.1,prestressed concrete,,2.9,2024,III,0,0,9,11.97436,51.39639
+BR-DE-038484,Fuß- und Radwegunterführung (Bodenreformdenkmal)/RFB WSF,DEE0B,Merseburg,B91,Gemeindestraße,1967,7.0,13.4,reinforced concrete,,2.5,2021,II,1,0,9,11.97989,51.35591
+BR-DE-038485,Lauchabrücke/RFB Merseburg,DEE0B,Schkopau,B91,,2003,17.8,9.9,prestressed concrete,,2.5,2020,II,3,0,9,11.98118,51.38795
+BR-DE-038486,Fuß-und Radwegunterführung/RFB Merseburg,DEE0B,Schkopau,B91,G+R,1975,6.5,18.6,prestressed concrete,,2.7,2024,III,2,1,9,11.97911,51.3916
+BR-DE-038487,Brücke über die DB-AG/RFB Merseburg,DEE0B,Merseburg,B91,,2009,18.3,11.8,prestressed concrete,restriction for heavy traffic,2.8,2019,I,0,0,9,11.98178,51.37539
+BR-DE-038488,Radwegbrücke über die Laucha,DEE0B,Schkopau,,G,2006,49.3,3.5,reinforced concrete,restriction for heavy traffic,2.3,2023,,3,0,9,11.98116,51.388
+BR-DE-038489,AS Bad Lauchstädt - BW 63Ü0/,DEE0B,Dörstewitz,L163,A 38,2002,50.0,11.5,prestressed concrete,,2.8,2020,III,1,0,9,11.90152,51.39402
+BR-DE-038490,Brücke über die ICE-Strecke/RFB Göttingen,DEE0B,Dörstewitz,A38,WiWeg.,2003,58.3,15.0,prestressed concrete,,2.3,2022,III,0,0,9,11.90396,51.39226
+BR-DE-038491,Brücke über GVS Milzau-Dörstewitz/RFB Göttingen,DEE0B,Milzau,A38,Gemeindestraße,2001,9.9,15.0,reinforced concrete,,2.3,2024,II,1,0,9,11.91018,51.38466
+BR-DE-038492,Brücke über die DB AG/RFB Göttingen,DEE0B,Milzau,A38,,2002,17.9,15.0,prestressed concrete,,2.3,2025,II,0,0,9,11.91162,51.38109
+BR-DE-038493,Lauchabrücke/RFB Göttingen,DEE0B,Bündorf,A38,K 2156,2003,23.2,15.0,reinforced concrete,,2.2,2020,III,2,0,9,11.91223,51.37353
+BR-DE-038494,AS Merseburg-Nord BAB A38 über die L 172/RFB Göttingen,DEE0B,Bündorf,A38,L 172,2002,29.9,16.0,prestressed concrete,,2.3,2020,III,1,0,9,11.91246,51.37026
+BR-DE-038495,Brücke im Zuge des WW Heerstraße über die BAB A38/,DEE0B,Blösien,,A 38,2001,53.2,6.0,prestressed concrete,,2.3,2024,III,0,0,9,11.91857,51.35165
+BR-DE-038496,WW-Brücke über die BAB A 38/,DEE0B,Blösien,,A 38,2002,53.2,6.0,prestressed concrete,,2.8,2020,III,3,0,9,11.92766,51.33926
+BR-DE-038497,BW 72Ü0 - K2174 über die BAB A38/,DEE0B,Blösien,K2174,A 38,2002,47.2,10.5,prestressed concrete,,2.7,2020,I,1,0,9,11.93156,51.33438
+BR-DE-038498,Brücke im Zuge d. WW Beuna/Reipisch ü. die BAB A38/,DEE0B,Reipisch,,A 38,2003,53.2,6.0,prestressed concrete,,2.3,2020,III,0,0,9,11.94237,51.32154
+BR-DE-038499,Geiselbrücke/RFB Göttingen,DEE0B,Reipisch,A38,,2003,31.5,15.0,prestressed concrete,,2.3,2020,III,4,0,9,11.9435,51.31962
+BR-DE-038500,BW 75Ü0 - K2680 über die BAB A38/,DEE0B,Beuna (Geiseltal),K2680,A 38,2002,60.4,14.5,prestressed concrete,,2.5,2020,I,1,0,9,11.94496,51.31714
+BR-DE-038501,Brücke über die BAB A 38 - AS Merseburg-Süd/,DEE0B,Frankleben,L178,A 38,2002,45.6,14.8,prestressed concrete,,2.0,2024,II,7,0,9,11.95038,51.31032
+BR-DE-038502,Brücke über eine Betriebsstraße/RFB Göttingen,DEE0B,Frankleben,A38,WiWeg.,2003,8.7,15.0,reinforced concrete,,2.3,2020,II,2,1,9,11.95658,51.30639
+BR-DE-038503,Brücke über die L 181/RFB Göttingen,DEE0B,Frankleben,A38,L 181,2003,24.6,15.0,prestressed concrete,,2.3,2020,III,3,0,9,11.96188,51.30363
+BR-DE-038504,Kleyegrabenbrücke/,DEE0B,Blösien,A38,,2002,4.8,28.8,steel,,1.8,2020,II,2,0,9,11.92952,51.33678
+BR-DE-038505,Bachbrücke/,DEE0B,Luppenau,B181,,2011,27.6,13.0,reinforced concrete,,2.2,2023,I,0,0,9,12.04413,51.35915
+BR-DE-038506,Radwegbrücke über den Mittelkanal/,DEE0B,Merseburg,,,2017,70.9,2.5,composite steel and concrete,,1.7,2022,,1,0,9,12.01157,51.35762
+BR-DE-038507,Wildbrücke/,DEE0B,Göhren,B181,,2021,6.8,13.0,reinforced concrete,,1.2,2022,,1,0,9,12.13889,51.35139
+BR-DE-038508,Fußgängerunterführung/RFB Halle,DEE0B,Merseburg,B181,G+R,2021,6.7,12.2,reinforced concrete,,2.0,2021,,2,0,9,11.99906,51.35169
+BR-DE-038509,Neue Brücke über Alte Saale/,DEE0B,Meuschau,B181,,2003,33.3,13.5,reinforced concrete,,2.3,2020,II,0,0,9,12.02278,51.35934
+BR-DE-038510,Brücke über einen Graben/RFB Berlin,DEE0B,Nempitz,A9,,1936,5.8,25.5,reinforced concrete,,2.0,2019,II,2,0,9,12.14849,51.30035
+BR-DE-038511,Brücke über eine Flutmulde/,DEE0B,Meuschau,B181,,2001,10.6,13.6,reinforced concrete,,2.2,2024,II,8,0,9,12.02758,51.35823
+BR-DE-038512,Flutgrabenbrücke/,DEE0B,Meuschau,B181,,2001,10.8,16.5,reinforced concrete,,2.2,2024,II,2,0,9,12.02554,51.35857
+BR-DE-038513,Mittelkanalbrücke/Deichweg-Ost,DEE0B,Meuschau,B181,,1996,53.6,12.2,prestressed concrete,,2.4,2021,II,1,0,9,12.01154,51.35761
+BR-DE-038514,Saalebrücke/RFB Günthersdorf,DEE0B,Merseburg,B181,waterway,2003,57.0,10.8,composite steel and concrete,,2.8,2020,II,5,0,9,12.00347,51.35451
+BR-DE-038515,Brücke über die DB-AG/RFB Berlin,DEE0B,Nempitz,A9,,1997,24.7,18.0,composite steel and concrete,,3.0,2019,III,1,0,9,12.15288,51.30469
+BR-DE-038516,Brücke über die L 186/RFB Berlin,DEE0B,Nempitz,A9,L 186,1991,11.5,19.0,reinforced concrete,,2.3,2025,II,3,0,9,12.15187,51.30357
+BR-DE-038517,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE0B,Möritzsch,A9,WiWeg.,1991,3.4,27.6,reinforced concrete,,2.3,2021,II,5,0,9,12.18885,51.35888
+BR-DE-038518,Zufahrt Saalepark/Seite Höffner - RFB Leipzig,DEE0B,Günthersdorf,B181,WiWeg.,2000,20.9,8.0,reinforced concrete,,2.9,2023,II,4,0,9,12.18346,51.34672
+BR-DE-038519,Fußgängertunnel mit Trog/RFB Leipzig (Seite NOVA EVENTIS),DEE0B,Günthersdorf,B181,G+R,1991,6.6,13.3,reinforced concrete,,2.2,2024,II,2,0,9,12.17846,51.34685
+BR-DE-038520,Brücke über einen Graben/RFB Berlin - Ostteil,DEE0B,Günthersdorf,A9,,2000,2.8,14.5,reinforced concrete,,2.0,2023,II,5,0,9,12.18354,51.34165
+BR-DE-038521,Brücke über die K2172/RFB Berlin,DEE0B,Maßlau,A9,K 2172,2003,12.2,19.0,reinforced concrete,,2.5,2021,II,8,0,9,12.18806,51.36903
+BR-DE-038522,Brücke über ehemaliges Gleis/RFB Berlin,DEE0B,Möritzsch,A9,Straße,1993,18.5,19.0,composite steel and concrete,,2.8,2022,II,6,0,9,12.18919,51.36067
+BR-DE-038523,Brücke über den Elster-Saale-Kanal/RFB Berlin,DEE0B,Möritzsch,A9,,1992,79.1,19.0,steel,,2.3,2023,III,5,0,9,12.18792,51.35399
+BR-DE-038524,BW 68Ü1 - AS Leipzig-West - B181 über die BAB A 9/RFB Leipzig,DEE0B,Günthersdorf,B181,A 9,2000,67.8,14.4,prestressed concrete,,2.5,2023,II,8,0,9,12.18642,51.34671
+BR-DE-038525,69Ü1 - WW-Brücke über die BAB A 9/,DEE0B,Rodden,,A 9,1998,60.0,6.0,prestressed concrete,,2.3,2021,II,4,0,9,12.17557,51.3302
+BR-DE-038526,Flutgrabenbrücke/,DEE0B,Almsdorf,B176,,1998,2.6,8.5,reinforced concrete,,2.3,2021,II,1,0,9,11.86892,51.26045
+BR-DE-038527,BW 82Ü0 - K2174 über die BAB A38/,DEE0B,Großkayna,K2174,A 38,2001,54.1,10.5,prestressed concrete,,2.3,2025,III,4,0,9,11.9749,51.28255
+BR-DE-038528,Brücke über den Ellerbach und einen Weg/RFB Berlin,DEE0B,Kauern,A9,G+R,2019,13.6,19.2,composite steel and concrete,,2.2,2022,II,0,0,9,12.11761,51.27763
+BR-DE-038529,76Ü1 - Überführung K 2180/,DEE0B,Ragwitz,K2180,A 9,1999,54.6,10.0,prestressed concrete,,2.0,2022,I,1,0,9,12.11266,51.27374
+BR-DE-038530,Brücke über die BAB A 9/,DEE0B,Schweßwitz,K2181,A 9,2000,55.2,10.0,prestressed concrete,,2.0,2023,I,5,0,9,12.08847,51.26
+BR-DE-038531,76Ü3 - Brücke über die BAB A 9/,DEE0B,Oebles-Schlechtewitz,K2188,A 9,1999,56.6,10.0,prestressed concrete,,2.5,2022,I,4,1,9,12.07156,51.24948
+BR-DE-038532,WW-Brücke über die BAB A 9/,DEE0B,Nempitz,,A 9,1998,54.6,6.0,prestressed concrete,,2.2,2021,II,3,0,9,12.14384,51.29657
+BR-DE-038533,Floßgrabenbrücke Nempitz/RFB Berlin,DEE0B,Nempitz,A9,,1992,8.0,19.2,reinforced concrete,,2.4,2019,II,4,0,9,12.14287,51.29578
+BR-DE-038534,Brücke über die BAB A 9/,DEE0B,Treben,L187,A 9,2000,72.7,12.8,prestressed concrete,,2.2,2023,II,5,0,9,12.13478,51.2892
+BR-DE-038535,Brücke über die BAB A 9/,DEE0B,Kauern,L184,A 9,2000,61.7,11.0,prestressed concrete,,2.2,2023,II,6,0,9,12.12459,51.28229
+BR-DE-038536,Floßgrabenbrücke/,DEE0B,Lützen,B87,,1994,4.1,14.8,reinforced concrete,,2.8,2024,II,0,0,9,12.17095,51.27635
+BR-DE-038537,Waldbadbrücke,DEE0B,,,waterway,,,,,,,,,0,0,9,12.01754,51.33353
+BR-DE-038538,brug Neumarkt,DEE0B,,,waterway,,,,,,,,,0,0,9,12.00265,51.35741
+BR-DE-038539,brug sluis Meuschau,DEE0B,,,waterway,,,,,,,,,0,0,9,12.00402,51.36025
+BR-DE-038540,spoorbrug Leuna,DEE0B,,,waterway,,,,,,,,,0,0,9,12.02505,51.33149
+BR-DE-038541,spoorbrug Schkopau,DEE0B,,,waterway,,,,,,,,,0,0,9,11.99059,51.39601
+BR-DE-038542,leidingbrug Ostrau,DEE0B,,,waterway,,,,,,,,,0,0,9,12.0502,51.30976
+BR-DE-042009,Tramm-Bahn Schkopau,DEE0B,,,waterway,,,,,,,,,4,0,9,11.9775,51.4056
+BR-DE-038543,Brücke über den Frohser Weg/RFB Halle,DEE0C,Welsleben,A14,WiWeg.,1997,10.8,14.7,reinforced concrete,,2.2,2021,II,1,0,9,11.65235,52.01455
+BR-DE-038544,Brücke über DB-AG/RFB DD,DEE0C,Welsleben,A14,WiWeg.,1997,63.0,14.8,prestressed concrete,,2.5,2021,III,1,0,9,11.65571,52.00984
+BR-DE-038545,AS Schönebeck - 113Ü0 - B246A ü. d. A 14/,DEE0C,Welsleben,B246,A 14,1998,52.6,16.8,prestressed concrete,,2.3,2022,II,9,0,9,11.66012,52.00306
+BR-DE-038546,Radwegbrücke Elbenauer Landgraben/Radwegbrücke,DEE0C,Elbenau,,,1880,4.2,5.8,stone,,3.5,2023,,0,0,9,11.78446,52.03598
+BR-DE-038547,Alte Fähre/,DEE0C,Plötzky,B246,,2004,115.1,11.8,prestressed concrete,,2.2,2020,II,1,0,9,11.79883,52.0427
+BR-DE-038548,Neue Elbebrücke (Elbauenbrücke)/Elbe-Vorlandbrücke Süd,DEE0C,Schönebeck (Elbe),B246,,2013,309.0,11.6,prestressed concrete,,2.4,2024,I,0,0,9,11.76044,52.01993
+BR-DE-038549,Neue Elbebrücke (Elbauenbrücke)/Elbe-Strombrücke,DEE0C,Schönebeck (Elbe),B246,,2013,489.0,11.5,composite steel and concrete,restriction for heavy traffic,2.9,2024,I,0,0,9,11.75916,52.02206
+BR-DE-038550,Neue Elbebrücke (Elbauenbrücke)/Elbe-Vorlandbrücke Nord,DEE0C,Schönebeck (Elbe),B246,K 1296,2013,330.5,11.5,prestressed concrete,,2.4,2024,I,0,0,9,11.75793,52.02707
+BR-DE-038551,Brücke über die Pfannpfütze/,DEE0C,Plötzky,B246,,2006,15.0,13.2,reinforced concrete,restriction for heavy traffic,2.4,2019,I,1,0,9,11.80119,52.04931
+BR-DE-038552,Brücke über den Landgraben/,DEE0C,Egeln,B180,,1900,3.0,10.6,stone,,2.9,2025,III,0,0,9,11.42242,51.92234
+BR-DE-038553,Brücke über die DB-AG/DB-Brücke RiFa Halberstadt,DEE0C,Egeln,B81,,1973,47.7,11.8,prestressed concrete,restriction for heavy traffic,3.5,2019,II,0,0,9,11.41151,51.9426
+BR-DE-038554,Brücke über den Schäfergraben/Richtungsfahrbahn Halberstadt,DEE0C,Egeln,B81,,1972,8.5,18.0,prestressed concrete,,3.4,2019,II,0,0,9,11.41607,51.94447
+BR-DE-038555,Brücke über die Mühlenbode/Richtungsfahrbahn Halberstadt,DEE0C,Egeln,B81,Gehweg,1973,12.0,18.0,prestressed concrete,,3.4,2019,II,0,0,9,11.42624,51.94864
+BR-DE-038556,Brücke über die Alte Bode Egeln/RiFa Magdeburg,DEE0C,Egeln,B81,,2004,12.0,10.2,reinforced concrete,,2.5,2021,I,1,0,9,11.43555,51.95068
+BR-DE-038557,OU Egeln-Nord BW 3 Bodebrücke/OU Egeln-Nord BW 3 Bodebrücke RFB HBS,DEE0C,Egeln-Nord,B81,,2004,55.3,10.4,prestressed concrete,,2.7,2021,II,0,0,9,11.44302,51.9524
+BR-DE-038558,Überführung des WW 112/,DEE0C,Welsleben,,A 14,1999,53.2,6.0,prestressed concrete,,2.0,2022,II,5,0,9,11.66425,51.99398
+BR-DE-038559,Heerstraßenbrücke OU Schönebeck/Heerstraßenbrücke,DEE0C,Schönebeck (Elbe),,B 246 A,2008,24.8,6.0,reinforced concrete,,2.3,2019,,0,0,9,11.77451,51.99709
+BR-DE-038560,Bahnbrücke OU Schönebeck/,DEE0C,Schönebeck (Elbe),B246,WiWeg.,2008,61.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,11.76839,51.99052
+BR-DE-038561,"Brücke über den Solgraben, OU Schönebeck/",DEE0C,Schönebeck (Elbe),B246,,2003,4.1,14.4,reinforced concrete,,2.4,2020,II,11,0,9,11.73169,51.99132
+BR-DE-038562,"Brücke über den Götzenthiegraben, OU Schönebeck/",DEE0C,Schönebeck (Elbe),B246,,2003,7.7,11.5,reinforced concrete,,2.3,2020,II,1,0,9,11.72772,51.9915
+BR-DE-038563,WW-Brücke Kunstanger über die B 246A/,DEE0C,Schönebeck (Elbe),,B 246 A,2002,29.1,6.0,reinforced concrete,,2.5,2019,,0,0,9,11.71932,51.98992
+BR-DE-038564,Brücke über die DB-AG/,DEE0C,Schönebeck (Elbe),B246,WiWeg.,2003,72.0,11.5,prestressed concrete,,2.2,2020,II,0,0,9,11.7071,51.98679
+BR-DE-038565,WW 117 über die B 246A OU Schönebeck BW 1/,DEE0C,Welsleben,,B 246 A,2002,29.3,6.0,reinforced concrete,,2.3,2019,,1,0,9,11.67498,51.99761
+BR-DE-038566,"Brücke im Zuge der A14 über den Zwirnsgraben/Brücke über den Zwirnsgraben, RFB Halle",DEE0C,Biere,A14,,1999,3.5,21.0,steel,,1.9,2023,II,3,0,9,11.66737,51.98528
+BR-DE-038567,Brücke über den Zwirnsgraben/Bauwerk 32a,DEE0C,Biere,,,2000,3.3,6.8,reinforced concrete,,1.9,2023,II,3,0,9,11.6674,51.98519
+BR-DE-038568,111Ü0 - Brücke über die BAB A 14/,DEE0C,Biere,L69,A 14,1999,51.1,12.2,prestressed concrete,,2.0,2022,II,3,0,9,11.66937,51.97923
+BR-DE-038569,Brücke über den Moritzgraben/RFB Halle,DEE0C,Biere,A14,Radweg,2000,11.0,14.7,reinforced concrete,,1.9,2023,II,2,0,9,11.67301,51.96902
+BR-DE-038570,Brücke über den Wirtschaftsweg 118/RFB Halle,DEE0C,Biere,A14,WiWeg.,1999,8.0,14.8,reinforced concrete,,1.8,2023,II,0,0,9,11.67414,51.96662
+BR-DE-038571,Brücke über die DB-AG/RFB Halle,DEE0C,Eickendorf,A14,WiWeg.,1999,44.2,15.0,reinforced concrete,,2.7,2022,II,2,0,9,11.67969,51.95844
+BR-DE-038572,107Ü0 - Brücke über die BAB A 14/,DEE0C,Eickendorf,K1292,A 14,1998,47.4,11.8,prestressed concrete,,2.0,2022,I,1,0,9,11.68717,51.94929
+BR-DE-038573,Brücke über die A 14 i. Z. d. WW 104/Brücke über die A 14 i. Z. d. Wirtschaftweges 104,DEE0C,Eickendorf,,A 14,1999,53.2,6.0,prestressed concrete,,2.4,2022,II,5,0,9,11.69374,51.94047
+BR-DE-038574,Brücke über die BAB A 14 i. Z. d. WW 102,DEE0C,Glöthe,,A 14,1998,53.2,6.0,prestressed concrete,,2.4,2022,II,2,0,9,11.69948,51.92076
+BR-DE-038575,Überführung des Wirtschaftsweges WW205/Überführung des Wirtschaftsweges WW 205,DEE0C,Glöthe,,A 14,1999,53.2,6.0,prestressed concrete,,2.0,2022,II,3,0,9,11.6966,51.90748
+BR-DE-038576,"Brücke im Zuge der A14 über den Röthegraben/Brücke über den Röthegraben, Rifa Halle",DEE0C,Eickendorf,A14,,2000,3.4,17.1,steel,,2.3,2023,II,1,0,9,11.68582,51.95094
+BR-DE-038577,"Brücke im Zuge der A14 über den Bründelgraben/Brücke über den Bründelgraben, RFB Halle",DEE0C,Eickendorf,A14,,1999,3.4,32.4,steel,,2.0,2023,II,0,0,9,11.67641,51.9628
+BR-DE-038578,Brücke i. Z. eines Verb.-Weges über die A 36/,DEE0C,Gatersleben,,A 36,2006,51.8,4.5,prestressed concrete,,2.4,2023,I,0,0,9,11.24998,51.80209
+BR-DE-038579,Grünbrücke kombiniert mit Wirtschaftsweg (BW 62)/Brücke über die B 6n im Zuge des WW Nr. 3,DEE0C,Gatersleben,,A 36,2006,40.8,28.0,prestressed concrete,,1.5,2024,I,1,0,9,11.28142,51.80396
+BR-DE-038580,Brücke i. Z. d. Verbindungsweges Gatersleben-Hoym/,DEE0C,Gatersleben,,A 36,2005,42.5,4.5,prestressed concrete,,2.3,2023,I,0,0,9,11.2902,51.80328
+BR-DE-038581,Brücke i. Z. der A 36 über die Selke / BW 64 A/Teilbauwerk Süd (RF Bernburg),DEE0C,Hoym,A36,,2007,100.0,14.4,composite steel and concrete,,2.3,2024,I,2,0,9,11.30545,51.80078
+BR-DE-038582,Brücke i. Z. A 36 üb. d. Flutgraben(Flutbr. I)/Selkeflutbrücke 1 (südl. Teilbauwerk),DEE0C,Gatersleben,A36,,2007,5.5,14.4,reinforced concrete,restriction for heavy traffic,2.3,2024,I,2,0,9,11.29451,51.80275
+BR-DE-038583,Brücke i. Z. A 36 üb. d. Flutgraben(Flutbr. II)/Selkeflutbrücke 2 (südliches Teilbauwerk),DEE0C,Nachterstedt,A36,,2007,5.7,14.4,reinforced concrete,restriction for heavy traffic,2.2,2024,I,0,0,9,11.30018,51.80184
+BR-DE-038584,Brücke über den Neuen Graben/,DEE0C,Schneidlingen,B180,,2005,7.0,11.6,reinforced concrete,,2.2,2024,I,3,0,9,11.44385,51.89089
+BR-DE-038585,Wirtschaftsweg über A 36 BW84Ü/BW 84Ü Wirtschaftswegbrücke über die B 6n,DEE0C,Güsten,,A 36,2009,46.0,6.0,prestressed concrete,restriction for heavy traffic,2.4,2020,I,0,0,9,11.59006,51.79878
+BR-DE-038586,A 36 über DB-AG und WW BW 86/Richtungsfahrbahn Bernburg,DEE0C,Güsten,A36,WiWeg.,2009,55.8,14.9,prestressed concrete,,2.4,2020,I,1,0,9,11.59996,51.8064
+BR-DE-038587,A 36 über die Liethe BW 87 A/RFB Bernburg,DEE0C,Güsten,A36,,2009,26.9,15.0,prestressed concrete,,2.3,2020,I,0,0,9,11.60446,51.80728
+BR-DE-038588,K2304 über die A 36 und WW BW 87.2Ü/B 6N BW 87.2Ü K2304 über die B6N und WW,DEE0C,Güsten,K1304,A 36,2009,55.4,12.6,prestressed concrete,restriction for heavy traffic,2.4,2020,I,0,0,9,11.61563,51.80666
+BR-DE-038589,AS Ilberstedt - L 71 über A36/BW 92Ü,DEE0C,Ilberstedt,L71,A 36,2009,49.9,11.5,prestressed concrete,,2.4,2020,I,0,0,9,11.64674,51.80951
+BR-DE-038590,A 36 über Entwässerungsgraben BW92.1A/RiFa Bernburg,DEE0C,Ilberstedt,A36,,2009,4.4,39.1,reinforced concrete,,1.1,2020,I,0,0,9,11.6501,51.81052
+BR-DE-038591,A 36 über Wirtschaftsweg Bw 92.4/,DEE0C,Ilberstedt,A36,WiWeg.,2010,11.4,44.2,reinforced concrete,restriction for heavy traffic,1.5,2022,I,0,0,9,11.66763,51.80917
+BR-DE-038592,A 36 über DB-AG BW 93/Überbau Süd in Richtung Bernburg,DEE0C,Ilberstedt,A36,WiWeg.,2011,92.0,15.0,steel,restriction for heavy traffic,2.2,2022,I,1,1,9,11.66977,51.80861
+BR-DE-038593,Brücke über die DBAG B 6N BW 97A/RF Köthen,DEE0C,Bernburg (Saale),B6,,2011,40.0,10.8,composite steel and concrete,restriction for heavy traffic,2.2,2022,I,0,0,9,11.70634,51.80841
+BR-DE-038594,Brücke über die DBAG B 6N BW 98A/RF Köthen,DEE0C,Bernburg (Saale),B6,,2011,22.0,10.8,composite steel and concrete,restriction for heavy traffic,2.2,2022,I,0,0,9,11.7089,51.80924
+BR-DE-038595,Brücke im Zuge der B6N über den ^Postweg^/B 6N BW 99Ü,DEE0C,Bernburg (Saale),B6,WiWeg.,2011,7.5,21.7,reinforced concrete,restriction for heavy traffic,1.9,2022,I,1,0,9,11.71152,51.80972
+BR-DE-038596,Brücke über die Werkbahn B 6N BW 100A/B 6N BW 100A,DEE0C,Bernburg (Saale),B6,WiWeg.,2012,11.3,15.6,reinforced concrete,,2.5,2023,I,0,0,9,11.74577,51.80789
+BR-DE-038597,"Flutbrücke 1, B6N BW 103A/B 6N BW 103A Flutbrücke 1",DEE0C,Bernburg (Saale),B6,,2014,226.0,16.4,prestressed concrete,,2.2,2019,I,0,0,9,11.75689,51.8089
+BR-DE-038598,Auenbrücke Bernburg (Saalebrücke)/Strombrücke B 6N BW 104A,DEE0C,Bernburg (Saale),B6,,2013,256.0,16.4,prestressed concrete,,2.3,2019,I,0,0,9,11.78068,51.80648
+BR-DE-038599,Brücke über B 6 BW105Ü/Brücke über die B 6 BW105Ü,DEE0C,Bernburg (Saale),L64,B 6,2012,29.0,12.3,prestressed concrete,restriction for heavy traffic,2.0,2019,,2,1,9,11.78644,51.80465
+BR-DE-038600,"Flutbrücke 2, B 6N BW 103.1A/B 6N BW 103.1A Flutbrücke 2",DEE0C,Bernburg (Saale),B6,,2013,279.0,16.4,prestressed concrete,,2.5,2024,I,0,0,9,11.77024,51.80845
+BR-DE-038601,AS Calbe - BW im Zuge der A14 über die L 63/Rifa Halle,DEE0C,Brumby,A14,L 63,1999,19.2,16.0,prestressed concrete,,2.4,2022,II,8,1,9,11.69005,51.89632
+BR-DE-038602,Überführung des Wirtschaftsweges WW202/,DEE0C,Üllnitz,,A 14,1999,53.2,6.0,prestressed concrete,,1.9,2022,II,0,0,9,11.6861,51.88423
+BR-DE-038603,"Brücke über die DB AG und WW 201/Brücke über die DB AG und WW 201, RFB Halle",DEE0C,Löbnitz (Bode),A14,,1999,29.3,14.7,prestressed concrete,,2.7,2022,III,3,0,9,11.69228,51.86973
+BR-DE-038604,100Ü0 - Brücke über die BAB A 14/Überführung der L50 über die A14,DEE0C,Neugattersleben,L50,A 14,1999,44.7,11.5,prestressed concrete,,2.4,2022,II,1,0,9,11.69285,51.8592
+BR-DE-038605,Bodetalbrücke/RFB Halle,DEE0C,Löbnitz (Bode),A14,WiWeg.,1999,326.0,14.8,prestressed concrete,,2.4,2023,III,1,0,9,11.68994,51.85486
+BR-DE-038606,98Ü0 - AS Staßfurt - Brücke über die BAB A14/,DEE0C,Löbnitz (Bode),L73,A 14,1999,48.1,10.5,prestressed concrete,,2.0,2022,II,3,0,9,11.68518,51.85039
+BR-DE-038607,Überführung Wirtschaftsweg 305/,DEE0C,Löbnitz (Bode),,A 14,1999,53.2,6.0,prestressed concrete,,2.2,2023,II,3,0,9,11.6767,51.84231
+BR-DE-038608,Überführung WW Neugattersleben-Ilberstedt/,DEE0C,Strenzfeld,,A 14,1999,53.2,6.0,prestressed concrete,,2.2,2023,I,4,0,9,11.678,51.82449
+BR-DE-038609,Brücke über die DB AG/RFB Dresden,DEE0C,Ilberstedt,A14,WiWeg.,1999,37.4,14.7,prestressed concrete,,2.5,2022,II,5,0,9,11.68469,51.81002
+BR-DE-038610,AS Bernburg - Brücke über die B 6N/RFB Halle,DEE0C,Ilberstedt,A14,A 36,2010,33.9,11.8,reinforced concrete,restriction for heavy traffic,2.2,2021,II,4,0,9,11.68432,51.80475
+BR-DE-038611,AS Hoym - L 75 über A 36/,DEE0C,Hoym,L75,A 36,2005,45.6,12.0,prestressed concrete,,2.2,2023,I,2,0,9,11.32722,51.79416
+BR-DE-038612,Selkeflutbrücke 3 / BW 64.1 A/RiFa Bernburg,DEE0C,Hoym,A36,,2007,5.6,22.5,reinforced concrete,,1.3,2024,I,0,0,9,11.30828,51.80011
+BR-DE-038613,Brücke ü. d. Eine/Brücke ü. d. Eine,DEE0C,Aschersleben,B180,,1996,11.9,11.0,reinforced concrete,,1.4,2025,II,1,0,9,11.46031,51.75068
+BR-DE-038614,Brücke über die DB-AG/,DEE0C,Aschersleben,B180,Gemeindestraße,1994,51.6,14.0,prestressed concrete,,2.3,2023,II,5,0,9,11.45122,51.76406
+BR-DE-038615,Brücke über die L 85 (ehemals B6)/,DEE0C,Aschersleben,B180,L 85,2003,23.7,11.5,prestressed concrete,,2.2,2021,II,0,0,9,11.40648,51.76953
+BR-DE-038616,AS Aschersleben West - B 180N über A 36/,DEE0C,Aschersleben,A36,A 36,2003,44.6,12.4,prestressed concrete,,2.3,2021,III,2,0,9,11.40774,51.7719
+BR-DE-038617,K 1370 über die A 36/,DEE0C,Nachterstedt,K1370,A 36,2005,105.0,11.8,prestressed concrete,restriction for heavy traffic,2.3,2023,I,1,0,9,11.34326,51.78871
+BR-DE-038618,Brücke über die K1368/BW 67 Richtungsfahrbahn Bernburg,DEE0C,Frose,A36,K 1368,2005,10.6,14.2,reinforced concrete,,2.2,2022,I,1,0,9,11.37286,51.7803
+BR-DE-038619,"Brücke im Zuge der A 36 üb. Wild-DL und DB-Strecke/südliches Teilbauwerk, Richtungsfahrbahn West-Ost",DEE0C,Frose,A36,,2005,14.6,14.2,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,11.38066,51.77822
+BR-DE-038620,"Überführung eines WW über die A 36 , BW 71Ü/",DEE0C,Aschersleben,,A 36,2001,46.0,6.0,prestressed concrete,,2.2,2023,I,1,0,9,11.40231,51.77255
+BR-DE-038621,Brücke über die DB-AG und WW/Richtungsfahrbahn West-Ost (ASL/A14),DEE0C,Aschersleben,A36,WiWeg.,2002,65.0,14.4,prestressed concrete,,1.9,2023,II,0,0,9,11.42502,51.77506
+BR-DE-038622,Brücke über Hauptseegraben/RFB West-Ost,DEE0C,Aschersleben,A36,,2002,2.5,18.2,reinforced concrete,restriction for heavy traffic,1.4,2025,II,1,0,9,11.43009,51.77542
+BR-DE-038623,Brücke über Geh-und Radweg/RFB West-Ost,DEE0C,Aschersleben,A36,G+R,2002,6.6,16.3,reinforced concrete,restriction for heavy traffic,1.4,2025,II,1,0,9,11.4401,51.77783
+BR-DE-038624,Brücke über die K 1371/RFB West-Ost,DEE0C,Aschersleben,A36,K 1371,2002,12.0,14.2,reinforced concrete,,2.2,2025,II,1,0,9,11.44493,51.77926
+BR-DE-038625,AS Aschersleben Mitte - B 180 über A 36/,DEE0C,Aschersleben,B180,A 36,2001,45.6,14.8,prestressed concrete,,2.4,2024,II,3,0,9,11.45803,51.78274
+BR-DE-038626,Brücke im Zuge eines Verbindungsweges ü. die A 36/Brücke im Zuge eines Verbindungsweges über die B 6,DEE0C,Aschersleben,,A 36,2003,42.0,10.0,prestressed concrete,,2.4,2020,I,0,0,9,11.47692,51.7819
+BR-DE-038627,Brücke im Zuge eines Wirtschaftsweges ü. die A 36/B 6N BW 78 PA 2 BAU-KM:2+283,DEE0C,Aschersleben,,A 36,2004,42.0,6.0,prestressed concrete,,1.9,2021,II,0,0,9,11.49327,51.77923
+BR-DE-038628,AS Aschersleben Ost - Brücke über A36/,DEE0C,Aschersleben,A36,A 36,2004,35.0,12.0,prestressed concrete,,2.4,2020,III,2,0,9,11.51236,51.77616
+BR-DE-038629,Brücke im Zuge eines Wirtschaftsweges ü. die A 36/,DEE0C,Strummendorf,,A 36,2005,58.2,6.0,prestressed concrete,,2.4,2022,I,1,0,9,11.52583,51.77618
+BR-DE-038630,K1373 über A 36 BW 81/,DEE0C,Strummendorf,,A 36,2007,58.8,10.5,reinforced concrete,,2.2,2024,I,5,0,9,11.55143,51.78156
+BR-DE-038631,AS Güsten - L 72 über A36/,DEE0C,Warmsdorf,L72,A 36,2008,53.8,11.5,prestressed concrete,,2.5,2025,I,0,0,9,11.57022,51.78736
+BR-DE-038632,"BW 106 PA15, WW-Brücke Weddegast/",DEE0C,Latdorf,,B 6,2013,29.4,5.5,prestressed concrete,,2.3,2024,,0,0,9,11.81046,51.79627
+BR-DE-038633,Wippertalbrücke/Wippertalbrücke RFB DD,DEE0C,Bullenstedt,A14,K 1374,2000,326.0,14.8,prestressed concrete,,2.4,2023,III,2,0,9,11.67972,51.7944
+BR-DE-038634,Brücke über einen Wildwechsel/RFB Halle,DEE0C,Bullenstedt,A14,,1999,10.9,14.8,reinforced concrete,,2.4,2024,II,4,0,9,11.67709,51.7896
+BR-DE-038635,WW-Brücke über die BAB A 14/,DEE0C,Bullenstedt,,A 14,1998,53.2,6.0,prestressed concrete,,2.0,2021,II,0,0,9,11.67382,51.78357
+BR-DE-038636,BW 90Ü1 - L65 über die BAB A14/,DEE0C,Gröna,L65,A 14,1999,67.7,10.0,prestressed concrete,,2.2,2024,II,0,0,9,11.67221,51.76386
+BR-DE-038637,Brücke über die K 2108/RFB Halle,DEE0C,Plötzkau,A14,K 2108,1999,14.9,14.8,reinforced concrete,,2.7,2024,II,0,0,9,11.67106,51.75668
+BR-DE-038638,Brücke über die BAB A 14/,DEE0C,Plötzkau,,A 14,1998,55.6,11.8,prestressed concrete,,2.4,2022,I,1,0,9,11.66681,51.74652
+BR-DE-038639,Brücke über einen Graben/RFB Halle,DEE0C,Plötzkau,A14,,1999,3.6,15.2,reinforced concrete,,1.7,2024,II,1,0,9,11.6669,51.74676
+BR-DE-038640,AS Plötzkau - Brücke über die BAB A 14/AS Plötzkau,DEE0C,Plötzkau,A14,A 14,1999,51.9,12.3,prestressed concrete,,2.0,2024,III,2,0,9,11.66825,51.73417
+BR-DE-038641,Brücke über die K 2108/RFB Halle,DEE0C,Großwirschleben,A14,K 2108,1999,12.6,14.8,reinforced concrete,,2.5,2024,II,2,0,9,11.67368,51.72915
+BR-DE-038642,"Saalebrücke Beesedau/Strombrücke, RFB Halle",DEE0C,Großwirschleben,A14,waterway,2000,309.8,14.8,composite steel and concrete,,2.5,2023,III,1,0,9,11.68624,51.72405
+BR-DE-038643,"Saalebrücke Beesedau/Vorlandbrücke, RFB Halle",DEE0C,Großwirschleben,A14,G+R,2000,494.0,14.8,prestressed concrete,,2.5,2023,III,0,0,9,11.68081,51.72574
+BR-DE-038644,Brücke über eine Gemeindestraße/RIFA Magdeburg-Halle,DEE0C,Beesedau,A14,Gemeindestraße,1999,7.8,14.8,reinforced concrete,,2.0,2024,II,1,0,9,11.69772,51.72054
+BR-DE-038645,82Ü0 - L 149 über die BAB A 14/,DEE0C,Beesedau,L149,A 14,1999,57.4,10.0,prestressed concrete,,2.4,2024,II,0,0,9,11.71153,51.71579
+BR-DE-038646,Brücke über einen Graben/Rifa Magdeburg - Halle,DEE0C,Beesedau,A14,,1999,2.9,15.2,reinforced concrete,,1.7,2024,II,0,0,9,11.71076,51.71616
+BR-DE-038647,Brücke über die BAB A 14/,DEE0C,Beesenlaublingen,,A 14,1998,53.2,6.0,prestressed concrete,,1.9,2021,II,0,0,9,11.72187,51.70693
+BR-DE-038648,Brücke über die BAB A 14/,DEE0C,Trebnitz,,A 14,1998,53.2,6.0,prestressed concrete,,2.3,2021,II,0,0,9,11.73141,51.69693
+BR-DE-038649,Brücke (Gemeindestraße) über die BAB A 14/Brücke (Gemeindestraße) über die BAB A14,DEE0C,Trebnitz,,A 14,1996,48.4,11.0,prestressed concrete,,2.5,2020,II,0,0,9,11.73692,51.69325
+BR-DE-038650,Brücke über die L 50 und DBAG/RFB Halle,DEE0C,Könnern,A14,L 50,1996,38.4,16.0,prestressed concrete,restriction for heavy traffic,2.7,2020,III,10,0,9,11.76808,51.68403
+BR-DE-038651,75Ü0 - G-Str. Stadt Könnern über die BAB A 14/,DEE0C,Könnern,,A 14,1996,49.4,12.8,prestressed concrete,,2.4,2024,I,1,0,9,11.78227,51.67923
+BR-DE-038652,Brücke über einen Wirtschaftsweg/RFB Halle,DEE0C,Golbitz,A14,WiWeg.,1996,8.3,14.7,reinforced concrete,restriction for heavy traffic,2.3,2024,II,1,0,9,11.80775,51.66448
+BR-DE-038653,Brücke (Gemeindestraße) über die BAB A 14,DEE0C,Golbitz,,A 14,1996,46.5,9.5,prestressed concrete,,2.4,2024,II,5,0,9,11.81622,51.6586
+BR-DE-038654,Annenbrücke Bernburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.74237,51.80057
+BR-DE-038655,Marktbrücke Bernburg,DEE0C,,,waterway,,,,,,,,,14,0,9,11.73756,51.79759
+BR-DE-038656,brug sluis Bernburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.73538,51.79664
+BR-DE-038657,leidingbrug Bernburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.78318,51.81397
+BR-DE-038658,brug Könnern,DEE0C,,,waterway,,,,,,,,,2,0,9,11.74207,51.66752
+BR-DE-038659,spoorbrug Könnern,DEE0C,,,waterway,,,,,,,,,0,0,9,11.73499,51.66919
+BR-DE-038660,spoorbrug Calbe-Grizehne,DEE0C,,,waterway,,,,,,,,,0,0,9,11.81018,51.91629
+BR-DE-038661,spoorbrug Bernburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.74546,51.80211
+BR-DE-038662,spoorbrug Bernburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.74722,51.80277
+BR-DE-038663,brug Calbe,DEE0C,,,waterway,,,,,,,,,4,1,9,11.77537,51.89028
+BR-DE-038664,brug Nienburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.77481,51.8397
+BR-DE-038665,brug sluis Rothenburg,DEE0C,,,waterway,,,,,,,,,0,0,9,11.75155,51.65514
+BR-DE-038666,spoorbrug Alsleben,DEE0C,,,waterway,,,,,,,,,0,0,9,11.67263,51.71059
+BR-DE-038667,brug sluis Calbe,DEE0C,,,waterway,,,,,,,,,0,0,9,11.78919,51.90387
+BR-DE-038668,brug sluis Alsleben,DEE0C,,,waterway,,,,,,,,,0,0,9,11.67774,51.70745
+BR-DE-038669,brug Alsleben,DEE0C,,,waterway,,,,,,,,,1,0,9,11.68268,51.70144
+BR-DE-038670,brug Schönebeck,DEE0C,,,waterway,,,,,,,,,2,0,9,11.73894,52.02466
+BR-DE-038671,spoorbrug Barby,DEE0C,,,waterway,,,,,,,,,0,0,9,11.88446,51.97861
+BR-DE-038672,Schönebecker Elbauenbrücke,DEE0C,,,waterway,,,,,,,,,0,0,9,11.7582,52.02356
+BR-DE-038673,voet/fietsbrug Gröna,DEE0C,,,waterway,,,,,,,,,0,0,9,11.69567,51.76271
+BR-DE-038674,Alandbrücke,DEE0D,Geestgottberg,B189,,1978,55.2,12.5,prestressed concrete,,3.5,2019,III,1,0,9,11.72811,52.94023
+BR-DE-038675,Brücke über Bahnstrecke/Brücke über Bahnstrecke (NE-Bahn),DEE0D,Geestgottberg,B189,,1978,35.5,12.1,prestressed concrete,,2.9,2019,III,0,0,9,11.72615,52.94836
+BR-DE-038676,Elbebrücke Wittenberge/Flutbrücke,DEE0D,Wittenberge,B189,,1978,697.0,12.3,composite steel and concrete,,3.5,2022,I,0,0,9,11.72941,52.98238
+BR-DE-038677,Sandauer Brücke/,DEE0D,Havelberg,B107,waterway,2009,125.3,13.5,composite steel and concrete,restriction for heavy traffic,2.5,2020,I,10,1,9,12.07299,52.82266
+BR-DE-038678,Steintorbrücke über den Stadtgraben/,DEE0D,Havelberg,B107,,2006,39.0,16.2,composite steel and concrete,,2.5,2023,I,6,0,9,12.07298,52.82709
+BR-DE-038679,Schaugrabenbrücke/,DEE0D,Osterburg (Altmark),B189,,1990,3.3,32.0,steel,,1.1,2022,II,4,1,9,11.75538,52.76654
+BR-DE-038680,Biesebrücke/,DEE0D,Osterburg (Altmark),B189,,1989,36.6,9.6,prestressed concrete,,2.8,2022,III,2,0,9,11.73914,52.79121
+BR-DE-038681,Brücke über einen Rad- u. Gehweg/Rad- und Gehwegbrücke,DEE0D,Osterburg (Altmark),B189,G+R,1990,3.6,16.1,steel,,2.1,2022,II,6,0,9,11.74137,52.79722
+BR-DE-038682,Brücke über den Trüben Graben/,DEE0D,Scharlibbe,B107,,1994,15.5,15.2,reinforced concrete,,2.8,2022,II,1,0,9,12.07161,52.70167
+BR-DE-038683,Grabenbrücke/,DEE0D,Schönfeld,B107,,1950,4.6,8.8,composite steel and concrete,,2.5,2019,II,1,0,9,12.06667,52.72607
+BR-DE-038684,Grabenbrücke,DEE0D,Wulkau,B107,,1961,2.8,10.9,reinforced concrete,,2.7,2022,II,0,0,9,12.0555,52.77188
+BR-DE-038685,Speckgrabenbrücke,DEE0D,Peulingen,B189,,1995,10.6,12.0,prestressed concrete,,2.4,2024,II,1,0,9,11.82146,52.66244
+BR-DE-038686,WW-Brücke über die B 189,DEE0D,Groß Schwechten,,B 189,1995,26.3,6.0,prestressed concrete,,2.3,2019,,1,0,9,11.80259,52.67943
+BR-DE-038687,Rhingrabenbrücke/,DEE0D,Groß Schwechten,B189,,1995,4.0,21.0,reinforced concrete,,2.3,2024,II,1,0,9,11.79961,52.68551
+BR-DE-038688,Radwegbrücke über den Speckgraben/Radwegbrücke,DEE0D,Peulingen,,,2003,12.1,2.5,timber,,1.9,2024,,1,0,9,11.82146,52.66243
+BR-DE-038689,Brücke über die DBAG/,DEE0D,Borstel,B189,,2012,25.4,13.3,reinforced concrete,,2.0,2020,I,0,0,9,11.85239,52.64124
+BR-DE-038690,B189-Brücke über die Uchte bei Stendal/,DEE0D,Stendal,B189,,2010,17.6,13.4,reinforced concrete,restriction for heavy traffic,1.3,2021,I,1,0,9,11.86781,52.63295
+BR-DE-038691,Überführung Haferbreite/Überführung Haferbreite WW,DEE0D,Haferbreite,,B 189,2004,22.5,6.6,prestressed concrete,,2.8,2021,,0,0,9,11.89601,52.61884
+BR-DE-038692,Trübengrabenbrücke/,DEE0D,Klietz,B107,,2014,15.2,13.3,reinforced concrete,,2.0,2019,I,0,0,9,12.06195,52.66618
+BR-DE-038693,Brücke i. Z. d. K1478 über die B 188N/Bücke i. Z. der K 1478 über die B 188,DEE0D,Uchtspringe,K1478,B 188,2006,24.8,10.5,prestressed concrete,restriction for heavy traffic,2.4,2023,,0,0,9,11.59092,52.5446
+BR-DE-038694,Brücke im Zuge eines Hauptforstweges üb. d. B 188N/Brücke im Zuge eines Hauptforstweges ü. die B 188,DEE0D,Börgitz,,B 188,2006,28.9,6.0,prestressed concrete,,2.3,2023,,0,0,9,11.60325,52.54846
+BR-DE-038695,Brücke über einen Wirtschaftsweg/,DEE0D,Volgfelde,B188,WiWeg.,2005,7.8,11.5,reinforced concrete,,2.2,2022,II,0,0,9,11.63973,52.56159
+BR-DE-038696,Uchtebrücke/Wirtschaftswegbrücke,DEE0D,Vinzelberg,B188,,2005,6.6,6.5,reinforced concrete,,2.3,2022,I,1,0,9,11.6564,52.56619
+BR-DE-038697,Brücke über einen Graben bei Insel,DEE0D,Insel,B188,,1930,2.6,14.0,composite steel and concrete,,2.8,2019,II,1,0,9,11.75395,52.56662
+BR-DE-038698,"BW32A,im Zuge BAB 14 über einen Tanger-Seitenarm/RiFa Magdeburg",DEE0D,Lüderitz,A14,,2020,15.8,30.1,reinforced concrete,,2.0,2022,I,0,0,9,11.72317,52.5018
+BR-DE-038699,"BW33A,im Zuge BAB 14 über einen Tanger-Seitenarm/RiFa Magdeburg",DEE0D,Lüderitz,A14,,2021,20.0,15.0,reinforced concrete,,1.5,2022,I,1,0,9,11.72497,52.50314
+BR-DE-038700,Brücke über DB-AG (HG und ST)/,DEE0D,Nahrstedt,B188,WiWeg.,1995,101.1,14.8,prestressed concrete,,2.8,2024,II,0,0,9,11.69268,52.57275
+BR-DE-038701,Brücke über die DB-AG (HG und WW)/,DEE0D,Döbbelin,B188,WiWeg.,1995,69.3,14.8,prestressed concrete,,2.8,2024,II,0,0,9,11.80621,52.57596
+BR-DE-038702,Brücke über die Elbe/Vorlandbrücke West,DEE0D,Tangermünde,B188,waterway,2001,185.0,14.4,composite steel and concrete,,2.3,2024,II,3,1,9,11.98417,52.56549
+BR-DE-038703,Brücke über DB-AG bei Dahlen/,DEE0D,Dahlen,B189,WiWeg.,1995,63.5,14.8,prestressed concrete,,2.8,2024,II,0,0,9,11.83162,52.57264
+BR-DE-038704,Brücke über die B 188 - OU Stendal-Süd,DEE0D,Stendal,B189,B 188,1996,29.2,14.8,prestressed concrete,,2.8,2019,II,0,0,9,11.83362,52.57527
+BR-DE-038705,Brücke über den Dahlener Flottgraben,DEE0D,Dahlen,B188,,1996,2.9,20.8,reinforced concrete,,1.5,2019,II,0,0,9,11.83974,52.57389
+BR-DE-038706,WW-Brücke über die B 188,DEE0D,Dahlen,,B 188,1997,33.0,8.5,prestressed concrete,,2.5,2020,,0,0,9,11.84263,52.57348
+BR-DE-038707,Brücke über die DB-AG/,DEE0D,Stendal,B188,WiWeg.,1997,68.3,13.1,prestressed concrete,,2.3,2020,I,0,0,9,11.86678,52.57528
+BR-DE-038708,Kreuzungsbauwerk B 188n mit der L 32/,DEE0D,Stendal,B188,L 32,1997,38.2,13.1,reinforced concrete,,2.8,2020,II,2,0,9,11.87533,52.57627
+BR-DE-038709,Brücke über den Neuen Flottgraben,DEE0D,Stendal,B188,,1996,2.9,18.1,reinforced concrete,,2.2,2019,II,2,1,9,11.88039,52.57688
+BR-DE-038710,Brücke über die B 188 alt und Bahn,DEE0D,Bindfelde,B188,B 188,1997,76.0,13.1,prestressed concrete,,2.8,2020,II,1,0,9,11.90222,52.58247
+BR-DE-038711,Wirtschaftswegbrücke Bindefelde - Charlottenhof,DEE0D,Bindfelde,K1467,B 189,2005,20.5,11.8,prestressed concrete,,2.5,2022,,0,0,9,11.91418,52.58875
+BR-DE-038712,Brücke über die DB-AG/Brücke über die DB - AG,DEE0D,Bindfelde,B189,,2004,60.0,11.5,composite steel and concrete,,2.3,2021,II,1,0,9,11.9138,52.59616
+BR-DE-038713,Brücke über die B 188n/,DEE0D,Miltern,L30,B 188,1999,61.8,11.5,prestressed concrete,,2.2,2022,,1,0,9,11.93859,52.56922
+BR-DE-038714,WW-Brücke über die B 188/WW - Brücke über die B 188,DEE0D,Tangermünde,,B 188,2000,23.8,9.0,prestressed concrete,,2.8,2023,,0,0,9,11.96689,52.57078
+BR-DE-038715,Brücke über die K 1036/Brücke über die K 1036 i. Z. der B 188n,DEE0D,Tangermünde,B188,K 1036 S,2000,19.8,13.0,prestressed concrete,,2.3,2023,II,7,2,9,11.97936,52.56696
+BR-DE-038716,Brücke über einen WW/,DEE0D,Tangermünde,B188,Straße,2000,8.0,13.0,reinforced concrete,,2.2,2023,II,2,1,9,12.0015,52.55717
+BR-DE-038717,Brücke über den Glüsengraben bei Jerichow,DEE0D,Fischbeck (Elbe),B107,,2005,5.1,11.5,reinforced concrete,,2.2,2023,I,1,0,9,12.01585,52.52402
+BR-DE-038718,Neue Spitzgrabenbrücke/,DEE0D,Kabelitz,B188,,2002,4.1,14.6,reinforced concrete,,2.2,2019,II,0,0,9,12.06159,52.54786
+BR-DE-038719,Klinkgrabenbrücke bei Wust,DEE0D,Kabelitz,B188,,1998,6.4,11.5,reinforced concrete,,2.7,2021,II,0,0,9,12.0791,52.55161
+BR-DE-038720,Brücke über den Seegraben/,DEE0D,Fischbeck (Elbe),B188,,1999,8.0,29.5,reinforced concrete,,2.2,2022,II,2,0,9,12.01963,52.55199
+BR-DE-038721,Brücke über die DB-AG und die B 107,DEE0D,Fischbeck (Elbe),B188,B 107,2000,31.4,11.5,prestressed concrete,,2.4,2024,II,0,0,9,12.02354,52.55042
+BR-DE-038722,Seegrabenbrücke/,DEE0D,Schönhausen (Elbe),B107,,1994,7.6,12.2,reinforced concrete,,2.3,2023,II,0,0,9,12.03533,52.58718
+BR-DE-038723,Brücke über die DB-AG/,DEE0D,Schönhausen (Elbe),B107,WiWeg.,1994,145.6,14.8,prestressed concrete,,2.3,2023,II,0,0,9,12.03346,52.59169
+BR-DE-038724,"BW 24.1A,im Zuge der BAB 14 über einen Fahrweg/RFB Halle RiFa Magdeburg",DEE0D,Schernebeck,A14,WiWeg.,2020,6.5,15.0,reinforced concrete,,2.0,2021,I,1,0,9,11.66766,52.4681
+BR-DE-038725,BW 25A - Brücke im Zuge A14 über den Kuhgrund/RiFa Halle,DEE0D,Brunkau,A14,WiWeg.,2022,138.8,30.1,prestressed concrete,,2.2,2022,I,0,0,9,11.67916,52.47852
+BR-DE-038726,"BW 26A - Brücke im Zuge der BAB 14 über die B 189/1. BA, RFB Magdeburg",DEE0D,Brunkau,A14,B 189,2020,26.6,15.0,reinforced concrete,,1.8,2021,I,1,0,9,11.70202,52.48987
+BR-DE-038727,BW 27A - Brücke im Zuge der BAB 14 über die K 1187/RFB Schwerin,DEE0D,Brunkau,K1187,A 14,2023,10.0,15.0,reinforced concrete,,1.9,2021,I,0,0,9,11.70941,52.49343
+BR-DE-038728,"BW 29A, im Zuge der BAB 14 Fledermausquerungshilfe/RFB Magdeburg",DEE0D,Brunkau,A14,,2020,23.5,15.0,reinforced concrete,,2.2,2022,I,0,0,9,11.71412,52.49585
+BR-DE-038729,brug sluis Havelberg,DEE0D,,,waterway,,,,,,,,,0,0,9,12.05672,52.83149
+BR-DE-038730,spoorbrug Schönhausen-Hämerten,DEE0D,,,waterway,,,,,,,,,0,0,9,12.00291,52.59718
+BR-DE-038731,brug sluis Garz,DEE0D,,,waterway,,,,,,,,,0,0,9,12.21263,52.74819
+BR-DE-038732,Brücke über die Rossel/RFB Berlin,DEE0E,Köselitz,A9,,2002,5.5,18.8,reinforced concrete,,2.3,2020,II,6,0,9,12.48135,51.96913
+BR-DE-038733,21Ü1 - AS Köselitz - B 107 über BAB A 9/,DEE0E,Köselitz,B107,A 9,2002,63.1,13.2,prestressed concrete,,2.7,2020,III,4,0,9,12.46423,51.96117
+BR-DE-038734,Brücke über den Blaßbach/RFB Berlin,DEE0E,Köselitz,A9,,2002,5.6,17.7,reinforced concrete,,2.3,2020,II,2,0,9,12.45716,51.95489
+BR-DE-038735,Überführung des Hauptwirtschaftsweges Nr.1/,DEE0E,Zieko,,A 9,2002,51.8,6.0,prestressed concrete,,2.5,2019,II,1,0,9,12.43405,51.91377
+BR-DE-038736,23Ü3 - L 121 über die BAB A 9/,DEE0E,Zieko,L121,A 9,2002,52.1,12.2,prestressed concrete,,2.8,2020,II,3,0,9,12.41841,51.90603
+BR-DE-038737,Forstwegbrücke/RFB Berlin,DEE0E,Buko,A9,WiWeg.,2002,4.5,21.5,reinforced concrete,,2.6,2020,II,2,0,9,12.45113,51.94113
+BR-DE-038738,Ziekoer Bachbrücke/RFB Berlin,DEE0E,Zieko,A9,,2003,5.5,18.0,reinforced concrete,,2.3,2020,II,1,0,9,12.42201,51.9078
+BR-DE-038739,Brücke über den Wirtschaftsweg 3/RFB Berlin,DEE0E,Cobbelsdorf,A9,WiWeg.,2002,4.5,18.0,reinforced concrete,,2.3,2020,II,3,0,9,12.51817,51.98029
+BR-DE-038740,Brücke über den Wirtschaftsweg 1/RFB Berlin,DEE0E,Cobbelsdorf,A9,WiWeg.,2002,4.5,18.0,reinforced concrete,,2.4,2020,II,1,0,9,12.53315,51.98576
+BR-DE-038741,Brücke über den Drehningsgraben/,DEE0E,Kropstädt,B2,,2023,7.4,13.8,reinforced concrete,,1.3,2023,,2,0,9,12.76188,51.9803
+BR-DE-038742,Brücke über die Zahna/,DEE0E,Köpnick,B2,,2000,7.0,11.5,reinforced concrete,restriction for heavy traffic,2.4,2024,II,0,0,9,12.72004,51.94064
+BR-DE-038743,Brücke über den Olbitzbach/,DEE0E,Klieken,B187,,1965,4.2,11.9,reinforced concrete,,3.5,2020,II,2,0,9,12.32087,51.88894
+BR-DE-038744,32Ü1 - AS Vockerode - L 133 über BAB A 9/,DEE0E,Vockerode,L133,A 9,1999,62.7,10.5,prestressed concrete,,2.3,2023,II,5,0,9,12.32849,51.84683
+BR-DE-038745,Netzlachebrücke/RFB Berlin,DEE0E,Vockerode,A9,,1999,10.9,18.0,reinforced concrete,,1.6,2023,II,3,0,9,12.32384,51.83996
+BR-DE-038746,Kapengrabenbrücke/RFB Berlin,DEE0E,Vockerode,A9,,1999,54.1,18.0,prestressed concrete,,2.3,2023,III,1,0,9,12.32222,51.8373
+BR-DE-038747,Brücke über einen Graben/RFB Berlin,DEE0E,Vockerode,A9,,1999,2.6,18.5,reinforced concrete,,1.8,2023,II,1,0,9,12.32061,51.83464
+BR-DE-038748,Brücke über den Förstertunnel/RFB Berlin,DEE0E,Vockerode,A9,,1999,4.3,20.3,reinforced concrete,,1.7,2023,II,3,0,9,12.33001,51.84839
+BR-DE-038749,AS Vockerode Rampenbereich OST/,DEE0E,Vockerode,A9,,1999,2.8,20.6,reinforced concrete,,1.7,2022,II,2,0,9,12.33028,51.8464
+BR-DE-038750,AS Vockerode Rampenbereich WEST/,DEE0E,Vockerode,A9,,1999,2.8,25.6,reinforced concrete,,1.8,2022,II,0,0,9,12.32562,51.846
+BR-DE-038751,Brücke über einen Graben/RFB Berlin,DEE0E,Vockerode,A9,,1999,2.8,20.8,reinforced concrete,,1.6,2023,II,3,0,9,12.32525,51.84227
+BR-DE-038752,Überführung des Verbindungsweges Zieko-Buro/,DEE0E,Coswig (Anhalt),,A 9,2002,55.2,6.0,prestressed concrete,,2.8,2019,II,4,0,9,12.40627,51.89584
+BR-DE-038753,"Brücke über die BAB A 9/Überführung der B 187N Roßlau-Coswig, AS Coswig",DEE0E,Coswig (Anhalt),B187,A 9,2002,52.7,13.2,prestressed concrete,,2.3,2020,II,5,0,9,12.40042,51.88906
+BR-DE-038754,Brücke über einen Graben/RFB Berlin,DEE0E,Klieken,A9,,2003,4.5,18.0,reinforced concrete,,2.9,2020,II,1,0,9,12.38243,51.87174
+BR-DE-038755,Brücke über einen Graben/RFB Berlin 2. BA,DEE0E,Klieken,A9,,2003,4.5,19.2,reinforced concrete,,2.2,2020,II,5,0,9,12.37736,51.86956
+BR-DE-038756,Brücke über einen Graben/RFB Berlin,DEE0E,Vockerode,A9,,2003,4.5,19.8,reinforced concrete,,2.0,2020,II,1,0,9,12.36894,51.86678
+BR-DE-038757,Brücke über einen Graben/RFB Berlin,DEE0E,Vockerode,A9,,2003,3.5,19.3,reinforced concrete,,1.4,2020,II,0,0,9,12.36309,51.86456
+BR-DE-038758,Brücke über den Wirtschaftsweg Nr.1/RFB Berlin,DEE0E,Vockerode,A9,WiWeg.,2002,7.5,20.6,reinforced concrete,,2.3,2020,II,0,0,9,12.35831,51.8625
+BR-DE-038759,Elbebrücke bei Vockerode/Tunnel Ostbrücke bei Widerlager Achse 8,DEE0E,Vockerode,A9,G+R,1999,8.8,18.3,reinforced concrete,,2.0,2023,II,4,0,9,12.35464,51.86092
+BR-DE-038760,Elbebrücke bei Vockerode/Ostbrücke,DEE0E,Vockerode,A9,waterway,1999,654.2,20.5,composite steel and concrete,,2.3,2023,III,4,1,9,12.35059,51.85917
+BR-DE-038761,Elbebrücke bei Vockerode/Tunnel Ostbrücke bei Widerlager Achse 0,DEE0E,Vockerode,A9,G+R,1999,5.9,30.1,reinforced concrete,,2.2,2023,II,1,0,9,12.3464,51.85735
+BR-DE-038762,Brücke über einen Amphibienwechsel/RFB Berlin,DEE0E,Vockerode,A9,,1999,2.2,39.5,reinforced concrete,restriction for heavy traffic,1.9,2023,II,1,0,9,12.34536,51.85689
+BR-DE-038763,Brücke über einen Wirtschaftsweg/RFB Berlin,DEE0E,Vockerode,A9,Straße,1999,11.8,18.0,reinforced concrete,,2.3,2023,II,2,0,9,12.34122,51.8551
+BR-DE-038764,Brücke über einen Graben (Wilddurchlass)/ENB TBW A2 RiFa München in 2024,DEE0E,Buro,A9,,2024,4.5,18.5,reinforced concrete,,1.8,2024,I,1,0,9,12.38576,51.8737
+BR-DE-038765,Brücke über einen Graben/RFB Berlin,DEE0E,Vockerode,A9,,1999,4.3,19.5,reinforced concrete,,1.8,2023,II,1,0,9,12.33545,51.85234
+BR-DE-038766,Brücke über den WW Klieken-Buro und den Katschbach/RFB Berlin 2.BA,DEE0E,Buro,A9,WiWeg.,2003,14.2,18.5,reinforced concrete,,2.7,2020,II,1,0,9,12.39529,51.88314
+BR-DE-038767,Brücke über einen Graben (Wilddurchlass)/RFB Berlin 2. BA,DEE0E,Buro,A9,,2003,4.5,18.0,reinforced concrete,,2.3,2020,II,1,0,9,12.38576,51.87369
+BR-DE-038768,Brücke über Betriebsgraben Chemiewerk Coswig/,DEE0E,Coswig (Anhalt),B187,,1950,3.2,12.0,reinforced concrete,,1.3,2021,,2,0,9,12.4297,51.88506
+BR-DE-038769,Wirtschaftsweg über B 2 (BW2)OU Eutzsch,DEE0E,Eutzsch,,B 2,2018,43.4,5.0,reinforced concrete,,1.9,2024,,0,0,9,12.64589,51.82039
+BR-DE-038770,Brücke über die Piesteritz,DEE0E,Lutherstadt Wittenberg,B187,,1964,5.7,18.6,reinforced concrete,,2.7,2024,II,15,0,9,12.60245,51.86746
+BR-DE-038771,Brücke über den Flutgraben,DEE0E,Apollensdorf,B187,,1930,4.2,13.1,stone,,2.5,2020,III,0,0,9,12.55504,51.87596
+BR-DE-038772,Brücke über den Grieboer Bach/,DEE0E,Griebo,B187,,2002,5.5,26.9,steel,,2.7,2024,II,1,0,9,12.50435,51.88307
+BR-DE-038773,Holzbrücke über die Landwehr/,DEE0E,Pannigkau,,,2002,8.4,2.5,timber,restriction for heavy traffic,1.8,2025,,0,0,9,12.62541,51.81426
+BR-DE-038774,Überführung der B 100 über die Landwehr,DEE0E,Pannigkau,B100,,1900,8.2,11.8,stone,,2.3,2020,I,0,0,9,12.62542,51.81426
+BR-DE-038775,Fliethgrabenbrücke/,DEE0E,Bergwitz,B100,,1937,7.8,13.8,reinforced concrete,,2.7,2024,II,0,0,9,12.60684,51.80366
+BR-DE-038776,Brücke über den Eutzscher Kanal (BW1)OU Eutzsch,DEE0E,Eutzsch,B2,,2018,15.2,12.1,reinforced concrete,,1.9,2024,I,0,0,9,12.64439,51.82306
+BR-DE-038777,Trajuhner Bachbrücke/,DEE0E,Lutherstadt Wittenberg,B2,,1995,2.4,19.8,steel,,2.1,2019,II,24,0,9,12.65521,51.88199
+BR-DE-038778,Rischebachbrücke/Ziegelgewölbe,DEE0E,Lutherstadt Wittenberg,B2,,1920,3.7,16.0,stone,,3.0,2019,II,22,1,9,12.64577,51.87244
+BR-DE-038779,"Brücke über DB AG bei Pratau/Überbau West, RFB Leipzig",DEE0E,Pratau,B2,,2000,51.1,10.6,composite steel and concrete,,2.3,2023,II,1,0,9,12.6274,51.83829
+BR-DE-038780,2 Brücken mit Trogbauwerk und div. LSW- Kienbergst/Straßenüberführung der B 2,DEE0E,Pratau,B2,L 131,2000,14.0,21.3,reinforced concrete,,2.3,2023,II,1,0,9,12.63757,51.84439
+BR-DE-038781,"Elbeflutbrücke III/Überbau West, RFB Leipzig",DEE0E,Pratau,B2,,2000,83.2,9.8,prestressed concrete,,2.8,2023,II,0,0,9,12.64183,51.8464
+BR-DE-038782,Elbeflutbrücke II/RFB Leipzig (Überbau West),DEE0E,Pratau,B2,WiWeg.,2000,185.6,9.8,prestressed concrete,,2.9,2023,II,0,0,9,12.64728,51.84936
+BR-DE-038783,Elbebrücke Wittenberg/,DEE0E,Lutherstadt Wittenberg,B2,waterway,2000,452.2,24.0,composite steel and concrete,,3.0,2024,II,4,0,9,12.65149,51.85773
+BR-DE-038784,Brücke über einen Rad- und Fußweg/RFB Mühlanger,DEE0E,Lutherstadt Wittenberg,B187,G+R,2003,7.7,11.7,reinforced concrete,,2.3,2020,II,4,0,9,12.65722,51.86302
+BR-DE-038785,Brücke über die B 187 OU WB 3.PA BW 01/,DEE0E,Lutherstadt Wittenberg,B2,B 187,2004,60.0,10.5,prestressed concrete,,2.4,2021,II,4,0,9,12.63339,51.86534
+BR-DE-038786,Brücke über Rad-Fußweg - Dessauer Straße/Straßenbrücke,DEE0E,Lutherstadt Wittenberg,B187,G+R,2004,7.7,15.0,reinforced concrete,,2.3,2021,II,20,0,9,12.63182,51.86562
+BR-DE-038787,Brücke über die Zahna/,DEE0E,Mühlanger,B187,,2005,7.6,16.4,reinforced concrete,,2.2,2022,I,0,0,9,12.74851,51.8532
+BR-DE-038788,Radwegbrücke Mühlanger,DEE0E,Mühlanger,,,1998,5.0,2.5,timber,,2.2,2025,,2,0,9,12.72019,51.85973
+BR-DE-038789,Radwegbrücke über den Zugbach/,DEE0E,Elster (Elbe),,,2015,6.9,3.0,reinforced concrete,,1.5,2020,,0,0,9,12.80022,51.83287
+BR-DE-038790,Neue Flutgrabenbrücke/,DEE0E,Mühlanger,B187,,2004,5.2,13.2,reinforced concrete,,2.2,2020,II,0,0,9,12.75999,51.84956
+BR-DE-038791,Brücke über den Greybach/,DEE0E,Mühlanger,B187,,2005,11.7,15.8,reinforced concrete,,2.3,2022,I,4,0,9,12.74792,51.85424
+BR-DE-038792,Brücke über den Zugbach/,DEE0E,Elster (Elbe),B187,,2001,11.0,11.5,reinforced concrete,,2.3,2024,II,0,0,9,12.80023,51.83286
+BR-DE-038793,Brücke über den Wiesenbach/,DEE0E,Listerfehrda,B187,,1978,8.7,11.5,reinforced concrete,,2.8,2020,II,1,0,9,12.84888,51.82346
+BR-DE-038794,Brücke über den Grenzgraben/,DEE0E,Elster (Elbe),B187,,1956,11.2,8.0,reinforced concrete,,2.8,2023,II,2,0,9,12.84108,51.82535
+BR-DE-038795,Radwegbrücke/,DEE0E,Listerfehrda,,,2000,9.7,2.5,timber,restriction for heavy traffic,2.0,2025,,1,0,9,12.84891,51.82345
+BR-DE-038796,Radwegbrücke/,DEE0E,Elster (Elbe),,,2000,19.5,2.5,timber,restriction for heavy traffic,1.7,2025,,2,0,9,12.84113,51.82534
+BR-DE-038797,Brücke über die Bahn/Brücke über Bahnanlage,DEE0E,Jüdenberg,B107,,2021,8.4,12.6,reinforced concrete,,1.0,2022,,0,0,9,12.42285,51.74332
+BR-DE-038798,Brücke über eine ehemalige Förderbandanlage,DEE0E,Burgkemnitz,B100,,1985,8.5,14.8,prestressed concrete,,2.2,2021,III,1,0,9,12.42087,51.70291
+BR-DE-038799,Grabenbrücke OU Gräfenhainichen/,DEE0E,Gräfenhainichen,B107,,1998,6.0,10.0,reinforced concrete,,2.9,2025,II,6,0,9,12.46816,51.72962
+BR-DE-038800,Bachbrücke/,DEE0E,Jüdenberg,B107,,1973,2.6,15.0,reinforced concrete,,2.8,2025,II,2,0,9,12.41513,51.7501
+BR-DE-038801,Brücke über die DB-AG/,DEE0E,Gräfenhainichen,B100,,1995,40.3,12.8,reinforced concrete,,2.3,2019,II,0,0,9,12.47774,51.73676
+BR-DE-038802,Brücke über einen Radweg/,DEE0E,Gräfenhainichen,B100,G+R,1997,11.8,11.0,reinforced concrete,,2.3,2020,II,0,0,9,12.46675,51.73921
+BR-DE-038803,Hamco-Rohr über den Mühlbach/,DEE0E,Gräfenhainichen,B100,,1997,5.7,36.8,steel,,2.3,2020,II,1,0,9,12.44266,51.73513
+BR-DE-038804,Brücke über die Grubenbahn/,DEE0E,Gräfenhainichen,B100,,2002,14.5,11.0,prestressed concrete,,2.3,2019,II,0,0,9,12.42889,51.72763
+BR-DE-038805,Brücke über die L 136/,DEE0E,Zschornewitz,B100,L 136,2002,34.5,11.0,prestressed concrete,,2.4,2019,II,0,0,9,12.4288,51.72619
+BR-DE-038806,Weg über die B 100 zum Aussichtspunkt Ferropolis/,DEE0E,Gräfenhainichen,,B 100,2001,40.0,3.4,steel,,2.2,2023,,2,0,9,12.45254,51.73595
+BR-DE-038807,Neue Fliethgrabenbrücke/Brücke über den Fliethgraben bei Lubast,DEE0E,Lubast,B2,,2010,8.8,27.9,reinforced concrete,,2.5,2022,I,0,0,9,12.62891,51.74467
+BR-DE-038808,Graubachbrücke/,DEE0E,Kemberg,B2,,2008,5.2,13.2,reinforced concrete,,2.5,2025,I,0,0,9,12.64666,51.77851
+BR-DE-038809,Landwehrgrabenbrücke/,DEE0E,Kemberg,B2,,1990,8.8,10.4,prestressed concrete,,2.8,2024,III,1,0,9,12.6489,51.78822
+BR-DE-038810,Brücke über einen Bach,DEE0E,Pretzsch (Elbe),B182,,1955,3.5,10.5,composite steel and concrete,,2.9,2020,V,3,1,9,12.80642,51.71286
+BR-DE-038811,Mühlgrabenbrücke/,DEE0E,Pretzsch (Elbe),B182,,1984,2.8,20.0,reinforced concrete,,2.9,2020,II,0,0,9,12.8051,51.71515
+BR-DE-038812,Bachbrücke Pretzsch,DEE0E,Pretzsch (Elbe),B182,,1930,4.6,9.0,reinforced concrete,,3.5,2020,III,0,0,9,12.80499,51.71561
+BR-DE-038813,Brücke über Gleis der Bundeswehr,DEE0E,Holzdorf,B187,,1977,23.4,11.0,prestressed concrete,,2.9,2025,III,0,0,9,13.15285,51.78334
+BR-DE-038814,Brücke über das Schweinitzer Fließ/,DEE0E,Schweinitz,B187,,1981,60.9,12.0,prestressed concrete,,3.0,2023,IV,0,0,9,13.02116,51.7964
+BR-DE-038815,Hammerbachbrücke/,DEE0E,Tornau,B2,,1976,2.6,22.0,reinforced concrete,,2.8,2020,II,2,0,9,12.58821,51.62681
+BR-DE-042010,spoorbrug Wittenberg,DEE0E,,,waterway,,,,,,,,,4,0,9,12.65209,51.85772

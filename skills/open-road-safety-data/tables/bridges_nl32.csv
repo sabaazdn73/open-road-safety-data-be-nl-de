@@ -1,0 +1,1171 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-003163,Stevin Sluizen,NL321,,,,Rijkswaterstaat,1973,,,,,,0,0,5.04862,52.93772
+BR-NL-003164,Voetbrug Stevin,NL321,,7,,Rijkswaterstaat,1977,,,,,,0,0,5.04556,52.9363
+BR-NL-003165,Stevin Sluizen,NL321,,,,Rijkswaterstaat,1973,,,,,,0,0,5.04654,52.93676
+BR-NL-003166,Stevin Sluizen,NL321,,,,Rijkswaterstaat,1973,,,,,,1,1,5.04447,52.93579
+BR-NL-003167,De Vlieter,NL321,Hollands Kroon,,,Rijkswaterstaat,1965,,,,,,0,0,5.10859,52.96891
+BR-NL-003168,Brug in de A7 Den Oever (b),NL321,Hollands Kroon,7,waterway,Rijkswaterstaat,1973,,,,,,1,0,5.04207,52.93415
+BR-NL-003169,Brug in de A7 Den Oever,NL321,Hollands Kroon,,waterway,Rijkswaterstaat,1973,,,,,,1,0,5.04164,52.93447
+BR-NL-003170,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.97801,52.9089
+BR-NL-003171,Spoorlijn,NL321,Koggenland,7,,Rijkswaterstaat,1939,,,,,,0,0,5.03329,52.646
+BR-NL-003172,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.98304,52.91052
+BR-NL-003173,Berghouterweg,NL321,Koggenland,7,,Rijkswaterstaat,1979,,,,,,7,0,5.02954,52.64351
+BR-NL-003174,Westerterpweg,NL321,Hollands Kroon,7,,Rijkswaterstaat,1981,,,,,,0,0,5.01986,52.84292
+BR-NL-003175,Kooybrug (orthotrope rvl),NL321,Den Helder,99,waterway,Rijkswaterstaat,1986,,,,,,0,0,4.79501,52.91297
+BR-NL-003176,Oosterterptocht,NL321,Hollands Kroon,7,,Rijkswaterstaat,1978,,,,,,0,0,5.01962,52.84939
+BR-NL-003177,Sijperkarspel,NL321,Medemblik,7,,Rijkswaterstaat,1982,,,,,,1,0,5.02987,52.7022
+BR-NL-003178,Robbevaart,NL321,Hollands Kroon,7,,Rijkswaterstaat,1977,,,,,,0,0,5.02935,52.90351
+BR-NL-003179,Balgzandbrug,NL321,Hollands Kroon,99,,Rijkswaterstaat,1930,,,,,,1,0,4.87354,52.88657
+BR-NL-003181,De Stolpen,NL321,Schagen,9,,province,2011,,,,,,1,0,4.7369,52.81334
+BR-NL-003183,Avenhornerbrug oost,NL321,Koggenland,,,Rijkswaterstaat,1976,,,,,,0,0,4.99357,52.60153
+BR-NL-003184,Hulkerweg,NL321,Koggenland,7,,Rijkswaterstaat,1979,,,,,,1,0,5.00616,52.63115
+BR-NL-003185,S 9,NL321,Koggenland,7,,Rijkswaterstaat,1979,,,,,,0,0,5.03552,52.64848
+BR-NL-003186,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.98427,52.911
+BR-NL-003187,Balgzandbrug,NL321,Hollands Kroon,99,waterway,Rijkswaterstaat,1930,,,,,,1,0,4.87364,52.8865
+BR-NL-003188,Amstelmeerkanaal,NL321,Hollands Kroon,7,,Rijkswaterstaat,1973,,,,,,0,0,5.03567,52.92215
+BR-NL-003189,Viaduct Hoorn (A7),NL321,Medemblik,,,Rijkswaterstaat,2019,,,,,,3,2,5.0329,52.67035
+BR-NL-003191,Brug Zijpersluis,NL321,Schagen,,waterway,,,13.0,7.0,,,,0,0,4.68901,52.73286
+BR-NL-003192,viadukt de Dam,NL321,Hollands Kroon,99,,Rijkswaterstaat,1998,,,,,,1,0,4.91171,52.89341
+BR-NL-003193,Oudelandertocht,NL321,Hollands Kroon,7,,Rijkswaterstaat,1984,,,,,,0,0,5.0337,52.76
+BR-NL-003194,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.97712,52.90862
+BR-NL-003195,Bobeldijkerweg,NL321,Koggenland,7,,Rijkswaterstaat,1979,,,,,,1,0,5.03808,52.65598
+BR-NL-003196,Brug Zijpersluis in de N9,NL321,Schagen,9,waterway,Rijkswaterstaat,1969,,,,,,0,0,4.68927,52.73291
+BR-NL-003197,Bennemeer,NL321,Medemblik,7,,Rijkswaterstaat,1973,,,,,,1,0,5.02518,52.72161
+BR-NL-003199,Trekvaart,NL321,Koggenland,7,,Rijkswaterstaat,1974,,,,,,1,0,5.00593,52.62833
+BR-NL-003200,Wognum,NL321,Medemblik,7,,Rijkswaterstaat,1982,,,,,,20,0,5.03051,52.68113
+BR-NL-003201,N99,NL321,Hollands Kroon,7; 99,,Rijkswaterstaat,1973,,,,,,0,0,5.03534,52.92898
+BR-NL-003202,Robbenoordweg,NL321,Hollands Kroon,7,,Rijkswaterstaat,1977,,,,,,0,0,5.02633,52.89564
+BR-NL-003203,Pontveer Westeinde,NL321,Den Helder,9,,Rijkswaterstaat,1990,,,,10.0,3.5,3,1,4.77354,52.88311
+BR-NL-003204,A. C. de Graafweg,NL321,Medemblik,7,,Rijkswaterstaat,1982,,,,,,1,0,5.03013,52.69384
+BR-NL-003205,Viaduct Hoorn (A7),NL321,Medemblik,,,Rijkswaterstaat,,,,,,,2,1,5.03311,52.66981
+BR-NL-003207,"""t Zand",NL321,Schagen,9,,Rijkswaterstaat,1986,,,,9.0,,0,0,4.75068,52.83736
+BR-NL-003208,,NL321,Den Helder,,,Rijkswaterstaat,,,,,,,0,0,4.77575,52.88695
+BR-NL-003209,Koggenrandweg,NL321,Medemblik,7,,Rijkswaterstaat,1984,,,,,,1,0,5.03375,52.75176
+BR-NL-003210,Middenmeer,NL321,Hollands Kroon,7,,Rijkswaterstaat,1979,,,,,,1,0,5.0096,52.80498
+BR-NL-003211,Brug no. 61,NL321,Schagen,,,Rijkswaterstaat,1980,,,,12.0,,2,0,4.68246,52.75406
+BR-NL-003212,Hoornse brug Wieringerwerf,NL321,Hollands Kroon,7,waterway,Rijkswaterstaat,1984,,,,,,0,0,5.03453,52.77304
+BR-NL-003213,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.98063,52.9097
+BR-NL-003216,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.97884,52.90915
+BR-NL-003217,Brug in de A7 Robbenoord,NL321,Hollands Kroon,,waterway,Rijkswaterstaat,1977,,,,4.0,,0,0,5.03242,52.91031
+BR-NL-003218,Hoekvaart,NL321,Hollands Kroon,7,,Rijkswaterstaat,1978,,,,,,0,0,5.02102,52.83531
+BR-NL-003219,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.78879,52.90547
+BR-NL-003220,De wijzerd,NL321,Medemblik,7,,Rijkswaterstaat,1984,,,,,,1,0,5.03028,52.68882
+BR-NL-003221,Grosthuizergouw,NL321,Koggenland,,,Rijkswaterstaat,1974,,,,,,0,0,5.00456,52.62134
+BR-NL-003222,Oude Waterring,NL321,,7,,Rijkswaterstaat,1976,,,,,,2,0,4.99034,52.59717
+BR-NL-003223,,NL321,Hollands Kroon,,,Rijkswaterstaat,,,,,,,0,0,4.97986,52.90946
+BR-NL-003226,Schelpenbolweg,NL321,Hollands Kroon,7,,Rijkswaterstaat,1976,,,,,,0,0,5.02222,52.8673
+BR-NL-003227,Brug over Oude sluis Oudesluis,NL321,Schagen,,waterway,,,,,,,,0,0,4.81026,52.83495
+BR-NL-003228,Brug over buitenhoofd Zeedoksluis,NL321,Den Helder,,waterway,,,,,,,,0,0,4.77428,52.96049
+BR-NL-003229,Oostoeverbrug,NL321,Den Helder,,waterway,,,,,,,,0,0,4.80072,52.91301
+BR-NL-003230,Brug in de N240 Slootdorp,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.96728,52.84736
+BR-NL-003231,Trapbrug,NL321,Schagen,,waterway,,,,,,,,0,0,4.7856,52.79751
+BR-NL-003232,Ursemmerbrug Walingsdijk,NL321,Alkmaar,,waterway,,,,,,,,0,0,4.88935,52.62461
+BR-NL-003233,Voetgangersbrug Draai,NL321,Koggenland,,waterway,,,,,,,,1,0,4.86684,52.66051
+BR-NL-003234,Hemmerbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.87465,52.79792
+BR-NL-003235,Spoorbrug Schagen,NL321,Schagen,,waterway,,,,,,,,0,0,4.80367,52.80156
+BR-NL-003236,Vice-Admiraal Moormanbrug,NL321,Den Helder,,waterway,,,,,,,,2,0,4.77989,52.95482
+BR-NL-003237,Lutjewinkelerbrug Noord,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.89002,52.76424
+BR-NL-003238,Waardbrug Anna Paulowna,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.91376,52.7924
+BR-NL-003239,Blauwpoortbrug,NL321,Enkhuizen,,waterway,,,,,,3.5,,1,0,5.29506,52.70062
+BR-NL-003240,Fernisserbrug,NL321,Koggenland,,waterway,,,,,,,,0,0,4.94513,52.61404
+BR-NL-003241,Kleine Oostbrug,NL321,Hoorn,,waterway,,,,,,,,5,0,5.06647,52.64039
+BR-NL-003242,Rustenburgersluisbrug,NL321,Koggenland,,waterway,,,,,,,,2,0,4.8768,52.63436
+BR-NL-003243,Westerpoortbrug,NL321,Den Helder,,waterway,,,,,,,,6,0,4.76816,52.96138
+BR-NL-003244,Mientbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.89192,52.76981
+BR-NL-003245,Kwikkelsbrug,NL321,Medemblik,,waterway,,,,,,,,5,0,5.10812,52.77036
+BR-NL-003246,Brug over bovenhoofd Westerhavensluis Medemblik,NL321,Medemblik,,waterway,,,40.0,,,,,2,0,5.10306,52.76914
+BR-NL-003247,Westerbrug Nieuwe Niedorp,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.88591,52.74024
+BR-NL-003248,Rolpaalbrug,NL321,Dijk en Waard,,waterway,,,,,,,,2,0,4.85632,52.7232
+BR-NL-003249,Brug in de Hargerweg,NL321,Schagen,,waterway,,,,,,,,0,0,4.67994,52.73804
+BR-NL-003250,Leierbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.87136,52.72813
+BR-NL-003251,Van Kinsbergenbrug,NL321,Den Helder,,waterway,,,,,,,,2,0,4.77793,52.95376
+BR-NL-003252,Brug Kleine Sluis,NL321,Hollands Kroon,,waterway,,,,,,,,1,0,4.83655,52.86043
+BR-NL-003253,Vlotbrug 't Zand,NL321,Schagen,,waterway,,,,,,9.0,,1,0,4.75351,52.83731
+BR-NL-003254,Ponjesbrug Weststraat,NL321,Den Helder,,waterway,,,,,,,,2,0,4.76779,52.9585
+BR-NL-003255,Brug over bovenhoofd Molenkolksluis,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.88159,52.79742
+BR-NL-003256,Brug over buitenhoofd Stontelersluis,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,5.0379,52.92148
+BR-NL-003257,Twee Zwanenbrug (Stolperophaalbrug),NL321,Schagen,,waterway,,,,,,,,0,0,4.74045,52.81084
+BR-NL-003258,Lasschoterbrug,NL321,Schagen,,waterway,,,,,,,,0,0,4.80714,52.80232
+BR-NL-003259,Brug over benedenhoofd Haukessluis,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.93244,52.88324
+BR-NL-003260,Compagniesbrug,NL321,Enkhuizen,,waterway,,,,,,,,0,0,5.2962,52.70391
+BR-NL-003261,Alkmaarsebrug,NL321,Hollands Kroon,,waterway,,,,,,,,1,0,4.99841,52.80203
+BR-NL-003262,Spoorbrug over Overlekersluis,NL321,Medemblik,,waterway,,,,,,,,0,0,5.09514,52.76894
+BR-NL-003263,Wilhelminabrug Enkhuizen,NL321,Enkhuizen,,waterway,,,,,,,,4,0,5.29019,52.70187
+BR-NL-003264,Nieuwesluizerbrug,NL321,Hollands Kroon,,waterway,,,,,,,,2,0,4.8979,52.83136
+BR-NL-003265,Middenmeerbrug (Zuidzijde),NL321,Hollands Kroon,,waterway,,,,,,,,1,0,4.99227,52.81219
+BR-NL-003266,Stolperbasculebrug,NL321,Schagen,,waterway,,,,,,,,0,0,4.7387,52.81293
+BR-NL-003267,Mielbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.85464,52.7941
+BR-NL-003268,Bomerbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.89095,52.74534
+BR-NL-003269,Avenhornerbrug,NL321,Koggenland,,waterway,,,,,,,,0,0,4.95366,52.61328
+BR-NL-003270,Burgemeester Visserbrug,NL321,Den Helder,,waterway,,,,,,,,0,0,4.78179,52.94954
+BR-NL-003271,De Nieuwe Brug,NL321,Den Helder,,waterway,,,,,,,,2,0,4.7684,52.95788
+BR-NL-003272,Brug over de Van Ewijcksluis,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.87525,52.88339
+BR-NL-003273,Gerard Veldmanbrug,NL321,Koggenland,,waterway,,,,,,,,7,0,4.8756,52.63412
+BR-NL-003274,Brug over binnenhoofd Koopvaardersschutsluis,NL321,Den Helder,,waterway,,,,,,,,0,0,4.78687,52.94638
+BR-NL-003275,Krabbersgatsluis,NL321,Enkhuizen,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,3.6,2,0,5.28322,52.69247
+BR-NL-003276,Scheidersbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.89149,52.75469
+BR-NL-003277,Schoorldammerbrug,NL321,Schagen,,waterway,,,,,,,,1,0,4.71626,52.70767
+BR-NL-003278,Overlekersluisbrug,NL321,Medemblik,,waterway,,,,,,,,0,0,5.09453,52.76926
+BR-NL-003279,Pontjesbrug Zuidstraat,NL321,Den Helder,,waterway,,,,,,,,0,0,4.77084,52.95775
+BR-NL-003280,Slootsluisbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.96665,52.84486
+BR-NL-003281,Sint Maartensvlotbrug,NL321,Schagen,,waterway,,,,,,12.0,,6,0,4.70744,52.7864
+BR-NL-003282,Ottobrug,NL321,Hoorn,,waterway,,,,,,,,2,0,5.06588,52.63919
+BR-NL-003283,Brug in de Wierweg,NL321,,,waterway,,,,,,,3.1,2,0,4.98214,52.85795
+BR-NL-003284,Brug in de Schelpenbolweg,NL321,,,waterway,,,,,,,,4,0,4.99015,52.87116
+BR-NL-003285,Ulkesluisbrug,NL321,Hollands Kroon,,waterway,,,,,,,,1,0,4.90742,52.86765
+BR-NL-003286,Brug over bovenhoofd Braaksluis,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.8953,52.78365
+BR-NL-003287,Hartbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.88845,52.75674
+BR-NL-003288,Brug in Dorpsweg 't Kruis,NL321,Koggenland,,waterway,,,,,,,,4,0,4.86917,52.6468
+BR-NL-003289,Lutjewinkelerbrug Zuid,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.88995,52.76422
+BR-NL-003290,Waardpolderbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.89052,52.795
+BR-NL-003291,Fietsbrug naast Schagerbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.98806,52.81302
+BR-NL-003292,Brug in de Klieverweg,NL321,,,waterway,,,,,,,,0,0,5.00051,52.88412
+BR-NL-003293,Burenbrug,NL321,Schagen,,waterway,,,,,,,,0,0,4.82679,52.80007
+BR-NL-003294,Middenmeerbrug (Noordzijde),NL321,Hollands Kroon,,waterway,,,,,,,,1,0,4.99235,52.81224
+BR-NL-003295,Brug in de Hippolytushoeverweg,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,5.01504,52.89782
+BR-NL-003296,Drommedarisbrug,NL321,Enkhuizen,,waterway,,,,,,,,1,0,5.2933,52.70082
+BR-NL-003297,Brug over benedenhoofd Westfrieschesluis,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.91703,52.79122
+BR-NL-003298,Oudendijkerbrug,NL321,Koggenland,,waterway,,,,,,,,2,0,4.9589,52.60375
+BR-NL-003299,Zijperbrug Schagen,NL321,Schagen,,waterway,,,,,,,,4,0,4.76613,52.80477
+BR-NL-003300,Ruyterbrug,NL321,Koggenland,,waterway,,,,,,14.0,,2,0,4.89222,52.62386
+BR-NL-003301,Brug in de N506 Broekerhaven,NL321,Stede Broec,,waterway,,,,,,,,2,0,5.25441,52.68736
+BR-NL-003302,Groetpolderbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.90049,52.79027
+BR-NL-003303,Brug in de N242 Winkel,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.94679,52.76398
+BR-NL-003304,Schagerbrug,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,4.988,52.8131
+BR-NL-003305,Schoenmakersbrug,NL321,Koggenland,,waterway,,,,,,,,0,0,4.97066,52.6006
+BR-NL-003306,UR13,NL321,Koggenland,,waterway,,,,,,,,0,0,4.93279,52.61714
+BR-NL-003307,Brug in Priggeweg Schagen,NL321,Schagen,,waterway,,,,,,,,0,0,4.80779,52.80243
+BR-NL-008036,Burgervlotbrug,NL321,Schagen,,waterway,,,,,,12.0,,2,0,4.68202,52.75394
+BR-NL-008037,Hoornsebrug Wieringerwerf,NL321,Hollands Kroon,,waterway,,,,,,,,0,0,5.03388,52.77304
+BR-NL-008038,Brug Robbenoord,NL321,Hollands Kroon,,waterway,,,,,,4.0,,0,0,5.03163,52.90988
+BR-NL-008039,Koegrasspoorbrug,NL321,Den Helder,,waterway,,,,,,,,0,0,4.78761,52.90244
+BR-NL-003309,Uitgeest west,NL323,Uitgeest,,,Rijkswaterstaat,1956,,,,,,3,0,4.71494,52.51525
+BR-NL-003310,Noordelijk Viaduct,NL323,Velsen,,,Rijkswaterstaat,1957,,,,,,13,0,4.65593,52.45816
+BR-NL-003312,Assumervaart,NL323,Uitgeest,9,,Rijkswaterstaat,1994,,,,,,1,1,4.71204,52.51281
+BR-NL-003313,Akersloterbrug,NL323,Castricum,9,,Rijkswaterstaat,1959,,,,,,2,0,4.71918,52.55199
+BR-NL-003315,Heemskerk,NL323,Heemskerk,9,,Rijkswaterstaat,1994,,,,,,2,0,4.70574,52.50721
+BR-NL-003317,Brug in de A9 Spaarndam (over Zijkanaal C),NL323,Velsen,,waterway,Rijkswaterstaat,1969,,,,,,4,0,4.69291,52.42047
+BR-NL-003318,Communicatieweg,NL323,Heemskerk,9,,Rijkswaterstaat,1994,,,,,,0,0,4.70212,52.50234
+BR-NL-003319,Viaduct Oosterbroekerweg,NL323,Velsen,9,,Rijkswaterstaat,1995,,,,,,0,0,4.66695,52.4459
+BR-NL-003320,Provinciale weg Oost,NL323,Velsen,22; state road 708,,Rijkswaterstaat,1962,,,,,,4,0,4.6583,52.45172
+BR-NL-003322,Sluisbuurt,NL323,Uitgeest,9,,Rijkswaterstaat,2011,,,,,,1,0,4.72039,52.52719
+BR-NL-003323,Viaduct in de afrit,NL323,Velsen,,,Rijkswaterstaat,1957,,,,,,0,0,4.65479,52.4515
+BR-NL-003324,Noorderweg,NL323,Beverwijk,9,,Rijkswaterstaat,1994,,,,,,1,0,4.68365,52.4747
+BR-NL-003326,Wijkerbroek,NL323,Beverwijk,22,,Rijkswaterstaat,1995,,,,,,0,0,4.67706,52.48396
+BR-NL-003327,Brug in de A9 Uitgeest,NL323,Uitgeest,9,waterway,Rijkswaterstaat,2011,,,,,,2,0,4.72079,52.52885
+BR-NL-003328,Kagerweg Oost,NL323,Beverwijk,9,,Rijkswaterstaat,1995,,,,,,5,0,4.6767,52.46782
+BR-NL-003329,Viaduct uitrit tunnel,NL323,Velsen,,,Rijkswaterstaat,1957,,,,12.0,,2,0,4.65248,52.46767
+BR-NL-003331,Hofgeesterweg west,NL323,Velsen,state road 708,,Rijkswaterstaat,1956,,,,,,1,0,4.65567,52.44897
+BR-NL-003333,,NL323,Uitgeest,,,Rijkswaterstaat,,,,,,,0,0,4.72088,52.53597
+BR-NL-003334,Viaduct over de Genieweg,NL323,Velsen,9,,Rijkswaterstaat,1970,,,,,2.6,0,0,4.68176,52.42734
+BR-NL-003336,Viaduct over Prov. weg,NL323,Velsen,,,Rijkswaterstaat,1962,,,,,,3,0,4.65739,52.45263
+BR-NL-003339,Velsertraverse Noord,NL323,Velsen,22,,Rijkswaterstaat,1956,,,,,,14,0,4.65367,52.47374
+BR-NL-003340,,NL323,Uitgeest,,,Rijkswaterstaat,,,,,,,0,0,4.71867,52.5366
+BR-NL-003343,,NL323,Beverwijk,9,,Rijkswaterstaat,,,,,,,1,0,4.69132,52.48476
+BR-NL-003344,Velsertraverse spoortunnel,NL323,Velsen,,,Rijkswaterstaat,1956,,,,,,11,0,4.65197,52.47435
+BR-NL-003345,Geesterbrug,NL323,Uitgeest,9,,Rijkswaterstaat,1959,,,,,,2,0,4.72017,52.54375
+BR-NL-003346,Viaduct 't Spijk,NL323,Velsen,22,,Rijkswaterstaat,1970,,,,,3.8,1,0,4.66223,52.44594
+BR-NL-003350,westerbroekweg Oost,NL323,Velsen,22,,Rijkswaterstaat,1995,,,,,,0,0,4.66751,52.44314
+BR-NL-003351,viadukt St. Aagtenbos,NL323,Beverwijk,22,,Rijkswaterstaat,1995,,,,,,0,0,4.68478,52.48412
+BR-NL-003352,,NL323,Heemskerk,,,Rijkswaterstaat,,,,,,,0,0,4.69846,52.49775
+BR-NL-003355,Blauwespoorbrug,NL323,Velsen,,waterway,,,,,,,,0,0,4.62498,52.47097
+BR-NL-003356,Kesslerbrug,NL323,Velsen,,waterway,,,,,,30.0,,1,0,4.62444,52.47375
+BR-NL-003357,Brug in de Sluisweg Velsen-Noord,NL323,Velsen,,waterway,,,,,,,,0,0,4.62502,52.47072
+BR-NL-003358,Brug over buitenhoofd Zuidersluis IJmuiden,NL323,Velsen,,waterway,,,,,,,,1,0,4.59047,52.46412
+BR-NL-003360,Brug over schutsluis Meldijk,NL323,Uitgeest,,waterway,,,,,,,,0,0,4.7183,52.52788
+BR-NL-003361,Guisweg,NL325,Zaanstad,8,,Rijkswaterstaat,1972,,,,,,0,0,4.79691,52.46656
+BR-NL-003363,Coenbrug,NL325,Zaanstad,,waterway,Rijkswaterstaat,1965,,,,,,4,0,4.81134,52.46324
+BR-NL-003365,Pont Zaandam-Noord,NL325,Zaanstad,,,Rijkswaterstaat,1990,,,,,,2,0,4.82656,52.4213
+BR-NL-003367,Spoorlijn,NL325,Zaanstad,8,,Rijkswaterstaat,1965,,,,,,2,0,4.83758,52.45818
+BR-NL-003370,Middel,NL325,Zaanstad,,,Rijkswaterstaat,1972,,,,,,1,0,4.78068,52.4718
+BR-NL-003372,Knooppunt Zaandam,NL325,Zaanstad,8; 7,,Rijkswaterstaat,1997,,,,,,3,0,4.83964,52.45699
+BR-NL-003375,Spoorviaduct,NL325,Zaanstad,7; 8,,Rijkswaterstaat,1969,,,,,,1,0,4.84746,52.45936
+BR-NL-003376,Knooppunt Zaandam,NL325,Zaanstad,,,Rijkswaterstaat,1997,,,,,,2,0,4.83936,52.45493
+BR-NL-003377,Zaansche Schans,NL325,Wormerland,,,Rijkswaterstaat,1969,,,,,,1,0,4.85446,52.47613
+BR-NL-003379,Knooppunt Zaandam,NL325,Zaanstad,7,,Rijkswaterstaat,1966,,,,,,1,0,4.84142,52.45566
+BR-NL-003380,Oosterdwarsweg,NL325,Wormerland,7,,Rijkswaterstaat,1967,,,,,,3,0,4.89832,52.4949
+BR-NL-003382,Brug Wormerringvaart,NL325,Wormerland,,waterway,,,,,,,,0,0,4.88515,52.50707
+BR-NL-003383,Prins Willem Alexanderbrug Koog aan de Zaan,NL325,Zaanstad,,waterway,,,,,,,3.5,6,0,4.81259,52.45779
+BR-NL-003384,Reint Laan Jr brug,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.76946,52.47488
+BR-NL-003385,Julianabrug Zaandijk,NL325,Zaanstad,,waterway,,,,,,,,1,0,4.81343,52.47147
+BR-NL-003386,Spoorbrug Nauernaschevaart,NL325,Zaanstad,,waterway,,,,,,50.0,4.0,4,0,4.7726,52.49322
+BR-NL-003387,Brug 2 Neck,NL325,Wormerland,,waterway,,,,,,,,0,0,4.92825,52.51052
+BR-NL-003388,Spijkerboorbrug,NL325,Wormerland,,waterway,,,,,,,,0,0,4.83334,52.53861
+BR-NL-003389,Brug Krommenie Noord,NL325,Zaanstad,,waterway,,,,,,50.0,4.0,4,0,4.77278,52.49388
+BR-NL-003390,Beatrixbrug Zaandam,NL325,Zaanstad,,waterway,,,,,,,,6,0,4.82492,52.4402
+BR-NL-003391,Prins Bernhardbrug Zaandam,NL325,Zaanstad,,waterway,,,,,,,,1,0,4.81923,52.45176
+BR-NL-003392,Brug Krommenie Zuid,NL325,Zaanstad,,waterway,,,,,,50.0,4.0,4,0,4.77273,52.49373
+BR-NL-003393,Brug Haaldersbroek,NL325,Wormerland,,waterway,,,,,,,,4,0,4.84145,52.47318
+BR-NL-003394,Engewormerbrug,NL325,Wormerland,,waterway,,,,,,,,1,0,4.84088,52.48245
+BR-NL-003395,Haaldersbroekerbrug,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.82879,52.47044
+BR-NL-003396,Zaanspoorbrug,NL325,Zaanstad,,waterway,,,,,,,3.5,1,0,4.81267,52.45506
+BR-NL-003397,Prins Clausbrug Wormerveer,NL325,Wormerland,,waterway,,,,,,,,5,1,4.79469,52.50042
+BR-NL-003398,Brug zijkanaal E,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.78421,52.42857
+BR-NL-003399,Brug Vrouwenverdriet,NL325,Zaanstad,,waterway,,,,,,4.8,,9,0,4.76518,52.46459
+BR-NL-003400,Vaartbrug Krommenie,NL325,Zaanstad,,waterway,,,,,,,,2,0,4.77385,52.49784
+BR-NL-003401,Zaanbrug Wormerveer,NL325,Wormerland,,waterway,,,,,,,,1,0,4.79879,52.49123
+BR-NL-003402,Dr. J. M. den Uylbrug Zaandam,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.8344,52.42779
+BR-NL-003403,Nauernaschebrug,NL325,Zaanstad,,waterway,,,,,,,1.6,0,0,4.75125,52.43267
+BR-NL-003404,Neckerbrug,NL325,Wormerland,,waterway,,,,,,,,1,0,4.91844,52.50814
+BR-NL-003405,Wilhelminabrug Zaandam,NL325,Zaanstad,,waterway,,,,,,,,7,0,4.8262,52.43887
+BR-NL-003406,Brug in de N515 Haaldersbroek,NL325,Wormerland,,waterway,,,,,,,,4,0,4.84159,52.47306
+BR-NL-003407,Schiethavenbrug,NL325,Zaanstad,,waterway,,,,,,,,1,0,4.81745,52.42728
+BR-NL-003408,Schermersluisbrug,NL325,Zaanstad,,waterway,,,,,,,,4,0,4.75382,52.44003
+BR-NL-003409,William Pontbrug,NL325,Zaanstad,,waterway,,,,,,,1.9,0,0,4.8259,52.43585
+BR-NL-003410,Fiets-/Voetgangers Dr. J. M. den Uylbrug Zaandam,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.8343,52.42794
+BR-NL-003411,Brug Hanenpadsluis,NL325,Zaanstad,,waterway,,,,,,,,1,0,4.83404,52.43304
+BR-NL-003412,Jispersluisbrug,NL325,,,waterway,,,,,,,,0,0,4.86935,52.52128
+BR-NL-003413,Mallegatsluisbrug Koog aan de Zaan,NL325,Zaanstad,,waterway,,,,,,,,2,0,4.81087,52.45567
+BR-NL-003414,Noordersluisbrug Krommenie,NL325,Zaanstad,,waterway,,,,,,,,1,0,4.7755,52.50298
+BR-NL-003415,Poelsluisbrug,NL325,Wormerland,,waterway,,,,,,,,0,0,4.7948,52.50322
+BR-NL-003416,Voetgangersbrug Vrouwenverdrietsluis,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.76289,52.46135
+BR-NL-003417,Weelsluisbrug (Westzanersluisbrug),NL325,Zaanstad,,waterway,,,,,,,,0,0,4.76362,52.46076
+BR-NL-003418,Woudaapsluisbrug,NL325,Zaanstad,,waterway,,,,,,,,0,0,4.77478,52.51947
+BR-NL-008040,Knooppunt Zaandam,NL325,Zaanstad,,,Rijkswaterstaat,1997,,,,,,3,0,4.83954,52.45722
+BR-NL-003420,,NL327,Hilversum,27,,Rijkswaterstaat,2019,,,,,3.6,1,0,5.20307,52.2077
+BR-NL-003421,,NL327,Hilversum,27,,Rijkswaterstaat,2019,,,,,,0,0,5.21544,52.2148
+BR-NL-003422,,NL327,Laren,,,Rijkswaterstaat,2019,,,,,,0,0,5.21688,52.2165
+BR-NL-003423,,NL327,Hilversum,27,,Rijkswaterstaat,2019,,,,,,1,0,5.197,52.20459
+BR-NL-003424,,NL327,Laren,,,Rijkswaterstaat,2019,,,,,,1,0,5.22023,52.22053
+BR-NL-003425,,NL327,Hilversum,27,,Rijkswaterstaat,2019,,,,,,0,0,5.1848,52.18592
+BR-NL-003427,,NL327,Hilversum,,,Rijkswaterstaat,2019,,,,,,0,0,5.20794,52.2095
+BR-NL-003433,Naardense Bos BC02,NL327,Gooise Meren,6,,,1968,,,,,,0,0,5.12798,52.32126
+BR-NL-003434,Kooilust,NL327,Gooise Meren,6,,Rijkswaterstaat,2017,,,,,,0,0,5.10717,52.31482
+BR-NL-003435,Margaretha's hoeve,NL327,Gooise Meren,6,,Rijkswaterstaat,2017,,,,,,0,0,5.12904,52.32141
+BR-NL-003436,Breedland,NL327,Gooise Meren,1,,Rijkswaterstaat,2017,,,,,,3,0,5.0464,52.32841
+BR-NL-003437,Crailo,NL327,Huizen,1,,Rijkswaterstaat,1962,,,,,,1,0,5.20301,52.26763
+BR-NL-003438,Hilversumseweg Zuid,NL327,Laren,1,,Rijkswaterstaat,1965,,,,,3.9,5,1,5.21282,52.25026
+BR-NL-003439,Witte Bergen,NL327,Laren,1,,Rijkswaterstaat,1965,,,,,,1,0,5.23062,52.2372
+BR-NL-003441,Buffelhoeve,NL327,Gooise Meren,,,Rijkswaterstaat,2017,,,,,,0,0,5.04834,52.32943
+BR-NL-003443,,NL327,Huizen,1,,,,,,,,,1,0,5.20281,52.26753
+BR-NL-003444,Brug in de verbindingsweg A1/A6 Muiderberg,NL327,Gooise Meren,,waterway,Rijkswaterstaat,2017,,,,,,1,0,5.11209,52.31473
+BR-NL-003447,Eindegooi,NL327,Gooise Meren,6,,Rijkswaterstaat,2017,,,,,,0,0,5.13154,52.32158
+BR-NL-003448,Gooische Boer Noord,NL327,Gooise Meren,1,,Rijkswaterstaat,1972,,,,,,3,0,5.18502,52.27834
+BR-NL-003449,Verbindingsweg A1-A6,NL327,Gooise Meren,1,waterway,Rijkswaterstaat,2017,,,,,,0,0,5.11511,52.31389
+BR-NL-003450,Vechtzicht,NL327,Gooise Meren,,,Rijkswaterstaat,2016,,,,,,4,0,5.06295,52.32403
+BR-NL-003451,Vredelaan,NL327,Laren,1,,Rijkswaterstaat,1965,,,,45.0,,3,0,5.22076,52.2427
+BR-NL-003452,Betlembrug,NL327,Gooise Meren,9,waterway,Rijkswaterstaat,2017,,,,,,0,0,5.01597,52.33071
+BR-NL-003453,Naardertrekvaart noord,NL327,Gooise Meren,,waterway,Rijkswaterstaat,1969,,,,,,0,0,5.13644,52.30579
+BR-NL-003455,IJsselmeerweg Noord,NL327,Gooise Meren,1,,Rijkswaterstaat,1969,,,,,,3,0,5.1444,52.3059
+BR-NL-003456,Naardense Bos,NL327,Gooise Meren,6,,Rijkswaterstaat,2017,,,,,,0,0,5.13119,52.3219
+BR-NL-003457,Faunapassage 8,NL327,Gooise Meren,1,,Rijkswaterstaat,2017,,,,,,0,0,5.11428,52.31353
+BR-NL-003459,De stolpen,NL327,Gooise Meren,1,,Rijkswaterstaat,2017,,,,,,1,0,5.02582,52.33216
+BR-NL-003460,Middelweg,NL327,Gooise Meren,6,,Rijkswaterstaat,2017,,,,,,0,0,5.1275,52.3207
+BR-NL-003461,Zinnigveld,NL327,Gooise Meren,9; 1,,Rijkswaterstaat,2017,,,,,,0,0,5.02234,52.3318
+BR-NL-003462,Jong leven,NL327,Gooise Meren,,,Rijkswaterstaat,2017,,,,,,0,0,5.13088,52.32217
+BR-NL-003464,,NL327,Huizen,,,,,,,,,,1,0,5.20321,52.26774
+BR-NL-003466,Naardense bos,NL327,Gooise Meren,6,,Rijkswaterstaat,1968,,,,,,0,0,5.12798,52.32163
+BR-NL-003468,Faunapassage 8,NL327,Gooise Meren,1,,Rijkswaterstaat,2017,,,,,,2,0,5.11371,52.31297
+BR-NL-003469,Zandhazenbrug,NL327,Gooise Meren,1,,Rijkswaterstaat,2017,,,,,,0,0,5.09902,52.31683
+BR-NL-003470,Bikbergen,NL327,Gooise Meren,1,,Rijkswaterstaat,1972,,,,,,2,0,5.18409,52.28023
+BR-NL-003471,De Goog,NL327,Gooise Meren,1,,Rijkswaterstaat,2017,,,,,,2,0,5.09607,52.31762
+BR-NL-003474,Oud Blaricummerweg,NL327,Gooise Meren,1,,Rijkswaterstaat,1972,,,,,,0,0,5.1838,52.28425
+BR-NL-003475,Brug in de A6 Muiderberg,NL327,Gooise Meren,,waterway,Rijkswaterstaat,2017,,,,,,0,0,5.11083,52.31548
+BR-NL-003476,Huizerstraatweg,NL327,Gooise Meren,1,,Rijkswaterstaat,1969,,,,,,0,0,5.17962,52.29262
+BR-NL-003477,Brug in de Deltaweg Huizen,NL327,Huizen,,waterway,,,,,,,,2,0,5.26785,52.29989
+BR-NL-003478,Vechtbrug Uitermeer (Brug 9002),NL327,Amsterdam,,waterway,,,,,,,,0,0,5.07358,52.29128
+BR-NL-003479,Brug in de N201 Hilversum,NL327,Wijdemeren,,waterway,,,,,,,,4,0,5.12261,52.21958
+BR-NL-003480,Fiets-/voetgangersbrug 1 Huizen,NL327,Huizen,,waterway,,,,,,,,1,0,5.2655,52.29611
+BR-NL-003481,Voetgangersbrug over benedenhoofd sluis 't Hemeltje,NL327,Wijdemeren,,waterway,,,,,,,,0,0,5.04764,52.24363
+BR-NL-003482,Nieuwebrug,NL327,Wijdemeren,,waterway,,,,,,,,0,0,5.11233,52.20694
+BR-NL-003483,Draaibrug Weesp,NL327,Amsterdam,,waterway,,,,,,,,0,0,5.08194,52.29474
+BR-NL-003484,Hakkelaarsbrug,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.10131,52.31896
+BR-NL-003485,Spoorbrug Weesp (Vechtbrug ProRail),NL327,Amsterdam,,waterway,,,,,,,,0,0,5.04779,52.30992
+BR-NL-003486,Amsterdamsepoortbrug,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.06631,52.33062
+BR-NL-003487,Brug over benedenhoofd Keetpoortsluis,NL327,Gooise Meren,,waterway,,,,,,,,1,0,5.06721,52.32711
+BR-NL-003488,Brug De Kwakel,NL327,Gooise Meren,,waterway,,,,,,,,1,0,5.14608,52.30247
+BR-NL-003489,Fietsbrug over bovenhoofd sluis 't Hemeltje,NL327,Wijdemeren,,waterway,,,,,,,,0,0,5.04753,52.24371
+BR-NL-003490,Brug over bovenhoofd Uitermeersluis,NL327,Amsterdam,,waterway,,,,,,,,0,0,5.08448,52.29385
+BR-NL-003491,Prinses Irenebrug Naarden,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.15481,52.29923
+BR-NL-003492,Fiets-/voetgangersbrug 2 Huizen,NL327,Huizen,,waterway,,,,,,,,1,0,5.26707,52.29784
+BR-NL-003493,Van Cuyckbrug,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.05394,52.33216
+BR-NL-003494,Roskambrug (Brug 5046),NL327,Amsterdam,,waterway,,,,,,,,4,0,5.03558,52.30848
+BR-NL-003495,Zanderijbrug,NL327,Amsterdam,,waterway,,,,,,,,2,0,5.06392,52.28005
+BR-NL-003496,Brug over bovenhoofd sluis 't Hemeltje,NL327,Wijdemeren,,waterway,,,,,,,,0,0,5.0475,52.24374
+BR-NL-003497,Ophaalbrug aanloophaven Huizen,NL327,Huizen,,waterway,,,,,,,,0,0,5.26395,52.30568
+BR-NL-003498,Spoorbrug Muiderberg (Naardertrekvaart),NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.10627,52.31711
+BR-NL-003499,Weesperpoortbrug Muiden,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.06529,52.3282
+BR-NL-003500,Sluisbrug Weesp,NL327,Amsterdam,,waterway,,,,,,,,1,0,5.0428,52.30904
+BR-NL-003501,Zwaantjesbrug Weesp (Brug 5045),NL327,Amsterdam,,waterway,,,,,,,,2,0,5.03943,52.30852
+BR-NL-003502,Penbrug,NL327,Gooise Meren,,waterway,,,,,,,,1,0,5.02616,52.33324
+BR-NL-003503,Lange Vechtbrug (Brug 5043),NL327,Amsterdam,,waterway,,,,,,,,1,0,5.04499,52.30713
+BR-NL-003504,Brug over binnenhoofd Groote Zeesluis Muiden,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.06902,52.33005
+BR-NL-003505,Brug De Uitkomst (Brug 5047),NL327,Amsterdam,,waterway,,,,,,,2.7,0,0,5.02341,52.30505
+BR-NL-003506,Muiderspoorbrug,NL327,Gooise Meren,,waterway,,,,160.0,,,,0,0,5.01743,52.32467
+BR-NL-003507,Brug over binnenhoofd Raaisluis,NL327,Wijdemeren,,waterway,,,,,,12.0,,0,0,5.1222,52.2184
+BR-NL-003508,Naarderpoortbrug,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.07172,52.32895
+BR-NL-003509,Erfgooiersbrug,NL327,,,waterway,,,7.0,4.8,,,,0,0,5.12409,52.27488
+BR-NL-003510,Kortenhoefbrug,NL327,Hilversum,,waterway,,,,,,,,2,0,5.12412,52.22009
+BR-NL-003511,Tweede Kanaalbrug Kortenhoef,NL327,Wijdemeren,,waterway,,,,,,,,2,0,5.08619,52.22577
+BR-NL-003512,Eerste Kanaalbrug,NL327,Hilversum,,waterway,,,,,,,,2,0,5.12399,52.22006
+BR-NL-003513,Spieringbrug (Brug 9001),NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.06426,52.32558
+BR-NL-003514,Fietsbrug Hilversumse Bovenmeent,NL327,Amsterdam,,waterway,,,,,,,,0,0,5.1024,52.28133
+BR-NL-003515,Donkerbrug,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.05517,52.33219
+BR-NL-003516,Brediusbrug,NL327,Gooise Meren,,waterway,,,,,,,,0,0,5.06063,52.33152
+BR-NL-003517,Zuwebrug,NL327,Wijdemeren,,waterway,,,,,,,,0,0,5.06316,52.23433
+BR-NL-003518,Krommesloot,NL328,Alkmaar,9,,Rijkswaterstaat,1975,,,,,,2,1,4.72365,52.63806
+BR-NL-003519,Bergerringvaart,NL328,Alkmaar,9,,Rijkswaterstaat,1974,,,,,,1,0,4.72762,52.64241
+BR-NL-003521,Kw3 zuid,NL328,Alkmaar,,,Rijkswaterstaat,2002,,,,,,3,1,4.74579,52.61215
+BR-NL-003522,Regulierstunnel spoorlijn,NL328,Alkmaar,9,,Rijkswaterstaat,1974,,,,,,2,0,4.72196,52.62271
+BR-NL-003523,Fietsbrug Schoorldam,NL328,Bergen (NH),,,Rijkswaterstaat,2011,,,,30.0,,0,0,4.71429,52.70683
+BR-NL-003525,Kw1,NL328,Alkmaar,,,Rijkswaterstaat,2002,,,,,,0,0,4.73822,52.60984
+BR-NL-003527,,NL328,Alkmaar,,,Rijkswaterstaat,,,,,,,0,0,4.73408,52.64892
+BR-NL-003528,Viaduct Schoorldam,NL328,Bergen (NH),9,,Rijkswaterstaat,2011,,,,,,0,0,4.71332,52.70879
+BR-NL-003529,Kooibrug,NL328,Heiloo,9,,Rijkswaterstaat,1959,,,,,,0,0,4.71912,52.58181
+BR-NL-003530,Nijenburgerweg,NL328,Heiloo,9,,Rijkswaterstaat,2001,,,,,,2,0,4.7338,52.60701
+BR-NL-003533,Hoevervaart,NL328,Alkmaar,9,,Rijkswaterstaat,1974,,,,,,4,1,4.71655,52.6253
+BR-NL-003536,Geestmolentocht,NL328,Alkmaar,9,,Rijkswaterstaat,1974,,,,,,1,0,4.71356,52.62748
+BR-NL-003537,Heilooerbrug,NL328,Heiloo,9,,Rijkswaterstaat,1959,,,,,,4,0,4.72456,52.5942
+BR-NL-003538,Tesselsebrug,NL328,Alkmaar,,waterway,,,,,,,2.05,15,0,4.74734,52.63578
+BR-NL-003539,Brug over benedenhoofd Roskamsluis,NL328,Dijk en Waard,,waterway,,,,,,,,2,0,4.81977,52.70899
+BR-NL-003540,Spoorbrug Waarland,NL328,Dijk en Waard,,waterway,,,,,,,,0,0,4.84375,52.71966
+BR-NL-003541,Koedijkervlotbrug,NL328,Alkmaar,,waterway,,,,,,,,3,0,4.74518,52.66033
+BR-NL-003542,Aris Witbrug,NL328,Dijk en Waard,,waterway,,,,,,,,1,0,4.87467,52.67663
+BR-NL-003543,Vlielandbrug,NL328,Alkmaar,,waterway,,,,,,,,9,0,4.74318,52.64894
+BR-NL-003544,Kerkbrug Alkmaar,NL328,Alkmaar,,waterway,,,,,,,,0,0,4.7808,52.63236
+BR-NL-003545,Brug in de N243 Schermerhorn,NL328,Alkmaar,,waterway,,,,,,,,4,0,4.89338,52.59775
+BR-NL-003546,Noorderbrug Alkmaar,NL328,Alkmaar,,waterway,,,,,,,,11,0,4.75303,52.633
+BR-NL-003547,Waarlandsebrug,NL328,Schagen,,waterway,,,,,,,,0,0,4.84117,52.71931
+BR-NL-003549,Kogerpolderbrug,NL328,Alkmaar,,waterway,,,,,,,,6,0,4.78194,52.55704
+BR-NL-003550,Arie Berkhoutbrug,NL328,Alkmaar,,waterway,,,,,,,,1,0,4.76391,52.64133
+BR-NL-003551,Fiets-/voetgangersbrug naast Langebalkbrug,NL328,Dijk en Waard,,waterway,,,,,,,,0,0,4.82526,52.69639
+BR-NL-003552,Prinses Amaliabrug West-Knollendam,NL328,Alkmaar,,waterway,,,,,,,,2,0,4.78472,52.51946
+BR-NL-003553,Broekhornerbrug,NL328,Dijk en Waard,,waterway,,,,,,,,7,1,4.80914,52.67326
+BR-NL-003554,Ringersbrug,NL328,Alkmaar,,waterway,,,,,,,,13,1,4.75003,52.63362
+BR-NL-003555,Huiswaarderbrug,NL328,Alkmaar,,waterway,,,,,,,,5,1,4.7439,52.6466
+BR-NL-003556,Langebalkbrug,NL328,Dijk en Waard,,waterway,,,,,,,,0,0,4.82526,52.69646
+BR-NL-003557,Nollenbrug,NL328,Dijk en Waard,,waterway,,,,,,,,2,0,4.7867,52.64061
+BR-NL-003558,Bolspoorbrug,NL328,Dijk en Waard,,waterway,,,,,,,,2,0,4.8006,52.66006
+BR-NL-003559,Leeghwaterbrug Alkmaar,NL328,Alkmaar,,waterway,,,,,,,,3,0,4.76806,52.61654
+BR-NL-003560,Zeswielenbrug,NL328,Alkmaar,,waterway,,,,,,,,10,0,4.75837,52.63965
+BR-NL-003561,Brug in de N507,NL328,Dijk en Waard,,waterway,,,,,,,,5,0,4.87409,52.67552
+BR-NL-003562,Friesebrug,NL328,Alkmaar,,waterway,,,,,,,,20,0,4.75452,52.63224
+BR-NL-003563,Huigenbrug West,NL328,Alkmaar,,waterway,,,,,,,,3,0,4.79093,52.63847
+BR-NL-003564,Kraspolderbrug,NL328,Alkmaar,,waterway,,,,,,,,0,0,4.77469,52.62487
+BR-NL-003565,Hefbrug Oterleek,NL328,Alkmaar,,waterway,,,,,,50.0,,2,1,4.83153,52.63248
+BR-NL-003566,Halvemaansbrug Alkmaar,NL328,Alkmaar,,waterway,,,,,,,,5,0,4.77558,52.63963
+BR-NL-003567,Noord-Hollandskanaalspoorbrug,NL328,Alkmaar,,waterway,,,,,,,,6,0,4.74634,52.63865
+BR-NL-003568,Zwetbrug Schermerhorn,NL328,Alkmaar,,waterway,,,,,,,,0,0,4.88925,52.60164
+BR-NL-003569,Rekervlotbrug,NL328,Bergen (NH),,waterway,,,,,,,,1,0,4.74846,52.67585
+BR-NL-003570,Victoriebrug,NL328,Alkmaar,,waterway,,,,,,2.5,2.3,9,0,4.74638,52.63824
+BR-NL-003571,Nelson Mandelabrug Alkmaar,NL328,Dijk en Waard,,waterway,,,,,,,,1,0,4.80042,52.65727
+BR-NL-003572,Heerhugowaardbrug,NL328,Koggenland,,waterway,,,,,,,,4,0,4.87405,52.67538
+BR-NL-003573,Spoorbrug Obdam,NL328,Dijk en Waard,,waterway,,,,,,,,0,0,4.87755,52.67876
+BR-NL-003574,Huigenbrug Oost,NL328,Alkmaar,,waterway,,,,,,,,3,0,4.79119,52.63843
+BR-NL-003575,Huigenfietsbrug,NL328,Alkmaar,,waterway,,,,,,,,3,0,4.79078,52.6385
+BR-NL-003576,Huigenbrug (parallelweg oost),NL328,Dijk en Waard,,waterway,,,,,,,,3,0,4.79136,52.63842
+BR-NL-004101,Schermerhornerbrug,NL328,Purmerend,,waterway,,,,,,,,0,0,4.89671,52.59991
+BR-NL-003577,,NL32A,Haarlem,200,,municipality,,,,,,,10,0,4.67361,52.38279
+BR-NL-003578,,NL32A,Haarlem,,,municipality,,,,,,,0,0,4.67117,52.38272
+BR-NL-003579,,NL32A,Haarlem,200,,municipality,,,,,,,7,0,4.67092,52.38249
+BR-NL-003580,Spaarnespoorbrug,NL32A,Haarlem,,waterway,,,,,,,3.7,9,0,4.64639,52.38556
+BR-NL-003581,Brug in de N232 Nieuwebrug,NL32A,Haarlemmermeer,,waterway,,,,,,,,3,0,4.67233,52.3682
+BR-NL-003582,Prinsenbrug (Brug 3),NL32A,Haarlem,,waterway,,,,,,,3.9,17,0,4.64742,52.38603
+BR-NL-003583,Gravestenenbrug (Brug 5),NL32A,Haarlem,,waterway,,,,,,,,8,0,4.64118,52.38016
+BR-NL-003584,Schoterbrug (Brug 1),NL32A,Haarlem,,waterway,,,,,,,,1,0,4.6568,52.40268
+BR-NL-003585,Waarderbrug (Brug 2),NL32A,Haarlem,,waterway,,,,,,,,7,0,4.6515,52.39522
+BR-NL-003586,Melkbrug (Brug 6),NL32A,Haarlem,,waterway,,,,,,,,10,0,4.63824,52.37934
+BR-NL-003587,Kwakelbrug Heemstede,NL32A,Heemstede,,waterway,,,,4.8,,,,0,0,4.62868,52.34897
+BR-NL-003588,Schouwbroekerbrug (Brug 9),NL32A,Heemstede,,waterway,,,,,,,,1,0,4.63591,52.35405
+BR-NL-003589,Brug over bovenhoofd Rijnlandsluizen,NL32A,Haarlemmermeer,,waterway,,,,,,,,5,0,4.68191,52.41327
+BR-NL-003590,Langebrug (Brug 7),NL32A,Haarlem,,waterway,,,,,,,,35,0,4.6402,52.37688
+BR-NL-003591,Brug in de N205 Vijfhuizen,NL32A,Haarlemmermeer,,waterway,,,,,,,,2,0,4.67169,52.37041
+BR-NL-003592,Buitenrustbrug (Brug 8),NL32A,Haarlem,,waterway,,,,,,,,16,1,4.64003,52.37143
+BR-NL-003593,Catharijnebrug (Brug 4),NL32A,Haarlem,,waterway,,,,,,,,19,0,4.643,52.38291
+BR-NL-003594,Figeebrug (Brug 2A),NL32A,Haarlem,,waterway,,,,,,,,0,0,4.6527,52.38817
+BR-NL-003548,Brug De Rijp,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.85867,52.55956
+BR-NL-003595,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2006,,,,,,2,0,4.57654,52.2281
+BR-NL-003596,Wormerringvaart,NL32B,Purmerend,7,,Rijkswaterstaat,1973,,,,,3.7,1,0,4.92655,52.50337
+BR-NL-003597,Buitenslingel BC05,NL32B,Ouder-Amstel,10; 2,,Rijkswaterstaat,1987,,,,,,4,0,4.915,52.32843
+BR-NL-003598,Museumlijn BC01,NL32B,Amsterdam,,,Rijkswaterstaat,1970,,,,,,2,0,4.85333,52.3385
+BR-NL-003600,,NL32B,Ouder-Amstel,,,Rijkswaterstaat,,,,,,,1,0,4.93667,52.33452
+BR-NL-003601,Rolbaanviadukt,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,,,,,,,5,0,4.74427,52.30254
+BR-NL-003602,Vlaardingenlaan BC03,NL32B,Amsterdam,10,,Rijkswaterstaat,1973,,,,,,3,0,4.841,52.34691
+BR-NL-003603,Burgemeester Stramanweg,NL32B,Ouder-Amstel,2,,Rijkswaterstaat,1976,,,,,,2,0,4.9276,52.30844
+BR-NL-003604,Ring Spoorlijn NS,NL32B,Amsterdam,,,,,,,,,,2,1,4.90805,52.32848
+BR-NL-003605,Driemondtunnel,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,2,0,5.00544,52.32495
+BR-NL-003606,Amsteldijk BC01,NL32B,Amsterdam,,,Rijkswaterstaat,1987,,,,,,0,0,4.91052,52.32859
+BR-NL-003609,Noordhollandschkanaalbrug,NL32B,Amsterdam,,waterway,Rijkswaterstaat,1985,,,,,,1,0,4.92964,52.41099
+BR-NL-003610,Brug in de A9 Amstelveen,NL32B,Amstelveen,,waterway,Rijkswaterstaat,1972,,,,,,3,0,4.89135,52.29462
+BR-NL-003612,KW512a,NL32B,Amsterdam,5,,Rijkswaterstaat,2013,,,,,,0,0,4.7678,52.38126
+BR-NL-003613,,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,0,0,4.99806,52.31741
+BR-NL-003614,Knooppunt Burgerveen BC03,NL32B,Haarlemmermeer,4; 44,,Rijkswaterstaat,1996,,,,,,0,0,4.64977,52.23529
+BR-NL-003615,,NL32B,Amsterdam,,,Rijkswaterstaat,,,,,,,9,0,4.94377,52.33683
+BR-NL-003616,,NL32B,Haarlemmermeer,,,,,,,,,,0,0,4.73519,52.34789
+BR-NL-003617,Twiske Zuid,NL32B,Amsterdam,10,,Rijkswaterstaat,1983,,,,,,0,0,4.89876,52.42401
+BR-NL-003618,Riekerpolder BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1971,,,,,,8,0,4.84107,52.34073
+BR-NL-003619,Voorburgstraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1973,,,,,,2,0,4.84139,52.34855
+BR-NL-003620,Joan Muyskenweg BC07,NL32B,Ouder-Amstel,10,,Rijkswaterstaat,1987,,,,,,4,0,4.91659,52.32867
+BR-NL-003621,Schoenendoos,NL32B,Amsterdam,10; 4,,municipality,1972,,,,,,0,0,4.82986,52.33894
+BR-NL-003622,Zeeburgerbrug,NL32B,Amsterdam,,waterway,Rijkswaterstaat,1986,,,,,,4,0,4.96862,52.36093
+BR-NL-003623,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2012,,,,,,3,0,4.72255,52.28831
+BR-NL-003624,Spoetnikbaan,NL32B,Ouder-Amstel,,,Rijkswaterstaat,2014,,,,,,1,0,4.93623,52.33491
+BR-NL-003625,Zuiderzeeweg,NL32B,Amsterdam,10,,Rijkswaterstaat,1987,,,,,,2,0,4.967,52.39004
+BR-NL-003626,Polderweg Noord,NL32B,Ouder-Amstel,2; 9,,Rijkswaterstaat,1973,,,,,3.6,0,0,4.93536,52.2862
+BR-NL-003627,KW517,NL32B,Amsterdam,5,,Rijkswaterstaat,2013,,,,,,0,0,4.77836,52.39302
+BR-NL-003628,Amstelglorie BC04,NL32B,Amsterdam,,,Rijkswaterstaat,1978,,,,,,5,0,4.91296,52.33012
+BR-NL-003629,,NL32B,Amsterdam,,,Rijkswaterstaat,2021,,,,,,0,0,4.94401,52.29841
+BR-NL-003630,Erasmusgrachtbrug (Brug 142P),NL32B,Amsterdam,10,waterway,Rijkswaterstaat,1967,,70.0,,,,2,0,4.843,52.37537
+BR-NL-003631,Brug in de A5,NL32B,Amsterdam,,waterway,Rijkswaterstaat,2013,,,,,,1,0,4.7581,52.36882
+BR-NL-003632,Keizer Karelweg Midden,NL32B,Amstelveen,,,Rijkswaterstaat,1968,,,,,,3,0,4.85631,52.30139
+BR-NL-003633,,NL32B,Amsterdam,10; 1,,Rijkswaterstaat,2014,,,,,,1,0,4.96179,52.34974
+BR-NL-003634,,NL32B,Amsterdam,9,,Rijkswaterstaat,2021,,,,,,0,0,4.99672,52.31713
+BR-NL-003635,KW905c,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2013,,,,,,2,0,4.7417,52.35869
+BR-NL-003636,KW520,NL32B,Amsterdam,,,Rijkswaterstaat,2013,,,,,,0,0,4.81737,52.39303
+BR-NL-003637,Duivendrechtsebrug (Brug 1267),NL32B,Amsterdam,,waterway,Rijkswaterstaat,,,,,,,9,0,4.94356,52.33695
+BR-NL-003638,Brug in de A7 Beets,NL32B,Edam-Volendam,,waterway,Rijkswaterstaat,1975,,,,,,0,0,4.98201,52.58556
+BR-NL-003639,Hoofdvaart,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,2017,,,,,,1,1,4.7538,52.34815
+BR-NL-003640,Kruising Burgerveen,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2010,,,,,,4,0,4.64725,52.23253
+BR-NL-003641,Viadukt i/d west hoofdrijbaan,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2002,,,,,,1,0,4.73076,52.29247
+BR-NL-003642,Spaklerweg Zuid,NL32B,Ouder-Amstel,,,Rijkswaterstaat,1987,,,,,,4,0,4.92496,52.33105
+BR-NL-003643,Ouddiemerlaan,NL32B,Diemen,,,Rijkswaterstaat,2014,,,,,3.8,7,0,4.97087,52.34832
+BR-NL-003644,Knooppunt Burgerveen BC01,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,1972,,,,,,5,0,4.65574,52.23864
+BR-NL-003645,Nachtwachtlaan BC02,NL32B,Amsterdam,10,,Rijkswaterstaat,1973,,,,,,5,1,4.84254,52.35613
+BR-NL-003646,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2019,,,,,,2,0,4.7497,52.38506
+BR-NL-003647,Driemondtunnel,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,1,0,5.00685,52.32469
+BR-NL-003648,Jan van Galenstraat BC02,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,11,0,4.84212,52.37198
+BR-NL-003649,Schipholbrug noord,NL32B,Haarlemmermeer,9,waterway,Rijkswaterstaat,1967,,,,,,1,0,4.81607,52.31245
+BR-NL-003650,Sierwater,NL32B,Amstelveen,9,,Rijkswaterstaat,1968,,,,,,0,0,4.83147,52.30657
+BR-NL-003653,,NL32B,Amsterdam,,,Rijkswaterstaat,2023,,,,,,1,0,4.87035,52.33836
+BR-NL-003654,Oostelijk viaduct Spieringweg,NL32B,Haarlemmermeer,205,,Rijkswaterstaat,1965,,,,,,8,1,4.71015,52.37315
+BR-NL-003655,Kruisweg parallel West,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2012,,,,,,7,1,4.72548,52.28794
+BR-NL-003656,KW513,NL32B,Amsterdam,5; 200,,Rijkswaterstaat,2013,,,,,,2,0,4.76779,52.38418
+BR-NL-003657,Parnassusweg BC01,NL32B,Amsterdam,,,Rijkswaterstaat,1975,,,,,,3,0,4.86859,52.33924
+BR-NL-003658,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,,,,,,,1,0,4.79547,52.3285
+BR-NL-003659,Cornelis Lelylaan BC02,NL32B,Amsterdam,10,,Rijkswaterstaat,1971,,,,,,6,0,4.8425,52.35774
+BR-NL-003660,Johan Jongkindstraat BC01,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,3.1,3,0,4.84245,52.35936
+BR-NL-003661,Parnassusweg BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1975,,,,,,1,0,4.86869,52.33831
+BR-NL-003662,Viadukt i/d oost hoofdrijbaan,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2002,,,,,,1,0,4.73196,52.29309
+BR-NL-003663,Stellingweg Centraal BC12,NL32B,Amsterdam,10,,Rijkswaterstaat,1983,,,,,,13,1,4.88259,52.42451
+BR-NL-003665,Schuilhoeve,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2017,,,,,,2,0,4.79208,52.32764
+BR-NL-003666,Middenweg,NL32B,Amsterdam,10,,Rijkswaterstaat,2014,,,,,,4,0,4.95206,52.34049
+BR-NL-003667,Brug in de Gooiseweg Duivendrecht,NL32B,Ouder-Amstel,,waterway,Rijkswaterstaat,,,,,,,9,0,4.9426,52.3367
+BR-NL-003668,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2012,,,,,,3,0,4.72253,52.2883
+BR-NL-003669,Oosthuizersloot,NL32B,,7,,Rijkswaterstaat,1975,,,,,,3,0,4.96661,52.5629
+BR-NL-003670,Knooppunt Raasdorp,NL32B,Haarlemmermeer,5; 9,,Rijkswaterstaat,2002,,,,,,1,0,4.73722,52.35378
+BR-NL-003671,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2017,,,,,,2,0,4.79468,52.32892
+BR-NL-003672,Jan Voermanstraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,1,0,4.84218,52.36813
+BR-NL-003673,Muidenbrug,NL32B,Diemen,1,waterway,Rijkswaterstaat,1971,,,,,,2,0,5.0146,52.33245
+BR-NL-003675,Brug 1 in de A4 Badhoevedorp,NL32B,Amsterdam,,waterway,Rijkswaterstaat,1965,,,,,,3,1,4.80336,52.33286
+BR-NL-003676,KW905d,NL32B,Haarlemmermeer,9; 5,,Rijkswaterstaat,2013,,,,,,2,0,4.74197,52.35852
+BR-NL-003677,Beatrixpark,NL32B,Amsterdam,,,Rijkswaterstaat,1975,,,,,,1,0,4.88206,52.33973
+BR-NL-003678,Muiderfietsbrug,NL32B,Diemen,,waterway,Rijkswaterstaat,2009,,,,,,1,0,5.01436,52.33277
+BR-NL-003679,Amstelplein Zuid,NL32B,Amstelveen,9,,Rijkswaterstaat,1973,,,,,,3,0,4.87924,52.29666
+BR-NL-003682,Burgemeester Stramanweg BC02,NL32B,Ouder-Amstel,,,Rijkswaterstaat,1976,,,,,,3,0,4.9255,52.30718
+BR-NL-003683,Kruisweg Noord,NL32B,Haarlemmermeer,,,Rijkswaterstaat,1972,,,,,,8,2,4.72598,52.28767
+BR-NL-003684,,NL32B,Amsterdam,,,Rijkswaterstaat,2021,,,,,,0,0,4.93889,52.2994
+BR-NL-003685,,NL32B,Zaanstad,,,municipality,,,,,,,1,0,4.84782,52.45925
+BR-NL-003686,Amstelveenseweg BC01,NL32B,Amsterdam,,,Rijkswaterstaat,1970,,,,,,2,0,4.8576,52.33872
+BR-NL-003687,Ster in de Riekerpolder,NL32B,Amsterdam,4,,Rijkswaterstaat,,,,,,,4,1,4.84157,52.33858
+BR-NL-003689,Pont Zaandam-Zuid,NL32B,Amsterdam,,,Rijkswaterstaat,1990,,,,,,1,0,4.82689,52.41803
+BR-NL-003690,Knooppunt Raasdorp,NL32B,Haarlemmermeer,5; 9,,Rijkswaterstaat,2002,,,,,,3,1,4.73971,52.35706
+BR-NL-003692,,NL32B,Amsterdam,9,,Rijkswaterstaat,2021,,,,,,1,0,4.96977,52.30755
+BR-NL-003693,Rijsenhout; aansl. Hoofddorp-Z,NL32B,Haarlemmermeer,4,,municipality,2012,,,,,,2,0,4.70368,52.27212
+BR-NL-003694,Beukenhorst; aansl Hoofddorp-Z,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2012,,,,,,4,0,4.71962,52.28323
+BR-NL-003695,Brug in de A9 Ouder-Amstel,NL32B,Ouder-Amstel,9,waterway,Rijkswaterstaat,1972,,,,,,0,0,4.9161,52.28817
+BR-NL-003696,,NL32B,Amsterdam,4,,,,,,,,,1,0,4.84051,52.33767
+BR-NL-003697,Hobreederweg,NL32B,Purmerend,7,,Rijkswaterstaat,1975,,,,,,1,0,4.96182,52.55503
+BR-NL-003698,Landscheidingsvaart,NL32B,Amstelveen,,,Rijkswaterstaat,1967,,,,,2.1,0,0,4.83992,52.30504
+BR-NL-003699,Ring Spoorlijn NS,NL32B,Amsterdam,2,,,,,,,,,1,0,4.91384,52.32612
+BR-NL-003700,Geniedijk,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2012,,,,,,7,0,4.71556,52.2804
+BR-NL-003701,Amstelveenseweg BC02,NL32B,Amsterdam,10,,Rijkswaterstaat,1970,,,,,,8,0,4.85761,52.33773
+BR-NL-003702,Volendammerweg,NL32B,Amsterdam,10,,Rijkswaterstaat,1987,,,,,3.9,1,0,4.96353,52.3939
+BR-NL-003703,KW902b,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,2013,,,,,,2,0,4.74002,52.35689
+BR-NL-003704,KW512,NL32B,Amsterdam,,,Rijkswaterstaat,2013,,,,,,1,0,4.76731,52.37724
+BR-NL-003705,Anton Waldorpstraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,3,0,4.84239,52.3615
+BR-NL-003706,Brug in de A10 Duivendrecht,NL32B,Ouder-Amstel,2,waterway,Rijkswaterstaat,1987,,,,,,7,0,4.91959,52.32924
+BR-NL-003707,Nieuwe Gouw Zuid,NL32B,Amsterdam,,,Rijkswaterstaat,1984,,,,,,4,0,4.91392,52.41799
+BR-NL-003708,Europaboulevard BC01,NL32B,Amsterdam,,,Rijkswaterstaat,1970,,,,,,1,0,4.89036,52.33638
+BR-NL-003709,Cateringweg,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,2017,,,,,,2,0,4.802,52.32485
+BR-NL-003712,KW 615/Molenwijk BC09,NL32B,Amsterdam,8,,Rijkswaterstaat,1983,,,,,,11,0,4.87735,52.42384
+BR-NL-003713,KW905b,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2013,,,,,,2,0,4.74155,52.35878
+BR-NL-003715,,NL32B,Amsterdam,,,Rijkswaterstaat,2021,,,,,,0,0,4.99378,52.3154
+BR-NL-003716,Ringvaart Aquaduct,NL32B,Kaag en Braassem,,,Rijkswaterstaat,1958,,,,30.0,,4,0,4.62695,52.21553
+BR-NL-003717,Oud Diemen BC03,NL32B,Amsterdam,10; 1,,Rijkswaterstaat,1987,,,,,,1,0,4.96361,52.35235
+BR-NL-003719,,NL32B,Amsterdam,2; 9,,Rijkswaterstaat,2021,,,,,,1,0,4.94702,52.29971
+BR-NL-003720,,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,,11,0,4.84453,52.38612
+BR-NL-003721,,NL32B,Ouder-Amstel,2; 9,,municipality,,,,,,,1,0,4.94281,52.29222
+BR-NL-003722,Durgerdam West,NL32B,Amsterdam,10,,Rijkswaterstaat,1986,,,,,,3,0,4.9734,52.37994
+BR-NL-003723,Het Loze Kunstwerk Zuid,NL32B,Ouder-Amstel,9,,Rijkswaterstaat,1973,,,,,,0,0,4.92627,52.28679
+BR-NL-003724,Postjesweg,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,2,0,4.84231,52.36414
+BR-NL-003726,,NL32B,Haarlemmermeer,4,,province,,,,,,,3,0,4.78769,52.32656
+BR-NL-003727,Spoorviadukt,NL32B,Diemen,1; 9,,,1978,,,,,,0,0,5.00551,52.32913
+BR-NL-003728,Meibergdreef,NL32B,Amsterdam,,,Rijkswaterstaat,1999,,,,,,2,0,4.94708,52.28772
+BR-NL-003729,Land en Zee BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1984,,,,,,1,0,4.96461,52.35224
+BR-NL-003731,,NL32B,Amsterdam,,,,,,,,,,1,0,4.91278,52.32655
+BR-NL-003734,Brug in de A9 Haarlemmerliede,NL32B,Haarlemmermeer,,waterway,Rijkswaterstaat,1971,,,,,,9,0,4.70763,52.3832
+BR-NL-003735,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,,,,,,,0,0,4.81316,52.31646
+BR-NL-003736,KW 617/Tuindorp BC08,NL32B,Amsterdam,10; 8,,Rijkswaterstaat,1983,,,,,,5,0,4.87599,52.42309
+BR-NL-003738,,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,2.0,0,0,4.84439,52.38915
+BR-NL-003739,Rottepolderplein 25A-108-02,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,1971,,,,,,11,0,4.70678,52.38551
+BR-NL-003740,Weersloot Oost,NL32B,Amsterdam,10,,Rijkswaterstaat,1988,,,,,,0,0,4.96923,52.38716
+BR-NL-003742,IJweg,NL32B,Haarlemmermeer,5; 9,,Rijkswaterstaat,1965,,,,,,2,0,4.7324,52.36096
+BR-NL-003743,,NL32B,Ouder-Amstel,,,Rijkswaterstaat,,,,,,,1,0,4.93669,52.33453
+BR-NL-003744,,NL32B,Diemen,1; 9,,Rijkswaterstaat,2016,,,,,,1,0,5.005,52.33273
+BR-NL-003745,Dr. Heyelaan,NL32B,Haarlemmermeer,44,,Rijkswaterstaat,1978,,,,,,1,0,4.59034,52.22831
+BR-NL-003746,KW519,NL32B,Amsterdam,5,,Rijkswaterstaat,2013,,,,,,1,0,4.79459,52.3934
+BR-NL-003747,,NL32B,Ouder-Amstel,,,Rijkswaterstaat,,,,,,,9,0,4.9429,52.33674
+BR-NL-003749,Beethovenstraat BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1975,,,,,,1,0,4.8768,52.33958
+BR-NL-003750,Bijenpark,NL32B,Amsterdam,4,,Rijkswaterstaat,1971,,,,,2.0,0,0,4.8216,52.33854
+BR-NL-003751,Purmerend Noord,NL32B,Purmerend,7,,province,1975,,,,,,5,0,4.94725,52.53104
+BR-NL-003752,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,,,,,,,0,0,4.73453,52.33472
+BR-NL-003753,Lijnden,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2017,,,,,,3,0,4.75609,52.34342
+BR-NL-003754,Kadoelenweg Noord,NL32B,Amsterdam,10,,Rijkswaterstaat,1983,,,,,,0,0,4.90776,52.42059
+BR-NL-003756,Driemondtunnel,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,0,0,5.00425,52.32509
+BR-NL-003757,Dorpsstraat,NL32B,Amstelveen,9,,Rijkswaterstaat,1967,,,,,,0,0,4.84659,52.30424
+BR-NL-003758,Brug 1 in de A10 Duivendrecht,NL32B,Amsterdam,10,waterway,Rijkswaterstaat,1987,,,,,,0,0,4.94148,52.33693
+BR-NL-003759,Spaarnwoudertocht,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,2017,,,,,,5,0,4.75906,52.34209
+BR-NL-003761,Knooppunt Raasdorp,NL32B,Haarlemmermeer,5; 9,,Rijkswaterstaat,2002,,,,,,0,0,4.74282,52.35548
+BR-NL-003763,Jan Evertsenstraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,1,0,4.84215,52.36944
+BR-NL-003764,Diemerbos,NL32B,Diemen,9,,Rijkswaterstaat,2017,,,,,,0,0,5.00917,52.32783
+BR-NL-003765,Knooppunt Raasdorp,NL32B,Haarlemmermeer,5,,Rijkswaterstaat,2002,,,,,,1,0,4.73857,52.35307
+BR-NL-003767,Lagedijk,NL32B,Haarlemmermeer,200,,Rijkswaterstaat,1968,,,,,,4,0,4.68844,52.3837
+BR-NL-003769,,NL32B,Amsterdam,,,Rijkswaterstaat,2021,,,,,,1,0,4.9699,52.30755
+BR-NL-003770,Centraalviadukt Oost,NL32B,Amsterdam,10,,Rijkswaterstaat,1997,,,,,,3,0,4.97225,52.36754
+BR-NL-003771,Holendrechtplein,NL32B,Ouder-Amstel,9; 2,,Rijkswaterstaat,1973,,,,,,2,0,4.94828,52.28598
+BR-NL-003774,Stellingweg toerit BC14,NL32B,Amsterdam,,,Rijkswaterstaat,1983,,,,,,9,1,4.88266,52.42425
+BR-NL-003777,Den Ruygen Hoek,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,,,,,,,2,0,4.68631,52.26
+BR-NL-003779,KW905a,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2013,,,,,,2,0,4.74134,52.35888
+BR-NL-003781,Ringvaart Noord noord,NL32B,Amsterdam,,waterway,Rijkswaterstaat,1965,,,,,,3,1,4.80272,52.33316
+BR-NL-003782,,NL32B,Amsterdam,4,,,,,,,,,1,0,4.84073,52.3378
+BR-NL-003783,Liergouw Oost,NL32B,Amsterdam,10,,Rijkswaterstaat,1987,,,,,3.6,3,0,4.97215,52.38295
+BR-NL-003784,Muiderboogviaduct,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,2,1,5.00692,52.32609
+BR-NL-003785,Rozenoordbrug (Zuid-Noord) (Brug 174P),NL32B,Amsterdam,,waterway,Rijkswaterstaat,1989,,,,,,1,0,4.89912,52.33308
+BR-NL-003786,,NL32B,Amsterdam,10; 2,,,,,,,,,2,0,4.91304,52.33057
+BR-NL-003787,Schoolweg Zuid,NL32B,Ouder-Amstel,,,Rijkswaterstaat,1974,,,,30.0,,1,0,4.899,52.29224
+BR-NL-003788,Verbindingsweg Zuid,NL32B,Haarlemmermeer,205; 9,,Rijkswaterstaat,1965,,,,,,2,1,4.70868,52.37209
+BR-NL-003790,,NL32B,Amsterdam,,,Rijkswaterstaat,,,,,,,1,0,4.82918,52.33782
+BR-NL-003792,Loevesteinse Randweg,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,2017,,,,,,3,1,4.78174,52.32554
+BR-NL-003793,NS Watergraafsmeer,NL32B,Amsterdam,1; 10,,,1978,,,,,,2,0,4.96029,52.34842
+BR-NL-003794,Rottepolderplein 25A-109-03,NL32B,Haarlemmermeer,9; 200,,Rijkswaterstaat,1971,,,,,,7,0,4.70867,52.38444
+BR-NL-003796,Nieuwe Leeuwarderweg Noord,NL32B,Amsterdam,10,,Rijkswaterstaat,1986,,,,,,6,1,4.93926,52.40743
+BR-NL-003797,Bosbaan,NL32B,Amstelveen,,,Rijkswaterstaat,1968,,,,,3.6,2,0,4.82212,52.30936
+BR-NL-003798,Heemstedebrug (Brug 178P),NL32B,Amsterdam,,waterway,Rijkswaterstaat,1973,,,,,3.1,3,1,4.84256,52.35196
+BR-NL-003800,Stellingweg BC10,NL32B,Amsterdam,,,Rijkswaterstaat,1983,,,,,,3,0,4.87981,52.42478
+BR-NL-003801,,NL32B,Amsterdam,4,,,,,,,,,5,1,4.84101,52.33799
+BR-NL-003803,Europaboulevard BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1974,,,,,,3,0,4.89142,52.33716
+BR-NL-003804,KW902c,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2013,,,,,,2,0,4.74032,52.35673
+BR-NL-003805,KW 621/Melkweg BC06,NL32B,Amsterdam,8,,Rijkswaterstaat,1983,,,,,,0,0,4.87382,52.42239
+BR-NL-003806,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2012,,,,,,3,0,4.72257,52.28833
+BR-NL-003807,Rijksstraatweg West BC02,NL32B,Ouder-Amstel,10,,Rijkswaterstaat,1987,,,,,,4,0,4.94184,52.33587
+BR-NL-003808,,NL32B,Amstelveen,,,municipality,,,,,,,1,0,4.87937,52.29443
+BR-NL-003810,Stellingweg afrit BC15,NL32B,Amsterdam,10,,Rijkswaterstaat,1983,,,,,,7,0,4.88252,52.42476
+BR-NL-003812,Rijswijkstraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1973,,,,,,2,0,4.84209,52.35008
+BR-NL-003813,Haagseweg BC04,NL32B,Amsterdam,10; 4,,Rijkswaterstaat,1971,,,,,,4,1,4.84156,52.3386
+BR-NL-003814,Johan Blookerweg,NL32B,Ouder-Amstel,10,,municipality,1987,,,,,,3,0,4.93074,52.33303
+BR-NL-003815,,NL32B,Amsterdam,4,,,,,,,,,1,0,4.83829,52.33886
+BR-NL-003816,Rijperweg,NL32B,Purmerend,7,,Rijkswaterstaat,1975,,,,,,0,0,4.95225,52.53926
+BR-NL-003819,Korporaal van de mariniers Jeroen Houwelingbrug,NL32B,Purmerend,,waterway,Rijkswaterstaat,2024,,,,,,2,0,4.93497,52.51142
+BR-NL-003821,Overamstel BC03,NL32B,Amsterdam,10; 2,,Rijkswaterstaat,1987,,,,,,5,0,4.9131,52.3294
+BR-NL-003822,,NL32B,Haarlemmermeer,,,,,,,,,,5,0,4.74452,52.3011
+BR-NL-003824,,NL32B,Amsterdam,9,,Rijkswaterstaat,2021,,,,,2.5,1,0,4.95157,52.30126
+BR-NL-003825,Multatuliweg,NL32B,Amsterdam,10,,Rijkswaterstaat,1964,,,,,3.4,1,0,4.84478,52.38129
+BR-NL-003826,Weteringweg,NL32B,Diemen,1,,Rijkswaterstaat,2014,,,,,,2,0,4.9891,52.33764
+BR-NL-003827,Piet Mondriaanstraat,NL32B,Amsterdam,,,Rijkswaterstaat,1968,,,,,3.3,1,0,4.84229,52.3659
+BR-NL-003828,Onderdoorgang Europaboulevard,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,,1,0,4.89246,52.33728
+BR-NL-003829,Rottepolderplein 25a-111-05,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,1971,,,,,,5,0,4.70818,52.38255
+BR-NL-003830,,NL32B,Amsterdam,10,,,,,,,,,3,0,4.90533,52.32945
+BR-NL-003832,Volgerweg,NL32B,Purmerend,7,,Rijkswaterstaat,1973,,,,,,5,0,4.94141,52.52374
+BR-NL-003833,,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,0,0,4.99806,52.31741
+BR-NL-003834,,NL32B,Amsterdam,,,Rijkswaterstaat,2021,,,,,,1,0,4.96926,52.30797
+BR-NL-003835,Bennebroekerweg BC01,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,1972,,,,,,3,0,4.6964,52.26704
+BR-NL-003837,Fly-over Schiphol,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2002,,,,,,3,0,4.73203,52.29184
+BR-NL-003838,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,,,,,,,0,0,4.75496,52.34924
+BR-NL-003839,Johan Huizingalaan BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1971,,,,,,2,0,4.82796,52.33823
+BR-NL-003841,,NL32B,Amsterdam,,,municipality,1995,,,,,,1,0,4.92392,52.41333
+BR-NL-003842,,NL32B,Amsterdam,4,,,,,,,,,0,0,4.83804,52.33872
+BR-NL-003843,Rottepolderplein 25A-112-06,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,1971,,,,,,5,0,4.70733,52.3824
+BR-NL-003844,Aansluiting Schiphol,NL32B,Haarlemmermeer,,,Rijkswaterstaat,1965,,,,,,0,0,4.74772,52.3081
+BR-NL-003845,Beemsterstraat Oost,NL32B,Amsterdam,10,,Rijkswaterstaat,1987,,,,,,1,0,4.95498,52.40105
+BR-NL-003846,Brug in de A9 Amsterdam,NL32B,Amsterdam,,waterway,Rijkswaterstaat,2021,,,,,,0,0,4.99666,52.31753
+BR-NL-003847,Dijkzicht,NL32B,Ouder-Amstel,10; 2,,Rijkswaterstaat,1976,,,,,,2,0,4.91393,52.32417
+BR-NL-003848,Brug A1 Diemen,NL32B,Diemen,1,waterway,Rijkswaterstaat,2014,,,,,2.4,0,0,4.9859,52.3396
+BR-NL-003851,Rinse Hofstra 1,NL32B,Haarlemmermeer,4,,,,,,,,,4,0,4.74906,52.30897
+BR-NL-003852,Brug in verbindingswegen A10 Duivendrecht,NL32B,Amsterdam,10,waterway,Rijkswaterstaat,1987,,,,,,1,0,4.93903,52.3371
+BR-NL-003855,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2019,,,,,,4,0,4.74919,52.38527
+BR-NL-003856,,NL32B,Amsterdam,,,Rijkswaterstaat,2021,,,,,,1,0,4.99382,52.31543
+BR-NL-003858,Spoorwegviadukt,NL32B,Amstelveen,9,,Rijkswaterstaat,,,,,,,3,0,4.84994,52.30345
+BR-NL-003859,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,,,,,,,4,0,4.65795,52.23678
+BR-NL-003861,Kruisweg parallel Oost,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,2012,,,,,,3,1,4.72642,52.28744
+BR-NL-003862,Beethovenstraat BC01,NL32B,Amsterdam,10,,Rijkswaterstaat,1975,,,,,3.8,2,0,4.87667,52.33858
+BR-NL-003863,Schinkelbrug Zuid (Brug 176P),NL32B,Amsterdam,10,waterway,Rijkswaterstaat,1969,,,,,,2,0,4.84716,52.3372
+BR-NL-003864,Henk Sneevlietweg,NL32B,Amsterdam,10,,Rijkswaterstaat,1973,,,,,,7,0,4.841,52.34576
+BR-NL-003865,Leeuwendalersweg,NL32B,Amsterdam,10,,Rijkswaterstaat,1964,,,,,2.1,4,0,4.84463,52.37941
+BR-NL-003866,,NL32B,Ouder-Amstel,9; 2,,Rijkswaterstaat,2021,,,,,,4,0,4.93708,52.29892
+BR-NL-003867,Beneluxbaan,NL32B,Amstelveen,,,Rijkswaterstaat,1968,,,,,,0,0,4.86898,52.29849
+BR-NL-003870,,NL32B,Ouder-Amstel,,,Rijkswaterstaat,,,,,,,0,0,4.92202,52.3146
+BR-NL-003871,Verbindingsweg West,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,1965,,,,,,2,0,4.71133,52.37232
+BR-NL-003873,,NL32B,Amsterdam,,,,,,,,,,0,0,4.91095,52.32716
+BR-NL-003874,,NL32B,Ouder-Amstel,9; 2,,Rijkswaterstaat,2021,,,,,,1,0,4.94566,52.28799
+BR-NL-003875,,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,,3,0,4.888,52.42528
+BR-NL-003876,Sloterweg,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,2017,,,,,,3,1,4.76849,52.33025
+BR-NL-003877,Cornelis Lelylaan BC01,NL32B,Amsterdam,10,,Rijkswaterstaat,1973,,,,,,6,0,4.84248,52.35823
+BR-NL-003878,Duivendrechtse Vaart Afslag,NL32B,Ouder-Amstel,10,,Rijkswaterstaat,1987,,,,,,7,0,4.91936,52.32946
+BR-NL-003879,,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,,8,1,4.84418,52.39181
+BR-NL-003880,,NL32B,Amsterdam,,,,,,,,,,0,0,4.91178,52.32696
+BR-NL-003881,Jan van Galenstraat BC01,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,11,0,4.84216,52.37249
+BR-NL-003882,,NL32B,Haarlemmermeer,44,,,,,,,,,2,0,4.63057,52.23168
+BR-NL-003884,Zwetbrug,NL32B,Haarlemmermeer,200,,Rijkswaterstaat,1968,,,,50.0,,2,0,4.73599,52.38662
+BR-NL-003886,Hooiwegtunnel,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,1,0,5.00142,52.33397
+BR-NL-003887,Schinkelbrug noord,NL32B,Amsterdam,10,waterway,Rijkswaterstaat,1969,,,,,,4,0,4.84713,52.33807
+BR-NL-003888,,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,0,0,4.99806,52.31741
+BR-NL-003889,Museumlijn BC02,NL32B,Amsterdam,10,,Rijkswaterstaat,1970,,,,,,1,0,4.85367,52.33752
+BR-NL-003890,,NL32B,Amsterdam,9,,Rijkswaterstaat,2021,,,,,,0,0,4.94357,52.29889
+BR-NL-003892,Nieuwe Meer BC05,NL32B,Amsterdam,4,,Rijkswaterstaat,1971,,,,,,1,0,4.84004,52.33747
+BR-NL-003893,,NL32B,Ouder-Amstel,,,Rijkswaterstaat,2021,,,,,,2,0,4.94004,52.29573
+BR-NL-003894,Overschiestraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1972,,,,,3.0,4,0,4.84099,52.34335
+BR-NL-003895,Oosthuizerweg,NL32B,,7,,Rijkswaterstaat,1975,,,,,,0,0,4.97147,52.57079
+BR-NL-003896,KW 620 BC05,NL32B,Amsterdam,8,,Rijkswaterstaat,1989,,,,,,1,0,4.87328,52.42262
+BR-NL-003897,,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,,4,0,4.88815,52.42512
+BR-NL-003898,,NL32B,Amsterdam,,,Rijkswaterstaat,,,,,,,8,0,4.88828,52.42498
+BR-NL-003899,,NL32B,Amsterdam,10,,Rijkswaterstaat,,,,,,,8,0,4.88841,52.42484
+BR-NL-003903,Venneperdwarsweg Noord en Zuid,NL32B,Haarlemmermeer,4,,Rijkswaterstaat,1972,,,,,,8,0,4.66745,52.24683
+BR-NL-003904,,NL32B,Ouder-Amstel,,,Rijkswaterstaat,,,,,,,1,0,4.93671,52.33454
+BR-NL-003905,Duivendrecht BC02,NL32B,Ouder-Amstel,,,Rijkswaterstaat,1987,,,,,,1,0,4.91322,52.32839
+BR-NL-003907,Boezembrug Halfweg,NL32B,Haarlemmermeer,,waterway,Rijkswaterstaat,2019,,,,,,3,0,4.74922,52.38472
+BR-NL-003908,Hoofdvaart,NL32B,Haarlemmermeer,,,Rijkswaterstaat,1937,,,,,,5,0,4.57488,52.22775
+BR-NL-003909,Brug over de Liede,NL32B,Haarlemmermeer,,,Rijkswaterstaat,1970,,,,,,1,0,4.68599,52.38352
+BR-NL-003910,KW 622 BC07,NL32B,Amsterdam,,,Rijkswaterstaat,1983,,,,,,1,0,4.87338,52.42238
+BR-NL-003911,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,,,,,,,1,0,4.73648,52.3538
+BR-NL-003912,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2019,,,,,,2,0,4.75012,52.38484
+BR-NL-003914,Radioweg,NL32B,Amsterdam,1; 10,,Rijkswaterstaat,2014,,,,,,2,0,4.95551,52.34393
+BR-NL-003915,Johan Huizingalaan BC01,NL32B,Amsterdam,10,,Rijkswaterstaat,1971,,,,,,2,0,4.82795,52.33891
+BR-NL-003916,Uitwatering Kennemerland,NL32B,Edam-Volendam,,,Rijkswaterstaat,1974,,,,,,1,0,4.98464,52.58927
+BR-NL-003917,Fietsbrug Slinger-Spoetnik,NL32B,Ouder-Amstel,,,Rijkswaterstaat,2014,,,,,,1,0,4.9364,52.33452
+BR-NL-003924,Rozenoordbrug zuid,NL32B,Amsterdam,,waterway,Rijkswaterstaat,1978,,,,,,2,0,4.89844,52.33239
+BR-NL-003925,Rottepolderplein 25A-107-01,NL32B,Haarlemmermeer,9,,Rijkswaterstaat,1971,,,,,,12,0,4.70776,52.38558
+BR-NL-003926,Marius Bauerstraat,NL32B,Amsterdam,10,,Rijkswaterstaat,1968,,,,,,3,0,4.84234,52.36312
+BR-NL-003927,Lustoord BC06,NL32B,Ouder-Amstel,10; 2,,Rijkswaterstaat,1987,,,,,,1,0,4.91481,52.32901
+BR-NL-003932,Geerban BC01,NL32B,Amsterdam,,,Rijkswaterstaat,1965,,,,,,5,0,4.81328,52.33823
+BR-NL-003933,KW903d,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2013,,,,,,0,0,4.73776,52.35347
+BR-NL-003935,Voetgangersbrug,NL32B,Haarlemmermeer,200,,Rijkswaterstaat,,,,,,4.2,0,0,4.74673,52.38568
+BR-NL-003936,KW516,NL32B,Amsterdam,5,,Rijkswaterstaat,2013,,,,,,2,0,4.7707,52.38976
+BR-NL-003937,Onderdoorgang Europaboulevard,NL32B,Amsterdam,10,,,,,,,,,3,0,4.89118,52.33765
+BR-NL-003940,,NL32B,Purmerend,,,Rijkswaterstaat,,,,,,3.7,1,0,4.92697,52.50299
+BR-NL-003944,,NL32B,Amsterdam,9,,Rijkswaterstaat,2021,,,,,,1,0,4.96939,52.30797
+BR-NL-003946,,NL32B,Amsterdam,4,,,,,,,,,5,1,4.84123,52.33816
+BR-NL-003949,Rottepolderplein 25A-110-04,NL32B,Haarlemmermeer,9; 200,,Rijkswaterstaat,1971,,,,,,8,0,4.70625,52.38426
+BR-NL-003950,Lisserweg,NL32B,Haarlemmermeer,44,,Rijkswaterstaat,1935,,,,,,4,0,4.62767,52.23144
+BR-NL-003951,Geerban BC02,NL32B,Amsterdam,,,Rijkswaterstaat,1965,,,,,,4,0,4.81355,52.33783
+BR-NL-003954,Jan Koningbrug,NL32B,Edam-Volendam,,waterway,,,,,,,,0,0,5.04065,52.51141
+BR-NL-003955,Brug in de Jasonstraat (Brug 421),NL32B,Amsterdam,,waterway,,,,25.2,,,,0,0,4.86046,52.34254
+BR-NL-003956,Na Druk Gelukbrug (Brug 696),NL32B,Amsterdam,,waterway,,,,30.1,,4.5,,1,0,4.85349,52.34175
+BR-NL-003957,Lijnderbrug,NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.7674,52.3513
+BR-NL-003958,Brug in de N201 Diemen,NL32B,Diemen,,waterway,,,,,,,,0,0,4.97559,52.33201
+BR-NL-003959,Lekkeresluisbrug (Brug 59),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.88829,52.38035
+BR-NL-003960,Jan Schaeferbrug (Brug 2000),NL32B,Amsterdam,,waterway,,,230.0,25.0,,,,0,0,4.92258,52.37807
+BR-NL-003961,Cruquiusbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,8,1,4.63686,52.33834
+BR-NL-003962,Kinkerbrug (Brug 266),NL32B,Amsterdam,,waterway,,,,,,7.5,,14,0,4.86,52.36462
+BR-NL-003963,Kettingbrug,NL32B,Edam-Volendam,,waterway,,,,,,,,3,0,5.05841,52.51309
+BR-NL-003964,Petemayenbrug (Brug 317),NL32B,Amsterdam,,waterway,,,,,,20.0,,1,0,4.89014,52.38841
+BR-NL-003965,Kortjewantsbrug (Brug 487),NL32B,Amsterdam,,waterway,,,,,,7.5,,7,0,4.9128,52.37108
+BR-NL-003966,Kwadijkerbrug Kwadijk,NL32B,Edam-Volendam,,waterway,,,,,,,,0,0,4.99611,52.52204
+BR-NL-003967,Jan Blankenbrug Purmerend,NL32B,Purmerend,,waterway,,,,,,45.0,,9,0,4.94714,52.49653
+BR-NL-003968,Nelson Mandelabrug Purmerend,NL32B,Purmerend,,waterway,,,,,,,,1,0,4.94908,52.48741
+BR-NL-003969,Constabelbrug,NL32B,Edam-Volendam,,waterway,,,,,,,,1,0,5.04882,52.51141
+BR-NL-003970,Keizersbrug (Brug 286),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.90402,52.37108
+BR-NL-003971,Vaz Diasbrug (Brug 238),NL32B,Amsterdam,,waterway,,,,,,7.5,,3,0,4.90481,52.36648
+BR-NL-003972,Brug Ouderkerk aan de Amstel,NL32B,Ouder-Amstel,,waterway,,,,,,,,5,0,4.8991,52.29868
+BR-NL-003973,Korte Ouderkerkerbrug (Brug 1962),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.91265,52.3385
+BR-NL-003974,Oude Haagsebrug (Brug 1864),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.80646,52.33156
+BR-NL-003975,Rietvinkbrug,NL32B,Waterland,,waterway,,,,,,,,2,0,5.03232,52.46803
+BR-NL-003976,Wilgenhoekbrug,NL32B,Purmerend,,waterway,,,,,,,,1,0,4.95427,52.51737
+BR-NL-003977,Brug Oude Wetering,NL32B,Haarlemmermeer,,waterway,,,,,,30.0,2.4,5,0,4.6418,52.22
+BR-NL-003978,Spoorbrug Amsterdam (Nieuwe Vaart West),NL32B,Amsterdam,,waterway,,,,,,7.5,3.3,4,0,4.93215,52.36724
+BR-NL-003979,Eenhoornsluisbrug (Brug 313),NL32B,Amsterdam,,waterway,,,,,,,3.4,24,1,4.88931,52.38146
+BR-NL-003980,Spoorbrug Diemen,NL32B,Diemen,,waterway,,,,,,,,6,0,4.96705,52.33595
+BR-NL-003981,Ad Grimmonbrug (Brug 1915),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.94614,52.36737
+BR-NL-003982,Bosrandbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,9,0,4.80962,52.30593
+BR-NL-003983,Kloosterdijksluisbrug,NL32B,Waterland,,waterway,,,,,,,,6,0,5.03217,52.4639
+BR-NL-003984,Fietsbrug Purmerend,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.98089,52.51026
+BR-NL-003985,Weerenbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,5,0,4.7339,52.38596
+BR-NL-003986,Fietsbrug 1 Purmerend,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.98792,52.51625
+BR-NL-003987,Panamabrug (Brug 1966),NL32B,Amsterdam,,waterway,,,,,,7.5,3.3,4,0,4.93385,52.36724
+BR-NL-003988,Drs. P-brug (Brug 2115),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.90344,52.39522
+BR-NL-003989,Jan Benninghbrug,NL32B,Ouder-Amstel,,waterway,,,,,,,,0,0,4.91538,52.29487
+BR-NL-003990,Berensluisbrug (Brug 65),NL32B,Amsterdam,,waterway,,,,,,30.0,,12,0,4.8827,52.37042
+BR-NL-003991,Brug in de Haarlemmerhouttuinen (Brug 95),NL32B,Amsterdam,,waterway,,,,,,,3.4,10,1,4.89002,52.38224
+BR-NL-003992,Jan van Galenbrug (Brug 382),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.86444,52.37542
+BR-NL-003993,Kerkbrug Oosthuizen,NL32B,Purmerend,,waterway,,,,,,,,3,0,4.99192,52.57115
+BR-NL-003994,Berlagebrug Amsterdam (Brug 423),NL32B,Amsterdam,,waterway,,,,,,,,20,0,4.91269,52.34735
+BR-NL-003995,Singelgrachtspoorbruggen (Spoorbrug Westerkanaal) (NS 1),NL32B,Amsterdam,,waterway,,,,,,,3.6,5,0,4.88303,52.38598
+BR-NL-003996,Pelikaanbrug Amsterdam (Brug 277),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.91893,52.36926
+BR-NL-003997,De Duifbrug (Brug 71),NL32B,Amsterdam,,waterway,,,,,,30.0,,3,0,4.89628,52.36163
+BR-NL-003998,Zuiderbrug Broek in Waterland,NL32B,Waterland,,waterway,,,,,,10.0,,1,0,4.99774,52.43334
+BR-NL-003999,Lisserbrug,NL32B,Lisse,,waterway,,,,,,,3.7,5,0,4.56894,52.25569
+BR-NL-004000,Korte Prinsengrachtspoorbrug Amsterdam,NL32B,Amsterdam,,waterway,,,,,,,3.4,2,0,4.89034,52.38265
+BR-NL-004001,Zeilstraatbrug (Brug 348),NL32B,Amsterdam,,waterway,,,,,,,,30,0,4.85238,52.35098
+BR-NL-004002,Voetangelbrug,NL32B,De Ronde Venen,,waterway,,,,,,,3.3,0,0,4.92624,52.27945
+BR-NL-004003,Westerdokbrug (Brug 314),NL32B,Amsterdam,,waterway,,,,,,7.5,3.4,14,0,4.89324,52.38308
+BR-NL-004004,Sint Antoniesluisbrug (Brug 287),NL32B,Amsterdam,,waterway,,,,,,30.0,,10,1,4.90111,52.36961
+BR-NL-004005,NSM-Brug (Brug 356),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.90009,52.40158
+BR-NL-004006,Brug in de Utrechtsestraat Amsterdam (Brug 75),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.899,52.36211
+BR-NL-004008,Zoutkeetsbrug (Brug 318),NL32B,Amsterdam,,waterway,,,,,,30.0,,1,0,4.88574,52.38814
+BR-NL-004009,Zandhoeksbrug (Brug 316),NL32B,Amsterdam,,waterway,,,,,,20.0,,0,0,4.88985,52.38709
+BR-NL-004010,IJdoornlaanbrug (Brug 970),NL32B,Amsterdam,,waterway,,,,,,,3.2,0,0,4.92502,52.40482
+BR-NL-004011,Pythonbrug (Brug 1998),NL32B,Amsterdam,,waterway,,,92.1,5.4,,,,0,0,4.94889,52.37306
+BR-NL-004012,Blauwbrug (Brug 236),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.90088,52.36636
+BR-NL-004013,Scharrebierbrug (Brug 278),NL32B,Amsterdam,,waterway,,,,,,3.5,2.8,3,0,4.91167,52.37033
+BR-NL-004014,Brug in de N244 Purmerend (Zuid-Noord),NL32B,Purmerend,,waterway,,,,,,,,0,0,4.9569,52.52887
+BR-NL-004015,Elsbroekerbrug,NL32B,Hillegom,,waterway,,,,,,,,4,0,4.57737,52.27364
+BR-NL-004016,Schellingwouderbrug,NL32B,Amsterdam,,waterway,Rijkswaterstaat,,,,,,,0,0,4.96691,52.37845
+BR-NL-004017,Hobrederbrug,NL32B,Purmerend,,waterway,,,,,,,,1,0,4.97573,52.54836
+BR-NL-004018,Trambrug in de lijn Amsterdam - Amstelveen,NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.85135,52.3433
+BR-NL-004019,Frans Hendriksz Oetgensbrug (Brug 76),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.90203,52.36267
+BR-NL-004020,Antiquairsbrug (Brug 69),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.88805,52.36269
+BR-NL-004021,De Heusbrug (Brug 854),NL32B,Amsterdam,,waterway,,,,,,,3.4,0,0,4.91728,52.33182
+BR-NL-004022,Weesperbrug,NL32B,Amsterdam,,waterway,,,,,,,,1,0,5.02135,52.30282
+BR-NL-004023,Walenweeshuissluisbrug (Brug 70),NL32B,Amsterdam,,waterway,,,,,,7.5,,20,0,4.89179,52.36216
+BR-NL-004024,Overtoomsesluisbrug (Brug 199),NL32B,Amsterdam,,waterway,,,,,,40.0,,18,0,4.85486,52.35786
+BR-NL-004025,P. L. Kramerbrug (Brug 400),NL32B,Amsterdam,,waterway,,,,,,,,11,0,4.90965,52.34982
+BR-NL-004026,Spoorbrug Amsterdam (Nieuwe Vaart Oost),NL32B,Amsterdam,,waterway,,,,,,7.5,3.3,7,0,4.93246,52.36722
+BR-NL-004027,Van Hallbrug (Brug 171),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.87286,52.37905
+BR-NL-004028,Hildo Kropbrug (Brug 419),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.8845,52.34764
+BR-NL-004029,Kattenburgerbrug (Brug 274),NL32B,Amsterdam,,waterway,,,,,,7.5,3.9,8,0,4.91448,52.37091
+BR-NL-004030,Brug over binnenhoofd Sluisbrug Purmerend,NL32B,Purmerend,,waterway,,,,,,,,3,0,4.94331,52.5109
+BR-NL-004031,Leimuiderbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,1.9,8,1,4.66969,52.23062
+BR-NL-004032,Brug Edam,NL32B,Edam-Volendam,,waterway,,,,,,,,2,0,5.04411,52.51105
+BR-NL-004033,Brug 1 Het Schouw,NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.95186,52.42347
+BR-NL-004034,Ernst Cahn en Alfred Kohnbrug (Brug 401),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.90417,52.34907
+BR-NL-004035,Brug Achillesstraat-Locatellikade (Brug 414),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.86541,52.34333
+BR-NL-004036,Westerkeersluisbrug (Brug 346),NL32B,Amsterdam,,waterway,,,,,,7.5,2.1,11,1,4.88547,52.39044
+BR-NL-004037,Oosterdoksdraaibrug (Brug 2270),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.91091,52.37618
+BR-NL-004038,Beemsterbrug,NL32B,Purmerend,,waterway,,,,,,45.0,,12,0,4.94629,52.51219
+BR-NL-004039,Vijfhuizerbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,1,0,4.67658,52.35395
+BR-NL-004040,Hortusbrug (Brug 239),NL32B,Amsterdam,,waterway,,,,,,7.5,,5,0,4.9071,52.3674
+BR-NL-004041,Grafelijkheidsluisbrug,NL32B,Waterland,,waterway,,,,,,18.0,,0,0,5.03432,52.46363
+BR-NL-004042,Oosthuizerbrug,NL32B,Edam-Volendam,,waterway,,,,,,,,3,0,4.99713,52.57524
+BR-NL-004043,Brug Het Schouw,NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.95205,52.42352
+BR-NL-004044,Nesciobrug (Brug 2013),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.96944,52.35646
+BR-NL-004045,Sloterbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,6,0,4.79208,52.34072
+BR-NL-004046,Wheermolenbrug,NL32B,Purmerend,,waterway,,,,,,,,9,0,4.96511,52.50515
+BR-NL-004047,Brug Driemond,NL32B,Amsterdam,,waterway,,,,,,45.0,,2,0,5.01835,52.30476
+BR-NL-004048,Latjesbrug (Brug 50),NL32B,Amsterdam,,waterway,,,,,,,,5,0,4.90982,52.36916
+BR-NL-004049,Brug in de N244 De Rijp,NL32B,Alkmaar,,waterway,,,,,,,,1,0,4.84947,52.55171
+BR-NL-004050,Omvalbrug (Brug 429),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.91885,52.34248
+BR-NL-004051,Buitenhuizen,NL32B,Haarlemmermeer,,waterway,Rijkswaterstaat,,,,,,,1,0,4.7187,52.43156
+BR-NL-004052,Kwakelbrug Edam,NL32B,Edam-Volendam,,waterway,,,,,,,,0,0,5.04717,52.5111
+BR-NL-004053,Beetsbrug,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.95976,52.58072
+BR-NL-004054,Torontobrug (Brug 350),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.90477,52.3589
+BR-NL-004055,Hillegommerbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,2,0,4.59404,52.28864
+BR-NL-004056,Sloterdijkerbrug (Brug 321),NL32B,Amsterdam,,waterway,,,,,,,2.9,2,0,4.88582,52.38566
+BR-NL-004057,Leliesluisbrug (Brug 61),NL32B,Amsterdam,,waterway,,,,,,30.0,,9,0,4.88434,52.37606
+BR-NL-004058,Bennebroekerbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,1,0,4.6118,52.31794
+BR-NL-004059,Beltbrug (Brug 324),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.86983,52.37544
+BR-NL-004060,Brug in de N244 Purmerend (Noord-Zuid),NL32B,Purmerend,,waterway,,,84.0,29.5,,,,0,0,4.99175,52.51943
+BR-NL-004061,Dees Postmabrug (Brug 485),NL32B,Amsterdam,,waterway,,,,,,7.5,,8,0,4.91069,52.3775
+BR-NL-004062,Magere Brug (Brug 242),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.90235,52.36358
+BR-NL-004063,Amsterdamsebrug (Brug 54-2),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.95743,52.36594
+BR-NL-004064,Kerkbrug Bullewijk,NL32B,Ouder-Amstel,,waterway,,,,,,,,2,0,4.90216,52.29513
+BR-NL-004065,Hoornsebrug Purmerend,NL32B,Purmerend,,waterway,,,,,,,,16,0,4.95065,52.5102
+BR-NL-004066,Walter Suskindbrug (Brug 237),NL32B,Amsterdam,,waterway,,,,,,30.0,,4,0,4.90195,52.3659
+BR-NL-004067,Hefbrug Monnickendam,NL32B,Waterland,,waterway,,,,,,,,7,0,5.03086,52.45628
+BR-NL-004068,Hogesluisbrug (Brug 246),NL32B,Amsterdam,,waterway,,,,,,,,14,0,4.90397,52.36033
+BR-NL-004069,Slachthuisbrug Amsterdam (Brug 262),NL32B,Amsterdam,,waterway,,,,,,,,2,1,4.93946,52.3673
+BR-NL-004070,Oosterdoksspoorbrug,NL32B,Amsterdam,,waterway,,,,,,7.5,,5,0,4.91078,52.37689
+BR-NL-004071,Trambrug Edam,NL32B,Edam-Volendam,,waterway,,,,,,,,1,0,5.04452,52.51105
+BR-NL-004072,Baanbrug Edam,NL32B,Edam-Volendam,,waterway,,,,,,,,1,0,5.0495,52.51155
+BR-NL-004073,Reesluisbrug (Brug 64),NL32B,Amsterdam,,waterway,,,,,,7.5,,3,0,4.88289,52.37238
+BR-NL-004074,Nieuwe Amstelbrug (Brug 101),NL32B,Amsterdam,,waterway,,,,,,,,22,0,4.90602,52.35616
+BR-NL-004075,Waverbrug,NL32B,De Ronde Venen,,waterway,,,,,,35.0,,1,0,4.90246,52.25305
+BR-NL-004076,Venserbrug,NL32B,Diemen,,waterway,,,,,,,,3,0,4.95505,52.33916
+BR-NL-004077,Mr. J. J. van der Veldebrug (Brug 1939),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.91062,52.37476
+BR-NL-004078,Kwadijkerbrug Oostdijk,NL32B,Purmerend,,waterway,,,,,,,,10,0,4.95974,52.53368
+BR-NL-004079,Ir. B. Bijvoetbrug (Brug 229),NL32B,Amsterdam,,waterway,,,,,,8.0,,3,0,4.89899,52.36808
+BR-NL-004080,Veeneikbrug,NL32B,Amsterdam,,waterway,,,,,,5.0,,0,0,4.98869,52.32805
+BR-NL-004081,Theophile de Bockbrug (Brug 360),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.85355,52.35478
+BR-NL-004082,Kikkerbilsluisbrug (Brug 279),NL32B,Amsterdam,,waterway,,,,,,,,9,0,4.90779,52.37271
+BR-NL-004083,Han Lammersbrug (Brug 2202),NL32B,Amsterdam,,waterway,,,,,,7.5,3.4,0,0,4.89133,52.38301
+BR-NL-004084,Meeuwenpleinbrug (Brug 491),NL32B,Amsterdam,,waterway,,,,,,7.5,,7,0,4.91818,52.38976
+BR-NL-004085,Kattenslootbrug (Brug 155),NL32B,Amsterdam,,waterway,,,,,,,,12,0,4.87904,52.38182
+BR-NL-004086,Utrechtsebrug (Brug 439),NL32B,Amsterdam,,waterway,,,,,,,3.45,0,0,4.90945,52.33881
+BR-NL-004087,Schalkwijkerbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,0,0,4.64764,52.33989
+BR-NL-004088,Wiegbrug (Brug 173),NL32B,Amsterdam,,waterway,,,,,,3.5,,13,0,4.865,52.37013
+BR-NL-004089,Meerbrug (Brug Nieuwe Wetering),NL32B,Haarlemmermeer,,waterway,,,,,,,2.7,1,0,4.62049,52.21487
+BR-NL-004090,Gerard Revebrug (Maasbrug) (Brug 403),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.89529,52.34801
+BR-NL-004091,Riekerhavenbrug (Brug 307),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.8466,52.34238
+BR-NL-004092,Geinboogbrug,NL32B,Amsterdam,,waterway,,,,,,,,8,0,5.01398,52.30393
+BR-NL-004093,Wherespoorbrug,NL32B,Purmerend,,waterway,,,,,,,2.6,1,0,4.95727,52.5072
+BR-NL-004094,Han van Zomerenbrug (Brug 402),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.89979,52.34849
+BR-NL-004095,Dageraadsbrug (Brug 353),NL32B,Amsterdam,,waterway,,,,,,,3.5,6,0,4.92526,52.36722
+BR-NL-004096,Aalsmeerderbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,2,0,4.75096,52.27367
+BR-NL-004097,Uiverbrug (Brug 2208),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.84628,52.34244
+BR-NL-004098,Westdijk Verloreneind brug,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.83587,52.54042
+BR-NL-004099,Gerben Wagenaarbrug (Brug 357),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.91386,52.38673
+BR-NL-004100,Burgemeester D. Kooimanbrug,NL32B,Purmerend,,waterway,,,,,,45.0,,4,0,4.95608,52.50763
+BR-NL-004102,Vrouwenakkerbrug,NL32B,Uithoorn,,waterway,,,,,,,,2,0,4.78417,52.22875
+BR-NL-004103,Westerbuitenbrug,NL32B,Edam-Volendam,,waterway,,,,,,,,3,0,5.04377,52.51105
+BR-NL-004104,Buiksloterdraaibrug (Brug 2205),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.92149,52.39909
+BR-NL-004105,Joep Langebrug (Brug 417),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.87663,52.34459
+BR-NL-004106,Spoorbrug Amsterdam (Weespertrekvaart),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.91958,52.34266
+BR-NL-004107,Aldo van Eyckbrug (Brug 413),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.85749,52.3423
+BR-NL-004108,Duivendrechtsevaartmetrobrug,NL32B,Amsterdam,,waterway,,,,,,,3.4,0,0,4.91735,52.33171
+BR-NL-004109,Spoorbrug Purmerend,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.94619,52.4992
+BR-NL-004110,Prinsensluisbrug (Brug 60),NL32B,Amsterdam,,waterway,,,,,,30.0,,3,0,4.88616,52.37807
+BR-NL-004111,Blauwehoofdbrug (Brug 163),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.93848,52.37544
+BR-NL-004112,Fietsbrug 2 Purmerend,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.9721,52.50409
+BR-NL-004113,Mariniersbrug (Brug 272),NL32B,Amsterdam,,waterway,,,,,,7.5,3.9,0,0,4.92121,52.37516
+BR-NL-004114,Diemerbrug,NL32B,Diemen,,waterway,,,,,,,,11,0,4.96048,52.33815
+BR-NL-004115,Nieuwe-Wercksbrug (Brug 63),NL32B,Amsterdam,,waterway,,,,,,,,14,0,4.88303,52.37395
+BR-NL-004116,Annetje Fels-Kupferschmidtbrug (Brug 418),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.88143,52.3461
+BR-NL-004117,Hefbrug Broek in Waterland,NL32B,Waterland,,waterway,,,,,,10.0,,2,0,4.99598,52.43301
+BR-NL-004118,Schipholdraaibrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,4,0,4.81528,52.3117
+BR-NL-004119,Dick Schmüllbrug (Brug 415),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.86798,52.34397
+BR-NL-004120,Halfwegbrug,NL32B,Haarlemmermeer,,waterway,,,,,,,,2,0,4.75292,52.38062
+BR-NL-004121,Ina Boekbinderbrug (Brug 416),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.87276,52.34446
+BR-NL-004122,Brug in de N247 Monnickendam,NL32B,Waterland,,waterway,,,,,,,,7,0,5.03208,52.46468
+BR-NL-004123,Vingboonsbrug (Brug 26),NL32B,Amsterdam,,waterway,,,,,,7.5,,6,0,4.88671,52.36878
+BR-NL-004124,Koningssluisbrug (Brug 29),NL32B,Amsterdam,,waterway,,,,,,,,9,0,4.8882,52.3668
+BR-NL-004125,Hendrick Jacobsz Staetsbrug (Brug 35),NL32B,Amsterdam,,waterway,,,,,,30.0,,5,0,4.90047,52.36566
+BR-NL-004126,Johanna Borskibrug (Brug 41),NL32B,Amsterdam,,waterway,,,,,,,,18,0,4.89232,52.36387
+BR-NL-004127,Heiligewegssluisbrug (Brug 2),NL32B,Amsterdam,,waterway,,,,,,,,9,0,4.88966,52.36729
+BR-NL-004128,Jan Vinckbrug (Brug 250),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.90345,52.36292
+BR-NL-004129,Oranjebrug (Brug 146),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.88635,52.38168
+BR-NL-004130,Binnen Dommerstraatbrug (Brug 148),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.88485,52.38253
+BR-NL-004131,Kippebrug (Brug 270),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.91947,52.37172
+BR-NL-004132,Buysbrug (Brug 1972),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.86969,52.37602
+BR-NL-004133,Kamperbrug (Brug 285),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.9021,52.37718
+BR-NL-004134,Muntsluisbrug (Brug 1),NL32B,Amsterdam,,waterway,,,,,,,,16,0,4.89347,52.36708
+BR-NL-004135,Nijlpaardenbrug (Brug 1907),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.9138,52.36862
+BR-NL-004136,Ritsaert ten Catebrug (Brug 135),NL32B,Amsterdam,,waterway,,,,,,3.5,2.0,17,0,4.86825,52.3705
+BR-NL-004137,Brandweerbrug (Brug 79),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.88664,52.3576
+BR-NL-004138,Brug in de De Clercqstraat over de Da Costagracht (Brug 108),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.87216,52.37135
+BR-NL-004139,Hoofdbrug (Brug 299),NL32B,Amsterdam,,waterway,,,,,,,3.2,15,0,4.90272,52.37635
+BR-NL-004140,Raemsluisbrug (Brug 226),NL32B,Amsterdam,,waterway,,,,,,3.5,,1,0,4.89901,52.36967
+BR-NL-004141,Staalmeestersbrug (Brug 227),NL32B,Amsterdam,,waterway,,,,,,8.0,,8,0,4.89766,52.36824
+BR-NL-004142,Kaasmarktsluisbrug (Brug 32),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.89605,52.36481
+BR-NL-004143,Brug Utrechtsestraat over de Herengracht (Brug 34),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.89778,52.36515
+BR-NL-004144,Aluminiumbrug (Brug 222),NL32B,Amsterdam,,waterway,,,,,,8.0,,6,0,4.89626,52.36836
+BR-NL-004145,Mirakelbrug (Brug 152),NL32B,Amsterdam,,waterway,,,,,,7.0,3.9,25,0,4.88142,52.38567
+BR-NL-004146,Oosterbeerbrug (Brug 354),NL32B,Amsterdam,,waterway,,,,,,7.5,3.3,15,0,4.92648,52.36617
+BR-NL-004147,Haarlemmervaartbrug (Brug 193),NL32B,Amsterdam,,waterway,,,,,,3.5,,8,1,4.87483,52.38564
+BR-NL-004148,Tante Saarbrug (Brug 31),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.89587,52.36461
+BR-NL-004149,Sint Nicolaasbrug (Brug 306),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.89895,52.37774
+BR-NL-004150,Halverstadbrug (Brug 260),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.91058,52.36312
+BR-NL-004151,Lau Mazirelbrug (Brug 259),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.91067,52.36522
+BR-NL-004152,Ben Polakbrug (Brug 258),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.91084,52.36436
+BR-NL-004153,Westertoegangsbrug (Brug 147),NL32B,Amsterdam,,waterway,,,,,,7.5,3.5,5,0,4.89685,52.38126
+BR-NL-004154,Cor Thesingbrug (Brug 349),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.88454,52.3893
+BR-NL-004155,Sleutelbrug (Brug 201),NL32B,Amsterdam,,waterway,,,,,,30.0,,2,0,4.89432,52.36934
+BR-NL-004156,Torensluisbrug (Brug 9),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.88938,52.37455
+BR-NL-004157,Weesperpoortbrug Amsterdam (Brug 263),NL32B,Amsterdam,,waterway,,,,,,7.5,,32,0,4.90828,52.36058
+BR-NL-004158,Brug Utrechtsestraat over de Keizersgracht (Brug 37),NL32B,Amsterdam,,waterway,,,,,,,,12,0,4.89835,52.36386
+BR-NL-004159,Leeuwenputbrug (Brug 371),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.90604,52.38889
+BR-NL-004160,Peperbrug (Brug 281),NL32B,Amsterdam,,waterway,,,,,,2.2,,1,0,4.9074,52.37151
+BR-NL-004161,Lommertbrug (Brug 203),NL32B,Amsterdam,,waterway,,,,,,7.5,,2,0,4.89474,52.37075
+BR-NL-004162,Fiets-/voetgangersbrug Zwanenburg,NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.75859,52.37161
+BR-NL-004163,Melkwegbrug Purmerend,NL32B,Purmerend,,waterway,,,,,,,,22,0,4.94351,52.50736
+BR-NL-004164,Bietenbrug Halfweg,NL32B,Haarlemmermeer,,waterway,,,,,,,,2,0,4.74471,52.38374
+BR-NL-004165,Kadoelenbrug (Brug 1787),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.90686,52.40872
+BR-NL-004166,Makelaarsbruggetje (Brug 105),NL32B,Amsterdam,,waterway,,,,,,30.0,,3,0,4.89444,52.37015
+BR-NL-004167,Volewijckbrug (Brug 2475),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.90232,52.38318
+BR-NL-004168,Uyllanderbrug (Brug 2007),NL32B,Diemen,,waterway,,,,,,,,0,0,5.00904,52.33657
+BR-NL-004169,Westergasbrug (Brug 193),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.86539,52.3855
+BR-NL-004170,Vluchthavenbrug (Brug 1927),NL32B,Amsterdam,,waterway,,,,,,,,14,0,4.89355,52.38348
+BR-NL-004171,Lastagebrug (Brug 288),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.90448,52.37161
+BR-NL-004172,Geurt Brinkgrevebrug (Brug 296),NL32B,Amsterdam,,waterway,,,,,,7.5,,1,0,4.90294,52.37246
+BR-NL-004173,Ceintuurbrug (Brug 116),NL32B,Amsterdam,,waterway,,,,,,,,17,0,4.88647,52.35224
+BR-NL-004174,Nieuwe Brug (Brug 303),NL32B,Amsterdam,,waterway,,,,,,,,23,1,4.89879,52.37684
+BR-NL-004175,Leidsebrug (Brug 174),NL32B,Amsterdam,,waterway,,,,,,7.5,,19,0,4.88126,52.36327
+BR-NL-004176,Schollenbrug (Brug 340),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.91314,52.34849
+BR-NL-004177,Snoekjesbrug (Brug 289),NL32B,Amsterdam,,waterway,,,,,,7.5,,4,0,4.90129,52.37053
+BR-NL-004178,Gelderschebrug (Brug 297),NL32B,Amsterdam,,waterway,,,,,,,,18,0,4.90126,52.37339
+BR-NL-004179,Theo Fransmanbrug (Brug 1788),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.89806,52.39968
+BR-NL-004180,Sluishuisbrug (Brug 2023),NL32B,Amsterdam,,waterway,,,,6.0,,,,2,0,5.00589,52.35442
+BR-NL-004181,Jip Golsteijnbrug (Brug 968),NL32B,Amsterdam,,waterway,,,52.0,9.0,,7.5,,7,0,4.91803,52.38959
+BR-NL-004182,Brug Kwadijk,NL32B,Purmerend,,waterway,,,,,,,,0,0,4.99193,52.51952
+BR-NL-004183,Zeddebrug,NL32B,Waterland,,waterway,,,,,,,,1,0,5.02976,52.48255
+BR-NL-004184,Commandantsbrug (Brug 2361),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.91416,52.37608
+BR-NL-004185,Bullebakbrug (Brug 149),NL32B,Amsterdam,,waterway,,,,,,,,12,0,4.88261,52.38389
+BR-NL-004186,IJszeebrug (Brug 345),NL32B,Amsterdam,,waterway,,,,,,,2.0,0,0,4.88412,52.38844
+BR-NL-004187,Steigereilandbrug (Brug 2038),NL32B,Amsterdam,,waterway,,,,44.0,,,,0,0,4.98382,52.36434
+BR-NL-004188,Bongerdbrug (Brug 1797),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.90636,52.40622
+BR-NL-004189,Isa van Eeghenbrug (Brug 30),NL32B,Amsterdam,,waterway,,,,,,,,21,0,4.89283,52.36518
+BR-NL-004190,Brug Lijnbaansgracht-Reguliersgracht (Brug 81),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.8962,52.35984
+BR-NL-004191,Drieharingenbrug (Brug 320),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.88726,52.38691
+BR-NL-004192,Raampoortbrug (Brug 165),NL32B,Amsterdam,,waterway,,,,,,7.5,,13,0,4.87551,52.37406
+BR-NL-004193,Zaagpoortbrug (Brug 161),NL32B,Amsterdam,,waterway,,,,,,7.5,,14,1,4.87815,52.3785
+BR-NL-004194,Osdorperbrug (Brug 178),NL32B,Amsterdam,,waterway,,,,,,7.5,,23,0,4.87713,52.36666
+BR-NL-004195,Ezelsbrug (Brug 1904),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.92248,52.37022
+BR-NL-004196,Elsje Christiaensbrug (Brug 2474),NL32B,Amsterdam,,waterway,,,,,,28.0,4.8,5,1,4.90505,52.38443
+BR-NL-004197,Van der Pekbrug (Brug 995),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.90715,52.3862
+BR-NL-004198,Jan Brouwerbrug (Brug 765),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.79997,52.35661
+BR-NL-004199,Oude Fransenbrug (Brug 142),NL32B,Amsterdam,,waterway,,,,,,30.0,,15,0,4.88115,52.3808
+BR-NL-004200,Bullebaksluisbrug (Brug 160),NL32B,Amsterdam,,waterway,,,,,,7.5,,18,0,4.87622,52.37374
+BR-NL-004201,Eva Schalkbrug (Brug 997),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.92124,52.39438
+BR-NL-004202,Warmoesbrug (Brug 22),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.88718,52.3734
+BR-NL-004203,Huiszittenbrug (Brug 8),NL32B,Amsterdam,,waterway,,,,,,7.5,,9,0,4.88885,52.37326
+BR-NL-004204,Montelbaansbrug (Brug 280),NL32B,Amsterdam,,waterway,,,,,,7.5,,0,0,4.90595,52.37228
+BR-NL-004205,Waalseilandbrug (Brug 283),NL32B,Amsterdam,,waterway,,,,,,7.5,,0,0,4.90348,52.37365
+BR-NL-004206,Niek Engelschmanbrug (Brug 106),NL32B,Amsterdam,,waterway,,,,,,7.5,,11,0,4.88503,52.374
+BR-NL-004207,Wasknijperbrug (Brug 177),NL32B,Amsterdam,,waterway,,,,,,,2.1,3,0,4.90703,52.39177
+BR-NL-004208,Kamelenbrug,NL32B,Landsmeer,,waterway,,,70.0,2.5,,,,0,0,4.91115,52.44136
+BR-NL-004209,Luijendijksluisbrug,NL32B,Landsmeer,,waterway,,,4.5,3.3,,,,0,0,4.90024,52.4336
+BR-NL-004210,Doctor Meijer de Hondbrug (Brug 257),NL32B,Amsterdam,,waterway,,,20.9,38.3,,7.5,,12,1,4.90727,52.36243
+BR-NL-004211,De Hollandse Iepbrug (Brug 2470),NL32B,Amsterdam,,waterway,,,50.0,12.0,,,,0,0,4.91062,52.38517
+BR-NL-004212,Solitudobrug (Brug 2190),NL32B,Amsterdam,,waterway,,,7.9,10.0,,15.0,,1,0,4.92519,52.34072
+BR-NL-004213,Joes Kloppenburgbrug (Brug 5),NL32B,Amsterdam,,waterway,,,,6.8,,7.5,,10,0,4.88808,52.37019
+BR-NL-004214,Corsgenbrug (Brug 12),NL32B,Amsterdam,,waterway,,,25.0,11.0,,,,5,0,4.89205,52.37705
+BR-NL-004215,Melkmeisjesbrug (Brug 16),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.89228,52.37921
+BR-NL-004216,Van Mierlobrug (Brug 18),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.88983,52.37684
+BR-NL-004217,Anton Jolingbrug (Brug 20),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.888,52.37484
+BR-NL-004218,Vier Heemskinderenbrug (Brug 28),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.88656,52.36751
+BR-NL-004219,Lucas Jansz Sinckbrug (Brug 36),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.9012,52.36439
+BR-NL-004220,Steenhouwerijbrug (Brug 45),NL32B,Amsterdam,,waterway,,,,,,,,5,0,4.8851,52.36699
+BR-NL-004221,Marten Toonderbrug (Brug 48),NL32B,Amsterdam,,waterway,,,,,,,,5,0,4.88473,52.37035
+BR-NL-004222,Kees Fensbrug (Brug 49),NL32B,Amsterdam,,waterway,,,,,,7.5,,3,0,4.88488,52.37235
+BR-NL-004223,Noordsche Compagniebrug (Brug 54),NL32B,Amsterdam,,waterway,,,,,,3.5,,1,0,4.88786,52.3775
+BR-NL-004224,Pastoorsbrug (Brug 55),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.88982,52.37958
+BR-NL-004225,Papiermolensluisbrug (Brug 57),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.88864,52.38039
+BR-NL-004226,Haringpakkersbrug (Brug 58),NL32B,Amsterdam,,waterway,,,,,,,3.2,23,0,4.89502,52.37952
+BR-NL-004227,Beulingsluisbrug (Brug 27),NL32B,Amsterdam,,waterway,,,,,,7.5,,6,0,4.88699,52.36813
+BR-NL-004228,Angenietje Swarthofbrug (Brug 67),NL32B,Amsterdam,,waterway,,,,,,7.5,,9,0,4.88268,52.36629
+BR-NL-004229,Aalmoezeniersbrug (Brug 68),NL32B,Amsterdam,,waterway,,,,,,7.5,,5,0,4.88448,52.36503
+BR-NL-004230,Museumbrug Amsterdam (Brug 82),NL32B,Amsterdam,,waterway,,,,,,7.5,,28,0,4.88636,52.36078
+BR-NL-004231,Freddy Heinekenbrug (Brug 84),NL32B,Amsterdam,,waterway,,,,,,7.5,,39,1,4.89087,52.35838
+BR-NL-004232,Krijtbergsluisbrug (Brug 3),NL32B,Amsterdam,,waterway,,,,,,7.5,,8,0,4.88771,52.36845
+BR-NL-004233,Heibrug (Brug 4),NL32B,Amsterdam,,waterway,,,,,,7.5,,13,0,4.88785,52.36876
+BR-NL-004234,Haarlemmersluisbrug (Brug 14),NL32B,Amsterdam,,waterway,,,,,,,3.2,24,0,4.89442,52.37908
+BR-NL-004235,West-Indische huisbrug (Brug 17),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.89169,52.37925
+BR-NL-004236,Rachel Ruyschbrug (Brug 25),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.8869,52.37026
+BR-NL-004237,Abel Weetnietbrug (Brug 44),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.88457,52.36681
+BR-NL-004238,Weteringpoortbrug (Brug 90),NL32B,Amsterdam,,waterway,,,,,,7.5,,15,0,4.88812,52.36046
+BR-NL-004239,Paerlduikerbrug (Brug 91),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.91733,52.37028
+BR-NL-004240,Pieter Goemansbrug (Brug 93),NL32B,Amsterdam,,waterway,,,,,,7.5,,7,0,4.88252,52.36606
+BR-NL-004241,Looierssluisbrug (Brug 103),NL32B,Amsterdam,,waterway,,,,,,7.5,,7,0,4.88233,52.36878
+BR-NL-004242,Baanbrug (Brug 107),NL32B,Amsterdam,,waterway,,,,,,3.5,,23,0,4.87829,52.36883
+BR-NL-004243,Batavus Droogstoppelbrug (Brug 111),NL32B,Amsterdam,,waterway,,,,,,3.5,,7,0,4.87958,52.37108
+BR-NL-004244,Caetsbaanbrug (Brug 112),NL32B,Amsterdam,,waterway,,,,,,7.5,,2,0,4.88258,52.37186
+BR-NL-004245,Rosa Overbeekbrug (Brug 121),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.88117,52.37479
+BR-NL-004246,Beudekerbrug (Brug 122),NL32B,Amsterdam,,waterway,,,,,,7.5,,9,0,4.88291,52.36627
+BR-NL-004247,Kees de Jongenbrug (Brug 123),NL32B,Amsterdam,,waterway,,,,,,30.0,,14,0,4.88329,52.37523
+BR-NL-004248,Pansemertbrug (Brug 124),NL32B,Amsterdam,,waterway,,,,,,30.0,,4,0,4.88456,52.37656
+BR-NL-004249,Hilletjesbrug (Brug 125),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.88237,52.3762
+BR-NL-004250,Berta de Vriesbrug (Brug 128),NL32B,Amsterdam,,waterway,,,,,,,,12,0,4.87921,52.3777
+BR-NL-004251,Groentepraambrug (Brug 129),NL32B,Amsterdam,,waterway,,,,,,,2.1,1,0,4.85737,52.36846
+BR-NL-004252,Wim Sonneveldbrug (Brug 175),NL32B,Amsterdam,,waterway,,,,,,3.5,,18,0,4.88018,52.36524
+BR-NL-004253,Tetje de Jongbrug (Brug 100),NL32B,Amsterdam,,waterway,,,,,,7.5,1.9,4,0,4.87922,52.36779
+BR-NL-004254,Jacobus Craandijkbrug (Brug 138),NL32B,Amsterdam,,waterway,,,,,,3.5,,3,0,4.87239,52.3693
+BR-NL-004255,Brug in de Eerste Looiersdwarsstraat over de Looiersgracht (Brug 102),NL32B,Amsterdam,,waterway,,,,,,7.5,,3,0,4.88139,52.36851
+BR-NL-004256,Rotterdammerbrug (Brug 150),NL32B,Amsterdam,,waterway,,,,,,,,17,0,4.87987,52.38147
+BR-NL-004257,Saïdja en Adindabrug (Brug 162),NL32B,Amsterdam,,waterway,,,,,,,,3,1,4.84736,52.37548
+BR-NL-004258,Rijckerbrug (Brug 167),NL32B,Amsterdam,,waterway,,,,,,7.5,,32,1,4.87453,52.37191
+BR-NL-004259,Jordaanbrug (Brug 117),NL32B,Amsterdam,,waterway,,,,,,7.5,,19,1,4.87628,52.37231
+BR-NL-004260,Oude Kinkerbrug (Brug 169),NL32B,Amsterdam,,waterway,,,,,,7.5,,30,0,4.87682,52.36844
+BR-NL-004261,Koekjesbrug (Brug 170),NL32B,Amsterdam,,waterway,,,,,,7.5,,30,1,4.87823,52.36627
+BR-NL-004262,Judith Leysterbrug (Brug 176),NL32B,Amsterdam,,waterway,,,,,,7.5,,23,0,4.8871,52.36002
+BR-NL-004263,Hennetjesbrug (Brug 179),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.86673,52.36376
+BR-NL-004264,Abdellah Zakibrug (Brug 180),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.87428,52.36655
+BR-NL-004265,Pesthuysbrug (Brug 181),NL32B,Amsterdam,,waterway,,,,,,,,14,0,4.87332,52.36552
+BR-NL-004266,Belle van Zuylenbrug (Brug 184),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.87154,52.36579
+BR-NL-004267,Dr. Samuel de Ranitzbrug (Spinozabrug) (Brug 187),NL32B,Amsterdam,,waterway,,,,,,,,14,0,4.91193,52.3613
+BR-NL-004268,Oetewalerbrug (Brug 189),NL32B,Amsterdam,,waterway,,,,,,,,21,0,4.92823,52.35528
+BR-NL-004269,Trapjesbrug (Brug 130),NL32B,Amsterdam,,waterway,,,,,,,,13,0,4.87825,52.37625
+BR-NL-004270,Dorelies Kraakmanbrug (Oude Koekjesburg) (Brug 131),NL32B,Amsterdam,,waterway,,,,,,7.5,,8,0,4.91514,52.36181
+BR-NL-004271,Hartmanbrug (Brug 190),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.94093,52.3584
+BR-NL-004272,Henrietta Leavittbrug (Brug 195),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.95293,52.35792
+BR-NL-004273,Brug in de Bloemgracht over de Lijnbaansgracht (Brug 118),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.87692,52.37396
+BR-NL-004274,Brug in de Lijnbaansgracht over de Bloemgracht (Brug 119),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.87702,52.37385
+BR-NL-004275,Brug in de Tweede Leliedwarsstraat over de Egelantiersgracht (Brug 126),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.88056,52.3758
+BR-NL-004276,Brug in de Lijnbaansgracht over de Egelantiersgracht (Brug 127),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.87775,52.3752
+BR-NL-004277,Grimnessesluisbrug (Brug 202),NL32B,Amsterdam,,waterway,,,,,,,,13,0,4.89267,52.36913
+BR-NL-004278,Varkenssluisbrug (Brug 204),NL32B,Amsterdam,,waterway,,,,,,7.5,,9,0,4.89587,52.37185
+BR-NL-004279,Sint Jansbrug (Brug 205),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.89688,52.37269
+BR-NL-004280,Oudekerksbrug (Brug 206),NL32B,Amsterdam,,waterway,,,,,,,,5,0,4.89845,52.37392
+BR-NL-004281,Liesdelsluisbrug (Brug 207),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.89939,52.37476
+BR-NL-004282,Armbrug (Brug 208),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.90003,52.37537
+BR-NL-004283,Vredenburgerbrug (Brug 209),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.90071,52.37516
+BR-NL-004284,Bet van Beerenbrug (Brug 210),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.90016,52.3745
+BR-NL-004285,Majoor Bosshardtbrug (Brug 211),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.89928,52.3737
+BR-NL-004286,Lijnbaansbrug (Brug 10),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.89122,52.37628
+BR-NL-004287,Gasthuismolenbrug (Brug 6),NL32B,Amsterdam,,waterway,,,,,,,,9,0,4.88847,52.37219
+BR-NL-004288,Stoofbrug (Brug 214),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.89781,52.37237
+BR-NL-004289,Paulusbroedersluisbrug (Brug 215),NL32B,Amsterdam,,waterway,,,,,,7.5,,12,0,4.89689,52.3715
+BR-NL-004290,Melkmarktsbrug (Brug 13),NL32B,Amsterdam,,waterway,,,,,,,,15,0,4.89769,52.3787
+BR-NL-004291,Brug Gasthuismolensteeg-Hartenstraat (Brug 24),NL32B,Amsterdam,,waterway,,,,,,30.0,,7,0,4.88706,52.37227
+BR-NL-004292,Oetgenssluisbrug (Brug 38),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.89616,52.3634
+BR-NL-004293,Brug noordkade Keizersgracht over Reguliersgracht (Brug 39),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.89598,52.36356
+BR-NL-004294,Quellijnbrug (Brug 46),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.88479,52.367
+BR-NL-004295,Brug zuidkade Keizersgracht over Reguliersgracht (Brug 40),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.89598,52.36321
+BR-NL-004296,Veebrug (Brug 261),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.93947,52.36664
+BR-NL-004297,Jules Schelvisbrug (Artisbrug) (Brug 264),NL32B,Amsterdam,,waterway,,,,,,7.5,,12,0,4.9186,52.36394
+BR-NL-004298,Henriëtte Pimentelbrug (Brug 265),NL32B,Amsterdam,,waterway,,,,,,7.5,,18,0,4.92001,52.36326
+BR-NL-004299,Wielrijdersbrug (Brug 42),NL32B,Amsterdam,,waterway,,,,,,,,5,0,4.88942,52.36425
+BR-NL-004300,Brug Leidsestraat overspant Keizersgracht (Brug 43),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.88653,52.36592
+BR-NL-004301,Brug Keizersgracht-Brouwersstraat (Brug 56),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.89017,52.37961
+BR-NL-004302,Grote Brouwerssluisbrug (Brug 62),NL32B,Amsterdam,,waterway,,,,,,30.0,,11,0,4.88451,52.37588
+BR-NL-004303,Brug Runstraat over Prinsengracht (Brug 66),NL32B,Amsterdam,,waterway,,,,,,7.5,,9,0,4.88259,52.36894
+BR-NL-004304,Bakkerijbrug (Brug 86),NL32B,Amsterdam,,waterway,,,,,,30.0,,10,0,4.891,52.36001
+BR-NL-004305,Brug Bilderdijkstraat-Frederik Hendrikstraat (Brug 7),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.87141,52.37259
+BR-NL-004306,Brug Herengracht overspant Blauwburgwal (Brug 19),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.8901,52.37682
+BR-NL-004307,Halvemaansbrug (Brug 221),NL32B,Amsterdam,,waterway,,,,,,,,18,0,4.89589,52.36744
+BR-NL-004308,Doelensluisbrug (Brug 220),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.89378,52.36756
+BR-NL-004309,Oost-Indische Huisbrug (Brug 223),NL32B,Amsterdam,,waterway,,,,,,3.5,2.0,5,0,4.89767,52.3699
+BR-NL-004310,Bushuissluisbrug (Brug 224),NL32B,Amsterdam,,waterway,,,,,,7.5,,10,0,4.89876,52.37099
+BR-NL-004311,Odebrug (Brug 2358),NL32B,Amsterdam,,waterway,,,,,,,3.2,14,0,4.90341,52.37656
+BR-NL-004312,Janny en Lien Brilleslijperbrug (Brug 253),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.90454,52.36298
+BR-NL-004313,Doctor Dünnerbrug (Brug 251),NL32B,Amsterdam,,waterway,,,,,,7.5,,10,1,4.90658,52.36354
+BR-NL-004314,Diamantbewerkersbrug (Brug 252),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.90523,52.36202
+BR-NL-004315,Paleis voor Volksvlijtbrug (Brug 248),NL32B,Amsterdam,,waterway,,,,,,7.5,,32,0,4.89926,52.35806
+BR-NL-004316,Auke Bijlsmabrug (Brug 249),NL32B,Amsterdam,,waterway,,,,,,7.5,,7,0,4.90195,52.37302
+BR-NL-004317,Dirk van Nimwegenbrug (Brug 241),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.90259,52.36458
+BR-NL-004318,L. H. Sarlouisbrug (Brug 240),NL32B,Amsterdam,,waterway,,,,,,7.5,,8,0,4.90557,52.36521
+BR-NL-004319,Van Gendtbrug (Brug 247),NL32B,Amsterdam,,waterway,,,,,,7.5,,9,0,4.90163,52.3586
+BR-NL-004320,Arend Westermanbrug (Brug 186),NL32B,Amsterdam,,waterway,,,,,,30.0,,8,0,4.85789,52.36424
+BR-NL-004321,Brug tussen Dijkstraat-Korte Dijkstraat (Brug 290),NL32B,Amsterdam,,waterway,,,,,,3.5,,2,0,4.90163,52.371
+BR-NL-004322,Steenvoetsluisbrug (Brug 291),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.90296,52.36958
+BR-NL-004323,Armeensebrug (Brug 293),NL32B,Amsterdam,,waterway,,,,,,3.5,,1,0,4.90229,52.37152
+BR-NL-004324,Karl Popperbrug (Brug 305),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.84079,52.35209
+BR-NL-004325,Bantammerbrug (Brug 298),NL32B,Amsterdam,,waterway,,,,,,,,9,0,4.90129,52.37416
+BR-NL-004326,Kraansluisbrug (Brug 300),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.90349,52.37517
+BR-NL-004327,Kolkswaterkeringbrug (Brug 301),NL32B,Amsterdam,,waterway,,,,,,,3.2,14,0,4.90241,52.37666
+BR-NL-004328,Brug Prinsengracht voert over Passeerdersgracht (Brug 96),NL32B,Amsterdam,,waterway,,,,,,7.5,,4,1,4.88223,52.36742
+BR-NL-004329,Brug in de Spiegelgracht over de Lijnbaansgracht (Brug 97),NL32B,Amsterdam,,waterway,,,,,,,,16,0,4.88698,52.36153
+BR-NL-004330,Brug Lijnbaansgracht voert over Passeerdersgracht (Brug 98),NL32B,Amsterdam,,waterway,,,,,,7.5,1.9,19,1,4.88002,52.36671
+BR-NL-004331,Brug in de Passeerdersstraat over de Lijnbaansgracht (Brug 99),NL32B,Amsterdam,,waterway,,,,,,7.5,1.9,15,1,4.87948,52.36716
+BR-NL-004332,Brug westkade Singel overspant Blauwburgwal (Brug 11),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.89107,52.37643
+BR-NL-004333,Brug in het Singel over de Brouwersgracht (Brug 15),NL32B,Amsterdam,,waterway,,,,,,,,16,0,4.89375,52.37888
+BR-NL-004334,Brug westkade Herengracht overspant Leliegracht (Brug 21),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.88767,52.37479
+BR-NL-004335,Brug Huidenstraat-Runstraat (Brug 47),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.88459,52.36886
+BR-NL-004336,Brug noordkade Leliegracht overspant Keizersgracht (Brug 51),NL32B,Amsterdam,,waterway,,,,,,30.0,,4,0,4.88605,52.37547
+BR-NL-004337,Brug westkade Keizersgracht overspant Leliegracht (Brug 52),NL32B,Amsterdam,,waterway,,,,,,30.0,,4,0,4.88571,52.37548
+BR-NL-004338,Brug oostkade Keizersgracht overspant Leliegracht (Brug 53),NL32B,Amsterdam,,waterway,,,,,,30.0,,4,0,4.88622,52.37529
+BR-NL-004339,Brug zuidzijde Prinsengracht voert over Reguliersgracht (Brug 72),NL32B,Amsterdam,,waterway,,,,,,30.0,,2,0,4.89609,52.36144
+BR-NL-004340,Brug noordzijde Prinsengracht en voert over de Reguliersgracht (Brug 73),NL32B,Amsterdam,,waterway,,,,,,30.0,,3,0,4.89606,52.36177
+BR-NL-004341,Kerksluisbrug (Brug 74),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.89602,52.36243
+BR-NL-004342,Spiegelbrug (Brug 87),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.88774,52.36263
+BR-NL-004343,Brug noordkade Lijnbaansgracht overspant Spiegelgracht (Brug 88),NL32B,Amsterdam,,waterway,,,,,,,,13,0,4.88696,52.36176
+BR-NL-004344,Brug Weteringstraat overspant Lijnbaansgracht (Brug 89),NL32B,Amsterdam,,waterway,,,,,,30.0,,6,0,4.88842,52.36081
+BR-NL-004345,Brug in de Lijnbaansgracht over de Leidsegracht (Brug 94),NL32B,Amsterdam,,waterway,,,,,,3.5,,21,0,4.8809,52.3655
+BR-NL-004346,Brug in de Lijnbaansgracht over de Lauriergracht (Brug 110),NL32B,Amsterdam,,waterway,,,,,,3.5,,1,0,4.87736,52.3705
+BR-NL-004347,Brug in de Celebesstraat over de Ringvaart Watergraafsmeer (Brug 115),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.93806,52.35786
+BR-NL-004348,Oesjesduikerbrug (Oostenburgerbrug) (Brug 114),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.92059,52.36917
+BR-NL-004349,Atlas Maiorbrug (Brug 120),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.87926,52.37436
+BR-NL-004350,Brug Kinkerstraat overspant Bilderdijkgracht (Brug 23),NL32B,Amsterdam,,waterway,,,,,,7.5,,22,0,4.87083,52.3668
+BR-NL-004351,John Rädeckerbrug (Brug 1916),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.94615,52.36666
+BR-NL-004352,Diamantbrug (Brug 137),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.88675,52.35462
+BR-NL-004353,Jean Dulieubrug (Brug 140),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.86374,52.36306
+BR-NL-004354,Korrelbrug (Brug 143),NL32B,Amsterdam,,waterway,,,,,,,1.9,8,0,4.88674,52.35345
+BR-NL-004355,Cornelis Ritterbrug (Brug 145),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.86008,52.36219
+BR-NL-004356,Groentemarktbrug (Brug 156),NL32B,Amsterdam,,waterway,,,,,,3.5,,0,0,4.87683,52.37039
+BR-NL-004357,Smederij Meisterbrug (Brug 164),NL32B,Amsterdam,,waterway,,,,,,3.5,,4,0,4.86958,52.36858
+BR-NL-004358,Brug in de Nassaukade over de Hugo de Grootgracht (Brug 166),NL32B,Amsterdam,,waterway,,,,,,7.5,,14,0,4.87495,52.37334
+BR-NL-004359,Brug over sluis Haarlemmervaart (Brug 182),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.86464,52.38545
+BR-NL-004360,Brug in de Kinkerstraat over de Da Costagracht (Brug 183),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.87352,52.36764
+BR-NL-004361,Gasthuisbrug (Heerenlogementsbrug) (Brug 218),NL32B,Amsterdam,,waterway,,,,,,30.0,,2,0,4.89488,52.3693
+BR-NL-004362,Theo Boschbrug (Brug 230),NL32B,Amsterdam,,waterway,,,,,,3.5,,1,0,4.9001,52.36944
+BR-NL-004363,Postjesbrug (Brug 231),NL32B,Amsterdam,,waterway,,,,,,,,15,2,4.85317,52.36356
+BR-NL-004364,Tulpbrug (Brug 255),NL32B,Amsterdam,,waterway,,,,,,7.5,,3,0,4.9057,52.35944
+BR-NL-004365,Kaap de Goede Hoopbrug (Brug 256),NL32B,Amsterdam,,waterway,,,,,,,3.2,2,0,4.92162,52.35232
+BR-NL-004366,Brug Korte Koningsstraat overspant Krom Boomssloot (Brug 292),NL32B,Amsterdam,,waterway,,,,,,3.5,,1,0,4.90252,52.37201
+BR-NL-004367,Brug zuidkade Recht Boomssloot over Krom Boomssloot (Brug 295),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.90278,52.37247
+BR-NL-004368,Galgenbrug (Brug 315),NL32B,Amsterdam,,waterway,,,,,,20.0,,1,0,4.88833,52.38556
+BR-NL-004369,Camera Obscurabrug (Brug 322),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.83732,52.37624
+BR-NL-004370,Brug tussen Zeeburgerpad en Zeeburgerdijk (Brug 328),NL32B,Amsterdam,,waterway,,,,,,7.5,3.3,6,0,4.93231,52.36654
+BR-NL-004371,Brug in de Cruquiuskade over de Nieuwevaart (Brug 332),NL32B,Amsterdam,,waterway,,,,,,7.5,3.3,7,0,4.9325,52.36723
+BR-NL-004372,Jaap Hannesbrug (Cruquiusbrug) (Brug 352),NL32B,Amsterdam,,waterway,,,12.6,11.5,,,,11,1,4.93412,52.36848
+BR-NL-004373,Evert van der Wallbrug (Brug 355),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.93317,52.35679
+BR-NL-004374,Machineslootbrug (Brug 358),NL32B,Amsterdam,,waterway,,,,,,30.0,,11,0,4.85812,52.36474
+BR-NL-004375,Molenslootbrug (Brug 359),NL32B,Amsterdam,,waterway,,,,,,,,20,0,4.85657,52.37112
+BR-NL-004376,Duivekaterbrug (Brug 368),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.93841,52.39118
+BR-NL-004377,Vierwindstrekenbrug (Brug 381),NL32B,Amsterdam,,waterway,,,,,,,,11,0,4.85553,52.37437
+BR-NL-004378,Ahmed Zianibrug (Brug 386),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.84889,52.35798
+BR-NL-004379,Zebrabrug (Brug 389),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.92322,52.37373
+BR-NL-004380,Brug Westlandgracht-Westlandpad (Brug 392),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.84554,52.34956
+BR-NL-004381,Barbiersbrug (Brug 404),NL32B,Amsterdam,,waterway,,,,,,,,10,2,4.89126,52.34822
+BR-NL-004382,Hanny Michaelisbrug (Brug 405),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.88481,52.34957
+BR-NL-004383,Boerenweteringbrug (Brug 406),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.88639,52.34978
+BR-NL-004384,Timo Smeehuijzenbrug (Brug 407),NL32B,Amsterdam,,waterway,,,,,,,,19,0,4.87905,52.3512
+BR-NL-004385,Isaac Israëlsbrug (Brug 408),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.87332,52.35218
+BR-NL-004386,Etty Hillesumbrug (Brug 409),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.87057,52.35208
+BR-NL-004387,Lyceumbrug (Brug 410),NL32B,Amsterdam,,waterway,,,,,,12.0,,5,1,4.86528,52.35072
+BR-NL-004388,Herman van den Eerenbeemtbrug (Brug 411),NL32B,Amsterdam,,waterway,,,,,,,3.0,7,0,4.86013,52.34877
+BR-NL-004389,Zorgvliedbrug (Brug 424),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.90601,52.33609
+BR-NL-004390,Brug Wibautstraat overspant Ringvaart Watergraafsmeer (Brug 427),NL32B,Amsterdam,,waterway,,,,,,,,18,0,4.91651,52.35003
+BR-NL-004391,Brug tussen de Panamalaan en de Entrepotdokkade (Brug 445),NL32B,Amsterdam,,waterway,,,12.0,4.0,,,,11,1,4.93412,52.36877
+BR-NL-004392,Ina Boudier-Bakkerbrug (Brug 609),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.83117,52.37722
+BR-NL-004393,Truus Menger-Oversteegenbrug (Brug 604),NL32B,Amsterdam,,waterway,,,,,,,,18,0,4.83348,52.37348
+BR-NL-004394,Brug Jan Evertsenstraat overspant Burgemeester Cramergracht (Brug 606),NL32B,Amsterdam,,waterway,,,,,,,,20,0,4.83214,52.37044
+BR-NL-004395,Conny van Rietschotenbrug (Brug 607),NL32B,Amsterdam,,waterway,,,,,,,,12,0,4.83032,52.36981
+BR-NL-004396,Tineke Guilonardbrug (Brug 611),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.82577,52.37809
+BR-NL-004397,Duizendste Brug (Brug 684),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.84888,52.35972
+BR-NL-004398,Brug tussen Postjeskade en het Rembrandtpark (Brug 682),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.84945,52.36312
+BR-NL-004399,Brug tussen Corantijnstraat en het Rembrandtpark (Brug 683),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.84949,52.36183
+BR-NL-004400,vaste brug Bloeddonorbrug,NL32B,Amsterdam,,waterway,,,,,,,,13,0,4.8274,52.35182
+BR-NL-004401,Frans van Goolbrug (Brug 709),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.83221,52.35186
+BR-NL-004402,Piet Römerbrug (Brug 711),NL32B,Amsterdam,,waterway,,,,,,,,6,1,4.82087,52.35172
+BR-NL-004403,Prinses Amaliabrug (Brug 774),NL32B,Amsterdam,,waterway,,,37.0,3.0,,,,0,0,4.80866,52.36118
+BR-NL-004404,Willem Hovybrug (Brug 761),NL32B,Amsterdam,,waterway,,,,,,,,29,0,4.79736,52.34812
+BR-NL-004405,Piet Peelenbrug (Brug 786),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.80081,52.35518
+BR-NL-004406,Rode Brug Amsterdam (Brug 836),NL32B,Amsterdam,,waterway,,,,,,,2.9,2,0,4.89106,52.32879
+BR-NL-004407,Ben Ali Libibrug (Brug 838),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.89314,52.33314
+BR-NL-004408,Hein Donnerbrug (Brug 1922),NL32B,Amsterdam,,waterway,,,,,,,3.0,32,0,4.88218,52.36202
+BR-NL-004409,Ketelhuisbrug (Brug 1923),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.86869,52.36425
+BR-NL-004410,Robiënnabrug (Brug 1910),NL32B,Amsterdam,,waterway,,,,,,,2.0,0,0,4.88179,52.38878
+BR-NL-004411,Witte Katbrug (Brug 1914),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.92158,52.37272
+BR-NL-004412,Katterugbrug (Brug 1935),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.86772,52.37185
+BR-NL-004413,Margaret Staal-Krophollerbrug (Brug 1940),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.93849,52.36997
+BR-NL-004414,Oliphantsbrug (Brug 1957),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.92382,52.3647
+BR-NL-004415,De Arendbrug (Brug 1973),NL32B,Amsterdam,,waterway,,,,,,,,7,0,4.86942,52.38552
+BR-NL-004416,Serangbrug (Brug 1983),NL32B,Amsterdam,,waterway,,,,12.3,,,,0,0,4.93308,52.37838
+BR-NL-004417,Consciencebrug (Brug 1984),NL32B,Amsterdam,,waterway,,,,4.0,,,,0,0,4.93297,52.37806
+BR-NL-004418,Ideebrug (Brug 1985),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.93262,52.37734
+BR-NL-004419,Majangbrug (Brug 1986),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.93015,52.37889
+BR-NL-004420,Kunstbrug (Brug 1987),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.93002,52.37859
+BR-NL-004421,Lightbrug (brug 1988),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.92984,52.37819
+BR-NL-004422,Imagebrug (Brug 1989),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.9297,52.37785
+BR-NL-004423,Lamongbrug (Brug 1990),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.92763,52.37929
+BR-NL-004424,Societybrug (Brug 1991),NL32B,Amsterdam,,waterway,,,,5.0,,,,0,0,4.92748,52.37894
+BR-NL-004425,Wordbrug (Brug 1992,NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.92715,52.3783
+BR-NL-004426,Brantasbrug (Brug 1993),NL32B,Amsterdam,,waterway,,,,,,30.0,3.9,2,0,4.92548,52.37966
+BR-NL-004427,Enseignementbrug (Brug 1994),NL32B,Amsterdam,,waterway,,,,,,30.0,3.9,2,0,4.92532,52.37934
+BR-NL-004428,Wetenschapbrug (Brug 1995),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.92501,52.37868
+BR-NL-004429,Lage brug (Brug 1997),NL32B,Amsterdam,,waterway,,,91.7,5.3,,,,0,0,4.94286,52.37227
+BR-NL-004430,Enneüs Heermabrug (Brug 2001),NL32B,Amsterdam,,waterway,,,230.0,38.0,,,,0,0,4.97686,52.36506
+BR-NL-004431,Kors van Bennekombrug (Brug 2009),NL32B,Amsterdam,,waterway,,,,,,,,4,0,4.99011,52.35707
+BR-NL-004432,Piet de Boerbrug (Brug 2359),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.93066,52.35624
+BR-NL-004433,Harry van Kruiningenbrug (Brug 2360),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.9364,52.35747
+BR-NL-004434,Maria Skłodowska-Curiebrug (Brug 2362),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.9449,52.35825
+BR-NL-004435,Galgenveldbrug (Brug 2476),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.9034,52.38364
+BR-NL-004436,Brug tussen de Henk Curièrekade en de Martin Vlaarkade (Brug 1909),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.88126,52.38916
+BR-NL-004437,Brug in het Singel over de Blauwburgwal (Brug 11),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.89107,52.37643
+BR-NL-004438,Cor Blekemolenbrug (Brug 2121),NL32B,Amsterdam,,waterway,,,47.0,5.9,,,,0,0,4.84118,52.37563
+BR-NL-004439,Hein de Haanbrug (Brug 2037),NL32B,Amsterdam,,waterway,,,132.0,,,15.0,,2,0,4.97467,52.36058
+BR-NL-004440,Melkfabriekbrug (Brug 1900),NL32B,Amsterdam,,waterway,,,,,,,,10,0,4.88146,52.36483
+BR-NL-004441,Amstelstroombrug (Brug 2189),NL32B,Amsterdam,,waterway,,,100.0,25.0,,,,1,0,4.91415,52.33624
+BR-NL-004442,Brug in de De Ruijterkade over de Westertoegang (Brug 2275),NL32B,Amsterdam,,waterway,,,30.0,,,7.5,3.5,5,0,4.89697,52.38136
+BR-NL-004443,Brug in de Prins Hendrikkade over het Open Havenfront (Brug 387),NL32B,Amsterdam,,waterway,,,,,,,3.2,14,0,4.89587,52.37961
+BR-NL-004444,Brug in De Borcht bij het Amstelpark (Brug 821),NL32B,Amsterdam,,waterway,,,,13.5,,,2.9,3,0,4.89118,52.32498
+BR-NL-004445,Jan Wilsbrug (Brug 2247),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.85156,52.34448
+BR-NL-004446,Fiep Westendorpbrug (Brug 385),NL32B,Amsterdam,,waterway,,,,,,,,6,0,4.84553,52.35158
+BR-NL-004447,Heemstedemetrobrug (Brug 1653),NL32B,Amsterdam,,waterway,,,,,,,,1,0,4.83406,52.3519
+BR-NL-004448,Brug bij Station Heemstedestraat over de Slotervaart (Brug 1893),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.83434,52.35188
+BR-NL-004449,Brug in Meer en Vaart over de Osdorpergracht (Brug 753),NL32B,Amsterdam,,waterway,,,,11.0,,,3.8,15,0,4.80678,52.36096
+BR-NL-004450,Brug in Hoekenes over de Osdorpergracht (Brug 755),NL32B,Amsterdam,,waterway,,,,17.0,,,,4,0,4.79926,52.35939
+BR-NL-004451,Brug in de Pieter Calandlaan over de Hoekenesgracht (Brug 754),NL32B,Amsterdam,,waterway,,,,22.0,,,,9,0,4.80223,52.3525
+BR-NL-004452,Brug in Tussen Meer over de Hoekenesgracht (Brug 756),NL32B,Amsterdam,,waterway,,,,,,,,11,0,4.79923,52.3581
+BR-NL-004453,Jetta Goudalbrug (Brug 771),NL32B,Amsterdam,,waterway,,,,12.6,,,,10,0,4.81088,52.35145
+BR-NL-004454,Brug in Jan van Zutphenplantsoen over de Slotervaart (Brug 772),NL32B,Amsterdam,,waterway,,,,,,,,8,0,4.80311,52.34988
+BR-NL-004455,Brug in de Akersluis (Brug 2397),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.79367,52.3442
+BR-NL-004456,Wim Ibobrug (Brug 1774),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.89778,52.39426
+BR-NL-004457,Brug in het Groenpad over de Osdorpergracht (Brug 764),NL32B,Amsterdam,,waterway,,,,25.8,,,,2,0,4.80348,52.36024
+BR-NL-004458,Brug in de Kanaalweg over het Zijkanaal F in Halfweg (Brug 783),NL32B,Haarlemmermeer,,waterway,,,,,,,,0,0,4.75404,52.38857
+BR-NL-004459,Brug in de Maassluisstraat over de Slotervaart (Brug 787),NL32B,Amsterdam,,waterway,,,45.0,6.0,,,,4,0,4.83657,52.35198
+BR-NL-004460,Derkje Hazewinkel-Suringabrug (Brug 2522),NL32B,Amsterdam,,waterway,,,26.5,,,,,6,0,4.91184,52.36328
+BR-NL-004461,Wil de Graaffbrug (Brug 393),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.85396,52.37648
+BR-NL-004462,Brug tussen Jacob Catskade en De Wittenkade (Brug 132),NL32B,Amsterdam,,waterway,,,,12.0,,,,0,0,4.87374,52.38098
+BR-NL-004463,Brug over Kostverlorenvaart - De Wittenkade (Brug 347),NL32B,Amsterdam,,waterway,,,,39.0,,,3.2,24,0,4.88042,52.38519
+BR-NL-004464,Staatsliedenbrug (Brug 139),NL32B,Amsterdam,,waterway,,,,,,30.0,1.9,5,0,4.877,52.38319
+BR-NL-004465,Brug Van der Duijn- en Eerste Nassaustraat (Brug 1902),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.87821,52.38392
+BR-NL-004466,Druivenbrug (Brug 1796),NL32B,Amsterdam,,waterway,,,,,,,,0,0,4.90186,52.41182
+BR-NL-004467,Willemsbrug Amsterdam (Brug 151),NL32B,Amsterdam,,waterway,,,,,,7.0,4.1,23,0,4.88215,52.38492
+BR-NL-004468,Brug Achteruitgang Artis - Sarphatistraat (Brug 1938),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.92145,52.3658
+BR-NL-004469,Armand Sunierbrug,NL32B,Amsterdam,,waterway,,,,,,2.2,3.4,0,0,4.91872,52.3674
+BR-NL-004470,Brug Entrepotdoksluis,NL32B,Amsterdam,,waterway,,,,,,2.2,3.4,0,0,4.91926,52.36796
+BR-NL-008042,,NL32B,Haarlemmermeer,,,Rijkswaterstaat,2006,,,,,,2,0,4.57656,52.22813
+BR-NL-008043,Diemerbostunnel,NL32B,Diemen,,,Rijkswaterstaat,2017,,,,,,0,0,5.00168,52.32142
+BR-NL-008044,Schinkelbrug (Metrobrug) (Brug 1647),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.84693,52.33784
+BR-NL-008045,Spoorbrug Rozenoord,NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.89892,52.33275
+BR-NL-008046,Schinkelspoorbrug (Brug 83),NL32B,Amsterdam,,waterway,,,,,,,,3,0,4.84696,52.33763
+BR-NL-008047,Rozenoordbrug (Metrobrug) (Brug 174-2),NL32B,Amsterdam,,waterway,,,,,,,,2,0,4.89857,52.33295
+BR-NL-008048,Spoorbrug Badhoevedorp,NL32B,Amsterdam,,waterway,,,,,,,,3,1,4.803,52.33301

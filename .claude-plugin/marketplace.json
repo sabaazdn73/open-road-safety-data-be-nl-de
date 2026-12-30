@@ -8,7 +8,7 @@
     {
       "name": "open-road-safety-data-be-nl-de",
       "source": "./",
-      "description": "Look up open records of bridges, road works, crashes, traffic counts, speed limits and pavements in Belgium, the Netherlands and Germany, with the source of every record."
+      "description": "Look up open road data of Belgium, the Netherlands and Germany: injury crashes per region and year, traffic and crashes on sections of main roads, lists of bridges with their condition where it is open, and works and bridge closures in Flanders, with the holder and licence of each source."
     }
   ]
 }

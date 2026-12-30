@@ -1,0 +1,1171 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-016241,UF HEITZHÖFERBACH bei Okarben/UF HEITZHÖFERBACH / RAD- UND GEHWEG,DE711,Karben/Okarben,B3,,1982,7.1,2.5,reinforced concrete,,2.5,2024,II,9,0,9,8.65566,49.92396
+BR-DE-016242,UF Sülzbach/(UF Sülzbach - Tbw 1),DE711,bei Arheiligen,B3,,1997,6.8,10.4,reinforced concrete,,2.5,2021,II,8,0,9,8.65488,49.92254
+BR-DE-016243,UF WW,DE711,bei Arheilgen,B3,WiWeg.,1994,6.4,14.8,reinforced concrete,,2.0,2021,II,2,0,9,8.64862,49.92087
+BR-DE-016244,UF DB + S-Bahn + WW,DE711,bei Arheiligen,B3,WiWeg.,1997,72.0,16.8,prestressed concrete,,2.3,2021,II,0,0,9,8.64632,49.9202
+BR-DE-016245,UF Geh- und Radweg,DE711,bei Arheilgen,B3,G+R,1995,6.7,14.8,reinforced concrete,,2.0,2021,II,2,0,9,8.64451,49.91052
+BR-DE-016246,UEF Virchowstraße,DE711,bei Arheilgen,,B 3,2000,90.0,11.8,prestressed concrete,,2.4,2021,,3,0,9,8.64378,49.90591
+BR-DE-016247,UF Sensfelder Weg,DE711,bei Arheilgen,B3,G,1993,6.3,13.1,reinforced concrete,,2.0,2021,II,2,0,9,8.63936,49.90042
+BR-DE-016248,UF DB (Darmstadt-Mainz),DE711,bei Darmstadt,B3,,1994,8.4,15.2,reinforced concrete,,2.0,2021,II,3,0,9,8.63816,49.89962
+BR-DE-016249,UF Regenkanal/(UF Regenkanal - Tbw Brücke),DE711,bei Arheilgen,B3,,1997,2.4,20.0,reinforced concrete,restriction for heavy traffic,1.9,2021,II,2,0,9,8.65284,49.92147
+BR-DE-016250,UEF Geh- und Radweg/(UEF Geh- und Radweg - Tbw Brücke),DE711,bei Arheilgen,,B 3,2003,33.2,3.0,prestressed concrete,,2.2,2021,,11,0,9,8.64498,49.91448
+BR-DE-016251,UEF Nußbaumallee,DE711,bei Eberstadt,,B 3,1970,44.7,5.5,prestressed concrete,,2.8,2021,,3,0,9,8.63357,49.80872
+BR-DE-016252,UF Modau/(UF Modau - Tbw West),DE711,bei Eberstadt,B3,,1967,12.8,11.8,prestressed concrete,,1.7,2021,II,2,0,9,8.63219,49.81331
+BR-DE-016253,UF B 426/UF B 426 - FR Frankfurt,DE711,bei Eberstadt,A5,B 426,1968,23.3,18.3,prestressed concrete,,2.4,2023,III,16,0,9,8.62861,49.81532
+BR-DE-016254,UEF L 3097 (Eschollbrücker Str.),DE711,bei Darmstadt,L3097,A 5,1966,63.6,13.4,prestressed concrete,,1.9,2016,I,6,0,9,8.615,49.84669
+BR-DE-016255,UF B26/UF B 26 - FR Griesheim,DE711,bei Darmstadt,A672,A 672 (Ast),1966,58.3,14.5,prestressed concrete,,3.0,2020,V,5,0,9,8.61045,49.86722
+BR-DE-016256,UF Gem. str.(Landwehrweg)/UF Gem. str. - Verbreiterung FR Frankfurt,DE711,bei Weiterstadt,A5,G,1971,5.6,13.9,reinforced concrete,restriction for heavy traffic,1.7,2022,II,4,0,9,8.60297,49.8828
+BR-DE-016257,UEF Gemeindestraße (Dornheimer Weg),DE711,bei Darmstadt,,A 5,1966,64.0,6.5,prestressed concrete,,3.0,2022,V,12,0,9,8.60203,49.87707
+BR-DE-016258,UEF Ast A5-AK Darmstadt-Südrampe/UEF Ast A 5,DE711,bei Griesheim,A5,A 67,1967,138.0,15.5,prestressed concrete,,2.8,2021,III,5,0,9,8.59753,49.85577
+BR-DE-016259,UEF Gehweg,DE711,bei Darmstadt,,A 5,1973,66.0,3.0,prestressed concrete,,2.9,2022,V,5,0,9,8.62134,49.84395
+BR-DE-016260,UF Gemeindestr.(Bäckerweg)/UF Gemeindestr. - FR Darmstadt,DE711,bei Eberstadt,A5,G,1966,7.2,15.8,reinforced concrete,,2.3,2022,III,1,0,9,8.63271,49.82597
+BR-DE-016261,UF Äste A 5 -AS Darmstadt-Eberstadt-/UF Äste A 5 - FR Frankfurt,DE711,bei Eberstadt,A5,A 5 (Ast),1966,21.1,14.8,prestressed concrete,,2.5,2022,V,5,0,9,8.6288,49.81138
+BR-DE-016262,UF WW (Grenzallee),DE711,bei Eberstadt,A5,WiWeg.,1965,5.8,35.1,reinforced concrete,,1.9,2022,III,0,0,9,8.62804,49.80734
+BR-DE-016263,UF Modau + WW/UF Modau + WW - FR Darmstadt Parallel,DE711,bei Eberstadt,A5,WiWeg.,1967,18.2,11.0,prestressed concrete,,2.1,2022,III,4,0,9,8.6288,49.81359
+BR-DE-016264,UF Straßenbahn + Geh- und Radweg,DE711,bei Darmstadt,A672,G+R,1965,15.1,10.2,reinforced concrete,,2.8,2020,III,6,0,9,8.60828,49.86768
+BR-DE-016265,UF Straßenbahn + Geh- und Radweg/UF Str. b. + G. u. R. weg - FR Griesheim,DE711,bei Darmstadt,A672,Gehweg,1965,17.3,14.6,reinforced concrete,,2.3,2020,III,4,0,9,8.60897,49.86785
+BR-DE-016266,UEF Eifelring,DE711,bei Darmstadt,,B 26,1970,76.1,14.2,prestressed concrete,,2.7,2020,III,4,0,9,8.61917,49.8684
+BR-DE-016267,UEF Geh- und Radweg,DE711,bei Darmstadt,,B 3,1981,81.0,2.5,prestressed concrete,,2.4,2021,,2,0,9,8.63974,49.84637
+BR-DE-016268,UEF Schirmschneise (Gehweg),DE711,bei Darmstadt,,B 3,1979,55.6,2.0,prestressed concrete,,2.4,2021,,3,0,9,8.63758,49.84035
+BR-DE-016269,UEF Bäckerweg,DE711,bei Eberstadt,,B 3,1969,42.4,7.0,prestressed concrete,,2.5,2021,,1,0,9,8.63333,49.82563
+BR-DE-016270,UEF Seeheimer Straße + Str. Bahn/ÜF Straßenbahn,DE711,bei Eberstadt,,B 426,1983,20.6,10.4,prestressed concrete,,2.4,2021,,1,0,9,8.64672,49.80121
+BR-DE-016271,UEF Malcher Schneise (Geh- und Radweg),DE711,bei Eberstadt,,B 426,1983,28.2,2.5,prestressed concrete,,2.3,2021,,1,0,9,8.65128,49.80261
+BR-DE-016272,UEF Frankensteinweg (Geh- und Radweg),DE711,bei Eberstadt,,B 426,1983,30.0,2.5,prestressed concrete,,2.8,2021,,0,0,9,8.65958,49.80459
+BR-DE-016273,UEF Strohweg (Geh- und Radweg),DE711,bei Eberstadt,,B 426,1984,31.4,2.5,reinforced concrete,,2.3,2021,,3,0,9,8.66222,49.80836
+BR-DE-016274,UEF Hainweg,DE711,bei Eberstadt,,B 426,1986,28.4,6.0,prestressed concrete,,2.3,2021,,4,0,9,8.66534,49.81241
+BR-DE-016275,UF DB (Abzweig Bergschneise),DE711,bei Darmstadt,B3,,1997,68.0,14.8,prestressed concrete,,2.2,2021,II,0,0,9,8.63423,49.89679
+BR-DE-016276,UF DB (Mainz-Darmstadt),DE711,bei Darmstadt,B3,,1996,8.0,14.8,prestressed concrete,,1.9,2021,II,1,0,9,8.63171,49.89363
+BR-DE-016277,UEF Gemeindestr.(Eberstädter Weg)/UEF Gemeindestr. (Eberstädter Weg),DE711,bei Darmstadt,,A 67,1993,50.5,9.5,prestressed concrete,,2.2,2021,I,6,0,9,8.59417,49.83931
+BR-DE-016278,UF DB + WW/UF DB + WW - FR Darmstadt,DE711,bei Eberstadt,A5,G+R,2008,43.4,18.2,composite steel and concrete,restriction for heavy traffic,2.5,2013,I,0,0,9,8.63395,49.83353
+BR-DE-016279,UEF B26 + Straßenbahn/UEF B26 + Straßenbahn - UEF B26,DE711,bei Griesheim,B26,A 5,2016,117.4,21.2,prestressed concrete,restriction for heavy traffic,2.2,2021,I,8,0,9,8.60082,49.87032
+BR-DE-016280,UEF A672 + Äste A5/UEF A 672 + Äste A 5 - FR Griesheim,DE711,bei Griesheim,A672,A 5,2014,94.7,19.0,composite steel and concrete,restriction for heavy traffic,2.0,2019,I,8,0,9,8.60082,49.87032
+BR-DE-016281,UF Bernhardsackerschneise,DE711,bei Roßdorf,B26,WiWeg.,1970,7.8,42.3,reinforced concrete,,1.2,2020,II,4,0,9,8.72445,49.86723
+BR-DE-016282,UF Ast B 26 + Museumsbahn/(UF Ast B 26 + Museumsbahn - Tbw Nord),DE711,bei Roßdorf,B26,B 26 (Ast),1970,29.3,14.8,prestressed concrete,,2.0,2020,I,2,0,9,8.72219,49.867
+BR-DE-016283,UEF K 141,DE711,bei Darmstadt,K141,B 26,1971,132.4,11.5,prestressed concrete,,2.0,2020,I,0,0,9,8.70882,49.86556
+BR-DE-016284,UEF Backofenschneise,DE711,bei Darmstadt,,B 26,1972,50.9,7.0,prestressed concrete,,2.4,2020,,3,0,9,8.69565,49.86484
+BR-DE-016285,Tiefstraße am Ostbahnhof/(Tiefstr. am Ostbhf. - UEF Schnittspahnweg),DE711,bei Darmstadt,,B 26,1985,11.1,2.5,reinforced concrete,,2.3,2020,,3,0,9,8.68082,49.87055
+BR-DE-016286,UF Beerbach,DE711,bei Eberstadt,B426,,1984,2.9,20.0,reinforced concrete,,1.9,2021,II,4,0,9,8.66874,49.8138
+BR-DE-016287,UF Modau,DE711,bei Nieder Ramstadt,B426,,2008,12.4,20.8,reinforced concrete,,1.9,2021,I,4,0,9,8.66816,49.81368
+BR-DE-016288,UF Modau (WW),DE711,bei Nieder-Ramstadt,,,2008,11.2,7.0,reinforced concrete,,1.1,2015,,4,0,9,8.66816,49.81368
+BR-DE-016289,UF A661-Bad Homburger Kreuz/UF A 661 - FR Kassel Außen,DE712,bei Bad Homburg,A5,A 661,1965,43.5,10.6,prestressed concrete,,3.0,2018,V,20,1,9,8.64518,50.20097
+BR-DE-016290,UF Taunengraben/UF Taunengraben - Verbreiterung FR Kassel,DE712,bei Nieder-Eschbach,A5,,1973,4.4,6.4,reinforced concrete,,2.7,2024,IV,2,0,9,8.65471,50.20649
+BR-DE-016292,UEF B44+Stadtbahn-AS Ludwig-Landmann-Straße/UEF B 44 - Straße West,DE712,bei Frankfurt-Rödelheim,K821,A 66,1975,61.8,15.7,prestressed concrete,,3.0,2023,V,13,0,9,8.61702,50.13389
+BR-DE-016293,UF Nidda + 2 WW -AS Ludwig-Landmann-Str.-/UF Nidda + 2 WW - FR Rödelheim,DE712,bei Frankfurt-Hausen,A66,WiWeg.,1974,56.6,19.6,prestressed concrete,,2.9,2023,I,2,0,9,8.61956,50.13467
+BR-DE-016294,UF K814 + Str. Bahn (Praunheimer Landstr.)/UF K 814 + Str. Bahn,DE712,bei Frankfurt-Hausen,A66,K 814,1976,132.5,34.0,prestressed concrete,,3.0,2023,III,5,0,9,8.6254,50.13528
+BR-DE-016295,UF DB + 5 WW + Woogbach (Niddawiesen)/UF DB + 5 WW - FR Wiesbaden,DE712,bei Frankfurt-Hausen,A66,WiWeg.,1975,551.3,17.1,prestressed concrete,,3.0,2023,III,11,0,9,8.63748,50.13401
+BR-DE-016296,UEF K 809 + Straßenbahn (Ginnheimer Landstr.)/UEF K 809 + Str. bahn - FR Bockenheim,DE712,bei Frankfurt-Ginnheim,K809,A 66,1976,79.8,11.4,prestressed concrete,,3.0,2023,III,2,0,9,8.64592,50.133
+BR-DE-016297,UF Geh- u. Radw.(Ginnh. Stadtweg) -AS Miquelallee-,DE712,bei Frankfurt-Ginnheim,A66,G+R,1974,5.4,12.6,reinforced concrete,,2.4,2023,III,2,0,9,8.65364,50.13166
+BR-DE-016298,UF Geh-u. Radw.(Ginnheimer Stadtw.)-AS Miquelallee-/UF Geh- und Radweg - Nord FR Wiesbaden,DE712,bei Frankfurt-Ginnheim,A66,G+R,1974,5.4,17.2,reinforced concrete,,2.3,2023,III,5,0,9,8.65394,50.13217
+BR-DE-016299,UF Äste B8-AS Miquelallee-/UF Äste B 8 - Nord FR Wiesbaden,DE712,bei Frankfurt-Bockenheim,A66,A 66 (Ast),1975,37.7,15.0,prestressed concrete,,3.0,2023,V,4,0,9,8.65691,50.13189
+BR-DE-016300,UF Ast B 8 -AS Miquelallee-/UF Ast B 8 - FR Wiesbaden,DE712,bei Frankfurt-Bockenheim,A66,B 8 (Ast),1975,49.5,14.8,prestressed concrete,,3.0,2023,V,4,0,9,8.65881,50.1317
+BR-DE-016301,UF DB + WW/UF DB + WW - Verbreiterung FR Wiesbaden,DE712,bei Frankfurt-Unterliederbach,A66,WiWeg.,1983,14.6,4.6,reinforced concrete,,3.0,2023,III,6,0,9,8.52148,50.11104
+BR-DE-016302,UF L 3016 -AS Kelkheim-/UF L 3016 - Verbreiterung FR Wiesbaden,DE712,bei Frankfurt-Unterliederbach,A66,L 3016,1983,20.5,4.8,reinforced concrete,,2.9,2023,IV,14,0,9,8.52293,50.11156
+BR-DE-016303,UF G (Liederbacherstr.)/UF G - Verbreiterung FR Wiesbaden,DE712,bei Frankfurt-Unterliederbach,A66,G,1982,7.4,7.9,reinforced concrete,,2.7,2023,III,14,1,9,8.52532,50.11246
+BR-DE-016304,UF Liederbach/UF Liederbach - Verbreiterung FR Wiesbaden,DE712,bei Frankfurt-Unterliederbach,A66,,1982,7.8,6.5,reinforced concrete,,2.8,2023,III,15,1,9,8.52598,50.11269
+BR-DE-016305,UF K 803 (Mainzer Landstraße) + Str. bahn/UF K 803 + Str. bahn - FR Gießen,DE712,bei Frankfurt-Griesheim,A5,K 803,1977,52.7,24.5,prestressed concrete,,3.0,2018,IV,6,0,9,8.61105,50.10012
+BR-DE-016306,"UF Geh- u. Radw. + Sulzbach/UF Geh-u. Radw.+Sulzbach, Verbreit. FR Wiesbaden",DE712,bei Frankfurt-Sossenheim,A66,G+R,1972,9.3,11.6,reinforced concrete,,2.7,2024,III,9,0,9,8.5538,50.12287
+BR-DE-016307,UF L 3006 -AS Eschborn-/UF L 3006 - FR Wiesbaden außen (Äste A 648),DE712,bei Frankfurt-Sossenheim,A66,L 3006,1969,16.0,16.4,reinforced concrete,,3.3,2023,III,17,0,9,8.56523,50.12788
+BR-DE-016308,UEF Ast A648-AD Eschborn/UEF Ast A 648 - Brücke,DE712,bei Frankfurt-Sossenheim,A648,A 66,1970,76.6,14.2,prestressed concrete,,3.2,2017,V,2,0,9,8.57317,50.1293
+BR-DE-016309,UEF WW (Flurscheideweg),DE712,bei Frankfurt-Rödelheim,,A 648,1958,49.9,7.6,prestressed concrete,,2.5,2022,V,5,0,9,8.57742,50.12628
+BR-DE-016310,UEF L3440 Westerbachstraße-AS Rödelheim/UEF L 3440 -AS Rödelheim-,DE712,bei Frankfurt-Rödelheim,L3440,A 648,1958,53.9,18.0,prestressed concrete,,3.0,2022,V,21,0,9,8.58027,50.12368
+BR-DE-016311,UEF Ast A 5 -Westkreuz Frankfurt-,DE712,bei Frankfurt-Rödelheim,A5,A 648,1968,152.7,11.5,prestressed concrete,,2.8,2018,III,7,0,9,8.59457,50.11506
+BR-DE-016312,UF Nidda + 2 Gehwege -Westkreuz Frankfurt-/UF Nidda - Parallelfahrb. FR Wiesbaden (Äste A 5),DE712,bei Frankfurt-Rödelheim,A648,Gehweg,1960,79.0,15.7,prestressed concrete,,2.8,2022,IV,12,0,9,8.59564,50.11474
+BR-DE-016313,UF Gemeindestraße(Öserstraße)-Westkreuz Frankfurt/UF G. str. - Ast A 5 FR Frankfurt,DE712,bei Frankfurt-Rödelheim,A5,G,1969,12.6,11.4,prestressed concrete,,2.3,2018,III,25,0,9,8.60094,50.11161
+BR-DE-016314,UEF DB + Geh-u. Radw.(FKE + Denisw.)/UEF DB + G. u. R. - UEF Geh- und Radw.,DE712,bei Frankfurt-Griesheim,,A 5,1977,53.9,4.5,prestressed concrete,,3.0,2018,,12,0,9,8.60491,50.10576
+BR-DE-016315,UF Nidda + 2 Geh-u. Radw.-Westkreuz Frankfurt-/UF Nidda + - FR Kassel,DE712,bei Frankfurt-Rödelheim,A5,G+R,1971,45.5,18.8,prestressed concrete,,2.9,2024,IV,7,0,9,8.59842,50.11547
+BR-DE-016316,UF A648 -Westkreuz Frankfurt-/UEF A 648 - FR Kassel (östl. Parallelfahrstreifen),DE712,bei Frankfurt-Rödelheim,A5,A 648,1971,72.5,11.0,prestressed concrete,,2.5,2018,V,20,0,9,8.59934,50.11406
+BR-DE-016317,UEF DB+Gemeindestraße(Biegweg)/UEF DB + Gemeindestr. - UEF Gemeindestr.,DE712,bei Frankfurt-Rödelheim,,A 648,1969,59.5,16.0,prestressed concrete,,3.0,2022,II,14,0,9,8.60988,50.11532
+BR-DE-016318,UF Katharinenkreisel (vorm. Opelkreisel),DE712,bei Frankfurt-Bockenheim / Kuhwaldsiedlung,A648,A 648 (Ast),1967,175.4,25.4,steel,,3.5,2018,III,35,0,9,8.62902,50.11583
+BR-DE-016319,UF Westerbach,DE712,bei Eschborn,A66,,1970,8.7,56.4,reinforced concrete,,3.0,2024,III,12,0,9,8.5807,50.13189
+BR-DE-016320,UF DB + WW/FR Wiesbaden,DE712,bei Frankfurt-Rödelheim,A66,WiWeg.,1970,32.8,15.8,reinforced concrete,,3.0,2023,III,13,0,9,8.58218,50.13258
+BR-DE-016321,UF L 3005-Nordwestkreuz Frankfurt/FR Frankfurt,DE712,bei Eschborn,A66,L 3005,1969,39.3,23.8,prestressed concrete,,3.0,2018,IV,25,0,9,8.58573,50.13408
+BR-DE-016322,UEF L 3440 (Westerbachstraße)/UEF L 3440 (Westerbachstraße),DE712,bei Frankfurt-Rödelheim,L3440,A 5,1971,54.0,19.1,prestressed concrete,,1.9,2018,I,8,0,9,8.59367,50.12278
+BR-DE-016323,UEF Gemeindestraße(Eschborner Landstraße)/UEF Gemeindestr. (Eschborner Landstraße),DE712,bei Frankfurt-Rödelheim,,A 5,1981,69.0,8.2,prestressed concrete,,2.5,2018,III,7,0,9,8.59006,50.13081
+BR-DE-016324,UEF L3005 (Lorscher Straße) + DB/UEF L3005,DE712,bei Frankfurt-Rödelheim,L3005,A 5,1974,55.8,10.9,prestressed concrete,,2.6,2018,III,42,0,9,8.59009,50.13184
+BR-DE-016325,UF DB + 2 WW/UF DB + 2 WW - FR Wiesbaden,DE712,bei Frankfurt-Rödelheim,A66,WiWeg.,1971,32.6,17.0,prestressed concrete,,3.0,2023,III,2,0,9,8.60468,50.13199
+BR-DE-016326,UEF A66-Nordwestkreuz Frankfurt/FR Wiesbaden,DE712,bei Frankfurt-Rödelheim,A66,A 5,1971,78.7,28.4,prestressed concrete,,3.7,2024,IV,28,0,9,8.5909,50.13485
+BR-DE-016327,UEF WW + DB/Rahmenbauwerk für Geländer,DE712,bei Frankfurt-Praunheim,,A 5,2019,52.3,0.3,steel,,1.1,2020,,13,0,9,8.59529,50.1429
+BR-DE-016328,"UF WW (verl. Ludwig-Landmann-Str.)/UF WW, FR Kassel",DE712,bei Frankfurt-Praunheim,A5,WiWeg.,2008,52.2,25.5,prestressed concrete,restriction for heavy traffic,2.9,2024,IV,18,1,9,8.60036,50.15207
+BR-DE-016329,UEF Ast A5-Nordwestkreuz Frankfurt/UEF Ast A 5 -Nordwestkreuz Frankfurt-,DE712,bei Frankfurt-Rödelheim,A5,A 5 (Ast),1970,29.0,10.5,prestressed concrete,,2.4,2018,IV,6,0,9,8.5878,50.13499
+BR-DE-016330,UF WW/UF WW - Verbreiterung FR Kassel,DE712,bei Niederursel,A5,WiWeg.,1970,6.9,6.4,reinforced concrete,,2.5,2024,V,13,0,9,8.6069,50.16393
+BR-DE-016331,UEF WW,DE712,bei Frankfurt-Kalbach,,A 5,1973,46.8,6.5,prestressed concrete,,3.0,2018,V,15,0,9,8.62399,50.18871
+BR-DE-016332,UF WW/UF WW - Verbreiterung FR Frankfurt,DE712,bei Frankfurt-Kalbach,A5,WiWeg.,1937,7.0,23.9,composite steel and concrete,,2.7,2024,III,9,0,9,8.62937,50.19183
+BR-DE-016333,UF Nidda + WW -Westkreuz Frankfurt-,DE712,bei Frankfurt-Rödelheim,A5,Gehweg,1969,63.5,11.2,prestressed concrete,,3.5,2024,IV,9,0,9,8.59459,50.11442
+BR-DE-016334,UF L3440 (Guerickestraße)/UF L 3440 - FR Wiesbaden,DE712,bei Frankfurt-Rödelheim,A66,L 3440,1971,28.0,17.0,reinforced concrete,,2.5,2023,IV,12,0,9,8.59911,50.1333
+BR-DE-016335,UF WW + Steinbach/UF WW + Steinbach - UF WW Verbreiterung FR Kassel,DE712,bei Frankfurt-Praunheim,A5,WiWeg.,1970,4.8,7.9,reinforced concrete,,2.9,2024,V,17,0,9,8.60254,50.15602
+BR-DE-016336,"UF Lachgraben (vorm. Pfingstborndurchlass)/UF Lachgraben - Verbreit., WW neb. FR Wiesbaden",DE712,bei Frankfurt-Zeilsheim,A66,,1988,4.0,6.1,reinforced concrete,,2.8,2024,III,1,0,9,8.50163,50.10379
+BR-DE-016337,UF Westerbach/UF Westerbach - Verbreiterung FR Gießen,DE712,bei Frankfurt-Rödelheim,A5,,1965,6.9,6.8,reinforced concrete,,2.7,2024,IV,5,0,9,8.59042,50.12852
+BR-DE-016338,UF L 3019 -AS Bonames-/UF L 3019 - FR Oberursel,DE712,bei Frankfurt-Bonames,A661,L 3019,1969,20.3,15.3,prestressed concrete,,3.0,2020,IV,1,0,9,8.65647,50.18405
+BR-DE-016339,UF Gemeindestraße-Unterer Kalbacher Weg/UF Gemeindestr. - FR Oberursel,DE712,bei Frankfurt-Bonames,A661,G,1969,10.8,14.2,reinforced concrete,,2.9,2020,III,0,0,9,8.65522,50.18311
+BR-DE-016340,UF Kalbach + WW/UF Kalbach + WW - FR Oberursel,DE712,bei Frankfurt-Bonames,A661,WiWeg.,1969,16.8,14.2,prestressed concrete,,2.9,2020,III,8,0,9,8.65365,50.18225
+BR-DE-016341,UF Nidda/UF Nidda - FR Oberursel,DE712,bei Bonames,A661,,1971,33.3,16.2,prestressed concrete,,3.0,2020,IV,5,0,9,8.65238,50.17127
+BR-DE-016342,UEF Gemeindestr.(Bonameser Str.),DE712,bei Frankfurt-Eschersheim,,A 661,1972,47.3,10.5,prestressed concrete,,2.0,2020,V,5,0,9,8.65989,50.16904
+BR-DE-016343,UEF DB + Gehweg/UEF DB + Gehweg - Gehweg,DE712,bei Frankfurt-Bonames,,A 661,1972,37.3,2.8,prestressed concrete,,2.8,2020,,0,0,9,8.66309,50.16744
+BR-DE-016344,UEF Gemeindestr. (zur US-Tankstelle),DE712,bei Frankfurt-Praunheim,,A 5,1972,53.3,11.0,prestressed concrete,,2.8,2018,V,15,0,9,8.60087,50.153
+BR-DE-016345,UEF Gemeindestraße (Ben-Gurion-Ring),DE712,bei Frankfurt-Bonames,,A 661,1976,43.8,14.5,prestressed concrete,,2.7,2020,II,2,0,9,8.6576,50.18867
+BR-DE-016346,UF Geh- und Radweg/UF Geh- und Radweg - FR Oberursel,DE712,bei Frankfurt-Bonames,A661,G+R,1971,5.5,15.0,reinforced concrete,,3.0,2020,III,6,0,9,8.65195,50.17143
+BR-DE-016347,UF Geh- und Radweg/UF Geh- und Radweg - FR Oberursel,DE712,bei Frankfurt-Bonames,A661,G+R,1971,5.5,15.5,reinforced concrete,,3.0,2020,III,5,0,9,8.65297,50.17105
+BR-DE-016348,UF Geh- und Radweg-Nordwestkreuz Frankfurt-/UF Geh- und Radweg -Nordwestkreuz Frankfurt-,DE712,bei Frankfurt-Rödelheim,A5,G+R,1969,4.9,10.5,reinforced concrete,,3.0,2024,III,24,0,9,8.58482,50.13515
+BR-DE-016349,UEF L 3019,DE712,bei Frankfurt-Kalbach,L3019,A 5,1974,75.8,12.5,prestressed concrete,,3.0,2018,I,1,0,9,8.61824,50.18391
+BR-DE-016350,UEF Gemeindestraße (Wilhelm-Fay-Straße)/UEF Gemeindestraße,DE712,bei Eschborn,,A 66,1969,47.4,16.0,prestressed concrete,,2.9,2023,II,5,0,9,8.57722,50.13036
+BR-DE-016351,UEF WW (Reifenberger-Str.),DE712,bei Frankfurt-Rödelheim,,A 66,1972,48.8,8.8,prestressed concrete,,2.5,2023,I,5,0,9,8.61066,50.13193
+BR-DE-016352,UEF Geh- und Radweg -AS Ffm.-Höchst-/UEF Geh- und Radweg,DE712,bei Frankfurt-Unterliederbach,,A 66 (Ast),1984,57.5,3.5,reinforced concrete,,2.2,2024,,11,0,9,8.53192,50.11602
+BR-DE-016353,UEF Gemeindestraße-Heerstraße,DE712,bei Frankfurt-Praunheim,,A 5,1971,53.5,10.5,prestressed concrete,,2.3,2018,I,28,0,9,8.59303,50.13878
+BR-DE-016354,UF Ast A 66 -AS Ffm. Höchst-/UF Ast A 66 - FR Wiesbaden,DE712,bei Frankfurt-Unterliederbach,A66,A 66 (Ast),1984,15.6,17.2,reinforced concrete,,2.5,2023,II,23,1,9,8.53114,50.11459
+BR-DE-016355,UF B 8 -AS Ffm-Höchst-/UF B 8 - FR Wiesbaden,DE712,bei Frankfurt-Unterliederbach,A66,B 8,1984,54.3,18.8,prestressed concrete,,2.5,2023,II,24,0,9,8.53326,50.11537
+BR-DE-016356,UF WW/UF WW - Verbreiterung FR Kassel,DE712,bei Frankfurt-Kalbach,A5,WiWeg.,1936,6.8,23.2,reinforced concrete,,3.0,2024,III,8,0,9,8.6339,50.19445
+BR-DE-016357,UEF Ast A 5 -Westkreuz Frankfurt-,DE712,bei Frankfurt-Rödelheim,A5,A 648,2000,58.0,9.5,prestressed concrete,,2.2,2018,III,9,0,9,8.60213,50.11414
+BR-DE-016358,UF Ast A 661 -AS Nieder-Eschbach-/UF Ast A 661 - FR Bad Homburg,DE712,bei Nieder-Eschbach,A661,A 661 (Ast),2003,39.3,21.9,prestressed concrete,,2.2,2020,III,14,1,9,8.65125,50.19582
+BR-DE-016359,UF Nidda -Westkreuz Frankfurt-,DE712,bei Frankfurt-Rödelheim,A5,,1995,48.4,12.1,prestressed concrete,,2.3,2024,III,7,0,9,8.59901,50.11569
+BR-DE-016360,UF Gemeindestr. (Zufahrt zum Kleingartengelände),DE712,bei Rödelheim,A648,G,1989,18.4,13.5,prestressed concrete,,2.5,2022,II,15,0,9,8.61036,50.11606
+BR-DE-016361,UF Urselbach + U-Bahn3 + L3004-Urselbachtalbrücke/UF Urselbach - FR Frankfurt (Darmstadt),DE712,bei Frankfurt-Niederursel,A5,L 3004,2003,332.0,21.7,composite steel and concrete,,2.5,2024,III,20,0,9,8.61107,50.17156
+BR-DE-016362,UEF Äste A 661 (Marie-Curie-Str.) -AS Heddernheim-/UEF Äste A 661 - FR Heddernheim,DE712,bei Frankfurt-Heddernheim,A661,A 661,2002,54.6,9.6,prestressed concrete,,2.0,2020,III,8,0,9,8.64782,50.17757
+BR-DE-016363,UF Main-Kaiserleibrücke/UF Main -Kaiserleibrücke-,DE712,bei Frankfurt-Ostend,A661,waterway,1964,220.0,35.8,steel,,3.0,2022,IV,27,0,9,8.73545,50.11124
+BR-DE-016364,UEF K821 (Berkersheimer Weg)/UEF K 821 (Berkersheimer Weg),DE712,bei Frankfurt-Berkersheim,K821,A 661,1973,51.1,14.8,prestressed concrete,,2.4,2020,V,2,0,9,8.66629,50.16498
+BR-DE-016365,UEF Gehweg/UEF Gehweg - Treppenaufgang FR Bad Homburg,DE712,bei Frankfurt-Eschersheim,,A 661,1973,50.8,2.0,prestressed concrete,,2.5,2020,V,5,0,9,8.6712,50.16181
+BR-DE-016366,UEF L3003-AS Eckenheim/UEF L 3003 - FR Eckenheim - Überbau Nord,DE712,bei Frankfurt-Eckenheim,L3003,A 661,1974,47.0,13.2,prestressed concrete,,3.0,2020,III,21,0,9,8.68033,50.15927
+BR-DE-016367,"UF Gemeindestraße-Kaiserleistraße/UF Gem. str. (Achse 400 bis 710, Ost-Rampe)",DE712,bei Offenbach-Kaiserlei,A661,G,1965,145.2,13.0,prestressed concrete,,2.8,2020,V,4,0,9,8.73429,50.11256
+BR-DE-016368,UEF K 816 + Straßenbahn (Offenbacher Landstr.)/UEF K 816 - FR Oberrad,DE712,bei Frankfurt-Oberrad,K816,A 661,1968,45.8,9.3,prestressed concrete,,3.3,2020,II,18,1,9,8.73964,50.10089
+BR-DE-016369,UEF WW-Forstweg Roter Graben/UEF WW (Forstweg Roter Graben),DE712,bei Frankfurt/Bergen-Enkheim,,A 66,1975,52.8,5.0,prestressed concrete,,2.4,2021,V,0,0,9,8.76975,50.14213
+BR-DE-016370,UEF L 3001 (Vilbeler Landstraße)/UEF L 3001,DE712,bei Frankfurt/Bergen-Enkheim,L3001,A 66,1977,55.7,13.5,prestressed concrete,,3.0,2021,I,1,0,9,8.75883,50.14019
+BR-DE-016371,UEF Gemeindestr.(Wilhelmsbader Weg),DE712,bei Maintal-Bischofsheim,,A 66,1977,73.3,12.2,prestressed concrete,,2.8,2021,,0,0,9,8.77263,50.14268
+BR-DE-016372,UF K 820 Hofhausstraße/FR Frankfurt,DE712,Seckbach,B521,K 820,1971,33.3,17.8,prestressed concrete,,2.5,2022,II,25,0,9,8.71046,50.15
+BR-DE-016373,UEF Gehweg -Heiligenstock-/Treppe - FR Frankfurt,DE712,Seckbach,,B 521,1972,48.2,3.0,prestressed concrete,restriction for heavy traffic,2.8,2025,,1,0,9,8.71719,50.15464
+BR-DE-016374,UEF Ast A 661 -AS Eckenheim-,DE712,bei Frankfurt-Eckenheim,A661,A 661,1975,92.0,14.8,prestressed concrete,,3.0,2020,V,1,0,9,8.67676,50.15989
+BR-DE-016375,UEF Ast L 3003 -AS Eckenheim-,DE712,bei Frankfurt-Eckenheim,L3003,A 661 (Ast),1977,63.1,12.2,prestressed concrete,,3.0,2020,I,1,1,9,8.67713,50.15793
+BR-DE-016376,UF WW -AS Eckenheim-/UF WW - FR L 3003,DE712,bei Frankfurt-Eckenheim,A661,WiWeg.,1974,5.8,9.8,reinforced concrete,,2.7,2020,III,6,0,9,8.68059,50.15802
+BR-DE-016377,UEF WW -AS Eckenheim-,DE712,bei Frankfurt-Preungesheim,,A 661,1977,42.0,6.0,prestressed concrete,,2.7,2020,II,3,0,9,8.68437,50.15901
+BR-DE-016378,UF Gemeindestr.(Franziusstraße),DE712,bei Frankfurt-Ostend,A661,G,1962,22.5,35.8,prestressed concrete,,3.2,2020,V,7,0,9,8.73412,50.11303
+BR-DE-016379,UF Gemeindestr.(Schielestraße)/UF Gem. str. - FR Oberursel außen (Ast A 661),DE712,bei Frankfurt-Ostend,A661,G,1962,11.7,14.6,reinforced concrete,,3.0,2020,III,6,0,9,8.73272,50.1161
+BR-DE-016380,"UF Geh- und Radweg -AS Hanauer Landstraße-/UF Geh- u. Radweg - FR Frankfurt, Fahrbahn Ost",DE712,bei Frankfurt / Ostend,A661,G+R,1965,5.1,15.4,reinforced concrete,,3.0,2020,III,47,0,9,8.73196,50.11763
+BR-DE-016381,UF K820+Ast K819-Homburger Landstraße/UF K 820 + Ast K 819 - FR Bad Homburg,DE712,bei Frankfurt-Preungesheim,A661,K 820,1985,161.6,15.4,prestressed concrete,,2.8,2020,IV,30,0,9,8.68861,50.15926
+BR-DE-016382,UF Gemeindestr. -Preungesheimer Dreieck-/UF Gemeindestr. - A 661,DE712,bei Frankfurt-Preungesheim,A661,G,1982,11.9,36.6,reinforced concrete,,2.4,2020,III,3,0,9,8.6949,50.16003
+BR-DE-016383,UEF Ast A 661 -Preungesheimer Dreieck-/UEF Ast A 661 - Brücke,DE712,bei Frankfurt-Preungesheim,A661,A 661,1992,112.4,11.5,prestressed concrete,,2.4,2020,III,2,0,9,8.69833,50.16014
+BR-DE-016384,UEF Ast A 661 -Preungesheimer Dreieck-,DE712,bei Frankfurt-Preungesheim,A661,A 661,1985,102.7,13.5,prestressed concrete,,2.8,2020,III,7,0,9,8.70241,50.15903
+BR-DE-016385,UF WW (Oberwiesenweg) -Preungesheimer Dreieck-,DE712,bei Frankfurt-Preungesheim,A661,WiWeg.,1985,11.7,29.5,reinforced concrete,,2.4,2020,II,7,0,9,8.70241,50.15903
+BR-DE-016386,UEF K 820(Hofhausstr.)/UEF K 820 - FR Preungesheim,DE712,bei Frankfurt-Preungesheim,K820,A 661,1984,56.6,12.5,prestressed concrete,,3.0,2020,II,4,0,9,8.70487,50.1502
+BR-DE-016387,UEF WW (Marbachweg) -AS Ffm. Seckbach-/UEF WW - Brücke,DE712,bei Frankfurt-Preungesheim,,A 661,1985,91.0,4.5,prestressed concrete,,2.7,2020,,7,0,9,8.70375,50.14641
+BR-DE-016388,UEF B3/B521 Friedberger Landstraße-AS Seckbach-/UEF B 3/B 521 - FR Preungesheim,DE712,bei Frankfurt-Seckbach,B3,A 661,1990,43.2,15.0,prestressed concrete,,2.5,2020,II,32,0,9,8.70466,50.14404
+BR-DE-016389,UF WW -Vilbeler Weg-/FR Frankfurt,DE712,FFM/Berkersheim,B3,WiWeg.,1987,8.4,13.1,reinforced concrete,,2.4,2023,II,0,0,9,8.70449,50.17433
+BR-DE-016390,UEF Gemeindestr. -Heiligenstockweg-,DE712,Frankfurt Main / Berkersheim,,B 3,1987,52.6,10.5,prestressed concrete,,2.4,2023,,0,0,9,8.70322,50.16968
+BR-DE-016391,UEF Äste A 661 -Preungesheimer Dreieck-/UEF Äste A 661 - FR Frankfurt-Preungesheim,DE712,bei Frankfurt-Preungesheim,A661,A 661 (Ast),1990,16.6,15.2,prestressed concrete,,2.5,2020,II,4,1,9,8.70218,50.16118
+BR-DE-016392,UF WW (Oberwiesenweg) -Preungesheimer Dreieck-,DE712,bei Frankfurt-Preungesheim,A661,WiWeg.,1985,10.7,19.6,reinforced concrete,,2.0,2020,II,7,0,9,8.70314,50.15926
+BR-DE-016393,"Hochstraße Ratsweg (AD Erlenbruch + AS Ffm Ost)/UF DB, FR Bad Homburg -AD Erlenbruch-",DE712,bei Frankfurt-Riederwald,A661,A 661 (Ast),1986,278.0,13.8,prestressed concrete,,2.9,2020,IV,28,0,9,8.72896,50.12184
+BR-DE-016394,"Hochstraße Ratsweg (AD Erlenbruch + AS Ffm Ost)/UF B 8, AS Frankfurt/M Ost",DE712,bei Frankfurt-Riederwald,A661,B 8 (Ast),1986,265.2,27.5,prestressed concrete,,2.7,2020,IV,163,0,9,8.73153,50.11833
+BR-DE-016395,UF Kilianstädterstraße -Mainkur-/UF Kilianstädter Straße und DB,DE712,Fechenheim,B8,G,1980,114.0,5.8,prestressed concrete,,3.4,2025,V,2,0,9,8.77186,50.13577
+BR-DE-016396,UEF L 3002 (Seckbacher Landstraße),DE712,bei Frankfurt-Seckbach,L3002,A 661,1994,57.4,13.5,prestressed concrete,,2.9,2020,I,10,0,9,8.71386,50.1377
+BR-DE-016397,UEF Geh- und Radweg (Berger Straße),DE712,bei Frankfurt-Seckbach,,A 661,1994,32.4,4.5,prestressed concrete,,2.8,2020,,14,0,9,8.715,50.13763
+BR-DE-016398,UF WW + Bach -Talbrücke Seckbach-/UF WW + Bach - FR Bad Homburg,DE712,bei Frankfurt-Seckbach,A661,WiWeg.,1992,265.0,22.0,prestressed concrete,,2.7,2020,III,3,0,9,8.72096,50.13655
+BR-DE-016399,UF K 870 + Stadtbahn -Talbrücke Erlenbruch-/UF K 870 + Stadtbahn - FR Bad Homburg,DE712,bei Frankfurt-Riederwald,A661,K 870,2012,195.2,16.1,prestressed concrete,,2.7,2020,III,20,1,9,8.72509,50.12714
+BR-DE-016400,UF Gemeindestr. (Am Riederbruch) -AS Ffm Ost/Nord-/UF Gem. str. - FR Oberursel,DE712,bei Frankfurt-Riederwald,A661,G,1991,28.3,18.2,prestressed concrete,,2.8,2020,III,12,0,9,8.72627,50.12516
+BR-DE-016401,UF Äste A661+B8 Ratsweg+Stadtbahn-AS Ffm Ost-/UF Äste A 661 + B 8 (Ratsweg)+ Str. b. -AS Ffm Ost-,DE712,bei Frankfurt-Riederwald,A661,B 8,1994,170.5,9.5,prestressed concrete,,2.2,2020,III,20,0,9,8.72704,50.12306
+BR-DE-016402,UEF Geh- und Radweg -AS Zeilsheim-,DE712,bei Frankfurt-Zeilsheim,,A 66,1988,66.8,3.5,steel,,2.5,2023,,3,0,9,8.48334,50.09349
+BR-DE-016403,UF WW -AS Zeilsheim-/UF WW - Verbreiterung links,DE712,bei Frankfurt-Zeilsheim,A66,WiWeg.,1989,7.6,7.8,reinforced concrete,,2.2,2023,III,4,0,9,8.488,50.0988
+BR-DE-016404,UF Welschgraben -AS Zeilsheim-/UF Welschgraben - Hauptbauwerk,DE712,bei Frankfurt-Zeilsheim,A66,,1958,2.8,37.9,reinforced concrete,,1.9,2023,II,3,0,9,8.48572,50.0977
+BR-DE-016405,UEF L 3018 -AS Zeilsheim-/UEF L 3018 - FR Zeilsheim,DE712,bei Frankfurt-Zeilsheim,L3018,A 66,1989,56.4,12.4,prestressed concrete,,2.8,2023,III,19,0,9,8.48418,50.09632
+BR-DE-016406,UF Welschgraben (WW seitl. A 66) -AS Zeilsheim-,DE712,bei Frankfurt-Zeilsheim,,,1988,3.0,11.4,reinforced concrete,,1.9,2023,III,3,0,9,8.48573,50.09771
+BR-DE-016407,UEF B 43 -AS Ffm-Flughafen Nord-/UEF B 43 - FR Kelsterbach,DE712,bei Ffm-Flughafen,B43,A 5,1974,70.3,15.2,prestressed concrete,,2.5,2023,II,13,0,9,8.60628,50.05723
+BR-DE-016408,UF B 43 + Ast B 43,DE712,bei Frankfurt/Flughafen,A3,B 43,1969,131.6,10.5,prestressed concrete,,2.7,2019,IV,3,0,9,8.58085,50.05533
+BR-DE-016409,UEF Hochstraße (Bauwerk II),DE712,Ffm-Flughafen,,B 43,1970,82.0,9.6,prestressed concrete,,1.9,2021,,1,0,9,8.57752,50.05497
+BR-DE-016410,UEF Hochstraße (Bauwerk I),DE712,Ffm-Flughafen,,B 43,1970,79.8,10.6,prestressed concrete,,2.5,2021,,4,0,9,8.5639,50.05261
+BR-DE-016411,"UF WW, Schwanheimer Knoten",DE712,Schwanheim,B40,WiWeg.,1972,4.5,40.0,reinforced concrete,,2.6,2020,II,2,0,9,8.5459,50.06969
+BR-DE-016412,UEF Geh- und Radweg/WW (Kirschschneise),DE712,bei Zeppelinheim,,A 5,1977,59.8,4.0,prestressed concrete,,3.3,2024,,9,0,9,8.59729,50.03925
+BR-DE-016413,UEF Gem.-Hochstraße (Abflugring)/UEF Gem.-Hochstraße - Achse A - C,DE712,bei Frankfurt-Flughafen,,A 3,1970,53.6,14.0,prestressed concrete,,3.0,2025,II,7,1,9,8.56386,50.05127
+BR-DE-016414,UEF Gem.-Hochstraße (Abflugring)/UEF Gem. str. (Achse A bis Achse D),DE712,bei Frankfurt-Flughafen,,A 3,1971,76.3,9.1,prestressed concrete,,3.0,2025,V,13,1,9,8.57776,50.05366
+BR-DE-016415,UF Gemeindestr.(Rehbockschneise/Ellis Road)/UF Gem. str. - FR Köln,DE712,bei Frankfurt-Flughafen,A3,G,1994,14.0,33.1,prestressed concrete,,2.8,2019,II,5,1,9,8.59646,50.05326
+BR-DE-016416,UF DB + 2 WW/UF DB + 2 WW - FR Köln Außen,DE712,bei Frankfurt / Flughafen,A3,WiWeg.,1998,26.0,18.2,prestressed concrete,,3.2,2019,IV,6,0,9,8.61612,50.05233
+BR-DE-016417,UEF 2 WW + DB (Mainzer Bahn)/UEF 2 WW + DB - UEF WW Süd,DE712,bei Frankfurt-Schwanheim,,A 5,1977,53.6,5.0,prestressed concrete,,2.7,2024,II,7,0,9,8.61067,50.06657
+BR-DE-016418,UF K 816 (Straßburger Str.) + Stadtbahn/UF K 816 + Stadtbahn - FR Kassel,DE712,bei Frankfurt-Goldstein,A5,K 816,1977,33.0,22.8,prestressed concrete,,2.8,2023,III,6,0,9,8.61586,50.0764
+BR-DE-016419,UF Gemeindestr.(Goldsteinstr.)/UF Gemeindestr. - FR Gießen,DE712,bei Frankfurt-Goldstein,A5,G,1977,16.1,24.2,reinforced concrete,,2.2,2024,III,10,0,9,8.61836,50.08408
+BR-DE-016420,UF Main + K 807 -Europabrücke-/UF Main + K 807 - FR Kassel (Ost),DE712,bei Frankfurt-Griesheim,A5,K 807,1977,307.2,22.7,prestressed concrete,,3.0,2024,III,10,1,9,8.61759,50.08926
+BR-DE-016421,UF Griesheimer Stadtweg/UF - Rampe Ost,DE712,bei Frankfurt-Griesheim,A5,G,1978,43.5,11.4,prestressed concrete,,2.4,2024,III,11,0,9,8.6171,50.09152
+BR-DE-016422,UF DB (Limburger Bahn)/UF DB - FR Kassel,DE712,bei Frankfurt-Griesheim,A5,,1978,118.9,25.8,steel,,3.5,2018,V,7,0,9,8.61613,50.09415
+BR-DE-016423,UF Gemeindestraße (Espenstraße)/UF Gemeindestr. - FR Kassel,DE712,bei Frankfurt-Griesheim,A5,G,1976,23.4,22.7,reinforced concrete,,2.5,2024,IV,11,0,9,8.61465,50.09652
+BR-DE-016424,UF Gelände (ehem ASt A 5) -Frankfurter-Kreuz-,DE712,Ffm-Flughafen,B43,,1978,16.3,35.0,reinforced concrete,,2.2,2021,II,15,0,9,8.60476,50.0574
+BR-DE-016425,UEF WW (Trichterfeldschneise),DE712,bei Frankfurt-Flughafen,,A 5,1977,118.0,3.5,prestressed concrete,,2.5,2019,V,7,0,9,8.60744,50.05955
+BR-DE-016426,UF DB+FORSTWEGE/FR Mainz,DE712,Niederrad,B43,WiWeg.,1979,22.9,14.5,prestressed concrete,,3.0,2021,III,0,0,9,8.61858,50.05591
+BR-DE-016427,UEF WW -Steigschneise-,DE712,Niederrrad,,B 43,1979,49.7,6.0,prestressed concrete,,2.7,2021,,5,0,9,8.63122,50.05537
+BR-DE-016428,UEF AST B43 -AS FFM-SUED-,DE712,Niederrad,B43,B 43,1979,80.5,9.5,prestressed concrete,,2.3,2021,III,3,0,9,8.63829,50.05688
+BR-DE-016429,UF Ast A 3 + B 43 -AS Frankfurt Süd-/UF Ast A 3 + B 43 - FR A 3,DE712,bei Frankfurt-Sachsenhausen,A3,B 43,1979,46.5,11.8,prestressed concrete,,3.0,2019,IV,3,0,9,8.64561,50.05962
+BR-DE-016430,UEF Ast B43 -AS FFM-Süd-,DE712,Niederrad,B43,B 43,1978,47.1,11.5,prestressed concrete,,3.0,2021,III,11,0,9,8.64828,50.06104
+BR-DE-016431,UEF AST B43 -AS FFM-SUED-,DE712,Niederrad,B43,B 43,1979,37.6,11.5,prestressed concrete,,2.8,2021,II,1,0,9,8.64968,50.06265
+BR-DE-016432,UF L3006 -OKRIFTLER STR.-/FR Hochheim,DE712,Sindlingen,B40,L 3006,1976,13.4,18.5,reinforced concrete,,3.0,2020,II,0,0,9,8.51763,50.074
+BR-DE-016433,UF WW + Main -MAINBRUECKE SINDLINGEN-/FR Hochheim,DE712,Sindlingen,B40,WiWeg.,1977,322.0,18.2,prestressed concrete,,3.0,2020,II,0,0,9,8.52299,50.07542
+BR-DE-016434,UEF B40 -AS SINDLINGEN-,DE712,Sindlingen,B40,B 40,1977,51.8,14.8,prestressed concrete,,2.8,2020,III,5,0,9,8.50698,50.0755
+BR-DE-016435,UEF Gemeindestraße (ehem. L 3265),DE712,Sindlingen,,B 40,1976,50.3,13.5,prestressed concrete,,2.9,2020,,2,0,9,8.50337,50.07761
+BR-DE-016436,UF AST B40 -Schwanheimer Knoten-,DE712,Schwanheim,B40,B 40 (Ast),1974,160.1,13.8,prestressed concrete,,2.4,2020,I,2,0,9,8.54341,50.07295
+BR-DE-016437,UEF AST B40 -Schwanheimer Knoten-,DE712,Schwanheim,B40,B 40 (Ast),1979,160.7,11.5,prestressed concrete,,3.0,2020,I,1,0,9,8.54233,50.07457
+BR-DE-016438,UEF K813 -Schwanheimer Knoten-,DE712,Schwanheim,K162,B 40 (Ast),1978,72.6,13.8,prestressed concrete,,2.9,2020,I,1,0,9,8.54119,50.07532
+BR-DE-016439,UEF AST B 40 -Schwanheimer Knoten-/-Brücke-,DE712,Kelsterbach,B40,B 40,1978,214.0,11.5,prestressed concrete,,2.7,2020,I,1,0,9,8.53945,50.07636
+BR-DE-016440,UF K813 + B40 -Schwanheimer Knoten-/FR Schwanheim,DE712,Schwanheim,B40,B 40,1979,62.4,15.2,prestressed concrete,,2.7,2020,III,4,0,9,8.54357,50.0763
+BR-DE-016441,UEF Ast B40 -Schwanheimer Knoten-,DE712,Schwanheim,B40,B 40,1978,171.3,11.5,prestressed concrete,,2.7,2020,IV,3,0,9,8.54502,50.07647
+BR-DE-016442,UF AST B40 -Schwanheimer Knoten-,DE712,Schwanheim,B40,B 40 (Ast),1980,76.5,11.8,prestressed concrete,,2.5,2020,III,1,0,9,8.54589,50.076
+BR-DE-016443,UEF K813 -Schwanheimer Knoten-,DE712,Schwanheim,K813,B 40,1979,143.4,13.8,prestressed concrete,,3.0,2020,I,1,0,9,8.54687,50.07687
+BR-DE-016444,UF Rad- und Gehweg -Schwanheimer Knoten-,DE712,Schwanheim,B40,G+R,1978,3.4,16.2,reinforced concrete,,1.7,2020,II,1,0,9,8.54293,50.07516
+BR-DE-016445,UEF WW -Heuweg bzw Diezelschneise-,DE712,Schwanheim,,B 40,1988,59.0,4.5,prestressed concrete,,2.0,2025,,2,0,9,8.56023,50.08141
+BR-DE-016446,UEF K813,DE712,Schwanheim,K813,B 40,1989,42.8,6.0,prestressed concrete,,2.4,2025,II,1,0,9,8.56753,50.08616
+BR-DE-016447,"UF Kreisel Unterschweinstiege (ehem K 804)/FR Mainz, Raunheim",DE712,Ffm-Flughafen,B43,G,1978,150.0,14.7,prestressed concrete,,2.9,2021,V,24,0,9,8.5872,50.05678
+BR-DE-016448,UEF Gemeindestraße -Ellis Road-,DE712,Ffm-Flughafen,,B 43,1978,48.2,12.2,prestressed concrete,,2.4,2021,,7,0,9,8.59657,50.058
+BR-DE-016449,UF Zufahrt THE SQUAIRE Parking Frankfurt/FR Kelsterbach,DE712,Ffm-Flughafen,B43,Sonstige Straße,1972,10.2,14.5,reinforced concrete,,2.0,2021,II,4,0,9,8.56404,50.05263
+BR-DE-016450,UEF Äste B43+WW Steigschneise-AS Frankfurt Süd-/UEF Äste B 43 + WW(Steigschn.) -AS Frankfurt Süd-,DE712,bei Frankfurt-Sachsenhausen,B43,A 3,1982,70.6,17.6,prestressed concrete,,2.8,2019,III,5,0,9,8.63998,50.0563
+BR-DE-016451,UF Ast A 3 -Frankfurter-Kreuz-/UF Ast A 3 - FR Kassel,DE712,bei Frankfurt-Flughafen,A3,A 3 (Ast),1990,51.0,15.0,prestressed concrete,,2.5,2019,III,7,0,9,8.60604,50.05503
+BR-DE-016452,UF Wildwechselweg,DE712,Niederrad,B43,WiWeg.,1990,3.5,33.6,reinforced concrete,,2.4,2021,II,0,0,9,8.61095,50.0567
+BR-DE-016453,UEF WW (Mörfelder Schneise),DE712,bei Frankfurt-Sachsenhausen,,A 3,1990,87.3,6.0,prestressed concrete,,3.0,2019,II,10,0,9,8.65478,50.06032
+BR-DE-016454,UF Gehweg Steigenberger,DE712,Ffm-Flughafen,B43,Gehweg,1994,5.0,17.5,reinforced concrete,,1.9,2021,II,13,0,9,8.58833,50.05676
+BR-DE-016455,UF K 804 -Kapitän Lehmann Str./AS Flughafen West/UF K 804 - Ast A 3 FR Kelsterbach (B43),DE712,bei Frankfurt/Flughafen,A3,G,1994,62.8,14.5,prestressed concrete,,2.7,2019,III,19,0,9,8.58587,50.05383
+BR-DE-016456,UF WW -AS Flughafen-,DE712,bei Frankfurt / Flughafen,A3,WiWeg.,1994,6.5,11.5,reinforced concrete,,2.7,2025,II,13,0,9,8.58463,50.05432
+BR-DE-016457,UF Ast A 3 -AS Flughafen-,DE712,bei Frankfurt / Flughafen,A3,K 823 (Ast),1994,10.8,71.1,reinforced concrete,,2.5,2019,II,20,1,9,8.59269,50.05322
+BR-DE-016458,UF Gemeindestr.(Hugo-Eckener-Ring),DE712,bei Frankfurt / Flughafen,A3,G,1994,10.6,57.8,reinforced concrete,,2.3,2019,II,18,1,9,8.59215,50.05306
+BR-DE-016461,UF A 5 -Frankfurter Kreuz-/UF A 5 - FR Köln außen,DE712,bei Frankfurt-Flughafen,A3,A 5,1998,100.2,15.0,prestressed concrete,,3.3,2019,III,23,0,9,8.60416,50.05297
+BR-DE-016462,UF Ast A 3 -Frankfurter Kreuz-,DE712,bei Frankfurt-Flughafen,A3,A 3 (Ast),1996,30.4,11.0,prestressed concrete,,2.3,2019,III,8,0,9,8.60698,50.0533
+BR-DE-016463,UF Ast A 3 -Frankfurter Kreuz- (Rampe 22),DE712,bei Frankfurt-Flughafen,A3,A 3 (Ast),1999,41.2,8.8,prestressed concrete,,2.5,2019,II,4,1,9,8.6041,50.05125
+BR-DE-016464,UF Ast A 3 -Frankfurter Kreuz-,DE712,bei Frankfurt-Flughafen,A3,A 3 (Ast),1998,31.7,11.0,prestressed concrete,,2.3,2019,III,9,0,9,8.60126,50.05251
+BR-DE-016465,UF Ast A 3 -Frankfurter Kreuz-,DE712,bei Frankfurt-Flughafen,A3,A 3 (Ast),1997,28.0,12.0,prestressed concrete,,2.3,2019,III,7,0,9,8.60412,50.05504
+BR-DE-016466,UEF Ast A 5,DE712,bei Frankfurt-Flughafen,A5,A 3 (Ast),1997,59.4,11.0,prestressed concrete,,2.5,2019,III,8,0,9,8.60498,50.05618
+BR-DE-016467,UF K807 + Main + K808 - Mainbrücke Schwanheim-/Überbau FR Schwanheim/Kelsterbach,DE712,Ffm-Schwanheim,B40,K 807,1963,489.0,14.5,steel,restriction for heavy traffic,3.0,2019,V,3,0,9,8.57399,50.09208
+BR-DE-016468,UF Rad- und Gehweg,DE712,Ffm-Nied,B40,G+R,1979,13.3,10.5,reinforced concrete,,1.8,2025,II,2,0,9,8.57039,50.08869
+BR-DE-016469,UF Rad- und Gehweg,DE712,Ffm-Nied,B40,G+R,1962,6.8,10.0,reinforced concrete,,1.4,2025,II,2,0,9,8.57077,50.08886
+BR-DE-016470,UF Rad- und Gehweg,DE712,Ffm-Nied,B40,G+R,1963,7.1,10.0,reinforced concrete,,1.9,2025,II,2,0,9,8.57827,50.09481
+BR-DE-016471,UF Rad- und Gehweg,DE712,Ffm-Nied,B40,G+R,1963,6.4,10.0,reinforced concrete,,1.9,2022,II,2,0,9,8.57776,50.09552
+BR-DE-016472,UF Rad- und Gehweg,DE712,Ffm-Nied,B40,G+R,1985,5.5,11.2,reinforced concrete,,2.0,2019,II,2,0,9,8.57875,50.09544
+BR-DE-016473,UF Rad- und Gehweg,DE712,Ffm-Nied,B40,G+R,1985,6.0,11.4,reinforced concrete,,1.7,2019,II,3,0,9,8.57835,50.09593
+BR-DE-016474,UEF Flughafenabfahrt/Achse 1/10 bis 2/20,DE712,Frankfurt Main/Flughafen,,B 43 (Ast),1998,66.6,11.1,prestressed concrete,,2.5,2021,,8,0,9,8.57816,50.05447
+BR-DE-016475,UEF Äste B 44 -AS Frankfurt Süd-/UEF Äste B 44 - FR Zeppelinheim,DE712,bei Frankfurt-Sachsenhausen,B44,A 3,2004,66.9,11.7,prestressed concrete,restriction for heavy traffic,2.5,2019,II,16,0,9,8.64827,50.05865
+BR-DE-016476,UEF Otto-Fleck-Schneise,DE712,Niederrad,,B 43,2003,87.0,12.2,reinforced concrete,,2.0,2021,,3,0,9,8.65093,50.0654
+BR-DE-016477,UF Leunastraße/Brücke Achse 15 bis 17,DE712,Schwanheim,B40,G,2006,9.5,27.2,reinforced concrete,restriction for heavy traffic,1.7,2025,II,1,0,9,8.55528,50.08007
+BR-DE-016478,UF Entwässerungssystem/UF Entwässerungssystem - Kanal,DE712,bei Frankfurt / Flughafen,,,2001,2.0,10.0,reinforced concrete,,1.8,2019,,9,0,9,8.59733,50.03902
+BR-DE-016479,UF Entwässerungssystem/UF Entwässerungssystem - Kanal,DE712,bei Frankfurt / Flughafen,,,2001,2.4,10.0,reinforced concrete,,2.0,2019,,20,0,9,8.58612,50.05366
+BR-DE-016480,UF Entwässerungssystem/UF Entwässerungssystem - Kanal,DE712,bei Frankfurt / Flughafen,,,2001,2.4,10.0,reinforced concrete,,2.5,2018,,7,0,9,8.60578,50.05728
+BR-DE-016481,UF Gemeindstr. + Straßenbahn/UF Gemeindestr. + Straßenbahn - FR Köln,DE712,bei Neu-Isenburg,A3,G,1992,39.8,22.5,prestressed concrete,,2.8,2019,III,7,1,9,8.69486,50.06126
+BR-DE-016482,UEF WW -Kesselbruchschneise-,DE712,Ffm-Oberrad,,B 3,1970,68.4,9.0,prestressed concrete,,2.7,2023,III,0,0,9,8.71801,50.07523
+BR-DE-016483,UEF WW -Scheerwaldschneise-,DE712,Ffm-Oberrad,,B 3,1970,64.6,5.0,prestressed concrete,restriction for heavy traffic,2.3,2023,,1,0,9,8.71068,50.07877
+BR-DE-016484,UF L 3317 (Isenburger Schneise)/UF L 3317 - FR Köln,DE712,bei Neu-Isenburg,A3,L 3317,1992,26.7,22.5,prestressed concrete,,2.5,2019,III,11,0,9,8.69058,50.06123
+BR-DE-016485,UEF Äste A 661 -AS Offenbach Taunusring-,DE712,bei Frankfurt-Oberrad,A661,A 661,1968,48.8,14.8,prestressed concrete,,2.3,2020,IV,14,0,9,8.74079,50.09641
+BR-DE-016486,UF WW + DB (Main-Neckar-Bahn)/UF WW + DB - FR Köln,DE712,bei Frankfurt-Sachsenhausen,A3,WiWeg.,1992,40.3,22.5,prestressed concrete,,2.8,2019,III,8,0,9,8.66673,50.06115
+BR-DE-016487,UF WW (Stresemannallee)/UF WW - FR Köln,DE712,bei Frankfurt-Sachsenhausen,A3,WiWeg.,1991,11.9,22.5,reinforced concrete,,2.5,2019,II,4,1,9,8.67018,50.06122
+BR-DE-016488,UEF Geh- und Radweg (Korsoweg),DE712,bei Neu-Isenburg,,A 3,1987,71.0,3.0,prestressed concrete,,2.8,2019,,11,0,9,8.67992,50.06126
+BR-DE-016489,UF Gemeindestr. (Hugenotten Allee)/UF Gemeindestr. - FR Köln,DE712,bei Neu-Isenburg,A3,G,1991,19.7,22.5,prestressed concrete,,2.4,2019,II,9,0,9,8.68854,50.06122
+BR-DE-016490,UF Luderbach/UF Luderbach - Verbreiterung FR Köln,DE712,bei Neu-Isenburg,A3,,1974,3.6,6.6,reinforced concrete,,2.8,2025,III,6,1,9,8.6961,50.06129
+BR-DE-016491,UEF Gemeindestraße (Tellerweg),DE712,bei Frankfurt-Oberrad,,A 661,1972,49.4,6.5,prestressed concrete,,2.7,2020,II,5,0,9,8.73988,50.09241
+BR-DE-016492,UF Geh- und Radweg -AS OF-Taunusring-,DE712,bei Frankfurt-Oberrad,A661,G+R,1967,4.5,37.5,reinforced concrete,,2.3,2020,III,6,0,9,8.74298,50.09568
+BR-DE-016493,UEF WW (Kesselbruchschneise/Försterwiesenweg),DE712,bei Neu-Isenburg,,A 3,1989,58.0,8.0,prestressed concrete,,3.0,2019,I,35,0,9,8.70809,50.0627
+BR-DE-016494,spoorbrug Niederrad,DE712,,,waterway,,,,,,,,,0,0,9,8.63109,50.08919
+BR-DE-016495,Friedensbrücke,DE712,,,waterway,,,,,,,,,37,0,9,8.66689,50.10092
+BR-DE-016496,voetbrug Holbein,DE712,,,waterway,,,,,,,,,1,0,9,8.67195,50.10395
+BR-DE-016497,Untermainbrücke,DE712,,,waterway,,,,,,,,,16,1,9,8.6768,50.10637
+BR-DE-016498,Ignatz Bubis Brücke,DE712,,,waterway,,,,,,,,,9,0,9,8.69272,50.10791
+BR-DE-016499,oude brug Frankfurt,DE712,,,waterway,,,,,,,,,9,0,9,8.68766,50.10863
+BR-DE-016500,voetbrug Eiserner Steg,DE712,,,waterway,,,,,,,,,13,0,9,8.68208,50.10824
+BR-DE-016501,Flösserbrücke,DE712,,,waterway,,,,,,,,,9,0,9,8.69482,50.10761
+BR-DE-016502,voetbrug Arthur von Weinberg,DE712,,,waterway,,,,,,,,,1,0,9,8.77091,50.12522
+BR-DE-016503,spoorbrug Niederrad,DE712,,,waterway,,,,,,,,,2,0,9,8.63127,50.08922
+BR-DE-016504,Carl Ulrich Brücke,DE712,,,waterway,,,,,,,,,9,0,9,8.7583,50.11251
+BR-DE-016505,spoorbrug Main-Neckar,DE712,,,waterway,,,,,,,,,0,0,9,8.65371,50.09577
+BR-DE-016506,voetbrug sluis Offenbach,DE712,,,waterway,,,,,,,,,2,0,9,8.72671,50.10791
+BR-DE-016507,Leunabrücke,DE712,,,waterway,,,,,,,,,3,0,9,8.54513,50.09486
+BR-DE-016508,Fabrieksbrug Höchst II,DE712,,,waterway,,,,,,,,,0,0,9,8.53522,50.0895
+BR-DE-016509,fabrieksbrug Höchst I,DE712,,,waterway,,,,,,,,,0,0,9,8.52299,50.0806
+BR-DE-016510,spoorbrug Deutschherrn,DE712,,,waterway,,,,,,,,,0,0,9,8.70538,50.10676
+BR-DE-016511,UF Gemeindestraße-Kaiserleistraße/UF Gem. str. (Achse 100 bis 400),DE713,bei Offenbach-Kaiserlei,A661,G,1965,145.2,24.5,prestressed concrete,,2.9,2020,V,8,1,9,8.73742,50.10841
+BR-DE-016512,UF Äste B 43(Strahlenberg Kreisel)-AS OF-Kaiserlei/UF Äste B 43 - FR Oberursel,DE713,bei Offenbach-Kaiserlei,A661,B 43 (Ast),1972,400.4,12.2,prestressed concrete,,2.5,2020,V,31,0,9,8.73846,50.1055
+BR-DE-016513,UEF Fußweg,DE713,Offenbach,,B 3 (Ast),1960,28.0,3.6,steel,restriction for heavy traffic,2.9,2023,V,11,0,9,8.73196,50.06993
+BR-DE-016514,UEF B 459 -Offenbacher Kreuz-/UEF B 459 - FR Sprendlingen Achse 9-7,DE713,bei Neu-Isenburg,B459,A 3,1956,43.2,14.3,reinforced concrete,,2.7,2019,III,5,0,9,8.7304,50.06449
+BR-DE-016515,"UEF A 661 -Offenbacher Kreuz-/UEF A 661 - FR Frankfurt außen, östl. Parallelsp.",DE713,bei Neu-Isenburg,A3,A 3,1974,70.4,11.4,prestressed concrete,,3.2,2019,IV,37,1,9,8.72703,50.06464
+BR-DE-016516,UF Äste B 3 -Offenbacher Kreuz-/UF Äste B 3 - FR Bad Homburg,DE713,bei Offenbach-Lauterborn,A661,B 3,1974,34.0,11.5,prestressed concrete,,3.0,2020,III,11,1,9,8.7308,50.07025
+BR-DE-016517,UEF AST B448 - Südtangente/FR Mühlheim,DE713,OF-Bieber,B448,B 448 (Ast),1973,49.4,15.5,prestressed concrete,,2.9,2019,III,3,0,9,8.80618,50.09777
+BR-DE-016518,UEF Dietesheimer Straße,DE713,Offenbach / Bieber,,B 448,1973,41.4,8.5,prestressed concrete,,1.9,2018,II,2,0,9,8.81277,50.09509
+BR-DE-016519,UEF Würzburgerstraße,DE713,OF-Bieber,,B 448,1973,45.7,6.5,prestressed concrete,,1.9,2019,II,0,0,9,8.82149,50.09024
+BR-DE-016520,UF Bieberbach,DE713,OF-Bieber,B448,,1973,6.8,27.0,reinforced concrete,,2.0,2019,II,1,0,9,8.81362,50.09468
+BR-DE-016521,UF Wildhofbach/UF Wildhofbach - Verbreiterung FR Köln,DE713,bei Heusenstamm,A3,,1955,2.8,30.2,reinforced concrete,,2.1,2025,III,3,0,9,8.77862,50.0674
+BR-DE-016522,UF Hainbach/UF Hainbach - Verbreiterung FR Köln,DE713,bei Neu-Isenburg,A3,,1979,3.7,3.7,reinforced concrete,,2.5,2019,III,13,0,9,8.75906,50.06601
+BR-DE-016523,UEF Ast A 661 -Offenbacher Kreuz-,DE713,bei Offenbach-Lauterborn,A661,A 3 (Ast),1974,115.2,14.5,prestressed concrete,,3.0,2019,IV,6,0,9,8.7288,50.06894
+BR-DE-016524,UEF Ast A 661 -Offenbacher Kreuz-,DE713,bei Offenbach/Lauterborn,A661,A 3 (Ast),1974,77.5,14.5,prestressed concrete,,3.0,2020,IV,11,1,9,8.72941,50.06966
+BR-DE-016525,UEF Ast A 661 -Offenbacher Kreuz-,DE713,bei Offenbach,A661,A 661,1974,295.0,14.5,prestressed concrete,,3.0,2020,IV,4,0,9,8.72866,50.07047
+BR-DE-016526,UF WW (Wendelsweg)/UF WW - FR Offenbach,DE713,bei Offenbach-Lauterborn,A661,WiWeg.,1972,7.0,18.5,reinforced concrete,,2.5,2020,III,10,0,9,8.7337,50.07381
+BR-DE-016527,UEF Gehweg (Jägersteg)/UEF Gehweg - Treppenanlage in Achse A,DE713,bei Frankfurt-Oberrad,,A 661,1972,46.8,2.0,prestressed concrete,,2.7,2020,V,4,0,9,8.73671,50.08123
+BR-DE-016528,UF WW (Buchrainweg)/UF WW - FR Offenbach,DE713,bei Offenbach-Lauterborn,A661,WiWeg.,1973,9.2,18.5,reinforced concrete,,2.9,2020,III,1,0,9,8.73694,50.08407
+BR-DE-016529,UF DB/FR Bieber,DE713,Offenbach / Bieber,B448,,1974,23.0,16.2,prestressed concrete,,3.0,2020,II,2,0,9,8.80373,50.09663
+BR-DE-016530,UF DB/FR Mühlheim,DE713,Offenbach / Bieber,B448,,1974,23.0,15.5,prestressed concrete,,2.3,2020,II,2,0,9,8.81052,50.09611
+BR-DE-016531,UEF Rad- und Gehweg,DE713,OF-Bieber,,B 448 (Ast),1976,47.8,3.0,prestressed concrete,restriction for heavy traffic,2.7,2019,,4,0,9,8.80161,50.0948
+BR-DE-016532,UEF Fußweg -Deisfeldschneise-,DE713,Offenbach,,B 3,1972,109.8,2.5,prestressed concrete,,2.4,2023,,1,0,9,8.72549,50.07209
+BR-DE-016533,UEF WW (Ostschneise),DE713,bei Gravenbruch,,A 3,2006,73.0,6.0,prestressed concrete,restriction for heavy traffic,1.9,2019,,18,0,9,8.75354,50.06538
+BR-DE-016534,UEF L 3001,DE713,bei Offenbach,L3001,A 3,2008,64.5,13.2,prestressed concrete,,2.0,2019,I,15,0,9,8.76853,50.06698
+BR-DE-016535,UEF L 3405,DE713,bei Heusenstamm,L3405,A 3,2013,52.2,13.3,prestressed concrete,restriction for heavy traffic,1.7,2019,I,10,0,9,8.78906,50.06755
+BR-DE-016536,UEF AST A3 -AS Offenbach-,DE713,Neu-Isenburg,A3,A 3,2022,89.2,16.6,reinforced concrete,,2.2,2022,I,5,0,9,8.74089,50.06424
+BR-DE-016537,UF DB (an der Eisernen Hand),DE714,Taunusstein / Hahn,B54,,1956,27.0,15.6,reinforced concrete,,3.0,2023,II,3,0,9,8.16896,50.12265
+BR-DE-016538,UF K647,DE714,bei Naurod,B455,K 647,1968,35.4,19.0,prestressed concrete,,2.4,2021,II,6,0,9,8.29294,50.12985
+BR-DE-016539,Talbrücke Naurod,DE714,bei Naurod,B455,,1969,90.0,14.0,prestressed concrete,,3.0,2021,II,1,0,9,8.29376,50.13942
+BR-DE-016540,UF Gemeindestraße,DE714,bei Naurod,B455,G,1968,116.0,14.0,prestressed concrete,,2.4,2021,I,1,0,9,8.30456,50.13939
+BR-DE-016541,UF L3018/UF L3018 - Verbreiterung FR Köln,DE714,bei Medenbach,A3,L 3018,1968,20.6,7.0,reinforced concrete,,2.5,2019,III,3,0,9,8.34863,50.10323
+BR-DE-016542,UF WW (Waldweg)/UF WW - Verbreiterung FR Köln,DE714,bei Medenbach,A3,WiWeg.,1937,7.3,23.0,reinforced concrete,,2.9,2019,III,3,0,9,8.34344,50.11252
+BR-DE-016543,UF WW/UF WW - Alter Teil,DE714,bei Wiesbaden-Auringen,A3,WiWeg.,1937,7.0,37.0,reinforced concrete,,2.7,2019,III,11,0,9,8.34108,50.12335
+BR-DE-016544,UF Bach/UF Bach - Verbreiterung FR Köln,DE714,bei Wiesbaden-Auringen,A3,,1937,2.6,59.7,reinforced concrete,,2.3,2019,III,7,0,9,8.34122,50.12222
+BR-DE-016545,UF Main -Mainbrücke Kostheim-/(UF Main - Tbw Flussbrücke),DE714,bei Kostheim,B43,G+R,1986,181.5,16.1,steel,,2.9,2025,V,0,0,9,8.31069,49.99904
+BR-DE-016546,UF DB/FR Kastell,DE714,bei Mainz-Kastel,B455,,1969,12.3,17.2,reinforced concrete,,2.5,2021,II,11,0,9,8.29359,50.02989
+BR-DE-016547,UEF L 3441 -AS WI-Frauenstein-,DE714,bei Wiesbaden-Schierstein,L3441,A 66,1967,47.0,16.5,prestressed concrete,,2.9,2024,I,3,0,9,8.18009,50.04968
+BR-DE-016548,UEF Gemeindestr.(Freudenbergstraße),DE714,bei Wiesbaden-Schierstein,,A 66,1968,29.0,14.8,prestressed concrete,,3.0,2024,II,2,0,9,8.19801,50.05187
+BR-DE-016549,UEF K 645 (Saarstraße),DE714,bei Wiesbaden-Schierstein,K645,A 66,1967,70.3,13.0,prestressed concrete,,2.9,2024,I,1,0,9,8.20644,50.0528
+BR-DE-016550,UEF K 655 (Erich-Ollenhauer-Str.),DE714,bei Wiesbaden-Biebrich,K655,A 66,1963,31.5,17.5,prestressed concrete,,2.5,2024,V,20,0,9,8.2321,50.0519
+BR-DE-016551,UF Gemeindestr.(Gabelsbornstraße)/UF Gemeindestr. - FR Wiesbaden,DE714,bei Wiesbaden-Biebrich,A66,G,1961,14.2,15.6,reinforced concrete,,2.4,2024,III,13,0,9,8.23843,50.05254
+BR-DE-016552,UEF K 643 -AS Wiesbaden-Biebrich-,DE714,bei Wiesbaden-Biebrich,K643,A 66,1960,30.4,36.2,prestressed concrete,,2.8,2024,V,55,0,9,8.24262,50.05251
+BR-DE-016553,UEF Gemeindestr.(Am hohen Stein)/UEF Gemeindestr. (Am hohen Stein),DE714,bei Wiesbaden-Biebrich,,A 66,1962,46.5,9.0,prestressed concrete,,3.0,2024,V,7,0,9,8.24836,50.05216
+BR-DE-016554,UF WW/UF WW - FR Wiesbaden,DE714,bei Wiesbaden-Erbenheim,A66,WiWeg.,1967,6.2,14.2,reinforced concrete,,2.7,2023,III,8,0,9,8.28093,50.05116
+BR-DE-016555,UEF B263-AS WI-Mainzer Strasse/UEF B263,DE714,bei Wiesbaden-Biebrich,B263,A 66 (Ast),1968,45.4,14.2,prestressed concrete,,2.3,2024,III,2,0,9,8.25655,50.05132
+BR-DE-016556,UF Dyckerhoff-Förderband/UF Förderband - FR Wiesbaden Mainzer Str.,DE714,bei Mainz-Amöneburg,A671,,1966,9.3,14.0,reinforced concrete,,2.0,2020,III,0,0,9,8.26442,50.03557
+BR-DE-016557,UEF WW (Theuerbornpfad),DE714,bei Mainz-Amöneburg,,A 671,1967,42.0,6.5,prestressed concrete,,2.8,2020,II,2,0,9,8.27427,50.03345
+BR-DE-016558,UEF WW Anna-Birle-Straße(ehem. Petersweg)/UEF WW,DE714,bei Wiesbaden-Biebrich,,A 671,1969,125.0,12.0,prestressed concrete,,2.8,2020,I,2,0,9,8.28352,50.0327
+BR-DE-016559,UF WW (Schmalweg)/UF WW - FR Wiesbaden Mainzer Str.,DE714,bei Mainz-Kastel,A671,WiWeg.,1966,7.8,14.2,reinforced concrete,,1.8,2020,III,4,0,9,8.30422,50.02787
+BR-DE-016560,UEF WW (Holzweg),DE714,bei Hochheim,,A 671,1966,43.7,5.5,prestressed concrete,,2.7,2020,V,4,0,9,8.31364,50.02587
+BR-DE-016561,UEF WW (Steinern Straße),DE714,bei Hochheim,,A 671,1966,53.9,8.5,prestressed concrete,,2.8,2020,V,2,0,9,8.32425,50.02468
+BR-DE-016562,UF Gemeindestr.(Grundweg)/UF Gemeindestr. - FR Wiesbaden (Rheingau),DE714,bei Wiesbaden-Biebrich,A66,G,1961,15.4,14.1,reinforced concrete,,2.5,2024,III,12,1,9,8.23715,50.05244
+BR-DE-016563,UF WW + Mosbach/UF WW + Mosbach - UF WW FR Wiesbaden (Rheingau),DE714,bei Wiesbaden-Biebrich,A66,WiWeg.,1961,6.6,14.4,reinforced concrete,,2.2,2023,III,10,1,9,8.23557,50.05228
+BR-DE-016564,UF Gemeindestr. (Alte Schmelze)/UF Gem. str. - FR Wiesbaden u. Mainz,DE714,bei Wiesbaden-Schierstein,A643,G,1961,12.9,22.8,reinforced concrete,,2.8,2019,V,13,0,9,8.21316,50.04848
+BR-DE-016565,UF L3482-AS Äppelallee-/UF L 3482 -AS Äppelallee-,DE714,bei Wiesbaden-Schierstein,A643,L 3482,1961,24.9,28.1,prestressed concrete,,2.2,2019,V,12,0,9,8.21317,50.04408
+BR-DE-016566,UF B263 AS WI-Mainzer Straße,DE714,bei Wiesbaden-Biebrich,B263,A 66 (Ast),1968,41.8,14.2,prestressed concrete,,2.8,2024,III,12,0,9,8.25704,50.05321
+BR-DE-016567,UEF Gehweg Am Fort Biehler,DE714,Wiesbaden / Erbenheim,,B 455,1980,96.0,2.8,prestressed concrete,restriction for heavy traffic,3.0,2021,,0,0,9,8.29783,50.03821
+BR-DE-016568,UEF K634/UEF K 634,DE714,bei Erbenheim,K634,B 455,1978,47.4,13.2,prestressed concrete,,2.3,2021,II,3,0,9,8.2981,50.04426
+BR-DE-016569,UEF B 455 + Äste A 66 -AS WI-Erbenheim-/UEF B 455 + Äste A 66 - FR Wiesbaden,DE714,bei Wiesbaden-Erbenheim,B455,A 66,1977,76.4,14.8,prestressed concrete,,3.0,2024,III,17,0,9,8.29276,50.0499
+BR-DE-016570,UEF Ast A 66 -AS WI-Erbenheim-/UEF Ast A 66,DE714,bei Wiesbaden-Erbenheim,A66,A 66,1977,51.2,11.5,prestressed concrete,,2.5,2024,IV,3,0,9,8.28987,50.05001
+BR-DE-016571,UF Wäschbach -AS WI-Erbenheim-/UF Wäschbach,DE714,bei Wiesbaden-Erbenheim,A66,,1977,4.1,64.9,reinforced concrete,,2.0,2023,III,10,0,9,8.28978,50.05054
+BR-DE-016572,UF Wäschbach,DE714,bei Erbenheim,B455,,1977,5.0,63.9,reinforced concrete,,2.2,2021,II,12,0,9,8.2922,50.05039
+BR-DE-016573,UF Wäschbach -AS WI-Erbenheim-/UF Wäschbach,DE714,bei Wiesbaden-Erbenheim,A66,,1977,4.1,60.9,reinforced concrete,,1.9,2023,III,15,0,9,8.29513,50.0504
+BR-DE-016574,UEF Wi-Weg,DE714,bei Erbenheim,,B 455,1979,43.0,6.0,prestressed concrete,,2.2,2021,II,24,0,9,8.29031,50.05197
+BR-DE-016575,UEF Wi-Weg,DE714,bei Erbenheim,,B 455,1978,41.8,6.0,prestressed concrete,,2.8,2021,II,10,0,9,8.288,50.05442
+BR-DE-016576,UEF AST B 455,DE714,bei Erbenheim,B455,B 455,1978,46.8,12.0,prestressed concrete,,2.7,2021,III,5,0,9,8.28671,50.05657
+BR-DE-016577,UF Geh- und Radweg,DE714,bei Erbenheim,B455,G+R,1977,3.4,28.0,reinforced concrete,,2.4,2021,II,8,0,9,8.28341,50.06028
+BR-DE-016578,UF B455,DE714,Wiesbaden,B54,B 455,1976,23.7,14.5,prestressed concrete,,3.2,2023,II,21,0,9,8.27438,50.06417
+BR-DE-016579,UEF Gehweg/Altbestand,DE714,bei Erbenheim,,B 54,1976,67.4,3.5,prestressed concrete,restriction for heavy traffic,2.4,2023,,7,0,9,8.27282,50.06474
+BR-DE-016580,UEF Gemeindestr.(Wörther-See-Str.),DE714,bei Wiesbaden-Schierstein,,A 643,1963,54.0,8.5,prestressed concrete,,2.5,2024,III,1,0,9,8.21237,50.0559
+BR-DE-016581,UEF Ast K 645 (Im Kreutzer),DE714,bei Wiesbaden-Schierstein,K645,A 643,1965,62.1,10.5,prestressed concrete,,2.9,2024,V,4,0,9,8.21329,50.05929
+BR-DE-016582,UF K 655 (Erich Ollenhauer Str./Kahle Mühle),DE714,bei Wiesbaden-Schierstein,A643,K 655,1966,208.0,23.1,prestressed concrete,,3.3,2024,II,56,0,9,8.21722,50.06277
+BR-DE-016583,UF Äste A 671 -AS Hochheim Nord-/UF Äste A 671 - FR Mainzer Straße,DE714,bei Hochheim,A671,A 671 (Ast),1985,37.3,16.2,prestressed concrete,,2.5,2020,II,5,0,9,8.33038,50.02247
+BR-DE-016584,UF Theuerbornbach/UF Theuerbornbach - FR Wiesbaden Mainzer Str.,DE714,bei Amöneburg,A671,,1966,4.4,14.2,reinforced concrete,,1.6,2020,III,2,0,9,8.27625,50.03328
+BR-DE-016585,UF Käsbach,DE714,in Kostheim,B40,,1993,4.3,14.0,reinforced concrete,,2.0,2021,II,2,0,9,8.31285,50.00875
+BR-DE-016586,UF K 634 (Zum Friedhof)-AS WI-Erbenheim-/UF K 634 - FR Wiesbaden,DE714,bei Wiesbaden-Erbenheim,A66,K 634,1992,11.3,19.3,reinforced concrete,,2.3,2024,II,11,0,9,8.29968,50.05006
+BR-DE-016587,UF Flugplatz-Gleis/UF Flugplatz-Gleis - FR Frankfurt,DE714,bei Wiesbaden-Erbenheim,A66,,1992,28.0,18.8,prestressed concrete,,2.4,2023,III,10,0,9,8.30395,50.05134
+BR-DE-016588,UF Gemeindestr. (Am Dornheck)/UF Gem. str. - FR Frankfurt,DE714,bei Wiesbaden-Erbenheim,A66,G,1992,12.8,17.5,prestressed concrete,,2.3,2024,II,10,0,9,8.3065,50.0526
+BR-DE-016589,UF DB -NBS Köln-Rhein/Main-,DE714,bei Wiesbaden-Erbenheim,A66,,1999,13.9,13.2,reinforced concrete,,1.9,2023,II,4,0,9,8.29537,50.04849
+BR-DE-016590,UF DB -NBS Köln-Rhein/Main-/UF DB -NBS Köln - Rhein/Main-,DE714,bei Wiesbaden-Erbenheim,A66,,1999,13.9,31.8,reinforced concrete,restriction for heavy traffic,2.0,2023,II,2,0,9,8.29416,50.04866
+BR-DE-016591,UF Äste A 671 + B 455 -AS Mainz-Kastel-/UF Äste A 671 + B 455 - FR AS WI Mainzer Str.,DE714,bei Mainz-Kastel,A671,B 455,2009,42.5,15.4,prestressed concrete,restriction for heavy traffic,2.0,2020,I,13,0,9,8.29438,50.03113
+BR-DE-016592,UF Äste B 263 (Kreisel Amöneburg)/UF Äste B 263 - FR Wiesbaden,DE714,bei Amöneburg,A671,K 650 (Ast),2016,130.0,15.3,reinforced concrete,restriction for heavy traffic,2.4,2020,I,10,0,9,8.25557,50.04478
+BR-DE-016593,UEF A 643 -AK Schierstein-/UEF A 643 - FR Mainz,DE714,bei Wiesbaden-Schierstein,A643,A 66,2016,71.1,15.8,composite steel and concrete,,2.0,2020,I,11,0,9,8.21271,50.05276
+BR-DE-016594,UF DB -AK Schierstein-/UF DB - FR Mainz,DE714,bei Wiesbaden-Schierstein,A643,,2016,22.3,15.8,prestressed concrete,,1.8,2021,I,3,0,9,8.21291,50.05104
+BR-DE-016595,UF Rhein -Rheinbrücke Schierstein-/Vorlandbrücke Mombach (Achse A - C) FR Wiesbaden,DE714,bei Wiesbaden-Schierstein,A643,K 648,2023,410.0,21.1,steel,restriction for heavy traffic,2.7,2023,I,12,0,9,8.21317,50.04408
+BR-DE-016596,UF DB Rampe Ost -AK Schierstein-,DE714,bei Wiesbaden-Schierstein,A66,,2014,29.1,13.1,prestressed concrete,,2.3,2018,I,3,0,9,8.21302,50.05109
+BR-DE-016597,UF DB Rampe West -AK Schierstein-,DE714,bei Wiesbaden-Schierstein,A66,,2014,21.4,15.2,prestressed concrete,,2.0,2018,I,3,0,9,8.21277,50.051
+BR-DE-016598,UF WW + Grorother Bach/UF WW + Grorother Bach - FR Eltville (Nord),DE714,bei Wiesbaden-Schierstein,A66,WiWeg.,2016,14.0,15.3,reinforced concrete,,2.3,2024,I,0,0,9,8.17348,50.04994
+BR-DE-016599,UF K 654 (Schönaustraße)/UF K 654 - FR Eltville (Nord),DE714,bei Wiesbaden-Schierstein,A66,K 654,2019,14.4,15.5,reinforced concrete,,2.3,2024,I,0,0,9,8.17348,50.04994
+BR-DE-016600,UF Gemeindestr.(ehem. L 3017)/UF Gem. str. - Verbreiterung FR Köln,DE714,bei Wiesbaden-Breckenheim,A3,G,1968,16.1,6.5,reinforced concrete,,2.6,2019,III,45,1,9,8.37057,50.07334
+BR-DE-016601,UEF L 3039,DE714,bei Wiesbaden-Breckenheim,L3039,A 3,1971,42.5,10.9,prestressed concrete,,2.5,2019,I,10,0,9,8.363,50.08046
+BR-DE-016602,UF Klingenbach/Verbreiterung FR Köln,DE714,bei Hofheim-Wallau,A3,,1969,6.9,7.0,reinforced concrete,,2.9,2025,III,11,0,9,8.37336,50.07117
+BR-DE-016603,UF WW/UF WW - Verbreiterung FR Köln,DE714,bei Wiesbaden-Breckenheim,A3,WiWeg.,1967,5.5,6.9,reinforced concrete,,2.2,2019,IV,6,0,9,8.36581,50.07716
+BR-DE-016604,UF Käsbach II/UF Käsbach II - BW von 1965 im Zuge der A 671,DE714,bei Hochheim,A671,,1965,4.6,75.0,reinforced concrete,,2.5,2020,IV,2,0,9,8.33372,50.02017
+BR-DE-016605,UEF L 3028 -AS WI-Nordenstadt/UEF L 3028 -AS WI-Nordenstadt-,DE714,bei Wiesbaden-Nordenstadt,L3028,A 66,1992,70.8,17.9,prestressed concrete,,2.4,2023,I,10,0,9,8.33978,50.0558
+BR-DE-016606,UEF Geh-und Radweg -AS WI-Nordenstadt-/UEF Geh- und Radweg -AS WI-Nordenstadt-,DE714,bei Wiesbaden-Nordenstadt,,A 66,1992,92.5,2.5,steel,,2.2,2023,,8,0,9,8.34335,50.05579
+BR-DE-016607,brug invaart Flosshafen Mainz,DE714,,,waterway,,,,,,,,,2,0,9,8.28374,50.00398
+BR-DE-016608,brug Mainz-Kastel (Theodor Heuss Brücke),DE714,,,waterway,,,,,,,,,19,0,9,8.27674,50.00663
+BR-DE-016609,brug invaart haven Schierstein,DE714,,,waterway,,,,,,,,,0,0,9,8.19524,50.03927
+BR-DE-016610,brug Wiesbaden-Schierstein (A643),DE714,,,waterway,,,,,,,,,1,0,9,8.2125,50.03817
+BR-DE-016611,spoorbrug Mainz Nord (Kaiserbrücke),DE714,,,waterway,,,,,,,,,0,0,9,8.25357,50.02243
+BR-DE-016612,UF L 3345/UF L 3345 - FR Darmstadt,DE715,bei Schwanheim,A67,L 3345,1936,14.0,11.3,composite steel and concrete,,2.7,2021,III,14,0,9,8.54823,49.70218
+BR-DE-016613,UEF K 67 -AS Zwingenberg-/UEF K 67,DE715,bei Zwingenberg,K67,A 5,1968,71.3,15.0,prestressed concrete,,2.4,2023,II,14,0,9,8.59376,49.72277
+BR-DE-016614,UF Winkelbach/UF Winkelbach - WW,DE715,bei Zwingenberg,A5,,1966,10.3,3.5,reinforced concrete,,2.5,2023,III,2,0,9,8.59622,49.71446
+BR-DE-016615,UEF Gemeindestr.(Rodauer Straße)/UEF Gemeindestr. (Rodauer Straße),DE715,bei Bensheim,,A 5,1966,99.0,6.5,prestressed concrete,,3.0,2023,V,1,0,9,8.59944,49.70579
+BR-DE-016616,UF Nachtweidgraben,DE715,bei Zwingenberg,A5,,1967,4.3,68.3,steel,,2.3,2023,III,6,0,9,8.59223,49.73003
+BR-DE-016617,UF Landgraben,DE715,bei Zwingenberg,A5,,1967,5.0,47.6,steel,,2.4,2023,III,7,0,9,8.59282,49.72668
+BR-DE-016618,UF Winkelbach/UF Winkelbach - FR Darmstadt,DE715,bei Langwaden,A67,,1966,11.6,3.6,reinforced concrete,restriction for heavy traffic,2.9,2021,II,6,0,9,8.54437,49.71681
+BR-DE-016619,UEF L 3261,DE715,bei Langwaden,L3261,A 67,2007,67.0,10.5,composite steel and concrete,,2.0,2021,I,5,0,9,8.54537,49.71302
+BR-DE-016620,UF LAUTER,DE715,bei Gadernheim,B47,,1974,3.5,11.4,steel,,2.3,2023,II,0,0,9,8.72857,49.72011
+BR-DE-016621,UF LAUTER,DE715,Lautern,B47,,1973,5.0,14.4,stone,,2.4,2023,II,0,0,9,8.71614,49.7184
+BR-DE-016622,UF LAUTER,DE715,in Reichenbach,B47,,1972,5.7,13.0,stone,,2.5,2023,II,2,0,9,8.70154,49.71158
+BR-DE-016623,LAENGSVERDOLUNG LAUTER,DE715,Reichenbach,B47,,1992,4.3,322.0,reinforced concrete,,2.4,2023,II,3,0,9,8.69249,49.71221
+BR-DE-016624,UF LAUTER (B 47)/UF LAUTER,DE715,"64686 Lautertal, OT Reichenbach",B47,,1990,5.6,16.4,reinforced concrete,,2.0,2023,II,2,0,9,8.68953,49.71
+BR-DE-016625,UNTERFUEHRUNG BACH,DE715,Lampertheim,B47,,2003,3.6,20.8,reinforced concrete,,1.2,2023,II,10,0,9,8.39207,49.6345
+BR-DE-016626,UNTERFUEHRUNG BACH,DE715,Bürstadt,B47,,1837,2.0,13.8,stone,,2.6,2023,III,4,0,9,8.41417,49.6376
+BR-DE-016627,UF SCHEIDGRABEN BIBLIS (B 44)/Scheidgraben,DE715,68647 Biblis,B44,,1957,5.6,9.5,reinforced concrete,,2.6,2022,II,0,0,9,8.45374,49.68204
+BR-DE-016628,UF WESCHNITZ/UF WESCHWITZ,DE715,Biblis,B44,,1957,32.0,11.5,prestressed concrete,,2.7,2022,V,0,0,9,8.4535,49.68118
+BR-DE-016629,UEF WIRTSCHAFTSWEG BUERSTADT (B 47)/UEF-WIRTSCHAFTSWEG,DE715,68642 Bürstadt,,B 47,1973,74.8,7.0,prestressed concrete,,2.0,2023,,0,0,9,8.44067,49.6373
+BR-DE-016630,UEF Knotenfahrbahn Bürstadt (B 44 / B 47)/UEF B 44 Ast KP 012 C - T und AST KP 012 T - E,DE715,68642 Bürstadt,B44,B 47,1974,51.8,12.0,prestressed concrete,,2.0,2024,V,1,0,9,8.44506,49.63521
+BR-DE-016631,KREUZUNGSBAUWERK BUERSTADT (B 47 / B 44)/KREUZUNG-BW B47-44,DE715,68642 Bürstadt,B47,B 44,1976,48.3,14.2,prestressed concrete,,2.3,2022,II,0,0,9,8.45196,49.63443
+BR-DE-016632,UF-WIRTSCHAFTSWEG,DE715,Bürstadt,B44,WiWeg.,1974,18.3,9.5,prestressed concrete,,2.3,2022,II,3,0,9,8.45382,49.63352
+BR-DE-016633,UF DB WIRTSCHAFTSWEG,DE715,Bürstadt,B47,WiWeg.,1975,32.8,13.5,prestressed concrete,,1.5,2023,II,2,0,9,8.46341,49.63505
+BR-DE-016634,UF FUSSGAENGER IN BUERSTADT (B 47)/UF FUSSGAENGER,DE715,68642 Bürstadt,B47,G+R,1972,4.8,27.0,reinforced concrete,,1.2,2023,II,0,0,9,8.47102,49.6372
+BR-DE-016635,UEF-WASSERWERKSTRASSE/UEF-WASSERW.-STRASSE,DE715,Bürstadt,,B 47,1973,42.8,10.5,prestressed concrete,,2.2,2023,,5,0,9,8.47627,49.64056
+BR-DE-016636,ANSCHLUSSTELLE OST,DE715,Bürstadt,B47,B 47,1973,40.9,12.0,prestressed concrete,,2.7,2023,III,1,0,9,8.48546,49.64539
+BR-DE-016637,UEF KNOTENFAHRBAHN,DE715,Bürstadt,B44,B 44,1974,39.0,15.5,prestressed concrete,,2.7,2022,III,4,0,9,8.4496,49.63672
+BR-DE-016638,UEF L 3261,DE715,Biblis,L3261,B 44,1976,19.1,11.0,prestressed concrete,,2.1,2022,,4,0,9,8.4665,49.69645
+BR-DE-016639,UEF Nibelungenstraße,DE715,Bürstadt,,B 44,1974,20.4,10.2,prestressed concrete,,1.1,2022,,1,0,9,8.44688,49.64153
+BR-DE-016640,UF DB WIRTSCHAFTSWEG,DE715,Bürstadt,B44,WiWeg.,1976,16.4,15.5,prestressed concrete,,2.0,2022,II,0,0,9,8.4467,49.64668
+BR-DE-016641,UeF WW LAMPERTHEIM (B 44)/UEF WIRTSCHAFTSWEG,DE715,68623 Lampertheim,,B 44,1979,60.6,6.0,prestressed concrete,,2.2,2022,,1,0,9,8.45676,49.62593
+BR-DE-016642,UF FUSSGAENGER LAMPERTHEIM (B 44)/Fussgängerunterführung,DE715,68623 Lampertheim,B44,G+R,1981,5.0,20.6,reinforced concrete,,2.4,2022,II,33,0,9,8.46201,49.60089
+BR-DE-016643,UF L 3110 + DB/UF L3110 u. DB Fahrtrichtung Lampertheim,DE715,Lampertheim,B44,L 3110,1980,24.5,13.0,prestressed concrete,,2.5,2022,III,13,0,9,8.46403,49.60853
+BR-DE-016644,UEF FUSSGAENGER BUERSTADT (B 47)/Tbw. A - Rampe zur UEF,DE715,68642 Bürstadt,,B 47,1985,61.0,3.0,reinforced concrete,,2.9,2023,,1,0,9,8.47979,49.64309
+BR-DE-016645,UF Mainstraße,DE715,bei Bobstadt,B44,Straße,2006,11.9,11.5,reinforced concrete,restriction for heavy traffic,1.9,2022,I,4,0,9,8.45142,49.65415
+BR-DE-016646,UEF DB/Grünbrücke,DE715,bei Bobstadt,,B 44,2006,12.3,3.0,reinforced concrete,,1.7,2022,,1,0,9,8.45496,49.65537
+BR-DE-016647,UF Mühlgraben,DE715,bei Bobstadt,B44,,2006,5.5,11.5,reinforced concrete,restriction for heavy traffic,2.3,2022,I,0,0,9,8.45674,49.6568
+BR-DE-016648,NIBELUNGENBR. WORMS (B 47)/Vorlandbrücke Hessen,DE715,67547 Worms,B47,,2013,279.6,13.7,reinforced concrete,,2.3,2023,II,2,0,9,8.38663,49.63234
+BR-DE-016649,UF Deicherhaltungsweg Süd,DE715,bei Rosengarten,B47,WiWeg.,2005,6.5,12.9,reinforced concrete,,2.0,2023,I,2,0,9,8.3874,49.63254
+BR-DE-016650,UF Deicherhaltungsweg Nord,DE715,bei Rosengarten,B47,WiWeg.,2009,5.5,13.8,reinforced concrete,,1.0,2023,I,2,0,9,8.3874,49.63254
+BR-DE-016651,B 44 / B 47 Kreuzungsbauwerk/B 44 / 47 Kreuzungsbauwerk,DE715,bei Bürstadt,B47,B 44,2019,67.2,15.2,composite steel and concrete,,1.3,2024,,0,0,9,8.45196,49.63443
+BR-DE-016652,Neue Nibelungenbrücke Worms/Vorlandbrücke Hessen,DE715,67547 Worms,B47,,2008,285.4,13.5,prestressed concrete,restriction for heavy traffic,1.9,2023,,1,0,9,8.38429,49.63189
+BR-DE-016653,NIBELUNGENBR. WORMS (B 47)/Vorlandbrücke (Hessen),DE715,67547 Worms,B47,,2013,295.4,13.5,reinforced concrete,restriction for heavy traffic,2.5,2018,III,1,0,9,8.38418,49.63214
+BR-DE-016654,A67; Üfg WiWeg Kranzlacher Weg bei Lorsch,DE715,bei Lorsch,,A 67,1978,48.6,4.5,prestressed concrete,,2.0,2023,II,2,0,9,8.55695,49.61645
+BR-DE-016655,A67; Üfg WiWeg Lampertheimer Gescheid,DE715,bei Lorsch,,A 67,1978,48.6,6.0,prestressed concrete,,1.8,2023,II,2,0,9,8.55517,49.62787
+BR-DE-016656,A67; Üfg WiWeg Mannheimer Straße bei Lorsch,DE715,bei Lorsch,,A 67,1984,102.0,7.0,prestressed concrete,,2.5,2023,II,7,0,9,8.55343,49.63905
+BR-DE-016657,"A67; Ufg Niebelungenstr bei Lorsch/A67; Ufg Niebelungenstr bei Lorsch , FR DA",DE715,bei Lorsch,A67,G,1982,19.0,19.2,prestressed concrete,,2.3,2023,III,4,0,9,8.55204,49.65257
+BR-DE-016658,UF Weschnitz/UF Weschnitz - FR Frankfurt,DE715,bei Einhausen,A67,Gehweg,1981,26.8,19.0,prestressed concrete,,2.3,2021,IV,7,0,9,8.55583,49.6711
+BR-DE-016659,UEF Gem. str.(Bensheimer Fährweg),DE715,bei Einhausen,,A 67,1978,48.6,6.0,prestressed concrete,,2.9,2021,II,3,0,9,8.55564,49.67321
+BR-DE-016660,AS Bensheim-UF B47/UF B 47 - FR Darmstadt,DE715,bei Bensheim,A5,B 47,1968,28.8,19.3,prestressed concrete,,2.8,2024,III,8,0,9,8.60015,49.6727
+BR-DE-016661,UEF L3345-Schwanheimer Straße/UEF L 3345,DE715,bei Bensheim,L3345,A 5,1966,42.2,14.4,prestressed concrete,,2.4,2023,III,2,0,9,8.59979,49.68184
+BR-DE-016662,UF RAD- & FUSSGAEGNER IN BENSHEIM (B 47)/UF RAD- & FUSSGAENGER Tbw 1,DE715,64625 Bensheim,B47,G+R,1966,5.4,13.2,reinforced concrete,,2.2,2023,II,28,0,9,8.60631,49.6744
+BR-DE-016663,UF MEERBACH BENSHEIM (B 3)/UF MEERBACH in Bensheim,DE715,64625 Bensheim,B3,,1961,4.5,32.0,reinforced concrete,,1.9,2021,II,8,0,9,8.62139,49.671
+BR-DE-016664,UF HAMBACH,DE715,Heppenheim,B3,,1900,3.5,37.8,reinforced concrete,,2.5,2021,II,16,0,9,8.63787,49.64998
+BR-DE-016665,UEF GEMEINDEWEG/UEF Kalterer Straße,DE715,in Heppenheim,,B 460,2011,16.5,12.3,reinforced concrete,,2.3,2021,,5,0,9,8.63346,49.64257
+BR-DE-016666,UF STADTBACH,DE715,Heppenheim,B3,,1972,3.8,20.0,reinforced concrete,,2.5,2021,II,28,0,9,8.6389,49.64243
+BR-DE-016667,UF STADTBACH Kleiner Markt 11/UF Stadtbach Heppenheim - West unten,DE715,Heppenheim,B460,,1969,2.7,283.0,reinforced concrete,,3.5,2021,II,2,0,9,8.64526,49.64298
+BR-DE-016668,UF STADTBACH Siefriedstr. 11 bis 120/UF Stadtbach Heppenheim - West oben,DE715,Heppenheim,B460,,1900,2.7,325.0,stone,,3.1,2021,IV,4,0,9,8.64933,49.64249
+BR-DE-016669,LAENGSVERDOLUNG STADTBACH Siegfriedstr. 124a - 129/UF Stadtbach Heppenheim - Ost unten,DE715,Heppenheim,B460,,1960,92.0,3.0,reinforced concrete,,3.8,2021,IV,0,0,9,8.65352,49.64386
+BR-DE-016670,LAENGSVERDOLUNG STADTBACH Siegfriedstr. 129 - 162/UF Stadtbach Heppenheim - Ost Mitte,DE715,Heppenheim,B460,,1968,2.2,135.0,reinforced concrete,,3.0,2021,I,3,0,9,8.65397,49.64481
+BR-DE-016671,UF STADTBACH HEPPENHEIM Siegfriedstr. 162 - 149/UF Stadtbach Heppenheim - Ost oben,DE715,64646 Heppenheim,B460,,1900,3.1,10.9,stone,,3.3,2021,III,3,0,9,8.65477,49.64527
+BR-DE-016672,UF GRABEN,DE715,Heppenheim,B3,,1968,2.2,7.5,stone,,2.7,2021,III,0,0,9,8.64198,49.63122
+BR-DE-016673,A5; Ufg des Bombach beim Segelflugplatz Heppenheim,DE715,bei Heppenheim,A5,,1967,2.6,63.9,reinforced concrete,,2.2,2025,III,3,0,9,8.62098,49.62072
+BR-DE-016674,A5; Üfg Bruchgrabenweg bei Heppenheim,DE715,bei Heppenheim,,A 5,1966,46.0,6.5,prestressed concrete,,2.0,2025,V,1,0,9,8.61262,49.6308
+BR-DE-016675,A5; Ufg des Stadtbach bei Heppenheim/A5; Ufg des Stadtbach bei Heppenheim FR F,DE715,bei Heppenheim,A5,,1966,8.5,15.8,reinforced concrete,,2.3,2025,III,4,0,9,8.61082,49.63465
+BR-DE-016676,A5; Ufg Ratsäckerweg bei Heppenheim/A5; Ufg Ratsäckerweg bei Heppenheim FR F,DE715,bei Heppenheim,A5,G,1967,11.2,15.8,reinforced concrete,,2.5,2025,III,1,0,9,8.61001,49.63729
+BR-DE-016677,A5; Ufg Tiergartengraben bei Heppenheim,DE715,bei Heppenheim,A5,,1968,2.4,48.5,reinforced concrete,,2.1,2025,III,0,0,9,8.60951,49.63998
+BR-DE-016678,A5; Ufg Steiner Weg/Humboldstr. bei Heppenheim/A5; Ufg Steiner Weg/Humboldstr. Heppenheim FR F,DE715,bei Heppenheim,A5,WiWeg.,1967,6.6,16.0,reinforced concrete,,2.0,2025,III,3,0,9,8.60935,49.64307
+BR-DE-016679,UF WW (Alte Lorscher Straße)/UF WW - FR Darmstadt,DE715,bei Heppenheim,A5,WiWeg.,1967,6.6,18.8,reinforced concrete,,2.4,2023,III,3,0,9,8.60977,49.65052
+BR-DE-016680,UF Hambach/UF Hambach - FR Darmstadt,DE715,bei Heppenheim,A5,,1967,8.3,15.8,reinforced concrete,,2.9,2023,III,4,0,9,8.60973,49.65226
+BR-DE-016681,UF Mittelgraben,DE715,bei Heppenheim,A5,,1967,2.4,47.9,reinforced concrete,,2.3,2023,III,0,0,9,8.609,49.6561
+BR-DE-016682,UF Meerbach/UF Meerbach - FR Darmstadt,DE715,bei Bensheim,A5,,1966,7.9,15.8,reinforced concrete,,2.0,2023,III,1,0,9,8.60738,49.65973
+BR-DE-016683,UF WW (Viehweg),DE715,bei Bensheim,A5,WiWeg.,1966,6.7,34.0,reinforced concrete,,2.7,2023,III,1,0,9,8.60324,49.66618
+BR-DE-016684,UF DB + WW/UF DB + WW - FR Darmstadt,DE715,bei Bensheim,A5,WiWeg.,1967,17.0,15.8,prestressed concrete,,2.2,2023,III,1,0,9,8.60219,49.66793
+BR-DE-016685,UF Geh- und Radweg -AS Bensheim-/UF Geh- und Radweg - Ausfahrt FR Darmstadt,DE715,bei Bensheim,A5,G+R,1967,4.4,13.8,reinforced concrete,,2.7,2023,III,8,0,9,8.59907,49.67121
+BR-DE-016686,UF G(Robert-Bosch-Str.)/UF G - FR Darmstadt,DE715,bei Bensheim,A5,G,1986,9.9,15.8,reinforced concrete,,2.3,2023,III,7,0,9,8.5993,49.67774
+BR-DE-016687,UF Neugraben,DE715,bei Bensheim,A5,,1968,2.2,31.6,reinforced concrete,,2.9,2023,III,2,0,9,8.59991,49.68231
+BR-DE-016688,UEF Gem. str.(Saarstraße),DE715,bei Bensheim,,A 5,1967,51.4,8.5,prestressed concrete,,2.0,2023,II,2,0,9,8.60315,49.69395
+BR-DE-016689,UF ALMENDGRABEN HEPPENHEIM (B 460)/UF ALMENDGRABEN,DE715,69696 Heppenheim,B460,,1973,5.1,15.0,reinforced concrete,,2.2,2021,II,1,0,9,8.5945,49.65045
+BR-DE-016690,UF ALMENDGRABEN LORSCH (B 460)/UF ALMENDGRABEN,DE715,64653 Lorsch,B460,,1975,4.1,38.4,reinforced concrete,,2.3,2021,II,11,0,9,8.58536,49.65284
+BR-DE-016691,UF MEERBACH,DE715,Lorsch,B460,,1975,17.7,14.5,prestressed concrete,,2.0,2021,II,0,0,9,8.58246,49.65463
+BR-DE-016692,UF K 31 UND DB,DE715,Lorsch,B460,K 31,1976,34.0,14.5,prestressed concrete,,2.8,2021,II,5,0,9,8.57583,49.66149
+BR-DE-016693,A5; Ufg Bruchgraben bei Heppenheim,DE715,bei Heppenheim,A5,,1967,2.4,48.0,reinforced concrete,,1.8,2025,III,3,0,9,8.61279,49.63051
+BR-DE-016694,A67; Üfg der L 3110 bei Hüttenfeld,DE715,bei Hüttenfeld,L3110,A 67,1980,46.6,12.0,prestressed concrete,,2.5,2023,II,8,0,9,8.55958,49.59945
+BR-DE-016695,UEBERDECKUNG LAUTER,DE715,in Schönberg,B47,,1985,4.2,245.0,reinforced concrete,,2.1,2023,II,5,0,9,8.64757,49.69318
+BR-DE-016696,UEF SAULACHWEG/UEF: SAULACHWEG,DE715,Lorsch,,B 47,1979,47.8,9.5,prestressed concrete,,2.2,2023,,3,0,9,8.56607,49.66395
+BR-DE-016697,UEF B 460/ÜF B 460,DE715,Lorsch,B460,B 47,1979,57.4,14.5,prestressed concrete,,2.5,2023,III,3,0,9,8.56983,49.66463
+BR-DE-016698,UF WESCHNITZ/UF WESCHNITZ - FR Worms,DE715,Lorsch,B47,,1979,25.4,16.0,prestressed concrete,,2.2,2023,III,6,0,9,8.57267,49.66507
+BR-DE-016699,UEF Stadtstraße,DE715,Bensheim,,B 47,1979,40.3,9.5,prestressed concrete,,2.2,2023,,0,0,9,8.58513,49.66759
+BR-DE-016700,UF WESCHNITZ,DE715,Lorsch,B460,,1980,45.0,16.8,prestressed concrete,,2.0,2021,III,5,0,9,8.57393,49.66267
+BR-DE-016701,UF Marie-Curie-Str.(alte L 3111)/Tbw. 1 - FR Bensheim,DE715,Stadt Lorsch,B47,G,1980,26.4,14.8,prestressed concrete,,2.0,2023,II,10,0,9,8.55778,49.66195
+BR-DE-016702,UEF L 3111,DE715,bei Einhausen,L3111,A 67,1980,50.8,11.0,prestressed concrete,,2.7,2021,I,4,0,9,8.55582,49.66895
+BR-DE-016703,"A67; Üfg B47, AS Lorsch/A67; Üfg B47, AS Lorsch FR Bensheim SÜD",DE715,bei Lorsch,B47,A 67,1980,112.7,14.8,prestressed concrete,restriction for heavy traffic,2.0,2023,II,14,1,9,8.55394,49.66048
+BR-DE-016704,UF LANDGRABEN LORSCH (B 460)/Landgraben,DE715,64653 Lorsch,B460,,1979,5.0,57.5,reinforced concrete,,1.8,2021,II,3,0,9,8.57159,49.66388
+BR-DE-016705,"A67; Ufg Marie-Curie-Straße, AS Lorsch Ast",DE715,bei Lorsch,A67,G,1980,20.3,9.5,prestressed concrete,,2.0,2023,IV,7,0,9,8.55829,49.66226
+BR-DE-016706,UF DB BEI LORSCH (B 47 neu)/UF DB Tbw.1=FR Worms,DE715,64653 Lorsch,B47,,1983,21.8,13.8,reinforced concrete,,2.7,2023,II,0,0,9,8.54497,49.65392
+BR-DE-016707,UF FELDWEG BEI LORSCH (B 47)/Feldwegunterführung,DE715,64653 Lorsch,B47,WiWeg.,1981,8.4,49.7,reinforced concrete,,2.0,2023,II,1,0,9,8.54822,49.6568
+BR-DE-016708,"A67; Ufg DB + Bensheimer Str bei Lorsch/A67; Ufg DB + Bensheimer Str bei Lorsch, FR MA",DE715,bei Lorsch,A67,G,1983,47.5,21.5,prestressed concrete,,2.0,2023,IV,4,0,9,8.55256,49.65586
+BR-DE-016709,A67 AST; Ufg Zufahrt Ex AM Lorsch bei Lorsch,DE715,bei Lorsch,A67,Grundstücksanbindung / Grundstückszufahrt,1984,5.1,24.0,reinforced concrete,,2.0,2023,II,7,0,9,8.55136,49.65833
+BR-DE-016710,UF K 31/Fahrtrichtung Worms,DE715,Lorsch,B47,G,1989,80.6,14.8,prestressed concrete,,2.2,2023,II,7,0,9,8.54076,49.65152
+BR-DE-016711,UF WALDWEG BEI LORSCH (B 47)/Waldwegunterführung,DE715,64653 Lorsch,B47,WiWeg.,1985,6.8,34.7,reinforced concrete,,2.0,2023,II,4,0,9,8.53632,49.65046
+BR-DE-016712,UF-FUSSGAENGER,DE715,in Bensheim,B3,G+R,1992,8.1,24.0,reinforced concrete,,2.0,2021,II,3,0,9,8.61778,49.68124
+BR-DE-016713,UEF Geh- und Radweg/Bogenbrücke,DE715,in Bensheim,,B 3,2006,30.3,2.5,steel,,2.0,2021,,28,0,9,8.61774,49.67831
+BR-DE-016714,UEF Rad- und Gehweg über die B 47/UEF Rad- und Gehweg,DE715,in Bensheim,,B 47,2006,31.9,2.7,reinforced concrete,,2.0,2021,,29,0,9,8.61773,49.67807
+BR-DE-016715,Rampe Stahlbetonrahmen/Rampe,DE715,in Bensheim,,,2006,22.0,2.7,reinforced concrete,restriction for heavy traffic,1.9,2021,,22,0,9,8.61773,49.67855
+BR-DE-016716,UEF K 65,DE715,bei Einhausen,K65,A 67,2008,70.4,10.5,composite steel and concrete,restriction for heavy traffic,1.9,2021,I,4,0,9,8.55348,49.68228
+BR-DE-016717,A5; Üfg L3398 beim Flugplatz Heppenheim,DE715,bei Heppenheim,L3398,A 5,2015,58.3,13.3,composite steel and concrete,,2.0,2025,I,1,0,9,8.61813,49.62367
+BR-DE-016718,A5; Üfg der B460 AS Heppenheim,DE715,bei Heppenheim,B460,A 5,2021,50.8,19.1,prestressed concrete,,2.0,2025,I,7,0,9,8.60958,49.64695
+BR-DE-016719,UF-WESCHNITZ,DE715,Rimbach,B38,,1956,11.0,12.2,reinforced concrete,,2.7,2024,II,14,0,9,8.75664,49.62386
+BR-DE-016720,UF-LOERZENBACH,DE715,Fürth,B38,,1984,6.0,12.0,reinforced concrete,,2.3,2024,II,5,0,9,8.75951,49.63901
+BR-DE-016721,UF WESCHNITZ FUERTH (B 38 / B 460)/Selbsttragende Platte über Gewölbe,DE715,64658 Fürth i. Odenw.,B38,,2017,10.9,10.8,reinforced concrete,,1.8,2024,I,2,0,9,8.77413,49.64686
+BR-DE-016722,UF-LINNENBACH,DE715,bei Lörzenbach,B460,,1971,2.1,40.0,steel,,1.9,2021,II,4,0,9,8.76281,49.64083
+BR-DE-016723,UF FELDWEG (B 460)/UF FELDWEG BEI LOERZENBACH (B 460),DE715,bei Lörzenbach,B460,WiWeg.,1971,5.0,13.5,steel,,2.5,2021,II,0,0,9,8.76181,49.64096
+BR-DE-016724,UF-LOERZENBACH,DE715,bei Lauten-Weschnitz,B460,,1996,3.1,22.8,steel,,2.1,2021,II,0,0,9,8.74315,49.64759
+BR-DE-016725,UF-LOERZENBACH,DE715,bei Wald-Erlenbach,B460,,1968,3.0,8.0,steel,,2.3,2021,II,4,0,9,8.72123,49.64939
+BR-DE-016726,UF WESCHNITZ FUERTH (B 38 / B 460)/UF-WESCHNITZ,DE715,Fürth im Odenwald,B38,,1985,3.3,11.9,reinforced concrete,,2.0,2024,II,1,0,9,8.78797,49.65741
+BR-DE-016727,UF STEINBACH IN FUERTH (B 38 / B 460)/UF STEINBACH,DE715,64658 Fuerth i. Odw.,B38,,1992,4.2,13.1,reinforced concrete,,1.8,2024,II,1,0,9,8.78434,49.65156
+BR-DE-016728,UF Zotzenbach,DE715,Gemeinde Rimbach OT Zotzenbach,B38,,2017,3.5,25.8,reinforced concrete,,1.3,2024,I,4,0,9,8.7541,49.61016
+BR-DE-016729,UF DORFBACH IN RIMBACH (B 38)/UF DORFBACH RIMBACH,DE715,64668 Rimbach,B38,,2016,3.4,11.0,reinforced concrete,,1.3,2024,I,12,0,9,8.7584,49.62281
+BR-DE-016730,UF-WESCHNITZ,DE715,bei Weschnitz,B460,,1984,2.4,26.5,reinforced concrete,,1.7,2021,II,0,0,9,8.8365,49.66009
+BR-DE-016731,"A659; Üfg der L 3111; bei Viernheim-OST/A659; Üfg der L 3111 bei Viernheim, FR Viernheim",DE715,bei Viernheim,L3111,A 659,1967,41.8,10.0,prestressed concrete,,2.0,2023,III,11,0,9,8.59564,49.53835
+BR-DE-016732,A6; Üfg Sandhöfer Weg bei Viernheim,DE715,bei Viernheim,,A 6,1986,50.4,14.0,prestressed concrete,,2.4,2017,I,8,0,9,8.55932,49.53729
+BR-DE-016733,A6; Üfg Entlastungsstaße West bei Viernheim/A6; Üfg Entlastungsstraße West bei Viernheim,DE715,bei Viernheim,,A 6,1988,57.3,14.0,prestressed concrete,,2.4,2017,I,5,0,9,8.55904,49.54363
+BR-DE-016734,A67; Üfg WiWeg Ludwig Querschneise bei Viernheim,DE715,bei Viernheim,,A 67,1978,53.2,4.5,prestressed concrete,,2.3,2023,II,8,0,9,8.55913,49.56743
+BR-DE-016735,A67; Üfg WiWeg Beckerschneise bei Hüttenfeld,DE715,bei Hüttenfeld,,A 67,1978,53.2,4.5,prestressed concrete,,2.4,2023,II,4,0,9,8.5599,49.57608
+BR-DE-016736,A67; Üfg WiWeg Grenzweg Hüttenfeld Betriebsumfahrt,DE715,bei Hüttenfeld,,A 67,1978,53.2,4.5,prestressed concrete,,2.2,2023,II,2,0,9,8.5608,49.58722
+BR-DE-016737,"A659; Üfg der A6, AK Viernheim/A659; Üfg der A6, AK Viernheim, FR DA Außen",DE715,bei Viernheim,A6,A 659,1964,43.9,9.8,prestressed concrete,,3.2,2023,V,4,0,9,8.55995,49.5231
+BR-DE-016738,"A6; Ufg der K 4 + OEG bei Viernheim/A6; Ufg der K 4 + OEG bei Viernheim , NF FR DA",DE715,bei Viernheim,A6,K 4,1964,23.8,9.0,prestressed concrete,,3.0,2025,V,11,0,9,8.55979,49.52664
+BR-DE-016739,"A6; Ufg WiWeg ""Panzerweg"" bei Viernheim/A6; Ufg WiWeg ""Panzerweg"" bei Viernheim FR SB",DE715,bei Viernheim,A6,WiWeg.,2000,18.3,14.5,prestressed concrete,,2.3,2025,II,5,0,9,8.54149,49.55596
+BR-DE-016740,"A6;Üfg WiWeg ""Poststraße"" Viernheim Rheinstrecke",DE715,bei Viernheim,,A 6,1999,32.5,5.3,prestressed concrete,,2.0,2017,II,3,0,9,8.52535,49.55552
+BR-DE-016741,A659Ast; Ufg der L 631 Heddesheimer Str.,DE715,bei Viernheim,L631,A 659 (Ast),1972,10.4,19.8,reinforced concrete,,2.3,2023,III,28,0,9,8.58194,49.52911
+BR-DE-016742,A659; Üfg Gstr. zum RNZ bei Viernheim,DE715,bei Viernheim,,A 659,1972,50.0,12.0,prestressed concrete,,2.1,2023,III,2,0,9,8.57823,49.52897
+BR-DE-016743,A659; Üfg WiWeg bei Viernheim,DE715,bei Viernheim,,A 659,1967,35.8,6.0,prestressed concrete,,1.7,2023,II,0,0,9,8.58905,49.53503
+BR-DE-016744,A659; Ufg WiWeg bei Viernheim/A659; Ufg WiWeg bei Viernheim FR Vhm,DE715,bei Viernheim,A659,WiWeg.,1967,6.7,14.8,reinforced concrete,,1.9,2023,III,1,0,9,8.61896,49.54681
+BR-DE-016745,"A67; Üfg Ast SB-F, der A6 AD Viernheim",DE715,bei Viernheim,A6,A 67,1990,118.8,14.5,prestressed concrete,,2.5,2023,III,1,0,9,8.55845,49.558
+BR-DE-016746,"A67; Üfg Ast MA-SB der A6 AD Viernheim/A67; Üfg Ast MA-SB, der A6 AD Viernheim",DE715,bei Viernheim,A6,A 6,1988,114.2,14.5,prestressed concrete,,2.5,2023,III,1,0,9,8.55856,49.5543
+BR-DE-016747,A659; Üfg der L631 bei Viernheim/A659; Üfg der L631; FR Vhm,DE715,bei Viernheim,L631,A 659,2010,41.0,10.1,prestressed concrete,restriction for heavy traffic,1.9,2023,I,29,0,9,8.58075,49.5302
+BR-DE-016748,A6; Ufg Ast MA- SB im Viernheimer Dreieck,DE715,bei Viernheim,A6,A 6 (Ast),2011,29.1,14.4,composite steel and concrete,restriction for heavy traffic,2.0,2017,I,0,0,9,8.55419,49.5561
+BR-DE-016749,A659; Ufg RNV (ehem. OEG) bei Viernheim/A659; Ufg RNV bei Viernheim; FR Mannheim,DE715,bei Viernheim,A659,,2016,65.2,15.8,prestressed concrete,restriction for heavy traffic,1.8,2023,I,0,0,9,8.61704,49.54526
+BR-DE-016750,UF-WESCHNITZ,DE715,Mörlenbach,B38,,1842,11.0,8.3,stone,,2.5,2024,II,7,0,9,8.7304,49.59277
+BR-DE-016751,TALBRUECKE LIEBERSBACH,DE715,Liebersbach,B38,K 11,1991,178.0,11.5,prestressed concrete,,2.3,2024,II,2,0,9,8.70446,49.57364
+BR-DE-016752,RAMPE LIEBERSBACH,DE715,Liebersbach,B38,B 38 (Ast),1989,46.2,15.0,prestressed concrete,,2.4,2024,II,11,0,9,8.70621,49.57505
+BR-DE-016753,UEF AMSELLOCHWEG,DE715,Reisen,,B 38,1990,65.0,6.0,prestressed concrete,,2.4,2024,,0,0,9,8.70701,49.57615
+BR-DE-016754,UEF ORTSVERBINDUNGSSTRASSE,DE715,Reisen,,B 38,1997,66.0,8.0,prestressed concrete,,2.0,2018,,0,0,9,8.71013,49.58204
+BR-DE-016755,UF HAUPTWIRTSCHAFTWEG/UF HAUPTWIRTSCHAFTSWEG,DE715,Reisen,B38,WiWeg.,1990,20.0,15.5,prestressed concrete,,2.0,2024,II,0,0,9,8.71866,49.58382
+BR-DE-016756,UF MOERLENBACH,DE715,Moerlenbach,B38,,1992,3.8,15.5,reinforced concrete,,2.3,2024,II,18,0,9,8.73623,49.5974
+BR-DE-016757,GRÜNBRÜCKE/GRUENBRUECKE,DE715,Nieder - Liebersbach,,B 38,1999,30.0,50.0,reinforced concrete,,1.7,2024,,3,0,9,8.70827,49.57953
+BR-DE-016758,BIOTOPBRUECKE NAUWIESE (B 38a)/BIOTOPBRUECKE NAUWIESE,DE715,69488 Nieder-Liebersbach,B38,,1998,125.5,15.3,prestressed concrete,,2.0,2024,II,2,0,9,8.71543,49.58394
+BR-DE-016759,UF BETTENBACH BIRKENAU (B 38a)/UF BETTENBACH,DE715,69488 Birkenau-Reisen,B38,,1997,3.3,30.6,steel,,1.5,2024,II,1,0,9,8.71941,49.58369
+BR-DE-016760,UF STEINACH / ORTSSTR. IN NEACKRST. (B 37 / B 45)/UF-STEINACH + ORTSSTRASSE,DE715,69239 Neckarsteinach,B37,G,1968,18.6,13.6,reinforced concrete,,2.2,2019,II,10,0,9,8.838,49.40796
+BR-DE-016761,UF FUSSGAENGER,DE715,in Neckarhausen,B37,G+R,1970,2.9,17.6,reinforced concrete,,2.0,2019,II,0,0,9,8.88101,49.41701
+BR-DE-016762,UEF GEMEINDEWEG + DB IN NECKARHAUSEN B 37/Tbw. 1 - Überführungsbauwerk,DE715,"69239 Neckarsteinach, OT Neckarhausen",,B 37,1971,68.0,10.3,prestressed concrete,,2.5,2025,,2,0,9,8.88233,49.41745
+BR-DE-016763,NECKARBRÜCKE-WEST/NECKARBRUECKE-WEST,DE715,Hirschhorn,B37,B 37 (Ast),1978,380.8,16.0,prestressed concrete,,2.8,2019,I,1,0,9,8.89571,49.43664
+BR-DE-016764,HOCHSTRASSE-NECKAR,DE715,Hirschhorn,B37,,1979,147.5,12.2,prestressed concrete,,2.3,2019,V,3,0,9,8.89552,49.43533
+BR-DE-016765,spoorbrug Worms,DE715,,,waterway,,,,,,,,,0,0,9,8.37292,49.65074
+BR-DE-016766,brug Schleuse und Wehr Hirschhorn,DE715,,,waterway,,,,,,,,,2,0,9,8.90206,49.44968
+BR-DE-016767,"Strombrücke West Hirschhorn, B37",DE715,,,waterway,,,,,,,,,2,0,9,8.89816,49.4384
+BR-DE-016768,brug Schleuse Neckarsteinach,DE715,,,waterway,,,,,,,,,1,0,9,8.84258,49.40122
+BR-DE-016769,UEF Gemeindestr.(Wixhäuser Str.),DE716,bei Gräfenhausen,,A 5,1974,46.0,14.0,prestressed concrete,,2.2,2022,II,1,0,9,8.61319,49.93088
+BR-DE-016770,UEF L 3113,DE716,bei Gräfenhausen,L3113,A 5,1974,77.1,13.5,prestressed concrete,,1.9,2022,I,1,0,9,8.60987,49.91618
+BR-DE-016771,UF DB + 2 WW/UF DB + 2 WW - FR Frankfurt,DE716,bei Weiterstadt,A5,WiWeg.,1978,27.4,23.2,prestressed concrete,restriction for heavy traffic,2.3,2022,I,8,0,9,8.60703,49.90393
+BR-DE-016772,UEF Gemeindestraße (Arheilger Weg),DE716,bei Weiterstadt,,A 5,1974,52.4,10.0,prestressed concrete,,1.4,2022,I,2,0,9,8.60836,49.91054
+BR-DE-016773,UEF WW,DE716,bei Gräfenhausen,,A 5,1972,45.2,5.5,prestressed concrete,,2.3,2022,II,5,0,9,8.61195,49.92218
+BR-DE-016774,UF Apfelbach/UF Apfelbach - Verbreiterung FR Frankfurt,DE716,bei Gräfenhausen,A5,,1949,7.5,19.2,composite steel and concrete,,2.6,2022,II,8,0,9,8.61196,49.93855
+BR-DE-016775,UEF WW (Mittelschneise),DE716,bei Erzhausen,,A 5,1972,47.9,8.0,prestressed concrete,,2.0,2022,II,6,1,9,8.60828,49.95398
+BR-DE-016776,UF Mühlbach/UF Mühlbach - FR Frankfurt,DE716,bei Gräfenhausen,A5,,1934,5.0,22.8,reinforced concrete,restriction for heavy traffic,2.4,2022,II,5,0,9,8.61303,49.93321
+BR-DE-016777,UF Rudolf-Diesel-Straße/UF - Verbr. FR Frankfurt,DE716,bei Weiterstadt,A5,G,2006,11.3,11.8,prestressed concrete,restriction for heavy traffic,2.3,2022,II,4,0,9,8.6065,49.90124
+BR-DE-016778,UF K 180 + WW (Ast B 45),DE716,bei Eppertshausen,B45,K 180,1984,41.1,9.5,prestressed concrete,,2.5,2022,II,0,0,9,8.82863,49.95021
+BR-DE-016779,UF Richerbach,DE716,bei Hergershausen,B26,,1962,4.3,10.0,steel,,2.1,2020,II,1,0,9,8.91809,49.93437
+BR-DE-016780,UF K 128,DE716,bei Dieburg,B45,K 128,1976,16.1,44.8,reinforced concrete,,2.4,2022,II,2,0,9,8.86511,49.90697
+BR-DE-016781,UF DB + WW/(UF DB + WW - Tbw Süd/West),DE716,bei Dieburg,B45,WiWeg.,1976,24.0,13.2,prestressed concrete,,3.0,2022,II,1,0,9,8.86171,49.90796
+BR-DE-016782,UF Dammweg/(UF Dammweg - Tbw 1),DE716,bei Dieburg,B45,WiWeg.,1975,11.3,13.2,reinforced concrete,,2.0,2022,II,1,0,9,8.85947,49.90928
+BR-DE-016783,UF L 3094/(UF L 3094 - Tbw 1),DE716,bei Dieburg,B45,L 3094,1978,14.7,15.2,prestressed concrete,,2.3,2022,II,9,0,9,8.85129,49.91278
+BR-DE-016784,UEF B 45/(UEF B 45 - Tbw Süd),DE716,bei Dieburg,B45,B 26,1978,36.6,13.2,prestressed concrete,,2.3,2020,II,5,0,9,8.869,49.90621
+BR-DE-016785,UF ehem. Feldbahn,DE716,bei Eppertshausen,B45,Forstw.,1984,3.4,28.0,reinforced concrete,,2.0,2022,II,2,0,9,8.83237,49.94705
+BR-DE-016786,UEF Ziegelhüttenweg (WW),DE716,bei Eppertshausen,,B 45,1983,39.2,4.5,prestressed concrete,,2.8,2022,,0,0,9,8.83416,49.94542
+BR-DE-016787,UF WW/(UF WW - Tbw 1),DE716,bei Eppertshausen,B45,WiWeg.,1983,6.1,13.2,reinforced concrete,,2.0,2022,II,0,0,9,8.84024,49.93984
+BR-DE-016788,UF Langwiesenbach,DE716,bei Eppertshausen,B45,,1983,2.2,46.3,reinforced concrete,,1.7,2022,II,0,0,9,8.84044,49.93966
+BR-DE-016789,UF ehem. Munabahn/(UF ehem. Munabahn - Tbw 1),DE716,bei Eppertshausen,B45,Forstw.,1984,7.3,13.2,reinforced concrete,,1.9,2022,II,0,0,9,8.84153,49.93855
+BR-DE-016790,UF Wasserweg/(UF Wasserweg - Tbw 1),DE716,bei Eppertshausen,B45,WiWeg.,1984,8.0,13.2,reinforced concrete,,2.2,2022,II,1,0,9,8.84288,49.93674
+BR-DE-016791,UEF Straße zum Depot,DE716,bei Münster,,B 45,1985,43.5,9.0,prestressed concrete,,2.9,2022,,2,0,9,8.84496,49.92782
+BR-DE-016792,UF Stiegelgraben + 2 WW/Tbw West ( Fahrtrichtung Dieburg ),DE716,bei Münster,B45,WiWeg.,1986,28.8,13.2,prestressed concrete,,2.0,2022,III,3,0,9,8.84566,49.9229
+BR-DE-016793,UF Gersprenz/(UF Gersprenz - Tbw 1),DE716,bei Münster,B45,,1985,30.0,13.2,prestressed concrete,,2.3,2022,II,1,0,9,8.846,49.92048
+BR-DE-016794,UF DB + WW/Tbw West ( Fahrtrichtung Dieburg ),DE716,bei Dieburg,B45,WiWeg.,1982,14.8,13.2,reinforced concrete,,2.7,2022,II,1,0,9,8.84934,49.91385
+BR-DE-016795,UF Semder Bach,DE716,bei Altheim,B26,,1993,10.6,11.2,reinforced concrete,,2.3,2020,II,5,0,9,8.89296,49.92162
+BR-DE-016796,UF Länderbach,DE716,bei Sickenhofen,B26,,2003,2.5,13.0,reinforced concrete,,1.3,2020,II,7,0,9,8.93519,49.94418
+BR-DE-016797,UEF Reißstraße,DE716,bei Eberstadt,,B 3,1970,46.9,7.8,prestressed concrete,,2.9,2021,,1,0,9,8.63584,49.8031
+BR-DE-016798,UEF L 3097,DE716,bei Pfungstadt,L3097,A 67,1934,50.0,11.0,composite steel and concrete,restriction for heavy traffic,2.9,2021,V,20,1,9,8.59261,49.83403
+BR-DE-016799,UEF B26 + Straßenbahn/UEF B 26 + Straßenbahn,DE716,bei Griesheim,B26,A 67,1966,52.2,37.0,prestressed concrete,,2.5,2021,III,11,0,9,8.59247,49.86478
+BR-DE-016800,UEF Gemeindestr.(Dornheimer Weg),DE716,bei Griesheim,,A 67,1964,50.0,6.4,prestressed concrete,,2.4,2021,V,2,0,9,8.56559,49.8802
+BR-DE-016801,UEF Äste A67 zu/von A672-Hähnchenkurve/UEF Ast A 67 zur A 672-Hähnchenkurve,DE716,bei Griesheim,A67,A 67,1965,65.8,10.8,prestressed concrete,,3.4,2021,V,3,0,9,8.58449,49.8698
+BR-DE-016802,UEF WW (Hochtanner Weg),DE716,bei Weiterstadt,,A 5,1972,51.0,5.5,prestressed concrete,,2.5,2022,II,2,0,9,8.60447,49.89107
+BR-DE-016803,UF WW + ehem. DB/UF WW + ehem. DB - FR Frankfurt,DE716,bei Weiterstadt,A5,WiWeg.,1978,13.6,23.2,prestressed concrete,,2.1,2022,II,7,0,9,8.60326,49.8845
+BR-DE-016804,UF Sandbach/UF Sandbach - FR Darmstadt,DE716,bei Eschollbrücken,A67,,1967,6.0,4.5,reinforced concrete,restriction for heavy traffic,2.7,2021,II,2,0,9,8.58293,49.81942
+BR-DE-016805,UF Darmbach/UF Darmbach - Verbreiterung FR Frankfurt,DE716,bei Weiterstadt,A5,,1935,4.9,39.1,reinforced concrete,restriction for heavy traffic,2.4,2022,II,3,0,9,8.60307,49.8834
+BR-DE-016806,UF Landwehrgraben/UF Landwehrgraben - FR Groß-Gerau,DE716,bei Griesheim,A67,,1964,4.8,13.8,reinforced concrete,,2.8,2021,III,4,0,9,8.56509,49.8805
+BR-DE-016807,UEF Brandschneise (Geh- und Radweg),DE716,bei Eberstadt,,B 426,1986,36.5,2.5,prestressed concrete,,2.7,2021,,6,0,9,8.64342,49.80094
+BR-DE-016808,UF Robert-Bosch-Straße/(UF Robert-Bosch-Straße - Tbw Süd),DE716,bei Weiterstadt,B42,G,1976,11.3,13.7,reinforced concrete,,2.3,2019,II,20,0,9,8.60931,49.89796
+BR-DE-016809,UEF B 426 + WW,DE716,bei Hahn,B426,A 67,2001,98.7,15.2,prestressed concrete,,2.4,2021,II,15,0,9,8.57175,49.80276
+BR-DE-016810,UEF B42-AS Weiterstadt/UEF B 42 -AS Weiterstadt-,DE716,bei Weiterstadt,B42,A 5,1976,50.5,29.0,prestressed concrete,,2.4,2022,V,13,0,9,8.60597,49.89859
+BR-DE-016811,UF Kleintiere,DE716,bei Pfungstadt,B426,,2001,2.4,20.0,steel,,1.0,2021,II,4,0,9,8.57394,49.80299
+BR-DE-016812,UEF L 3303,DE716,bei Eschollbrücken,L3303,A 67,2008,72.0,13.5,composite steel and concrete,,2.3,2021,I,8,0,9,8.58416,49.82125
+BR-DE-016813,UEF Gemeindestraße (K 149 alt)/UEF Stadtstraße (K 149 alt),DE716,bei Eschollbrücken,,A 67,2002,56.0,11.8,prestressed concrete,,2.0,2015,,4,0,9,8.57388,49.80594
+BR-DE-016814,UF Sandbach,DE716,bei Pfungstadt,B426,G+R,2003,20.0,13.2,prestressed concrete,,2.4,2021,II,0,0,9,8.59614,49.81522
+BR-DE-016815,UF WW+G+R(ehem. DB)/UF WW + G. u. R. - FR Groß-Gerau,DE716,bei Griesheim,A67,G+R,2004,22.5,14.8,prestressed concrete,,2.3,2021,III,4,0,9,8.57585,49.87428
+BR-DE-016816,UEF B42 (Ast A5) Ostseite/UEF B 42 - FR Weiterstadt,DE716,bei Weiterstadt,B42,A 5 (Ast),2008,13.0,29.0,reinforced concrete,restriction for heavy traffic,1.8,2022,I,13,0,9,8.60611,49.89856
+BR-DE-016817,UEF B42 (Ast A5) Westseite/UEF B 42 - FR Weiterstadt,DE716,bei Weiterstadt,B42,A 5 (Ast),2008,13.0,29.0,reinforced concrete,restriction for heavy traffic,2.0,2022,I,13,0,9,8.60584,49.89862
+BR-DE-016818,UF Gem. str. (Wiesenschneise)/UF Gem. str. - FR Groß-Gerau A 67,DE716,bei Griesheim,A672,G,2014,11.3,15.3,reinforced concrete,restriction for heavy traffic,1.8,2020,I,1,0,9,8.58985,49.87127
+BR-DE-016819,UF Fischbach,DE716,in Groß-Bieberau,B38,,1973,6.3,18.0,reinforced concrete,restriction for heavy traffic,2.0,2024,II,3,0,9,8.82823,49.80031
+BR-DE-016820,UF Wembach/(UF Wembach - Tbw 1),DE716,in Reinheim,B426,,1973,4.4,2.2,reinforced concrete,,2.0,2021,II,10,0,9,8.83134,49.82646
+BR-DE-016821,UF Wembach,DE716,bei Reinheim,B426,,1968,3.0,8.8,reinforced concrete,,2.5,2021,II,1,0,9,8.80705,49.81954
+BR-DE-016822,UF Modau,DE716,in Nieder-Ramstadt,B449,,1930,12.5,24.2,steel,,1.8,2025,II,9,0,9,8.70706,49.82943
+BR-DE-016823,UF Geh- und Radweg (ehem. DB),DE716,bei Roßdorf,B38,G+R,1970,10.5,14.0,reinforced concrete,,2.4,2024,II,2,0,9,8.77241,49.86053
+BR-DE-016824,UF Erbsenbach,DE716,bei Roßdorf,B38,,1971,3.8,23.8,reinforced concrete,restriction for heavy traffic,2.2,2024,II,18,0,9,8.7692,49.86286
+BR-DE-016825,UEF Messeler Weg (WW),DE716,bei Gundernhausen,,B 26,1969,47.5,7.0,prestressed concrete,,2.5,2020,,3,0,9,8.78414,49.87569
+BR-DE-016826,UEF B 38,DE716,bei Roßdorf,B38,B 26,1969,48.4,14.0,prestressed concrete,,2.8,2020,II,5,0,9,8.76387,49.87449
+BR-DE-016827,UEF Brunnersweg (WW),DE716,bei Roßdorf,,B 26,1970,52.3,7.0,prestressed concrete,,2.9,2020,,2,0,9,8.74335,49.86974
+BR-DE-016828,UF Ruthsenbach + Gehweg,DE716,bei Roßdorf,B26,Gehweg,1971,4.9,30.4,reinforced concrete,,2.0,2020,II,2,0,9,8.73054,49.8681
+BR-DE-016829,UEF K 128,DE716,bei Gundernhausen,K128,B 26,1978,104.4,11.0,prestressed concrete,,2.7,2020,V,4,0,9,8.79596,49.87525
+BR-DE-016830,UEF Waldstraße,DE716,bei Groß-Zimmern,,B 26,1978,100.3,10.8,prestressed concrete,,2.2,2020,I,4,0,9,8.8142,49.88368
+BR-DE-016831,UF Erbsenbach,DE716,bei Groß-Zimmern,B26,,1977,7.8,29.5,reinforced concrete,,2.0,2020,II,4,0,9,8.81981,49.88565
+BR-DE-016832,UEF Wingertsweg (WW),DE716,bei Dieburg,,B 26,1978,48.4,6.0,prestressed concrete,,2.0,2020,,3,0,9,8.82654,49.88677
+BR-DE-016833,UEF L 3114,DE716,bei Dieburg,L3114,B 26,1978,44.8,17.0,prestressed concrete,,2.5,2020,I,6,0,9,8.8318,49.88692
+BR-DE-016834,UF Nieder-Beerbacher-Straße,DE716,bei Nieder-Ramstadt,B426,WiWeg.,1988,35.3,13.1,prestressed concrete,,2.4,2021,II,1,0,9,8.6961,49.81744
+BR-DE-016835,UF K 138 + Waschenbach,DE716,bei Nieder-Ramstadt,B426,,2003,127.5,11.5,prestressed concrete,,2.2,2021,II,1,0,9,8.70419,49.8169
+BR-DE-016836,UF Griesbach + WW,DE716,bei Nieder-Ramstadt,B426,WiWeg.,2003,118.2,11.5,prestressed concrete,,2.3,2021,II,3,0,9,8.70736,49.81731
+BR-DE-016837,UF Bodenäckerweg,DE716,bei Ober-Ramstadt,B426,G,2000,36.8,15.5,prestressed concrete,,2.2,2021,II,13,0,9,8.72979,49.82679
+BR-DE-016838,UEF Breitensteinweg,DE716,bei Ober-Ramstadt,,B 426,1999,31.4,6.0,prestressed concrete,,2.2,2021,,0,0,9,8.73724,49.82297
+BR-DE-016839,UF Schwärzefloß + Gemeindestraße,DE716,bei Ober Ramstadt,B426,G,2000,37.6,15.5,prestressed concrete,,2.0,2021,II,4,0,9,8.74057,49.8212
+BR-DE-016840,UF Nieder-Modauer-Weg,DE716,bei Ober-Ramstadt,B426,G,1999,16.0,11.5,reinforced concrete,,2.7,2021,II,2,0,9,8.74474,49.8204
+BR-DE-016841,UF Modau,DE716,bei Nieder-Ramstadt,B426,,1987,40.0,13.1,prestressed concrete,,2.0,2021,II,0,0,9,8.68564,49.81872
+BR-DE-016842,UEF WW,DE716,bei Spachbrücken,,B 38,2010,30.5,6.0,reinforced concrete,,2.3,2024,,0,0,9,8.81751,49.84136
+BR-DE-016843,UF Geh- und Radweg,DE716,bei Reinheim,B38,G+R,2012,3.6,11.1,reinforced concrete,restriction for heavy traffic,1.9,2024,I,2,0,9,8.81983,49.83717
+BR-DE-016844,UF Dilsbach/,DE716,bei Reinheim-Spachbrücken,B38,,2013,4.4,25.2,steel,restriction for heavy traffic,1.4,2024,I,1,0,9,8.81988,49.83682
+BR-DE-016845,UEF verlängerte Mühlstraße,DE716,bei Reinheim,,B 38,2010,26.0,6.0,reinforced concrete,,1.9,2024,,0,0,9,8.81984,49.83602
+BR-DE-016846,UEF WW (Wendelweg),DE716,bei Reinheim,,B 38,2011,25.9,6.0,reinforced concrete,,1.9,2024,,1,0,9,8.81633,49.82863
+BR-DE-016847,UF DB + 2 WW/UF DB + 2 WW - Tbw Brücke,DE716,bei Reinheim,B38,WiWeg.,2011,39.0,11.5,reinforced concrete,restriction for heavy traffic,2.5,2024,I,0,0,9,8.81434,49.82559
+BR-DE-016848,UF B 426 + WW + Geh- und Radweg + Wembach,DE716,bei Reinheim,B38,B 426,2012,190.0,11.6,prestressed concrete,restriction for heavy traffic,2.2,2024,I,5,0,9,8.8166,49.82183
+BR-DE-016849,UEF Geh- und Radweg (BW 6)/UEF Geh- und Radweg,DE716,bei Reinheim,,B 38,2011,36.1,4.5,composite steel and concrete,restriction for heavy traffic,1.8,2024,,0,0,9,8.81924,49.8184
+BR-DE-016850,UF Geh- und Radweg + Graben,DE716,bei Reinheim,B38,G+R,2012,8.7,11.6,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,8.82184,49.81729
+BR-DE-016851,UEF WW,DE716,bei Reinheim,,B 38,2010,24.5,6.0,prestressed concrete,,1.9,2024,,1,0,9,8.82434,49.81661
+BR-DE-016852,UF Heubach,DE716,bei Heubach,B45,,1969,3.7,18.2,steel,,2.3,2022,II,5,0,9,8.93712,49.84574
+BR-DE-016853,UF Semder Bach,DE716,bei Semd,B45,,1983,7.2,16.0,reinforced concrete,,1.9,2022,II,2,0,9,8.88625,49.88504
+BR-DE-016854,UF Gersprenz (Geh- und Radweg),DE716,bei Ueberau,,,1904,21.8,6.4,stone,,2.3,2021,,1,0,9,8.84805,49.83042
+BR-DE-016855,UF Wembach,DE716,bei Reinheim,B426,,1950,3.3,11.8,reinforced concrete,,2.3,2021,II,2,0,9,8.84517,49.82958
+BR-DE-016856,UF Pferdsbach,DE716,bei Groß-Umstadt,B45,,1980,7.2,17.8,reinforced concrete,,2.8,2022,II,11,0,9,8.93166,49.85228
+BR-DE-016857,UF DB + WW,DE716,bei Groß-Umstadt,B45,WiWeg.,1979,16.6,14.5,prestressed concrete,,2.3,2022,II,1,0,9,8.92636,49.85452
+BR-DE-016858,UF Stadtstraße,DE716,bei Groß-Umstadt,B45,G,1978,23.0,14.5,prestressed concrete,,1.2,2022,II,6,0,9,8.91916,49.85837
+BR-DE-016859,UF Landwehr,DE716,bei Groß-Umstadt,B45,G,1978,7.8,14.5,reinforced concrete,,2.7,2022,II,1,0,9,8.91574,49.86647
+BR-DE-016860,UF Gersprenz/(UF Gersprenz - Tbw Nord),DE716,bei Dieburg,B26,,1978,18.5,14.7,prestressed concrete,,2.4,2020,II,0,0,9,8.84069,49.8866
+BR-DE-016861,UEF K 126,DE716,bei Dieburg,K126,B 26,1978,40.9,10.8,prestressed concrete,,2.0,2020,I,1,0,9,8.84296,49.8866
+BR-DE-016862,UF Hennesgraben + WW,DE716,bei Dieburg,B26,WiWeg.,1978,5.6,29.5,reinforced concrete,,1.8,2020,II,1,0,9,8.84831,49.88702
+BR-DE-016863,UEF B 45,DE716,bei Dieburg,B45,B 26,1979,41.0,14.8,prestressed concrete,,2.4,2020,II,8,0,9,8.86066,49.89153
+BR-DE-016864,UEF Kapuzinerschneise,DE716,bei Dieburg,,B 26,1978,48.4,6.0,prestressed concrete,,1.8,2020,,1,0,9,8.86653,49.89787
+BR-DE-016865,UEF WW,DE716,bei Semd,,B 45,1986,48.5,6.0,prestressed concrete,,2.3,2022,,2,0,9,8.88394,49.88587
+BR-DE-016866,UF Gersprenz,DE716,bei Ueberau,B426,,2003,26.2,11.5,prestressed concrete,,1.9,2021,II,1,0,9,8.84831,49.83037
+BR-DE-016867,UF Wembach,DE716,in Reinheim,B426,,2008,5.8,10.2,reinforced concrete,restriction for heavy traffic,2.5,2021,I,4,0,9,8.8375,49.82822
+BR-DE-016868,UF Graben,DE716,bei Bickenbach,B3,,1960,2.2,24.5,reinforced concrete,,1.8,2021,II,1,0,9,8.62101,49.76255
+BR-DE-016869,UEF L3112/UEF L 3112,DE716,bei Alsbach,L3112,A 5,1965,39.0,13.0,prestressed concrete,,3.0,2022,III,1,0,9,8.59167,49.73767
+BR-DE-016870,UEF L 3303 -AS Seeheim-Jugenheim-,DE716,bei Seeheim,L3303,A 5,1965,75.2,14.0,prestressed concrete,,2.0,2022,V,22,0,9,8.61398,49.77574
+BR-DE-016871,UEF L 3112,DE716,bei Alsbach,L3112,B 3,1973,17.3,15.0,prestressed concrete,,2.9,2021,I,7,0,9,8.60908,49.73957
+BR-DE-016872,UF Landbach,DE716,in Bickenbach,B3,,1981,3.8,15.6,reinforced concrete,,1.9,2021,II,2,0,9,8.61948,49.75521
+BR-DE-016873,UF Rothgraben/UF Rothgraben - FR Darmstadt,DE716,bei Allmendfeld,A67,,1961,4.7,3.0,reinforced concrete,,2.8,2021,II,6,0,9,8.55166,49.77671
+BR-DE-016874,UF Modau/UF Modau - BW Mitte,DE716,bei Hahn,A67,,1934,5.8,27.2,reinforced concrete,,3.5,2021,II,14,0,9,8.56209,49.78888
+BR-DE-016875,UF Landbach/UF Landbach - FR Darmstadt,DE716,bei Bickenbach,A5,,1966,6.6,15.7,reinforced concrete,,2.4,2023,III,2,1,9,8.59656,49.75953
+BR-DE-016876,UF WW (Seeheimer Viehweg),DE716,bei Bickenbach,A5,WiWeg.,1965,6.6,46.4,reinforced concrete,,2.7,2023,III,4,0,9,8.6018,49.76613
+BR-DE-016877,UF DB,DE716,bei Bickenbach,A5,,1966,47.9,31.5,prestressed concrete,,3.2,2023,V,1,0,9,8.60784,49.77075
+BR-DE-016878,UEF WW (Weidäckerweg),DE716,bei Bickenbach,,A 5,1966,42.4,6.5,prestressed concrete,,2.7,2023,V,4,0,9,8.59608,49.75861
+BR-DE-016879,UEF Gemeindestr.(Seeheimer Straße),DE716,bei Pfungstadt,,A 5,1965,53.2,8.5,prestressed concrete,,2.2,2022,V,1,0,9,8.61817,49.78676
+BR-DE-016880,UEF WW (Weiler Weg),DE716,bei Alsbach,,A 5,1966,47.0,6.5,prestressed concrete,,2.8,2023,V,5,0,9,8.59304,49.74964
+BR-DE-016881,UEF Gemeindestraße (B 426 alt),DE716,bei Hahn,,A 67,2007,66.0,11.8,prestressed concrete,,1.8,2021,,4,0,9,8.56656,49.79504
+BR-DE-016882,UEF Gemeindestr.(Gernsheimer Weg),DE716,bei Hahn,,A 67,2016,28.9,5.0,prestressed concrete,,2.3,2021,,3,1,9,8.55392,49.77934
+BR-DE-016883,UF Gersprenz,DE716,bei Groß-Bieberau,B38,,1954,13.7,10.8,reinforced concrete,,2.2,2024,III,2,0,9,8.83399,49.79771
+BR-DE-016884,UF B 43 + Ast A 3 + DB -AS Raunheim-/UF B 43 + Ast A 3 - Parallelfahrbahn FR Köln,DE717,bei Raunheim,A3,B 43,1974,56.9,19.0,prestressed concrete,,2.8,2019,II,13,0,9,8.47655,50.0267
+BR-DE-016885,UEF WW (Hohewartschneise/Eichenrainweg),DE717,bei Raunheim,,A 67,1963,48.2,6.5,prestressed concrete,,2.8,2021,V,6,0,9,8.47854,50.00105
+BR-DE-016886,UEF WW (Aschaffenburger Str.),DE717,bei Raunheim,,A 67,1962,43.6,9.0,prestressed concrete,,2.7,2021,V,5,0,9,8.49341,50.0112
+BR-DE-016887,UEF WW (Holzweg) -Mönchhof Dreieck-/UEF WW (Holzweg),DE717,bei Raunheim,,A 67,1962,125.1,6.5,prestressed concrete,,2.5,2019,V,5,0,9,8.49605,50.01893
+BR-DE-016888,UF Ast A3 -Mönchhof Dreieck-/UF Ast A 3 -Mönchhof Dreieck-,DE717,bei Raunheim,A3,A 3 (Ast),1962,47.7,15.0,prestressed concrete,,3.0,2013,IV,1,0,9,8.49168,50.02497
+BR-DE-016889,UF Main-Mainbrücke Eddersheim/FR Köln (Parallelfahrbahn außen links),DE717,bei Eddersheim,A3,waterway,1974,324.0,17.0,prestressed concrete,,3.0,2019,V,4,0,9,8.46801,50.0284
+BR-DE-016890,UF Main + DB -Mainbrücke Hochheim-/UF Gem. str. -Mainbrücke Hochheim- Vorlandbrücke,DE717,bei Hochheim,A671,G,1966,277.8,24.5,prestressed concrete,,3.0,2020,V,3,0,9,8.34538,50.00002
+BR-DE-016891,UF WW -Mönchhof Dreieck-,DE717,bei Raunheim,A3,WiWeg.,1963,5.0,15.0,steel,,3.0,2019,III,2,0,9,8.48991,50.02533
+BR-DE-016892,UF Ast A 3 -Mönchhof Dreieck-,DE717,bei Raunheim,A3,A 3 (Ast),1963,46.5,28.6,prestressed concrete,,3.0,2019,V,7,0,9,8.49221,50.02634
+BR-DE-016893,UEF B 519/(UEF B 519 - Tbw 1),DE717,bei Rüsselsheim,B519,B 43,1975,33.6,14.5,prestressed concrete,,2.2,2019,II,5,0,9,8.42579,50.00392
+BR-DE-016894,UF Geh- und Radweg,DE717,bei Raunheim,B43,G+R,1975,5.0,30.6,reinforced concrete,,2.0,2019,II,2,0,9,8.42657,50.00604
+BR-DE-016895,UF Ladestraße/(UF Ladestraße - Tbw Nord),DE717,bei Raunheim,B43,G,1975,8.5,11.9,reinforced concrete,,2.0,2019,II,2,0,9,8.43884,50.01147
+BR-DE-016896,UF Ziegelhüttenweg / Wanne/(UF Ziegelhüttenweg - Tbw Brücke Süd-Ost),DE717,bei Raunheim,B43,G,1976,7.7,11.0,reinforced concrete,,1.8,2019,II,1,0,9,8.44547,50.01436
+BR-DE-016897,UF Mainstraße / Wanne/(UF Mainstraße - Tbw Brücke Nord-West),DE717,bei Raunheim,B43,G,1975,7.7,11.7,reinforced concrete,,2.0,2019,II,3,0,9,8.45197,50.01695
+BR-DE-016898,UF am Maindücker/(UF am Maindücker - Tbw Süd),DE717,bei Raunheim,B43,G,1975,7.7,11.6,reinforced concrete,,2.0,2019,II,1,0,9,8.45963,50.02044
+BR-DE-016899,UEF Ast B 43 / AS Raunheim Ost,DE717,bei Raunheim,B43,B 43,1976,49.0,21.5,prestressed concrete,,1.5,2019,III,1,0,9,8.46314,50.02116
+BR-DE-016900,UF B 43 Süd(Rampe West)-AS Raunheim-/UF B 43 Süd - FR B 43,DE717,bei Raunheim,A3,B 43,1978,45.5,9.5,prestressed concrete,,2.5,2019,III,14,0,9,8.47444,50.02522
+BR-DE-016901,UF B 43 Nord(Rampe Ost) -AS Raunheim-/UF B 43 Nord - FR B 43,DE717,bei Raunheim,A3,B 43,1978,43.0,9.5,prestressed concrete,,3.0,2019,III,13,0,9,8.47725,50.02762
+BR-DE-016902,UF WW (Häfnerweg)/UF WW (Block 4 + 5),DE717,bei Raunheim,A3,WiWeg.,1998,4.6,19.2,reinforced concrete,,2.1,2019,II,2,0,9,8.49237,50.02746
+BR-DE-016903,UEF Ast A3 -Mönchhof Dreieck-/UEF Ast A 3 -Mönchhof Dreieck-FR Darmstadt,DE717,bei Raunheim,A3,A 3,2022,272.0,16.6,prestressed concrete,,1.8,2022,I,4,0,9,8.49361,50.02761
+BR-DE-016904,"UF B 43 bei Kelsterbach/UF B43 bei Kelsterbach, RF Kelsterbach",DE717,Kelsterbach,B43,B 43,2025,31.3,13.2,reinforced concrete,,1.1,2025,I,6,0,9,8.55248,50.05026
+BR-DE-016905,UEF B 44,DE717,bei Walldorf,B44,A 5,1973,78.1,12.0,prestressed concrete,,2.5,2024,II,1,0,9,8.5954,50.00794
+BR-DE-016906,UF DB,DE717,Kelsterbach,B43,,1971,10.8,67.0,reinforced concrete,,2.7,2021,II,4,0,9,8.55422,50.05079
+BR-DE-016907,UEF B 43/FR Mainz,DE717,Kelsterbach,B43,B 40,1972,46.8,11.2,prestressed concrete,,3.0,2020,III,6,0,9,8.5496,50.06197
+BR-DE-016908,UF DB,DE717,Kelsterbach,B43,,1971,19.3,12.0,prestressed concrete,,2.7,2021,II,3,0,9,8.55325,50.05137
+BR-DE-016909,"UF Geh + Radweg/Überbau, AS Kelsterbach",DE717,Kelsterbach,B43,G+R,1972,4.5,15.7,reinforced concrete,,2.8,2021,II,7,0,9,8.55134,50.05176
+BR-DE-016910,UEF WW -Fichtenschneise-,DE717,Kelsterbach,,B 43,1972,44.0,6.0,prestressed concrete,,2.4,2021,,0,0,9,8.54914,50.05716
+BR-DE-016911,UEF WW,DE717,Kelsterbach,,B 40,1972,49.1,5.1,prestressed concrete,,2.4,2020,,0,0,9,8.54997,50.0652
+BR-DE-016912,UEF WW + DB/UEF WW,DE717,Kelsterbach,,B 40,1972,33.3,5.7,prestressed concrete,,3.3,2020,V,1,0,9,8.54978,50.06589
+BR-DE-016913,UEF WW (Siebensteinschneise),DE717,bei Mörfelden,,A 5,1972,50.7,6.5,prestressed concrete,,3.0,2024,II,2,0,9,8.59785,49.99771
+BR-DE-016914,UEF Gemeindestraße (Aschaffenburgerstr.),DE717,bei Walldorf,,A 5,1973,49.9,15.5,prestressed concrete,,2.9,2024,II,2,0,9,8.59426,50.0127
+BR-DE-016915,UF WW KIRCHWEG -Schwanheimer Knoten-/FR Hattersheim,DE717,Kelsterbach,B40,WiWeg.,1976,6.4,18.0,reinforced concrete,,2.3,2020,II,3,0,9,8.52857,50.07688
+BR-DE-016916,UEF Geh + Radweg,DE717,Kelsterbach,,B 43 (Ast),1973,46.8,3.0,prestressed concrete,,1.9,2021,,0,0,9,8.54715,50.06285
+BR-DE-016917,UEF B 43 (Kelsterbacher Spange) -AS Kelsterbach-/UEF B 43 - FR Kelsterbach,DE717,bei Frankfurt-Flughafen,B43,A 3,1987,49.4,15.5,prestressed concrete,,2.4,2019,II,8,0,9,8.55334,50.04917
+BR-DE-016918,UEF Gemeindestr.(Mörfelder Str.) -AS Kelsterbach-,DE717,bei Frankfurt-Flughafen,,A 3,1990,109.5,13.0,prestressed concrete,,3.0,2019,I,6,1,9,8.54874,50.04817
+BR-DE-016919,UF Ast A 3 -AS Kelsterbach-/UF Ast A 3 - FR Köln,DE717,bei Kelsterbach,A3,A 3 (Ast),1990,21.0,18.8,prestressed concrete,,2.2,2019,III,4,0,9,8.546,50.0474
+BR-DE-016920,UEF WW (Heegwaldschneise),DE717,bei Kelsterbach,,A 3,1996,65.4,6.0,reinforced concrete,,2.7,2019,I,12,0,9,8.50634,50.03165
+BR-DE-016921,UEF WW (Betriebsrampe zur Heegwaldschneise),DE717,bei Kelsterbach,,,1997,36.1,6.0,reinforced concrete,,2.4,2019,II,14,0,9,8.50601,50.03152
+BR-DE-016922,UEF Zufahrts- u. Abfahrtsrampe AIRRAIL-Center/AIRRAIL-Center Achse 1 - 3,DE717,bei Kelsterbach,,,2004,50.4,10.9,composite steel and concrete,,2.2,2019,II,4,0,9,8.546,50.0474
+BR-DE-016923,UEF K 152 (Okrifteler Straße),DE717,bei Kelsterbach,K152,A 3,2009,38.2,8.4,prestressed concrete,,2.5,2019,,6,0,9,8.5227,50.03819
+BR-DE-016924,Rheinbrücke Mainz-Weisenau/Rhein-Vorlandbrücke (Hessen),DE717,bei Ginsheim-Gustavsburg,A60,,1962,412.4,25.8,composite steel and concrete,,2.8,2020,V,3,0,9,8.32471,49.97615
+BR-DE-016925,Rheinbrücke Mainz-Weisenau/Rheinbrücke (Rheinland-Pfalz),DE717,bei Ginsheim-Gustavsburg,A60,waterway,1961,409.4,24.9,steel,,3.0,2020,V,6,0,9,8.32129,49.97437
+BR-DE-016926,UF Landgraben,DE717,bei Berkach,B44,,1959,5.7,14.2,reinforced concrete,,1.8,2024,II,6,0,9,8.48028,49.9008
+BR-DE-016927,UEF B 44 -AS Groß-Gerau-,DE717,bei Groß-Gerau,B44,A 67,1964,73.5,18.1,prestressed concrete,,3.0,2021,II,6,0,9,8.48851,49.93107
+BR-DE-016928,UEF L3040-AS Rüsselsheim Mitte/UEF L 3040 - FR Rüsselsheim,DE717,bei Rüsselsheim-Hassloch,L3040,A 60,1966,59.6,10.2,prestressed concrete,,3.5,2021,II,10,0,9,8.43876,49.9754
+BR-DE-016929,UEF B 486 -AS Rüsselsheim Ost-,DE717,bei Rüsselsheim-Hassloch,B486,A 67,1963,74.6,14.0,prestressed concrete,,2.3,2021,I,13,0,9,8.46797,49.98989
+BR-DE-016930,UF Horlache + WW + Geh- und Radweg,DE717,bei Hassloch,B486,G+R,1962,38.6,17.5,reinforced concrete,,2.2,2020,II,1,0,9,8.46394,49.9893
+BR-DE-016931,UF Geh- und Radweg/(UF Geh- und Radweg - Tbw Brücke),DE717,in Hassloch,B486,Gehweg,1965,5.3,20.6,reinforced concrete,,1.9,2020,II,4,0,9,8.4559,49.987
+BR-DE-016932,UF Geh- und Radweg/(UF Geh- und Radweg - Tbw Brücke),DE717,in Hassloch,B486,G+R,1965,5.3,26.4,reinforced concrete,,2.1,2020,II,7,1,9,8.44911,49.98736
+BR-DE-016933,UF Geh- und Radweg/(UF Geh- und Radweg - Tbw Brücke),DE717,in Hassloch,B486,G+R,1965,5.3,26.0,reinforced concrete,,1.0,2020,II,27,0,9,8.44244,49.98752
+BR-DE-016934,UF Geh- und Radweg/(UF Geh- und Radweg - Tbw Brücke),DE717,in Rüsselsheim,B486,G+R,1965,5.3,26.1,reinforced concrete,,1.7,2020,II,0,0,9,8.43937,49.98751
+BR-DE-016935,UEF B 519/UEF B 519 - FR Trebur,DE717,bei Rüsselsheim,B519,A 60,1966,56.0,13.1,prestressed concrete,,2.7,2021,V,30,0,9,8.41338,49.97486
+BR-DE-016936,UEF Kurt-Schumacher-Ring,DE717,in Rüsselsheim,,B 519,1967,46.0,19.2,prestressed concrete,,1.8,2020,,13,1,9,8.41312,49.97848
+BR-DE-016937,UF Geh- und Radweg/(UF Geh- und Radweg - Tbw Nord),DE717,in Rüsselsheim,B43,G+R,1958,6.9,11.4,reinforced concrete,,2.1,2019,II,4,0,9,8.40296,49.98506
+BR-DE-016938,"UEF Ast B 43, Opeltor 60",DE717,bei Bischofsheim,B43,B 43,1959,47.1,11.6,prestressed concrete,,2.9,2019,V,2,0,9,8.37355,49.99136
+BR-DE-016939,UEF Ast zur K 202,DE717,bei Bischofsheim,B43,B 43,1959,41.4,13.0,prestressed concrete,restriction for heavy traffic,2.9,2019,V,2,0,9,8.35805,49.99372
+BR-DE-016940,UF B 43 + DB -AS Gustavsburg-/UF B 43 + DB - FR Wiesb. Mainzer-Str.,DE717,bei Bischofsheim,A671,B 43,1963,96.0,14.5,prestressed concrete,,2.5,2020,V,3,0,9,8.34503,49.99538
+BR-DE-016941,UEF L 3482,DE717,bei Ginsheim-Gustavsburg,L3482,A 671,1961,43.3,15.5,prestressed concrete,,2.9,2020,V,5,0,9,8.34317,49.9932
+BR-DE-016942,UEF K201-Mainspitz Dreieck/UEF K 201,DE717,bei Bischofsheim,K201,A 60,1962,70.8,10.5,prestressed concrete,,2.9,2021,V,0,0,9,8.3483,49.97995
+BR-DE-016943,UEF L 3482 -AS Bischofsheim-/UEF L 3482,DE717,bei Bischofsheim,L3482,A 60,1965,105.9,14.0,prestressed concrete,,2.9,2021,V,5,0,9,8.38244,49.97312
+BR-DE-016944,UEF Gehweg,DE717,bei Bischofsheim,,B 43,1959,56.0,2.0,reinforced concrete,,2.0,2019,,2,0,9,8.36349,49.99153
+BR-DE-016945,UEF WW (Procter & Gamble-Straße),DE717,bei Groß-Gerau,,A 67,1963,42.1,7.6,prestressed concrete,,2.9,2021,V,1,0,9,8.49975,49.9264
+BR-DE-016946,UEF Gemeindestr.(Waldstraße),DE717,bei Groß-Gerau,,A 67,1963,56.3,7.5,prestressed concrete,,3.0,2021,V,2,0,9,8.48431,49.93364
+BR-DE-016947,UEF WW (Feldschneise),DE717,bei Groß-Gerau,,A 67,1962,44.0,6.0,prestressed concrete,,2.5,2021,V,3,0,9,8.47901,49.93977
+BR-DE-016948,UEF WW (Nauheimer Straße),DE717,bei Nauheim,,A 67,1962,42.4,6.0,prestressed concrete,,2.5,2021,V,1,1,9,8.47596,49.95537
+BR-DE-016949,UF Schwarzbach,DE717,bei Königstädten,A67,,1962,7.1,28.0,reinforced concrete,,2.7,2021,III,2,0,9,8.47121,49.96301
+BR-DE-016950,UEF WW -Rüsselsheimer Dreieck-,DE717,bei Hassloch,,A 67,1964,127.5,7.5,prestressed concrete,,2.3,2021,V,4,1,9,8.46643,49.97129
+BR-DE-016951,UF Gemeindestr.(Stockstr.) -Rüsselsheimer Dreieck-,DE717,bei Hassloch,A60,G,1964,8.0,15.0,reinforced concrete,,2.8,2021,III,0,0,9,8.45917,49.97542
+BR-DE-016952,UEF Ast A 60 -Rüsselsheimer Dreieck-,DE717,bei Rüsselsheim-Hassloch,A60,A 67,1964,145.5,15.0,prestressed concrete,,2.9,2021,V,2,0,9,8.46535,49.97513
+BR-DE-016953,UEF Ast A 60 -Rüsselsheimer Dreieck-,DE717,bei Rüsselsheim-Hassloch,A60,A 67,1964,134.0,15.0,prestressed concrete,,3.0,2021,V,3,0,9,8.46503,49.97832
+BR-DE-016954,UEF Gemeindestr.(Stockstr.) -Rüsselsheimer Dreieck/UEF Gemeindestr. (Stockstr.),DE717,bei Hassloch,,A 60 (Ast),1965,66.0,7.4,prestressed concrete,,2.8,2021,V,0,0,9,8.45691,49.97755
+BR-DE-016955,UEF WW,DE717,bei Hassloch,,A 60,1966,38.0,7.0,prestressed concrete,,2.5,2021,II,5,0,9,8.42949,49.97473
+BR-DE-016956,UEF Geh- und Radweg,DE717,bei Rüsselsheim-Hassloch,,A 67,1964,82.7,4.8,prestressed concrete,,2.8,2021,V,3,0,9,8.46576,49.98454
+BR-DE-016957,UF Gemeindestr. (Oppenheimer Str.)/UF Gemeindestr. - FR Ginsheim,DE717,bei Bischofsheim,A60,G,1965,14.0,14.7,reinforced concrete,,2.7,2021,III,7,0,9,8.3977,49.97377
+BR-DE-016958,UF DB + WW/UF DB + WW - FR Ginsheim,DE717,bei Bauschheim,A60,WiWeg.,1966,36.7,14.8,prestressed concrete,,2.9,2021,III,9,0,9,8.39338,49.9734
+BR-DE-016959,UEF WW (Hundweg),DE717,bei Bauschheim,,A 60,1962,58.8,7.1,prestressed concrete,,2.4,2021,V,1,0,9,8.36277,49.97496
+BR-DE-016960,UEF WW (Tagweide) -Mainspitz Dreieck-/UEF WW (Tagweide),DE717,bei Bischofsheim,,A 671,1961,65.4,8.2,prestressed concrete,,2.5,2020,V,10,0,9,8.33912,49.9888
+BR-DE-016961,UF Geh- und Radweg,DE717,bei Ginsheim-Gustavsburg,A671,G+R,1963,5.8,38.4,reinforced concrete,,1.8,2020,III,12,0,9,8.34546,49.99702
+BR-DE-016962,UF Heegbach,DE717,bei Nauheim,A67,,1963,5.1,30.0,reinforced concrete,,2.7,2021,III,2,1,9,8.47734,49.95089
+BR-DE-016963,UF Apfelbach,DE717,bei Groß-Gerau,A67,,1963,5.4,33.5,reinforced concrete,,2.8,2021,III,2,0,9,8.47764,49.94714
+BR-DE-016964,UF WW (Farrweg) -Mainspitz Dreieck-/UF WW (Farrweg),DE717,bei Ginsheim-Gustavsburg,A60,WiWeg.,1961,4.3,14.2,reinforced concrete,,2.5,2021,III,0,0,9,8.34067,49.9836
+BR-DE-016965,UF Gemeindestr.(Stockstr.) -Rüsselsheimer Dreieck-,DE717,bei Rüsselsheim-Hassloch,A60,G,1964,8.0,15.0,reinforced concrete,,2.8,2021,III,0,0,9,8.45849,49.97616
+BR-DE-016966,UF Geh- und Radweg -AS Groß-Gerau-,DE717,bei Groß-Gerau,A67,G+R,1964,5.2,23.3,reinforced concrete,,2.5,2021,III,11,0,9,8.49025,49.9321
+BR-DE-016967,UF Wasserleitung (Schutzbauwerk),DE717,bei Bischofsheim,A60,,1966,3.4,57.9,reinforced concrete,,2.0,2021,III,6,0,9,8.39436,49.97348
+BR-DE-016968,UEF L 3482,DE717,bei Bischofsheim,L3482,B 43,1979,47.8,15.0,prestressed concrete,,2.9,2019,II,2,0,9,8.33923,49.99536
+BR-DE-016969,UF Flurgraben -Mainspitz Dreieck-,DE717,bei Bischofsheim,A671,,1961,5.4,48.8,reinforced concrete,,2.9,2020,III,6,0,9,8.33897,49.98854
+BR-DE-016970,UEF A 671 -Mainspitz Dreieck-/UEF A 671 - FR Rüsselsheim,DE717,bei Bischofsheim,A671,A 60,2005,63.2,12.4,prestressed concrete,restriction for heavy traffic,2.3,2021,I,9,0,9,8.33886,49.98234
+BR-DE-016971,UEFen GW-Trog/(Tbw UEF Joh.-Seb.-Bach-Straße),DE717,in Rüsselsheim,,B 43,1958,26.7,10.7,reinforced concrete,,2.0,2019,,15,0,9,8.42461,49.99441
+BR-DE-016972,UEF L 3040 -AS Ginsheim/Gustavsburg-,DE717,bei Ginsheim-Gustavsburg,L3040,A 60,2011,80.0,13.5,composite steel and concrete,restriction for heavy traffic,2.4,2021,I,15,0,9,8.33471,49.98115
+BR-DE-016973,UF DB + WW/(UF DB + WW - Tbw FR Bischofsheim)),DE717,bei Rüsselsheim,B43,WiWeg.,2014,43.5,10.3,prestressed concrete,restriction for heavy traffic,1.3,2019,I,1,0,9,8.38617,49.98465
+BR-DE-016974,UF WW (ehem. L3094)/UF WW (ehem. L 3094) - FR Mönchhof,DE717,bei Groß-Gerau,A67,WiWeg.,1964,47.0,15.0,prestressed concrete,,3.0,2024,V,0,0,9,8.50742,49.92008
+BR-DE-016975,UEF B 42/B 44 -AS Büttelborn-,DE717,bei Büttelborn,B42,A 67,1964,95.9,18.1,prestressed concrete,,2.5,2021,V,7,1,9,8.51593,49.90568
+BR-DE-016976,UF Taunusstraße,DE717,bei Büttelborn,B44,G,1963,9.7,20.5,reinforced concrete,,2.5,2024,II,17,0,9,8.51266,49.90548
+BR-DE-016977,UF Speßgraben,DE717,bei Büttelborn,B44,,1966,2.1,35.8,steel,,2.0,2024,II,12,0,9,8.50319,49.9072
+BR-DE-016978,UF Apfelbach,DE717,bei Groß-Gerau,B44,,1976,8.4,14.0,reinforced concrete,,2.2,2024,II,0,0,9,8.52129,49.94791
+BR-DE-016979,UF Gundbach,DE717,bei Mörfelden,B486,,1953,3.2,10.6,reinforced concrete,,2.8,2020,III,7,0,9,8.5067,49.97747
+BR-DE-016980,UEF B 486/UEF B 486 - FR Mörfelden,DE717,bei Mörfelden,B486,A 5,1975,72.1,16.7,prestressed concrete,,2.3,2022,III,12,0,9,8.6013,49.98326
+BR-DE-016981,UF DB/UF DB - FR Mönchhof-Dreieck,DE717,bei Groß-Gerau,A67,,1964,12.3,15.2,prestressed concrete,,2.5,2021,V,2,0,9,8.50623,49.92156
+BR-DE-016982,UEF L 3094,DE717,bei Büttelborn,L3094,A 67,1963,47.9,9.0,prestressed concrete,,2.7,2021,V,1,0,9,8.51269,49.90905
+BR-DE-016983,UEF L3303-Büttelborn/UEF L 3303,DE717,bei Büttelborn,L3303,A 67,1963,81.9,8.5,prestressed concrete,restriction for heavy traffic,2.9,2021,V,3,0,9,8.52267,49.9017
+BR-DE-016984,UF Hegbach/UF Hegbach - Verbreiterung FR Frankfurt,DE717,bei Mörfelden,A5,,1972,5.0,7.4,reinforced concrete,restriction for heavy traffic,2.7,2022,II,2,0,9,8.6052,49.96691
+BR-DE-016985,UEF WW (Kalbschneise),DE717,bei Mörfelden,,A 5,1972,49.7,6.5,prestressed concrete,,2.0,2022,V,4,0,9,8.60384,49.97262
+BR-DE-016986,UF Geräthsbach,DE717,in Mörfelden,B486,,1969,5.5,12.0,reinforced concrete,,2.2,2020,II,3,0,9,8.562,49.9711
+BR-DE-016987,UEF K 164,DE717,bei Mörfelden,K164,B 44,1983,69.7,10.0,prestressed concrete,,2.4,2024,I,3,0,9,8.53822,49.95482
+BR-DE-016988,UF Schlimmer Graben,DE717,bei Groß-Gerau,A67,,1960,2.2,38.0,steel,,2.3,2021,III,1,0,9,8.5116,49.91075
+BR-DE-016989,UF Hegbach,DE717,bei Mörfelden,B44,,2006,9.7,13.2,reinforced concrete,,2.5,2024,I,1,1,9,8.54908,49.96387
+BR-DE-016990,UF Schwarzbach (Geh- u. Radweg),DE717,bei Mörfelden,,,2013,12.4,2.5,steel,,2.0,2024,,7,0,9,8.50669,49.97747
+BR-DE-016991,UF Mühlbach + WW/UF Mühlbach + WW - FR Groß-Gerau,DE717,bei Groß-Gerau,A67,WiWeg.,2016,17.0,15.3,prestressed concrete,restriction for heavy traffic,1.9,2021,I,4,0,9,8.5044,49.92331
+BR-DE-016992,UF Scheidgraben,DE717,in Dornheim,B44,,1961,3.3,16.0,steel,,1.2,2024,II,3,0,9,8.48277,49.87504
+BR-DE-016993,UF Scheidgraben,DE717,bei Wolfskehlen,B44,,1980,8.9,13.6,reinforced concrete,,2.0,2024,II,0,0,9,8.48802,49.86516
+BR-DE-016994,UF DB + K 155 + K 158 + Schwarzbach,DE717,bei Goddelau,B44,K 155,1998,207.0,11.0,prestressed concrete,,2.4,2024,II,0,0,9,8.48011,49.82051
+BR-DE-016995,UF DB + 2 WW,DE717,bei Wolfskehlen,B26,WiWeg.,2004,47.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2020,II,0,0,9,8.49295,49.84792
+BR-DE-016996,UF Scheidgraben,DE717,bei Wolfskehlen,B26,,2003,11.3,11.5,reinforced concrete,,2.2,2020,II,2,0,9,8.49782,49.84694
+BR-DE-016997,UEF WW (Hundstraße),DE717,bei Griesheim,,A 67,1963,46.3,6.5,prestressed concrete,,2.5,2021,V,1,0,9,8.55049,49.88971
+BR-DE-016998,UF Geh- und Radweg/(UF Geh- und Radweg - Tbw Brücke),DE717,bei Wolfskehlen,B26,G+R,2004,5.1,11.3,reinforced concrete,,2.0,2020,II,7,0,9,8.50116,49.84698
+BR-DE-016999,UF Modau,DE717,bei Stockstadt,B44,,1995,11.2,11.0,reinforced concrete,,1.7,2024,II,0,0,9,8.48423,49.79617
+BR-DE-017000,UF Fanggraben,DE717,bei Biebesheim,B44,,1995,14.2,11.0,prestressed concrete,,1.2,2024,II,0,0,9,8.48446,49.79349
+BR-DE-017001,UEF Brunnenweg,DE717,bei Biebesheim,,B 44,1997,31.5,4.5,prestressed concrete,,2.0,2024,,1,0,9,8.48695,49.78748
+BR-DE-017002,UF Industriestraße + Industriegleis,DE717,bei Biebesheim,B44,G,1997,23.5,11.0,prestressed concrete,,1.9,2024,II,1,0,9,8.49406,49.77815
+BR-DE-017003,UF Fernwasserleitung (Schutzbauwerk),DE717,bei Biebesheim,B44,,1998,4.9,44.0,reinforced concrete,,2.0,2024,II,2,1,9,8.4958,49.77549
+BR-DE-017004,UF Geh- und Radweg (Pilgerweg),DE717,bei Klein-Rohrheim,B44,G+R,2017,4.0,10.7,reinforced concrete,,1.2,2022,,5,0,9,8.49696,49.7422
+BR-DE-017005,UF + LSW Winkelbach/UF Winkelbach,DE717,bei Klein-Rohrheim,B44,,2017,19.0,12.0,reinforced concrete,,1.4,2024,,1,0,9,8.49419,49.7382
+BR-DE-017006,UF Winkelbach (WW),DE717,bei Klein-Rohrheim,,,2017,17.0,5.5,prestressed concrete,,1.4,2024,,1,0,9,8.49447,49.7388
+BR-DE-017007,UF Radweg,DE717,bei Klein-Rohrheim,B44,Radweg,2017,3.7,11.7,reinforced concrete,,1.2,2022,,1,0,9,8.49124,49.73174
+BR-DE-017008,UF Modau,DE717,bei Allmendfeld,B426,,1971,7.3,17.5,reinforced concrete,,2.0,2021,II,8,0,9,8.52554,49.79026
+BR-DE-017009,UF Landgraben,DE717,bei Hahn,B426,,1976,3.2,11.9,reinforced concrete,,2.0,2021,II,1,0,9,8.53734,49.79254
+BR-DE-017010,UF Fanggraben,DE717,bei Allmendfeld,B426,,1980,9.8,13.6,reinforced concrete,,2.4,2021,II,1,0,9,8.51252,49.77876
+BR-DE-017011,UEF Gehweg,DE717,bei Allmendfeld,,A 67,1991,48.4,2.5,timber,,3.5,2024,,7,0,9,8.54354,49.75039
+BR-DE-017012,UF Landgraben,DE717,bei Allmendfeld,A67,,1936,6.6,28.5,reinforced concrete,restriction for heavy traffic,2.8,2021,II,6,0,9,8.54535,49.76872
+BR-DE-017013,UEF WW (Winkelhagschneise),DE717,bei Langwaden,,A 67,1983,50.8,4.5,prestressed concrete,,2.4,2021,,4,0,9,8.54296,49.7296
+BR-DE-017014,UEF WW (Lange Schneise),DE717,bei Langwaden,,A 67,1999,47.0,4.5,prestressed concrete,,2.4,2021,,5,0,9,8.54416,49.71757
+BR-DE-017015,UEF L 3112 -AS Gernsheim-,DE717,bei Hähnlein,L3112,A 67,2012,26.2,10.6,composite steel and concrete,,2.4,2021,I,9,0,9,8.54337,49.74394
+BR-DE-017016,UEF WW (Gut Neuhof),DE717,bei Allmendfeld,,A 67,2014,31.0,7.4,steel,,2.2,2021,,0,0,9,8.54412,49.76518
+BR-DE-017017,spoorbrug Mainz Süd,DE717,,,waterway,,,,,,,,,0,0,9,8.29369,49.99159
+BR-DE-017019,spoorbrug Hochheim,DE717,,,waterway,,,,,,,,,0,0,9,8.33888,49.99882
+BR-DE-017020,voetbrug sluis Eddersheim,DE717,,,waterway,,,,,,,,,0,0,9,8.47737,50.03875
+BR-DE-017021,brug Hochheim (A671),DE717,,,waterway,,,,,,,,,7,0,9,8.34549,49.99855
+BR-DE-042003,spoorbrug Eddersheim,DE717,,,waterway,,,,,,,,,1,0,9,8.46853,50.02888
+BR-DE-017022,UF WEIL,DE718,Altweilnau,B275,,1909,6.6,9.4,stone,,2.4,2025,II,2,0,9,8.42471,50.31211
+BR-DE-017023,UF Wiesbach,DE718,Grävenwiesbach,B456,,1976,2.9,71.9,reinforced concrete,,2.2,2021,II,6,0,9,8.45645,50.38651
+BR-DE-017024,UEF Fußweg/Rampe Ost,DE718,Riedelbach,,B 275,1980,32.8,2.8,reinforced concrete,restriction for heavy traffic,2.2,2025,,1,0,9,8.39975,50.30353
+BR-DE-017025,UF DB/USINGEN,DE718,Usingen,B275,,1908,7.1,16.7,stone,,2.5,2025,II,1,0,9,8.50605,50.3331
+BR-DE-017026,UF Michelbach,DE718,Wernborn,B275,,1979,3.8,24.0,reinforced concrete,,2.8,2025,II,6,0,9,8.5795,50.3563
+BR-DE-017027,UF Usabach,DE718,Usingen,B456,,1930,9.0,9.5,stone,,3.0,2021,II,1,0,9,8.54658,50.32738
+BR-DE-017028,UF Stockheimer Bach,DE718,Usingen,B456,,1960,2.2,9.8,reinforced concrete,,2.0,2021,II,8,0,9,8.53938,50.33177
+BR-DE-017029,UF WIRTSCHAFTSWEG,DE718,Wehrheim,B456,WiWeg.,1983,8.0,12.0,reinforced concrete,,2.0,2021,II,2,0,9,8.54637,50.30859
+BR-DE-017030,UEF Wirtschaftsweg,DE718,Wehrheim,,B 456,1986,24.9,5.5,prestressed concrete,,2.3,2021,II,0,0,9,8.54678,50.30376
+BR-DE-017031,UEF K728,DE718,Wehrheim,K728,B 456,1986,28.6,10.5,reinforced concrete,,2.0,2021,I,9,1,9,8.54835,50.29964
+BR-DE-017032,UF Eschbach,DE718,Usingen,B275,,1994,4.9,11.5,reinforced concrete,,1.8,2025,II,2,0,9,8.56272,50.34203
+BR-DE-017033,UF L3003/UF L 3003 - FR Kassel,DE718,bei Ober-Eschbach,A5,L 3003,1972,23.6,18.7,prestressed concrete,,3.0,2018,IV,10,0,9,8.65836,50.20926
+BR-DE-017034,UF L 3205/UF L 3205 - FR Kassel,DE718,bei Ober-Eschbach,A5,L 3205,1973,17.8,18.8,prestressed concrete,,3.4,2018,III,9,0,9,8.66327,50.22109
+BR-DE-017035,UEF K988 - L3415/L3057/UEF K 988,DE718,bei Burgholzhausen,K988,A 5,1973,52.0,11.0,prestressed concrete,,3.0,2018,II,12,0,9,8.66275,50.25731
+BR-DE-017036,UF L3057 (ehem. K765)/UF L 3057 - FR Kassel,DE718,bei Burgholzhausen,A5,L 3057,1974,13.8,18.8,reinforced concrete,,3.0,2018,III,8,0,9,8.66287,50.2489
+BR-DE-017037,UF Gemeindestr. (ehem. K 766)/UF Gemeindestr (ehem. K 766) - FR Kassel,DE718,bei Ober-Erlenbach,A5,G,1974,16.8,18.8,reinforced concrete,,2.7,2018,III,9,1,9,8.66311,50.23182
+BR-DE-017038,Karlsbrücke/UF Kirdorfer Bach (Plattenbrücke),DE718,Bad Homburg,B456,Gehweg,1964,4.6,14.0,reinforced concrete,,2.3,2021,III,7,0,9,8.59141,50.24785
+BR-DE-017039,UF Bach/Verbreiterung FR Oberursel,DE718,Bad Homburg,B456,,1966,3.3,9.5,stone,,2.6,2021,II,0,0,9,8.59205,50.24627
+BR-DE-017040,UF Heuchelbach,DE718,Bad Homburg,B456,,1954,3.0,21.6,reinforced concrete,,2.0,2021,III,19,0,9,8.59038,50.23874
+BR-DE-017041,UF WW(Herings-/Taunengraben) -AS Bad Homburg-/UF WW - FR Bad Homburg,DE718,bei Ober-Eschbach,A661,WiWeg.,1963,6.8,12.8,reinforced concrete,,2.8,2020,III,2,0,9,8.62479,50.20913
+BR-DE-017042,UEF Ast A 661 + WW -AS Bad Homburg-/UEF Ast A 661 + WW - Ast A 661,DE718,bei Bad Homburg,A661,A 661,1963,48.1,9.8,prestressed concrete,,3.4,2020,V,1,0,9,8.62446,50.20614
+BR-DE-017043,UEF WW (Kalbacher Weg) -Bad Homburger Kreuz-/UEF WW (Kalbacher Weg),DE718,bei Bad Homburg,,A 661,1965,50.0,6.5,prestressed concrete,,2.2,2020,V,12,1,9,8.64099,50.20275
+BR-DE-017044,UEF WW (Liebfrauenstraße),DE718,bei Oberursel,,A 661,1969,43.5,10.5,prestressed concrete,,2.7,2020,I,1,0,9,8.59589,50.2121
+BR-DE-017045,UEF WW (Freiligrathstraße),DE718,bei Oberursel,,A 661,1970,42.0,6.5,prestressed concrete,,1.9,2020,II,0,0,9,8.5874,50.21357
+BR-DE-017046,"UF DB + WW/UF DB + WW, FR Bad Homburg",DE718,bei Oberursel,A661,WiWeg.,1965,18.3,12.6,prestressed concrete,,3.0,2020,III,20,0,9,8.60482,50.21053
+BR-DE-017047,UF L 3006 + Ast A 661 -AS Oberursel-/UF L 3006 + Ast A 661 - FR Hohe Mark,DE718,bei Oberursel,A661,L 3006,1965,44.0,16.0,prestressed concrete,,2.7,2020,I,14,0,9,8.6038,50.21069
+BR-DE-017048,UF Erlenbach/UF Erlenbach - Verbreiterung FR Gießen,DE718,bei Köppern,A5,,1972,13.0,8.8,reinforced concrete,,2.9,2024,III,13,0,9,8.66322,50.26623
+BR-DE-017049,UEF WW (Feldherrenbrücke),DE718,bei Seulberg,,A 5,1971,52.0,5.5,prestressed concrete,,2.9,2018,II,6,0,9,8.66297,50.24188
+BR-DE-017050,UEF WW (Massenheimer Weg),DE718,bei Ober-Eschbach,,A 5,1971,51.8,5.5,prestressed concrete,,3.0,2018,II,5,0,9,8.66247,50.21517
+BR-DE-017051,UF Eschbach/UF Eschbach - Verbreiterung FR Kassel,DE718,bei Ober-Eschbach,A5,,1968,11.4,8.5,reinforced concrete,,3.4,2024,IV,8,0,9,8.66139,50.21295
+BR-DE-017052,UF Bahn(U2) + WW/UF Bahn(U2) + WW - Verbreiterung FR Gießen,DE718,bei Ober-Eschbach,A5,WiWeg.,1971,14.8,7.3,reinforced concrete,,3.0,2018,III,12,0,9,8.65968,50.2106
+BR-DE-017053,UF Dornbach,DE718,Oberstedten,B456,,1971,2.9,19.3,reinforced concrete,,2.2,2021,II,1,0,9,8.58526,50.22546
+BR-DE-017054,UF L3003,DE718,Oberstedten,B456,L 3003,1971,21.1,20.3,prestressed concrete,,2.8,2021,II,14,0,9,8.58343,50.22349
+BR-DE-017055,UEF Feldweg,DE718,Oberursel,,B 456,1972,22.8,5.5,prestressed concrete,,2.9,2021,II,0,0,9,8.57823,50.21858
+BR-DE-017056,UEF Fußweg,DE718,Bad Homburg,,B 456,1972,40.8,3.0,prestressed concrete,restriction for heavy traffic,2.4,2021,,1,0,9,8.58487,50.23247
+BR-DE-017057,UEF Fußweg Saalburg,DE718,Friedrichsdorf,,B 456,1972,28.7,3.6,prestressed concrete,restriction for heavy traffic,2.5,2021,,9,0,9,8.56909,50.27066
+BR-DE-017058,UF Homburger Weg,DE718,Oberstedten,B456,WiWeg.,1972,5.8,12.1,reinforced concrete,,2.0,2021,II,4,0,9,8.58553,50.22782
+BR-DE-017059,UEF DB + WW/UEF DB + WW - UEF WW,DE718,bei Burgholzhausen,,A 5,1974,43.4,5.0,prestressed concrete,,2.9,2018,II,1,0,9,8.66272,50.26008
+BR-DE-017060,UEF B 456 + Ast A 661 -AS Oberursel Nord-,DE718,bei Oberursel,B456,A 661,1971,50.9,19.2,prestressed concrete,,2.8,2020,III,5,0,9,8.57602,50.21528
+BR-DE-017061,UF Seulbach/UF Seulbach - Verbreiterung FR Kassel,DE718,bei Ober-Erlenbach,A5,,1973,6.9,12.8,reinforced concrete,,2.7,2024,III,15,1,9,8.6631,50.23229
+BR-DE-017062,UF Dornbach-(Schäferborngraben)/UF Dornbach - Verbreiterung FR Kassel,DE718,bei Seulberg,A5,,1974,3.5,9.0,reinforced concrete,,2.2,2024,IV,7,0,9,8.66301,50.23933
+BR-DE-017063,UEF Feldweg + DB/UEF Feldweg,DE718,Wehrheim,,B 456,1986,21.7,4.5,reinforced concrete,,2.3,2021,III,3,0,9,8.54986,50.29576
+BR-DE-017064,UF ERLENBACH,DE718,Wehrheim,B456,,1983,3.6,18.0,reinforced concrete,,2.0,2021,II,3,2,9,8.55148,50.29284
+BR-DE-017065,UEF Gemeindestraße,DE718,Wehrheim,,B 456,1984,37.7,10.0,prestressed concrete,,2.8,2021,II,1,0,9,8.5555,50.29014
+BR-DE-017066,UF Dreimühlenbornbach,DE718,Wehrheim,B456,,1983,2.6,10.5,reinforced concrete,,1.9,2021,II,2,1,9,8.55939,50.2879
+BR-DE-017067,UF Viehtrieb,DE718,Wehrheim,B456,WiWeg.,1984,4.9,12.0,steel,,2.2,2021,II,2,0,9,8.56136,50.28676
+BR-DE-017068,UEF L3041,DE718,Wehrheim,L3041,B 456,1985,46.5,15.8,prestressed concrete,,3.0,2021,I,14,0,9,8.5678,50.28355
+BR-DE-017069,UEF Geh- und Radweg (Lahnstr./Umgehung Oberursel)/UEF Geh- und Radweg (Lahnstr. /Umgehung Oberursel),DE718,bei Oberursel,,A 661,2000,46.9,3.0,composite steel and concrete,,2.0,2020,,4,0,9,8.57372,50.21551
+BR-DE-017070,UEF Heidegrabenstraße,DE718,Oberursel,,B 455,1993,43.0,11.2,prestressed concrete,,1.9,2021,II,4,0,9,8.56494,50.21611
+BR-DE-017071,UF Forsthausweg,DE718,Oberursel,B455,WiWeg.,1992,22.6,13.4,prestressed concrete,,2.0,2021,II,0,0,9,8.5477,50.22151
+BR-DE-017072,Urselbachtalbrücke,DE718,Oberursel,B455,B 455,1994,297.0,13.1,prestressed concrete,,2.7,2021,II,4,0,9,8.53979,50.21517
+BR-DE-017073,UF Wi-Weg Altkönigweg,DE718,Oberursel,B455,WiWeg.,1991,17.8,13.2,prestressed concrete,,1.9,2021,II,1,0,9,8.53815,50.21216
+BR-DE-017074,UEF Hauptweg (Franzoseneck),DE718,Oberursel,,B 455,1991,50.0,6.0,prestressed concrete,,2.9,2021,,2,0,9,8.53668,50.20382
+BR-DE-017077,UEF Falkensteinerstr (ehem. L3005),DE718,Königstein,,B 8,1966,13.6,26.4,reinforced concrete,,2.5,2022,,3,0,9,8.47218,50.1822
+BR-DE-017078,UEF Graf Stolberg Str,DE718,Königstein,,B 8,1966,13.6,10.0,reinforced concrete,,2.5,2022,,4,0,9,8.47061,50.18314
+BR-DE-017079,UF Bach,DE718,Königstein,B8,,1899,2.8,10.5,stone,,2.9,2022,II,2,0,9,8.46583,50.18918
+BR-DE-017080,UF Liederbach,DE718,Schneidhain,B455,,1870,6.0,6.3,stone,,2.5,2021,II,4,0,9,8.45759,50.1711
+BR-DE-017081,UEF Rad- / Gehweg Am Aufstieg,DE718,Kronberg,,B 455,1982,45.8,3.2,prestressed concrete,restriction for heavy traffic,2.7,2021,,4,0,9,8.49639,50.18771
+BR-DE-017082,UF AST B 455,DE718,Kronberg,B455,B 455 (Ast),1978,20.7,15.5,prestressed concrete,,2.5,2021,II,7,0,9,8.51367,50.19282
+BR-DE-017083,UF Viktoriastraße,DE718,Kronberg,B455,G,1981,15.0,12.0,composite steel and concrete,,2.4,2021,II,0,0,9,8.50301,50.18968
+BR-DE-017084,UF BACH in Wüstwillenroth/UF BACH,DE719,Birstein/Wüstwillenroth,B276,,2011,3.4,16.3,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,9.326,50.4217
+BR-DE-017085,UF BRACHT in Neuenschmidten/UF BRACHT,DE719,Brachttal/Neuenschmidten,B276,,1959,5.8,13.0,reinforced concrete,,1.2,2024,III,0,0,9,9.29186,50.31249
+BR-DE-017086,UF FLUTGRABEN in Neuenschmidten/UF FLUTGRABEN,DE719,Brachttal/Neuenschmidten,B276,,1959,9.4,13.0,reinforced concrete,,1.6,2024,III,1,0,9,9.29223,50.31284
+BR-DE-017087,UF RIEDBACH bei Birstein/UF RIEDBACH,DE719,Birstein,B276,,1988,5.4,11.9,reinforced concrete,,1.7,2024,III,1,0,9,9.30792,50.34813
+BR-DE-017088,UF ROSSELBACH bei Birstein/UF ROSSELBACH,DE719,Birstein,B276,,2000,2.9,34.3,steel,,1.8,2024,II,4,0,9,9.30019,50.34175
+BR-DE-017089,UF FISCHBORN in Fischborn/UF FISCHBORN,DE719,Birstein/Fischborn,B276,,2013,3.8,12.5,reinforced concrete,,1.1,2024,I,0,0,9,9.29919,50.38014
+BR-DE-017090,UF DB,DE719,bei Ahl,A66,,1994,13.2,166.1,reinforced concrete,,2.5,2021,II,1,0,9,9.3929,50.29919
+BR-DE-017091,UF Mühlbach + WW/UF Mühlbach + WW - FR Frankfurt,DE719,bei Ahl,A66,WiWeg.,1993,29.5,14.0,prestressed concrete,,1.9,2021,III,2,0,9,9.39745,50.30315
+BR-DE-017092,UF Rimbach -Rimbachtalbrücke-/UF Rimbach - FR Frankfurt,DE719,bei Marborn,A66,,1994,73.0,14.7,prestressed concrete,,2.5,2021,III,1,0,9,9.40592,50.30658
+BR-DE-017093,UF Ulmbach + WW -Ulmbachtalbrücke-/UF Ulmbach - FR Frankfurt,DE719,bei Steinau,A66,WiWeg.,1994,226.6,14.0,prestressed concrete,,2.3,2021,III,0,0,9,9.42762,50.31179
+BR-DE-017094,UEF L 3196,DE719,bei Steinau,L3196,A 66,1993,48.9,11.8,prestressed concrete,,2.5,2021,I,0,0,9,9.43047,50.31575
+BR-DE-017095,UEF L3195 -AS Steinau an der Straße-/UEF L 3195,DE719,bei Steinau,L3195,A 66,1994,51.4,11.0,prestressed concrete,,2.7,2021,I,2,0,9,9.43385,50.31837
+BR-DE-017096,UEF WW,DE719,bei Steinau,,A 66,1994,49.9,6.0,prestressed concrete,,2.2,2021,II,2,0,9,9.44776,50.32372
+BR-DE-017097,UF DB + WW/UF DB + WW - RiFa Fulda - Frankfurt,DE719,bei Steinau,A66,WiWeg.,1994,60.8,14.8,prestressed concrete,,2.7,2021,III,0,0,9,9.45808,50.32661
+BR-DE-017098,TB Steinaubach/TB Steinaubach RiFa. Fulda - Frankfurt,DE719,Steinau a. d. Straße / Steinau,A66,L 3179,1994,541.2,14.6,prestressed concrete,,2.3,2021,III,2,0,9,9.46763,50.32705
+BR-DE-017099,TB Steinaubach/TB Steinaubach RiFa. Frankfurt - Fulda,DE719,Steinau a. d. Straße / Steinau,A66,L 3179,1994,541.2,14.3,prestressed concrete,,2.3,2021,III,2,0,9,9.43385,50.31837
+BR-DE-017100,UF DB + Ast A 66 -AS Schlüchtern Süd-/UF DB + Ast A 66 - RiFa Fulda - Frankfurt,DE719,bei Steinau,A66,A 66 (Ast),1994,105.0,15.1,prestressed concrete,,2.3,2021,III,1,0,9,9.47654,50.32933
+BR-DE-017101,UEF WW AS Schlüchtern Süd,DE719,bei Niederzell,,A 66 (Ast),1996,41.1,6.0,prestressed concrete,,1.9,2021,II,7,0,9,9.4854,50.32609
+BR-DE-017102,UF WW,DE719,bei Niederzell,A66,WiWeg.,1990,6.2,26.8,reinforced concrete,,2.3,2021,II,1,0,9,9.47914,50.33052
+BR-DE-017103,UF WW/UF WW - RiFa Fulda - Frankfurt,DE719,bei Niederzell,A66,WiWeg.,1993,7.8,14.2,reinforced concrete,,2.0,2021,II,1,0,9,9.48607,50.33576
+BR-DE-017104,UF WW,DE719,bei Niederzell,A66,WiWeg.,1991,10.1,40.0,reinforced concrete,,2.0,2021,II,0,0,9,9.49442,50.34266
+BR-DE-017105,UF WW,DE719,bei Schlüchtern,A66,WiWeg.,1991,11.2,37.5,reinforced concrete,,2.0,2021,II,1,0,9,9.50104,50.34902
+BR-DE-017106,TB Hagerwasser/TB Hagerwasser RiFa. Fulda - Frankfurt,DE719,Schlüchtern / Breitenbach,A66,L 3180,1992,201.3,13.5,prestressed concrete,,2.8,2021,III,4,0,9,9.50049,50.36115
+BR-DE-017107,UEF WW Ziegenbergweg,DE719,Schlüchtern / Breitenbach,,A 66,1993,68.9,6.0,prestressed concrete,,2.3,2021,II,1,0,9,9.50491,50.36741
+BR-DE-017108,UF WW/UF WW - RiFa Fulda - Frankfurt,DE719,Schlüchtern / Schlüchtern,A66,WiWeg.,1991,7.8,13.2,reinforced concrete,,2.0,2021,II,1,0,9,9.51029,50.37116
+BR-DE-017109,UF WW/UF WW - Brücke,DE719,Schlüchtern / Schlüchtern,A66,WiWeg.,1992,13.7,43.2,reinforced concrete,,1.9,2021,II,1,0,9,9.51852,50.37936
+BR-DE-017110,UF L 3292 -AS Schlüchtern Nord-/UF L 3292 - RiFa Fulda - Frankfurt,DE719,Schlüchtern / Wallroth,A66,L 3292,1994,31.3,15.0,prestressed concrete,,2.5,2021,III,10,0,9,9.52761,50.38411
+BR-DE-017111,UEF WIRTSCHAFTSWEG bei Windecken/UEF WIRTSCHAFTSWEG,DE719,Nidderau/Windecken,,B 45,1976,28.7,6.0,prestressed concrete,,2.2,2019,II,3,0,9,8.8902,50.21365
+BR-DE-017112,UEF WW,DE719,bei Langen-Bergheim,,A 45,1975,57.0,6.0,prestressed concrete,,2.3,2019,II,1,0,9,8.99244,50.25149
+BR-DE-017113,UEF HAUPTWIRTSCHAFTSWEG bei Roßdorf/UEF HAUPTWIRTSCHAFTSWEG,DE719,Bruchköbel/Roßdorf,,B 45,1995,27.6,6.0,prestressed concrete,,2.0,2019,II,4,0,9,8.90291,50.19919
+BR-DE-017114,UEF HAUPTWIRTSCHAFTSWEG bei Roßdorf/UEF HAUPTWIRTSCHAFTSWEG,DE719,Bruchköbel/Roßdorf,,B 45,1996,27.8,4.5,prestressed concrete,,2.3,2019,II,0,0,9,8.90138,50.20627
+BR-DE-017115,UF KIRSCHBACHZUBRINGER bei Roßdorf/UF KIRSCHBACHZUBRINGER,DE719,Bruchköbel/Roßdorf,B45,,1995,2.4,13.1,reinforced concrete,,2.3,2019,II,4,0,9,8.90345,50.20471
+BR-DE-017116,UF WIRTSCHAFTSWEG bei Windecken/UF WIRTSCHAFTSWEG / BÜCHER WEG,DE719,Nidderau/Windecken,B45,WiWeg.,2012,202.2,11.4,prestressed concrete,restriction for heavy traffic,2.0,2019,I,0,0,9,8.87711,50.2154
+BR-DE-017117,UEF WIRTSCHAFTSWEG bei Heldenbergen/UEF WIRTSCHAFTSWEG,DE719,Nidderau/Heldenbergen,,B 45,2011,29.2,6.0,reinforced concrete,,2.3,2019,I,0,0,9,8.85403,50.23676
+BR-DE-017118,UF L 3009 bei Windecken/UF L 3009,DE719,Nidderau/Windecken,B45,L 3009,2012,27.2,11.6,prestressed concrete,restriction for heavy traffic,1.9,2019,I,9,0,9,8.87079,50.21742
+BR-DE-017119,UF NIDDER bei Windecken/UF NIDDER,DE719,Nidderau/Windecken,B45,WiWeg.,2010,86.0,11.6,prestressed concrete,restriction for heavy traffic,2.4,2019,I,1,0,9,8.86665,50.21985
+BR-DE-017120,UF DEUTSCHE BUNDESBAHN & WW bei Windecken/UF DEUTSCHE BUNDESBAHN UND WIRTSCHAFTSWEG,DE719,Nidderau/Windecken,B45,WiWeg.,2012,39.5,11.6,prestressed concrete,restriction for heavy traffic,2.3,2019,I,3,0,9,8.86392,50.22215
+BR-DE-017121,UEF B 521 bei Heldenbergen/UEF B 521,DE719,Nidderau/Heldenbergen,B521,B 45,2012,34.2,13.8,prestressed concrete,,2.0,2019,I,17,0,9,8.85722,50.22922
+BR-DE-017122,UEF B 521 bei Heldenbergen/UEF B 521,DE719,Nidderau/Heldenbergen,B521,B 45,2012,17.4,15.8,reinforced concrete,restriction for heavy traffic,2.2,2019,I,12,0,9,8.85587,50.24294
+BR-DE-017123,UF DEUTSCHE BUNDESBAHN & WW bei Heldenbergen/UF DEUTSCHE BUNDESBAHN UND WIRTSCHAFTSWEG,DE719,Nidderau/Heldenbergen,B521,WiWeg.,2011,47.3,8.0,prestressed concrete,,1.8,2016,I,1,0,9,8.85661,50.24379
+BR-DE-017124,UF HAUPTWIRTSCHAFTSWEG bei Heldenbergen/UF HAUPTWIRTSCHAFTSWEG,DE719,Nidderau/Heldenbergen,B521,WiWeg.,2010,6.4,11.6,reinforced concrete,restriction for heavy traffic,2.0,2015,I,1,1,9,8.85939,50.2455
+BR-DE-017125,UF KREBSBACH bei Heldenbergen/UF KREBSBACH,DE719,Nidderau/Heldenbergen,B521,,2010,8.6,12.1,reinforced concrete,restriction for heavy traffic,2.0,2019,I,0,0,9,8.86582,50.24623
+BR-DE-017126,UF KREBSBACH bei Heldenbergen (WW)/UF KREBSBACH / WIRTSCHAFTSWEG,DE719,Nidderau/Heldenbergen,,,2010,8.4,4.5,reinforced concrete,,1.4,2019,,0,0,9,8.86546,50.24627
+BR-DE-017127,UEF WIRTSCHAFTSWEG bei Heldenbergen/UEF WIRTSCHAFTSWEG,DE719,Nidderau/Heldenbergen,,B 521,2012,32.5,6.0,reinforced concrete,,1.8,2019,I,2,0,9,8.87526,50.24573
+BR-DE-017128,UF GEH- UND RADWEG bei Heldenbergen/UF GEH- UND RADWEG,DE719,Nidderau/Heldenbergen,B45,G+R,2013,5.5,23.9,reinforced concrete,restriction for heavy traffic,1.9,2019,I,8,0,9,8.85825,50.2298
+BR-DE-017129,UF GRÜNDAU bei Hain-Gründau/UF GRÜNDAU,DE719,Gründau/Hain-Gründau,B457,,1977,12.5,6.2,reinforced concrete,,1.9,2025,III,1,0,9,9.13054,50.23567
+BR-DE-017130,UF L3195/UF L 3195 - FR Dortmund,DE719,bei Langen-Bergheim,A45,L 3195,1974,11.6,19.0,reinforced concrete,,3.5,2019,III,1,0,9,8.99999,50.24357
+BR-DE-017131,UF Calbach,DE719,bei Langen-Bergheim,A45,,1974,3.5,77.2,reinforced concrete,,2.1,2019,III,5,0,9,9.00199,50.24152
+BR-DE-017132,UF WW,DE719,bei Langen-Bergheim,A45,WiWeg.,1974,7.3,48.3,reinforced concrete,,2.0,2019,III,3,0,9,9.00257,50.24091
+BR-DE-017133,UF WW,DE719,bei Langen-Bergheim,A45,WiWeg.,1975,7.2,48.5,reinforced concrete,,2.2,2019,III,0,0,9,9.00644,50.2366
+BR-DE-017134,UEF WW,DE719,bei Langen-Bergheim,,A 45,1974,60.2,6.0,prestressed concrete,,2.5,2019,II,1,0,9,9.00744,50.23491
+BR-DE-017135,UF L 3009/UF L 3009 - FR Gießen,DE719,bei Marköbel,A45,L 3009,1973,23.0,19.2,reinforced concrete,,2.8,2019,IV,2,0,9,9.00497,50.22376
+BR-DE-017136,UEF WW,DE719,bei Marköbel,,A 45,1974,103.2,6.5,prestressed concrete,,2.5,2019,V,1,0,9,9.00156,50.21795
+BR-DE-017137,UF Krebsbach + 2 WW -TB Marköbel-/TB Marköbel - FR Gießen (Dortmund),DE719,bei Marköbel,A45,WiWeg.,1974,401.2,19.0,prestressed concrete,,2.5,2019,III,1,0,9,9.00015,50.21129
+BR-DE-017138,UEF WW,DE719,bei Marköbel,,A 45,1974,91.0,6.0,prestressed concrete,,2.5,2019,II,0,0,9,9.00246,50.2024
+BR-DE-017139,UF WIRTSCHAFTSWEG bei Hain-Gründau/UF WIRTSCHAFTSWEG,DE719,Gründau/Hain-Gründau,B457,WiWeg.,1986,7.7,17.1,reinforced concrete,,2.7,2025,II,3,0,9,9.1271,50.23669
+BR-DE-017140,UF DEUTSCHE BUNDESBAHN & WW bei Hain-Gründau/UF DB UND WIRTSCHAFTSWEG / WIRTSCHAFTSWEG,DE719,Gründau/Hain-Gründau,B457,WiWeg.,1987,17.5,6.4,prestressed concrete,,2.3,2025,II,8,0,9,9.12424,50.23726
+BR-DE-017141,UEF Ast A 66 -AS Gründau-Lieblos-/UEF Ast A 66,DE719,bei Lieblos,A66,A 66,1980,44.8,11.5,prestressed concrete,,3.0,2021,IV,4,0,9,9.13625,50.19988
+BR-DE-017142,UF WIBAU-GLEIS UND WIRTSCHAFTSWEG bei Lieblos/UF WIBAU-GLEIS UND WIRTSCHAFTSWEG,DE719,Gründau/Lieblos,B457,WiWeg.,1981,8.5,17.1,reinforced concrete,,2.8,2025,III,1,0,9,9.13102,50.204
+BR-DE-017143,UF Kinzig + WW/UF Kinzig + WW - FR Frankfurt,DE719,bei Lieblos,A66,WiWeg.,1980,50.2,14.7,prestressed concrete,,3.0,2021,IV,5,0,9,9.14366,50.19962
+BR-DE-017144,UEF K 904,DE719,bei Lieblos,K904,A 66,1980,86.0,10.0,prestressed concrete,,3.0,2021,II,2,0,9,9.14492,50.19936
+BR-DE-017145,UF L 3333 bei Lieblos/UF L 3333,DE719,Gründau/Lieblos,B457,L 3333,1984,22.6,13.6,prestressed concrete,,2.2,2025,II,3,0,9,9.12926,50.20584
+BR-DE-017146,UF WIRTSCHAFTSWEG bei Lieblos/UF WIRTSCHAFTSWEG,DE719,Gründau/Lieblos,B457,WiWeg.,1984,7.7,16.5,reinforced concrete,,2.3,2025,II,3,0,9,9.12991,50.21107
+BR-DE-017147,UF WIRTSCHAFTSWEG bei Lieblos/UF WIRTSCHAFTSWEG,DE719,Gründau/Lieblos,B457,WiWeg.,1985,7.6,13.6,reinforced concrete,,2.0,2025,II,1,0,9,9.14021,50.22368
+BR-DE-017148,UF BIEBER in Wirtheim/UF BIEBER,DE719,Biebergemünd/Wirtheim,B276,,1965,13.3,11.0,reinforced concrete,,1.8,2024,III,5,0,9,9.26578,50.22299
+BR-DE-017149,UF KINZIG bei Wächtersbach/UF KINZIG,DE719,Stadt Wächtersbach,B276,G+R,1981,59.5,17.2,prestressed concrete,,2.4,2024,III,8,0,9,9.30178,50.25332
+BR-DE-017150,UF DEUTSCHE BUNDESBAHN bei Wächtersbach/UF DEUTSCHE BUNDESBAHN,DE719,Stadt Wächtersbach,B276,,1982,62.2,17.2,prestressed concrete,,2.4,2024,III,0,0,9,9.30042,50.25659
+BR-DE-017151,UF WIRTSCHAFTSWEG bei Wächtersbach/UF WIRTSCHAFTSWEG,DE719,Stadt Wächtersbach,B276,WiWeg.,1983,6.3,13.6,reinforced concrete,,2.0,2024,III,0,0,9,9.30139,50.26044
+BR-DE-017152,UEF WW bei Höchst/UEF WW,DE719,bei Gelnhausen-Höchst,,A 66,1982,43.4,6.0,prestressed concrete,,2.4,2021,II,9,0,9,9.22784,50.20519
+BR-DE-017153,UF WW/UF WW - FR Frankfurt,DE719,bei Gelnhausen-Höchst,A66,WiWeg.,1982,8.2,14.6,reinforced concrete,,2.3,2021,III,2,0,9,9.2303,50.20795
+BR-DE-017154,UF Kinzig + 2 WW/UF Kinzig + 2 WW - FR Frankfurt,DE719,bei Wirtheim,A66,WiWeg.,1982,63.9,14.7,prestressed concrete,,2.5,2021,IV,6,0,9,9.25023,50.2236
+BR-DE-017155,UEF K 908,DE719,bei Wirtheim,K908,A 66,1982,176.5,11.2,prestressed concrete,,3.0,2021,II,0,0,9,9.26009,50.22438
+BR-DE-017156,UF Kinzig + 2 WW/UF Kinzig + 2 WW - FR Frankfurt,DE719,bei Wirtheim,A66,WiWeg.,1981,47.3,14.7,prestressed concrete,,2.9,2021,III,1,0,9,9.26618,50.22472
+BR-DE-017157,UF WW/UF WW - FR Frankfurt,DE719,bei Wirtheim,A66,WiWeg.,1980,6.2,14.7,reinforced concrete,,1.9,2021,III,2,0,9,9.28174,50.22962
+BR-DE-017158,UF B 276 + WW -AS Bad Orb/Wächtersbach-/UF B 276 + WW - FR Frankfurt,DE719,bei Wächtersbach,A66,B 276,1981,24.8,14.7,prestressed concrete,,2.3,2021,IV,10,0,9,9.29082,50.23723
+BR-DE-017159,UF Orbbach -AS Bad Orb/Wächtersbach-/UF Orbbach,DE719,bei Wächtersbach,A66,,1981,8.6,59.1,reinforced concrete,,2.3,2021,III,4,0,9,9.2922,50.23804
+BR-DE-017160,UF Kreisbahn -AS Bad Orb/Wächtersbach-/UF Kreisbahn - FR Frankfurt,DE719,bei Wächtersbach,A66,,1982,15.2,16.5,reinforced concrete,,2.7,2021,III,2,0,9,9.29505,50.23936
+BR-DE-017161,UEF WW,DE719,bei Wächtersbach,,A 66,1980,47.6,6.0,prestressed concrete,,2.3,2021,II,1,0,9,9.31137,50.24271
+BR-DE-017162,UF K 887,DE719,bei Aufenau,A66,K 887,1980,11.8,42.5,reinforced concrete,,2.5,2021,III,3,0,9,9.32639,50.24506
+BR-DE-017163,UF AUGRABEN bei Wächtersbach/UF AUGRABEN,DE719,Stadt Wächtersbach,B276,,1980,2.2,45.0,reinforced concrete,,2.3,2024,II,10,0,9,9.3015,50.25431
+BR-DE-017164,UF B 276 -AS Bad Orb/Wächtersbach-/UF B 276,DE719,bei Wächtersbach,A66,B 276,1981,23.9,9.5,prestressed concrete,,2.5,2021,IV,3,0,9,9.28816,50.23464
+BR-DE-017165,UF B 276 -AS Bad Orb/Wächtersbach-/UF B 276,DE719,bei Wächtersbach,A66,B 276,1981,20.8,9.5,prestressed concrete,,2.0,2021,III,3,0,9,9.28853,50.23501
+BR-DE-017166,UF ORBBACH bei Wächtersbach/UF ORBBACH,DE719,Stadt Wächtersbach,B276,,1981,9.1,16.6,reinforced concrete,,2.0,2024,II,5,0,9,9.29034,50.23807
+BR-DE-017167,UEF WW,DE719,bei Bad Soden-Salmünster,,A 66,1970,45.0,6.5,prestressed concrete,,2.2,2021,II,0,0,9,9.3617,50.26512
+BR-DE-017168,UF Gemeindestraße (Weinstraße)/UF Gemeindestr. - FR Frankfurt,DE719,bei Salmünster,A66,G,1969,12.8,14.2,reinforced concrete,,2.1,2021,III,0,0,9,9.37031,50.27144
+BR-DE-017169,UF Klingenbach/UF Klingenbach - Rahmenteil,DE719,bei Salmünster,A66,,1930,6.2,10.8,reinforced concrete,,2.7,2021,III,0,0,9,9.37146,50.27251
+BR-DE-017170,UF Mühlgraben,DE719,bei Salmünster,A66,,1971,2.0,58.0,reinforced concrete,,2.0,2021,III,0,0,9,9.37188,50.27319
+BR-DE-017171,UF L 3178 -AS Bad Soden-Salmünster-/UF L 3178 - FR Frankfurt,DE719,bei Bad Soden-Salmünster,A66,L 3178,1969,38.9,14.2,prestressed concrete,,2.5,2021,III,10,0,9,9.3734,50.27485
+BR-DE-017172,UF WW (Schöner Bühl)/UF WW (Schöner Bühl),DE719,bei Salmünster,A66,WiWeg.,1969,6.6,37.7,reinforced concrete,,2.0,2021,III,0,0,9,9.37671,50.27898
+BR-DE-017173,UF WW (Schlüchterner Str.),DE719,bei Salmünster,A66,WiWeg.,1969,6.6,45.0,reinforced concrete,,2.3,2021,III,1,0,9,9.38063,50.28387
+BR-DE-017174,UF K 987/UF K 987 - FR Frankfurt,DE719,bei Ahl,A66,K 987,1972,19.6,15.0,reinforced concrete,,3.0,2021,III,2,0,9,9.38399,50.2881
+BR-DE-017175,UF WW,DE719,bei Aufenau,A66,WiWeg.,1979,8.0,38.0,reinforced concrete,,2.0,2021,III,2,0,9,9.34405,50.25657
+BR-DE-017176,UF WW,DE719,bei Aufenau,A66,WiWeg.,1980,7.9,38.6,reinforced concrete,,2.0,2021,III,2,0,9,9.3339,50.25061
+BR-DE-017177,UF WW/UF WW - FR Frankfurt,DE719,bei Aufenau,A66,WiWeg.,1980,7.7,14.7,reinforced concrete,,1.9,2021,III,3,0,9,9.33711,50.25214
+BR-DE-017179,UF Kinzig + Gem. str. -Kinzigtalbrücke-/UF Kinzig + Gemeindestr. - FR Frankfurt,DE719,bei Ahl,A66,G,1994,985.4,14.3,prestressed concrete,,2.7,2021,III,2,1,9,9.3882,50.29338
+BR-DE-017181,UF DEUTSCHE BUNDESBAHN bei Bischofsheim/UF DEUTSCHE BUNDESBAHN - GEMEINDESTRASSE,DE719,Maintal/Bischofsheim,B8,G,1970,53.8,12.0,prestressed concrete,,2.2,2023,II,2,0,9,8.80668,50.14108
+BR-DE-017182,UF Geh- und Radweg,DE719,bei Maintal-Bischofsheim,A66,G+R,1975,4.5,42.2,reinforced concrete,,2.3,2021,III,0,0,9,8.80211,50.14354
+BR-DE-017183,UF B 8 -AS Maintal-Bischofsheim-/UF B 8 (Bahnhofstr.) - FR Frankfurt,DE719,bei Maintal-Bischofsheim,A66,B 8,1979,18.4,23.3,reinforced concrete,,2.5,2021,III,12,0,9,8.80683,50.14442
+BR-DE-017184,UF Landgraben,DE719,bei Hochstadt,A66,,1977,2.7,46.5,reinforced concrete,,2.8,2021,III,3,0,9,8.82281,50.1474
+BR-DE-017185,UF Gemeindestr.(Dörnigheimer Weg)/UF Gem. str. - Brücke,DE719,bei Bischofsheim,A66,G,1976,11.2,38.0,reinforced concrete,,2.2,2021,III,0,0,9,8.81455,50.14586
+BR-DE-017186,UEF L3195-AS Maintal-Dörnigheim/UEF L 3195,DE719,bei Dörnigheim,L3195,A 66,1977,54.5,13.5,prestressed concrete,,2.5,2021,V,9,0,9,8.82759,50.1482
+BR-DE-017187,UEF Geh- und Radweg,DE719,bei Maintal-Bischofsheim,,A 66,1979,54.1,4.0,prestressed concrete,,2.4,2021,,1,0,9,8.81784,50.14648
+BR-DE-017188,UEF GEMEINDESTRASSE bei Niederdorfelden/UEF GEMEINDESTRASSE,DE719,Niederdorfelden,,B 521,1978,14.1,9.5,reinforced concrete,,2.3,2019,I,0,0,9,8.79211,50.19378
+BR-DE-017189,UF Graben,DE719,bei Dörnigheim,A66,,1980,2.1,41.0,reinforced concrete,,2.3,2021,III,23,0,9,8.8283,50.14828
+BR-DE-017190,UF DOPPELBIERBACH bei Wolfgang/UF DOPPELBIERBACH,DE719,Hanau/Wolfgang,B43,,1938,4.3,11.1,reinforced concrete,,2.0,2022,III,1,0,9,8.96476,50.12312
+BR-DE-017191,UF GEH- UND RADWEG bei Wolfgang/UF GEH- UND RADWEG,DE719,Hanau/Wolfgang,B43,G+R,1938,4.9,11.9,reinforced concrete,,2.0,2022,III,0,0,9,8.96656,50.1241
+BR-DE-017192,UEF RAD-FUSSWEG bei Wolfgang/UEF RAD-FUSSWEG,DE719,Hanau/Wolfgang,,B 43,1983,44.6,3.8,prestressed concrete,,1.9,2022,,2,0,9,8.93872,50.12742
+BR-DE-017193,UF AST B 43 bei Wolfgang/UF AST B 43,DE719,Hanau/Wolfgang,B43,B 43 (Ast),1961,18.5,11.4,prestressed concrete,,2.4,2022,V,6,0,9,8.94126,50.12765
+BR-DE-017194,UF RODENBACHER WEG bei Wolfgang/UF RODENBACHER WEG,DE719,Hanau/Wolfgang,B43,G,1962,7.6,28.2,reinforced concrete,,2.0,2022,III,4,0,9,8.94087,50.12917
+BR-DE-017195,UF Fallbach/UF Fallbach - WW seitl. A 66 FR Frankfurt,DE719,bei Hanau,A66,,1973,6.5,10.2,reinforced concrete,,2.5,2021,III,4,0,9,8.94581,50.15091
+BR-DE-017196,UF KREBSBACH bei Bruchköbel/UF KREBSBACH,DE719,Stadt Bruchköbel,B45,,1989,11.0,10.8,reinforced concrete,,2.3,2019,III,1,0,9,8.9124,50.1685
+BR-DE-017197,UEF Geh- und Radweg,DE719,bei Großauheim,,A 45,1977,56.8,2.5,prestressed concrete,,2.4,2019,,0,0,9,8.99242,50.10986
+BR-DE-017198,UEF K 213 bei Steinheim/UEF K 213,DE719,Hanau/Steinheim,K213,B 45,1969,49.8,14.0,prestressed concrete,,2.7,2019,I,2,0,9,8.89916,50.1043
+BR-DE-017199,UEF L 3193 -AS Erlensee-/UEF L 3193 - FR Hanau,DE719,bei Hanau,L3193,A 66,1972,64.1,15.5,prestressed concrete,,3.0,2021,II,8,0,9,8.95613,50.14605
+BR-DE-017200,UEF WW,DE719,bei Hanau,,A 66,1973,48.8,11.0,prestressed concrete,,2.5,2021,I,5,0,9,8.9446,50.15147
+BR-DE-017201,UEF Gemeindestraße (Bahnhofstraße)/UEF Gemeindestraße,DE719,bei Hochstadt,,A 66,1975,47.4,11.0,prestressed concrete,,2.4,2021,I,4,0,9,8.83643,50.14837
+BR-DE-017202,UEF Geh- und Radweg,DE719,bei Hochstadt,,A 66,1976,53.8,3.0,prestressed concrete,,2.2,2021,,2,0,9,8.84465,50.14686
+BR-DE-017203,UF Braubach,DE719,bei Hochstadt,A66,,1976,6.1,40.5,reinforced concrete,,2.0,2021,III,2,0,9,8.84745,50.14649
+BR-DE-017204,UEF Ast A 66 -AS Hanau West-,DE719,bei Hochstadt,A66,A 66,1978,168.3,12.8,prestressed concrete,,2.9,2021,V,4,0,9,8.85928,50.14715
+BR-DE-017205,UF Braubach/UF Braubach - FR Frankfurt,DE719,bei Hanau-Hohe Tanne,A66,,1976,6.5,19.2,reinforced concrete,,2.7,2021,III,2,0,9,8.86073,50.14755
+BR-DE-017206,UEF WW -Hanauer Kreuz-,DE719,bei Rückingen,,A 45,1977,75.3,4.5,prestressed concrete,,2.4,2019,II,3,0,9,8.99281,50.14319
+BR-DE-017207,UF Äste A 66 -Hanauer Kreuz-/UF Äste A 66 - FR Siegen,DE719,bei Wolfgang,A45,A 66 (Ast),1977,37.4,19.2,prestressed concrete,,3.0,2019,IV,4,0,9,8.98663,50.138
+BR-DE-017208,UF DB -Hanauer Kreuz-/UF DB - FR Siegen,DE719,bei Hanau-Wolfgang,A45,,1976,30.7,19.3,prestressed concrete,,2.4,2019,IV,1,0,9,8.98407,50.13472
+BR-DE-017209,UF L 3483 -Hanauer-Kreuz-/UF L 3483 - FR Siegen,DE719,bei Wolfgang,A45,L 3483,1976,30.6,19.2,prestressed concrete,,2.2,2019,IV,0,0,9,8.98306,50.13298
+BR-DE-017210,UEF Ast A 66 -Hanauer Kreuz-/UEF Ast A 66,DE719,bei Wolfgang,A66,A 45,1977,90.8,14.5,prestressed concrete,,2.2,2019,II,1,0,9,8.98171,50.12986
+BR-DE-017211,UEF WW (Holzabfuhrweg),DE719,bei Wolfgang,,A 45,1977,50.0,4.5,prestressed concrete,,2.3,2019,II,2,0,9,8.98446,50.11559
+BR-DE-017212,UF Geh- und Radweg -AS Hanau West-/UF Geh- und Radweg - Auffahrt in Richtung Ffm,DE719,bei Hochstadt,A66,G+R,1979,3.0,23.9,reinforced concrete,,2.0,2021,III,0,0,9,8.86196,50.14674
+BR-DE-017213,UEF K 857,DE719,bei Hochstadt,K857,A 66,1981,65.9,12.2,prestressed concrete,,2.5,2021,II,0,0,9,8.86303,50.14838
+BR-DE-017214,UEF K 872,DE719,bei Hanau-Hohe Tanne,K872,A 66,1982,51.9,12.2,reinforced concrete,,2.5,2021,I,1,0,9,8.86966,50.15206
+BR-DE-017215,UEF WW,DE719,bei Hanau-Hohe Tanne,,A 66,1982,46.0,4.5,prestressed concrete,,2.5,2021,,2,0,9,8.87802,50.15513
+BR-DE-017216,UEF L 3008,DE719,bei Hanau-Hohe Tanne,L3008,A 66,1982,52.0,12.8,reinforced concrete,,2.9,2021,I,2,0,9,8.88508,50.15614
+BR-DE-017217,UEF Geh- und Radweg,DE719,bei Mittelbuchen,,A 66,1983,55.3,2.8,prestressed concrete,,2.4,2021,,1,0,9,8.89091,50.15608
+BR-DE-017218,UEF WW,DE719,bei Mittelbuchen,,A 66,1982,46.0,4.5,prestressed concrete,,2.3,2021,,4,0,9,8.89678,50.15552
+BR-DE-017219,UF Krebsbach/UF Krebsbach - FR Frankfurt,DE719,bei Mittelbuchen,A66,,1981,13.0,27.1,reinforced concrete,,2.4,2021,III,3,0,9,8.90215,50.15501
+BR-DE-017220,UEF B 45 -AS Hanau Nord-/UEF B 45 - FR Friedberg,DE719,bei Hanau,B45,A 66,1981,66.7,14.7,prestressed concrete,,2.9,2021,II,8,1,9,8.9092,50.15466
+BR-DE-017221,UF Geh- und Radweg,DE719,bei Hanau,A66,G+R,1980,4.4,61.8,reinforced concrete,,2.0,2021,III,1,0,9,8.91606,50.15468
+BR-DE-017222,UF DB + WW/UF DB + WW - UF DB FR Frankfurt,DE719,bei Hanau,A66,WiWeg.,1982,27.3,19.0,prestressed concrete,,2.5,2021,IV,2,0,9,8.92104,50.15473
+BR-DE-017223,UF Flugplatzgraben,DE719,bei Hanau,A66,,1980,2.2,52.2,reinforced concrete,,2.1,2021,III,1,0,9,8.94084,50.1531
+BR-DE-017224,UEF WW -AS Erlensee-,DE719,bei Hanau,,A 66,1972,78.0,8.0,prestressed concrete,,2.5,2021,III,2,0,9,8.95942,50.14449
+BR-DE-017225,UF Flutgraben + WW/UF Flutgraben + WW - FR Frankfurt,DE719,bei Erlensee,A66,WiWeg.,1977,51.4,18.4,prestressed concrete,,2.7,2021,IV,3,0,9,8.96592,50.14144
+BR-DE-017226,UF Kinzig + 2 WW -Hanauer Kreuz-/UF Kinzig + 2 WW - FR Frankfurt,DE719,bei Wolfgang,A66,WiWeg.,1977,52.0,14.7,prestressed concrete,,2.8,2021,IV,2,0,9,8.97361,50.13842
+BR-DE-017227,UF Kinzig + 2 WW -Hanauer Kreuz-,DE719,bei Wolfgang,A66,WiWeg.,1977,52.5,14.5,prestressed concrete,,2.8,2021,IV,2,0,9,8.9736,50.1389
+BR-DE-017228,UEF Ast A 66 -Hanauer Kreuz-,DE719,bei Wolfgang,A66,A 66 (Ast),1977,46.0,14.5,prestressed concrete,,2.5,2021,IV,5,0,9,8.9787,50.13753
+BR-DE-017229,UF Äste A 66 -Hanauer Kreuz-/UF Äste A 66 - FR Frankfurt,DE719,bei Hanau-Wolfgang,A66,A 66 (Ast),1978,37.3,15.7,prestressed concrete,,2.5,2021,III,6,1,9,8.97957,50.13452
+BR-DE-017230,UF Ast A 66 -Hanauer Kreuz-,DE719,bei Hanau-Wolfgang,A66,A 66 (Ast),1977,27.1,13.5,prestressed concrete,,2.5,2021,IV,2,0,9,8.98405,50.13746
+BR-DE-017231,UF DB + WW -Hanauer Kreuz-/UF DB + WW - FR Frankfurt,DE719,bei Hanau-Wolfgang,A66,,1977,17.8,14.8,prestressed concrete,,2.4,2021,III,2,0,9,8.98006,50.133
+BR-DE-017232,UF L 3483 -Hanauer Kreuz-/UF L 3483 - FR Frankfurt,DE719,bei Hanau-Wolfgang,A66,L 3483,1977,22.4,15.4,prestressed concrete,,2.4,2021,IV,0,0,9,8.9805,50.13168
+BR-DE-017233,UF DEUTSCHE BUNDESBAHN bei Wolfgang/UF DEUTSCHE BUNDESBAHN,DE719,Hanau/Wolfgang,B43,,1978,19.0,13.0,prestressed concrete,,2.9,2022,III,3,0,9,8.96731,50.12736
+BR-DE-017234,UEF AST B 43A bei Wolfgang/UEF AST B 43A,DE719,Hanau/Wolfgang,B43,B 43 A,1979,39.6,12.8,prestressed concrete,,2.0,2022,III,3,0,9,8.96629,50.12784
+BR-DE-017235,UF STADTSTRASSE bei Großauheim/UF STADTSTRASSE - FR. A 3 (Obertshausen),DE719,Hanau/Grossauheim,B43,G,1979,15.5,13.2,reinforced concrete,,2.4,2022,III,5,0,9,8.92685,50.11059
+BR-DE-017236,UF GEH- UND RADWEG bei Bruchköbel/UF GEH- UND RADWEG,DE719,Stadt Bruchköbel,B45,G+R,1981,4.5,16.6,reinforced concrete,,2.2,2019,III,4,0,9,8.90977,50.15741
+BR-DE-017237,UF MAIN + L 3065 - MAINBRÜCKE STEINHEIMER BOGEN/UF L 3065 - FR. OBERTSHAUSEN (A 3),DE719,Hanau/Steinheim,B43,L 3065,1981,650.3,15.0,prestressed concrete,,2.7,2022,IV,7,0,9,8.92116,50.10717
+BR-DE-017238,UF STADTSTRASSE & HAFENBAHN bei Großauheim/UF STADTSTRASSE & HAFENBAHN - FR. A3 (Obertshausen),DE719,Hanau/Großauheim,B43,G,1980,75.3,14.7,prestressed concrete,,2.9,2022,IV,18,0,9,8.93102,50.11309
+BR-DE-017239,UF STADTSTRASSE bei Großauheim/UF STADTSTRASSE - FR. A 3 (Obertshausen),DE719,Hanau/Großauheim,B43,G,1986,33.3,14.6,prestressed concrete,,2.8,2022,III,9,0,9,8.93414,50.11495
+BR-DE-017240,UF L 3309 + DB + INDUSTRIEGLEIS bei Hanau/UF L 3309 & DB - FR Obertshausen (A3),DE719,Stadt Hanau,B43,L 3309,1985,391.9,14.5,prestressed concrete,,2.7,2017,IV,4,0,9,8.93733,50.11665
+BR-DE-017241,UF L 3309 + DB + INDUSTRIEGLEIS bei Hanau/UF AST B 43A - FR. OBERTSHAUSEN (B3),DE719,Stadt Hanau,B43,B 43 A (Ast),1985,209.0,14.5,prestressed concrete,,3.0,2017,IV,5,0,9,8.94168,50.11752
+BR-DE-017242,UF DUNLOPGLEIS bei Wolfgang/UF DUNLOPGLEIS - FR. A 3 (OBERTSHAUSEN),DE719,Hanau/Wolfgang,B43,,1980,11.8,16.4,reinforced concrete,,2.2,2022,III,2,0,9,8.94578,50.11756
+BR-DE-017243,UF US-GLEISANLAGE bei Wolfgang/UF US-GLEISANLAGE / FR. Steinheim (A 3),DE719,Hanau/Wolfgang,B43,,1985,6.7,13.2,reinforced concrete,,2.4,2022,II,1,0,9,8.96001,50.12484
+BR-DE-017244,UEF L 3065 bei Steinheim/UEF L 3065,DE719,Hanau/Steinheim,L3065,B 43 A,1982,58.7,15.8,prestressed concrete,,2.0,2022,III,12,0,9,8.9134,50.10254
+BR-DE-017245,UF HELLENBACH bei Steinheim/UF HELLENBACH,DE719,Hanau/Steinheim,B43,,1980,3.5,61.3,reinforced concrete,,2.2,2022,III,10,0,9,8.91371,50.10272
+BR-DE-017246,UF GEHWEG bei Steinheim/UF GEHWEG,DE719,Hanau/Steinheim,B43,Gehweg,1982,3.5,17.8,reinforced concrete,,1.8,2022,III,11,0,9,8.91268,50.103
+BR-DE-017247,UF HELLENBACH bei Steinheim/UF HELLENBACH,DE719,Hanau/Steinheim,B43,,1980,3.7,27.8,reinforced concrete,,2.1,2022,III,6,0,9,8.91163,50.10258
+BR-DE-017248,UEF B 43 & DB bei Wolfgang/UEF B 43 & DB / FR. HANAU A3,DE719,Hanau/Wolfgang,B43,B 43 A,1985,76.2,13.6,prestressed concrete,,3.0,2022,II,1,0,9,8.95412,50.12204
+BR-DE-017249,UF WIRTSCHAFTSWEG bei Wolfgang/UF WIRTSCHAFTSWEG / FR. A 3 (OBERTSHAUSEN),DE719,Hanau/Wolfgang,B43,WiWeg.,1985,5.2,13.2,reinforced concrete,,2.3,2022,II,4,0,9,8.96105,50.12534
+BR-DE-017250,UF GAILINGSWEG bei Steinheim/UF GAILINGSWEG,DE719,Hanau/Steinheim,B45,G,1987,10.2,9.3,reinforced concrete,,2.0,2019,II,1,0,9,8.89786,50.11164
+BR-DE-017251,UF RADWEG bei Bruchköbel/UF RADWEG,DE719,Stadt Bruchköbel,B45,Radweg,1989,3.9,9.5,reinforced concrete,,2.3,2019,II,2,0,9,8.91176,50.1618
+BR-DE-017252,UEF KIRLEWEG bei Bruchköbel/UEF KIRLEWEG,DE719,Stadt Bruchköbel,B45,B 45,1989,46.4,10.0,prestressed concrete,,2.5,2019,I,1,0,9,8.91135,50.16226
+BR-DE-017253,UF GEH- UND RADWEG bei Wolfgang/UF GEH- UND RADWEG,DE719,Hanau/Wolfgang,B43,G+R,1987,3.6,29.8,steel,,2.4,2022,II,16,0,9,8.95023,50.1241
+BR-DE-017254,UF DOPPELBIERBACH bei Wolfgang/UF DOPPELBIERBACH / RAD- UND FUSSWEG,DE719,Hanau/Wolfgang,,,1920,3.9,5.2,reinforced concrete,,1.8,2022,,1,0,9,8.96471,50.1231
+BR-DE-017255,UEF WIRTSCHAFTSWEG bei Bruchköbel/UEF WIRTSCHAFTSWEG,DE719,Stadt Bruchköbel,,B 45,1989,49.0,6.0,prestressed concrete,,2.3,2019,I,3,1,9,8.9127,50.167
+BR-DE-017256,UF L 3195 bei Bruchköbel/UF L 3195,DE719,Stadt Bruchköbel,B45,L 3195,1993,26.8,10.9,prestressed concrete,,2.5,2019,II,2,0,9,8.90663,50.17983
+BR-DE-017257,UF WIRTSCHAFTSWEG bei Wolfgang/UF WIRTSCHAFTSWEG,DE719,Hanau/Wolfgang,B43,WiWeg.,1991,6.1,29.5,reinforced concrete,,2.2,2022,II,2,0,9,8.96768,50.12719
+BR-DE-017258,UF WW -Hanauer Kreuz-,DE719,bei Wolfgang,A66,WiWeg.,1992,6.1,48.7,reinforced concrete,,2.0,2021,II,3,0,9,8.98004,50.13328
+BR-DE-017259,UF WW -Hanauer Kreuz-,DE719,bei Wolfgang,A45,WiWeg.,1992,6.4,52.7,reinforced concrete,,2.0,2019,II,1,0,9,8.98457,50.13549
+BR-DE-017260,UEF WIRTSCHAFTSWEG bei Roßdorf/UEF WIRTSCHAFTSWEG,DE719,Bruchköbel/Roßdorf,,B 45,1995,27.6,4.5,prestressed concrete,,2.0,2019,II,2,0,9,8.90835,50.18529
+BR-DE-017261,UEF HAUPTWIRTSCHAFTSWEG bei Roßdorf/UEF HAUPTWIRTSCHAFTSWEG,DE719,Bruchköbel/Roßdorf,,B 45,1995,27.1,6.0,reinforced concrete,,2.1,2019,II,2,0,9,8.90234,50.19284
+BR-DE-017262,UF KREBSBACH bei Hanau/UF KREBSBACH,DE719,Stadt Hanau,B45,,2014,8.6,37.5,reinforced concrete,,2.7,2019,I,13,0,9,8.90888,50.15073
+BR-DE-017263,UEF WW (Weihertsbrücke),DE719,bei Langenselbold,,A 66,1969,46.5,6.5,prestressed concrete,,2.3,2021,II,1,0,9,9.05316,50.1757
+BR-DE-017264,UEF L 3271/L 3339 -AS Langenselbold-,DE719,bei Langenselbold,L3271,A 66,1969,46.5,15.2,prestressed concrete,,2.8,2021,II,8,0,9,9.04729,50.17238
+BR-DE-017265,UEF WW (Rühlbrücke),DE719,bei Langenselbold,,A 66,1969,45.3,6.5,prestressed concrete,,2.7,2021,II,20,0,9,9.03543,50.17146
+BR-DE-017266,UF Metzeloh -Langenselbolder-Dreieck-/UF Metzeloh - FR Gelnhausen (1958),DE719,bei Langenselbold,A45,,1958,5.5,15.8,reinforced concrete,,2.3,2019,III,7,0,9,9.02219,50.16877
+BR-DE-017267,UF Alte Gründau -AD Langenselbold-/UF Alte Gründau - FR Gelnhausen (BJ 1958)-,DE719,bei Langenselbold,A45,,1958,9.4,15.8,reinforced concrete,,2.1,2019,III,9,0,9,9.02534,50.17003
+BR-DE-017268,UF Gemeindestr. (ehem. L 3193)/UF Gemeindestr. - FR Siegen,DE719,bei Ravolzhausen,A45,G,1973,14.0,18.7,reinforced concrete,,2.5,2025,III,0,0,9,9.00933,50.19186
+BR-DE-017269,UEF L 3445 + Radweg -AS Langenselbold West-/UEF L 3445 + Radweg,DE719,bei Langenselbold,L3445,A 45,1976,69.9,12.2,prestressed concrete,,3.2,2019,V,8,0,9,9.01277,50.1813
+BR-DE-017270,UF Äste A 45 -Langenselbolder Dreieck-/UF Äste A 45 - FR Siegen,DE719,bei Langenselbold,A45,A 45 (Ast),1976,33.0,20.2,prestressed concrete,,3.0,2019,III,6,0,9,9.01787,50.16743
+BR-DE-017271,UF WW + Fallbach,DE719,bei Ravolzhausen,A45,WiWeg.,1973,13.3,56.7,reinforced concrete,,2.2,2019,III,1,0,9,9.01091,50.18786
+BR-DE-017272,UF WW,DE719,bei Langenselbold,A45,WiWeg.,1975,6.2,38.0,reinforced concrete,,2.7,2019,III,0,0,9,9.01429,50.17719
+BR-DE-017273,UF Ast A 45 -Langenselbolder Dreieck-/UF Ast A 45 - FR Siegen,DE719,bei Langenselbold,A45,A 45 (Ast),1977,21.7,19.0,prestressed concrete,,2.5,2019,IV,3,0,9,9.0183,50.16526
+BR-DE-017274,UF WW (Viehtrieb)/UF WW - FR Siegen,DE719,bei Langenselbold,A45,WiWeg.,1977,18.8,22.7,prestressed concrete,,2.8,2025,III,3,0,9,9.01779,50.16101
+BR-DE-017275,UF Kinzig + 2 WW/UF Kinzig + 2 WW - UF WW FR Siegen,DE719,bei Niederrodenbach,A45,WiWeg.,1977,26.0,18.7,prestressed concrete,,2.5,2019,IV,9,0,9,9.00959,50.15266
+BR-DE-017276,UF Lache (Hochwassergraben)/UF Lache - FR Siegen,DE719,bei Niederrodenbach,A45,,1977,61.2,19.0,prestressed concrete,,2.4,2019,IV,4,0,9,9.00274,50.14851
+BR-DE-017277,UEF L 3268 + Radweg,DE719,bei Erlensee-Rückingen,L3268,A 45,1977,182.0,12.8,prestressed concrete,,2.4,2019,V,6,0,9,9.00133,50.14776
+BR-DE-017278,UEF WW (Holzabfuhrweg),DE719,bei Wolfgang,,A 45,1977,49.9,4.5,prestressed concrete,,2.4,2019,II,0,0,9,9.00926,50.106
+BR-DE-017279,UF Gründau + WW/UF Gründau + WW - FR Gelnhausen,DE719,bei Langenselbold,A45,WiWeg.,1976,16.0,14.2,reinforced concrete,,2.2,2019,III,11,0,9,9.02407,50.17043
+BR-DE-017280,UEF K 903 -AS Gründau Rothenbergen-/UEF K 903,DE719,bei Rothenbergen,K903,A 66,1978,49.9,11.0,prestressed concrete,,3.0,2021,II,2,0,9,9.10818,50.19267
+BR-DE-017281,UF Flachsgraben,DE719,bei Rothenbergen,A66,,1978,4.9,32.0,reinforced concrete,,2.2,2021,III,2,0,9,9.11236,50.19287
+BR-DE-017282,UF Geh- und Radweg/UF Geh- und Radweg - FR Frankfurt,DE719,bei Rothenbergen,A66,G+R,1978,6.0,14.7,reinforced concrete,,2.3,2021,III,3,0,9,9.11999,50.1943
+BR-DE-017283,UEF WW,DE719,bei Gründau-Lieblos,,A 66,1981,48.5,6.0,prestressed concrete,,2.0,2021,II,2,0,9,9.1319,50.19899
+BR-DE-017284,UF Flutgraben + WW/UF Flutgraben + WW - FR Frankfurt,DE719,bei Hailer,A66,WiWeg.,1979,88.6,14.7,prestressed concrete,,2.9,2021,V,2,0,9,9.15733,50.19404
+BR-DE-017285,UF WW / DB + WW/UF WW (Achse 0 - 10) - FR Frankfurt,DE719,bei Hailer,A66,WiWeg.,1980,26.4,14.7,prestressed concrete,,2.7,2022,IV,0,0,9,9.16375,50.19134
+BR-DE-017286,UEF Ast A 45 -Langenselbolder Dreieck-/UEF Ast A 45 - FR Aschaffenburg,DE719,bei Langenselbold,A45,A 45 (Ast),1978,22.0,14.2,reinforced concrete,,2.5,2019,IV,2,0,9,9.02094,50.1683
+BR-DE-017287,UF Gründau -Langenselbolder-Dreieck-/UF Gründau (Langenselbolder-Dreieck),DE719,bei Langenselbold,A45,,1978,15.8,14.5,prestressed concrete,,2.3,2019,III,10,0,9,9.02466,50.16976
+BR-DE-017288,UEF WW,DE719,bei Rothenbergen,,A 66,1975,56.0,4.5,prestressed concrete,,2.5,2021,II,7,0,9,9.09164,50.19005
+BR-DE-017289,UF WW/UF WW - FR Gießen,DE719,bei Langenselbold,A45,WiWeg.,2017,11.4,19.0,reinforced concrete,,1.9,2020,I,8,0,9,9.01277,50.1813
+BR-DE-017290,UF WW (Viehtrieb)/UF WW - FR Frankfurt,DE719,bei Altenhaßlau,A66,WiWeg.,1973,4.5,14.8,reinforced concrete,,2.2,2021,III,0,0,9,9.20482,50.19507
+BR-DE-017291,UF Schandelbach/UF Schandelbach - FR Frankfurt,DE719,bei Gelnhausen,A66,,1972,4.3,15.0,reinforced concrete,,2.0,2021,III,8,0,9,9.18486,50.19288
+BR-DE-017292,UF Hasselbach,DE719,bei Altenhaßlau,A66,,1973,2.0,29.0,reinforced concrete,,1.9,2021,III,0,0,9,9.19431,50.19423
+BR-DE-017293,UEF L3202 -AS Gelnhausen West/UEF L 3202 -AS Gelnhausen West-,DE719,bei Gelnhausen,L3202,A 66,1969,56.5,18.0,prestressed concrete,,2.2,2021,V,12,0,9,9.18016,50.19204
+BR-DE-017294,UF LÜTZELBACH bei Lanzingen/UF LÜTZELBACH,DE719,Biebergemünd/Lanzingen,B276,,1967,3.8,30.0,reinforced concrete,,1.7,2024,III,0,0,9,9.27192,50.18075
+BR-DE-017295,UF WIRTSCHAFTSWEG bei Lanzingen/UF WIRTSCHAFTSWEG,DE719,Biebergemünd/Lanzingen,B276,WiWeg.,1967,5.7,11.5,reinforced concrete,,2.3,2024,III,0,0,9,9.27206,50.18043
+BR-DE-017296,UF GEMEINDESTRASSE bei Lanzingen/UF GEMEINDESTRASSE,DE719,Biebergemünd/Lanzingen,B276,G,1996,15.2,15.0,reinforced concrete,,1.8,2024,III,1,0,9,9.27558,50.17688
+BR-DE-017297,UF VIEHDURCHTRIEB bei Lanzingen/UF VIEHDURCHTRIEB,DE719,Biebergemünd/Lanzingen,B276,,1966,3.8,21.0,reinforced concrete,,2.4,2024,III,0,0,9,9.27966,50.17294
+BR-DE-017298,UF BIEBER bei Roßbach/UF BIEBER,DE719,Biebergemünd/Roßbach,B276,,1963,7.6,11.5,reinforced concrete,,1.8,2024,III,0,0,9,9.29327,50.16384
+BR-DE-017299,UF BIEBER in Bieber/UF BIEBER,DE719,Biebergemünd/Bieber,B276,,1977,6.5,10.2,reinforced concrete,,1.4,2024,III,3,0,9,9.32527,50.16055
+BR-DE-017300,UF SCHWARZBACH in Bieber/UF SCHWARZBACH,DE719,Biebergemünd/Bieber,B276,,1970,3.2,18.0,reinforced concrete,,2.3,2024,III,2,0,9,9.326,50.15956
+BR-DE-017301,UF Geh- und Radweg/UF Geh- und Radweg - FR Frankfurt,DE719,bei Gelnhausen,A66,G+R,1973,4.4,15.0,reinforced concrete,,2.4,2021,III,7,0,9,9.18645,50.19312
+BR-DE-017302,UF L 2306/UF L 2306 - FR Frankfurt,DE719,bei Gelnhausen,A66,L 2306,1973,12.0,14.8,prestressed concrete,,2.7,2021,III,2,0,9,9.19258,50.19402
+BR-DE-017303,UF K 894/UF K 894 - FR Frankfurt,DE719,bei Altenhaßlau,A66,G,1974,13.4,14.7,reinforced concrete,,1.8,2021,III,1,0,9,9.19654,50.19449
+BR-DE-017304,UEF L 3333 -AS Gelnhausen Ost-,DE719,bei Gelnhausen,L3333,A 66,1977,47.7,17.1,reinforced concrete,,2.4,2021,I,46,0,9,9.21893,50.19854
+BR-DE-017305,UEF K898/UEF K 898,DE719,bei Altenhaßlau,K898,A 66,1973,53.4,11.0,prestressed concrete,,2.4,2021,V,2,0,9,9.19974,50.19477
+BR-DE-017306,UF BIEBER in Bieber/UF BIEBER,DE719,Biebergemünd/Bieber,B276,,2000,4.1,9.0,reinforced concrete,,1.8,2024,II,0,0,9,9.33133,50.16038
+BR-DE-017307,UF WIRTSCHAFTSWEG bei Bieber/UF WIRTSCHAFTSWEG,DE719,Biebergemünd/Bieber,B276,WiWeg.,1984,10.3,10.5,reinforced concrete,,2.0,2024,II,0,0,9,9.38572,50.15028
+BR-DE-017308,"UF K 200 bei Steinheim/UF K 200, Überbau Links, FR Dieburg",DE719,Hanau/Steinheim,B45,K 200,1971,39.0,15.6,prestressed concrete,,2.0,2019,III,4,0,9,8.8967,50.0909
+BR-DE-017309,UF B 45 bei Klein-Auheim/UF B 45,DE719,Hanau/Klein-Auheim,B43,B 45,1981,163.8,13.5,prestressed concrete,,1.9,2022,IV,7,0,9,8.89543,50.08869
+BR-DE-017310,UF K 200 bei Klein-Auheim/UF K 200 / FR. A 3 (Obertshausen),DE719,Hanau/Klein-Auheim,B43,K 200,1981,72.0,13.2,prestressed concrete,,2.0,2022,IV,8,0,9,8.90131,50.09102
+BR-DE-017311,UF HELLENBACH bei Klein-Auheim/UF HELLENBACH,DE719,Hanau/Klein-Auheim,B43,,1979,3.2,43.3,reinforced concrete,,2.4,2022,III,4,0,9,8.90373,50.0924
+BR-DE-017312,UEF WIRTSCHAFTSWEG bei Klein-Auheim/UEF WIRTSCHAFTSWEG / NEUER WEG,DE719,Hanau/Klein-Auheim,,B 43 A,1980,53.3,6.0,prestressed concrete,,2.3,2022,II,2,0,9,8.90579,50.09451
+BR-DE-017313,UF LOHRBACH bei Kempfenbrunn/UF LOHRBACH,DE719,Flörsbachtal/Kempfenbrunn,B276,,1973,3.2,20.6,steel,,2.3,2024,III,0,0,9,9.45978,50.09827
+BR-DE-017314,Limesbrücke Grossauheim,DE719,,,waterway,,,,,,,,,1,0,9,8.94279,50.09406
+BR-DE-017315,voetbrug sluis Krotzenburg,DE719,,,waterway,,,,,,,,,0,0,9,8.96055,50.07964
+BR-DE-017316,brug Auheim,DE719,,,waterway,,,,,,,,,0,0,9,8.93626,50.10678
+BR-DE-017317,brug Steinheim,DE719,,,waterway,,,,,,,,,9,0,9,8.92292,50.10838
+BR-DE-017318,spoorbrug Hanau,DE719,,,waterway,,,,,,,,,10,0,9,8.91086,50.12371
+BR-DE-017319,spoorbrug Auheim,DE719,,,waterway,,,,,,,,,0,0,9,8.93601,50.10686
+BR-DE-017320,spoorbrug Hanau,DE719,,,waterway,,,,,,,,,10,0,9,8.91099,50.12357
+BR-DE-017018,UF Main - Opelbrücke/FR Rüsselsheim,DE71A,Flörsheim,B519,WiWeg.,1978,401.6,18.2,prestressed concrete,,2.8,2022,I,5,0,9,8.4214,50.00527
+BR-DE-017321,UF B 455 -AS Niedernhausen-/UF B 455 - Verbreiterung FR Köln,DE71A,bei Niedernhausen,A3,B 455,1968,22.9,7.4,prestressed concrete,,2.6,2019,IV,15,0,9,8.32908,50.14252
+BR-DE-017322,UF Feldweg/FR Kelkheim,DE71A,Bad Soden,B8,WiWeg.,1966,7.6,13.0,reinforced concrete,,2.8,2022,II,2,0,9,8.48626,50.13595
+BR-DE-017323,UF Feldweg/FR Kelkheim,DE71A,Bad Soden,B8,WiWeg.,1967,8.2,12.7,reinforced concrete,,2.5,2022,II,2,0,9,8.47986,50.1419
+BR-DE-017324,UEF Feldweg,DE71A,Kelkheim (Taunus) / Kelkheim,,B 8,1968,41.0,6.5,prestressed concrete,,2.8,2022,,1,0,9,8.46654,50.1495
+BR-DE-017325,UF Feldweg,DE71A,Bremthal,B455,WiWeg.,1964,8.0,14.0,reinforced concrete,,2.2,2021,II,1,0,9,8.34526,50.14225
+BR-DE-017326,UF K 792,DE71A,Bremthal,B455,K 792,1964,17.0,14.0,reinforced concrete,,2.0,2021,II,1,0,9,8.35429,50.14434
+BR-DE-017327,UF DB,DE71A,Bremthal,B455,,1962,20.8,17.2,prestressed concrete,,2.0,2021,V,4,0,9,8.36299,50.14206
+BR-DE-017328,UF Schwarzbach,DE71A,Vockenhausen,B455,,1870,10.0,9.0,stone,,2.2,2021,III,8,0,9,8.38556,50.14265
+BR-DE-017329,UF Schwarzbach,DE71A,Eppstein,B455,,1959,24.3,11.5,reinforced concrete,,2.9,2021,II,1,0,9,8.38987,50.13933
+BR-DE-017330,UF Schwarzbach,DE71A,Eppstein,B455,,1959,11.0,17.0,reinforced concrete,,2.3,2021,III,12,0,9,8.39776,50.14022
+BR-DE-017331,UF Liederbach + WW,DE71A,Niederhofheim,B519,WiWeg.,1970,21.0,16.0,prestressed concrete,,3.0,2021,III,2,0,9,8.47324,50.12676
+BR-DE-017332,UF B 8,DE71A,Bad Soden am Taunus / Altenhain,B8,B 8,1970,46.0,18.8,prestressed concrete,,2.5,2022,III,9,0,9,8.46022,50.15181
+BR-DE-017333,UEF Waldweg,DE71A,Königstein,,B 8,1970,32.0,4.5,prestressed concrete,,2.5,2022,,2,0,9,8.47201,50.17096
+BR-DE-017334,UEF L3014,DE71A,Niederhofheim,L3014,B 8,1967,46.0,19.6,prestressed concrete,,2.0,2022,I,5,0,9,8.49187,50.13049
+BR-DE-017335,UEF L3016,DE71A,Kelkheim,L3016,B 519,1970,37.6,14.0,prestressed concrete,,2.7,2021,I,3,0,9,8.47636,50.12161
+BR-DE-017336,UF L 3028/UF L 3028 - Verbreiterung FR Köln,DE71A,bei Wiesbaden-Auringen,A3,L 3028,1939,13.0,24.0,reinforced concrete,,2.1,2019,IV,8,0,9,8.3368,50.13171
+BR-DE-017337,UF L3014,DE71A,Kelkheim,B519,L 3014,1975,37.8,15.5,prestressed concrete,,2.5,2021,II,12,0,9,8.47264,50.12838
+BR-DE-017338,UF Feldweg,DE71A,Kelkheim,B519,WiWeg.,1976,7.8,12.0,reinforced concrete,,2.2,2021,II,1,0,9,8.47149,50.13142
+BR-DE-017339,UF Feldweg,DE71A,Kelkheim,B519,WiWeg.,1976,10.3,12.0,reinforced concrete,,2.0,2021,II,13,1,9,8.46606,50.13618
+BR-DE-017340,UF Feldweg/-Schmieher Weg-,DE71A,Kelkheim,B519,WiWeg.,1976,7.4,12.0,reinforced concrete,,2.7,2021,II,0,0,9,8.45976,50.14546
+BR-DE-017341,UF Fischbach,DE71A,Eppstein,B455,,1976,8.0,12.9,reinforced concrete,,2.4,2021,II,2,0,9,8.41094,50.15124
+BR-DE-017342,UF Gemeindstraße -Paradieswegbrücke-,DE71A,Fischbach,B455,G,1978,12.2,13.0,reinforced concrete,,2.5,2021,II,4,0,9,8.42165,50.15069
+BR-DE-017343,UF L3016,DE71A,Fischbach,B455,L 3016,1980,102.5,15.9,prestressed concrete,,2.5,2021,II,10,0,9,8.42349,50.15115
+BR-DE-017344,UF Gemeindestraße -Schulbrücke-,DE71A,Fischbach,B455,G,1977,9.7,12.0,reinforced concrete,,2.5,2021,II,0,0,9,8.42494,50.15238
+BR-DE-017345,UF Daisbach,DE71A,Bremthal,B455,,1990,5.5,24.4,reinforced concrete,,1.7,2021,II,0,0,9,8.36961,50.13956
+BR-DE-017346,UEF Geh- und Radweg,DE71A,Eppstein,,,2008,10.8,3.8,reinforced concrete,restriction for heavy traffic,2.0,2021,,1,0,9,8.40965,50.15014
+BR-DE-017347,UEF AST B8,DE71A,Sulzbach,B8,B 8,1963,65.8,11.2,prestressed concrete,,2.5,2022,I,4,0,9,8.52484,50.1217
+BR-DE-017348,UEF Gemeindestraße -Anschluß MTZ-,DE71A,Sulzbach,,B 8,1963,44.6,16.5,prestressed concrete,,2.5,2022,V,5,0,9,8.52416,50.12191
+BR-DE-017349,UEF Feldweg,DE71A,Sulzbach,,B 8,1964,47.6,6.5,prestressed concrete,,2.7,2022,V,0,0,9,8.51558,50.12353
+BR-DE-017350,UF Feldweg/FR Glashütten,DE71A,Oberliederbach,B8,WiWeg.,1964,10.8,12.8,reinforced concrete,,2.0,2022,II,3,0,9,8.50237,50.1267
+BR-DE-017351,UEF Rad-/ Gehweg,DE71A,Sulzbach,,B 8 (Ast),1992,31.8,3.0,prestressed concrete,restriction for heavy traffic,2.2,2022,,24,0,9,8.5241,50.1234
+BR-DE-017352,UEF Rad- und Gehweg,DE71A,Sulzbach,,B 8,1991,44.7,3.0,prestressed concrete,restriction for heavy traffic,2.3,2022,,5,0,9,8.5243,50.12187
+BR-DE-017353,UF Rad- & Gehweg seitl. B8,DE71A,Sulzbach,B8,G+R,1992,3.8,9.5,reinforced concrete,,2.0,2022,II,5,0,9,8.52432,50.12186
+BR-DE-017354,UEF B 40 -AS Hochheim Süd-/UEF B 40 - FR Mainz,DE71A,bei Hochheim,B40,A 671,1965,37.7,13.5,prestressed concrete,,3.2,2020,V,25,0,9,8.34126,50.01098
+BR-DE-017355,UF WICKERBACH,DE71A,Wicker,B40,,1899,10.9,12.6,stone,restriction for heavy traffic,2.7,2021,V,2,0,9,8.39711,50.0266
+BR-DE-017356,UF Weilbach,DE71A,Weilbach,B40,,1957,7.8,11.0,reinforced concrete,,1.8,2021,II,8,0,9,8.43384,50.04429
+BR-DE-017357,UF L3006/UF L 3006 - FR Köln,DE71A,bei Eddersheim,A3,L 3006,1974,20.8,26.0,prestressed concrete,,2.7,2019,V,8,0,9,8.45857,50.03036
+BR-DE-017358,UF Ardelsgraben/UF Ardelsgraben - Verbreiterung FR Köln,DE71A,bei Eddersheim,A3,,1972,6.6,11.7,reinforced concrete,,2.0,2019,III,3,0,9,8.45259,50.03183
+BR-DE-017359,UF B 519/UF B 519 - Verbreiterung FR Köln,DE71A,bei Weilbach,A3,B 519,1973,11.8,9.6,reinforced concrete,,3.0,2019,III,7,0,9,8.43559,50.03625
+BR-DE-017360,UF B 40/UF B 40 - Verbreiterung FR Köln,DE71A,bei Weilbach,A3,B 40,1972,17.8,9.8,reinforced concrete,,3.0,2019,III,4,0,9,8.42358,50.03939
+BR-DE-017361,UF WW (Diedenberger Weg)/UF WW - Verbreiterung FR Köln,DE71A,bei Massenheim,A3,WiWeg.,1952,6.2,26.6,reinforced concrete,,2.3,2019,III,8,0,9,8.39687,50.04758
+BR-DE-017362,UF Mühlgraben/UF Mühlgraben - urspr. Gewölbe FR WI + F,DE71A,bei Wallau,A66,,1991,3.0,34.0,reinforced concrete,,2.0,2024,II,9,0,9,8.37533,50.0557
+BR-DE-017363,UF Geh- u. Radw. (Wandersmann)/UF G.- u. Radw. - Verbreiterung FR Köln,DE71A,bei Wallau,A3,G+R,1975,4.0,3.8,reinforced concrete,,2.5,2019,IV,10,0,9,8.38606,50.05789
+BR-DE-017364,UEF WW,DE71A,bei Kriftel,,A 66,1990,48.4,6.0,prestressed concrete,,2.2,2023,II,2,0,9,8.48479,50.08912
+BR-DE-017365,UF Main + DB -Mainbrücke Hochheim-/UF Main -Mainbrücke Hochheim- Strombrücke,DE71A,bei Hochheim,A671,,1966,316.0,24.5,steel,,2.7,2023,III,1,0,9,8.34363,50.0061
+BR-DE-017366,UF Main + DB -Mainbrücke Hochheim-/UF WW -Mainbrücke Hochheim- Vorlandbrücke,DE71A,bei Hochheim,A671,WiWeg.,1966,424.3,24.5,prestressed concrete,,3.0,2020,V,1,0,9,8.34476,50.00285
+BR-DE-017367,UEF WW (Langewannerweg),DE71A,bei Hochheim,,A 671,1965,36.6,6.5,prestressed concrete,,2.8,2020,V,3,0,9,8.34008,50.01296
+BR-DE-017368,UF WW + Käsbach I/UF WW + Käsbach I - FR Wiesbaden,DE71A,bei Hochheim,A671,WiWeg.,1966,13.1,14.5,reinforced concrete,,2.5,2020,III,2,0,9,8.33556,50.01872
+BR-DE-017369,UF Gemeindestr.(Elisabethenstr.)/UF Gemeindestr. - FR Köln,DE71A,bei Wiesbaden-Delkenheim,A3,G,1974,11.3,22.4,reinforced concrete,,2.8,2019,III,30,0,9,8.39198,50.05098
+BR-DE-017370,UF L3011 + DB Rheingaubrücke,DE71A,Hofheim,B519,L 3011,1971,103.6,13.2,prestressed concrete,,2.9,2021,III,14,0,9,8.44242,50.085
+BR-DE-017371,UEF WW,DE71A,Hattersheim,,B 40,1975,46.8,4.5,prestressed concrete,,3.0,2020,II,4,0,9,8.49716,50.0811
+BR-DE-017372,UF Welschgraben,DE71A,Hattersheim,B40,,1975,2.3,33.3,reinforced concrete,,2.5,2020,II,4,0,9,8.49735,50.08102
+BR-DE-017373,UF Schwarzbach,DE71A,Hofheim,B519,,1914,13.7,17.8,reinforced concrete,,2.5,2021,III,20,0,9,8.44337,50.08574
+BR-DE-017374,UF DB + WW/FR Rüsselsheim,DE71A,Flörsheim,B519,Radweg,1979,29.6,13.9,prestressed concrete,,2.9,2021,III,0,0,9,8.41765,50.00754
+BR-DE-017375,UF B519,DE71A,Flörsheim,B519,B 519,1982,25.0,14.2,prestressed concrete,,3.0,2021,III,2,0,9,8.41579,50.00955
+BR-DE-017376,UEF Ast A 66 -Krifteler Dreieck-,DE71A,bei Kriftel,A66,A 66,1976,456.0,11.5,prestressed concrete,,2.7,2023,V,10,0,9,8.48654,50.08373
+BR-DE-017377,UF SCHWARZBACH,DE71A,Hofheim,B519,,1984,16.8,12.2,prestressed concrete,,2.3,2021,II,16,0,9,8.44626,50.08461
+BR-DE-017378,UF Käsbach II -AS Hochheim Nord-/UF Käsbach II,DE71A,bei Hochheim,A671,,1985,4.5,28.7,reinforced concrete,,2.0,2020,II,0,0,9,8.33609,50.02293
+BR-DE-017379,UEF WW,DE71A,bei Hochheim,,A 671 (Ast),1986,75.0,6.0,prestressed concrete,,2.2,2020,II,0,0,9,8.33622,50.02296
+BR-DE-017380,UEF WW,DE71A,Hochheim,,B 40,1984,26.6,6.0,prestressed concrete,,2.8,2021,,1,0,9,8.34322,50.02476
+BR-DE-017381,UEF L3028,DE71A,Hochheim,L3028,B 40,1985,52.2,10.5,prestressed concrete,,2.5,2021,I,1,0,9,8.35205,50.02549
+BR-DE-017382,UEF K782,DE71A,Hochheim,K782,B 40,1985,41.8,11.8,prestressed concrete,,2.3,2021,I,1,0,9,8.36188,50.02405
+BR-DE-017383,UEF WW,DE71A,Hochheim,,B 40,1984,38.2,6.0,reinforced concrete,,2.3,2021,II,0,0,9,8.36932,50.02282
+BR-DE-017384,UF L 3017 -AS Wallau-/UF L 3017 - FR Wiesbaden,DE71A,bei Wallau,A66,L 3017,1991,15.1,19.0,prestressed concrete,,2.3,2023,II,18,0,9,8.37009,50.05571
+BR-DE-017385,UF Wickerbach,DE71A,bei Wallau,A66,,1991,7.2,38.0,reinforced concrete,,2.3,2023,II,11,0,9,8.37491,50.05569
+BR-DE-017386,UEF L 3011 -AS Hattersheim Ost-/UEF L 3011,DE71A,bei Hattersheim,L3011,A 66,2006,58.5,15.0,prestressed concrete,,2.3,2023,I,26,0,9,8.47567,50.0736
+BR-DE-017387,UEF L3011-AS Hattersheim West-/UEF L 3011 (Verbind. spange) -AS Hattersheim West-,DE71A,bei Hattersheim,L3011,A 66,2006,82.0,15.0,composite steel and concrete,,2.0,2023,I,24,0,9,8.46866,50.06891
+BR-DE-017388,UEF Hertiegelände,DE71A,in Flörsheim,,B 519,2004,15.5,9.0,reinforced concrete,restriction for heavy traffic,1.1,2021,,1,0,9,8.43542,50.02077
+BR-DE-017389,"UEF ""Südlicher Bahnweg""",DE71A,in Flörsheim,,B 519,2004,15.5,9.0,reinforced concrete,restriction for heavy traffic,2.5,2021,,1,0,9,8.43542,50.02077
+BR-DE-017390,UF Rad- / Gehweg,DE71A,Flörsheim am Main / Flörsheim,B519,G+R,2000,4.2,10.5,reinforced concrete,,2.3,2021,II,1,0,9,8.43893,50.01944
+BR-DE-017391,UEF Geh- und Radweg,DE71A,bei Wallau,,A 3,2001,45.5,3.7,prestressed concrete,,2.2,2019,,17,0,9,8.38019,50.06484
+BR-DE-017392,UF L 3017 + Tunnel DB,DE71A,bei Wallau,A3,L 3017,2003,13.2,51.5,reinforced concrete,,1.9,2019,II,9,0,9,8.38205,50.06265
+BR-DE-017393,UEF Gemeindestraße (Faulbrunnenweg),DE71A,bei Weilbach,,A 3,2000,67.0,6.0,prestressed concrete,,2.4,2019,,2,0,9,8.43012,50.03768
+BR-DE-017394,"UF Ast A 66 -Krifteler Dreieck- Rampe 15/UF Ast A 66, Rampe 15 - FR Wiesbaden",DE71A,bei Kriftel,A66,A 66 (Ast),2009,26.0,17.0,reinforced concrete,restriction for heavy traffic,2.0,2023,I,3,0,9,8.48626,50.08221
+BR-DE-017395,UEF WW (Holzweg) + 2 LSW/UEF WW (Holzweg) + 2 LSW - Brücke,DE71A,bei Kriftel,,A 66,2005,59.6,7.0,prestressed concrete,,2.5,2023,I,6,0,9,8.481,50.07773
+BR-DE-017396,UF Schwarzbach + Geh- und Radweg/UF Schwarzbach ... - FR Wiesbaden,DE71A,bei Hattersheim,A66,G+R,2006,13.6,24.5,reinforced concrete,,1.9,2023,I,9,0,9,8.47771,50.07499
+BR-DE-017397,UF Gemeindestr.(Zufahrt Gewerbegebiet Kriftel)/UF Gemeindestr.,DE71A,bei Hattersheim,A66,G,2006,20.9,11.5,prestressed concrete,,1.8,2023,I,9,0,9,8.47638,50.07478
+BR-DE-017398,UF Seegraben,DE71A,bei Kriftel,A66,,2006,4.7,40.0,reinforced concrete,,1.8,2023,I,5,0,9,8.46404,50.0662
+BR-DE-017399,UEF WW,DE71A,bei Hattersheim,,A 66,2006,53.0,7.0,prestressed concrete,restriction for heavy traffic,1.8,2023,I,2,0,9,8.4594,50.0635
+BR-DE-017400,"UEF WW (Radweg, Regionalparkroute)",DE71A,bei Kriftel,,A 66,2005,73.5,7.0,prestressed concrete,restriction for heavy traffic,2.4,2023,I,1,0,9,8.45084,50.05755
+BR-DE-017401,UF B 40/B 519 -AS Hofheim-/UF B 40/B 519 - FR Wiesbaden,DE71A,bei Weilbach,A66,B 40,2006,23.9,18.5,prestressed concrete,restriction for heavy traffic,2.5,2023,I,8,0,9,8.43308,50.05544
+BR-DE-017402,UEF WW,DE71A,bei Diedenbergen,,A 66,2006,42.1,6.0,prestressed concrete,,1.3,2023,I,1,0,9,8.41579,50.05551
+BR-DE-017403,UF L 3264 -AS Diedenbergen-/UF L 3264 - FR Wiesbaden,DE71A,bei Diedenbergen,A66,L 3264,2006,28.3,21.5,reinforced concrete,,2.0,2023,I,3,0,9,8.40417,50.05556
+BR-DE-017404,UF Weilbach/Kasernbach,DE71A,bei Diedenbergen,A66,,2006,5.1,53.6,reinforced concrete,,2.0,2023,I,10,0,9,8.39828,50.05558
+BR-DE-017405,UF A66-Wiesbadener Kreuz-AK Wiesbaden/ÜF A 66 - FR Würzburg,DE71A,bei Wallau,A3,A 66,2017,56.5,22.8,reinforced concrete,,2.4,2020,I,31,0,9,8.38796,50.05565
+BR-DE-017406,UF Feldweg/FR Kelkheim,DE71A,Bad Soden,B8,WiWeg.,1966,7.6,13.0,reinforced concrete,,2.7,2025,II,2,0,9,8.48626,50.13595
+BR-DE-017407,UF WW HÖCHST I. ODW. (B 45)/UF FELDWEG,DE71B,64739 Höchst / Hetschbach,B45,WiWeg.,1967,5.2,15.0,reinforced concrete,,2.3,2019,II,7,1,9,8.97063,49.81338
+BR-DE-017408,UEF Galgenbergweg,DE71B,bei Höchst,,B 45,2010,61.0,4.5,reinforced concrete,,1.7,2019,,2,0,9,8.98843,49.79832
+BR-DE-017409,UF Nählingsweg,DE71B,bei Höchst,B45,Forstw.,2008,3.8,11.5,reinforced concrete,,1.8,2019,I,2,0,9,8.98728,49.80131
+BR-DE-017410,UF-GEMEINDESTRASSE,DE71B,Neustadt,B426,G,1976,17.4,12.0,prestressed concrete,,2.0,2020,II,0,0,9,9.03917,49.81514
+BR-DE-017411,UF FUSSGAENGER,DE71B,bei Neustadt,B426,G+R,1974,3.8,16.0,reinforced concrete,,2.7,2020,II,14,0,9,9.04447,49.81526
+BR-DE-017412,UF MUEMLING,DE71B,Neustadt,B426,,1977,25.0,12.0,prestressed concrete,,2.4,2020,II,0,0,9,9.04778,49.81878
+BR-DE-017413,UF DB/WW BEI BREUBERG (B 426)/Unterführung,DE71B,64747 Breuberg / Neustadt,B426,WiWeg.,1978,91.5,12.0,prestressed concrete,,2.4,2020,II,2,0,9,9.02995,49.81456
+BR-DE-017414,UF BREITENBACH,DE71B,bei Neustadt,B426,,1974,4.4,20.0,reinforced concrete,,1.8,2020,II,0,0,9,9.04582,49.81608
+BR-DE-017415,UF VIEHTRIEB,DE71B,bei Hoechst,B426,G+R,1979,3.1,11.5,steel,,1.0,2020,II,2,0,9,9.01003,49.80903
+BR-DE-017416,UF OSTERBACH BEI FROHNHOFEN/UF OSTERBACH,DE71B,"64385 Reichelsheim, OT Frohnhofen",B47,,1976,3.7,19.9,reinforced concrete,,2.4,2023,II,0,0,9,8.85972,49.70642

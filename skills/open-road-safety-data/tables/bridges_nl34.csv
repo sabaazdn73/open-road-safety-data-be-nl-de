@@ -1,0 +1,107 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-004474,Braakman,NL341,Terneuzen,61,,Rijkswaterstaat,1954,,,,,,0,0,3.73182,51.31333
+BR-NL-004476,Maurits van Oranje,NL341,Sluis,61,,Rijkswaterstaat,2013,,,,,,0,0,3.57931,51.33393
+BR-NL-004478,Spoorwegviadukt,NL341,Terneuzen,61,,Rijkswaterstaat,1965,,,,,,0,0,3.84501,51.29699
+BR-NL-004480,Voetgangersbrug Sas van Gent,NL341,Terneuzen,,waterway,,,,,,,,2,0,3.802,51.22642
+BR-NL-004481,Draaibrug Sas van Gent,NL341,Terneuzen,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,0,0,3.80731,51.22941
+BR-NL-004482,Noordbrug Oostsluis,NL341,Terneuzen,,waterway,Rijkswaterstaat,,,,,,,1,0,3.81979,51.33603
+BR-NL-004483,Draaibrug Sluiskil,NL341,Terneuzen,61,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,0,0,3.83536,51.29374
+BR-NL-004484,Noordbrug over Westsluis Terneuzen,NL341,Terneuzen,,waterway,,,,,,,,1,0,3.81605,51.3297
+BR-NL-004485,Zuidbrug Westsluis Terneuzen,NL341,Terneuzen,,waterway,,,,,,,,0,0,3.81831,51.32676
+BR-NL-004486,Zuidbrug Oostsluis,NL341,Terneuzen,,waterway,Rijkswaterstaat,,,,,,,2,0,3.82046,51.33301
+BR-NL-004487,Brug over binnenhoofd Nieuwe Sluis Terneuzen,NL341,Terneuzen,,waterway,,,,,,,,0,0,3.82028,51.32727
+BR-NL-004488,Brug over buitenhoofd Nieuwe Sluis Terneuzen,NL341,Terneuzen,,waterway,,,,,,,,0,0,3.81758,51.33173
+BR-NL-004490,De Groe noord,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,2,1,3.90326,51.48004
+BR-NL-004491,Maartenseweg / Ringspoorlijn,NL342,Goes,,,Rijkswaterstaat,1968,,,,,,0,0,3.89783,51.48032
+BR-NL-004495,Gapinge 1644,NL342,Veere,57,,Rijkswaterstaat,2011,,,,,,0,0,3.5996,51.55668
+BR-NL-004496,Wandelbrug,NL342,Schouwen-Duiveland,,,,2008,,,,,,0,0,3.74884,51.69358
+BR-NL-004498,Oudendijke,NL342,Schouwen-Duiveland,57,,Rijkswaterstaat,1972,,,,,,0,0,3.82103,51.72399
+BR-NL-004500,Korea,NL342,Middelburg,57,,Rijkswaterstaat,2011,,,,,,0,0,3.63283,51.49871
+BR-NL-004501,Oost-Repart,NL342,Schouwen-Duiveland,,,Rijkswaterstaat,1972,,,,,,0,0,3.8263,51.73727
+BR-NL-004503,Zuidelijk viadukt,NL342,Reimerswaal,,,Rijkswaterstaat,1972,,,,,,0,0,4.16629,51.42099
+BR-NL-004504,Heinkenszand noord,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,1,0,3.81771,51.48338
+BR-NL-004505,Welzinge zuid,NL342,Vlissingen,58,,Rijkswaterstaat,1975,,,,,,3,0,3.63586,51.47668
+BR-NL-004506,Bosschaartweg,NL342,Vlissingen,58,,Rijkswaterstaat,1975,,,,,,2,0,3.63144,51.47553
+BR-NL-004507,Spuikanaal zuid,NL342,Reimerswaal,,,Rijkswaterstaat,1983,,,,,,0,0,4.23066,51.42744
+BR-NL-004508,Nieuwe Kraayertsedijk noord,NL342,Goes,,,Rijkswaterstaat,1968,,,,,,1,0,3.75329,51.49972
+BR-NL-004509,Havenoortseweg Noord,NL342,Reimerswaal,58,,Rijkswaterstaat,1970,,,,,,1,0,4.07045,51.43479
+BR-NL-004512,Ceylon,NL342,Middelburg,58,,Rijkswaterstaat,2011,,,,,,0,0,3.65173,51.48274
+BR-NL-004513,Scheldt,NL342,Reimerswaal,,,Rijkswaterstaat,2008,,,,,,0,0,4.2649,51.43066
+BR-NL-004514,Zuidersluiswatergang,NL342,Vlissingen,58,,Rijkswaterstaat,1975,,,,,,1,0,3.62243,51.47315
+BR-NL-004515,Cambodja,NL342,Middelburg,57,,Rijkswaterstaat,2011,,,,,,0,0,3.6328,51.49821
+BR-NL-004517,Oude Gat,NL342,Middelburg,58,,Rijkswaterstaat,1965,,,,,,0,0,3.67982,51.49818
+BR-NL-004518,China,NL342,Middelburg,57,,Rijkswaterstaat,2011,,,,,,2,0,3.63781,51.49249
+BR-NL-004519,Stelledijk Noordelijk viadukt,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,1,0,3.81021,51.48363
+BR-NL-004521,Stelledijk zuid,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,0,0,3.79563,51.48824
+BR-NL-004524,Formosa,NL342,Middelburg,58; 57,,Rijkswaterstaat,2011,,,,,,0,0,3.65166,51.48125
+BR-NL-004527,Zuidelijk viadukt,NL342,Reimerswaal,58,,Rijkswaterstaat,1970,,,,,,1,0,4.1049,51.42017
+BR-NL-004529,Lamoenweg,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,0,0,3.83292,51.48531
+BR-NL-004531,Dampoort,NL342,Middelburg,,,Rijkswaterstaat,2011,,,,,,0,0,3.63298,51.50131
+BR-NL-004532,Abbekinderse Zandweg,NL342,Kapelle,58,,Rijkswaterstaat,1970,,,,,,0,0,3.91365,51.47935
+BR-NL-004533,Knooppunt de Poel oost,NL342,Goes,58,,Rijkswaterstaat,1981,,,,,,0,0,3.87011,51.48282
+BR-NL-004535,Oost Souburg noord,NL342,Vlissingen,58,,Rijkswaterstaat,1965,,,,,,3,0,3.60861,51.46072
+BR-NL-004538,Noord Kraayertsedijk,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,0,0,3.73306,51.50115
+BR-NL-004539,Witte Weelweg (Biezelinge),NL342,Kapelle,58,,Rijkswaterstaat,1968,,,,,,0,0,3.9724,51.46584
+BR-NL-004541,India,NL342,Middelburg,58,,Rijkswaterstaat,2011,,,,,,1,0,3.65251,51.48172
+BR-NL-004542,Vierwegen noord,NL342,Kapelle,58,,Rijkswaterstaat,1968,,,,,,0,0,3.93714,51.47595
+BR-NL-004543,Meestove,NL342,Schouwen-Duiveland,59,,Rijkswaterstaat,1964,,,,,,0,0,4.0921,51.66603
+BR-NL-004544,West-Repart,NL342,Schouwen-Duiveland,,,Rijkswaterstaat,1972,,,,,,0,0,3.82257,51.73744
+BR-NL-004545,Kreekrakbrug (Zuid),NL342,Reimerswaal,,waterway,Rijkswaterstaat,1974,,,,,,1,0,4.23448,51.42774
+BR-NL-004547,Repelweg,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,1,0,3.85548,51.48459
+BR-NL-004548,Boterhouck,NL342,Schouwen-Duiveland,57,,Rijkswaterstaat,1972,,,,,,0,0,3.82443,51.73422
+BR-NL-004550,Noordlandbrug,NL342,Veere,57,waterway,Rijkswaterstaat,1985,,,,,,1,0,3.68469,51.61865
+BR-NL-004551,Poolvoet,NL342,Veere,57,,Rijkswaterstaat,1986,,,,,4.8,0,0,3.70806,51.63664
+BR-NL-004553,Brug Gapinge 1944,NL342,Veere,,,Rijkswaterstaat,1970,,,,,,0,0,3.60262,51.55415
+BR-NL-004555,Rilland,NL342,Reimerswaal,58,,Rijkswaterstaat,1972,,,,,,0,0,4.18769,51.42367
+BR-NL-004557,Nishoek,NL342,Reimerswaal,58,,Rijkswaterstaat,1972,,,,,,0,0,4.03747,51.4535
+BR-NL-004563,Westerseweg,NL342,Schouwen-Duiveland,57,,Rijkswaterstaat,1987,,,,,,0,0,3.72432,51.67159
+BR-NL-004567,Ankervere Noordelijk viadukt,NL342,Goes,58,,Rijkswaterstaat,1968,,,,,,3,0,3.78394,51.49466
+BR-NL-004569,Jacobaweg,NL342,Noord-Beveland,57,,Rijkswaterstaat,1987,,,,,3.8,0,0,3.68105,51.59606
+BR-NL-004571,Ecoduiker Prommelsluis,NL342,Schouwen-Duiveland,59,,Rijkswaterstaat,1956,,,,,,0,0,3.86565,51.67655
+BR-NL-004573,Ridderweg,NL342,Schouwen-Duiveland,57,,Rijkswaterstaat,1972,,,,,,0,0,3.81434,51.71286
+BR-NL-004574,Veerse dam noord,NL342,Noord-Beveland,57,,Rijkswaterstaat,1990,,,,,,0,0,3.64513,51.58954
+BR-NL-004575,Luchtenburg Zuid,NL342,Reimerswaal,,,Rijkswaterstaat,1972,,,,,,0,0,4.06521,51.43799
+BR-NL-004579,Zanddijk,NL342,Reimerswaal,58,,Rijkswaterstaat,1974,,,,,,0,0,4.02519,51.4633
+BR-NL-004580,Clinckerlant,NL342,Schouwen-Duiveland,59,,Rijkswaterstaat,1982,,,,,,0,0,4.15109,51.67936
+BR-NL-004581,Veerse dam midden,NL342,,57,,Rijkswaterstaat,1990,,,,,,0,0,3.63813,51.58831
+BR-NL-004582,Japan,NL342,Middelburg,57,,Rijkswaterstaat,2011,,,,,,2,0,3.64221,51.4898
+BR-NL-004583,Veerse dam zuid,NL342,Veere,57,,Rijkswaterstaat,1990,,,,,,0,0,3.63154,51.58647
+BR-NL-004585,Onrustweg,NL342,Noord-Beveland,57,,Rijkswaterstaat,1961,,,,,,0,0,3.66339,51.58932
+BR-NL-004586,Bantam,NL342,Veere,57,,Rijkswaterstaat,2011,,,,,,0,0,3.62417,51.58225
+BR-NL-004587,Vlakebrug,NL342,Kapelle,,waterway,Rijkswaterstaat,,,,,,,0,0,4.00602,51.46924
+BR-NL-004588,Brug over buitenhoofd Zandkreeksluis,NL342,Noord-Beveland,,waterway,,,,,,,,2,0,3.86514,51.54405
+BR-NL-004589,Schroebrug,NL342,Middelburg,,waterway,,,,,,0.75,,11,0,3.61346,51.49415
+BR-NL-004590,Brug in de N257 Krammerjachtensluis,NL342,Schouwen-Duiveland,,waterway,,,,,,,,0,0,4.16169,51.665
+BR-NL-004591,Zuidhavenbrug,NL342,Schouwen-Duiveland,,waterway,,,,,,,3.1,1,0,3.92615,51.64735
+BR-NL-004592,Kreekrakbrug,NL342,Reimerswaal,,waterway,Rijkswaterstaat,,,,speed limit,,,0,0,4.23418,51.42891
+BR-NL-004593,Fietsbrug over binnenhoofd Grevelingensluis,NL342,Schouwen-Duiveland,,waterway,,,,,,,,1,0,4.09376,51.66749
+BR-NL-004594,Postbrug,NL342,Kapelle,,waterway,Rijkswaterstaat,,,,,,,0,0,4.00459,51.49739
+BR-NL-004595,Krammerbrug,NL342,Schouwen-Duiveland,,waterway,,,,,,,,0,0,4.16197,51.66158
+BR-NL-004596,Bathsebrug,NL342,Reimerswaal,,waterway,Rijkswaterstaat,,,,,,,0,0,4.23961,51.40243
+BR-NL-004597,Spijkerbrug,NL342,Middelburg,,waterway,,,,,,2.0,,0,0,3.62187,51.50026
+BR-NL-004598,Ringbrug Goes,NL342,Goes,,waterway,,,,,,,,1,0,3.89109,51.50957
+BR-NL-004599,Brug in weg de Wolphaartsdijk Middelburg,NL342,Goes,,waterway,,,,,,,,1,0,3.72913,51.52352
+BR-NL-004600,Hongersdijckbrug,NL342,Noord-Beveland,,waterway,,,,,,,,0,0,3.86243,51.5438
+BR-NL-004601,Brug over binnenhoofd Bergsediepsluis,NL342,Tholen,,waterway,,,,,,,,0,0,4.17412,51.51009
+BR-NL-004602,Sloebrug,NL342,Vlissingen,,waterway,,,,,,,,2,0,3.59042,51.45788
+BR-NL-004603,Nieuw Vossemeer,NL342,Tholen,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,0,0,4.20129,51.58407
+BR-NL-004604,Brug Souburg,NL342,Vlissingen,,waterway,,,,,,,,8,1,3.59427,51.46483
+BR-NL-004605,Arne bruggen,NL342,Middelburg,,waterway,,,,,,,,0,0,3.64915,51.50048
+BR-NL-004606,Den Ysere Ryve,NL342,Schouwen-Duiveland,,waterway,,,,,,,,0,0,4.09593,51.66631
+BR-NL-004607,Brug in N59 Grevelingensluis,NL342,Schouwen-Duiveland,59,waterway,,,,,,,,1,0,4.09397,51.66737
+BR-NL-004608,Bellinkbrug,NL342,Middelburg,,waterway,,,,,,30.0,,2,0,3.61894,51.49871
+BR-NL-004609,Wilhelminabrug Wilhelminadorp,NL342,Goes,,waterway,,,,,,,,0,0,3.89944,51.52973
+BR-NL-004610,Sint Maartenbrug,NL342,Goes,,waterway,,,,,,,,3,1,3.89102,51.50667
+BR-NL-004611,Stationsbrug Middelburg,NL342,Middelburg,,waterway,,,,,,,,7,0,3.61781,51.49572
+BR-NL-004612,Spoorbrug Arnemuiden,NL342,Middelburg,,waterway,,,,,,,,0,0,3.65014,51.49981
+BR-NL-004613,Keersluisbrug Vlissingen,NL342,Vlissingen,,waterway,,,,,,,,5,0,3.58606,51.44944
+BR-NL-004614,Dokbrug,NL342,Vlissingen,,waterway,,,,,,,,0,0,3.58082,51.44459
+BR-NL-004615,Slaakbrug,NL342,Tholen,,waterway,Rijkswaterstaat,,,,,,,1,0,4.19364,51.61272
+BR-NL-008050,,NL342,Kapelle,,,Rijkswaterstaat,,,,,,,1,0,4.00314,51.46679
+BR-NL-008051,,NL342,Kapelle,,,Rijkswaterstaat,,,,,,,1,0,4.00302,51.46709
+BR-NL-008052,,NL342,Reimerswaal,,,Rijkswaterstaat,,,,,,,1,0,4.00928,51.46717
+BR-NL-008053,,NL342,Reimerswaal,,,Rijkswaterstaat,,,,,,,1,0,4.00971,51.46687
+BR-NL-008054,Kreekrakspoorbrug,NL342,Reimerswaal,,waterway,,,,,,,,1,0,4.23424,51.42849
+BR-NL-008055,Vlakespoorbrug,NL342,Kapelle,,waterway,,,,,,,,0,0,4.00588,51.46945
+BR-NL-008106,Zeelandbrug 1,NL342,,,waterway,,,,,,,,2,0,3.9105,51.62639
+BR-NL-008107,Zeelandbrug,NL342,,,waterway,,,,,,,,0,0,3.88013,51.604

@@ -1,0 +1,529 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-004616,Valleikanaal,NL350,Amersfoort,28,,municipality,1957,,,,,,2,0,5.41366,52.14839
+BR-NL-004617,Romeinse Brug Utrecht,NL350,Utrecht,,waterway,municipality,1974,,,,30.0,,1,0,5.07731,52.08236
+BR-NL-004618,,NL350,Utrecht,2,,municipality,,,,,,,0,0,5.07409,52.08074
+BR-NL-004619,A. A. Reichweinviadukt,NL350,Nieuwegein,2,,province,1984,,,,,,2,0,5.06379,52.02565
+BR-NL-004621,,NL350,Nieuwegein,2,,province,,,,,,,3,0,5.06511,52.02654
+BR-NL-004624,,NL350,Utrecht,2,,municipality,,,,,,,5,0,5.07443,52.08146
+BR-NL-004625,Stadsbaan Leidscherijn brug,NL350,Utrecht,,waterway,municipality,2011,,,,,,2,0,5.07478,52.08239
+BR-NL-004626,Cattenbroekerdijk,NL350,Woerden,12,,municipality,1978,,,,,,0,0,4.91624,52.07507
+BR-NL-004629,Zevenhuizen,NL350,Amersfoort,1,,municipality,1969,,,,,,1,0,5.38864,52.20337
+BR-NL-004631,Eemnes,NL350,Eemnes,27,,Rijkswaterstaat,1976,,,,,,1,0,5.24844,52.25258
+BR-NL-004632,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,0,0,4.9694,52.25306
+BR-NL-004634,,NL350,Houten,12,,Rijkswaterstaat,,,,,,,0,0,5.14262,52.05261
+BR-NL-004635,,NL350,Eemnes,1,,Rijkswaterstaat,2019,,,,,,3,0,5.23877,52.23176
+BR-NL-004636,Brug in de A2 Nieuwegein,NL350,Nieuwegein,,waterway,Rijkswaterstaat,1987,,,,,,3,0,5.06681,52.01863
+BR-NL-004639,,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,,,,,,,1,0,5.11058,51.98944
+BR-NL-004641,,NL350,Utrecht,12; 27,,Rijkswaterstaat,,,,,,,1,0,5.14455,52.05514
+BR-NL-004642,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.88721,52.069
+BR-NL-004643,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,3,0,5.15725,52.09827
+BR-NL-004644,Doornseweg,NL350,Leusden,28,,Rijkswaterstaat,1982,,,,,,1,0,5.36794,52.12904
+BR-NL-004646,Knp Oudenrijn,NL350,Utrecht,,,Rijkswaterstaat,1995,,,,,,2,0,5.0693,52.06281
+BR-NL-004647,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,0,0,4.84398,52.06905
+BR-NL-004649,Viaduct Veenendaal,NL350,Veenendaal,12,,Rijkswaterstaat,2012,,,,,,0,0,5.5553,52.04247
+BR-NL-004650,Hoofdstraat,NL350,Utrechtse Heuvelrug,12,,Rijkswaterstaat,2012,,,,,,3,0,5.26677,52.0612
+BR-NL-004651,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,3,0,4.95617,52.27745
+BR-NL-004652,,NL350,Utrecht,2,,Rijkswaterstaat,,,,,,,3,0,5.07335,52.07444
+BR-NL-004654,,NL350,Utrecht,12,,,,,,,,,2,0,5.1319,52.05496
+BR-NL-004655,,NL350,Utrecht,27; 28,,Rijkswaterstaat,,,,,,,5,0,5.16139,52.09189
+BR-NL-004656,,NL350,De Bilt,27,,Rijkswaterstaat,,,,,,,3,0,5.14725,52.12458
+BR-NL-004657,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.8448,52.06998
+BR-NL-004658,,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,,,,,,,1,0,5.10344,51.97691
+BR-NL-004660,Amersfoortseweg,NL350,Utrechtse Heuvelrug,12,,Rijkswaterstaat,2012,,,,,,3,0,5.35718,52.06556
+BR-NL-004661,KW 20,NL350,Stichtse Vecht,,,Rijkswaterstaat,2010,,,,,,0,0,4.99028,52.16067
+BR-NL-004662,,NL350,Utrecht,27; 28,,Rijkswaterstaat,,,,,,,5,0,5.16116,52.09186
+BR-NL-004663,Jan Blankenbrug Vianen,NL350,Nieuwegein,,waterway,Rijkswaterstaat,1997,,,,,,2,0,5.07773,51.99754
+BR-NL-004665,Brug in de A2 Loenersloot (oost),NL350,Stichtse Vecht,,waterway,Rijkswaterstaat,,,,,,,1,0,4.98632,52.22291
+BR-NL-004666,Brug Vallekanaal,NL350,Renswoude,12,,Rijkswaterstaat,2012,,,,,,1,0,5.52001,52.04538
+BR-NL-004667,Autenasekade,NL350,Vijfheerenlanden,2,,Rijkswaterstaat,2010,,,,,,0,0,5.11242,51.96679
+BR-NL-004668,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,0,0,4.93831,52.07995
+BR-NL-004670,,NL350,Utrecht,12; 2,,Rijkswaterstaat,,,,,,,2,0,5.07971,52.06242
+BR-NL-004671,,NL350,Utrecht,2; 12,,Rijkswaterstaat,,,,,,,5,0,5.07036,52.06553
+BR-NL-004672,,NL350,,,,Rijkswaterstaat,,,,,,,1,0,4.94202,52.07987
+BR-NL-004673,Kerkweg,NL350,Woerden,12,,Rijkswaterstaat,1978,,,,,,1,0,4.96619,52.08051
+BR-NL-004674,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,4,1,5.15086,52.10732
+BR-NL-004676,,NL350,,,,Rijkswaterstaat,,,,,,,1,0,5.13607,51.94785
+BR-NL-004677,Rondweg,NL350,Amersfoort,,,Rijkswaterstaat,1983,,,,,,1,0,5.38052,52.13168
+BR-NL-004678,,NL350,Amersfoort,1,,Rijkswaterstaat,,,,,,,2,0,5.45819,52.16683
+BR-NL-004679,NRU,NL350,Stichtse Vecht,2,,,2010,,,,,,5,0,5.03344,52.1179
+BR-NL-004680,Verkeersplein Laagraven viad. C,NL350,Utrecht,12,,Rijkswaterstaat,1968,,,,,,1,0,5.1206,52.05676
+BR-NL-004681,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98964,52.16469
+BR-NL-004682,,NL350,Utrecht,27; 28,,Rijkswaterstaat,,,,,,,4,1,5.16224,52.08419
+BR-NL-004683,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98929,52.18784
+BR-NL-004684,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,0,0,5.20163,52.094
+BR-NL-004685,,NL350,Bunnik,27,,Rijkswaterstaat,,,,,,2.3,1,0,5.16072,52.08034
+BR-NL-004686,,NL350,Eemnes,,,Rijkswaterstaat,2019,,,,,,0,0,5.2445,52.22766
+BR-NL-004687,Verbindingsweg,NL350,Stichtse Vecht,2,,,2010,,,,,,1,0,5.02109,52.12452
+BR-NL-004688,,NL350,Eemnes,,,Rijkswaterstaat,2019,,,,,,2,0,5.23663,52.2338
+BR-NL-004689,Zeisterweg,NL350,Bunnik,12,,Rijkswaterstaat,2012,,,,,,3,0,5.24667,52.05819
+BR-NL-004690,Koningsweg,NL350,Utrecht,27,,Rijkswaterstaat,1982,,,,,,2,0,5.14999,52.0705
+BR-NL-004691,,NL350,Utrecht,27; 28,,Rijkswaterstaat,,,,,,,5,1,5.16239,52.08628
+BR-NL-004692,Rhijnoord brug tunnelbak A2,NL350,Utrecht,2,waterway,Rijkswaterstaat,,,,,,,1,0,5.0762,52.0824
+BR-NL-004693,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98782,52.22024
+BR-NL-004694,,NL350,Utrecht,,,,,,,,,,4,0,5.05362,52.1107
+BR-NL-004695,Barneveldsche Beek,NL350,Amersfoort,,,Rijkswaterstaat,2013,,,,,,3,0,5.41746,52.1547
+BR-NL-004697,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,0,0,4.98604,52.07948
+BR-NL-004698,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.88731,52.069
+BR-NL-004700,Brug in de A2 Vianen,NL350,Vijfheerenlanden,,waterway,Rijkswaterstaat,1998,,,,,,3,0,5.09376,51.98202
+BR-NL-004701,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,2,0,4.90243,52.07106
+BR-NL-004702,Hogeweg,NL350,Amersfoort,28,,Rijkswaterstaat,2013,,,,,,5,2,5.41974,52.16128
+BR-NL-004704,Strijkviertel,NL350,Utrecht,12,,Rijkswaterstaat,1979,,,,,,4,0,5.05343,52.06935
+BR-NL-004705,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,1,0,5.10325,51.97699
+BR-NL-004706,Brug in de A2 Breukelen,NL350,Stichtse Vecht,2,waterway,Rijkswaterstaat,2010,,,,,,4,0,4.98733,52.16976
+BR-NL-004708,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,7,0,5.15336,52.10369
+BR-NL-004709,Oud Wulven,NL350,Houten,27,,,1978,,,,,,0,0,5.141,52.04381
+BR-NL-004711,Verkeersplein Laagraven,NL350,Utrecht,12,,Rijkswaterstaat,1968,,,,,,1,0,5.12389,52.05618
+BR-NL-004712,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,2,0,4.99384,52.08037
+BR-NL-004713,,NL350,Utrecht,27,,Rijkswaterstaat,,,,,,,2,0,5.14457,52.05547
+BR-NL-004714,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,1,0,5.14604,52.1201
+BR-NL-004715,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,0,0,5.14065,51.94494
+BR-NL-004716,,NL350,De Bilt,27,,Rijkswaterstaat,,,,,,,4,0,5.15627,52.0984
+BR-NL-004717,Mereveld zuid,NL350,Utrecht,12; 27,,Rijkswaterstaat,1978,,,,,,1,0,5.14785,52.06804
+BR-NL-004719,Brug in de A1 Baarn,NL350,Baarn,1,waterway,Rijkswaterstaat,2019,,,,,,0,0,5.30675,52.21891
+BR-NL-004720,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.84169,52.06901
+BR-NL-004721,De Haar (spoorviaduct),NL350,,12,,Rijkswaterstaat,1978,,,,,,0,0,5.47834,52.04938
+BR-NL-004723,Bureveld,NL350,Utrecht,28,,Rijkswaterstaat,1973,,,,,,2,0,5.17994,52.09265
+BR-NL-004724,,NL350,Woerden,12,,Rijkswaterstaat,,,,,,,1,0,4.90229,52.07131
+BR-NL-004725,,NL350,Nieuwegein,,,Rijkswaterstaat,,,,,7.5,4.0,4,0,5.12124,52.01466
+BR-NL-004726,Hagesteinbrug oost,NL350,Vijfheerenlanden,,waterway,Rijkswaterstaat,,,,,,,0,0,5.1142,52.00074
+BR-NL-004727,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,3,0,5.15211,52.05739
+BR-NL-004728,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,1,0,4.97917,52.23017
+BR-NL-004729,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,0,0,4.87421,52.07013
+BR-NL-004730,,NL350,Vijfheerenlanden,2,,Rijkswaterstaat,,,,,,,4,0,5.10265,51.97608
+BR-NL-004731,,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,,,,,,,3,0,5.10193,51.97534
+BR-NL-004733,KW 13,NL350,Stichtse Vecht,2,,Rijkswaterstaat,2010,,,,,,2,0,4.98708,52.17192
+BR-NL-004734,,NL350,De Bilt,28,,Rijkswaterstaat,,,,,,,0,0,5.20062,52.09314
+BR-NL-004735,Houten brug eco Zeist-West,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,0,0,5.20064,52.09273
+BR-NL-004737,Zwarte dijkje,NL350,Woerden,,,Rijkswaterstaat,1978,,,,,,0,0,4.8635,52.06932
+BR-NL-004738,Rijsweerd west,NL350,Utrecht,28; 27,,Rijkswaterstaat,1975,,,,,,4,0,5.15766,52.09128
+BR-NL-004739,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,4,0,5.14747,52.11492
+BR-NL-004740,Knp Oudenrijn,NL350,Utrecht,2; 12,,Rijkswaterstaat,1995,,,,,,1,0,5.06514,52.06683
+BR-NL-004741,Mauritskamp,NL350,Amersfoort,28,,Rijkswaterstaat,1981,,,,,,1,1,5.32709,52.11817
+BR-NL-004743,Meerndijk,NL350,Utrecht,12,,Rijkswaterstaat,1978,,,,,,8,1,5.03045,52.07284
+BR-NL-004744,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,3,0,5.15225,52.05724
+BR-NL-004745,Gooyerweg,NL350,Eemnes,27,,Rijkswaterstaat,1982,,,,,,0,0,5.26991,52.28085
+BR-NL-004746,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,1,0,5.14804,52.05594
+BR-NL-004747,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,1,0,4.96679,52.25973
+BR-NL-004748,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98772,52.22101
+BR-NL-004749,,NL350,Amersfoort,28,,Rijkswaterstaat,,,,,,,1,1,5.40521,52.14003
+BR-NL-004750,,NL350,Amersfoort,1; 28,,Rijkswaterstaat,,,,,,,5,0,5.43602,52.17173
+BR-NL-004751,,NL350,Utrecht,,,,,,,,,,0,0,5.0918,52.06262
+BR-NL-004752,Europalaan,NL350,Utrecht,12,,Rijkswaterstaat,1969,,,,,,7,0,5.10632,52.05981
+BR-NL-004753,Knp Oudenrijn,NL350,Utrecht,,,Rijkswaterstaat,1995,,,,,,1,0,5.0709,52.06765
+BR-NL-004755,Viaduct i/h Rijneveldschepad,NL350,Stichtse Vecht,,,Rijkswaterstaat,2012,,,,,,1,0,5.00392,52.14238
+BR-NL-004756,,NL350,De Ronde Venen,,,Rijkswaterstaat,2010,,,,,,0,0,4.98432,52.2279
+BR-NL-004757,De Kozakkenput,NL350,Zeist,28,,Rijkswaterstaat,1978,,,,,,1,0,5.28264,52.1115
+BR-NL-004758,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,5.00031,52.07893
+BR-NL-004759,De Brand,NL350,Amersfoort,1,,Rijkswaterstaat,1969,,,,,,0,0,5.4113,52.18806
+BR-NL-004761,De Traay,NL350,Utrechtse Heuvelrug,12,,Rijkswaterstaat,2012,,,,,3.6,0,0,5.31522,52.06536
+BR-NL-004762,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,0,0,5.19783,52.09453
+BR-NL-004763,,NL350,Vijfheerenlanden,27; 2,,Rijkswaterstaat,,,,,,,4,0,5.10249,51.9762
+BR-NL-004766,,NL350,Baarn,,,Rijkswaterstaat,2019,,,,,,0,0,5.27627,52.22389
+BR-NL-004767,,NL350,Stichtse Vecht,,,Rijkswaterstaat,2010,,,,,,1,0,4.99131,52.16163
+BR-NL-004770,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,0,0,5.08004,52.06372
+BR-NL-004773,,NL350,Utrecht,12; 27,,Rijkswaterstaat,,,,,,,3,0,5.15249,52.05696
+BR-NL-004774,Rijnwijcksewetering,NL350,Bunnik,12,,Rijkswaterstaat,2012,,,,,,0,0,5.24141,52.05842
+BR-NL-004775,Heuvelde steeg,NL350,Utrechtse Heuvelrug,12,,Rijkswaterstaat,2012,,,,,,1,0,5.49109,52.04805
+BR-NL-004776,Arnhemseweg,NL350,Amersfoort,,,Rijkswaterstaat,2013,,,,12.0,,4,0,5.39761,52.13492
+BR-NL-004777,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,0,0,5.09785,52.06033
+BR-NL-004779,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,1,0,5.14745,52.1137
+BR-NL-004780,Zandbergen,NL350,Zeist,28,,Rijkswaterstaat,1972,,,,,,0,0,5.2623,52.107
+BR-NL-004781,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,0,0,4.95778,52.27094
+BR-NL-004782,Vierlingbrug,NL350,Utrecht,12,waterway,Rijkswaterstaat,1969,,,,,,2,0,5.11093,52.05896
+BR-NL-004783,,NL350,Utrecht,2; 12,,Rijkswaterstaat,,,,,,,7,0,5.06972,52.06569
+BR-NL-004784,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,4,0,5.05492,51.95546
+BR-NL-004786,,NL350,Nieuwegein,,,Rijkswaterstaat,,,,,,,1,1,5.06442,52.04078
+BR-NL-004787,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98801,52.20569
+BR-NL-004788,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,0,0,4.96288,52.26155
+BR-NL-004790,Verkeersplein Laagraven,NL350,Utrecht,12,,Rijkswaterstaat,1968,,,,,,3,0,5.12068,52.05686
+BR-NL-004791,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,2.7,0,0,4.99948,52.14304
+BR-NL-004792,Heiligenbergerweg,NL350,Amersfoort,28,,Rijkswaterstaat,2013,,,,,,2,0,5.40752,52.14232
+BR-NL-004793,Laagerfseweg,NL350,Woudenberg,12,,Rijkswaterstaat,2012,,,,,,0,0,5.45615,52.05096
+BR-NL-004794,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,1,0,5.15856,52.09864
+BR-NL-004795,,NL350,Amersfoort,28,,Rijkswaterstaat,,,,,,,0,0,5.39988,52.13603
+BR-NL-004796,Knp Oudenrijn,NL350,Utrecht,2; 12,,Rijkswaterstaat,1995,,,,,,1,0,5.0724,52.06868
+BR-NL-004797,,NL350,Stichtse Vecht,,,Rijkswaterstaat,2010,,,,,,2,0,4.98786,52.21847
+BR-NL-004798,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.84476,52.06914
+BR-NL-004799,Voetgangersbrug Tureluur,NL350,Bunnik,12,,municipality,1982,,,,,,0,0,5.19397,52.06178
+BR-NL-004800,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,2,0,5.03458,52.07172
+BR-NL-004801,Woudenbergseweg,NL350,Utrechtse Heuvelrug,,,Rijkswaterstaat,2012,,,,,,2,0,5.40263,52.05486
+BR-NL-004802,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,0,0,4.8561,52.07019
+BR-NL-004803,,NL350,Amersfoort,,,,,,,,,4.0,2,0,5.4387,52.19811
+BR-NL-004804,'t Haartje,NL350,Amersfoort,1,,Rijkswaterstaat,2003,,,,,,6,2,5.40321,52.19353
+BR-NL-004805,,NL350,Stichtse Vecht,,,Rijkswaterstaat,2010,,,,,,1,0,4.98761,52.21423
+BR-NL-004806,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,1,0,5.00427,52.14252
+BR-NL-004807,,NL350,Nieuwegein,,,Rijkswaterstaat,,,,,,,0,0,5.07657,52.00455
+BR-NL-004808,Zielhorst,NL350,Amersfoort,1,,Rijkswaterstaat,1968,,,,,,1,0,5.41792,52.18308
+BR-NL-004810,,NL350,De Bilt,,,Rijkswaterstaat,2019,,,,,,1,0,5.16824,52.1584
+BR-NL-004811,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,1,0,5.14804,52.05609
+BR-NL-004812,,NL350,Eemnes,,,Rijkswaterstaat,2019,,,,,,0,0,5.2408,52.23356
+BR-NL-004814,,NL350,De Bilt,,,Rijkswaterstaat,2019,,,,,,1,0,5.15754,52.1421
+BR-NL-004815,Arnhemsebovenweg,NL350,Utrechtse Heuvelrug,12,,Rijkswaterstaat,2012,,,,,,2,0,5.27496,52.06412
+BR-NL-004816,,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,,,,,15.0,,0,0,5.09059,51.96521
+BR-NL-004817,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.99573,52.15525
+BR-NL-004818,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,2,0,5.16346,52.09973
+BR-NL-004819,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,3,0,5.15236,52.05711
+BR-NL-004821,Viadukt id Burg. des Tombesweg,NL350,De Ronde Venen,2,,Rijkswaterstaat,2010,,,,,,1,0,4.96147,52.26629
+BR-NL-004822,,NL350,De Bilt,,,Rijkswaterstaat,2019,,,,,,0,0,5.18007,52.17811
+BR-NL-004823,,NL350,Utrecht,27; 28,,Rijkswaterstaat,,,,,,,5,0,5.16094,52.09183
+BR-NL-004824,,NL350,De Bilt,28,,Rijkswaterstaat,,,,,,,5,0,5.18636,52.09288
+BR-NL-004825,Dodeweg,NL350,Leusden,28,,Rijkswaterstaat,1983,,,,,,2,0,5.37424,52.13038
+BR-NL-004826,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,1,0,4.98755,52.20837
+BR-NL-004827,Voetbrug AC-restaurant,NL350,Woudenberg,12,,Rijkswaterstaat,,,,,,,0,0,5.46311,52.05068
+BR-NL-004828,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,1,0,5.05561,51.95466
+BR-NL-004829,Brug in de A12 Bunnik,NL350,Bunnik,12,waterway,Rijkswaterstaat,1993,,,,,,3,0,5.21738,52.05965
+BR-NL-004830,,NL350,Nieuwegein,,,,,,,,,3.0,0,0,5.12296,52.01194
+BR-NL-004831,Knp Lunetten II,NL350,Utrecht,,,Rijkswaterstaat,1976,,,,,,2,0,5.139,52.05425
+BR-NL-004832,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,0,0,5.20085,52.0941
+BR-NL-004833,,NL350,Eemnes,1,,Rijkswaterstaat,2019,,,,,,3,0,5.25587,52.22462
+BR-NL-004834,,NL350,Houten,,,Rijkswaterstaat,,,,,,,0,0,5.14783,52.05333
+BR-NL-004835,,NL350,Utrecht,27,,Rijkswaterstaat,,,,,,,1,0,5.14456,52.05532
+BR-NL-004836,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,2,0,4.91779,52.07496
+BR-NL-004837,,NL350,Amersfoort,1,,Rijkswaterstaat,,,,,,,1,0,5.36476,52.20841
+BR-NL-004838,Paradijsweg,NL350,Amersfoort,28,,Rijkswaterstaat,1986,,,,,,0,0,5.38683,52.13238
+BR-NL-004839,,NL350,Amersfoort,,,Rijkswaterstaat,,,,,,,0,0,5.47662,52.16594
+BR-NL-004840,Kromme IJssel,NL350,Nieuwegein,2,,Rijkswaterstaat,1988,,,,,2.1,2,0,5.07291,52.00786
+BR-NL-004845,Hooge Waard,NL350,Vijfheerenlanden,27; 2,,Rijkswaterstaat,2010,,,,,,0,0,5.1053,51.97373
+BR-NL-004846,,NL350,Eemnes,1,,Rijkswaterstaat,2019,,,,,,0,0,5.2411,52.23343
+BR-NL-004848,Stachouwerweg,NL350,Eemnes,27,,Rijkswaterstaat,1976,,,,,,0,0,5.25857,52.26957
+BR-NL-004849,KW 19,NL350,Stichtse Vecht,,,Rijkswaterstaat,2010,,,,,,1,0,4.99064,52.16149
+BR-NL-004850,Kromme Rijn,NL350,Utrechtse Heuvelrug,12,,Rijkswaterstaat,2012,,,,,,1,0,5.24943,52.05805
+BR-NL-004851,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,1,0,4.98752,52.19683
+BR-NL-004852,,NL350,Stichtse Vecht,,,Rijkswaterstaat,2010,,,,,,0,0,4.98763,52.21635
+BR-NL-004853,,NL350,Utrecht,27; 28,,Rijkswaterstaat,,,,,,,5,0,5.16071,52.09179
+BR-NL-004854,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.88564,52.07015
+BR-NL-004855,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,0,0,5.09202,51.9837
+BR-NL-004856,,NL350,,,,Rijkswaterstaat,,,,,,,0,0,4.99506,52.14293
+BR-NL-004857,Viaduct i/h Rijneveldschepad,NL350,Stichtse Vecht,2,,,2012,,,,,,2,0,5.00635,52.13841
+BR-NL-004858,Viaduct id Ter Aaseweg,NL350,Stichtse Vecht,2,,Rijkswaterstaat,2010,,,,,,2,0,4.98689,52.18994
+BR-NL-004859,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,0,0,5.09716,52.06107
+BR-NL-004861,Knp Oudenrijn,NL350,Utrecht,,,Rijkswaterstaat,1995,,,,,,0,0,5.07007,52.06939
+BR-NL-004862,Konijnenbos,NL350,Leusden,28,,Rijkswaterstaat,1982,,,,,,1,0,5.34581,52.12452
+BR-NL-004864,,NL350,Nieuwegein,,,Rijkswaterstaat,,,,,,,0,0,5.11887,52.01361
+BR-NL-004865,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,1,0,4.95927,52.26358
+BR-NL-004867,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,0,0,4.95806,52.27035
+BR-NL-004868,,NL350,Amersfoort,,,Rijkswaterstaat,2019,,,,,,0,0,5.33538,52.21249
+BR-NL-004869,Nieuwe Wetering,NL350,De Bilt,,,Rijkswaterstaat,1969,,,,,,1,0,5.15736,52.14228
+BR-NL-004870,Brug in de A2 Oudenrijn,NL350,Utrecht,2,waterway,Rijkswaterstaat,,,,,,,1,0,5.07544,52.08239
+BR-NL-004871,Brug in de A2 Abcoude,NL350,Ouder-Amstel,,waterway,Rijkswaterstaat,2010,,,,4.8,,3,0,4.95471,52.27822
+BR-NL-004872,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,5.00246,52.14157
+BR-NL-004875,,NL350,Utrecht,,,,,,,,,,0,0,5.09245,52.06217
+BR-NL-004876,,NL350,Nieuwegein,27,,,,,,,,,0,0,5.11983,52.01275
+BR-NL-004877,,NL350,Amersfoort,,,Rijkswaterstaat,2019,,,,,,0,0,5.34639,52.21108
+BR-NL-004878,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98936,52.22223
+BR-NL-004880,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.98543,52.21721
+BR-NL-004881,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,1,0,5.00418,52.14248
+BR-NL-004882,,NL350,Utrecht,27,,Rijkswaterstaat,,,,,,,1,0,5.14552,52.06407
+BR-NL-004883,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,2,1,4.99734,52.07957
+BR-NL-004884,,NL350,Nieuwegein,2,,Rijkswaterstaat,,,,,,,4,1,5.06402,52.04091
+BR-NL-004887,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,4,0,5.05506,51.95567
+BR-NL-004889,Knp Oudenrijn,NL350,Utrecht,2; 12,,Rijkswaterstaat,1995,,,,,,5,0,5.07331,52.06483
+BR-NL-004891,,NL350,Baarn,1,,Rijkswaterstaat,2019,,,,,,0,0,5.30536,52.2192
+BR-NL-004892,,NL350,Eemnes,27; 1,,Rijkswaterstaat,2019,,,,,,0,0,5.24102,52.2302
+BR-NL-004893,,NL350,Utrecht,,,,,,,,,,4,0,5.05327,52.11083
+BR-NL-004895,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.93758,52.07996
+BR-NL-004896,,NL350,Utrecht,2,,Rijkswaterstaat,,,,,,,6,0,5.07516,52.07917
+BR-NL-004897,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,5.00029,52.1423
+BR-NL-004899,,NL350,Amersfoort,,,Rijkswaterstaat,,,,,,,3,0,5.45835,52.16664
+BR-NL-004901,,NL350,Eemnes,,,Rijkswaterstaat,2019,,,,,,1,0,5.24492,52.22881
+BR-NL-004902,,NL350,Eemnes,,,Rijkswaterstaat,2019,,,,,,0,0,5.23125,52.22847
+BR-NL-004906,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,5,0,5.07013,52.06559
+BR-NL-004907,Achterkade,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,1978,,,,,,1,0,5.07807,51.95842
+BR-NL-004909,Houtensebrug oost,NL350,Nieuwegein,,waterway,Rijkswaterstaat,,,,,,,1,0,5.13059,52.02516
+BR-NL-004911,Rijnsweerd V,NL350,Utrecht,27; 28,,Rijkswaterstaat,1979,,,,,,0,0,5.16687,52.09192
+BR-NL-004912,De Pan,NL350,Zeist,28,,Rijkswaterstaat,1969,,,,,,0,0,5.23907,52.10406
+BR-NL-004914,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,0,0,5.09767,52.06053
+BR-NL-004918,,NL350,Utrecht,12; 27,,Rijkswaterstaat,,,,,,,2,0,5.14458,52.05564
+BR-NL-004919,,NL350,De Bilt,,,Rijkswaterstaat,2019,,,,,,1,0,5.15768,52.14236
+BR-NL-004920,Spoorwegviadukt,NL350,Woerden,12,,Rijkswaterstaat,1978,,,,,,0,0,4.87402,52.06993
+BR-NL-004923,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,0,0,4.96662,52.26082
+BR-NL-004924,Brug in de Stationsweg Breukelen,NL350,Stichtse Vecht,,waterway,Rijkswaterstaat,,,,,5.0,,2,0,4.98922,52.17096
+BR-NL-004925,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.99826,52.14035
+BR-NL-004926,,NL350,Amersfoort,28; 1,,Rijkswaterstaat,,,,,,,6,0,5.42834,52.17572
+BR-NL-004927,,NL350,Eemnes,27,,Rijkswaterstaat,2019,,,,,,0,0,5.23102,52.22869
+BR-NL-004928,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,1,0,5.14802,52.05624
+BR-NL-004929,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,0,0,4.94137,52.07992
+BR-NL-004930,Brug in de A2 Loenersloot (west),NL350,Stichtse Vecht,,waterway,Rijkswaterstaat,,,,,,,1,0,4.98547,52.22274
+BR-NL-004931,Holendrecht west,NL350,Ouder-Amstel,,,Rijkswaterstaat,2010,,,,4.8,,3,0,4.95392,52.27814
+BR-NL-004934,De Biezen,NL350,Vijfheerenlanden,27; 2,,Rijkswaterstaat,2010,,,,,,1,0,5.09993,51.97827
+BR-NL-004936,Wallenburg,NL350,Zeist,28,,Rijkswaterstaat,1979,,,,,,1,0,5.26933,52.10858
+BR-NL-004939,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,7,0,5.06994,52.06564
+BR-NL-004940,Spoorwegviadukt,NL350,Woerden,,,Rijkswaterstaat,1938,,,,,,0,0,4.8734,52.06927
+BR-NL-004941,,NL350,Amersfoort,,,,,,,,,,1,0,5.43692,52.18476
+BR-NL-004942,,NL350,Utrecht,2,,,,,,,,,5,0,5.05262,52.10992
+BR-NL-004943,,NL350,Bunnik,12,,,2014,,,,,,0,0,5.19226,52.06197
+BR-NL-004944,,NL350,De Bilt,,,Rijkswaterstaat,,,,,,,0,0,5.19555,52.09316
+BR-NL-004945,Zeisterspoor,NL350,Zeist,28,,Rijkswaterstaat,1978,,,,,,1,0,5.29093,52.11335
+BR-NL-004946,Galecopperbrug,NL350,Utrecht,12,waterway,Rijkswaterstaat,,,,,,,0,0,5.09743,52.06083
+BR-NL-004947,Bijleveld,NL350,Woerden,12,,Rijkswaterstaat,2010,,,,,,3,0,4.97823,52.08057
+BR-NL-004948,,NL350,Eemnes,1,,Rijkswaterstaat,2019,,,,,,2,0,5.23853,52.23194
+BR-NL-004949,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.84481,52.07018
+BR-NL-004950,Zijdewende,NL350,Vijfheerenlanden,2,,Rijkswaterstaat,2010,,,,,,2,0,5.14555,51.94272
+BR-NL-004951,,NL350,Woerden,,,Rijkswaterstaat,,,,,,,1,0,4.84479,52.07038
+BR-NL-004954,Nieuwe Houtenseweg,NL350,Utrecht,12; 27,,Rijkswaterstaat,2012,,,,,,2,0,5.14537,52.06374
+BR-NL-004956,,NL350,Utrecht,27,,Rijkswaterstaat,,,,,,,0,0,5.14201,52.11991
+BR-NL-004959,,NL350,Stichtse Vecht,2,,Rijkswaterstaat,,,,,,,1,0,5.0036,52.14226
+BR-NL-004960,,NL350,Zeist,28,,Rijkswaterstaat,,,,,,,1,0,5.24476,52.1044
+BR-NL-004963,,NL350,,,,Rijkswaterstaat,,,,,,,0,0,4.98854,52.16154
+BR-NL-004964,,NL350,Utrecht,,,Rijkswaterstaat,,,,,,,0,0,5.14941,52.11291
+BR-NL-004965,,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,,,,,,,0,0,5.09499,51.96917
+BR-NL-004966,Knp Lunetten III,NL350,Utrecht,12; 27,,Rijkswaterstaat,1978,,,,,,0,0,5.14422,52.05313
+BR-NL-004967,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,3,0,5.10174,51.97543
+BR-NL-004970,,NL350,Amersfoort,,,,,,,,,,1,0,5.43673,52.18482
+BR-NL-004971,,NL350,De Bilt,27,,Rijkswaterstaat,2019,,,,,,3,0,5.15851,52.14205
+BR-NL-004972,,NL350,Bunnik,,,Rijkswaterstaat,,,,,,2.3,1,0,5.15987,52.08066
+BR-NL-004974,Rijnsweerd II,NL350,Utrecht,,,Rijkswaterstaat,1979,,,,,,0,0,5.16804,52.09318
+BR-NL-004976,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.9932,52.15513
+BR-NL-004977,,NL350,Utrecht,12,,Rijkswaterstaat,,,,,,,1,0,5.14803,52.05578
+BR-NL-004978,,NL350,Amersfoort,1; 28,,Rijkswaterstaat,,,,,,,0,0,5.42368,52.17036
+BR-NL-004979,,NL350,Utrecht,,,,,,,,,,0,0,5.09367,52.06204
+BR-NL-004980,Het Hollegat,NL350,Soest,28,,Rijkswaterstaat,1986,,,,,,4,0,5.30496,52.11565
+BR-NL-004981,Huis Ter Heide,NL350,Zeist,28,,Rijkswaterstaat,1972,,,,,,1,0,5.2552,52.10541
+BR-NL-004982,Waardsedijk,NL350,Woerden,12,,Rijkswaterstaat,1978,,,,,,0,0,4.856,52.06999
+BR-NL-004983,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,4,0,5.08302,51.98902
+BR-NL-004984,,NL350,De Bilt,28,,Rijkswaterstaat,,,,,,,5,0,5.18643,52.0925
+BR-NL-004985,Knp Lunetten V,NL350,Utrecht,12; 27,,Rijkswaterstaat,1976,,,,,,4,0,5.1396,52.05566
+BR-NL-004986,Randweg Noord,NL350,Amersfoort,28,,Rijkswaterstaat,2013,,,,,,1,0,5.41027,52.14478
+BR-NL-004988,,NL350,Stichtse Vecht,,,Rijkswaterstaat,,,,,,,0,0,4.9878,52.22043
+BR-NL-004989,,NL350,De Ronde Venen,,,Rijkswaterstaat,,,,,,,0,0,4.96223,52.26201
+BR-NL-004991,De Hogekamp,NL350,Utrecht,27,,Rijkswaterstaat,1970,,,,,,4,0,5.14809,52.11509
+BR-NL-004992,Stationsstraat,NL350,Ede,12,,Rijkswaterstaat,2009,,,,,3.5,2,0,5.56864,52.04067
+BR-NL-004993,De Hocht Lakerveld Zuid,NL350,Vijfheerenlanden,,,Rijkswaterstaat,1978,,,,,,0,0,5.0292,51.95513
+BR-NL-004994,Brug in de A27 Lexmond,NL350,Vijfheerenlanden,,waterway,Rijkswaterstaat,1975,,,,,,4,0,5.05498,51.95556
+BR-NL-004995,,NL350,Vijfheerenlanden,,,Rijkswaterstaat,,,,,,,1,0,4.98003,51.89984
+BR-NL-004997,Vlietbrug west,NL350,,27,,Rijkswaterstaat,,,,,,,0,0,5.00634,51.94194
+BR-NL-004999,Middelbroeksebrug,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,1960,,,,,,0,0,4.98876,51.9194
+BR-NL-005000,Korenmolen Noordelijk viadukt,NL350,Vijfheerenlanden,27,,Rijkswaterstaat,1978,,,,,,0,0,5.03813,51.95561
+BR-NL-005006,Spoorbrug Utrecht (Vaartsche Rijn),NL350,Utrecht,,waterway,,,,,,,3.3,11,0,5.12233,52.07872
+BR-NL-005007,Industriehavenbrug Utrecht,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07825,52.10024
+BR-NL-005008,Brug De Meern,NL350,Woerden,,waterway,,,,,,,,2,0,5.00403,52.08865
+BR-NL-005009,Op Buurenbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,5.05398,52.12733
+BR-NL-005010,Termeerbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,5.04401,52.14012
+BR-NL-005011,Trambrug IJsselstein,NL350,IJsselstein,,waterway,,,,,,,,0,0,5.03912,52.02745
+BR-NL-005012,Kwakelbrug Harmelen,NL350,Woerden,,waterway,,,,,,,,0,0,4.95773,52.09018
+BR-NL-005013,Haanwijkerschutsluisbrug,NL350,Woerden,,waterway,,,,,,,,0,0,4.95471,52.09
+BR-NL-005014,Nigtevechtbrug (Brug 7713),NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.0228,52.27435
+BR-NL-005015,Brug over buitenhoofd Mijndense sluis,NL350,Stichtse Vecht,,waterway,,,,,,30.0,,0,0,5.02147,52.20257
+BR-NL-005016,Stadsdambrug,NL350,Utrecht,,waterway,,,,,,,,4,0,5.06921,52.08234
+BR-NL-005017,Muntbrug (draaibrug),NL350,Utrecht,,waterway,Rijkswaterstaat,,,,,,,3,0,5.09485,52.087
+BR-NL-005018,Botsholsebrug,NL350,De Ronde Venen,,waterway,,,,,,35.0,3.5,1,0,4.93036,52.26854
+BR-NL-005019,Spoorbrug Putkop,NL350,Woerden,,waterway,,,,,,,,0,0,4.93996,52.1005
+BR-NL-005020,Brug in de N230 Maarssen,NL350,Stichtse Vecht,,waterway,,,,,,,3.6,0,0,5.04929,52.13104
+BR-NL-005021,Overeindsebrug,NL350,Nieuwegein,,waterway,,,,,,30.0,3.8,1,0,5.11271,52.03421
+BR-NL-005022,Loobrug,NL350,Utrecht,,waterway,,,,,,,,6,0,5.01955,52.08596
+BR-NL-005023,Demkaspoorbrug II,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07699,52.11018
+BR-NL-005024,Hulksbrug,NL350,De Ronde Venen,,waterway,,,,,,,,4,0,4.97373,52.26995
+BR-NL-005025,Viebrug,NL350,Utrecht,,waterway,,,,,,,,20,0,5.11679,52.09339
+BR-NL-005026,Maartensbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.12038,52.09039
+BR-NL-005027,Stokkelaarsbrug,NL350,De Ronde Venen,,waterway,,,,,,35.0,3.5,1,0,4.92965,52.26899
+BR-NL-005028,Kerspelbrug,NL350,IJsselstein,,waterway,,,,,,,,0,0,5.03919,52.02737
+BR-NL-005029,Dorpsbrug Abcoude (Het Gein),NL350,De Ronde Venen,,waterway,,,,,,,,2,0,4.97448,52.27192
+BR-NL-005030,Schalkwijksebrug,NL350,Houten,,waterway,,,,,,,,0,0,5.18714,52.0054
+BR-NL-005031,Brug in de N201 Loenersloot,NL350,Stichtse Vecht,,waterway,,,,,,,,2,0,4.99821,52.22642
+BR-NL-005033,Kwekersbrug Amersfoort,NL350,Amersfoort,,waterway,,,,,,,,3,0,5.37883,52.16206
+BR-NL-005034,Amaliabrug Vreeswijk,NL350,Nieuwegein,,waterway,,,,,,,,0,0,5.09787,52.01152
+BR-NL-005035,Werkspoorhavenbrug Utrecht,NL350,Utrecht,,waterway,,,,,,,,3,0,5.07791,52.10646
+BR-NL-005036,Engel de Ruyterbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,2,0,4.99816,52.17123
+BR-NL-005037,Rozenbrug,NL350,Woerden,,waterway,,,,,,,,4,0,4.88056,52.08766
+BR-NL-005038,Burgemeester H. H. C. Vosbrug,NL350,Woerden,,waterway,,,,,,,,3,0,4.88123,52.08379
+BR-NL-005039,Donkervlietsebrug,NL350,De Ronde Venen,,waterway,,,,,,,3.4,0,0,4.99327,52.23336
+BR-NL-005040,Brug Rhenen,NL350,Rhenen,,waterway,Rijkswaterstaat,,,,closed to road traffic,,,0,0,5.57645,51.95271
+BR-NL-005041,Blokhuisbrug Woerden,NL350,Woerden,,waterway,,,,,,,,1,0,4.86169,52.08683
+BR-NL-005042,Kalisbrug,NL350,Utrecht,,waterway,,,,,,,,4,1,5.12021,52.09094
+BR-NL-005043,Zuidstedeviaduct,NL350,Nieuwegein,,waterway,,,,,,,3.5,0,0,5.08573,52.02599
+BR-NL-005044,Marnixbrug,NL350,Utrecht,,waterway,,,,,,,2.3,8,0,5.10191,52.11111
+BR-NL-005045,Breukelerbrug,NL350,Stichtse Vecht,,waterway,,,,81.0,,,,0,0,4.99539,52.16763
+BR-NL-005046,De Meernbrug,NL350,Utrecht,,waterway,Rijkswaterstaat,,,120.0,,,,4,0,5.08134,52.07893
+BR-NL-005047,Poldervaartbrug Wilnis,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.89639,52.19639
+BR-NL-005048,Roodebrug,NL350,Utrecht,,waterway,,,,,,20.0,3.4,4,0,5.10732,52.1064
+BR-NL-005049,Voetgangersbrug Oud Gein,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.98602,52.25864
+BR-NL-005050,Jutphasebrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.10406,52.05272
+BR-NL-005051,Plettenburgerbrug,NL350,Nieuwegein,,waterway,,,,,,,,0,0,5.0975,52.02734
+BR-NL-005052,Vaartsche-Rijnbrug,NL350,Utrecht,,waterway,,,,,,,2.6,5,0,5.12381,52.08092
+BR-NL-005053,Brug over bovenhoofd Muntsluis,NL350,Utrecht,,waterway,,,,,,,,1,0,5.09017,52.0899
+BR-NL-005054,Prins Clausbrug Utrecht,NL350,Utrecht,,waterway,,,,,,,,3,0,5.08806,52.07098
+BR-NL-005055,Demkaspoorbrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07694,52.11051
+BR-NL-005056,Irenebrug Mijdrecht,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.867,52.20964
+BR-NL-005057,Wilhelminabrug Geer (Hoek van Spengenbrug),NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.9141,52.1635
+BR-NL-005058,Portengensebrug,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,4.95902,52.15986
+BR-NL-005059,Nellesteinsebrug,NL350,De Ronde Venen,,waterway,,,,,,,3.5,0,0,4.9464,52.25869
+BR-NL-005060,Rijnhuizerbrug,NL350,Nieuwegein,,waterway,,,,,,,,5,0,5.09558,52.03774
+BR-NL-005061,Sowetobrug,NL350,Utrecht,,waterway,,,,,,,,5,0,5.09831,52.08524
+BR-NL-005062,Van Leer Brug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.03294,52.2298
+BR-NL-005063,Emmabrug (hoge brug),NL350,Nieuwegein,,waterway,Rijkswaterstaat,,,,closed to road traffic,1.5,,2,0,5.09261,52.00527
+BR-NL-005064,Jan Swinkelsbrug,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.98075,52.27358
+BR-NL-005065,Malebrug,NL350,Amersfoort,,waterway,,,,,,,,0,0,5.33612,52.1828
+BR-NL-005066,Vollersbrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.12297,52.08386
+BR-NL-005067,Dr. F. H. de Bruynebrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.90045,52.17641
+BR-NL-005068,Oudendambrug,NL350,De Ronde Venen,,waterway,,,,,,,,2,0,4.89448,52.16187
+BR-NL-005069,Schoolbrug Wilnis,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.90269,52.19703
+BR-NL-005070,Prinses Irenebrug Uithoorn,NL350,Uithoorn,,waterway,,,,,,,,2,0,4.83102,52.2314
+BR-NL-005071,St. Martinusbrug,NL350,Utrecht,,waterway,,,,,,,,4,0,5.12056,52.08281
+BR-NL-005072,Voetgangersbrug IJsselstein,NL350,IJsselstein,,waterway,,,,,,,,0,0,5.03752,52.02904
+BR-NL-005073,Geerbrug,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.9092,52.16185
+BR-NL-005074,Galgenwaardse brug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,4.98388,52.16934
+BR-NL-005075,De Twee Waarden brug,NL350,IJsselstein,,waterway,,,,,,,,1,0,5.06359,52.01857
+BR-NL-005076,Bazelbrug,NL350,Molenlanden,,waterway,,,,,,15.0,,0,0,4.99533,51.90043
+BR-NL-005077,Dorpsbrug Harmelen,NL350,Woerden,,waterway,,,,,,,,1,0,4.96307,52.09162
+BR-NL-005078,Lingebrug Leerdam,NL350,Vijfheerenlanden,,waterway,,,,,,,,6,1,5.0903,51.88864
+BR-NL-005079,Zuiderbrug Utrecht,NL350,Utrecht,,waterway,,,,,,,,14,0,5.11554,52.06683
+BR-NL-005080,Bezembrug,NL350,Utrecht,,waterway,,,,,,,,7,0,5.11838,52.09167
+BR-NL-005081,David van Mollembrug,NL350,Utrecht,,waterway,,,,,,,2.7,8,1,5.11174,52.10082
+BR-NL-005082,Vondelbrug,NL350,Utrecht,,waterway,,,,,,,1.9,11,0,5.12198,52.07807
+BR-NL-005083,Voetgangersbrug 3 Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,2,0,5.0028,52.17159
+BR-NL-005084,Liesboschbrug,NL350,Utrecht,,waterway,,,,,,,,18,0,5.10893,52.05497
+BR-NL-005085,Waardsebrug,NL350,Montfoort,,waterway,,,,,,,,0,0,4.93489,52.03887
+BR-NL-005086,Voetgangersbrug oost De Meern,NL350,Utrecht,,waterway,,,,,,,3.0,0,0,5.04953,52.08197
+BR-NL-005087,Bolgerijensebrug,NL350,Vijfheerenlanden,,waterway,,,,,,15.0,,0,0,5.07243,51.9689
+BR-NL-005088,Regenboogbrug,NL350,Utrecht,,waterway,,,,,,,,14,0,5.03136,52.08382
+BR-NL-005089,Koppelbrug Amersfoort,NL350,Amersfoort,,waterway,,,,,,,,2,0,5.37454,52.16589
+BR-NL-005090,Dorpsbrug Loenen,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.02305,52.20835
+BR-NL-005091,Spoorbrug Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,2,0,4.99053,52.17067
+BR-NL-005092,Jutphasespoorbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.1039,52.05297
+BR-NL-005093,Meentbrug De Meern,NL350,Utrecht,,waterway,,,,,,,,1,0,5.04439,52.08172
+BR-NL-005094,Wilhelminabrug Driemond,NL350,,,waterway,,,,,,,,1,0,5.00394,52.28005
+BR-NL-005095,Cronenburgherbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,5.02098,52.20477
+BR-NL-005096,Hogeboomsbrug,NL350,Montfoort,,waterway,,,,,,,,4,0,4.98829,52.05406
+BR-NL-005097,Geertebrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.12264,52.0851
+BR-NL-005098,Stenenbrug,NL350,Utrecht,,waterway,,,,,,,2.5,11,1,5.11379,52.0985
+BR-NL-005099,Schalkwijkse spoorbrug,NL350,Houten,,waterway,,,,,,,,1,0,5.18519,52.0058
+BR-NL-005100,Maarsserbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.03911,52.13355
+BR-NL-005101,Draaibrug Abcoude,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.94354,52.26033
+BR-NL-005102,Evert Stokbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,5.03961,52.1406
+BR-NL-005103,Blauwe Brug,NL350,Nieuwegein,,waterway,,,,,,,,7,0,5.09908,52.0419
+BR-NL-005104,Voetgangersbrug over bovenhoofd Weerdsluis,NL350,Utrecht,,waterway,,,,,,,,1,0,5.1148,52.09746
+BR-NL-005105,Dannebrug,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,5.00383,52.17173
+BR-NL-005106,Jac. C. Keabrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.87646,52.25218
+BR-NL-005107,Oranjebrug IJsselstein,NL350,IJsselstein,,waterway,,,,,,,,6,0,5.04431,52.02342
+BR-NL-005108,Brug over benedenhoofd Goejanverwellesluis,NL350,Oudewater,,waterway,,,,,,,,0,0,4.81071,52.01459
+BR-NL-005109,Brug in de Oude Spoorbaan,NL350,De Ronde Venen,,waterway,,,,,,,,8,0,4.82282,52.21504
+BR-NL-005110,Geuzenbrug,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.93708,52.21261
+BR-NL-005111,Ophaalbrug Baambrugge,NL350,,,waterway,,,,,,,,0,0,4.99311,52.25316
+BR-NL-005112,Beatrixbrug Vreeswijk,NL350,Nieuwegein,,waterway,,,,,,40.0,,1,0,5.11013,52.01538
+BR-NL-005113,Heulbrug,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.93613,52.21208
+BR-NL-005114,Drie-Sluizenbrug,NL350,Amersfoort,,waterway,,,,,,,,2,0,5.3618,52.17156
+BR-NL-005115,Eembrug,NL350,Baarn,,waterway,,,,,,,,2,0,5.31332,52.2256
+BR-NL-005116,Spinozabrug,NL350,Utrecht,,waterway,,,,,,,2.4,8,0,5.08431,52.09242
+BR-NL-005117,Brug 't Sasje,NL350,Amersfoort,,waterway,,,,,,,,12,0,5.38323,52.1602
+BR-NL-005118,Brug over Leidse Rijn,NL350,Utrecht,,waterway,,,,,,,3.0,0,0,5.04863,52.08195
+BR-NL-005119,Geinbrug,NL350,Nieuwegein,,waterway,,,,,,,,4,0,5.07929,52.01942
+BR-NL-005120,Heinoomsbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.90159,52.19505
+BR-NL-005121,Meerkerksebrug,NL350,Vijfheerenlanden,,waterway,,,,,,15.0,,2,0,5.00799,51.92108
+BR-NL-005122,Demmerikse brug,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.97168,52.22084
+BR-NL-005123,Vreelandbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.03357,52.22811
+BR-NL-005124,Brug in de Ambachtsherensingel Mijdrecht,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.86128,52.20969
+BR-NL-005125,Molenbrug Harmelen,NL350,Woerden,,waterway,,,,,,,,3,0,4.97036,52.08941
+BR-NL-005126,Fiets-/voetgangersbrug Geestdorp,NL350,Woerden,,waterway,,,,,,,,0,0,4.91953,52.10238
+BR-NL-005127,Middenweteringbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.96428,52.23506
+BR-NL-005128,IJsselbrug IJsselstein,NL350,IJsselstein,,waterway,,,,,,,,4,0,5.04765,52.02102
+BR-NL-005129,Voetgangersbrug Waver,NL350,,,waterway,,,,,,,,0,0,4.91765,52.25717
+BR-NL-005130,Rijwielpadbrug Eembrugge,NL350,Baarn,,waterway,,,,,,,,2,0,5.31314,52.22567
+BR-NL-005131,Kwakelbrug Woerden,NL350,Woerden,,waterway,,,,,,,,4,0,4.87322,52.08641
+BR-NL-005132,Zuilensebrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.0472,52.13014
+BR-NL-005133,Kleinjansbrug,NL350,Woerden,,waterway,,,,,,,,1,0,4.93905,52.10218
+BR-NL-005134,Busbrug Uithoorn,NL350,De Ronde Venen,,waterway,,,,,,,2.3,0,0,4.8361,52.23395
+BR-NL-005135,Doorslagbrug,NL350,Nieuwegein,,waterway,,,,,,,,4,0,5.08781,52.02851
+BR-NL-005136,Loenerslootsebrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.00662,52.22578
+BR-NL-005137,Hogeweidebrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07712,52.09771
+BR-NL-005138,Bakkerbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.11718,52.09179
+BR-NL-005139,Voetgangersbrug bij de Jaarbeurs Utrecht,NL350,Utrecht,,waterway,,,,,,,2.4,1,0,5.10071,52.08399
+BR-NL-005140,Meernbrug De Meern,NL350,Utrecht,,waterway,,,,,,,,11,0,5.03689,52.08288
+BR-NL-005141,Gaardbrug,NL350,Utrecht,,waterway,,,,,,,,5,0,5.12113,52.08922
+BR-NL-005142,Zwaanskuikenbrug,NL350,Vijfheerenlanden,,waterway,,,,,,15.0,,0,0,5.05072,51.94932
+BR-NL-005143,Limesbrug,NL350,Woerden,,waterway,,,,,,,,4,0,4.90966,52.0972
+BR-NL-005144,Voetgangersbrug Nieuwegein,NL350,Nieuwegein,,waterway,,,,,,,,0,0,5.08209,52.02235
+BR-NL-005145,Voetgangersbrug 4 Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,4.99557,52.17101
+BR-NL-005146,Vleutensespoorbrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07719,52.09813
+BR-NL-005147,Cosijnbrug,NL350,Oudewater,,waterway,,,,,,15.0,,3,0,4.87086,52.02144
+BR-NL-005148,Brug over binnenhoofd Prinses Irenesluis,NL350,Wijk bij Duurstede,,waterway,,,,,,5.4,,1,0,5.31674,51.96799
+BR-NL-005149,Dorpsbrug Baambrugge,NL350,De Ronde Venen,,waterway,,,,,,,3.5,1,0,4.99009,52.2467
+BR-NL-005150,Snellerbrug,NL350,Woerden,,waterway,,,,,,,,11,0,4.89115,52.08699
+BR-NL-005151,Nieuwersluisbrug,NL350,Stichtse Vecht,,waterway,,,,,,45.0,,3,1,5.00803,52.19607
+BR-NL-005152,Spoorbrug Nieuwersluis,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,4.99833,52.20079
+BR-NL-005153,Zandbrug,NL350,Utrecht,,waterway,,,,,,,,4,0,5.11612,52.09618
+BR-NL-005154,Hofbrug,NL350,Woerden,,waterway,,,,,,,,3,0,4.95042,52.09263
+BR-NL-005155,Weteringbrug Nieuwersluis,NL350,Stichtse Vecht,,waterway,,,,,,45.0,,2,1,5.00734,52.19614
+BR-NL-005156,Steffensbrug,NL350,De Ronde Venen,,waterway,,,,,,,,7,0,4.86787,52.20727
+BR-NL-005157,Brug over bovenhoofd Weersluis,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.00809,52.18532
+BR-NL-005158,Brug in de Rijksstraatweg Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,4,0,5.00202,52.17154
+BR-NL-005159,Brug in Beneluxweg IJsselstein,NL350,IJsselstein,,waterway,,,,,,,3.0,3,0,5.05233,52.01898
+BR-NL-005160,De Hoekbrug,NL350,Stichtse Vecht,,waterway,,,,,,,3.6,0,0,5.05996,52.13298
+BR-NL-005161,Brug over benedenhoofd Prinses Beatrixsluizen,NL350,Nieuwegein,,waterway,,,,,,40.0,,1,0,5.1101,52.01527
+BR-NL-005162,Socratesbrug,NL350,Utrecht,,waterway,,,,,,,,5,0,5.11206,52.06709
+BR-NL-005163,Julianabrug Vianen,NL350,Vijfheerenlanden,,waterway,,,,,,,,3,0,5.09754,51.99284
+BR-NL-005164,Spoorbrug Utrecht (Vecht),NL350,Utrecht,,waterway,,,,,,,3.4,1,0,5.10981,52.10469
+BR-NL-005165,Trambrug Nieuwegein,NL350,Nieuwegein,,waterway,,,,,,,3.5,0,0,5.08559,52.02585
+BR-NL-005166,Hoenkoopsebrug,NL350,Oudewater,,waterway,,,,,,15.0,,1,0,4.86628,52.02359
+BR-NL-005167,Heinkuitenbrug,NL350,De Ronde Venen,,waterway,,,,,,,3.8,0,0,4.97305,52.27233
+BR-NL-005168,Pondskoekersluisbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.8198,52.21547
+BR-NL-005169,Voetgangersbrug in het Jaagpad Nieuwersluis,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.00068,52.19959
+BR-NL-005170,Hoge brug over de Grote Sluis Vianen,NL350,Vijfheerenlanden,,waterway,,,,,,10.0,,1,0,5.09746,51.99532
+BR-NL-005171,J. M. de Muinck Keizerbrug,NL350,Utrecht,,waterway,,,,,,,2.3,1,0,5.0855,52.11882
+BR-NL-005172,Vechtbrug Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,5.00488,52.17231
+BR-NL-005173,Heldambrug,NL350,Woerden,,waterway,,,,,,,,1,0,4.9902,52.09076
+BR-NL-005174,Gooise brug,NL350,Utrecht,,waterway,,,,,,,,0,0,5.06,52.08241
+BR-NL-005175,Meanderbrug,NL350,Woerden,,waterway,,,,,,,,2,0,4.89394,52.09184
+BR-NL-005176,Nieuwegeinsebrug,NL350,Nieuwegein,,waterway,,,,,,,,1,0,5.10904,52.04273
+BR-NL-005177,Oranjebrug Utrecht,NL350,Utrecht,,waterway,,,,,,,2.0,8,0,5.11919,52.0731
+BR-NL-005178,Jacobsbrug,NL350,Utrecht,,waterway,,,,,,,,4,0,5.11662,52.09489
+BR-NL-005179,Oranjebrug Vreeswijk,NL350,Nieuwegein,,waterway,,,,,,,,2,0,5.09652,52.00734
+BR-NL-005180,Balijebrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.10951,52.07698
+BR-NL-005181,Groepenbrug,NL350,Woerden,,waterway,,,,,,,,1,0,4.90815,52.09719
+BR-NL-005182,Kloosterbrug De Meern,NL350,Utrecht,,waterway,,,,,,,,2,0,5.02273,52.08536
+BR-NL-005183,Meerlobrug,NL350,IJsselstein,,waterway,,,,,,,,0,0,5.01852,52.0454
+BR-NL-005184,Ijsselbrug Montfoort,NL350,Montfoort,,waterway,,,,,,,,1,0,4.9483,52.04604
+BR-NL-005185,Brug over Nieuw Wetering,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,4.99856,52.20073
+BR-NL-005186,Lepenbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.98938,52.25782
+BR-NL-005187,Jansbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.11685,52.09246
+BR-NL-005188,Pomperspleinbrug (Jaagpadbrug),NL350,Woerden,,waterway,,,,,,,,0,0,4.96097,52.09042
+BR-NL-005189,Bartholomeusbrug,NL350,Utrecht,,waterway,,,,,,,,2,0,5.11886,52.08529
+BR-NL-005190,Oude spoorbrug De Hoef,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.81346,52.20944
+BR-NL-005191,Brug in de busbaan De Meern,NL350,Utrecht,,waterway,,,,,,,,2,0,5.0121,52.08719
+BR-NL-005192,Tolsteegbrug,NL350,Utrecht,,waterway,,,,,,,2.6,5,0,5.12416,52.08144
+BR-NL-005193,Weesbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.12186,52.08731
+BR-NL-005194,Wethouder D. M. Plompbrug,NL350,Stichtse Vecht,,waterway,,,,,,,3.6,0,0,5.06984,52.12744
+BR-NL-005195,Wiersebrug,NL350,Nieuwegein,,waterway,,,,,,,,3,0,5.09814,52.01592
+BR-NL-005196,Brug in de N212 Wilnis,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.90543,52.19693
+BR-NL-005197,Geinoordbrug,NL350,Nieuwegein,,waterway,,,,,,,,0,0,5.07571,52.01585
+BR-NL-005198,Nelson Mandelabrug Utrecht,NL350,Utrecht,,waterway,,,,,,,,5,0,5.10501,52.08178
+BR-NL-005199,Goyerbrug,NL350,Houten,,waterway,Rijkswaterstaat,,,,,,,0,0,5.24752,51.98808
+BR-NL-005200,Hamburgerbrug,NL350,Utrecht,,waterway,,,,,,,,8,0,5.12147,52.08841
+BR-NL-005201,Smeebrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.12217,52.08632
+BR-NL-005202,Wilhelminabrug Nieuwegein,NL350,Nieuwegein,,waterway,,,,,,,,5,0,5.09338,52.00771
+BR-NL-005203,Hefbrug Rondweg,NL350,De Ronde Venen,,waterway,,,,,,,,4,0,4.86876,52.20407
+BR-NL-005204,Stadhuisbrug,NL350,Utrecht,,waterway,,,,,,,,7,1,5.11958,52.09164
+BR-NL-005205,Brug in Amerlandseweg Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,6,0,4.99356,52.17114
+BR-NL-005206,Slotbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,4.99812,52.22915
+BR-NL-005207,Burgemeester de Voogtbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.88612,52.19714
+BR-NL-005208,Rustbrug,NL350,Utrechtse Heuvelrug,,waterway,,,15.7,5.7,,,,0,0,5.26461,52.02153
+BR-NL-005209,Brug Koningslaan Bunnik,NL350,Bunnik,,waterway,,,,,,,,0,0,5.17005,52.06716
+BR-NL-005210,Noorderbrug Utrecht,NL350,Utrecht,,waterway,,,,10.0,,,,0,0,5.12087,52.0973
+BR-NL-005211,Van Asch van Wijcksbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.11756,52.09662
+BR-NL-005212,Spoordijkbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.92849,52.20744
+BR-NL-005213,De Derde Brug,NL350,De Ronde Venen,,waterway,,,,,,,,1,0,4.97037,52.27423
+BR-NL-005214,Oostwaarderbrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.05697,52.12818
+BR-NL-005215,Vrouwenbrug Oudewater,NL350,Oudewater,,waterway,,,,,,,,0,0,4.89288,52.04218
+BR-NL-005216,Voetgangersbrug west De Meern,NL350,Utrecht,,waterway,,,,,,,3.0,0,0,5.04838,52.08195
+BR-NL-005217,Dafne Schippersbrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07918,52.08716
+BR-NL-005218,Nieuwe Heemsteedsebrug,NL350,Nieuwegein,,waterway,,,,,,,,0,0,5.1162,52.03563
+BR-NL-005219,Brug naar eiland over westkolk Prinses Irenesluis,NL350,Wijk bij Duurstede,,waterway,,,,,,5.4,,1,0,5.31698,51.96794
+BR-NL-005220,Voetgangersbrug 1 oost Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,4.99118,52.17068
+BR-NL-005221,Voetgangersbrug 2 west Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,2,0,4.99031,52.17068
+BR-NL-005222,Spoorbrug Amersfoort,NL350,Amersfoort,,waterway,,,,,,,,4,0,5.38442,52.15942
+BR-NL-005223,Smalle Brug,NL350,Amersfoort,,waterway,,,,,,,,4,0,5.38461,52.15933
+BR-NL-005224,Romeijnsbrug,NL350,Oudewater,,waterway,,,,,,15.0,,3,0,4.87123,52.02176
+BR-NL-005225,Liniebrug,NL350,Stichtse Vecht,,waterway,,,,,,,,0,0,5.01831,52.26862
+BR-NL-005226,Gemeenlandsvaartbrug,NL350,De Ronde Venen,,waterway,,,,,,,,0,0,4.92805,52.22401
+BR-NL-005227,Expeditiebrug,NL350,Utrecht,,waterway,,,,,,,,5,0,5.10465,52.08198
+BR-NL-005228,J. P. Coenbrug,NL350,Utrecht,,waterway,,,,,,,,3,0,5.09849,52.08865
+BR-NL-005229,Abel Tasmanbrug Utrecht,NL350,Utrecht,,waterway,,,,,,,,2,0,5.09535,52.08763
+BR-NL-005230,Ouderijnbrug,NL350,Utrecht,,waterway,,,,,,,,1,0,5.09311,52.09063
+BR-NL-005231,Brug over beneden hoofd kolk 3 Beatrixsluis,NL350,Nieuwegein,,waterway,,,,,,,,1,0,5.11136,52.01506
+BR-NL-005232,Odijkerbrug,NL350,Bunnik,,waterway,,,24.2,6.0,,30.0,,3,0,5.24236,52.05595
+BR-NL-005233,Beverweerdsebrug,NL350,Bunnik,,waterway,,,12.0,4.0,,30.0,,0,0,5.24749,52.03312
+BR-NL-005234,Brug Molenspoor,NL350,Wijk bij Duurstede,,waterway,,,11.7,6.5,,45.0,,0,0,5.27201,51.99835
+BR-NL-005235,Kikkerbrug,NL350,Bunnik,,waterway,,,18.2,1.2,,,,0,0,5.25583,52.02639
+BR-NL-005236,Monicabrug,NL350,Utrecht,,waterway,,,,,,,,11,0,5.1134,52.09654
+BR-NL-008056,Brug over Keersluis Oudenrijn,NL350,Utrecht,,waterway,,,,,,30.0,,1,0,5.07817,52.08234
+BR-NL-008057,Brug in N401 Breukelen,NL350,Stichtse Vecht,,waterway,,,,,,,,1,0,4.9858,52.1696
+BR-NL-008058,Fietsbrug over de Leidse Rijn,NL350,Utrecht,,waterway,,,,,,,,1,0,5.07435,52.08242

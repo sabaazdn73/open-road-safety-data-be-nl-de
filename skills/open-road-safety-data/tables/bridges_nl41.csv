@@ -1,0 +1,615 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-005641,Moerdijkbrug,NL411,,,waterway,Rijkswaterstaat,1976,,,,,,0,0,4.63673,51.71727
+BR-NL-006491,Bolbaken Oost,NL411,Woensdrecht,4; 58,,Rijkswaterstaat,1989,,,,,,0,0,4.27823,51.43156
+BR-NL-006492,Ruijtershoven west,NL411,Bergen op Zoom,4; 58,,Rijkswaterstaat,1972,,,,,,3,0,4.31546,51.49876
+BR-NL-006493,Zeelandpoort hfdbaan west,NL411,Roosendaal,17; 58,,Rijkswaterstaat,1971,,,,,,1,0,4.43093,51.52998
+BR-NL-006494,Craaling Zuid,NL411,Halderberge,17,,Rijkswaterstaat,1959,,,,,,7,1,4.49086,51.58545
+BR-NL-006496,Westpoort hfdbaan west,NL411,Roosendaal,17,,Rijkswaterstaat,1971,,,,,,2,0,4.4332,51.53254
+BR-NL-006497,Brug in de A17 Roosendaal,NL411,Roosendaal,,waterway,Rijkswaterstaat,1968,,,,,,0,0,4.4483,51.54989
+BR-NL-006498,Brug in de A17 Standdaarbuiten,NL411,Halderberge,,waterway,Rijkswaterstaat,1959,,,,,,0,0,4.50186,51.60891
+BR-NL-006500,Vijf Eiken Zuid,NL411,Oosterhout,27,,Rijkswaterstaat,1960,,,,,,1,0,4.87106,51.62685
+BR-NL-006501,Cadettencamp Oost,NL411,Oosterhout,27,,Rijkswaterstaat,1961,,,,,,3,0,4.83468,51.59725
+BR-NL-006502,Viaduct over de Rijksweg,NL411,Moerdijk,17,,Rijkswaterstaat,2023,,,,,,0,0,4.62955,51.68474
+BR-NL-006503,Crispijn,NL411,Etten-Leur,58,,Rijkswaterstaat,1996,,,,,,6,0,4.66245,51.56814
+BR-NL-006504,Overbos,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,1,0,4.72375,51.59561
+BR-NL-006506,Royaaldreef West,NL411,Breda,58,,Rijkswaterstaat,1986,,,,,,1,1,4.8285,51.54999
+BR-NL-006507,Ulvenhoutse bos,NL411,Breda,27,,Rijkswaterstaat,1985,,,,,,0,0,4.82396,51.55037
+BR-NL-006509,Liesbos,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,4,0,4.71591,51.5787
+BR-NL-006511,Roosenveltlaan,NL411,Bergen op Zoom,4,,Rijkswaterstaat,1973,,,,,,5,1,4.3167,51.48901
+BR-NL-006512,Klaverpolder Oost,NL411,Moerdijk,16,,Rijkswaterstaat,1976,,,,,,2,0,4.63979,51.71221
+BR-NL-006513,Klein Overveld,NL411,Breda,16,,Rijkswaterstaat,2005,,,,,,0,0,4.70536,51.62745
+BR-NL-006514,Westrik West,NL411,Breda,,,Rijkswaterstaat,2002,,,,,,2,0,4.72363,51.59159
+BR-NL-006516,De Oude Ketel Oost,NL411,Bergen op Zoom,4; 58,,Rijkswaterstaat,1988,,,,,,2,0,4.31481,51.50029
+BR-NL-006517,De Hillen Noord,NL411,Oosterhout,,,Rijkswaterstaat,1965,,,,,,0,0,4.85518,51.68193
+BR-NL-006518,Rijsbergen,NL411,Breda,16,,Rijkswaterstaat,1970,,,,,,0,0,4.74548,51.51906
+BR-NL-006519,Princenhage,NL411,Breda,,,Rijkswaterstaat,2003,,,,,,1,0,4.72481,51.5811
+BR-NL-006520,Amer,NL411,Moerdijk,4; 59,,Rijkswaterstaat,1971,,,,,,1,0,4.42569,51.65737
+BR-NL-006521,De Steen,NL411,Moerdijk,17,,Rijkswaterstaat,2003,,,,,,0,0,4.64163,51.69302
+BR-NL-006522,Kesteren,NL411,Breda,,,municipality,1969,,,,,,0,0,4.72403,51.60256
+BR-NL-006523,Boterdijk,NL411,Geertruidenberg,27; 59,,Rijkswaterstaat,1965,,,,,,1,0,4.87796,51.6863
+BR-NL-006524,Westland,NL411,Steenbergen,4,,Rijkswaterstaat,2014,,,,,,0,0,4.28538,51.57498
+BR-NL-006525,Tunnelbak Galder noord,NL411,Breda,,,Rijkswaterstaat,2003,,,,,,1,0,4.74262,51.53135
+BR-NL-006526,Oude Molen zuid,NL411,Moerdijk,59,,Rijkswaterstaat,1971,,,,,,0,0,4.45722,51.64558
+BR-NL-006527,Zuidpoort zuid,NL411,Roosendaal,58,,Rijkswaterstaat,1967,,,,,,5,0,4.46542,51.52526
+BR-NL-006528,Veerweg oost,NL411,Geertruidenberg,27,,Rijkswaterstaat,1965,,,,,,1,0,4.88925,51.71524
+BR-NL-006530,Overesselijk oost,NL411,Halderberge,17,,Rijkswaterstaat,1967,,,,,,0,0,4.47079,51.56851
+BR-NL-006531,Oosterhoutse Brug Noord,NL411,Oosterhout,,waterway,Rijkswaterstaat,1960,,,,,,0,0,4.87418,51.62965
+BR-NL-006532,Nieuwveer brug,NL411,Moerdijk,16,waterway,Rijkswaterstaat,2005,,,,,,4,0,4.69752,51.63801
+BR-NL-006533,'t Hoekske,NL411,Breda,58,,Rijkswaterstaat,1987,,,,,,4,0,4.79931,51.53754
+BR-NL-006534,Steenbergse Vliet,NL411,Steenbergen,4,,Rijkswaterstaat,2014,,,,,,0,0,4.36648,51.60279
+BR-NL-006535,'t Vaareind,NL411,Breda,58; 16,,Rijkswaterstaat,2001,,,,,,2,0,4.72391,51.58471
+BR-NL-006538,Bolbaken West,NL411,Woensdrecht,4; 58,,Rijkswaterstaat,1989,,,,,,1,1,4.27646,51.43128
+BR-NL-006539,Heidehof west,NL411,Breda,27,,Rijkswaterstaat,1969,,,,,,6,1,4.82952,51.59287
+BR-NL-006540,Breebroeken,NL411,Breda,58,,,2003,,,,,,0,0,4.74324,51.5266
+BR-NL-006541,Brug in de A17 Moerdijk,NL411,Moerdijk,,waterway,Rijkswaterstaat,1967,,,,,,0,0,4.61809,51.67692
+BR-NL-006543,Lindenborgh VW West,NL411,Breda,58,,Rijkswaterstaat,2003,,,,,,2,1,4.72506,51.57888
+BR-NL-006544,Leidingstraat Noord,NL411,Woensdrecht,4; 58,,Rijkswaterstaat,1973,,,,,,1,0,4.28298,51.43244
+BR-NL-006547,Verlatendijk,NL411,Moerdijk,17; 16,,Rijkswaterstaat,2003,,,,,,6,1,4.65002,51.69911
+BR-NL-006548,Kaarschot,NL411,Breda,58,,,2002,,,,,,0,0,4.74306,51.52802
+BR-NL-006550,Daesdonc Zuid,NL411,Alphen-Chaam,58,,Rijkswaterstaat,1987,,,,,,1,0,4.77764,51.52996
+BR-NL-006551,Lindenborgh Oost,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,2,1,4.72563,51.57894
+BR-NL-006552,Liesbos Oost,NL411,Breda,58,,Rijkswaterstaat,2003,,,,,,0,0,4.7168,51.57854
+BR-NL-006557,Drie Zwaantjes,NL411,Breda,58,,Rijkswaterstaat,1986,,,,,,0,0,4.76974,51.52774
+BR-NL-006558,Borchwerf zuid,NL411,Roosendaal,17,,Rijkswaterstaat,2009,,,,,,1,0,4.4573,51.55739
+BR-NL-006559,Zoombruggen,NL411,,,waterway,Rijkswaterstaat,1969,,,,,,0,0,4.39635,51.64312
+BR-NL-006560,Molenbeek noord,NL411,Roosendaal,,,Rijkswaterstaat,1969,,,,,,0,0,4.44931,51.52854
+BR-NL-006561,Vrederust,NL411,Bergen op Zoom,4,,Rijkswaterstaat,2006,,,,,,0,0,4.30917,51.51241
+BR-NL-006562,Bagven,NL411,Breda,16; 58,,Rijkswaterstaat,2003,,,,,,1,1,4.72057,51.58162
+BR-NL-006563,Poort Zuid,NL411,Moerdijk,16,,Rijkswaterstaat,2003,,,,,,1,0,4.66956,51.67561
+BR-NL-006565,Eikberg Noord,NL411,Breda,27,,Rijkswaterstaat,1985,,,,,,3,0,4.83061,51.55081
+BR-NL-006566,Fort Henricus,NL411,Steenbergen,4,,Rijkswaterstaat,2014,,,,,,0,0,4.30705,51.59729
+BR-NL-006570,Overa,NL411,Breda,16,,Rijkswaterstaat,2002,,,,,,0,0,4.74205,51.53311
+BR-NL-006572,Oostpoort noord,NL411,Roosendaal,58,,Rijkswaterstaat,1969,,,,,,3,0,4.48349,51.53624
+BR-NL-006573,Schippershuis,NL411,Woensdrecht,4,,Rijkswaterstaat,1987,,,,,,0,0,4.29103,51.39353
+BR-NL-006575,Julianaweg west,NL411,Geertruidenberg,27,,Rijkswaterstaat,1965,,,,,,3,0,4.88531,51.69201
+BR-NL-006576,Korteven Zuid,NL411,Woensdrecht,,,Rijkswaterstaat,1973,,,,,,2,0,4.31249,51.44202
+BR-NL-006577,Langstraat oost,NL411,Geertruidenberg,27; 59,,Rijkswaterstaat,1965,,,,,,9,0,4.88383,51.68724
+BR-NL-006578,Nerva Zuid,NL411,Moerdijk,,,Rijkswaterstaat,1987,,,,,,2,0,4.69203,51.64531
+BR-NL-006579,Blauwe Hoef,NL411,Steenbergen,4,,Rijkswaterstaat,1969,,,,,,0,0,4.3867,51.63212
+BR-NL-006580,Zandberg,NL411,Moerdijk,17,,Rijkswaterstaat,1967,,,,,,0,0,4.58628,51.66377
+BR-NL-006585,Hespelaar,NL411,Oosterhout,59,,Rijkswaterstaat,1966,,,,,,1,0,4.82191,51.67456
+BR-NL-006587,Heimolen,NL411,Bergen op Zoom,4,,Rijkswaterstaat,1973,,,,,,0,0,4.31153,51.46823
+BR-NL-006588,Pannehoeve noord,NL411,Moerdijk,17,,Rijkswaterstaat,1968,,,,,,2,0,4.51379,51.62113
+BR-NL-006589,De Waterlinie,NL411,Bergen op Zoom,4,,Rijkswaterstaat,2006,,,,,,0,0,4.3095,51.52658
+BR-NL-006590,Anneville,NL411,Breda,58,,Rijkswaterstaat,1987,,,,,,2,0,4.81386,51.54393
+BR-NL-006591,Maltha west,NL411,Moerdijk,4,,Rijkswaterstaat,1969,,,,,,0,0,4.41676,51.68222
+BR-NL-006594,Seters,NL411,Oosterhout,27,,Rijkswaterstaat,1960,,,,,,1,0,4.86045,51.61646
+BR-NL-006595,Hoogstraat,NL411,Oosterhout,27,,Rijkswaterstaat,1960,,,,,,2,0,4.88276,51.63842
+BR-NL-006596,Postbaan,NL411,Rucphen,58,,Rijkswaterstaat,1975,,,,,,1,0,4.54492,51.55133
+BR-NL-006597,Langenberg,NL411,Halderberge,17,,Rijkswaterstaat,1967,,,,,,1,0,4.48012,51.57528
+BR-NL-006599,Liesboslaan,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,3,1,4.72617,51.57813
+BR-NL-006601,Zijlweg,NL411,Geertruidenberg,59,,Rijkswaterstaat,1965,,,,,,1,0,4.92514,51.69425
+BR-NL-006602,Gouden Leeuw,NL411,Moerdijk,16,,Rijkswaterstaat,2005,,,,,,1,1,4.6613,51.68448
+BR-NL-006603,Effen,NL411,Breda,16,,Rijkswaterstaat,2001,,,,,,0,0,4.74002,51.54745
+BR-NL-006604,West Brabant,NL411,Moerdijk,16,,Rijkswaterstaat,2003,,,,,,1,0,4.67725,51.66736
+BR-NL-006606,Wolfslaar 2012,NL411,Breda,27,,municipality,2012,,,,,,1,1,4.82111,51.56672
+BR-NL-006608,Klutsdorp,NL411,Bergen op Zoom,4,,Rijkswaterstaat,2014,,,,,,1,0,4.29622,51.55141
+BR-NL-006609,Vaartkant Noord,NL411,Drimmelen,59,,Rijkswaterstaat,1987,,,,,,3,0,4.75733,51.65626
+BR-NL-006610,Turfvaart,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,2,0,4.73279,51.56355
+BR-NL-006613,Moskesbrug,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,1,0,4.72056,51.60514
+BR-NL-006614,Inkel,NL411,Woensdrecht,4,,Rijkswaterstaat,1989,,,,,,0,0,4.28242,51.43319
+BR-NL-006615,De Gouwene,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,0,0,4.73877,51.49187
+BR-NL-006617,Prinsenland,NL411,Steenbergen,4,,Rijkswaterstaat,2014,,,,,,1,0,4.38159,51.6242
+BR-NL-006618,Oosteind,NL411,Oosterhout,27,,Rijkswaterstaat,2020,,,,,,2,0,4.88243,51.64955
+BR-NL-006619,Leeuwerik,NL411,Breda,58,,Rijkswaterstaat,1969,,,,,,1,0,4.85312,51.55621
+BR-NL-006622,Berkte,NL411,Breda,,,Rijkswaterstaat,1986,,,,,,2,0,4.74462,51.5255
+BR-NL-006623,Heijningen,NL411,Moerdijk,4,,Rijkswaterstaat,1969,,,,,,0,0,4.41429,51.65588
+BR-NL-006627,Ontcommer,NL411,Steenbergen,4,,Rijkswaterstaat,2014,,,,,,0,0,4.29435,51.58989
+BR-NL-006630,Zonzeel Zuid,NL411,Moerdijk,59,,Rijkswaterstaat,2003,,,,,,0,0,4.69356,51.64562
+BR-NL-006631,Pannehoeve zuid,NL411,Moerdijk,17,,Rijkswaterstaat,1968,,,,,,2,0,4.51345,51.62097
+BR-NL-006632,Lindenborgh VW Oost,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,5,1,4.72654,51.57905
+BR-NL-006633,Dintelmond,NL411,Moerdijk,4,,Rijkswaterstaat,1969,,,,,,0,0,4.40525,51.64936
+BR-NL-006634,Pelikaan zuid,NL411,Moerdijk,17,,Rijkswaterstaat,1967,,,,,,0,0,4.57018,51.6528
+BR-NL-006636,De Bergsche Heide,NL411,Bergen op Zoom,4,,Rijkswaterstaat,2006,,,,,,0,0,4.30949,51.50932
+BR-NL-006637,De Holle Bergen,NL411,Etten-Leur,58,,Rijkswaterstaat,1998,,,,,,1,0,4.64705,51.55621
+BR-NL-006638,Riga,NL411,Moerdijk,59,,Rijkswaterstaat,2003,,,,,,0,0,4.693,51.64629
+BR-NL-006639,Westelaar,NL411,Roosendaal,58,,Rijkswaterstaat,1972,,,,,,1,0,4.3627,51.50714
+BR-NL-006640,Holleweg,NL411,Bergen op Zoom,4,,Rijkswaterstaat,1973,,,,,,3,0,4.31698,51.49315
+BR-NL-006641,Notsel,NL411,Breda,58,,Rijkswaterstaat,1988,,,,,,0,0,4.79035,51.5342
+BR-NL-006642,Aa of Weerijs,NL411,Breda,,,Rijkswaterstaat,2001,,,,,,0,0,4.73871,51.5525
+BR-NL-006645,Dongestroom noord,NL411,Geertruidenberg,59,,Rijkswaterstaat,1975,,,,,,0,0,4.91091,51.69364
+BR-NL-006647,'t Spookhuis Noord,NL411,Drimmelen,59,,Rijkswaterstaat,1987,,,,,,1,0,4.73983,51.65369
+BR-NL-006651,Lossekaat 1,NL411,Moerdijk,17,,Rijkswaterstaat,1974,,,,,,0,0,4.60902,51.6713
+BR-NL-006652,Langeweg,NL411,Moerdijk,16,,Rijkswaterstaat,2005,,,,,,0,0,4.68612,51.65489
+BR-NL-006653,Heusdenhout Noord,NL411,Breda,27,,Rijkswaterstaat,1969,,,,,,0,0,4.82383,51.58215
+BR-NL-006654,Kortendijkpoort west,NL411,Roosendaal,58,,Rijkswaterstaat,1969,,,,,,0,0,4.47812,51.53112
+BR-NL-006656,Princenbeek Noord,NL411,Breda,16,,Rijkswaterstaat,1968,,,,,,9,0,4.72135,51.60253
+BR-NL-006657,De Eendracht,NL411,Bergen op Zoom,4,,Rijkswaterstaat,2012,,,,,,1,0,4.29388,51.54331
+BR-NL-006658,Leursebaan Oost,NL411,Breda,58,,Rijkswaterstaat,2003,,,,,,4,0,4.72414,51.58723
+BR-NL-006659,Hazeldonk,NL411,Breda,16,,Rijkswaterstaat,1970,,,,,,2,0,4.74375,51.5053
+BR-NL-006660,Fort Sabina,NL411,Moerdijk,4,,Rijkswaterstaat,1969,,,,,,0,0,4.42569,51.67148
+BR-NL-006662,Diunt,NL411,Breda,16,,,2023,,,,,,0,0,4.74336,51.52563
+BR-NL-006663,Koekoekendijk Noord,NL411,Moerdijk,17,,Rijkswaterstaat,1967,,,,,,0,0,4.61963,51.67795
+BR-NL-006665,Het Walenkwartier oost,NL411,Bergen op Zoom,4,,Rijkswaterstaat,1972,,,,,,2,0,4.31122,51.50585
+BR-NL-006666,Hulsdonkpoort zuid,NL411,Roosendaal,58,,Rijkswaterstaat,1969,,,,,,1,1,4.44683,51.52903
+BR-NL-006669,Leursebaan Centraal,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,4,0,4.72348,51.58709
+BR-NL-006670,Elsakker,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,0,0,4.73533,51.55971
+BR-NL-006671,Bulkenaar oost,NL411,Roosendaal,58,,Rijkswaterstaat,1951,,,,,,0,0,4.41907,51.51686
+BR-NL-006672,Kleine Hoef,NL411,Breda,58; 16,,Rijkswaterstaat,2002,,,,,,0,0,4.7443,51.52657
+BR-NL-006674,Bastion,NL411,Bergen op Zoom,,,Rijkswaterstaat,,,,,,,0,0,4.30299,51.53118
+BR-NL-006675,Overesselijk west,NL411,Halderberge,17,,Rijkswaterstaat,1967,,,,,,0,0,4.47048,51.56825
+BR-NL-006677,De Rith oost,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,1,0,4.73111,51.56654
+BR-NL-006679,Nieuwe Willemsveerbrug Oost,NL411,Geertruidenberg,27,,Rijkswaterstaat,1965,,,,,3.7,1,0,4.88254,51.68309
+BR-NL-006680,Kroevenpoort zuid,NL411,Roosendaal,58,,Rijkswaterstaat,1967,,,,,,5,0,4.45325,51.52746
+BR-NL-006684,Ketelpolder,NL411,Moerdijk,,,Rijkswaterstaat,2003,,,,,,1,0,4.64883,51.70096
+BR-NL-006686,Roosberg,NL411,Breda,27,,Rijkswaterstaat,1969,,,,,,1,0,4.82034,51.55999
+BR-NL-006688,Cromvliet,NL411,Woensdrecht,4,,Rijkswaterstaat,1989,,,,,,0,0,4.27597,51.42525
+BR-NL-006692,Triangel,NL411,Steenbergen,4,,Rijkswaterstaat,2014,,,,,,0,0,4.33971,51.59803
+BR-NL-006695,Zoudtland,NL411,Breda,,,Rijkswaterstaat,2003,,,,,,0,0,4.71809,51.5793
+BR-NL-006697,Keene,NL411,Moerdijk,59,,Rijkswaterstaat,1971,,,,,,0,0,4.50159,51.63664
+BR-NL-006701,Heemraadsingel,NL411,Geertruidenberg,59,,Rijkswaterstaat,2004,,,,,,0,0,4.9017,51.69204
+BR-NL-006705,Spoorbrug HSL Nieuwveer,NL411,Moerdijk,,waterway,,,,,,,,1,0,4.69873,51.63806
+BR-NL-006707,Memel,NL411,Moerdijk,16,,Rijkswaterstaat,2003,,,,,,0,0,4.69423,51.64462
+BR-NL-006710,IJpelaar,NL411,Breda,27,,Rijkswaterstaat,1969,,,,,,1,0,4.82286,51.57236
+BR-NL-006711,Oranjeoord,NL411,Moerdijk,,,Rijkswaterstaat,1971,,,,,,1,0,4.41918,51.66
+BR-NL-006712,Dirk de Botsdijk,NL411,Moerdijk,16,,Rijkswaterstaat,2003,,,,,,1,0,4.65227,51.6951
+BR-NL-006713,Keizersveerbrug tunnel zuid,NL411,Geertruidenberg,,,Rijkswaterstaat,1976,,,,,,1,0,4.88923,51.71589
+BR-NL-006714,Ir. Hamersbrug,NL411,Oosterhout,,waterway,Rijkswaterstaat,1966,,,,,,0,0,4.84312,51.67934
+BR-NL-006716,Hoge vaarkant,NL411,Etten-Leur,58,,Rijkswaterstaat,1998,,,,,,0,0,4.66539,51.57027
+BR-NL-006719,Grauwepolder,NL411,Etten-Leur,58,,Rijkswaterstaat,1998,,,,,,1,0,4.63261,51.55341
+BR-NL-006720,Valdijk,NL411,Breda,16,,Rijkswaterstaat,2003,,,,,,0,0,4.72286,51.59897
+BR-NL-006722,Molenvliet Zuid,NL411,Moerdijk,17; 59,,Rijkswaterstaat,1971,,,,,,0,0,4.54226,51.63516
+BR-NL-006723,Oostelaar,NL411,Roosendaal,58,,Rijkswaterstaat,1972,,,,,,0,0,4.39388,51.50804
+BR-NL-006724,Heul,NL411,Rucphen,58,,Rijkswaterstaat,1975,,,,,,2,0,4.582,51.5588
+BR-NL-006728,Vosdonk noord,NL411,Etten-Leur,58,,Rijkswaterstaat,1996,,,,,,3,0,4.61101,51.55493
+BR-NL-006729,De Bellen,NL411,Etten-Leur,58,,Rijkswaterstaat,1998,,,,,,3,1,4.65491,51.55974
+BR-NL-006731,Dongestroom oud,NL411,Geertruidenberg,,,Rijkswaterstaat,1958,,,,,,0,0,4.91195,51.69364
+BR-NL-006735,Het Pannenhuis,NL411,Bergen op Zoom,4,,Rijkswaterstaat,1987,,,,,,0,0,4.31325,51.5
+BR-NL-006736,Haasdijk,NL411,Oosterhout,59,,Rijkswaterstaat,1966,,,,,,6,0,4.79719,51.66884
+BR-NL-006737,Zoomland,NL411,Bergen op Zoom,58,,Rijkswaterstaat,1970,,,,,,1,0,4.32823,51.50086
+BR-NL-006738,Woestenberg Zuid,NL411,Breda,,,Rijkswaterstaat,1986,,,,,,1,0,4.83946,51.55329
+BR-NL-006739,Roode Weel,NL411,Drimmelen,59,,Rijkswaterstaat,1966,,,,,,0,0,4.77261,51.66023
+BR-NL-006741,Nieuwenberg,NL411,Rucphen,58,,Rijkswaterstaat,1975,,,,,,2,0,4.51378,51.54505
+BR-NL-006746,Kibbelvaart,NL411,Etten-Leur,58,,Rijkswaterstaat,1998,,,,,,0,0,4.5961,51.56055
+BR-NL-006747,Cauwelaer,NL411,Breda,58,,Rijkswaterstaat,1987,,,,,,4,0,4.79907,51.53745
+BR-NL-006749,Huijbergsebaan,NL411,Bergen op Zoom,4,,Rijkswaterstaat,1970,,,,,,4,0,4.31568,51.47887
+BR-NL-006751,Steenbergen aan Zee,NL411,Steenbergen,,,Rijkswaterstaat,2014,,,,,,0,0,4.30782,51.59753
+BR-NL-006753,Weeltje,NL411,Moerdijk,59,,Rijkswaterstaat,1971,,,,,,0,0,4.52317,51.6363
+BR-NL-006755,Brug over jachtensluis Volkeraksluizen,NL411,Moerdijk,,waterway,Rijkswaterstaat,,,,,,,0,0,4.4013,51.69338
+BR-NL-006756,Volkerakbrug (noordelijke basculebrug),NL411,Moerdijk,4,waterway,Rijkswaterstaat,1964,,,,,,0,0,4.40754,51.68885
+BR-NL-006757,Slickbrug,NL411,Etten-Leur,,waterway,,,,,,,,0,0,4.65444,51.58932
+BR-NL-006758,Terheijdense brug,NL411,Breda,,waterway,,,,,,,,0,0,4.76746,51.62882
+BR-NL-006759,Fietsbrug over het buitenhoofd Benedensas,NL411,Steenbergen,,waterway,,,,,,,,0,0,4.25497,51.62584
+BR-NL-006760,Spoorbrug Moerdijk (Hollandsch Diep),NL411,,,waterway,,,,,,,,0,0,4.64482,51.71861
+BR-NL-006761,Coen de Koningbrug,NL411,Etten-Leur,,waterway,,,,,,,,0,0,4.65561,51.59407
+BR-NL-006762,Tholensebrug,NL411,Bergen op Zoom,,waterway,,,,,,,,0,0,4.23285,51.53692
+BR-NL-006763,Brug in de Marktweg Standdaarbuiten,NL411,Halderberge,,waterway,,,,,,,,0,0,4.52618,51.61322
+BR-NL-006764,Brug in de A27 Keizersveer,NL411,Geertruidenberg,,waterway,Rijkswaterstaat,1936,,,,,,0,0,4.89057,51.71959
+BR-NL-006765,Wim Letchertbrug,NL411,Geertruidenberg,,waterway,,,,,,,,0,0,4.86701,51.69835
+BR-NL-006766,Roode Vaartbrug,NL411,Moerdijk,,waterway,,,,,,,,1,0,4.61483,51.68755
+BR-NL-006767,Charles Stulemeyerbrug,NL411,Breda,,waterway,,,,,,,,0,0,4.76277,51.60164
+BR-NL-006768,Spoorbrug Nieuwveer,NL411,Moerdijk,,waterway,,,,,,,,0,0,4.69938,51.63805
+BR-NL-006769,Bergse Brug,NL411,Geertruidenberg,,waterway,,,,,,,,0,0,4.86758,51.69979
+BR-NL-006770,Brug in de N268,NL411,Halderberge,,waterway,,,,,,,,0,0,4.45702,51.6142
+BR-NL-006771,Tilburgsebrug,NL411,Oosterhout,,waterway,,,,,,,,0,0,4.86946,51.63043
+BR-NL-006772,Vrachelsebrug (Markbrug),NL411,Oosterhout,,waterway,,,,,,,,0,0,4.8332,51.64823
+BR-NL-006773,Prinslandsebrug,NL411,Moerdijk,,waterway,,,,,,,,0,0,4.39133,51.64501
+BR-NL-006774,Brug over bovenhoofd Nieuw-Bovensas,NL411,Steenbergen,,waterway,,,,,,2.0,,0,0,4.37566,51.59697
+BR-NL-006775,Lamgatse Brug,NL411,Halderberge,,waterway,,,,,,,,0,0,4.58658,51.62627
+BR-NL-006776,Weststadbrug,NL411,Oosterhout,,waterway,,,,,,,,1,0,4.84834,51.65557
+BR-NL-006777,Brug Oudenbosch,NL411,Halderberge,,waterway,,,,,,,,3,0,4.51729,51.60606
+BR-NL-006778,Brug over binnenhoofd Burgemeester Peterssluis,NL411,Bergen op Zoom,,waterway,,,,,,,,0,0,4.25206,51.50668
+BR-NL-006779,Moerlakenbrug,NL411,Breda,,waterway,,,,,,,,1,0,4.76032,51.61299
+BR-NL-006780,Oosterheidebrug,NL411,Oosterhout,,waterway,,,,,,,,1,0,4.859,51.63224
+BR-NL-006781,Bredasebrug,NL411,Oosterhout,,waterway,,,,,,,,1,0,4.84548,51.63621
+BR-NL-006782,Vlietbrug,NL411,Roosendaal,,waterway,,,,,,,,1,0,4.4506,51.54123
+BR-NL-006783,Steenbergsche brug,NL411,Steenbergen,,waterway,,,,,,,,1,0,4.34453,51.6032
+BR-NL-006784,Brug in de Zuidzeedijk,NL411,Steenbergen,,waterway,,,,,,,,0,0,4.42954,51.59246
+BR-NL-006785,Brug Lage Zwaluwe,NL411,Drimmelen,,waterway,,,,,,,,0,0,4.69358,51.71591
+BR-NL-006786,Amertakbrug,NL411,Geertruidenberg,,waterway,Rijkswaterstaat,,,,,,,0,0,4.83031,51.69518
+BR-NL-006787,Markspoorbrug Zevenbergen,NL411,Halderberge,,waterway,,,,,,,,0,0,4.59321,51.62442
+BR-NL-006788,Brug in Noordzeedijk,NL411,Steenbergen,,waterway,,,,,,,,0,0,4.42532,51.6197
+BR-NL-006789,Koedambrug,NL411,Geertruidenberg,,waterway,,,,,,,,0,0,4.85673,51.69595
+BR-NL-006790,HSL spoorbrug Moerdijk,NL411,,,waterway,,,,,,,,0,0,4.64413,51.71852
+BR-NL-006791,Spoorbrug Breda,NL411,Breda,,waterway,,,,,,,,0,0,4.77103,51.5941
+BR-NL-006793,Spoorbrug Moerdijk (Roode Vaart),NL411,Moerdijk,,waterway,,,,,,,,0,0,4.61793,51.68074
+BR-NL-006794,Teraalsterbrug,NL411,Oosterhout,,waterway,,,,,,,,0,0,4.80754,51.64504
+BR-NL-006795,Brug in Noordlangeweg,NL411,Steenbergen,,waterway,,,,,,,,1,0,4.42655,51.61237
+BR-NL-006796,Brug over sluis I,NL411,Oosterhout,,waterway,Rijkswaterstaat,,,,,,,0,0,4.83979,51.6444
+BR-NL-006797,Brug in de N389 Zwartenberg,NL411,Moerdijk,,waterway,,,,,,,,1,0,4.63374,51.62524
+BR-NL-006798,Brug Salesdreef,NL411,Breda,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,20.0,,1,0,4.77667,51.63273
+BR-NL-006799,Commissaris van der Hartenbrug,NL411,Halderberge,,waterway,,,,,,,,0,0,4.43651,51.57869
+BR-NL-006800,Brug Zwaaikom,NL411,Oosterhout,,waterway,,,,,,,4.5,0,0,4.84507,51.64582
+BR-NL-007050,Keizersveerbrug middenbrug,NL411,Geertruidenberg,,,Rijkswaterstaat,1978,,,,,,0,0,4.89062,51.71961
+BR-NL-006801,De Locht,NL414,Veldhoven,67,,,2021,,,,5.0,,0,0,5.3894,51.39648
+BR-NL-006802,Zilverackers,NL414,Veldhoven,,,,2021,,,,,,7,0,5.38014,51.39517
+BR-NL-006803,Ekenrooi,NL414,Waalre,,,Rijkswaterstaat,2010,,,,,,0,0,5.50317,51.40148
+BR-NL-006804,Spoorviadukt noord,NL414,Heeze-Leende,,,Rijkswaterstaat,1962,,,,,,0,0,5.55783,51.40593
+BR-NL-006805,Asten Oost,NL414,Asten,,,Rijkswaterstaat,1967,,,,,,0,0,5.76438,51.41753
+BR-NL-006806,Zevenhuizen,NL414,Heeze-Leende,2,,Rijkswaterstaat,1970,,,,,,0,0,5.5664,51.33876
+BR-NL-006807,Leenderheide,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,2,0,5.50406,51.40496
+BR-NL-006808,Aalsterhut 1969,NL414,Waalre,2,,Rijkswaterstaat,2010,,,,,,1,0,5.50796,51.39246
+BR-NL-006809,Kerkstraat west,NL414,Cranendonck,2,,Rijkswaterstaat,1970,,,,,3.4,1,0,5.60879,51.30963
+BR-NL-006810,Oud Meer,NL414,Son en Breugel,50,,Rijkswaterstaat,2003,,,,,,1,0,5.46932,51.51339
+BR-NL-006812,Gestelsbroek,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.43002,51.41155
+BR-NL-006813,Heivelden,NL414,Bladel,67,,Rijkswaterstaat,2010,,,,,,1,0,5.27493,51.35114
+BR-NL-006814,Heidezicht,NL414,Geldrop-Mierlo,67,,Rijkswaterstaat,1963,,,,,,0,0,5.60833,51.41983
+BR-NL-006815,Ouden Dijk,NL414,Eersel,67,,Rijkswaterstaat,1970,,,,,,0,0,5.35432,51.38545
+BR-NL-006816,De Laatvelden,NL414,Bladel,67,,Rijkswaterstaat,1970,,,,,,0,0,5.24086,51.33166
+BR-NL-006817,Leenderheide,NL414,Eindhoven,67,,Rijkswaterstaat,1960,,,,,,0,0,5.51545,51.40496
+BR-NL-006818,Helenavaart zuid,NL414,Deurne,,,Rijkswaterstaat,1967,,,,,,0,0,5.9184,51.37776
+BR-NL-006820,Hooggelegen,NL414,Eindhoven,2; 50,,Rijkswaterstaat,1989,,,,,,1,0,5.42977,51.48978
+BR-NL-006822,Sonnius,NL414,Son en Breugel,50,,Rijkswaterstaat,1999,,,,,,0,0,5.47302,51.5298
+BR-NL-006823,De Meijerij,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,6,0,5.42921,51.41712
+BR-NL-006824,Brug vast,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,3,0,5.40382,51.4812
+BR-NL-006825,Spoorlijn Eindhoven - Boxtel,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.41238,51.48424
+BR-NL-006826,Ekkersrijt zuid,NL414,Best,2,,Rijkswaterstaat,1988,,,,,,1,0,5.43509,51.49212
+BR-NL-006827,Laareind HBN,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.46222,51.40562
+BR-NL-006828,'t Werdje 6,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.43546,51.40448
+BR-NL-006829,Kempen-Peellandbrug,NL414,Someren,67,waterway,Rijkswaterstaat,1963,,,,,,2,0,5.69915,51.42222
+BR-NL-006830,Sld der 1e kl Paul v Nijnatten,NL414,Eindhoven,50,,,2009,,,,,,2,1,5.45114,51.49499
+BR-NL-006831,Brug in de A2 Eindhoven,NL414,Eindhoven,2,waterway,Rijkswaterstaat,2010,,,,,,0,0,5.42653,51.43995
+BR-NL-006832,Brug in de A58 Best,NL414,Eindhoven,58,waterway,Rijkswaterstaat,1959,,,,,,0,0,5.39136,51.48524
+BR-NL-006833,Kievit,NL414,Son en Breugel,,,Rijkswaterstaat,2010,,,,,,1,0,5.47553,51.49897
+BR-NL-006834,Velddoornweg HBZ,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.47647,51.40546
+BR-NL-006835,Prinses Irenebrigadeviaduct,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,3,0,5.48067,51.40533
+BR-NL-006836,Boschdijk Noord,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.42759,51.48902
+BR-NL-006841,Leenderheide Oost,NL414,Eindhoven,67,,Rijkswaterstaat,2010,,,,,,0,0,5.50105,51.40496
+BR-NL-006842,Roostenlaan PBZ,NL414,Waalre,2,,Rijkswaterstaat,2010,,,,,,0,0,5.49008,51.40504
+BR-NL-006843,Sierman,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,3,0,5.4264,51.44922
+BR-NL-006845,Meerenakkerweg PBO,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,2,0,5.42745,51.43004
+BR-NL-006846,Molenberg west,NL414,Heeze-Leende,,,Rijkswaterstaat,1965,,,,,,2,0,5.54265,51.34964
+BR-NL-006847,De Beek,NL414,Asten,67,,Rijkswaterstaat,1963,,,,,,2,1,5.72876,51.42017
+BR-NL-006848,De Barrier Noord,NL414,Geldrop-Mierlo,67,,Rijkswaterstaat,1960,,,,,,2,0,5.56114,51.40658
+BR-NL-006849,Welschap,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,4,0,5.4269,51.44195
+BR-NL-006850,Hemelrijken,NL414,Oirschot,58,,Rijkswaterstaat,1998,,,,,,0,0,5.30922,51.49392
+BR-NL-006851,Mispelhoef PBO,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,6,1,5.40514,51.46789
+BR-NL-006852,Moerputten I,NL414,Eindhoven,2; 67,,Rijkswaterstaat,2010,,,,,,0,0,5.49703,51.40444
+BR-NL-006855,De Hogt,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.43091,51.40504
+BR-NL-006856,Salderes,NL414,Best,2,,Rijkswaterstaat,2013,,,,,,1,0,5.39506,51.52207
+BR-NL-006857,,NL414,Eindhoven,2,,Rijkswaterstaat,2020,,,,,,0,0,5.41021,51.45861
+BR-NL-006858,Heezerhut,NL414,Heeze-Leende,2,,Rijkswaterstaat,1969,,,,,,0,0,5.52787,51.36581
+BR-NL-006859,Batadorp III,NL414,Eindhoven,58; 2,,Rijkswaterstaat,2010,,,,,,3,0,5.40503,51.48246
+BR-NL-006860,Bestscheheide,NL414,Best,58,,Rijkswaterstaat,1959,,,,,,0,0,5.39247,51.48499
+BR-NL-006861,Eindhovensedijk,NL414,Oirschot,58,,Rijkswaterstaat,2003,,,,,,0,0,5.33661,51.4927
+BR-NL-006864,Leensel zuid,NL414,Asten,67,,Rijkswaterstaat,1967,,,,,,0,0,5.80424,51.40716
+BR-NL-006865,De Pan,NL414,Bladel,67,,Rijkswaterstaat,1970,,,,,,0,0,5.27159,51.3491
+BR-NL-006866,Ommel zuid,NL414,Asten,67,,Rijkswaterstaat,1967,,,,,,1,0,5.74946,51.4196
+BR-NL-006867,Regiment Stoottroepen Prins B*,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,2,0,5.42601,51.4367
+BR-NL-006868,Asten West,NL414,Asten,,,Rijkswaterstaat,1967,,,,,,3,0,5.7605,51.41808
+BR-NL-006869,Bospad,NL414,Best,2,,Rijkswaterstaat,1989,,,,,,0,0,5.40798,51.50983
+BR-NL-006875,'t Werdje 4,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.43552,51.40489
+BR-NL-006876,Aanschot,NL414,Eindhoven,50,,Rijkswaterstaat,2010,,,,,,2,0,5.46342,51.49615
+BR-NL-006880,Het Praterke oost,NL414,Eersel,67,,Rijkswaterstaat,1970,,,,,,0,0,5.30218,51.36338
+BR-NL-006881,Airborn,NL414,Son en Breugel,50,,Rijkswaterstaat,1999,,,,,,0,0,5.48268,51.54116
+BR-NL-006884,'t Werdje 2,NL414,Eindhoven,67,,Rijkswaterstaat,2010,,,,,,0,0,5.43468,51.40526
+BR-NL-006886,Ulkendonk,NL414,Cranendonck,2,,Rijkswaterstaat,1970,,,,,,1,0,5.5978,51.31967
+BR-NL-006887,Hogeweg,NL414,Someren,67,,Rijkswaterstaat,1963,,,,,,0,0,5.64231,51.42305
+BR-NL-006889,Spoorlijn Ehv-Weert,NL414,Cranendonck,2,,Rijkswaterstaat,1970,,,,,,0,0,5.64013,51.29161
+BR-NL-006891,Ekkereind PBO,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,2,0,5.42845,51.42224
+BR-NL-006892,'t Werdje 1,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.43549,51.40576
+BR-NL-006893,Vogelsberg west,NL414,Cranendonck,2,,Rijkswaterstaat,1970,,,,,4.5,2,0,5.60613,51.31225
+BR-NL-006894,Lagebrugweg,NL414,Deurne,67,,Rijkswaterstaat,1967,,,,,,1,0,5.90122,51.38076
+BR-NL-006895,Dr. Anton Philipsweg west,NL414,Cranendonck,2,,Rijkswaterstaat,1970,,,,,,1,0,5.64207,51.29065
+BR-NL-006896,'t Veldslag,NL414,Eindhoven,2; 50,,,,,,,,,3,0,5.44227,51.49358
+BR-NL-006897,Aardbrand,NL414,Cranendonck,2,,Rijkswaterstaat,1970,,,,,,2,0,5.6294,51.29685
+BR-NL-006900,Airbornbrug,NL414,Best,,waterway,Rijkswaterstaat,2013,,,,,,0,0,5.41914,51.50151
+BR-NL-006901,Boschdijk,NL414,Best,2,,Rijkswaterstaat,2010,,,,,,0,0,5.42693,51.48967
+BR-NL-006902,Broekzicht,NL414,Veldhoven,67,,Rijkswaterstaat,2010,,,,,,4,0,5.42509,51.40424
+BR-NL-006906,Gestelsestraat HBZ,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.47321,51.40556
+BR-NL-006907,Kapelbeemd,NL414,Eindhoven,2; 50,,Rijkswaterstaat,2010,,,,,,2,0,5.41882,51.48632
+BR-NL-006909,Ekkersweyer,NL414,Best,2,,Rijkswaterstaat,1987,,,,,,1,0,5.42938,51.49332
+BR-NL-006912,Heuvel,NL414,Son en Breugel,50,,Rijkswaterstaat,2010,,,,,,2,0,5.47503,51.50141
+BR-NL-006913,Lubberstraat,NL414,Oirschot,58,,Rijkswaterstaat,1957,,,,,,0,0,5.27297,51.50858
+BR-NL-006916,Snoertse Baan,NL414,Deurne,,,Rijkswaterstaat,1967,,,,,,0,0,5.86373,51.39144
+BR-NL-006917,High tech Campus,NL414,Waalre,2,,Rijkswaterstaat,2010,,,,,,1,1,5.44867,51.40541
+BR-NL-006919,Pennekert,NL414,Son en Breugel,,,Rijkswaterstaat,2010,,,,,,1,0,5.4748,51.49788
+BR-NL-006922,Koekoeksbos,NL414,Best,50,,Rijkswaterstaat,2010,,,,,,3,0,5.42284,51.48787
+BR-NL-006923,De Kleine Dommel Zuid,NL414,Geldrop-Mierlo,67,,Rijkswaterstaat,1963,,,,,,1,0,5.56888,51.4089
+BR-NL-006928,Gentiaan,NL414,Son en Breugel,50,,Rijkswaterstaat,2003,,,,,,2,0,5.46833,51.52153
+BR-NL-006929,,NL414,Eindhoven,2,,Rijkswaterstaat,2020,,,,,,2,1,5.40902,51.45983
+BR-NL-006931,Hooge Hees oost,NL414,Eersel,67,,Rijkswaterstaat,1970,,,,,,2,0,5.32189,51.37182
+BR-NL-006932,Brug,NL414,Veldhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.42742,51.41537
+BR-NL-006934,Quatre Bras,NL414,Best,2,,Rijkswaterstaat,1989,,,,,,3,0,5.40097,51.5162
+BR-NL-006936,Genoenhuis,NL414,Geldrop-Mierlo,67,,Rijkswaterstaat,1960,,,,,,0,0,5.54313,51.40492
+BR-NL-006938,Boschdijk,NL414,Eindhoven,2,,Rijkswaterstaat,2010,,,,,,0,0,5.42817,51.48842
+BR-NL-006939,'t Werdje 3,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.43551,51.40508
+BR-NL-006941,Wilhelminakanaal oost,NL414,Oirschot,,waterway,Rijkswaterstaat,1957,,,,,,1,0,5.29712,51.49999
+BR-NL-006944,Brug in de A50 Houtens,NL414,Son en Breugel,,waterway,,2003,,,,,,0,0,5.47326,51.50468
+BR-NL-006948,Neerkantseweg,NL414,Deurne,67,,Rijkswaterstaat,1967,,,,,,1,0,5.84851,51.39523
+BR-NL-006955,'t Werdje 5,NL414,Eindhoven,67,,Rijkswaterstaat,2010,,,,,,0,0,5.43532,51.4041
+BR-NL-006956,Rulse Dijk,NL414,Geldrop-Mierlo,67,,Rijkswaterstaat,1963,,,,,,0,0,5.57934,51.4125
+BR-NL-006957,Kemenade,NL414,Son en Breugel,,,Rijkswaterstaat,2010,,,,,,0,0,5.47388,51.49872
+BR-NL-006959,Fly-over A2,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.43265,51.40501
+BR-NL-006960,Speelheide west,NL414,Best,2,,Rijkswaterstaat,1991,,,,,,1,0,5.413,51.50629
+BR-NL-006962,Kattenberg,NL414,Oirschot,58,,Rijkswaterstaat,1957,,,,,,0,0,5.25317,51.51455
+BR-NL-006964,Batadorp I,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.39955,51.48241
+BR-NL-006968,Batadorp II,NL414,Eindhoven,,,Rijkswaterstaat,2010,,,,,,0,0,5.40225,51.48205
+BR-NL-006972,De Hutten,NL414,Asten,67,,Rijkswaterstaat,1967,,,,,,0,0,5.82118,51.402
+BR-NL-006975,Rochadebrug Oost Helmond,NL414,Helmond,,waterway,,,,,,,,0,0,5.69356,51.45252
+BR-NL-006976,Brug in de Noord-Brabantlaan Eindhoven,NL414,Eindhoven,,waterway,,,,,,,,1,0,5.42941,51.43785
+BR-NL-006977,Brug in de Provinciale weg Lieshout,NL414,Laarbeek,,waterway,,,,,,,,4,0,5.60695,51.51382
+BR-NL-006978,Fietsbrug Zandrijk (Zandgolf),NL414,Eindhoven,,waterway,,,,,,,,3,0,5.41091,51.4512
+BR-NL-006979,Brug Deense Hoek,NL414,Laarbeek,,waterway,,,,,,,,0,0,5.58821,51.51341
+BR-NL-006980,Prinses Irenebrigadebrug Oirschot,NL414,Oirschot,,waterway,,,,,,,,3,0,5.31586,51.50113
+BR-NL-006981,Brug Groenewoud,NL414,Oirschot,,waterway,Rijkswaterstaat,,,,,,,1,0,5.27071,51.49899
+BR-NL-006982,Casper de Haanbrug,NL414,Eindhoven,,waterway,,,,,,,,0,0,5.42081,51.44409
+BR-NL-006983,Brug Son,NL414,Son en Breugel,,waterway,Rijkswaterstaat,,,,,,,3,0,5.49232,51.50528
+BR-NL-006984,Spoorbrug Best,NL414,Best,,waterway,,,,,,,,2,0,5.40218,51.4955
+BR-NL-006985,Brug in het Landsard Eindhoven,NL414,Eindhoven,,waterway,,,,,,,,1,0,5.39778,51.46066
+BR-NL-006986,Brug over sluis V,NL414,Laarbeek,,waterway,Rijkswaterstaat,,,,,,,0,0,5.5661,51.51201
+BR-NL-006987,Rochadebrug West Helmond,NL414,Someren,,waterway,,,,,,,3.5,2,0,5.68059,51.45086
+BR-NL-006988,Sjef de Kimpebrug,NL414,Helmond,,waterway,,,,,,,,0,0,5.68809,51.47894
+BR-NL-006989,Bloemvelderbrug,NL414,Helmond,,waterway,,,,,,,,0,0,5.67944,51.49393
+BR-NL-006990,Brug Zandrijk,NL414,Eindhoven,,waterway,,,,,,,,0,0,5.41415,51.44887
+BR-NL-006991,Brug in de Deurnenseweg (N270) Helmond,NL414,Helmond,,waterway,,,,,,,,0,0,5.69112,51.47277
+BR-NL-006992,Brug in de Churchilllaan Helmond,NL414,Helmond,,waterway,,,,,,,,1,0,5.66802,51.46951
+BR-NL-006993,Fietsbrug Ekkersweijer,NL414,Best,,waterway,,,,,,,,1,0,5.42219,51.50252
+BR-NL-006994,Breevenbrug Best,NL414,Best,,waterway,,,,,,,,3,1,5.39115,51.49007
+BR-NL-006995,Bommerhei brug,NL414,Asten,,waterway,,,,,,,,1,0,5.70083,51.41768
+BR-NL-006996,Brug over benedenhoofd sluis 9,NL414,Helmond,,waterway,,,,,,,3.5,1,0,5.68451,51.44755
+BR-NL-006997,Spoorbrug Helmond,NL414,Helmond,,waterway,,,,,,,,0,0,5.69126,51.47235
+BR-NL-006998,Brug over benedenhoofd Vossenbeemd,NL414,Helmond,,waterway,,,,,,,,0,0,5.69354,51.46727
+BR-NL-006999,Laarbrug,NL414,Laarbeek,,waterway,Rijkswaterstaat,,,,,,,0,0,5.62369,51.51532
+BR-NL-007000,Beeksebrug 51F-102-01 (Dummy),NL414,Laarbeek,,waterway,Rijkswaterstaat,,,,,,,4,0,5.64216,51.52932
+BR-NL-007001,Brug Bosschdijk (west),NL414,Best,,waterway,Rijkswaterstaat,,,,,,,4,0,5.41608,51.50043
+BR-NL-007002,Brug in de Bakelsedijk Helmond,NL414,Helmond,,waterway,,,,,,,,0,0,5.68403,51.48619
+BR-NL-007003,Brug in de Venuslaan Helmond,NL414,Helmond,,waterway,,,,,,,,0,0,5.67716,51.49726
+BR-NL-007004,Brug Stad van gerwen,NL414,Son en Breugel,,waterway,Rijkswaterstaat,,,,,,,1,0,5.53849,51.50939
+BR-NL-007005,Fietsbrug over benedenhoofd sluis Helmond,NL414,Helmond,,waterway,,,,,,,,0,0,5.69357,51.4671
+BR-NL-007006,Brug over benedenhoofd Sluis 8,NL414,Helmond,,waterway,,,,,,,,3,0,5.66254,51.46604
+BR-NL-007007,Brug sluis 13,NL414,Someren,,waterway,Rijkswaterstaat,,,,,,,1,0,5.74662,51.33071
+BR-NL-007008,Heuvelsebrug,NL414,Laarbeek,,waterway,,,,,,,,0,0,5.66158,51.51262
+BR-NL-007009,Anthony Fokkerbrug,NL414,Eindhoven,,waterway,,,,,,,,1,0,5.40259,51.45722
+BR-NL-007010,Brug in de Rembrandtlaan Helmond,NL414,Helmond,,waterway,,,,,,,,1,0,5.68204,51.48968
+BR-NL-007011,Brug in de Anthony Fokkerweg Eindhoven,NL414,Eindhoven,,waterway,,,,,,,,1,0,5.40248,51.45729
+BR-NL-007012,Brug Someren,NL414,Someren,,waterway,,,,,,,,0,0,5.72539,51.39677
+BR-NL-007013,Brug Hooijdonk,NL414,Son en Breugel,,waterway,Rijkswaterstaat,,,,,,,3,0,5.50981,51.5067
+BR-NL-007014,Batabrug,NL414,Best,,waterway,,,,,,,,5,2,5.39744,51.49382
+BR-NL-007015,Brug in de Dillenburgstraat Eindhoven,NL414,Eindhoven,,waterway,,,,,,,,1,0,5.43999,51.43472
+BR-NL-007016,Donksebrug,NL414,Laarbeek,,waterway,Rijkswaterstaat,,,,,,,5,0,5.63079,51.53982
+BR-NL-007017,Miekoeksebrug,NL414,Oirschot,,waterway,,,,,,,,0,0,5.3382,51.49924
+BR-NL-007018,Brug Wielput,NL414,Someren,,waterway,,,,,,,,0,0,5.74241,51.35584
+BR-NL-007019,Beatrixbrug Best,NL414,Best,,waterway,,,,,,,,4,1,5.39109,51.49112
+BR-NL-007020,Brug Oranjelaan,NL414,Laarbeek,,waterway,Rijkswaterstaat,,,,,,,2,0,5.64029,51.51869
+BR-NL-007021,Fietsbrug in de Oirschotsedijk Eindhoven,NL414,Eindhoven,,waterway,,,,,,,,1,0,5.39206,51.47105
+BR-NL-007022,Heidebrug,NL414,Best,,waterway,,,,,,,,0,0,5.38549,51.49313
+BR-NL-007023,Stönner-Meijwaardbrug,NL414,Oirschot,,waterway,,,,,,,,0,0,5.3118,51.50084
+BR-NL-007024,Brug in de Dirk Noordhoflaan,NL414,Eindhoven,,waterway,,,,,,,,0,0,5.39173,51.47796
+BR-NL-007025,Brug in de Rein Welschenlaan,NL414,Eindhoven,,waterway,,,,,,,,2,0,5.39224,51.4683
+BR-NL-007026,Aarle-Rixtelse brug,NL414,Laarbeek,,,Rijkswaterstaat,,,,,,,1,0,5.651,51.5125
+BR-NL-008098,Brug Houtens,NL414,Son en Breugel,,waterway,Rijkswaterstaat,,,,,,,0,0,5.47192,51.50462
+BR-NL-008099,Brug Heuvel,NL414,Oirschot,,waterway,Rijkswaterstaat,,,,,,,1,0,5.296,51.49992
+BR-NL-005657,Merwedebrug,NL415,Altena,,waterway,Rijkswaterstaat,1961,,,"weight limit for heavy traffic, weight limit on the cycle path",,,3,0,4.94233,51.82713
+BR-NL-007027,Tilburg west,NL415,Tilburg,58,,Rijkswaterstaat,1969,,,,,,1,0,5.04789,51.53938
+BR-NL-007028,Keizersveerbrug tunnel noord,NL415,Altena,,,Rijkswaterstaat,1976,,,,,,2,0,4.89236,51.72322
+BR-NL-007029,De langstraat,NL415,Waalwijk,59,,Rijkswaterstaat,2015,,,,,,2,0,5.0406,51.69125
+BR-NL-007030,Labbegat,NL415,Waalwijk,59,,Rijkswaterstaat,1963,,,,,2.75,1,1,5.01277,51.69432
+BR-NL-007031,Brug in de A59 Sprang-Capelle,NL415,Waalwijk,,waterway,Rijkswaterstaat,1963,,,,,,0,0,4.98384,51.69537
+BR-NL-007032,1st lt-vlieger Ernst Mollinger,NL415,Gilze en Rijen,58,,Rijkswaterstaat,1969,,,,,,1,1,4.9211,51.55331
+BR-NL-007033,Vinkenberg,NL415,Oisterwijk,58,,Rijkswaterstaat,1954,,,,,,2,0,5.17915,51.53561
+BR-NL-007035,Korporaal Kevin van de Rijdt,NL415,Tilburg,58,,Rijkswaterstaat,1969,,,,,,0,0,5.08342,51.53602
+BR-NL-007036,Emmikhovenseweg,NL415,Waalwijk,59,,Rijkswaterstaat,1958,,,,,,5,0,5.06104,51.69197
+BR-NL-007037,Drongelens kanaal,NL415,Waalwijk,,,Rijkswaterstaat,2016,,,,,3.6,1,0,5.09967,51.69595
+BR-NL-007038,Sleeuwijk west,NL415,Altena,27,,Rijkswaterstaat,1959,,,,,,1,0,4.94014,51.82086
+BR-NL-007039,Driehuizen west,NL415,Tilburg,,,Rijkswaterstaat,1969,,,,,,0,0,5.11296,51.54282
+BR-NL-007040,De Buunder oost,NL415,Tilburg,58,,Rijkswaterstaat,1969,,,,,,1,0,5.12505,51.5524
+BR-NL-007041,Wilhelminakanaal rb. noord,NL415,Tilburg,,waterway,Rijkswaterstaat,1969,,,weight limit for heavy traffic,,,3,1,5.11823,51.54682
+BR-NL-007044,De Baars Noord,NL415,Tilburg,,,Rijkswaterstaat,2000,,,,,,0,0,5.12685,51.55429
+BR-NL-007046,Hilvarenbeekseweg RW 65 zuid,NL415,Tilburg,65,,Rijkswaterstaat,1969,,,,,,3,0,5.10553,51.53768
+BR-NL-007047,De Barrier Zuid,NL415,Tilburg,58,,Rijkswaterstaat,1969,,,,,,2,0,5.06298,51.538
+BR-NL-007049,De Nieuwe Ley,NL415,Goirle,58,,Rijkswaterstaat,1969,,,,,,2,0,5.09606,51.53529
+BR-NL-007051,Reedijk,NL415,Oisterwijk,58,,Rijkswaterstaat,1957,,,,,,1,0,5.21538,51.5255
+BR-NL-007052,Nerhoven Zuid,NL415,Gilze en Rijen,58,,Rijkswaterstaat,1969,,,,,,2,0,4.9457,51.55196
+BR-NL-007055,Schoutstraat,NL415,Waalwijk,59,,Rijkswaterstaat,1963,,,,,,2,0,4.94837,51.6929
+BR-NL-007057,Palenweg oost,NL415,Altena,,,Rijkswaterstaat,1965,,,,,,0,0,4.93372,51.80624
+BR-NL-007059,Molenschot,NL415,Gilze en Rijen,58,,Rijkswaterstaat,1969,,,,,,1,1,4.89415,51.55767
+BR-NL-007060,Peereboom west,NL415,Altena,27,,Rijkswaterstaat,1967,,,,,3.2,3,1,4.89715,51.72907
+BR-NL-007061,Geffelhoek oost,NL415,Altena,27,,Rijkswaterstaat,1959,,,,,,0,0,4.92483,51.75514
+BR-NL-007064,Doornseweg oost,NL415,Altena,27,,Rijkswaterstaat,1973,,,,,,2,0,4.92775,51.77203
+BR-NL-007065,Bandijk,NL415,Altena,27,,Rijkswaterstaat,1958,,,,,2.1,0,0,4.94075,51.8225
+BR-NL-007067,Vossenberg,NL415,Tilburg,58,,Rijkswaterstaat,1969,,,,,,2,1,4.97676,51.54616
+BR-NL-007068,Spoorwegviaduct oost,NL415,Tilburg,65,,Rijkswaterstaat,1966,,,,,,0,0,5.14202,51.57019
+BR-NL-007069,Leerlooier viaduct,NL415,Waalwijk,,,Rijkswaterstaat,2015,,,,,,1,0,5.04506,51.69046
+BR-NL-007070,Hoogeind,NL415,Waalwijk,59,,Rijkswaterstaat,2016,,,,,3.6,2,1,5.09813,51.69608
+BR-NL-007072,Jachtlaan oost,NL415,Altena,,,Rijkswaterstaat,1967,,,,,,5,0,4.90812,51.73554
+BR-NL-007073,Rendierhoeve,NL415,Tilburg,65; 58,,Rijkswaterstaat,2000,,,,,,0,0,5.13079,51.55121
+BR-NL-007074,Grollegat,NL415,Tilburg,65; 58,,Rijkswaterstaat,2000,,,,,,0,0,5.12894,51.55266
+BR-NL-007077,Taxandria viaduct,NL415,Waalwijk,59,,Rijkswaterstaat,2015,,,,,,7,3,5.04877,51.69086
+BR-NL-007078,Broekstraat,NL415,Tilburg,65,,Rijkswaterstaat,1998,,,,,,0,0,5.13584,51.56162
+BR-NL-007079,Spoorlijnviaduct Tilburg noord,NL415,Tilburg,,,Rijkswaterstaat,1969,,,,,,1,0,5.03328,51.53994
+BR-NL-007081,Eerste luitenant Tom Krist,NL415,Tilburg,65,,Rijkswaterstaat,1965,,,,,,0,0,5.14578,51.57599
+BR-NL-007083,Gilze Zuid,NL415,Gilze en Rijen,,,Rijkswaterstaat,1969,,,,,,7,0,4.95326,51.55134
+BR-NL-007085,De Tol,NL415,Altena,27,,Rijkswaterstaat,1973,,,,,,0,0,4.93144,51.80072
+BR-NL-007087,Trappistenbrug,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,1,1,5.11852,51.54601
+BR-NL-007088,Baksven,NL415,Tilburg,58,,Rijkswaterstaat,2000,,,,,3.6,0,0,5.12926,51.55389
+BR-NL-007089,Zevenbansche Boezem west,NL415,Altena,27,,Rijkswaterstaat,1959,,,,,,2,0,4.93219,51.80298
+BR-NL-007093,Viaduct Kerkeind 1966,NL415,Oisterwijk,58,,Rijkswaterstaat,1965,,,closed to exceptional heavy transport,,,0,0,5.1481,51.54659
+BR-NL-007094,Moerenburg,NL415,Tilburg,65,,Rijkswaterstaat,2000,,,,,3.6,0,0,5.1279,51.55347
+BR-NL-007096,Oisterwijksebaan zuid,NL415,Tilburg,65,,Rijkswaterstaat,1967,,,,,,2,0,5.14062,51.56796
+BR-NL-007098,Melkvonder viaduct,NL415,Waalwijk,59,,Rijkswaterstaat,2015,,,,,,1,0,5.04132,51.69019
+BR-NL-007106,Brug Heikantsebaan,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,1,0,5.09652,51.5742
+BR-NL-007107,Fietsbrug De Oversteek,NL415,Dongen,,waterway,,,,,,,,0,0,4.9381,51.61812
+BR-NL-007108,Brug Enschotsestraat,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,0,0,5.10439,51.5677
+BR-NL-007109,Brug Burgemeester Baron van Voorst tot Voorstweg,NL415,Tilburg,,waterway,,,,,,,3.6,1,0,5.02788,51.58307
+BR-NL-007110,Brug over benedenhoofd Spieringsluis,NL415,Altena,,waterway,,,,,,30.0,,0,0,4.76257,51.77849
+BR-NL-007111,Brug over binnenhoofd Biesboschsluis,NL415,Altena,,waterway,,,,,,60.0,,0,0,4.8766,51.80398
+BR-NL-007112,Brug in de Midden-Brabantweg (N261) Tilburg,NL415,Tilburg,,waterway,,,,,,,,0,0,5.06618,51.57862
+BR-NL-007113,Brug Quirijnstoklaan,NL415,Tilburg,,waterway,,,,,,,,1,0,5.09072,51.57815
+BR-NL-007114,Brug Oisterwijksebaan,NL415,Tilburg,,waterway,,,,,,,,0,0,5.11118,51.55854
+BR-NL-007115,Brug Waalstraat,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,1,0,5.0767,51.5781
+BR-NL-007116,Prinsenhoevenbrug,NL415,Tilburg,,waterway,,,,,,,,0,0,5.10378,51.55412
+BR-NL-007117,Brug over bovenhoofd Wilhelminasluis Andel,NL415,Altena,,waterway,,,,,,,,0,0,5.04904,51.79368
+BR-NL-007118,Spoorbrug Tilburg,NL415,Tilburg,,waterway,,,,,,,,1,0,5.10899,51.56225
+BR-NL-007119,Brug Holenakker,NL415,Hilvarenbeek,,waterway,Rijkswaterstaat,,,,,30.0,,0,0,5.16249,51.51131
+BR-NL-007120,Abraham Kampbrug,NL415,Waalwijk,,waterway,,,,,,,,0,0,4.94845,51.70619
+BR-NL-007121,Reeshofbrug,NL415,Tilburg,,waterway,,,,,,,3.6,1,0,5.02776,51.58311
+BR-NL-007122,Brug de Kromme Nol Wijk en Aalburg,NL415,Zaltbommel,,waterway,,,,,,,,0,0,5.12572,51.74214
+BR-NL-007123,Brug in de Dongenseweg Tilburg,NL415,Tilburg,,waterway,,,,,,,,0,0,5.04468,51.58102
+BR-NL-007124,Rijensebrug,NL415,Dongen,,waterway,,,,,,,,0,0,4.91609,51.62273
+BR-NL-007125,Brug Oude Maasje,NL415,Waalwijk,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,27.0,,0,0,4.98418,51.71059
+BR-NL-007126,Brug in de Gelrebaan,NL415,Tilburg,,waterway,,,,,,,,1,0,5.10074,51.57075
+BR-NL-007127,Vaartdijkbrug,NL415,Tilburg,,waterway,,,,,,,,0,0,4.95058,51.61231
+BR-NL-007128,Fietsbrug in de spoordijk Tilburg,NL415,Tilburg,,waterway,,,,,,,,1,0,5.10907,51.56212
+BR-NL-007129,Brug Lijnsheike,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,4,0,5.08464,51.57892
+BR-NL-007130,Fiets-/voetgangersbrug Medemblikpad,NL415,Tilburg,,waterway,,,,,,,,0,0,5.00162,51.59297
+BR-NL-007131,Brug Biesthoutakker,NL415,Hilvarenbeek,,waterway,Rijkswaterstaat,,,,,,,1,0,5.14949,51.5183
+BR-NL-007132,Brug in de Ringbaan-Oost Tilburg,NL415,Tilburg,,waterway,,,,,,,3.6,0,0,5.10621,51.55503
+BR-NL-007133,Fiets-/voetgangersbrug Poseidonpad Tilburg,NL415,Tilburg,,waterway,,,,,,,,0,0,5.0151,51.58783
+BR-NL-007134,Brug Bosscheweg,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,3,0,5.10834,51.5633
+BR-NL-007135,Brug over buitenhoofd Waalwijk,NL415,Waalwijk,,waterway,,,,,,,,0,0,5.05691,51.70758
+BR-NL-007136,Brug in oude rijksweg Tilburg - Eindhoven,NL415,Tilburg,,waterway,,,,,,,3.6,0,0,5.11462,51.55277
+BR-NL-007137,Brug Dr. Deelenlaan,NL415,Tilburg,,waterway,Rijkswaterstaat,,,,,,,1,0,5.06411,51.57888
+BR-NL-007138,Brug Haghorst,NL415,Hilvarenbeek,,waterway,Rijkswaterstaat,,,,,,,0,0,5.20649,51.49839
+BR-NL-007139,Brug Burgemeester Letschertweg,NL415,Tilburg,,waterway,,,,,,,,0,0,4.97709,51.60224
+BR-NL-007140,Voldijkpadbrug,NL415,Tilburg,,waterway,,,,,,,,1,0,4.98985,51.59744
+BR-NL-007141,Den Ophefbrug,NL415,Tilburg,,waterway,,,,,,,,0,0,5.10002,51.55284
+BR-NL-007142,Eco brug Burgemeester Letschertweg,NL415,Tilburg,,waterway,,,,,,,,0,0,4.97693,51.60228
+BR-NL-007143,Brug benedenhoofd Sluis III,NL415,Tilburg,,waterway,,,,,,,3.6,0,0,5.03321,51.5819
+BR-NL-007144,Brug Besoyen,NL415,Waalwijk,,,Rijkswaterstaat,,,,closed to road traffic,,,0,0,5.0541,51.7078
+BR-NL-007145,Brug Ooievaar,NL415,Altena,,,Rijkswaterstaat,,,,,,,0,0,4.7747,51.7861
+BR-NL-007146,Wolput,NL416,Heusden,59,,Rijkswaterstaat,2007,,,,,,2,0,5.19466,51.69496
+BR-NL-007148,Duinsche hoef,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2005,,,,,,2,1,5.40453,51.71279
+BR-NL-007149,Den Hoan,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2006,,,,,,3,1,5.46643,51.72647
+BR-NL-007150,Stenenkamer zuid,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2005,,,,,,1,0,5.36262,51.7025
+BR-NL-007151,Maliskamp,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2005,,,,,,4,0,5.38154,51.70895
+BR-NL-007153,Schaapskooi noord,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2006,,,,,,0,0,5.44043,51.71932
+BR-NL-007154,Schaapskooi zuid,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2006,,,,,,0,0,5.44061,51.719
+BR-NL-007155,Vorssel oost,NL416,Bernheze,50,,Rijkswaterstaat,2005,,,,,,1,0,5.57236,51.726
+BR-NL-007157,Esschestroom west,NL416,Boxtel,2,,Rijkswaterstaat,1965,,,,,,0,0,5.31163,51.63353
+BR-NL-007158,Muyserick voetgangersbrug,NL416,Vught,2,,Rijkswaterstaat,1988,,,,,,1,0,5.30256,51.65876
+BR-NL-007159,Dommelbrug zuid,NL416,Vught,,,Rijkswaterstaat,1966,,,,,,2,0,5.30386,51.6671
+BR-NL-007161,Spoortunnel Vught,NL416,Vught,65,,Rijkswaterstaat,1960,,,,,,4,0,5.29116,51.66028
+BR-NL-007162,Ganzepas noord,NL416,Oss,50,,Rijkswaterstaat,1973,,,,,,2,1,5.65658,51.78955
+BR-NL-007163,Maaspoort West,NL416,Land van Cuijk,73,,Rijkswaterstaat,1982,,,,,,1,0,5.85009,51.73058
+BR-NL-007164,Kalkhof,NL416,Land van Cuijk,73,,Rijkswaterstaat,1982,,,,,,0,0,5.86968,51.71664
+BR-NL-007165,Diezebrug in de A59 Engelen,NL416,'s-Hertogenbosch,59,waterway,Rijkswaterstaat,1974,,,,,,0,0,5.27634,51.71476
+BR-NL-007166,De Knokert west,NL416,Meierijstad,50,,Rijkswaterstaat,2002,,,,,,2,0,5.50736,51.62763
+BR-NL-007167,Erwenpas,NL416,Oss,50,,Rijkswaterstaat,1973,,,,,,4,0,5.64421,51.78394
+BR-NL-007168,Aa Brug,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2010,,,,,,1,0,5.35091,51.69351
+BR-NL-007169,Nijnsel,NL416,Meierijstad,50,,Rijkswaterstaat,2004,,,,,,3,0,5.47784,51.55351
+BR-NL-007170,President J. F. Kennedy,NL416,Heusden,59,,Rijkswaterstaat,1960,,,,,,0,0,5.21936,51.69155
+BR-NL-007171,Noorderbaan,NL416,Bernheze,50,,Rijkswaterstaat,2004,,,,,,1,0,5.56892,51.71527
+BR-NL-007172,Osseweg zuid,NL416,Bernheze,59,,Rijkswaterstaat,1971,,,,,,5,0,5.53394,51.73993
+BR-NL-007173,Den Oorsprong oost,NL416,Boxtel,2,,Rijkswaterstaat,1994,,,,,,0,0,5.35619,51.57774
+BR-NL-007174,Rietvelden zuid,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,1974,,,,,,5,0,5.26266,51.70875
+BR-NL-007175,Leigraaf noord,NL416,Maashorst,50,,Rijkswaterstaat,2002,,,,4.8,,2,0,5.59457,51.64811
+BR-NL-007176,Schraalzand,NL416,Land van Cuijk,73,,Rijkswaterstaat,1994,,,,,,1,0,5.92843,51.6272
+BR-NL-007177,Lactaria-Stevensbeek,NL416,Land van Cuijk,73,,Rijkswaterstaat,1994,,,,,,0,0,5.93987,51.61284
+BR-NL-007178,Spoordijk oost,NL416,Meierijstad,50,,Rijkswaterstaat,2002,,,,,,0,0,5.50432,51.61165
+BR-NL-007179,Brug,NL416,'s-Hertogenbosch,,,Rijkswaterstaat,2001,,,,,,0,0,5.27191,51.71387
+BR-NL-007180,D'Eerd oost,NL416,Meierijstad,50,,Rijkswaterstaat,2002,,,,,,0,0,5.51149,51.60238
+BR-NL-007181,Ouderijksweg,NL416,Oss,50,,Rijkswaterstaat,2006,,,,,,3,1,5.57636,51.73219
+BR-NL-007182,Graafsebaan,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2010,,,,,,4,0,5.35074,51.7018
+BR-NL-007183,Bokkelaere verdiepte weg,NL416,'s-Hertogenbosch,,,Rijkswaterstaat,1975,,,,,,2,0,5.30823,51.7195
+BR-NL-007184,Maasbrug - Noord,NL416,Land van Cuijk,,waterway,Rijkswaterstaat,1982,,,,,,0,0,5.96188,51.66353
+BR-NL-007185,Varkenshoek,NL416,'s-Hertogenbosch,,waterway,Rijkswaterstaat,2010,,,,,,0,0,5.35807,51.69992
+BR-NL-007188,Lange del,NL416,Maashorst,59,,Rijkswaterstaat,,,,,,,2,0,5.57908,51.73715
+BR-NL-007190,Hoogstraat zuid,NL416,Maashorst,50,,Rijkswaterstaat,2002,,,,,,0,0,5.58811,51.64492
+BR-NL-007191,Vlijmen Oost,NL416,Heusden,,,Rijkswaterstaat,1960,,,,,,1,0,5.22929,51.69368
+BR-NL-007193,Moleneind,NL416,Maashorst,,,Rijkswaterstaat,2002,,,,,,1,0,5.60058,51.65712
+BR-NL-007194,De Graaf,NL416,Land van Cuijk,73,,Rijkswaterstaat,1983,,,,,,1,0,5.88854,51.69171
+BR-NL-007195,Hedelseweg west,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,1974,,,,,,2,0,5.28838,51.71677
+BR-NL-007197,De Dekker,NL416,Heusden,,,Rijkswaterstaat,1970,,,,,,1,0,5.16324,51.69854
+BR-NL-007198,Groenewoud oost,NL416,Maashorst,50,,Rijkswaterstaat,2002,,,,,,1,0,5.59895,51.65234
+BR-NL-007200,Hertogswetering oost,NL416,,50,,Rijkswaterstaat,1973,,,,,,2,0,5.63603,51.77874
+BR-NL-007201,Den Dubbelen oost,NL416,Meierijstad,,,Rijkswaterstaat,2002,,,,,,0,0,5.50943,51.60637
+BR-NL-007202,Spoorwegviaduct west,NL416,Boxtel,2,,Rijkswaterstaat,2013,,,,,,0,0,5.35616,51.58029
+BR-NL-007205,Spoorkruising Den Bosch,NL416,'s-Hertogenbosch,,,Rijkswaterstaat,2010,,,,,,1,0,5.34639,51.70814
+BR-NL-007206,Pannenhoefse brug oost,NL416,Meierijstad,,,Rijkswaterstaat,2003,,,,,,0,0,5.47421,51.56505
+BR-NL-007208,De Heer Zuid,NL416,Land van Cuijk,77,,Rijkswaterstaat,1982,,,,,,0,0,5.9523,51.66274
+BR-NL-007209,Hostert,NL416,Land van Cuijk,73,,Rijkswaterstaat,1982,,,,,,1,0,5.84007,51.75121
+BR-NL-007210,Kijkuit,NL416,Land van Cuijk,73,,Rijkswaterstaat,1983,,,,,,1,0,5.89352,51.68153
+BR-NL-007211,Het Hoog,NL416,Heusden,,,Rijkswaterstaat,1970,,,,,,0,0,5.16605,51.69838
+BR-NL-007212,De Dommel I west,NL416,Boxtel,2,,Rijkswaterstaat,2012,,,,,,0,0,5.33427,51.60243
+BR-NL-007215,Den Bosch west,NL416,Heusden,,,Rijkswaterstaat,1974,,,,,,0,0,5.24608,51.69726
+BR-NL-007216,Bosscheveldbrug,NL416,'s-Hertogenbosch,2,waterway,Rijkswaterstaat,2010,,,,,,1,0,5.34775,51.68389
+BR-NL-007218,De Loo west,NL416,Bernheze,,,Rijkswaterstaat,2006,,,,,,0,0,5.57279,51.70543
+BR-NL-007219,Heikant West,NL416,,73,,Rijkswaterstaat,1993,,,,,,0,0,5.93503,51.61702
+BR-NL-007220,Menzel west,NL416,Bernheze,50,,Rijkswaterstaat,1990,,,,,,1,0,5.57677,51.69488
+BR-NL-007221,Harendonkseweg zuid,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,2010,,,,,,0,0,5.31496,51.72066
+BR-NL-007222,Abenhoefweg West,NL416,Meierijstad,50,,Rijkswaterstaat,2002,,,,,,1,0,5.51153,51.59847
+BR-NL-007223,Blokken,NL416,Land van Cuijk,77,,Rijkswaterstaat,1984,,,,,,0,0,5.94267,51.66197
+BR-NL-007224,Maasdijk west,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2010,,,,,,1,0,5.30759,51.73584
+BR-NL-007226,Fietstunnel,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2017,,,,,,5,0,5.34557,51.68492
+BR-NL-007227,Taalstraat noord,NL416,Vught,65,,Rijkswaterstaat,1962,,,,,3.7,2,0,5.29625,51.66383
+BR-NL-007228,Zwanenburg zuid,NL416,,,,Rijkswaterstaat,2002,,,,,,0,0,5.51734,51.63172
+BR-NL-007230,Maurick noord,NL416,Vught,65; 2,,Rijkswaterstaat,1963,,,,,,2,0,5.30033,51.66559
+BR-NL-007233,Dassenburcht,NL416,Oss,50,,Rijkswaterstaat,1973,,,,,,0,0,5.62492,51.75692
+BR-NL-007234,Petershoek,NL416,Boxtel,2,,Rijkswaterstaat,1993,,,,,,0,0,5.34217,51.59639
+BR-NL-007236,De Zandvang,NL416,'s-Hertogenbosch,2; 59,,Rijkswaterstaat,2010,,,,,,3,0,5.35203,51.69816
+BR-NL-007237,Brug in de A73 Cuijk,NL416,Land van Cuijk,73,waterway,Rijkswaterstaat,1978,,,,,,0,0,5.8392,51.7547
+BR-NL-007238,Taxandriatunnel,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2010,,,,,,0,0,5.32014,51.72656
+BR-NL-007239,Wolfshoek,NL416,Heusden,59,,Rijkswaterstaat,1965,,,,,,1,0,5.14781,51.69644
+BR-NL-007240,Het Spiek West,NL416,Land van Cuijk,73; 77,,Rijkswaterstaat,1984,,,,,,0,0,5.90183,51.66687
+BR-NL-007241,Maashorst,NL416,Maashorst,50,,Rijkswaterstaat,2004,,,,,,1,0,5.59546,51.68054
+BR-NL-007242,Heinis zuid,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2010,,,,,,1,0,5.3376,51.71643
+BR-NL-007243,Striks West,NL416,Maashorst,50,,Rijkswaterstaat,2003,,,,,,1,0,5.59987,51.67041
+BR-NL-007246,Everse,NL416,Meierijstad,50,,Rijkswaterstaat,2003,,,,,,1,0,5.47894,51.57085
+BR-NL-007248,De Voordt,NL416,Land van Cuijk,77,,Rijkswaterstaat,1983,,,,,,0,0,5.9205,51.66419
+BR-NL-007251,'t Ven,NL416,Meierijstad,50,,Rijkswaterstaat,2002,,,,,,0,0,5.54753,51.63462
+BR-NL-007252,Breemhaer,NL416,Maashorst,50,,Rijkswaterstaat,1973,,,,,,2,0,5.60869,51.74733
+BR-NL-007254,Spoorweg 's-Hertogenbosch gem.,NL416,'s-Hertogenbosch,59,,,1972,,,,,,1,0,5.29015,51.71701
+BR-NL-007255,Burgemeester Schweitzer Tunnel,NL416,Heusden,59,,Rijkswaterstaat,1962,,,,,,0,0,5.20486,51.69323
+BR-NL-007256,Paalgraven noord,NL416,Oss,59; 50,,Rijkswaterstaat,1973,,,,,,0,0,5.57146,51.73338
+BR-NL-007257,De Groene Steeg,NL416,'s-Hertogenbosch,,,Rijkswaterstaat,2010,,,,,,9,0,5.32352,51.72462
+BR-NL-007258,Hoogeind,NL416,Land van Cuijk,73,,Rijkswaterstaat,1984,,,,,,0,0,5.90738,51.65854
+BR-NL-007260,Broekhoek zuid,NL416,Bernheze,59,,Rijkswaterstaat,1971,,,,,,0,0,5.50948,51.73711
+BR-NL-007261,Birgitta,NL416,'s-Hertogenbosch,,,Rijkswaterstaat,2010,,,,,,4,0,5.35189,51.69884
+BR-NL-007263,Het Broek,NL416,Oss,50,,Rijkswaterstaat,1973,,,,,,1,0,5.63111,51.77047
+BR-NL-007266,Liempdse Barrier,NL416,Boxtel,2,,Rijkswaterstaat,1993,,,,,,1,0,5.35911,51.55761
+BR-NL-007268,Koevering,NL416,Meierijstad,50,,Rijkswaterstaat,2003,,,,,,0,0,5.49246,51.58067
+BR-NL-007269,Pettelaar,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2010,,,,,,4,0,5.32826,51.67396
+BR-NL-007271,Dommelbrug zuid,NL416,Sint-Michielsgestel,,,Rijkswaterstaat,1988,,,,,,2,0,5.30464,51.66583
+BR-NL-007273,Schijndelsedijk oost,NL416,Meierijstad,,,Rijkswaterstaat,2002,,,,,,2,0,5.50216,51.61538
+BR-NL-007275,Holthees,NL416,Land van Cuijk,73,,Rijkswaterstaat,1994,,,,,,0,0,5.99056,51.57324
+BR-NL-007278,Groeningen,NL416,Land van Cuijk,73,,Rijkswaterstaat,1994,,,,,,0,0,5.9686,51.59937
+BR-NL-007279,"Drunen west, Ecotunnel",NL416,Heusden,59,,Rijkswaterstaat,2005,,,,,,0,0,5.11084,51.69298
+BR-NL-007281,Heytrack,NL416,Land van Cuijk,73,,Rijkswaterstaat,1982,,,,,,0,0,5.88004,51.70107
+BR-NL-007287,Glorieuxlaan,NL416,Vught,2,,Rijkswaterstaat,1988,,,,,,1,0,5.30562,51.65048
+BR-NL-007288,Julian J. Ewellbrug,NL416,Meierijstad,,waterway,Rijkswaterstaat,1998,,,,,,2,0,5.50321,51.62334
+BR-NL-007292,Sld der 1e kl Adzin Chadli,NL416,Maashorst,50,,Rijkswaterstaat,2002,,,,,,1,0,5.58925,51.68478
+BR-NL-007295,Elshoutseweg,NL416,Heusden,59,,Rijkswaterstaat,1965,,,,,,0,0,5.1344,51.69445
+BR-NL-007299,Middegaal,NL416,Bernheze,50,,Rijkswaterstaat,2002,,,,,,0,0,5.52442,51.63241
+BR-NL-007300,Heidijk,NL416,Heusden,59,,Rijkswaterstaat,1960,,,,,,6,0,5.2258,51.69248
+BR-NL-007302,Kpt-vl Michael Donkervoort,NL416,Meierijstad,50,,Rijkswaterstaat,2002,,,,,,3,0,5.56784,51.6378
+BR-NL-007303,Vortum-Mullem,NL416,Land van Cuijk,73,,Rijkswaterstaat,1994,,,,,,1,1,5.94996,51.60816
+BR-NL-007304,Schaapsdijk,NL416,Maashorst,,,Rijkswaterstaat,2002,,,,,,0,0,5.59979,51.6657
+BR-NL-007307,"""t Ven""",NL416,Land van Cuijk,,,Rijkswaterstaat,1983,,,,,,0,0,5.9229,51.66366
+BR-NL-007310,Hambaken west,NL416,'s-Hertogenbosch,59,,Rijkswaterstaat,1974,,,,,,6,0,5.29612,51.71783
+BR-NL-007317,Dommelstraat,NL416,Oss,59,,Rijkswaterstaat,1971,,,,,,0,0,5.52398,51.73954
+BR-NL-007319,Vierlingsbeek,NL416,Land van Cuijk,73,,Rijkswaterstaat,1994,,,,,,2,0,5.97966,51.5853
+BR-NL-007321,Sint Charles,NL416,Boxtel,2,,Rijkswaterstaat,1993,,,,,,0,0,5.31766,51.61579
+BR-NL-007323,Brug,NL416,Meierijstad,,,Rijkswaterstaat,,,,,,,0,0,5.50288,51.6209
+BR-NL-007326,Magusanus,NL416,'s-Hertogenbosch,59; 2,,Rijkswaterstaat,2010,,,,,,2,1,5.32691,51.72281
+BR-NL-007331,Zevenbergen,NL416,Bernheze,,,Rijkswaterstaat,2006,,,,,,0,0,5.57481,51.72987
+BR-NL-007334,Lage Heide,NL416,Maashorst,50,,Rijkswaterstaat,1973,,,,,,0,0,5.5914,51.74386
+BR-NL-007335,Mauricktunnel,NL416,Vught,,,Rijkswaterstaat,2012,,,,,,0,0,5.30289,51.66338
+BR-NL-007337,Fiets- voetbrug gem. Den Bosch,NL416,'s-Hertogenbosch,59,,municipality,1989,,,,,,1,0,5.25166,51.69997
+BR-NL-007338,Hardwegbrug,NL416,Land van Cuijk,,waterway,,,,,,,,0,0,5.82758,51.75342
+BR-NL-007339,Voetgangersbrug over stuw Lith,NL416,Oss,,waterway,,,,,,,,0,0,5.45388,51.81
+BR-NL-007340,Keersluisbrug Heumen,NL416,Land van Cuijk,,waterway,,,,,,,,0,0,5.84476,51.75488
+BR-NL-007341,Den Dungensebrug,NL416,'s-Hertogenbosch,,waterway,,,,,,4.0,,0,0,5.36794,51.68087
+BR-NL-007342,Heusdensebrug,NL416,Heusden,,waterway,,,,,,,,0,0,5.11828,51.73575
+BR-NL-007343,Diezebrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,1,0,5.30132,51.6958
+BR-NL-007344,Trierbrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.29156,51.70251
+BR-NL-007345,Sint-Anthoniebrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,2,1,5.31683,51.68831
+BR-NL-007346,Hinthamerbrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,2,0,5.31496,51.68874
+BR-NL-007347,Brug Macharen,NL416,Oss,,waterway,,,,,,12.0,,1,0,5.54807,51.80295
+BR-NL-007348,Burgemeester Lambooybrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,2.7,4,0,5.32461,51.68716
+BR-NL-007349,Brug over bovenhoofd Henriettesluis,NL416,'s-Hertogenbosch,,waterway,,,,,,,,1,0,5.25958,51.72944
+BR-NL-007350,Erpsebrug,NL416,Meierijstad,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,6,1,5.5751,51.58538
+BR-NL-007351,Voetgangersbrug Georgia Pacific,NL416,Land van Cuijk,,waterway,,,,,,,,0,0,5.85843,51.7528
+BR-NL-007354,Robert A. Ballardbrug,NL416,Meierijstad,,waterway,,,,,,,,0,0,5.51608,51.61678
+BR-NL-007356,Maasbrug (Moasbrögk),NL416,Gennep,,waterway,,,,,,,,0,0,5.95861,51.69317
+BR-NL-007357,Spoorbrug 's-Hertogenbosch (Gerkanaliseerde Dieze),NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.29726,51.69854
+BR-NL-007358,Industriehavenbrug 's-Hertogenbosch,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.28084,51.70411
+BR-NL-007359,Kasterenbrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,5,0,5.30828,51.69162
+BR-NL-007360,Milrooisebrug,NL416,Sint-Michielsgestel,,waterway,,,,,,,,0,0,5.4101,51.65769
+BR-NL-007361,Orthenbrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,2,0,5.30399,51.69351
+BR-NL-007362,Maxwell Taylerbrug,NL416,Meierijstad,,waterway,,,,,,,,3,0,5.53247,51.60817
+BR-NL-007363,Brug in de N266 Veghel,NL416,Meierijstad,,waterway,,,,,,,,0,0,5.5229,51.61366
+BR-NL-007364,Harry Kinnardbrug,NL416,Bernheze,,waterway,,,,,,,,2,0,5.46604,51.64303
+BR-NL-007365,Spoorbrug 's Hertogenbosch,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.29704,51.69862
+BR-NL-007366,Spoorbrug 's Hertogenbosch (gekanaliseerde Dieze),NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.29747,51.69847
+BR-NL-007367,Spoorbrug Rosmalen,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.35062,51.70946
+BR-NL-007368,Nijvelaar,NL416,'s-Hertogenbosch,,waterway,Rijkswaterstaat,,,,,,,0,0,5.37266,51.68147
+BR-NL-007369,Zomerdijk,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.34333,51.7185
+BR-NL-007370,Lunerkooi,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.33983,51.72708
+BR-NL-007371,Lang Hei,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.35056,51.7096
+BR-NL-007372,Brug Heerenbeek,NL416,'s-Hertogenbosch,,waterway,Rijkswaterstaat,,,,,,,0,0,5.35561,51.70328
+BR-NL-007373,Drieborcht brug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.36948,51.68423
+BR-NL-007374,Schuitegat,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.33413,51.73878
+BR-NL-007375,Bluumkesbrug,NL416,Sint-Michielsgestel,,waterway,,,,,,,,0,0,5.38906,51.67076
+BR-NL-007376,The Royal Welshbrug,NL416,'s-Hertogenbosch,,waterway,,,,,,,,0,0,5.29676,51.69873
+BR-NL-008100,Fietstunnel,NL416,'s-Hertogenbosch,2,,Rijkswaterstaat,2017,,,,,,5,0,5.3452,51.68498

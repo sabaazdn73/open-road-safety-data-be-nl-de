@@ -1,0 +1,797 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-036728,Brücke über die GVS Lichtenau - Hundshübel,DED42,"Stützengrün, OT Hundshübel",B169,G,2011,10.9,18.0,steel,,2.2,2022,I,0,0,9,12.57456,50.55181
+BR-DE-036729,Brücke über das Rohrbachtal,DED42,"Stützengrün, OT Hundshübel",B169,WiWeg.,2011,48.7,11.5,prestressed concrete,,2.4,2022,I,0,0,9,12.58084,50.55197
+BR-DE-036730,Brücke über den Muldentalradweg,DED42,"Eibenstock, OT Wolfsgrün",B283,Radweg,2023,3.6,16.2,reinforced concrete,,1.7,2024,I,1,0,9,12.6146,50.51925
+BR-DE-036731,Brücke über die Zwickauer Mulde (Schillerbrücke),DED42,"Aue-Bad Schlema, OT Aue",B101,,2003,41.6,14.8,reinforced concrete,,2.3,2020,II,7,0,9,12.69964,50.58943
+BR-DE-036732,Brücke über die Zwickauer Mulde (Schieckbrücke)/Betongewölbe an der Unterstromseite,DED42,"Aue-Bad Schlema, OT Aue",B101,,1989,26.2,2.4,reinforced concrete,restriction for heavy traffic,2.8,2019,III,15,0,9,12.70009,50.5868
+BR-DE-036733,"Brücke über Schwarzwasser, Graben und Parkfläche",DED42,"Aue-Bad Schlema, OT Aue",B101,,1902,51.4,11.0,stone,restriction for heavy traffic,2.8,2022,I,0,0,9,12.70239,50.58858
+BR-DE-036734,Brücke an der Roten Kirche über den Rad/Gehweg,DED42,"Aue-Bad Schlema, OT Aue",B101,G+R,1900,9.8,28.1,stone,,2.5,2019,II,12,0,9,12.7048,50.58561
+BR-DE-036735,Brücke über den Brückelsbach,DED42,"Lauter-Bernsbach, OT Lauter",B101,,1920,2.6,7.2,reinforced concrete,restriction for heavy traffic,2.4,2023,II,4,0,9,12.73453,50.55871
+BR-DE-036736,Brücke über den Griesbach,DED42,"Lauter-Bernsbach, OT Lauter",B101,,2010,3.0,38.5,steel,,2.2,2022,I,3,0,9,12.74843,50.55764
+BR-DE-036737,Brücke über den Nixbach,DED42,Schwarzenberg,B101,,1920,2.4,18.2,reinforced concrete,,2.3,2020,II,5,0,9,12.77252,50.54846
+BR-DE-036738,Brücke Bw 6 über das Schwarzwasser,DED42,Schwarzenberg,B101,,2005,17.1,12.0,reinforced concrete,,2.3,2022,I,1,0,9,12.79259,50.5452
+BR-DE-036739,Brücke über das Pöhlwasser,DED42,"Schwarzenberg, OT Grünstädtel",B101,,1975,11.1,13.9,reinforced concrete,,2.8,2021,II,0,0,9,12.81935,50.52871
+BR-DE-036740,Bahnhofsbrücke Aue/Bahnhofsbrücke Aue Achse 1 bis 7,DED42,"Aue-Bad Schlema, OT Aue",B169,K 9115,1995,185.5,11.8,reinforced concrete,,3.0,2023,II,2,0,9,12.69842,50.59043
+BR-DE-036741,Brücke Bw 3 über den Dorfbach,DED42,Bockau,B283,,2018,6.9,39.1,steel,,1.4,2024,I,1,0,9,12.6708,50.54711
+BR-DE-036742,Brücke über die Zw. Mulde (Neue Rechenhausbrücke),DED42,Bockau,B283,Gehweg,2018,85.3,11.8,prestressed concrete,,2.2,2024,I,1,0,9,12.669,50.5468
+BR-DE-036743,Brücke über die S 255,DED42,"Aue-Bad Schlema, OT Aue",B101,S 255,1999,13.0,16.2,reinforced concrete,,2.4,2022,II,3,0,9,12.71799,50.5755
+BR-DE-036744,Brücke über die Zschopau,DED42,Schlettau,B101,,1984,12.0,11.8,prestressed concrete,,2.8,2022,III,5,0,9,12.95393,50.56031
+BR-DE-036745,Brücke über die DB-Regionetz Erzgebirgsbahn,DED42,Annaberg-Buchholz,B101,,1968,8.1,11.2,reinforced concrete,,3.3,2019,III,10,0,9,12.99693,50.57078
+BR-DE-036746,Talbrücke Markersbach,DED42,"Raschau-Markersbach, OT Markersbach",B101,G,2010,320.0,11.5,composite steel and concrete,,2.3,2021,I,0,0,9,12.86663,50.53343
+BR-DE-036747,Überführung der Gemeindestraße (Milchstraße),DED42,"Raschau-Markersbach, OT Markersbach",,B 101,2006,26.4,4.5,reinforced concrete,,1.8,2019,,0,0,9,12.87314,50.53708
+BR-DE-036748,Brücke Bw 4 über das Bahngleis,DED42,Königswalde,B95,,2013,7.2,13.3,stone,,2.2,2024,II,1,0,9,13.0238,50.53704
+BR-DE-036749,Brücke über die Jöhstädter Straße,DED42,"Annaberg-Buchholz, OT Kleinrückerswalde",B95,G,2001,49.6,11.5,prestressed concrete,,2.5,2024,II,1,0,9,13.01264,50.56714
+BR-DE-036750,Brücke über die Sehma,DED42,Annaberg-Buchholz,B101,,2003,25.7,10.5,stone,,2.5,2020,II,5,0,9,12.9988,50.56016
+BR-DE-036751,Brücke über den Zeuggraben,DED42,"Marienberg, OT Reitzenhain",B174,,2000,3.7,15.0,reinforced concrete,,2.0,2024,II,0,0,9,13.18579,50.58749
+BR-DE-036752,Brücke über das Dreibächel,DED42,"Marienberg, OT Reitzenhain",B174,,2000,2.3,33.2,steel,,1.9,2023,II,0,0,9,13.20919,50.57411
+BR-DE-036753,Brücke über einen Bach,DED42,"Marienberg, OT Reitzenhain",B174,,2000,2.3,27.8,steel,,1.5,2020,II,0,0,9,13.20177,50.57843
+BR-DE-036754,Brücke über den Erdmannsbach,DED42,"Marienberg, OT Reitzenhain",B174,,2000,2.3,13.0,steel,,2.0,2023,II,4,0,9,13.182,50.591
+BR-DE-036755,(V) Brücke über den Zinsbach/- B283 Bw 15,DED42,bei Morgenröthe-Rautenkranz (Gde. Muldenhammer),B283,,1962,6.1,9.7,reinforced concrete,,2.7,2022,III,0,0,9,12.49536,50.4679
+BR-DE-036756,Brücke über die Kleine Riedert,DED42,Schönheide,B283,,2003,2.9,18.8,reinforced concrete,,2.3,2024,II,1,0,9,12.54643,50.49026
+BR-DE-036757,Brücke über die Große Riedert,DED42,Schönheide,B283,,2002,3.3,10.6,reinforced concrete,,2.0,2023,II,0,0,9,12.54187,50.48339
+BR-DE-036758,Betriebsgraben-Überfahrt (Forstweg),DED42,Schönheide - Wilzschhaus,,,2004,3.2,20.0,reinforced concrete,,1.8,2023,II,0,0,9,12.51388,50.47275
+BR-DE-036759,Betriebsgraben-Überfahrt zum LFA,DED42,Schönheide - Wilzschhaus,,,2004,3.2,40.0,reinforced concrete,,2.0,2023,II,1,0,9,12.5083,50.46775
+BR-DE-036760,Brücke über den Betriebsgraben,DED42,Schönheide - Wilzschhaus,B283,,1993,3.2,185.0,reinforced concrete,,2.0,2023,II,0,0,9,12.51294,50.47206
+BR-DE-036761,Brücke über die Zwickauer Mulde,DED42,Schönheide - Alt-Wiesenhaus,B283,,2000,37.2,11.9,prestressed concrete,,2.7,2023,II,0,0,9,12.53128,50.4803
+BR-DE-036762,Brücke über den Betriebsgraben,DED42,Schönheide,B283,,1999,6.8,7.0,reinforced concrete,,2.3,2021,II,0,0,9,12.5279,50.48253
+BR-DE-036763,Brücke über den Silberbach,DED42,Schönheide - Wilzschhaus,B283,,1993,2.4,11.1,stone,,2.3,2021,II,2,0,9,12.50969,50.47889
+BR-DE-036764,Brücke Bw 2 über den ehem. Turbinenuntergraben,DED42,"Oberwiesenthal, OT Hammerunterwiesenthal",B95,,1910,3.2,100.0,stone,,2.2,2021,II,0,0,9,13.01858,50.44655
+BR-DE-036765,Brücke Bw 3 über den Luxbach,DED42,"Bärenstein, OT Niederschlag",B95,,1961,3.0,10.3,reinforced concrete,,3.5,2020,II,0,0,9,13.01891,50.47386
+BR-DE-036766,A14 BW18Ü1 (A14:33) AS Leisnig/,DED43,Bockelwitz,S31,A 14,2001,51.2,13.3,prestressed concrete,,2.2,2023,II,2,0,9,12.96918,51.19939
+BR-DE-036767,A14 BW19/Richtungsfahrbahn Magdeburg - Nossen,DED43,Bockelwitz,A14,K 7546,2010,11.6,15.0,reinforced concrete,restriction for heavy traffic,1.9,2022,II,0,0,9,12.95448,51.20922
+BR-DE-036768,Brücke Bw 55i über die kleine Jahna u. einen Weg,DED43,"Jahnatal, OT Ostrau",B169,WiWeg.,1968,14.5,11.0,reinforced concrete,,2.5,2022,II,5,0,9,13.155,51.19931
+BR-DE-036769,Brücke Bw 56 über den Auerschützgraben,DED43,"Jahnatal, OT Clanzschwitz",B169,,1977,5.5,11.6,reinforced concrete,,2.0,2022,II,3,1,9,13.15864,51.21256
+BR-DE-036770,Brücke Bw 55a über die B 175,DED43,Döbeln,B169,B 175,1964,35.6,14.8,reinforced concrete,,2.4,2023,II,12,0,9,13.09192,51.1249
+BR-DE-036771,Brücke Bw 55b über die Deutsche Bahn AG,DED43,Döbeln,B169,,1966,66.8,15.5,prestressed concrete,restriction for heavy traffic,3.0,2023,V,3,0,9,13.09163,51.1262
+BR-DE-036772,Brücke Bw 55c über das Werksgelände,DED43,Döbeln,B169,Betriebsweg,1963,40.2,14.8,reinforced concrete,,2.4,2023,II,2,0,9,13.09145,51.12694
+BR-DE-036773,Brücke Bw 55d über die Teichstraße,DED43,Döbeln,B169,WiWeg.,1963,35.8,14.8,reinforced concrete,,2.5,2023,II,0,0,9,13.0909,51.12852
+BR-DE-036774,Brücke Bw 55e über die Freiberger Mulde,DED43,Döbeln,B169,Forstw.,1966,84.6,11.5,prestressed concrete,restriction for heavy traffic,3.0,2025,V,1,1,9,13.08954,51.13111
+BR-DE-036775,Brücke Bw 55f über einen Graben und den Lutherweg,DED43,Döbeln,B169,G+R,1966,40.3,11.2,reinforced concrete,,2.7,2022,II,0,0,9,13.08995,51.13328
+BR-DE-036776,Brücke Bw 55g über die S 34,DED43,Döbeln,B169,S 34,1968,36.0,11.4,reinforced concrete,,2.8,2024,II,2,0,9,13.09691,51.13873
+BR-DE-036777,Brücke Bw 55h über die K 7510 u. d. Gärtitzer Bach,DED43,"Großweitzschen, OT Gadewitz",B169,K 7510,1968,68.2,11.5,prestressed concrete,,2.9,2022,III,2,0,9,13.12408,51.1589
+BR-DE-036778,Brücke Bw 7 über den Mühlgraben Großbauchlitz,DED43,Döbeln,B175,,1850,8.6,11.0,stone,,2.0,2023,II,1,0,9,13.09637,51.1316
+BR-DE-036779,Brücke Bw 8 über die Freiberger Mulde,DED43,Döbeln,B175,G+R,1871,54.0,11.0,stone,,2.0,2023,II,1,0,9,13.09629,51.13028
+BR-DE-036780,Brücke Bw 10 über die Zschopau,DED43,"Döbeln, OT Töpeln",B175,,2018,88.0,13.3,prestressed concrete,,2.5,2024,I,2,0,9,13.05164,51.12665
+BR-DE-036781,Brücke über den Mühlgraben,DED43,"Döbeln, OT Töpeln",B175,,1998,44.5,12.0,reinforced concrete,restriction for heavy traffic,2.3,2021,II,1,0,9,13.04722,51.12777
+BR-DE-036782,Brücke über öffentlichen Feld- und Waldweg,DED43,"Döbeln, OT Töpeln",B175,WiWeg.,1998,6.9,24.9,reinforced concrete,,2.2,2024,II,1,0,9,13.03446,51.12868
+BR-DE-036783,Brücke über beschränkt öffentlichen Weg,DED43,"Döbeln, OT Töpeln",B175,WiWeg.,1998,7.8,15.8,reinforced concrete,,2.3,2021,II,0,0,9,13.02732,51.1253
+BR-DE-036784,Brücke Bw 9a über Forchheimer Bach,DED43,Döbeln,B175,,2009,4.6,16.4,reinforced concrete,,2.4,2020,I,1,0,9,13.06798,51.12443
+BR-DE-036785,Brücke Bw 9 über den Stockhausener Bach,DED43,Döbeln,B175,,2008,5.5,11.5,reinforced concrete,restriction for heavy traffic,2.2,2020,I,0,0,9,13.08029,51.124
+BR-DE-036786,Brücke über den Wirtschaftsweg und Graben,DED43,Döbeln,B175,WiWeg.,2018,7.8,24.8,reinforced concrete,,1.0,2024,I,0,0,9,13.16354,51.11758
+BR-DE-036787,Brücke über die B 175,DED43,Döbeln,,B 175,2019,25.5,9.5,reinforced concrete,,2.3,2024,I,1,0,9,13.15736,51.11921
+BR-DE-036788,A14 BW10/Richtungsfahrbahn Magdeburg-Dresden,DED43,Döbeln,A14,S 32,1999,11.4,14.7,reinforced concrete,,1.2,2021,II,3,1,9,13.15249,51.13918
+BR-DE-036789,A14 BW11/Richtungsfahrbahn Magdeburg-Dresden,DED43,Döbeln,A14,K 7512,1999,11.5,14.7,reinforced concrete,,1.8,2021,II,1,0,9,13.14687,51.14493
+BR-DE-036790,A14 BW12/,DED43,Döbeln,A14,,1970,4.2,69.9,reinforced concrete,,1.9,2022,II,2,0,9,13.1334,51.15306
+BR-DE-036791,A14 BW13/Richtungsfahrbahn Magdeburg - Dresden,DED43,Döbeln,A14,,1999,14.4,14.5,prestressed concrete,,2.8,2022,II,0,0,9,13.13002,51.15423
+BR-DE-036792,A14 BW14 (A14:34) AS Döbeln-Nord/Richtungsfahrbahn Magdeburg-Dresden,DED43,Döbeln,A14,B 169,1998,14.2,14.8,reinforced concrete,,2.0,2022,II,3,0,9,13.12358,51.15583
+BR-DE-036793,A14 BW15/Richtungsfahrbahn Magdeburg-Dresden,DED43,Zschörnewitz,A14,K 7548,1999,11.9,14.8,reinforced concrete,,2.2,2022,II,1,0,9,13.10592,51.15994
+BR-DE-036794,A14 BW16/Richtungsfahrbahn Magdeburg-Dresden,DED43,Mockritz,A14,K 7515,1998,12.0,14.8,reinforced concrete,,2.0,2022,II,1,0,9,13.08149,51.16762
+BR-DE-036795,A14 BW16Ü1/,DED43,Mockritz,K7547,A 14,1971,57.2,10.0,prestressed concrete,restriction for heavy traffic,2.9,2023,II,3,0,9,13.07165,51.16782
+BR-DE-036796,A14 BW17/Richtungsfahrbahn Magdeburg-Dresden,DED43,Zaschwitz,A14,S 41,1997,11.5,14.8,reinforced concrete,,2.2,2020,II,3,0,9,13.04096,51.17199
+BR-DE-036797,A14 BW18/Richtungsfahrbahn Magdeburg-Dresden,DED43,Wollsdorf,A14,WiWeg.,1997,11.5,14.8,reinforced concrete,,2.3,2020,II,0,0,9,13.01589,51.18672
+BR-DE-036798,A14 BW8/,DED43,Naußlitz,A14,WiWeg.,1971,15.8,32.7,reinforced concrete,,2.2,2023,II,2,0,9,13.18967,51.10616
+BR-DE-036799,A14 BW9 (A14:35) AS Döbeln-Ost/RF Magdeburg - Nossen,DED43,Naußlitz,A14,B 175,1999,21.4,15.2,prestressed concrete,,2.4,2022,III,14,0,9,13.1788,51.11076
+BR-DE-036800,A14 BW9Ü1/,DED43,Döbeln,K7515,A 14,1970,57.2,10.0,prestressed concrete,restriction for heavy traffic,2.9,2022,II,1,0,9,13.16974,51.12401
+BR-DE-036801,Brücke im Zuge des W-Weges über einen Bach,DED43,Rochlitz,B107,,2002,2.8,4.2,reinforced concrete,,2.0,2020,II,0,0,9,12.7832,51.06312
+BR-DE-036802,Wellstahlrohrdurchlass über einen Bach,DED43,Rochlitz,B107,,2002,5.5,7.7,steel,,2.2,2020,II,0,0,9,12.7832,51.06312
+BR-DE-036803,Brücke über den Erlbach,DED43,"Seelitz, OT Biesern",B107,,1967,8.0,8.5,reinforced concrete,,2.3,2024,II,0,0,9,12.79862,51.03018
+BR-DE-036804,Brücke über die Zwickauer Mulde,DED43,Rochlitz,B107,G+R,1934,116.4,10.5,stone,,2.5,2022,I,13,0,9,12.80768,51.04442
+BR-DE-036805,Brücke über die Gleisanlage,DED43,Rochlitz,B107,,1938,47.5,13.7,reinforced concrete,,2.7,2022,II,4,0,9,12.79103,51.05385
+BR-DE-036806,Brücke über den Frelsbach,DED43,Rochlitz,B107,,1938,5.0,12.2,reinforced concrete,restriction for heavy traffic,2.7,2025,III,5,0,9,12.79025,51.05614
+BR-DE-036807,Brücke über den Erlsbach,DED43,"Königsfeld, OT Weiditz",B107,,1967,3.2,51.8,reinforced concrete,,2.7,2023,II,0,0,9,12.78966,51.07812
+BR-DE-036808,Brücke über den Aubach,DED43,Rochlitz,B175,,1880,9.0,8.4,stone,,2.4,2025,II,2,0,9,12.81471,51.05061
+BR-DE-036809,Brücke über den Hellerbach (Noßwitzbach),DED43,Rochlitz,B175,,2000,2.4,8.4,stone,,2.2,2025,III,0,0,9,12.78973,51.04506
+BR-DE-036810,Brücke über ein Bahngleis,DED43,"Wechselburg, OT Mutzscheroda",B175,,2009,12.0,12.2,reinforced concrete,restriction for heavy traffic,2.3,2020,I,1,0,9,12.73989,51.02103
+BR-DE-036811,Brücke über das Bahngleis,DED43,Rochlitz,B107,,1890,9.8,31.5,stone,,3.4,2025,II,9,0,9,12.79461,51.04734
+BR-DE-036812,Brücke über den Auenbach,DED43,Geringswalde,B175,,1939,4.9,13.4,reinforced concrete,restriction for heavy traffic,2.7,2025,III,4,0,9,12.89803,51.07379
+BR-DE-036813,"A4-W BW56, Brücke über die Große Striegis/Richtungsfahrbahn Aachen-Görlitz",DED43,Berbersdorf,A4,Gehweg,2001,121.2,18.6,composite steel and concrete,,2.2,2024,III,2,0,9,13.162,51.00049
+BR-DE-036814,Brücke über die B 169 am Grünen Haus,DED43,"Kriebstein, OT Reichenbach",S36,B 169,2009,26.8,10.5,reinforced concrete,,2.0,2021,I,0,0,9,13.11708,51.05328
+BR-DE-036815,Brücke über den Klatschbach,DED43,"Rossau, OT Greifendorf",B169,,2012,5.1,9.0,reinforced concrete,,2.3,2023,I,3,0,9,13.11556,51.02495
+BR-DE-036816,A4-W BW50a/,DED43,Siebenlehn,A4,,1996,2.9,60.0,reinforced concrete,,1.2,2020,II,2,0,9,13.23092,51.00616
+BR-DE-036817,A4-W BW51/Richtungsfahrbahn Aachen-Görlitz,DED43,Berbersdorf,A4,K 7710,1999,10.8,19.6,reinforced concrete,,1.9,2023,II,1,0,9,13.22389,51.00327
+BR-DE-036818,A4-W BW53/Richtungsfahrbahn Aachen-Görlitz,DED43,Berbersdorf,A4,WiWeg.,1999,6.2,19.0,reinforced concrete,,1.3,2023,II,3,0,9,13.19047,51.00152
+BR-DE-036819,A4-W BW55/Richtungsfahrbahn Aachen-Görlitz,DED43,Berbersdorf,A4,WiWeg.,1999,6.2,19.6,reinforced concrete,,2.3,2023,II,4,0,9,13.17093,51.00198
+BR-DE-036820,A4-W BW54/Richtungsfahrbahn Aachen-Görlitz,DED43,Berbersdorf,A4,WiWeg.,1999,7.8,23.7,reinforced concrete,,2.0,2023,II,4,0,9,13.178,51.00158
+BR-DE-036821,A14 BW7Ü1/,DED43,Wetterwitz,,A 14,1971,52.2,9.5,prestressed concrete,restriction for heavy traffic,3.4,2022,II,0,0,9,13.23943,51.08997
+BR-DE-036822,Brücke im Zuge der Forsthofstraße über die B 101,DED43,"Großschirma, OT Siebenlehn",,B 101,2003,34.3,6.8,prestressed concrete,,2.0,2020,,0,0,9,13.29565,51.02992
+BR-DE-036823,A14 BW7Ü2/,DED43,Wetterwitz,K7520,A 14,1971,57.2,10.0,prestressed concrete,restriction for heavy traffic,2.8,2022,II,0,0,9,13.22289,51.0932
+BR-DE-036824,A4-W BW52 (A4:74) AS Berbersdorf/Richtungsfahrbahn Aachen-Görlitz,DED43,Berbersdorf,A4,S 34,1999,14.3,20.2,reinforced concrete,,2.0,2023,II,1,0,9,13.20062,51.00124
+BR-DE-036825,Brücke über die S 51 (alt B 95),DED43,Penig,B175,S 51,2010,19.7,13.2,reinforced concrete,,2.4,2021,I,3,0,9,12.68073,50.94212
+BR-DE-036826,A72-N BW15Ü1/,DED43,Niederfrohna,K8255,A 72,2009,43.5,10.0,prestressed concrete,,1.9,2020,I,1,0,9,12.72172,50.90774
+BR-DE-036827,A72-N BW16Ü1/,DED43,Niederfrohna,,A 72,2009,44.6,5.0,prestressed concrete,,1.8,2020,I,0,0,9,12.70941,50.90979
+BR-DE-036828,A72-N BW17Ü1/,DED43,Tauscha,,A 72,2009,45.2,10.8,prestressed concrete,restriction for heavy traffic,2.0,2020,I,1,0,9,12.70226,50.913
+BR-DE-036829,"A72-N BW18, Lochmühlenbachbrücke Penig/Richtungsfahrbahn Leipzig - Chemnitz",DED43,Zinnberg,A72,,2011,375.0,14.8,prestressed concrete,restriction for heavy traffic,2.4,2022,I,2,0,9,12.69579,50.91874
+BR-DE-036830,A72-N BW19Ü1/,DED43,Thierbach,,A 72,2009,56.3,4.5,reinforced concrete,,2.2,2020,I,1,0,9,12.69349,50.92166
+BR-DE-036831,"A72-N BW20, Muldebrücke Penig/Richtungsfahrbahn Leipzig - Chemnitz",DED43,Penig,A72,S 57,2011,710.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2022,I,6,0,9,12.68867,50.93024
+BR-DE-036832,A72-N BW21Ü1,DED43,Penig,K8255,A 72,2009,48.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2020,I,0,0,9,12.68825,50.94208
+BR-DE-036833,A72-N BW22Ü1 (A72:21) AS Penig/,DED43,Penig,B175,A 72,2009,60.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2020,I,2,0,9,12.68965,50.94555
+BR-DE-036834,A72-N BW23/Richtungsfahrbahn Leipzig - Chemnitz,DED43,Dittmannsdorf,A72,Betriebsweg,2011,3.0,36.9,reinforced concrete,restriction for heavy traffic,2.3,2022,I,1,0,9,12.69059,50.94924
+BR-DE-036835,A72-N BW23Ü1/,DED43,Dittmannsdorf,K8257,A 72,2007,57.5,10.5,prestressed concrete,restriction for heavy traffic,1.9,2019,I,1,0,9,12.69046,50.95717
+BR-DE-036836,A72-N BW24Ü1/,DED43,Wernsdorf,K8257,A 72,2009,45.0,10.5,reinforced concrete,restriction for heavy traffic,2.4,2020,I,2,0,9,12.69389,50.97167
+BR-DE-036837,A72-N BW25/Richtungsfahrbahn Leipzig - Chemnitz,DED43,Rathendorf,A72,K 8260,2010,80.0,15.0,prestressed concrete,restriction for heavy traffic,2.4,2022,I,3,0,9,12.69275,50.99028
+BR-DE-036838,Brücke über die Betriebsstraße (alt: A72-N BW26.1),DED43,"Penig, OT Obergräfenhain",B175,Betriebsweg,2009,7.0,15.4,reinforced concrete,,2.2,2020,I,0,0,9,12.70171,50.99681
+BR-DE-036839,A72-N BW24Ü2/,DED43,Wernsdorf,,A 72,2009,44.5,5.0,prestressed concrete,restriction for heavy traffic,1.8,2020,I,1,0,9,12.69675,50.98081
+BR-DE-036840,Brücke über den Dorfbach/Bw-teil Unterstrom unter der Straße,DED43,"Lichtenau, OT Auerswalde",B107,,1865,3.5,19.0,stone,,3.0,2022,II,5,0,9,12.90403,50.90362
+BR-DE-036841,Brücke über den Dorfbach,DED43,"Lichtenau, OT Garnsdorf",B107,,1900,5.5,8.6,stone,,2.8,2025,II,2,0,9,12.89966,50.91529
+BR-DE-036842,Brücke über den Röllingshainer Bach,DED43,"Claußnitz, OT Markersdorf",B107,,2010,7.4,12.6,reinforced concrete,,2.2,2022,I,2,0,9,12.85582,50.92677
+BR-DE-036843,Brücke über den Wiederbach,DED43,"Königshain-Wiederau, OT Wiederau",B107,,2017,6.3,9.2,reinforced concrete,,2.2,2022,I,0,0,9,12.84054,50.97333
+BR-DE-036844,A4-W BW84Ü1/,DED43,Oberlichtenau,S204,A 4,2000,41.7,12.0,prestressed concrete,restriction for heavy traffic,2.4,2024,II,3,0,9,12.96665,50.90457
+BR-DE-036845,A4-W BW79/Richtungsfahrbahn Aachen-Görlitz,DED43,Niederlichtenau,A4,WiWeg.,2000,6.1,19.0,reinforced concrete,,2.2,2024,II,2,0,9,12.99802,50.91327
+BR-DE-036846,A4-W BW80/Richtungsfahrbahn Aachen-Görlitz,DED43,Niederlichtenau,A4,WiWeg.,2000,6.1,19.0,reinforced concrete,,2.0,2024,II,5,0,9,12.99171,50.91236
+BR-DE-036847,A4-W BW82 (A4:71) AS Chemnitz-Ost/Richtungsfahrbahn Aachen-Görlitz,DED43,Oberlichtenau,A4,S 200,2000,45.6,20.2,prestressed concrete,,2.3,2024,II,10,0,9,12.97727,50.90917
+BR-DE-036848,A4-W BW83/Richtungsfahrbahn Aachen-Görlitz,DED43,Oberlichtenau,A4,WiWeg.,2000,5.1,19.0,reinforced concrete,,2.3,2024,II,8,0,9,12.9736,50.90805
+BR-DE-036849,A4-W BW84/Richtungsfahrbahn Aachen-Görlitz,DED43,Oberlichtenau,A4,WiWeg.,2001,6.1,19.0,reinforced concrete,,2.3,2024,II,2,0,9,12.9701,50.90658
+BR-DE-036850,A4-W BW85/Richtungsfahrbahn Aachen-Görlitz,DED43,Oberlichtenau,A4,WiWeg.,2001,6.1,19.0,reinforced concrete,,2.4,2024,II,0,0,9,12.96393,50.90264
+BR-DE-036851,Brücke über die Zschopau,DED43,Frankenberg,B169,,1936,61.0,10.5,reinforced concrete,,2.7,2020,II,1,0,9,13.01235,50.90042
+BR-DE-036852,Brücke über den Flutkanal,DED43,Frankenberg,B169,,1998,14.2,11.0,composite steel and concrete,,1.9,2025,II,0,0,9,13.01452,50.90064
+BR-DE-036853,Brücke über den Lützelbach,DED43,Frankenberg,B169,,2016,13.0,10.6,stone,,2.3,2021,I,3,0,9,13.04758,50.92096
+BR-DE-036854,Brücke über den Lützelbach,DED43,"Frankenberg, OT Dittersbach",B169,,1820,5.9,8.6,stone,,2.4,2021,I,0,0,9,13.06886,50.93514
+BR-DE-036855,Brücke über den Wilddurchlass,DED43,Hainichen,B169,WiWeg.,1974,4.0,9.8,reinforced concrete,,2.3,2023,II,1,0,9,13.09683,50.97071
+BR-DE-036856,Brücke über den Wirtschaftsweg,DED43,Hainichen,B169,WiWeg.,1951,6.5,8.2,reinforced concrete,,2.3,2022,II,0,0,9,13.10242,50.97952
+BR-DE-036857,Brücke über die Gleisanlage,DED43,Frankenberg,B180,,1959,12.5,11.3,stone,,3.0,2020,II,2,0,9,13.03417,50.90228
+BR-DE-036858,Brücke über den Mühlbach,DED43,Frankenberg,B169,,1960,5.3,20.0,reinforced concrete,restriction for heavy traffic,3.0,2020,V,1,0,9,13.02853,50.9132
+BR-DE-036859,"A4-W BW73.1/Durchlaßbauwerk ""Holzbach""",DED43,Frankenberg,A4,WiWeg.,2000,3.3,32.0,reinforced concrete,,2.0,2024,II,7,0,9,13.0232,50.9161
+BR-DE-036860,"A4-W BW75.1/Durchlaßbauwerk ""Holzbach""",DED43,Niederlichtenau,A4,,2000,51.5,2.6,steel,,1.7,2024,II,4,1,9,13.01047,50.91391
+BR-DE-036861,A4-W BW57/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,K 8214,1999,10.8,20.2,reinforced concrete,,2.0,2023,II,2,0,9,13.15129,50.99766
+BR-DE-036862,"A4-W BW58, Brücke über die Kleine Striegis/RF Görlitz-Aachen, Achse N-M",DED43,Hainichen,A4,WiWeg.,1993,357.4,19.0,prestressed concrete,,2.7,2023,III,4,0,9,13.14261,50.99494
+BR-DE-036863,A4-W BW59/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,WiWeg.,1998,6.1,18.0,reinforced concrete,,1.7,2023,II,3,0,9,13.13229,50.99194
+BR-DE-036864,A4-W BW60/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,G,1998,12.9,18.0,reinforced concrete,,2.2,2023,II,6,0,9,13.12598,50.99154
+BR-DE-036865,"A4-W BW61, Kratzbachbrücke Hainichen/Richtungsfahrbahn Chemnitz - Dresden",DED43,Hainichen,A4,,1998,131.0,19.0,prestressed concrete,,2.2,2022,III,0,0,9,13.12036,50.99149
+BR-DE-036866,A4-W BW62/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,B 169,1998,16.8,19.0,reinforced concrete,,2.4,2023,II,5,0,9,13.1153,50.99132
+BR-DE-036867,A4-W BW62Ü1 (A4:73) AS Hainichen/,DED43,Hainichen,S201,A 4,1998,57.4,14.8,prestressed concrete,,2.3,2023,II,15,0,9,13.09874,50.98531
+BR-DE-036868,A4-W BW63/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,WiWeg.,1997,6.2,19.0,reinforced concrete,,1.9,2021,II,0,0,9,13.08901,50.97597
+BR-DE-036869,A4-W BW64/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,WiWeg.,1997,6.1,19.0,reinforced concrete,,2.0,2022,II,3,0,9,13.08151,50.96872
+BR-DE-036870,A4-W BW65/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,WiWeg.,1997,6.1,19.1,reinforced concrete,,2.2,2022,II,5,0,9,13.07038,50.95672
+BR-DE-036871,A4-W BW66/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,G,1997,12.7,19.1,reinforced concrete,,2.0,2022,II,1,0,9,13.06749,50.95126
+BR-DE-036872,A4-W BW67/Richtungsfahrbahn Aachen-Görlitz,DED43,Hainichen,A4,WiWeg.,1997,6.1,19.0,reinforced concrete,,2.0,2022,II,5,0,9,13.06346,50.94302
+BR-DE-036873,A4-W BW68 (A4:72) AS Frankenberg/Richtungsfahrbahn Aachen-Görlitz,DED43,Frankenberg,A4,A 4 (Ast),1997,12.2,19.1,reinforced concrete,,2.3,2022,II,2,0,9,13.05327,50.92846
+BR-DE-036874,A4-W BW69/Richtungsfahrbahn Aachen-Görlitz,DED43,Frankenberg,A4,WiWeg.,1997,6.1,20.2,reinforced concrete,,2.2,2022,II,0,0,9,13.05012,50.92662
+BR-DE-036875,"A4-W BW70, Lützelbachbrücke Frankenberg/Richtungsfahrbahn Aachen-Görlitz",DED43,Frankenberg,A4,S 202,1997,133.2,19.0,prestressed concrete,,2.2,2021,III,1,0,9,13.03808,50.92091
+BR-DE-036876,A4-W BW71/Richtungsfahrbahn Aachen-Görlitz,DED43,Frankenberg,A4,WiWeg.,1997,6.1,19.0,reinforced concrete,,2.4,2022,II,2,0,9,13.03217,50.91878
+BR-DE-036877,A4-W BW72/Richtungsfahrbahn Aachen-Görlitz,DED43,Frankenberg,A4,,1998,29.8,19.5,prestressed concrete,,2.3,2023,III,2,0,9,13.02896,50.91782
+BR-DE-036878,"A4-W BW73, Zschopaubrücke Frankenberg/Richtungsfahrbahn Aachen-Görlitz",DED43,Frankenberg,A4,,1998,86.5,19.5,prestressed concrete,,2.4,2023,III,4,0,9,13.0276,50.91741
+BR-DE-036879,A4-W BW74/Richtungsfahrbahn Aachen-Görlitz,DED43,Frankenberg,A4,G,2000,9.8,19.0,reinforced concrete,,2.0,2024,II,8,0,9,13.02296,50.91603
+BR-DE-036880,A4-W BW75/Richtungsfahrbahn Aachen-Görlitz,DED43,Frankenberg,A4,G,2000,10.0,18.7,reinforced concrete,,2.0,2024,II,4,0,9,13.01442,50.91418
+BR-DE-036881,A4-W BW76/,DED43,Niederlichtenau,A4,WiWeg.,2000,40.5,6.5,steel,,2.4,2024,II,3,1,9,13.01026,50.9139
+BR-DE-036882,A4-W BW77/Richtungsfahrbahn Aachen - Görlitz,DED43,Niederlichtenau,A4,WiWeg.,2000,6.1,19.0,reinforced concrete,,2.0,2024,II,9,0,9,13.00565,50.91369
+BR-DE-036883,A4-W BW78/Richtungsfahrbahn Aachen-Görlitz,DED43,Niederlichtenau,A4,WiWeg.,2000,6.1,19.0,reinforced concrete,,2.2,2024,II,0,0,9,13.00172,50.91352
+BR-DE-036884,A4-W BW67Ü1/,DED43,Frankenberg,,A 4,1997,52.0,9.5,prestressed concrete,,2.5,2022,I,3,0,9,13.06158,50.93813
+BR-DE-036885,Brücke über den Kleinwaltersdorfer Bach,DED43,"Freiberg, Stadtteil Kleinwaltersdorf",B101,,1935,3.6,15.0,reinforced concrete,,2.5,2023,II,0,0,9,13.30728,50.94146
+BR-DE-036886,Brücke über den Fischbach,DED43,Großschirma,,,2009,4.5,8.2,steel,,1.5,2021,I,1,0,9,13.28917,50.95564
+BR-DE-036887,Brücke über die Bahngleise,DED43,Freiberg,B173,,1913,44.8,12.6,reinforced concrete,,2.5,2020,II,2,0,9,13.3265,50.91309
+BR-DE-036888,Brücke über die Striegis/Gewölbebauteil unterstrom,DED43,Oberschöna,B173,,1888,8.6,7.1,stone,,3.0,2020,III,9,0,9,13.24781,50.90254
+BR-DE-036889,Brücke über das Fischbachtal,DED43,Großschirma,B101,,2009,89.5,16.2,prestressed concrete,restriction for heavy traffic,2.5,2020,I,1,0,9,13.28914,50.95568
+BR-DE-036890,Brücke über den Rodelandbach,DED43,"Halsbrücke, OT Niederschöna",B173,,1870,5.0,8.6,stone,,3.0,2020,II,1,0,9,13.42287,50.96206
+BR-DE-036891,Brücke über den Flösschenbach/Gewölbebauwerk oberstrom,DED43,"Bobritzsch-Hilbersdorf, OT Naundorf",B173,,1910,3.5,22.1,stone,,3.5,2022,III,8,0,9,13.41656,50.93769
+BR-DE-036892,Brücke über die Bobritzsch/Gewölbe - Bereich oberstrom,DED43,"Bobritzsch-Hilbersdorf, OT Naundorf",B173,,1932,31.0,3.3,reinforced concrete,,3.4,2022,III,10,0,9,13.41617,50.9375
+BR-DE-036893,Brücke über die Freiberger Mulde,DED43,"Freiberg, OT Halsbach",B173,,2002,136.7,11.5,stone,,2.4,2022,II,1,0,9,13.37541,50.91832
+BR-DE-036894,A72-N BW7Ü1/,DED43,Hartmannnsdorf,,A 72,2005,55.8,10.5,prestressed concrete,,1.9,2022,I,0,0,9,12.79852,50.86798
+BR-DE-036895,A72-N BW9Ü1/,DED43,Hartmannsdorf,,A 72,2006,45.9,6.0,prestressed concrete,,2.0,2023,I,0,0,9,12.78954,50.87235
+BR-DE-036896,A72-N BW9A/Richtungsfahrbahn Leipzig-Chemnitz,DED43,Hartmannsdorf,A72,G,2004,11.8,12.5,reinforced concrete,restriction for heavy traffic,1.9,2021,I,0,0,9,12.78466,50.879
+BR-DE-036897,A72-N BW10 (A72:19) AS Hartmannsdorf/Richtungsfahrbahn Leipzig-Chemnitz,DED43,Hartmannsdorf,A72,S 242,2005,25.1,16.0,prestressed concrete,,2.4,2022,I,22,1,9,12.78234,50.88149
+BR-DE-036898,"A72-N BW11, Mühlbachbrücke Hartmannsdorf/Richtungsfahrbahn Leipzig-Chemnitz",DED43,Hartmannsdorf,A72,,2006,195.1,14.8,prestressed concrete,restriction for heavy traffic,2.3,2023,I,2,0,9,12.76403,50.88589
+BR-DE-036899,A72-N BW12Ü1/,DED43,Hartmannsdorf,,A 72,2006,45.4,6.0,prestressed concrete,,1.4,2023,I,0,0,9,12.7567,50.88624
+BR-DE-036900,A72-N BW13Ü1/,DED43,Hartmannsdorf,K8202,A 72,2006,45.4,10.0,reinforced concrete,,1.4,2023,I,8,0,9,12.74812,50.88975
+BR-DE-036901,A4-W BW85Ü2/,DED43,Oberlichtenau,,A 4,1996,54.6,9.0,reinforced concrete,,2.4,2024,I,4,0,9,12.95043,50.89628
+BR-DE-036902,A4-W BW86/Richtungsfahrbahn Aachen-Görlitz,DED43,Chemnitz-Glösa,A4,WiWeg.,1999,6.1,19.0,reinforced concrete,,2.2,2024,II,6,0,9,12.93632,50.89041
+BR-DE-036903,Brücke über den Schindelbach,DED43,"Flöha, OT Falkenau",B173,,1850,2.3,25.9,stone,,2.5,2022,III,1,0,9,13.10648,50.85756
+BR-DE-036904,Brücke über den Wetzelbach,DED43,Flöha,B173,,1895,3.4,11.0,stone,,2.4,2020,III,5,0,9,13.07677,50.86169
+BR-DE-036905,Brücke Bw 24 über die Zschopau (Landbrücke),DED43,Flöha,B173,G+R,2011,77.0,12.0,prestressed concrete,,1.7,2022,I,5,1,9,13.05078,50.86607
+BR-DE-036906,Brücke über den Flutgraben,DED43,Niederwiesa,B173,,1933,3.4,10.4,reinforced concrete,,2.5,2022,III,2,0,9,13.04921,50.86563
+BR-DE-036907,Brücke über den Flutgraben,DED43,Niederwiesa,B173,,2004,8.8,11.5,reinforced concrete,,2.2,2021,I,2,0,9,13.04717,50.86518
+BR-DE-036908,Brücke über den Flutgraben,DED43,Niederwiesa,B173,,1933,3.4,10.4,reinforced concrete,,2.9,2022,III,1,0,9,13.04495,50.86491
+BR-DE-036909,Überführung der Gemeindestraße,DED43,Niederwiesa,,B 173,2015,45.0,7.0,reinforced concrete,,2.2,2021,,2,0,9,13.03362,50.86152
+BR-DE-036910,Brücke über den Wirtschaftsweg/RF Chemnitz,DED43,Niederwiesa,B173,WiWeg.,2010,11.0,9.8,reinforced concrete,,1.8,2022,I,0,0,9,13.02407,50.85986
+BR-DE-036911,Brücke über die K 7703 und den Eubaer Bach/RF Chemnitz,DED43,Niederwiesa,B173,K 7703,1980,73.2,10.6,prestressed concrete,,3.0,2020,III,2,0,9,13.01345,50.86175
+BR-DE-036912,Brücke über den Werkgraben,DED43,Flöha,B180,,1955,11.0,9.8,reinforced concrete,,2.5,2020,II,3,0,9,13.07832,50.84556
+BR-DE-036913,Brücke über den Wirtschaftsweg/RFB Chemnitz,DED43,Niederwiesa,B173,WiWeg.,1994,6.5,10.7,reinforced concrete,,2.4,2020,II,1,0,9,12.99794,50.86107
+BR-DE-036914,Brücke über den Anschluss B 173 und den Holzbach,DED43,Niederwiesa,B173,B 173,2011,33.6,11.5,reinforced concrete,,2.2,2023,I,1,0,9,13.03754,50.86294
+BR-DE-036915,Geh- und Radwegbrücke über die B 173,DED43,Niederwiesa,,B 173,2011,26.2,3.0,reinforced concrete,restriction for heavy traffic,2.0,2023,,1,0,9,13.03845,50.86243
+BR-DE-036916,Brücke über den Wilddurchgang,DED43,Flöha,B173,,2011,17.5,11.9,reinforced concrete,,2.3,2023,I,1,0,9,13.06186,50.85702
+BR-DE-036917,Brücke über die Zschopau,DED43,Flöha,B173,Gehweg,2009,90.0,11.5,reinforced concrete,,2.3,2020,I,2,0,9,13.06491,50.85657
+BR-DE-036918,Brücke und Stw Augustusburger Straße/Brücke Bw 5,DED43,Flöha,B173,G,2011,21.0,11.9,prestressed concrete,,1.5,2023,I,12,0,9,13.0715,50.85562
+BR-DE-036919,Blaue Welle - Fuß- und Radwegbrücke am Golfplatz,DED43,Flöha,,B 173 N,2010,110.6,3.0,steel,restriction for heavy traffic,2.3,2021,,0,0,9,13.0795,50.85102
+BR-DE-036920,Brücke über die Bahnstrecke Annaberg-Flöha,DED43,Flöha,B173,,2011,34.4,13.8,reinforced concrete,,2.2,2023,I,0,0,9,13.08132,50.85001
+BR-DE-036921,Brücke im Zuge der S 223 über die B 173n,DED43,Flöha,S223,B 173 N,2011,32.5,14.2,reinforced concrete,,1.9,2023,I,4,1,9,13.08498,50.84951
+BR-DE-036922,Brücke über die Zschopau,DED43,Flöha,B180,,2022,35.2,11.0,composite steel and concrete,,1.7,2022,I,9,0,9,13.08035,50.84606
+BR-DE-036923,Brücke über den Schwarzbach,DED43,"Augustusburg, OT Kunnersdorf",B180,,2023,3.6,9.0,reinforced concrete,,1.9,2023,I,0,0,9,13.06921,50.81162
+BR-DE-036924,Brücke über die Gleise der DB AG,DED43,Oederan,B173,,1965,11.6,10.6,reinforced concrete,,3.4,2021,III,2,0,9,13.18454,50.86673
+BR-DE-036925,Brücke über den Saidenbach,DED43,"Großhartmannsdorf, OT Mittelsaida",B101,,2003,4.6,8.0,reinforced concrete,,2.4,2020,II,0,0,9,13.31244,50.76509
+BR-DE-036926,Brücke über den Dorfbach,DED43,"Rechenberg-Bienenmühle, OT Claußnitz",B171,,1991,2.6,20.0,reinforced concrete,,2.2,2020,II,9,0,9,13.48604,50.74719
+BR-DE-036927,Brücke über den Chemnitzbach,DED43,"Sayda, OT Friedebach",B171,,1991,2.6,9.8,reinforced concrete,,2.2,2022,II,2,0,9,13.45459,50.72804
+BR-DE-036928,Brücke über den Chemnitzbach,DED43,"Sayda, OT Friedebach",B171,,1991,2.6,10.2,reinforced concrete,,2.3,2022,II,0,0,9,13.44585,50.71926
+BR-DE-036929,Brücke über den Dorfbach,DED43,"Sayda, OT Ullersdorf",B171,,1994,3.0,9.6,reinforced concrete,,2.3,2023,II,0,0,9,13.40064,50.70657
+BR-DE-036930,Brücke über den Dorfbach,DED43,"Sayda, OT Ullersdorf",B171,,1989,2.6,7.2,reinforced concrete,,2.4,2020,II,0,0,9,13.39775,50.70514
+BR-DE-036931,Brücke über die Gimmlitz,DED43,Frauenstein,B171,,1861,6.0,7.8,stone,,2.3,2020,III,1,0,9,13.54489,50.78388
+BR-DE-036932,Brücke über den Dorfbach,DED43,"Frauenstein, OT Nassau",B171,,1860,3.7,8.0,stone,,2.4,2020,III,0,0,9,13.55759,50.75532
+BR-DE-036933,Brücke über die Freiberger Mulde,DED43,Rechenberg-Bienenmühle,B171,,1949,8.4,9.5,stone,,2.5,2023,III,1,0,9,13.53046,50.74066
+BR-DE-036934,(V) Brücke über den Triebitzbach/- B92 Bw 24,DED44,bei Hohndorf(THÜ)/ Nähe Cunsdorf (Stadt Elsterberg,B92,,1847,13.8,8.0,stone,,2.3,2020,III,1,0,9,12.14543,50.60464
+BR-DE-036935,(V) Brücke über die DB(nicht elektr.)+Weiße Elster/- B92 Bw 25/1,DED44,OU Elsterberg/in Elsterberg (Stadt Elsterberg),B92,,2009,177.0,12.2,prestressed concrete,,2.5,2023,I,0,0,9,12.1608,50.60523
+BR-DE-036936,(V) Brücke über den Raumbach/- B94 Bw 08/1,DED44,in Reichenbach (Stadt Reichenbach i. V.),B94,,1976,10.2,13.6,prestressed concrete,,2.4,2021,III,13,0,9,12.30766,50.61686
+BR-DE-036937,(V) Brücke über den Oberreichenbacher Bach(Seifenb/- B94 Bw 09/1,DED44,in Reichenbach (Stadt Reichenbach i. V.),B94,,1925,3.7,22.0,reinforced concrete,,2.3,2021,III,4,0,9,12.30494,50.61807
+BR-DE-036938,(V) Brücke über den Raumbach/- B94 Bw 10,DED44,in Reichenbach (Stadt Reichenbach i. V.),B94,,1967,9.5,15.0,reinforced concrete,,2.5,2021,II,3,0,9,12.30249,50.61818
+BR-DE-036939,(V) Brücke über Gleise der DB (elektrifiziert)/- B94 Bw 12,DED44,"in Reichenbach,am Bahnhof (Stadt Reichenbach i. V.)",B94,,2012,31.6,14.0,prestressed concrete,,2.0,2024,I,2,0,9,12.28697,50.62769
+BR-DE-036940,(V) Brücke über den Raumbach/- B94 Bw 11,DED44,in Reichenbach (Stadt Reichenbach i. V.),B94,,1925,4.2,14.7,reinforced concrete,,2.2,2020,II,4,0,9,12.28713,50.61931
+BR-DE-036941,(V) Brücke über den Friesenbach/- B94 Bw 13,DED44,in Friesen (Stadt Reichenbach i. V.),B94,,2002,3.7,20.5,reinforced concrete,,2.0,2019,II,1,0,9,12.27487,50.63385
+BR-DE-036942,(V) Brücke über die Kreuzungsanlage B94 zur S289/- B94 Bw 07.1/1=ÜB Ost=rechts=RiFa Reichenbach,DED44,"OU Reichenbach,bei Reichenb.(Stadt Reichenbach i. V",B94,B 94 (Ast),2006,19.3,8.9,reinforced concrete,,2.2,2023,I,0,0,9,12.31569,50.60984
+BR-DE-036943,(V) Brücke über die Alte Poststraße/- B173 Bw 11,DED44,"OU Neumark,bei Neumark (Gde. Neumark)",B173,G,2000,11.2,11.5,reinforced concrete,,1.9,2023,II,0,0,9,12.35603,50.64507
+BR-DE-036944,(V) Brücke über den Neumarker Bach und die K7803/- B173 Bw 12,DED44,"OU Neumark,bei Neumark (Gde. Neumark)",B173,K 7803,2001,162.2,11.5,prestressed concrete,,2.5,2024,II,0,0,9,12.35927,50.64626
+BR-DE-036945,(V) Brücke über einen Wirtschaftsweg/- B173 Bw 10,DED44,"OU Neumark,bei Neumark (Gde. Neumark)",B173,WiWeg.,2000,4.8,11.5,reinforced concrete,,2.0,2023,II,0,0,9,12.34562,50.64658
+BR-DE-036946,(V) Brücke über den Steinteichbach/- B173 Bw 13,DED44,bei Neumark (Gde. Neumark),B173,,1938,4.2,9.5,reinforced concrete,,1.8,2020,II,1,0,9,12.37526,50.66484
+BR-DE-036947,(V) Brücke über Gleise der DB AG (elektrifiziert)/- B173 Bw 08,DED44,"OU Reichenbach,bei Reichenb.(Stadt Reichenbach i. V",B173,,2006,22.0,15.0,prestressed concrete,,2.2,2024,I,0,0,9,12.33275,50.64274
+BR-DE-036948,(V) Brücke über die Kreuzungsanlage B173 zur S289/- B173 Bw 09,DED44,"OU Reichenbach,bei Reichenb.(Stadt Reichenbach i. V",B173,B 173 (Ast),2006,19.4,15.0,reinforced concrete,,1.5,2024,I,1,0,9,12.33701,50.64418
+BR-DE-036949,"Brücke A72 über Kr.7821, Waldkirchen-Unterheinsdor/Überbau FR Hof",DED44,Waldkirchen,A72,G,1994,10.5,14.7,reinforced concrete,,2.3,2023,II,0,0,9,12.36367,50.60026
+BR-DE-036950,Brücke A72 über WW bei Waldkirchen/Überbau FR Hof,DED44,Waldkirchen,A72,WiWeg.,1994,7.0,14.5,reinforced concrete,,2.3,2023,II,2,0,9,12.36794,50.60309
+BR-DE-036951,Brücke A72 über GVS Waldkirchen-Oberheinsdorf/Überbau FR Hof,DED44,Waldkirchen,A72,G,1993,9.0,14.7,reinforced concrete,,2.0,2023,II,0,0,9,12.37287,50.60631
+BR-DE-036952,"Brücke A72 über Kr.7819, Waldkirchen-Hauptmannsgrü/Überbau FR Hof",DED44,Waldkirchen,A72,K 7819,1994,10.5,14.7,reinforced concrete,,2.0,2023,II,0,0,9,12.3799,50.60776
+BR-DE-036953,Brücke A72 über WW bei Schönbrunn/Überbau FR Hof,DED44,Waldkirchen,A72,WiWeg.,1994,8.0,16.5,reinforced concrete,,2.0,2023,II,0,0,9,12.38344,50.60749
+BR-DE-036954,Brücke A72 über WW bei Waldkirchen/Überbau FR Hof,DED44,Irfersgrün,A72,WiWeg.,1994,6.5,16.5,reinforced concrete,,2.0,2023,II,2,0,9,12.39119,50.6065
+BR-DE-036955,"Brücke A72 über Kr.7802, Irfersgrün-Hauptmannsgrün/Überbau FR Hof",DED44,Irfersgrün,A72,K 7802,1993,10.5,14.5,reinforced concrete,,2.4,2023,II,0,0,9,12.41213,50.61852
+BR-DE-036956,(V) Brücke über die Wisenta/- B282 Bw 04,DED44,in Mühltroff (Stadt Pausa-Mühltroff),B282,,1996,10.2,10.5,reinforced concrete,,2.0,2021,II,3,0,9,11.92636,50.53997
+BR-DE-036957,(V) Brücke über Gleise der DB (elektrifiziert)/- B92 Bw 18,DED44,"in Plauen, Pausaer Straße",B92,,2013,17.0,19.8,prestressed concrete,,2.0,2018,I,12,0,9,12.12232,50.51276
+BR-DE-036958,(V) Brücke über Gleise der DB (elektrifiziert)/- B92 Bw 19,DED44,bei Kauschwitz (Stadt Plauen),B92,,2013,13.1,12.2,reinforced concrete,restriction for heavy traffic,1.8,2018,I,1,0,9,12.10268,50.53777
+BR-DE-036959,(V) Brücke über den Kaltenbach/- B92 Bw 20,DED44,bei Kauschwitz (Stadt Plauen),B92,,1927,3.2,17.6,reinforced concrete,,2.3,2025,II,3,2,9,12.10548,50.54435
+BR-DE-036960,(V) Brücke über den Rumpelbach/- B92 Bw 23,DED44,bei Cunsdorf (Stadt Elsterberg),B92,,2006,7.0,11.5,reinforced concrete,,1.9,2023,I,1,0,9,12.13721,50.58699
+BR-DE-036961,(V) Brücke über den Friesenweg/- B173 Bw 04,DED44,"in Plauen, Dresdener Straße",B173,G,1979,10.5,19.8,reinforced concrete,,2.5,2021,II,0,0,9,12.16397,50.50915
+BR-DE-036962,"(V) ""Hammerbrücke"" über DB(nicht elektr.)+W. Elster/- B173 Bw 03/1 ""Hammerbrücke""-ÜB rechts=Süd=os",DED44,in Plauen,B173,,2002,90.0,11.5,reinforced concrete,,2.5,2021,II,8,0,9,12.15538,50.50688
+BR-DE-036963,(V) Brücke über Gleise der DB AG (elektrifiziert)/- B282 Bw 01,DED44,in Mehltheuer (Gde. Rosenbach/V.),B282,,2013,14.0,10.5,reinforced concrete,,2.3,2019,I,3,0,9,12.0415,50.54532
+BR-DE-036964,(V) Brücke über Gleise der DB (nicht elektr.)/- B282 Bw 02,DED44,in Mehltheuer (Gde. Rosenbach/V.),B282,,1910,17.8,9.9,reinforced concrete,,2.9,2023,III,0,0,9,12.03944,50.54649
+BR-DE-036965,(V) Brücke über den Peintenbach/- B282 Bw 03,DED44,in Oberpirk (Gde. Rosenbach/V.),B282,,2006,3.4,18.9,steel,,1.5,2023,I,2,0,9,12.01258,50.54949
+BR-DE-036966,(V) Brücke über das Krichsteiggrundbächel/- B92 Bw 23.1,DED44,bei Cunsdorf (Stadt Elsterberg),B92,,2008,2.6,14.1,steel,restriction for heavy traffic,1.0,2025,I,0,0,9,12.13756,50.58798
+BR-DE-036967,(V) Brücke über eine Fußgängerunterführung/- B173 Bw 05/1 = Brückenkörper,DED44,"in Plauen, Dresdener Straße",B173,Gehweg,1979,4.6,33.9,reinforced concrete,,3.0,2025,II,3,0,9,12.17144,50.50223
+BR-DE-036968,Brücke B173 über A72 Hof-Chemnitz/B173 RiFa Zwickau - Plauen (nördlicher Überbau),DED44,Plauen,B173,A 72,1995,52.8,11.6,prestressed concrete,,2.0,2024,III,23,0,9,12.20309,50.50158
+BR-DE-036969,Brücke A72 über Kr.7814 Voigtsgrün-Neuensalz/Überbau FR Hof,DED44,Voigtsgrün,A72,K 7814,1995,18.0,15.0,prestressed concrete,,2.3,2023,II,1,0,9,12.21359,50.50662
+BR-DE-036970,Brücke A72 über Kr.7883 Altensalz-Neuensalz/Überbau FR Hof,DED44,Altensalz,A72,K 7883,1994,11.5,14.5,reinforced concrete,,2.0,2023,II,0,0,9,12.2252,50.51455
+BR-DE-036971,"Brücke A72 über Talsperre Pöhl, Triebtalbrücke/Überbau FR Hof",DED44,Altensalz,A72,,1994,315.6,14.4,prestressed concrete,,2.7,2023,III,1,0,9,12.2279,50.51673
+BR-DE-036972,"Brücke A72 über Kr.7880, Thossfell-Gansgrün/Überbau FR Hof",DED44,Thossfell,A72,K 7880,1995,10.5,15.0,reinforced concrete,,2.4,2023,II,4,0,9,12.23809,50.52464
+BR-DE-036973,Brücke A72 über WW Thossfell/Überbau FR Hof,DED44,Thossfell,A72,WiWeg.,1995,6.5,15.0,reinforced concrete,,2.0,2023,II,2,1,9,12.24298,50.52794
+BR-DE-036974,"Brücke A72 über B173, Thossfell-Pfaffengrün/Überbau FR Hof",DED44,Gospersgrün,A72,K 7816,1995,12.6,14.5,prestressed concrete,,2.4,2023,II,2,0,9,12.25504,50.53828
+BR-DE-036975,"Brücke A72 über Kr.7810, HP Thossfell-Gospersgrün/Überbau FR Hof",DED44,Gospersgrün,A72,K 7810,1995,10.5,14.5,reinforced concrete,,2.4,2023,II,0,0,9,12.25715,50.53958
+BR-DE-036976,Brücke A72 über WW bei Gospersgrün/Überbau FR Hof,DED44,Gospersgrün,A72,WiWeg.,1995,6.5,18.8,reinforced concrete,,2.2,2023,II,1,0,9,12.2648,50.54394
+BR-DE-036977,Brücke S298 über A72,DED44,Treuen,S298,A 72,1994,47.0,17.0,prestressed concrete,,2.3,2024,III,4,0,9,12.27726,50.55361
+BR-DE-036978,"Brücke A72 über K7816, Hartmannsgrün-Pfaffengrün/Überbau FR Hof",DED44,Hartmannsgrün,A72,K 7816,1994,11.1,14.8,reinforced concrete,,2.4,2023,II,0,0,9,12.28394,50.56148
+BR-DE-036979,Brücke A72 über WW bei Unterbuchwald/Überbau FR Hof,DED44,Hartmannsgrün,A72,WiWeg.,1995,6.5,18.5,reinforced concrete,,2.3,2023,II,3,0,9,12.28562,50.57126
+BR-DE-036980,Brücke A72 über den Holzbach/Überbau FR Hof,DED44,Weißensand,A72,,1995,5.9,14.8,reinforced concrete,,2.2,2023,II,1,0,9,12.28784,50.57383
+BR-DE-036981,Brücke FW über A72,DED44,Weißensand,,A 72,1995,44.3,4.5,prestressed concrete,,2.4,2024,,2,0,9,12.29474,50.5766
+BR-DE-036982,"Brücke A72 über S295, Göltzschtalbrücke Weißensand/Überbau FR Hof",DED44,Weißensand,A72,S 295,1994,364.1,14.4,prestressed concrete,,2.7,2023,III,0,0,9,12.30258,50.58032
+BR-DE-036983,Brücke A72 über WW bei Weißensand/Überbau FR Hof,DED44,Weißensand,A72,WiWeg.,1995,8.6,15.2,reinforced concrete,,2.0,2023,II,0,0,9,12.3078,50.58299
+BR-DE-036984,Brücke A72 über WW bei Schneidenbach/Überbau FR Hof,DED44,Schneidenbach,A72,WiWeg.,1995,6.5,15.5,reinforced concrete,,1.9,2023,II,1,0,9,12.32167,50.58603
+BR-DE-036985,Brücke A72 über WW bei Schneidenbach/Überbau FR Hof,DED44,Schneidenbach,A72,WiWeg.,1995,6.5,15.5,reinforced concrete,,2.0,2023,II,0,0,9,12.32597,50.58872
+BR-DE-036986,Brücke A72 über WW bei Schneidenbach/Überbau FR Hof,DED44,Schneidenbach,A72,WiWeg.,1995,6.5,15.0,reinforced concrete,,2.0,2023,II,1,0,9,12.32896,50.59146
+BR-DE-036987,(V) Brücke über den Plohnbach/- B94 Bw 05,DED44,"bei Lengenfeld,Gemark. Grün (Stadt Lengenfeld)",B94,,1998,6.0,10.5,reinforced concrete,,2.0,2024,II,0,0,9,12.37086,50.57846
+BR-DE-036988,(V) Brücke über den Dorfbach/- B94 Bw 06,DED44,bei Waldkirchen (Stadt Lengenfeld),B94,,1954,3.1,13.6,reinforced concrete,,2.3,2021,II,3,0,9,12.36735,50.57998
+BR-DE-036989,(V) Brücke über den Schönbrunner Bach/- B94 Bw 07,DED44,bei Schönbrunn (Stadt Lengenfeld),B94,,1995,3.5,17.1,reinforced concrete,,2.3,2024,II,2,0,9,12.35644,50.57971
+BR-DE-036990,(V) Brücke über den Wernesbach/- B169 Bw 11,DED44,in Rodewisch (Stadt Rodewisch),B169,,1964,6.2,13.7,reinforced concrete,,2.0,2020,III,1,0,9,12.43778,50.53156
+BR-DE-036991,(V) Brücke über den Wernesbach/- B169 Bw 12,DED44,in Wernesgrün (Gde. Steinberg),B169,,1910,4.0,57.0,reinforced concrete,,2.9,2023,III,3,0,9,12.47162,50.53057
+BR-DE-036992,(V) Brücke über den Wernesbach/- B169 Bw 13,DED44,bei Wernesgrün (Gde. Steinberg),B169,,1997,3.5,14.3,reinforced concrete,,1.3,2020,II,0,0,9,12.48517,50.53469
+BR-DE-036993,(V) Brücke über die Göltzsch - Fahrbahn in Station/- B94 Bw 01,DED44,in Rodewisch (Stadt Rodewisch),B94,,2009,12.4,11.1,reinforced concrete,,1.9,2021,I,2,0,9,12.39557,50.54122
+BR-DE-036994,(V) Brücke über die Göltzsch - Fahrb. gegen Station/- B94 Bw 02,DED44,in Rodewisch (Stadt Rodewisch),B94,,2009,12.4,11.1,reinforced concrete,,1.9,2021,I,2,0,9,12.39517,50.54137
+BR-DE-036995,"Brücke A72 über B 94, AS Reichenbach/Überbau FR Hof",DED44,Schönbrunn,A72,B 94,1995,29.7,16.3,prestressed concrete,,2.3,2023,III,5,0,9,12.33574,50.59453
+BR-DE-036996,Brücke A72 über WW Schönbrunn/Überbau FR Hof,DED44,Schönbrunn,A72,WiWeg.,1994,6.5,14.8,reinforced concrete,,2.0,2023,II,0,0,9,12.34267,50.59697
+BR-DE-036997,Brücke A72 über WW Schönbrunn/Überbau FR Hof,DED44,Schönbrunn,A72,WiWeg.,1994,6.7,15.0,reinforced concrete,,2.3,2023,II,2,0,9,12.35177,50.59808
+BR-DE-036998,(V) Brücke über die Göltzsch/- B169 Bw 09,DED44,"TOU Rodewisch,in Rodewisch (Stadt Rodewisch)",B169,,2011,18.5,16.8,reinforced concrete,,1.7,2023,I,7,0,9,12.40503,50.53274
+BR-DE-036999,(V) Brücke über den Wernesbach/- B169 Bw 10,DED44,"TOU Rodewisch,in Rodewisch (Stadt Rodewisch)",B169,,2010,5.9,64.2,reinforced concrete,restriction for heavy traffic,1.5,2023,I,1,0,9,12.41018,50.53143
+BR-DE-037000,(V) ÜberführungsBW - oben: S299 und S278/- B169 ÜBw 07Ü6,DED44,bei Rebesgrün (Stadt Auerbach/V.) / OU Göltzschtal,S278,B 169,2013,20.6,11.6,reinforced concrete,,1.3,2019,I,10,0,9,12.38007,50.52563
+BR-DE-037001,(V) ÜberführungsBW - oben: K7827/- B169 ÜBw 07Ü4,DED44,bei Reumtengrün (Stadt Auerbach/V.)/OU Göltzschtal,K7827,B 169,2015,24.8,10.1,reinforced concrete,,1.0,2020,,2,0,9,12.37345,50.50519
+BR-DE-037002,"(V) ÜberführungsBW - oben: ""Bettelweg""/- B92 ÜBw 13.5Ü2",DED44,bei Oberlosa (Stadt Plauen),,B 92,1930,22.0,4.7,reinforced concrete,,2.5,2018,,3,0,9,12.15523,50.46204
+BR-DE-037003,(V) Brücke über den Milmesbach/- B92 Bw 14,DED44,"in Plauen, Südinsel",B92,,1996,3.5,29.8,reinforced concrete,,2.0,2025,II,19,0,9,12.13866,50.48584
+BR-DE-037004,"(V) ""Gösselbrücke"" über die Weiße Elster/- B92 Bw 15",DED44,"in Plauen, Böhlerstraße",B92,,1898,26.3,14.7,reinforced concrete,,2.3,2024,III,13,0,9,12.13526,50.48889
+BR-DE-037005,(V) Brücke über einen Mühlgraben und einen Weg/- B92 Bw 16,DED44,"in Plauen, Trockentalstraße",B92,,1904,16.1,16.9,reinforced concrete,,2.5,2021,III,7,0,9,12.13081,50.4908
+BR-DE-037006,"(V) ""Friedensbrücke"" über die Syra + Dobenaustraße/- B92 Bw 17",DED44,"in Plauen, Friedensstraße",B92,G,2001,136.6,18.0,reinforced concrete,restriction for heavy traffic,2.5,2018,II,2,0,9,12.12654,50.49897
+BR-DE-037007,"(V) ""Stresemannbrücke"" über die Weiße Elster/- B173 Bw 02",DED44,"in Plauen, Stresemann Straße",B173,,1996,25.3,22.2,prestressed concrete,,1.9,2020,II,14,0,9,12.14651,50.49322
+BR-DE-037008,"(V) ""Milmesbach-Tunnel"" unter der B173/- B173 Bw 01/1",DED44,"in Plauen, Hofer Straße",B173,,1990,3.2,280.0,reinforced concrete,,2.6,2019,II,18,0,9,12.14047,50.4901
+BR-DE-037009,"(V) Brücke über den ""Unterlosaer Weg""/- B92 Bw 13.5",DED44,"OU Oelsnitz/bei Oelsnitz,Gemark. Raschau (Stadt Oel",B92,WiWeg.,2003,8.6,11.5,reinforced concrete,,1.9,2023,II,1,0,9,12.15515,50.42788
+BR-DE-037010,"(V) ÜberführungsBW - oben: ""Taltitzer Straße""/- B92 ÜBw 13.4Ü1",DED44,"OU Oelsnitz/bei Oelsnitz,Gemark. Raschau (Stadt Oel",,B 92,2005,32.4,7.5,composite steel and concrete,,2.0,2023,,0,0,9,12.14741,50.42255
+BR-DE-037011,(V) Brücke über einen Wirtschaftsweg/- B92 Bw 13.4,DED44,"OU Oelsnitz/bei Oelsnitz,Gemark. Raschau (Stadt Oel",B92,WiWeg.,2004,7.9,22.2,reinforced concrete,,2.0,2021,II,0,0,9,12.14843,50.41888
+BR-DE-037012,(V) Brücke über die Weiße Elster/- B92 Bw 13.3,DED44,"OU Oelsnitz/bei Oelsnitz,Gemark. Raschau (Stadt Oel",B92,,2004,42.6,12.1,stone,,2.0,2021,II,0,0,9,12.14913,50.41773
+BR-DE-037013,(V) Brücke über DB(nicht elektr.)+Brückenstraße/- B92 Bw 13.2,DED44,OU Oelsnitz/in Oelsnitz (Stadt Oelsnitz/V.),B92,G,2004,174.8,11.5,prestressed concrete,restriction for heavy traffic,2.5,2021,II,0,0,9,12.14998,50.41527
+BR-DE-037014,(V) Brücke über DB(nicht elekt.)+W. Elster+Elst. str/- B92 Bw 13.1,DED44,OU Oelsnitz/in Oelsnitz (Stadt Oelsnitz/V.),B92,G,2006,114.7,13.5,prestressed concrete,restriction for heavy traffic,2.5,2023,I,0,0,9,12.16397,50.41262
+BR-DE-037015,Brücke A72 über Kr.7860 Großzöbern-Ruderitz/Überbau FR Hof,DED44,Großzöbern,A72,K 7860,1991,10.6,13.2,reinforced concrete,,2.2,2021,II,2,0,9,12.02269,50.40522
+BR-DE-037016,Brücke A72 über WW Großzöbern-Geilsdorf/Übebau FR Hof,DED44,Großzöbern,A72,WiWeg.,1991,6.7,13.2,reinforced concrete,,1.9,2021,II,2,0,9,12.03223,50.40885
+BR-DE-037017,Brücke A72 über WW Kleinzöbern-Geilsdorf/Überbau FR Hof,DED44,Großzöbern,A72,WiWeg.,1992,6.0,13.2,reinforced concrete,,1.9,2021,II,0,0,9,12.04155,50.41079
+BR-DE-037018,"Brücke A72 über WW Dröda-Geilsdorf, Winterdienstwe/Überbau FR Hof",DED44,Großzöbern,A72,WiWeg.,1992,8.6,13.2,reinforced concrete,,2.3,2020,II,1,0,9,12.04761,50.4117
+BR-DE-037019,Brücke B72 über WW bei Pirk zur B 173/Überbau FR Hof,DED44,Pirk,A72,WiWeg.,1991,6.4,13.2,reinforced concrete,,1.9,2021,II,0,0,9,12.06078,50.4216
+BR-DE-037020,"Brücke A72 über Kr.7859, DB6270; Weiße Elster/Überbau FR Hof",DED44,Pirk,A72,K 7859,1992,503.5,14.5,prestressed concrete,,2.3,2023,III,2,0,9,12.0702,50.42806
+BR-DE-037021,Brücke A72 über WW Rosenberg-Rosenthal/Überbau FR Hof,DED44,Weischlitz,A72,WiWeg.,1991,5.2,14.5,reinforced concrete,,2.2,2020,II,0,0,9,12.07878,50.43264
+BR-DE-037022,Brücke A72 über WW Rosenberg-Rosenthal/Überbau FR Hof,DED44,Weischlitz,A72,WiWeg.,1991,6.2,17.0,reinforced concrete,,2.2,2021,II,1,0,9,12.08318,50.43475
+BR-DE-037023,Brücke A72 über B 173/Überbau FR Hof,DED44,Weischlitz,A72,B 173,1992,25.2,17.8,prestressed concrete,,2.2,2021,III,0,0,9,12.0912,50.43552
+BR-DE-037024,"Brücke A72 über St.311, WW - Zeltplatz/Überbau FR Hof",DED44,Taltitz,A72,S 311,1991,9.5,16.8,reinforced concrete,,2.0,2021,II,2,0,9,12.104,50.43313
+BR-DE-037025,"Brücke A72 über St.311, Taltitz-Raschau/Überbau FR Hof",DED44,Taltitz,A72,S 311,1991,15.6,14.8,reinforced concrete,,2.3,2021,II,1,0,9,12.12257,50.43417
+BR-DE-037026,Brücke A72 über WW Raschau-Unterlosa/Überbau FR Hof,DED44,Unterlosa,A72,WiWeg.,1991,7.2,13.2,reinforced concrete,,2.2,2020,II,1,0,9,12.15066,50.43813
+BR-DE-037027,Brücke A72 über B 92/Überbau FR Hof,DED44,Unterlosa,A72,B 92,1992,31.2,14.8,prestressed concrete,,2.3,2021,III,9,0,9,12.1595,50.44312
+BR-DE-037028,(V) Brücke über den Gerbersbach/- B92 Bw 12.1,DED44,in Oelsnitz (Stadt Oelsnitz/V.),B92,,1994,3.4,17.3,reinforced concrete,,2.0,2023,II,5,0,9,12.16736,50.41403
+BR-DE-037029,(V) Brücke über den Görnitzbach/- B92 Bw 12,DED44,in Görnitz (Stadt Oelsnitz/V.),B92,,2017,10.6,11.6,reinforced concrete,,2.0,2022,I,3,0,9,12.18505,50.40067
+BR-DE-037030,(V) Brücke über den Rabenbach/- B169 Bw 03,DED44,in Mechelgrün (Gde. Neuensalz),B169,,1995,7.0,11.1,reinforced concrete,,1.9,2023,II,0,0,9,12.23678,50.48556
+BR-DE-037031,(V) Brücke über die Trieb/- B169 Bw 04,DED44,in Bergen,B169,,2009,7.1,12.0,reinforced concrete,restriction for heavy traffic,1.9,2023,I,1,0,9,12.27462,50.47123
+BR-DE-037032,(V) Brücke über die Trieb/- B169 Bw 05,DED44,in Bergen,B169,,1975,7.4,10.0,reinforced concrete,,2.5,2020,III,4,0,9,12.27675,50.47419
+BR-DE-037033,(V) Brücke über die Trieb/- B169 Bw 06,DED44,in Trieb (Stadt Falkenstein/Vogtl.),B169,,1897,6.9,9.0,stone,,2.3,2019,III,4,0,9,12.28902,50.47822
+BR-DE-037034,(V) Brücke über den Friesenbach/- B173 Bw 07,DED44,bei Kleinfriesen (Stadt Plauen),B173,,1963,3.7,27.7,reinforced concrete,,2.4,2021,II,4,0,9,12.18073,50.49737
+BR-DE-037035,(V) Brücke über eine Fußgängerunterführung/- B173 Bw 06/1 = Brückenkörper,DED44,"in Plauen, Äußere Reichenbacher Straße",B173,Gehweg,1979,4.6,30.3,reinforced concrete,,3.0,2025,II,7,0,9,12.17154,50.4977
+BR-DE-037036,Brücke Ausfädelspur zur TRA über A72/Zufahrt zur Tank- und Rastanlage Vogtland,DED44,Stöckigt,,K 7837,2001,12.3,9.5,reinforced concrete,,2.7,2019,II,2,0,9,12.18616,50.4684
+BR-DE-037037,"Durchlass A72 bei Kleinfriesen DN , ÜH= m/Brücke an Wirtschaftsweg - Einmündung Ferbigtbach",DED44,Kleinfriesen,,,1938,5.6,7.0,reinforced concrete,restriction for heavy traffic,2.0,2020,V,3,0,9,12.18427,50.47696
+BR-DE-037038,Brücke Kr.7807 über A72/Brücke K7807 über A72,DED44,Oberlosa,K7807,A 72,1992,43.0,10.0,prestressed concrete,,2.0,2021,,0,0,9,12.17041,50.4512
+BR-DE-037039,Brücke A72 über WW bei Oberlosa/Überbau FR Hof,DED44,Oberlosa,A72,WiWeg.,1992,6.4,16.8,reinforced concrete,,2.2,2020,II,0,0,9,12.17639,50.45604
+BR-DE-037040,Brücke A72 über WW bei Obeerlosa/Überbau FR Hof,DED44,Oberlosa,A72,WiWeg.,1992,6.1,16.8,reinforced concrete,,2.4,2020,II,0,0,9,12.17998,50.45901
+BR-DE-037041,"Brücke A72 über Kr.6637, Stöckigt-SChloditz/Überbau FR Hof",DED44,Stöckigt,A72,K 7837,1992,8.6,14.8,reinforced concrete,,2.5,2020,II,2,0,9,12.18622,50.46808
+BR-DE-037042,Brücke A72 über WW Teuma-Tauschwitz/Überbau FR Hof,DED44,Tauschwitz,A72,WiWeg.,1992,6.2,14.8,reinforced concrete,,2.4,2020,II,3,0,9,12.18429,50.47702
+BR-DE-037043,Brücke A72 über Tal - Talbrücke Friesenbach-Plauen/Überbau FR Hof,DED44,Kleinfriesen,A72,,1992,195.5,14.8,prestressed concrete,,2.5,2021,III,5,0,9,12.18785,50.4874
+BR-DE-037044,Brücke St.312 über A72/Brücke S312 über A72,DED44,Kleinfriesen,S312,A 72,1992,43.0,13.5,prestressed concrete,,2.2,2021,II,3,0,9,12.19173,50.49271
+BR-DE-037045,(V) Brücke über den Wiesenbach/- B283 Bw 17,DED44,in Morgenröthe-Rautenkranz (Gde. Muldenhammer),B283,,1961,4.9,9.7,reinforced concrete,,1.9,2021,III,1,0,9,12.47988,50.45302
+BR-DE-037046,(V) Brücke über den Teichhausbach/- B283 Bw 18,DED44,bei Gottesberg/Tannenbergsthal (Gde. Muldenhammer),B283,,1995,6.6,10.5,stone,,2.0,2019,II,0,0,9,12.4717,50.42782
+BR-DE-037047,(V) Brücke über die Kleine Pyra/- B283 Bw 17.1,DED44,in Gottesberg/Tannenbergsthal (Gde. Muldenhammer),B283,,2002,2.9,16.1,reinforced concrete,,2.5,2019,II,0,0,9,12.47202,50.42864
+BR-DE-037048,(V) Radweg-Brücke über den Wiesenbach/- B283 Bw 17R - Radwegbrücke,DED44,in Morgenröthe-Rautenkranz (Gde. Muldenhammer),,,2010,7.8,2.6,steel,,1.3,2021,,1,0,9,12.47988,50.45302
+BR-DE-037049,(V) Brücke über die Zwickauer Mulde/- B283 Bw 16A,DED44,bei Morgenröthe-Rautenkranz (Gde. Muldenhammer),B283,,2005,27.2,10.5,reinforced concrete,,2.2,2022,I,1,0,9,12.48028,50.45449
+BR-DE-037050,"(V) ÜberführungsBW - oben:Wirtsch. weg ""Am Anger""/- B169 ÜBw 07Ü2",DED44,bei Dorfstadt (Stadt Falkenstein/V)/OU Göltzschtal,,B 169,2020,39.4,6.0,reinforced concrete,,1.0,2021,,1,0,9,12.36957,50.4896
+BR-DE-037051,"(V) ÜberführungsBW - oben: Straße ""Am Sportplatz""/- B169 ÜBw 07Ü1",DED44,bei Dorfstadt (Stadt Falkenstein/V)/OU Göltzschtal,,B 169,2019,18.3,7.2,reinforced concrete,,1.9,2024,,1,0,9,12.36679,50.48501
+BR-DE-037052,"(V) Brücke über die S 304, Dorfstädter Straße/- B169 Bw 07",DED44,"OU Göltzschtal, in Falkenstein",B169,S 304,2021,12.5,12.1,reinforced concrete,,2.0,2024,I,4,1,9,12.36261,50.47981
+BR-DE-037053,Brücke A72 über WW bei Heinersgrün/Überbau FR Hof,DED44,Heinersgrün,A72,WiWeg.,1991,7.0,13.2,reinforced concrete,,2.3,2020,II,1,0,9,11.98761,50.39266
+BR-DE-037054,Brücke A72 über Kr.7855 Heinersgrün-Gutenfürst/Überbau FR Hof,DED44,Heinersgrün,A72,K 7855,1991,10.7,12.8,reinforced concrete,,2.0,2021,II,1,0,9,11.99155,50.39456
+BR-DE-037055,Brücke A72 über WW bei Heinersgrün/Überbau FR Hof,DED44,Heinersgrün,A72,WiWeg.,1991,6.7,13.2,reinforced concrete,,2.0,2021,II,1,0,9,11.99785,50.3964
+BR-DE-037056,Brücke A72 über WW zur Talsperre Dröda/Überbau FR Hof,DED44,Heinersgrün,A72,WiWeg.,1991,7.0,13.2,reinforced concrete,,2.3,2020,II,1,0,9,12.00376,50.3969
+BR-DE-037057,(V) Brücke über die Weiße Elster/- B92 Bw 07,DED44,bei Adorf (Stadt Adorf/V.),B92,,2009,9.0,15.0,reinforced concrete,restriction for heavy traffic,1.9,2020,I,1,0,9,12.25342,50.29982
+BR-DE-037058,(V) Brücke über den Tetterweinbach/- B92 Bw 08,DED44,bei Leubetha (Stadt Adorf/V.),B92,,2014,6.9,14.4,reinforced concrete,,1.2,2020,I,0,0,9,12.24661,50.34116
+BR-DE-037059,(V) Brücke über Gleise der DB AG (nicht elektr.)/- B92 Bw 09,DED44,bei Rebersreuth (Stadt Adorf/V.),B92,,1988,10.0,10.0,composite steel and concrete,,2.9,2022,II,3,0,9,12.22969,50.35075
+BR-DE-037060,(V) Brücke über die Weiße Elster/- B92 Bw 10,DED44,bei Rebersreuth (Stadt Adorf/V.),B92,,1946,17.5,10.0,reinforced concrete,,2.3,2022,II,1,0,9,12.2295,50.35228
+BR-DE-037061,(V) Brücke über den Würschnitzbach/- B92 Bw 11,DED44,bei Unterwürschnitz (Gde. Mühlental),B92,,1994,5.6,23.0,reinforced concrete,,2.2,2020,II,2,0,9,12.21732,50.36629
+BR-DE-037062,(V) Brücke über den Ebersbach/- B283 Bw 27,DED44,in Siebenbrunn (Stadt Markneukirchen),B283,,1936,5.0,13.6,reinforced concrete,restriction for heavy traffic,3.5,2021,II,2,0,9,12.3069,50.30969
+BR-DE-037063,(V) Brücke über Gleise der DB AG (nicht elektr.)/- B283 Bw 28,DED44,in Siebenbrunn (Stadt Markneukirchen),B283,,1913,22.4,8.8,reinforced concrete,,2.8,2020,III,2,0,9,12.30555,50.3091
+BR-DE-037064,(V) Brücke über den Flutgraben des Schwarzbaches/- B283 Bw 29,DED44,in Adorf (Stadt Adorf/V.),B283,,1995,11.3,14.8,reinforced concrete,,2.0,2023,II,4,0,9,12.25883,50.32119
+BR-DE-037065,(V) Brücke über die Weiße Elster und Schwarzbach/- B283 Bw 30,DED44,in Adorf (Stadt Adorf/V.),B283,,2001,23.5,17.3,prestressed concrete,,2.4,2024,II,5,0,9,12.25764,50.32139
+BR-DE-037066,(V) Brücke als Überfluter Weiße Elster/- B92 Bw 07.1,DED44,bei Adorf (Stadt Adorf/V.),B92,,2007,2.2,19.3,reinforced concrete,,1.8,2023,I,4,0,9,12.25246,50.30052
+BR-DE-037067,(V) Brücke über den Steinbach/- B283 Bw 19,DED44,in Klingenthal (Stadt Klingenthal),B283,,1875,2.8,9.2,stone,,2.5,2019,II,2,0,9,12.4817,50.38542
+BR-DE-037068,(V) Brücke über den Steindöbrabach/- B283 Bw 20,DED44,in Klingenthal (Stadt Klingenthal),B283,,1900,5.0,11.1,stone,,2.9,2019,III,1,0,9,12.47568,50.37501
+BR-DE-037069,(V) Brücke über den Brunndöbrabach/- B283 Bw 21,DED44,in Klingenthal (Stadt Klingenthal),B283,,1960,5.5,16.7,reinforced concrete,,2.0,2023,III,10,0,9,12.46915,50.35657
+BR-DE-037070,(V) Brücke über die Zwota/- B283 Bw 22/1,DED44,in Klingenthal (Stadt Klingenthal),B283,,2007,6.3,24.1,reinforced concrete,restriction for heavy traffic,1.2,2019,I,9,0,9,12.46821,50.35547
+BR-DE-037071,(V) Brücke über die Zwota/- B283 Bw 23,DED44,in Zwota (Stadt Klingenthal),B283,,1994,14.6,11.0,reinforced concrete,,2.0,2023,II,0,0,9,12.44653,50.35614
+BR-DE-037072,(V) Brücke über den Glasbach/- B283 Bw 24,DED44,in Zwota (Stadt Klingenthal),B283,,1982,2.1,22.2,reinforced concrete,,2.5,2021,III,2,0,9,12.4324,50.35391
+BR-DE-037073,(V) Brücke über die Zwota/- B283 Bw 25,DED44,in Zwota (Stadt Klingenthal),B283,,2000,7.3,10.7,reinforced concrete,,1.6,2023,II,0,0,9,12.42616,50.35219
+BR-DE-037074,(V) Brücke über eine kommunale Straße/- B283 Bw 26,DED44,in Markneukirchen,B283,G,1938,17.4,10.6,reinforced concrete,,1.9,2023,III,2,0,9,12.33374,50.313
+BR-DE-037075,(V) Brücke über das Pfarrbächel/- B92 Bw 03,DED44,bei Raun (Gde. Bad Brambach),B92,,1935,3.1,8.9,reinforced concrete,,1.4,2023,II,1,1,9,12.30032,50.26737
+BR-DE-037076,(V) Brücke über den Rauner Bach/- B92 Bw 04,DED44,bei Raun (Gde. Bad Brambach),B92,,1973,11.4,11.5,prestressed concrete,,2.0,2024,III,1,0,9,12.29392,50.27314
+BR-DE-037077,(V) Brücke über den Rauner Bach/- B92 Bw 05,DED44,bei Sohl (Stadt Bad Elster),B92,,1981,9.0,11.0,prestressed concrete,,2.0,2024,III,0,0,9,12.29195,50.27688
+BR-DE-037078,(V) Brücke über den Rauner Bach/- B92 Bw 06,DED44,bei Mühlhausen (Stadt Bad Elster),B92,,1937,5.4,9.0,reinforced concrete,,2.4,2022,II,0,0,9,12.27511,50.28527
+BR-DE-037079,"(V) ""Fleißenbachtalbrücke"" und über Gemeindestraße/- B92 Bw 02",DED44,OU Bad Brambach/bei Bad Brambach (Gde. Bad Brambach,B92,G,2001,159.0,11.5,reinforced concrete,,2.0,2019,II,0,0,9,12.31852,50.22022
+BR-DE-037080,(V) Brücke über die Rohrbacher Straße/- B92 Bw 02.2,DED44,OU Bad Brambach/bei Bad Brambach (Gde. Bad Brambach,B92,G,2000,10.3,25.2,reinforced concrete,,1.9,2024,II,0,0,9,12.31362,50.23088
+BR-DE-037081,"(V) ÜberführungsBW - oben: ""Forststraße""/- B92 ÜBw 01Ü2",DED44,OU Bad Brambach/bei Bad Brambach (Gde. Bad Brambach,,B 92,2000,17.6,9.0,reinforced concrete,,2.0,2023,,0,0,9,12.31871,50.21791
+BR-DE-037082,"(V) ÜberführungsBW - oben: ""Fleißner Straße""/- B92 ÜBw 02Ü1",DED44,OU Bad Brambach/bei Bad Brambach (Gde. Bad Brambach,,B 92,2002,28.0,6.0,prestressed concrete,,2.0,2019,,1,0,9,12.32122,50.22208
+BR-DE-037083,(V) Brücke über einen Wirtschaftsweg/- B92 Bw 02.1,DED44,OU Bad Brambach/bei Bad Brambach (Gde. Bad Brambach,B92,WiWeg.,2002,8.1,20.9,steel,,2.3,2025,II,1,0,9,12.31932,50.22851
+BR-DE-037084,"(V) ""Grenzbrücke"" über den Scheidebach/- B92 Bw 01",DED44,bei Schönberg (Gde. Bad Brambach),B92,,1997,91.2,15.0,prestressed concrete,restriction for heavy traffic,2.4,2023,II,0,0,9,12.31525,50.17281
+BR-DE-037085,"(V) Radweg-Brücke ""Alte Grenzbrücke"" ü. Scheidebach/- B92 Bw 01R - Radwegbrücke",DED44,bei Schönberg (Gde. Bad Brambach),,,1800,5.8,9.0,reinforced concrete,restriction for heavy traffic,1.8,2020,,0,0,9,12.31525,50.1729
+BR-DE-037086,(Z) Brücke über den Dorfbach/Brücke über den Dorfbach,DED45,BEI SCHLAGWITZ,B175,,1840,5.0,7.5,stone,,3.0,2023,II,1,0,9,12.64589,50.9008
+BR-DE-037087,A72-N BW14 (A72:20) AS Niederfrohna/Richtungsfahrbahn Leipzig-Chemnitz,DED45,Niederfrohna,A72,S 241,2005,22.5,16.0,prestressed concrete,,2.2,2022,I,1,0,9,12.7366,50.90348
+BR-DE-037088,(Z) Brücke über die Gemeindestraße (ehem. K 9377)/Rifa Zwickau,DED45,bei Dennheritz,B93,G,1994,22.4,14.8,reinforced concrete,,2.8,2017,III,0,0,9,12.45504,50.80035
+BR-DE-037089,(Z) Brücke über die B 93/Brücke über die B 93,DED45,Dennheritz,S289,B 93,1993,46.2,13.8,prestressed concrete,,3.0,2017,I,0,0,9,12.44971,50.81646
+BR-DE-037090,(Z) Brücke über die S 288/Rifa Zwickau,DED45,bei Meerane,B93,S 288,1994,15.0,15.1,prestressed concrete,,2.3,2017,II,1,0,9,12.44787,50.82824
+BR-DE-037091,(Z) Brücke über die Gemeindestraße (ehemals S 288)/Richtungsfahrbahn Leipzig - Zwickau,DED45,Meerane,B93,G,1995,19.2,15.0,prestressed concrete,,2.5,2017,II,3,0,9,12.44157,50.84108
+BR-DE-037092,(Z) Brücke über den Schindmaasbach/Brücke über den Schindmaasbach,DED45,NIEDERSCHINDMAAS,B175,,1840,5.1,9.9,stone,,2.8,2021,II,4,0,9,12.4917,50.81558
+BR-DE-037093,A4-W BW114/Richtungsfahrbahn Aachen-Görlitz,DED45,Höckendorf,A4,,2001,17.3,18.0,reinforced concrete,,2.3,2020,II,1,0,9,12.49487,50.8373
+BR-DE-037094,A4-W BW116/Richtungsfahrbahn Aachen-Görlitz,DED45,Dennheritz,A4,G,2001,14.7,22.4,reinforced concrete,,2.1,2020,II,2,0,9,12.47316,50.82692
+BR-DE-037095,A4-W BW121/Richtungsfahrbahn Aachen-Görlitz,DED45,Leitelshain,A4,WiWeg.,2002,6.1,18.0,reinforced concrete,,1.8,2020,II,0,0,9,12.41453,50.83162
+BR-DE-037096,A4-W BW115 (A4:63) AS Glauchau-West/Richtungsfahrbahn Aachen-Görlitz,DED45,Glauchau,A4,S 288,2001,15.9,19.2,reinforced concrete,,2.2,2020,II,1,0,9,12.48813,50.83334
+BR-DE-037097,A4-W BW117/Richtungsfahrbahn Aachen - Görlitz,DED45,Dennheritz,A4,WiWeg.,2001,22.3,18.6,reinforced concrete,,2.3,2020,II,0,0,9,12.46952,50.82622
+BR-DE-037098,"A4-W BW117Ü2 (A4:62) AS Meerane/Verflechtungsspur B93 / A4 (Seite Aachen, West)",DED45,Meerane,A4,A 4,1994,74.2,11.2,prestressed concrete,,2.4,2023,III,1,0,9,12.44904,50.82455
+BR-DE-037099,A4-W BW117Ü1/Alte Anschlussstelle Meerane,DED45,Meerane,,A 4,1996,65.6,9.5,prestressed concrete,,2.3,2019,II,1,1,9,12.44556,50.82472
+BR-DE-037100,A4-W BW118/Richtungsfahrbahn Aachen-Görlitz,DED45,Meerane,A4,WiWeg.,2002,6.1,18.0,reinforced concrete,,2.0,2020,II,0,0,9,12.43458,50.82541
+BR-DE-037101,A4-W BW120/Richtungsfahrbahn Aachen-Görlitz,DED45,Leitelshain,A4,S 288,2002,13.0,18.0,reinforced concrete,,2.0,2020,II,1,0,9,12.41934,50.82971
+BR-DE-037102,"A4-W BW122, Pleißetalbrücke Crimmitschau/Richtungsfahrbahn Aachen - Görlitz",DED45,Crimmitschau,A4,S 54,1997,549.5,17.7,prestressed concrete,,2.3,2020,III,1,0,9,12.39352,50.83436
+BR-DE-037103,A4-W BW124/Richtungsfahrbahn Aachen-Görlitz,DED45,Frankenhausen,A4,WiWeg.,1997,6.4,18.1,reinforced concrete,,2.2,2020,II,2,0,9,12.3713,50.83593
+BR-DE-037104,(Z) Brücke Verbindungsrampe über die B 175/,DED45,Mosel,B175,B 175,2016,39.7,11.6,composite steel and concrete,,2.5,2022,I,0,0,9,12.48255,50.80257
+BR-DE-037105,(Z) Brücke Verbindungsrampe über die Bahn/,DED45,Mosel,B175,WiWeg.,2016,61.2,18.1,composite steel and concrete,,1.9,2022,I,0,0,9,12.4834,50.80208
+BR-DE-037106,(Z) Brücke über den Dürrenuhlsdorfer Bach/,DED45,SCHLAGWITZ,B175,,2015,4.0,9.0,reinforced concrete,,1.3,2020,I,1,0,9,12.63256,50.89562
+BR-DE-037107,(Z) Brücke über den Ziegeleibach/Brücke über den Ziegeleibach,DED45,GLAUCHAU,B175,,2002,2.2,96.0,reinforced concrete,,1.9,2021,II,7,0,9,12.54354,50.84152
+BR-DE-037108,(Z) Brücke über die Muldenflutrinne/Brücke über die Muldenflutrinne,DED45,Glauchau,B175,,1928,119.0,12.0,reinforced concrete,restriction for heavy traffic,3.9,2024,III,10,0,9,12.52023,50.82194
+BR-DE-037109,(Z) Brücke über ehem. Grubenbahn/,DED45,CALLENBERG,B180,,2022,4.0,18.9,steel,,1.0,2022,,1,0,9,12.64739,50.82431
+BR-DE-037110,(Z) Brücke über die Zwickauer Mulde/Brücke über die Zwickauer Mulde,DED45,WALDENBURG,B180,,1938,81.0,15.2,composite steel and concrete,restriction for heavy traffic,3.5,2019,V,3,0,9,12.60796,50.87314
+BR-DE-037111,(Z) Brücke über die Wiera/Brücke über die Wiera,DED45,NIEDERWIERA,B180,,1935,5.2,8.7,reinforced concrete,,2.8,2020,III,0,0,9,12.5457,50.89477
+BR-DE-037112,A4-W BW113/Richtungsfahrbahn Aachen-Görlitz,DED45,Höckendorf,A4,WiWeg.,2003,6.1,18.0,reinforced concrete,,1.7,2020,II,1,0,9,12.50092,50.8393
+BR-DE-037113,"A4-W BW110, Muldebrücke Glauchau/Richtungsfahrbahn Aachen - Görlitz",DED45,Glauchau,A4,,2004,188.0,18.0,prestressed concrete,,2.5,2022,III,2,0,9,12.55784,50.8439
+BR-DE-037114,(Z) Muldenbrücke OU Glauchau/Überbau Nord: RF Zwickau - BAB 4,DED45,Glauchau,B175,WiWeg.,2002,171.0,10.2,prestressed concrete,,2.3,2019,II,0,0,9,12.54571,50.83992
+BR-DE-037115,(Z) Brücke über den Lungwitzbach/Richtungsfahrbahn Zwickau - BAB A 4,DED45,Glauchau,B175,,2002,29.4,10.4,prestressed concrete,,2.3,2019,II,6,1,9,12.5509,50.8339
+BR-DE-037116,(Z) Brücke über die Stadtmulde/Überbau Süd - RiFa Zwickau-Glauchau,DED45,Glauchau,B175,,2002,29.4,10.4,prestressed concrete,,2.3,2019,II,0,0,9,12.54263,50.83143
+BR-DE-037117,A4-W BW107/Richtungsfahrbahn Aachen-Görlitz,DED45,Reinholdshain,A4,K 7351,2004,14.3,18.0,reinforced concrete,,2.4,2022,II,1,0,9,12.58011,50.84304
+BR-DE-037118,A4-W BW107Ü1/,DED45,Reinholdshain,,A 4,2004,50.0,4.5,prestressed concrete,,2.3,2022,II,1,0,9,12.56976,50.84407
+BR-DE-037119,A4-W BW109/Richtungsfahrbahn Aachen-Görlitz,DED45,Reinholdshain,A4,K 7370,2004,10.7,18.0,reinforced concrete,,2.4,2022,II,1,0,9,12.56383,50.84399
+BR-DE-037120,A4-W BW110Ü1 (A4:64) AS Glauchau-Ost/B175 RiFa Waldenburg-Glauchau,DED45,Glauchau,B175,A 4,2004,58.0,12.2,reinforced concrete,,2.4,2022,II,3,0,9,12.54272,50.84336
+BR-DE-037121,A4-W BW110Ü2/,DED45,Glauchau,,A 4,2004,50.0,6.0,prestressed concrete,,2.3,2022,II,1,1,9,12.52524,50.84158
+BR-DE-037122,A4-W BW112/Richtungsfahrbahn Aachen-Görlitz,DED45,Glauchau,A4,K 7377,2004,27.7,18.0,prestressed concrete,,2.5,2022,III,2,0,9,12.51786,50.84102
+BR-DE-037123,A4-W BW102 (A4:65) AS Hohenstein-Ernstthal/Richtungsfahrbahn Aachen-Görlitz,DED45,Grumbach,A4,B 180,2005,17.2,19.6,prestressed concrete,,2.3,2023,I,12,0,9,12.64715,50.81852
+BR-DE-037124,A4-W BW104/Richtungsfahrbahn Aachen-Görlitz,DED45,Grumbach,A4,K 7352,2007,11.2,18.0,reinforced concrete,restriction for heavy traffic,2.3,2024,I,2,0,9,12.62555,50.82476
+BR-DE-037125,A4-W BW105/Richtungsfahrbahn Aachen-Görlitz,DED45,Grumbach,A4,G,2007,6.1,18.2,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,12.62073,50.82579
+BR-DE-037126,A4-W BW105Ü1/,DED45,Ebersbach,,A 4,2007,54.2,10.0,prestressed concrete,restriction for heavy traffic,2.3,2024,I,0,0,9,12.60236,50.8309
+BR-DE-037127,A4-W BW106/Richtungsfahrbahn Aachen-Görlitz,DED45,Ebersbach,A4,WiWeg.,2007,6.4,18.0,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,12.58886,50.83986
+BR-DE-037128,(Z) Brücke über den Gründbach/Brücke über den Gründbach,DED45,Waldenburg,B180,,2010,46.0,12.0,reinforced concrete,restriction for heavy traffic,2.4,2022,I,0,0,9,12.5867,50.87403
+BR-DE-037129,(Z) Brücke über den Roten Graben und einen Radweg/Brücke über den Roten Graben und einen Radweg,DED45,Waldenburg,B180,Radweg,2010,12.5,26.9,reinforced concrete,,1.9,2022,I,0,0,9,12.58826,50.8787
+BR-DE-037130,(Z) Brücke im Zuge der B 180 alt über B 180 neu/Brücke im Zuge der B 180 alt über die B 180 neu,DED45,Waldenburg,K7373,B 180,2010,19.7,10.5,reinforced concrete,,2.0,2022,,5,0,9,12.58832,50.88125
+BR-DE-037131,(Z) Brücke Hausdorfkurve Weidensdorf/,DED45,Weidensdorf,B175,,2018,2.4,9.0,reinforced concrete,,1.0,2024,I,2,0,9,12.54279,50.84666
+BR-DE-037132,A4-W BW101/Richtungsfahrbahn Aachen-Görlitz,DED45,Hohenstein - Ernstthal,A4,WiWeg.,2009,6.1,18.2,reinforced concrete,,1.7,2021,I,2,0,9,12.66802,50.81457
+BR-DE-037133,A4-W BW96/Richtungsfahrbahn Aachen-Görlitz,DED45,Wüstenbrand,A4,G,2009,11.2,17.2,reinforced concrete,,2.3,2021,I,1,0,9,12.7459,50.81917
+BR-DE-037134,A4-W BW97/Richtungsfahrbahn Aachen-Görlitz,DED45,Wüstenbrand,A4,Forstw.,2009,7.2,18.0,reinforced concrete,,1.7,2021,I,2,0,9,12.74072,50.81849
+BR-DE-037135,A4-W BW97Ü1/,DED45,Hohenstein-Ernstthal,,A 4,2007,52.2,9.0,prestressed concrete,,2.3,2024,I,4,0,9,12.72808,50.81569
+BR-DE-037136,A4-W BW98/Richtungsfahrbahn Aachen-Görlitz,DED45,Hohenstein-Ernstthal,A4,WiWeg.,2009,6.4,18.0,reinforced concrete,,2.0,2021,I,2,0,9,12.71852,50.8114
+BR-DE-037137,A4-W BW99/Richtungsfahrbahn Aachen-Görlitz,DED45,Hohenstein Ernstthal,A4,K 7317,2009,11.0,18.0,reinforced concrete,,2.3,2021,I,3,0,9,12.70444,50.80915
+BR-DE-037138,A4-W BW99Ü1/,DED45,Hohenstein-Ernstthal,,A 4,2010,39.5,2.8,composite steel and concrete,restriction for heavy traffic,2.0,2021,,5,0,9,12.70058,50.80963
+BR-DE-037139,A4-W BW100/Richtungsfahrbahn Aachen-Görlitz,DED45,Hohenstein-Ernstthal,A4,WiWeg.,2009,7.1,18.0,reinforced concrete,,2.3,2021,I,6,0,9,12.68583,50.81307
+BR-DE-037140,(Z) Brücke über den Mühlbach/Brücke über den Mühlbach,DED45,in LANGENBERNSDORF,B175,,2002,7.3,32.7,reinforced concrete,,2.2,2019,II,3,0,9,12.3223,50.75509
+BR-DE-037141,(Z) Brücke über den Aubach/Brücke über den Aubach,DED45,IN OBERALBERTSDORF,B175,,1964,2.2,8.4,reinforced concrete,,2.8,2021,II,2,0,9,12.29316,50.76669
+BR-DE-037142,(Z) Brücke über den Schäbigtbach/,DED45,Mosel,B175,,1994,2.2,30.8,reinforced concrete,,1.3,2024,II,2,0,9,12.48063,50.79886
+BR-DE-037143,(Z) Brücke über die Pleiße/Brücke über die Pleiße,DED45,Werdau,B175,,2003,18.0,19.1,reinforced concrete,restriction for heavy traffic,2.5,2021,II,16,0,9,12.37687,50.7396
+BR-DE-037144,(Z) Brücke über den Meiselbach/Brücke über den Meiselbach,DED45,LANGENBERNSDORF,B175,,1975,4.2,18.8,reinforced concrete,,2.4,2021,II,1,0,9,12.34728,50.74571
+BR-DE-037145,(Z) Brücke über den Badweg/Rifa Zwickau,DED45,bei Crossen,B93,WiWeg.,1994,11.8,14.4,reinforced concrete,,2.5,2017,II,1,0,9,12.49782,50.76997
+BR-DE-037146,(Z) Brücke über den Birkengrundbach/Rifa Zwickau,DED45,bei Kleinwulm,B93,,1994,6.6,14.3,reinforced concrete,,2.3,2017,II,0,0,9,12.4936,50.77787
+BR-DE-037147,(Z) Brücke über den Birkengrundbach/Brücke über den Birkengrundbach,DED45,bei Kleinwulm,,,1994,7.0,6.0,reinforced concrete,,1.9,2017,,0,0,9,12.4936,50.7766
+BR-DE-037148,(Z) Brücke über die GVS Wulm-Kleinwulm/Rifa Zwickau,DED45,bei Kleinwulm,B93,G,1994,11.4,14.0,reinforced concrete,,2.4,2017,II,1,0,9,12.49332,50.78003
+BR-DE-037149,(Z) Muldenbrücke/RiFa Meerane - Zwickau,DED45,Mosel,B93,K 9316,1994,221.0,17.5,prestressed concrete,restriction for heavy traffic,3.0,2017,III,1,0,9,12.49126,50.7832
+BR-DE-037150,(Z) Brücke im Zuge der K 6708 über die B 93/Brücke im Zuge der K 6708 über die B 93,DED45,Mosel,K6708,B 93,1994,59.2,10.0,prestressed concrete,,2.8,2023,,1,0,9,12.48003,50.78696
+BR-DE-037151,(Z) Brücke zur Anbindung B 175/RiFa Ast Meerane (Zwickau) nach Glauchau,DED45,Mosel,B93,B 93,1993,47.0,9.5,prestressed concrete,,2.8,2023,III,3,0,9,12.47643,50.78851
+BR-DE-037152,(Z) Wirtschaftswegbrücke über die B 93/Wirtschaftswegbrücke über die B 93,DED45,Mosel,,B 93,1993,45.2,4.5,prestressed concrete,,2.5,2017,III,0,0,9,12.46666,50.79093
+BR-DE-037153,(Z) Brücke über B 175/Brücke über die B 175,DED45,Werdau,S289,B 175,2007,53.3,17.5,prestressed concrete,,2.3,2018,I,5,0,9,12.37205,50.73955
+BR-DE-037154,(Z) Brücke über den Tierdurchlaß/TBw 1 Rifa Zwickau,DED45,bei Zwickau,B93,,1993,11.0,14.8,reinforced concrete,,2.6,2017,II,1,0,9,12.50137,50.74439
+BR-DE-037155,(Z) Brücke Bw 20 -Talübergang Schneppendorf-/B 93 Bw 20 Richtungsfahrbahn Meerane-Zwickau,DED45,Schneppendorf,B93,G,1994,106.0,15.0,prestressed concrete,restriction for heavy traffic,3.0,2017,III,3,1,9,12.5023,50.75661
+BR-DE-037156,(Z) Brücke über die S 286 (neu)/Rifa Zwickau,DED45,bei Crossen,B93,S 286,1993,20.7,14.5,reinforced concrete,,3.0,2017,III,23,0,9,12.50214,50.76474
+BR-DE-037157,(Z) Brücke über den Dorfbach/Brücke über den Dorfbach,DED45,in Bernsdorf,B173,,1993,7.5,11.6,reinforced concrete,,2.4,2024,II,1,0,9,12.66348,50.76838
+BR-DE-037158,(Z) Brücke über den Mülsenbach/,DED45,MUELSEN ST. JACOB,B173,,1982,11.2,11.8,prestressed concrete,,2.7,2021,III,16,0,9,12.57444,50.73877
+BR-DE-037159,(Z) Brücke über stillg. Betriebsbahn bei Colombste/,DED45,Zwickau-Pöhlau,B173,,1950,5.8,9.7,reinforced concrete,,2.9,2021,II,3,0,9,12.55175,50.72416
+BR-DE-037160,(Z) Brücke über stillgelegte Betriebsbahn/Brücke über stillgelegte Betriebsbahn,DED45,Zwickau-Pöhlau,B173,,1906,8.8,8.9,reinforced concrete,,2.8,2021,II,2,0,9,12.53562,50.72004
+BR-DE-037161,(Z) Brücke über den Birkengrundbach/Brücke über den Birkengrundbach,DED45,CROSSEN,B93,,1994,2.5,43.4,reinforced concrete,,1.8,2017,II,3,0,9,12.50243,50.76183
+BR-DE-037162,(Z) Überführung der Gemeindestraße bei Rümpf/Überführung der Gemeindestraße bei Rümpf,DED45,Lichtenstein,,B 173,2002,20.9,10.0,reinforced concrete,,2.3,2019,,0,0,9,12.61363,50.76178
+BR-DE-037163,(Z) Brücke über die City-Bahn/,DED45,Lichtenstein,B173,,2002,34.5,11.5,prestressed concrete,,2.2,2019,II,1,0,9,12.62762,50.77003
+BR-DE-037164,(Z) Talbrücke über die Rödlitzaue/,DED45,Lichtenstein,B173,K 7333,2003,355.0,11.5,prestressed concrete,restriction for heavy traffic,2.4,2021,II,1,0,9,12.632,50.7682
+BR-DE-037165,(Z) Brücke über den Wilddurchlass/Wilddurchlass BW 4,DED45,Lichtenstein,B173,,2003,7.0,16.7,steel,,2.5,2020,II,0,0,9,12.64389,50.76411
+BR-DE-037166,(Z) Brücke über den Wilddurchlass/Brücke über den Wilddurchlass,DED45,Lichtenstein,B173,,2002,4.0,17.2,steel,,1.5,2019,II,1,0,9,12.60223,50.75583
+BR-DE-037167,(Z) Brücke über den Wilddurchlass/Brücke über den Wilddurchlass,DED45,Lichtenstein,B173,,2002,4.0,19.6,steel,,1.1,2019,II,1,0,9,12.60212,50.75491
+BR-DE-037168,(Z) Brücke über den Erlengrundweg/,DED45,Lichtenstein,B173,G,2002,9.5,11.5,reinforced concrete,,1.4,2025,II,1,0,9,12.62723,50.77019
+BR-DE-037169,(Z) Brücke über die S 286 neu/RiFa Chemnitz nach Zwickau,DED45,Zwickau-Pöhlau,B173,S 286,2007,36.3,10.2,prestressed concrete,restriction for heavy traffic,1.8,2024,I,3,0,9,12.55523,50.72748
+BR-DE-037170,(Z) Brücke über den Lungwitzbach/Brücke über den Lungwitzbach,DED45,OBERLUNGWITZ,B173,,2006,9.0,11.2,reinforced concrete,restriction for heavy traffic,1.2,2023,I,4,0,9,12.76098,50.79108
+BR-DE-037171,(Z) Brücke über den Lungwitzbach/Brücke über den Lungswitzbach,DED45,in Oberlungwitz,B173,,1993,4.8,102.6,reinforced concrete,,1.1,2024,II,1,0,9,12.75088,50.79146
+BR-DE-037172,(Z) Brücke über den Lungwitzbach - Hirschbrücke/Brücke über den Lungwitzbach,DED45,OBERLUNGWITZ,B173,,1963,14.3,15.0,reinforced concrete,,3.0,2019,II,4,0,9,12.69869,50.78197
+BR-DE-037173,(Z) Brücke über den Lungwitzbach/Brücke über den Lungwitzbach,DED45,Oberlungswitz,B180,,1993,8.8,15.6,reinforced concrete,,1.8,2021,II,3,0,9,12.70123,50.78205
+BR-DE-037174,(Z) Brücke über den Goldbach/Brücke über den Goldbach,DED45,HERMSDORF,B180,,1934,3.2,9.9,reinforced concrete,restriction for heavy traffic,3.0,2020,III,8,1,9,12.69256,50.78269
+BR-DE-037175,(Z) Brücke über den Hüttengrundbach/Brücke über den Hüttengrundbach,DED45,HERMSDORF,B180,,1988,3.7,26.7,reinforced concrete,,2.2,2018,II,0,0,9,12.68166,50.79008
+BR-DE-037176,(Z) Brücke über die Pleiße/Brücke über die Pleiße,DED45,LICHTENTANNE,B173,,1870,5.4,13.5,stone,,2.3,2024,II,7,0,9,12.42597,50.69246
+BR-DE-037177,(Z) Brücke über Bach und Gemeindestraße/Brücke über Bach und Gemeindestraße,DED45,SCHOENFELS,B173,G,2005,16.1,10.5,reinforced concrete,,1.3,2022,I,0,0,9,12.40596,50.6732
+BR-DE-037178,(Z) Brücke über die B 173/Brücke über die B 173,DED45,Lichtentanne,S293,B 173,2007,19.8,11.4,reinforced concrete,restriction for heavy traffic,1.9,2018,I,10,0,9,12.43403,50.69695
+BR-DE-037179,Brücke A72 über DB 6650 Zwickau-Falkenstein/Überbau FR Hof,DED45,Voigtsgrün,A72,,1993,17.4,14.8,prestressed concrete,,2.4,2023,II,0,0,9,12.41793,50.62466
+BR-DE-037180,"Brücke A72 über St.282, Schönfels-Hirschfeld/Überbau FR Hof",DED45,Voigtsgrün,A72,S 282,1994,10.5,14.5,reinforced concrete,,2.5,2023,II,2,0,9,12.43229,50.63514
+BR-DE-037181,"Brücke A72 über St.293, AS Zwickau-West/Überbau FR Hof",DED45,Voigtsgrün,A72,S 293,1994,14.0,16.5,reinforced concrete,,2.4,2023,II,3,0,9,12.4413,50.63912
+BR-DE-037182,"Breücke A72 über St.293, Ebersbrunn-Irfersgrün/Überbau FR Hof",DED45,Voigtsgrün,A72,WiWeg.,1994,18.1,15.0,reinforced concrete,,2.2,2023,II,1,0,9,12.4449,50.64098
+BR-DE-037183,Brücke A72 über WW bei Ebersbrunn/Überbau FR Hof,DED45,Ebersbrunn,A72,WiWeg.,1994,7.0,14.5,reinforced concrete,,1.9,2023,II,0,0,9,12.44876,50.64336
+BR-DE-037184,"Brücke A72 über Kr.6707, Rottmannsdorf-Hirschfeld/Überbau FR Hof",DED45,Hirschfeld,A72,K 211,1994,10.1,14.8,reinforced concrete,,2.0,2023,II,3,0,9,12.47193,50.64905
+BR-DE-037185,Brücke A72 über WW Rottmansdorf-Culitzsch/Überbau FR Hof,DED45,Rottmannsdorf,A72,K 1,1994,9.0,20.3,reinforced concrete,,2.4,2023,II,2,0,9,12.49331,50.65073
+BR-DE-037186,(Z) Brücke über den Teichabfluss Schafteich/Brücke über den Teichabfluss,DED45,WIESENBURG,B93,,1806,3.5,9.6,stone,,3.5,2020,II,1,0,9,12.56413,50.6463
+BR-DE-037187,(Z) Brücke über die Gleise der DB AG/,DED45,Silberstraße,B93,,1910,17.9,11.5,reinforced concrete,,1.9,2020,I,2,0,9,12.55078,50.66263
+BR-DE-037188,(Z) Brücke über die Zwickauer Mulde/Brücke ü. d. Zwickauer Mulde i. Z. d. B 93,DED45,in Silberstraße,B93,,1994,50.0,10.6,prestressed concrete,,2.7,2022,II,0,0,9,12.54797,50.66314
+BR-DE-037189,(Z) Brücke über den Vielauer Bach/Brücke über den Vielauer Bach,DED45,NIEDERHASSLAU,B93,,1930,4.7,16.5,reinforced concrete,,2.1,2021,III,6,0,9,12.52841,50.67298
+BR-DE-037190,A72-S BW40/Richtungsfahrbahn Chemnitz - Hof,DED45,Zschocken,A72,WiWeg.,2005,6.5,12.5,reinforced concrete,,2.1,2023,I,1,0,9,12.66314,50.69032
+BR-DE-037191,A72-S BW43/Richtungsfahrbahn Chemnitz-Hof,DED45,Zschocken,A72,G,2007,6.5,15.3,reinforced concrete,restriction for heavy traffic,1.8,2023,I,0,0,9,12.64889,50.68367
+BR-DE-037192,A72-S BW44/Richtungsfahrbahn Chemnitz-Hof,DED45,Thiersfeld,A72,G,2007,6.7,15.2,reinforced concrete,restriction for heavy traffic,2.0,2023,I,2,0,9,12.64121,50.68203
+BR-DE-037193,A72-S BW44Ü1/,DED45,Härtensdorf,,A 72,2005,58.8,10.0,prestressed concrete,restriction for heavy traffic,1.9,2022,I,7,0,9,12.63186,50.6827
+BR-DE-037194,A72-S BW45/Richtungsfahrbahn Chemnitz - Hof,DED45,Härtensdorf,A72,K 9306,2006,12.7,14.7,reinforced concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,12.60634,50.68865
+BR-DE-037195,A72-S BW46/Richtungsfahrbahn Chemnitz - Hof,DED45,Härtensdorf,A72,WiWeg.,2006,6.5,14.3,reinforced concrete,,2.2,2023,I,1,0,9,12.60156,50.68809
+BR-DE-037196,A72-S BW47/Richtungsfahrbahn Hof - Chemnitz,DED45,Härtensdorf,A72,WiWeg.,2006,6.5,14.2,reinforced concrete,restriction for heavy traffic,1.8,2023,I,2,0,9,12.59754,50.68673
+BR-DE-037197,A72-S BW48/Richtungsfahrbahn Chemnitz-Hof,DED45,Härtensdorf,A72,S 286,2007,25.5,15.3,prestressed concrete,restriction for heavy traffic,2.5,2023,I,2,0,9,12.58998,50.68399
+BR-DE-037198,A72-S BW49 (A72:11) AS Zwickau-Ost/Richtungsfahrbahn Chemnitz-Hof,DED45,Wildenfels,A72,S 283,2007,14.8,16.0,reinforced concrete,restriction for heavy traffic,3.0,2023,I,4,0,9,12.5826,50.6813
+BR-DE-037199,Brücke A72 über WW bei Culitzsch/Überbau FR Hof,DED45,Culitzsch,A72,WiWeg.,1994,6.5,18.2,reinforced concrete,,2.0,2023,II,0,0,9,12.50175,50.65508
+BR-DE-037200,Brücke A72 über WW bei Culitzsch/Überbau FR Hof,DED45,Culitzsch,A72,WiWeg.,1994,6.5,18.2,reinforced concrete,,2.0,2023,II,2,0,9,12.50448,50.65697
+BR-DE-037201,Brücke WW nach Culitzsch über A72 Hof-Chemnitz,DED45,Culitzsch,,A 72,1993,46.0,4.5,prestressed concrete,,2.0,2023,,4,0,9,12.50662,50.65846
+BR-DE-037202,"Brücke A72 über Kr.9301, Talbrücke Culitzsch/Überbau FR Hof",DED45,Culitzsch,A72,K 9301,1994,157.0,18.2,prestressed concrete,,2.4,2024,III,1,0,9,12.51139,50.66177
+BR-DE-037203,"Brücke A72 über S277, B93, Muldebrücke Wilkau-Haß/Überbau FR Hof",DED45,Wilkau - Haßlau,A72,Straße,1995,699.3,14.4,composite steel and concrete,,2.3,2024,III,0,0,9,12.52836,50.6712
+BR-DE-037204,Brücke A72 über WW bei Vielau/Überbau FR Hof,DED45,Wilkau - Haßlau,A72,WiWeg.,1994,6.5,15.3,reinforced concrete,,2.0,2023,II,2,0,9,12.54054,50.67571
+BR-DE-037205,Brücke A72 über WW bei Vielau/Überbau FR Hof,DED45,Friedrichsgrün,A72,WiWeg.,1994,7.0,14.5,reinforced concrete,,2.0,2023,II,1,0,9,12.55089,50.67622
+BR-DE-037206,Brücke A72 über WW bei Friedrichsgrün/Überbau FR Hof,DED45,Friedrichsgrün,A72,G,1993,9.0,14.5,reinforced concrete,,2.4,2023,II,1,0,9,12.56254,50.67518
+BR-DE-037207,Brücke A72 über WW bei Friedrichsgrün/Überbau FR Hof,DED45,Friedrichsgrün,A72,WiWeg.,1993,6.5,14.5,reinforced concrete,,2.0,2023,II,0,0,9,12.5682,50.67613
+BR-DE-037208,A72-S BW37 (A72:12) AS Hartenstein/Richtungsfahrbahn Chemnitz - Hof,DED45,Hartenstein,A72,S 255,2006,13.3,16.0,reinforced concrete,,2.5,2023,I,5,0,9,12.69884,50.69162
+BR-DE-037209,A72-S BW38/Richtungsfahrbahn Chemnitz - Hof,DED45,Zschocken,A72,S 246,2005,14.2,12.5,reinforced concrete,restriction for heavy traffic,2.5,2023,I,2,0,9,12.67104,50.69098
+BR-DE-037210,A72-S BW39/Richtungsfahrbahn Chemnitz - Hof,DED45,Zschocken,A72,WiWeg.,2005,6.5,12.5,reinforced concrete,restriction for heavy traffic,2.4,2023,I,1,0,9,12.66829,50.69081
+BR-DE-037211,A14 BW41Ü3 (A14:22) AS Leipzig-Nord/S1 : Fahrtrichtung Lindenthal (westl. Überbau),DED51,Radefeld,S1,A 14,1999,80.0,10.0,prestressed concrete,,2.3,2021,II,20,0,9,12.31097,51.41509
+BR-DE-037212,A14 BW41Ü2/,DED51,Radefeld,,A 14,1998,56.0,6.0,prestressed concrete,,2.4,2023,III,2,0,9,12.31926,51.41483
+BR-DE-037213,A14 BW41Ü4a/,DED51,Freiroda,S8,A 14,2010,145.0,11.0,reinforced concrete,restriction for heavy traffic,1.7,2021,I,5,0,9,12.28122,51.41643
+BR-DE-037214,"A14 BW41Ü4, Postbrücke/",DED51,Radefeld,,A 14,1998,130.5,4.0,prestressed concrete,restriction for heavy traffic,2.0,2021,,1,0,9,12.29945,51.41543
+BR-DE-037215,"A14 BW41Ü5, Ackerwegbrücke/",DED51,Freiroda,,A 14,1998,183.0,6.0,prestressed concrete,restriction for heavy traffic,2.2,2021,III,3,0,9,12.27812,51.41681
+BR-DE-037216,"Brücke im Zuge der B2 über die Seehausener Allee/Brücke B2, Richtungsfahrbahn West (nach Leipzig)",DED51,Leipzig,B2,G,1995,50.0,14.7,prestressed concrete,,2.4,2019,II,4,1,9,12.38906,51.39958
+BR-DE-037217,Brücke über eine Strecke der DB südlich Rackwitz/vordem B184(neu) Bw.2a,DED51,Podelwitz,B184,WiWeg.,1990,53.2,11.6,prestressed concrete,,2.5,2020,II,0,0,9,12.3782,51.42199
+BR-DE-037218,A14 BW37/Richtungsfahrbahn Magdeburg - Nossen,DED51,Seehausen,A14,G,1995,13.8,18.8,reinforced concrete,,2.3,2024,II,3,0,9,12.40694,51.40138
+BR-DE-037219,A14 BW38/Richtungsfahrbahn Magdeburg-Dresden,DED51,Seehausen,A14,,1995,6.9,20.2,reinforced concrete,,1.8,2024,II,1,0,9,12.39766,51.40391
+BR-DE-037220,A14 BW39/Verteilerfahrbahn Magdeburg - Nossen,DED51,Wiederitzsch,A14,G+R,1995,8.2,11.2,reinforced concrete,,2.4,2024,II,8,0,9,12.39313,51.40508
+BR-DE-037221,A14 BW39a (A14:23) AS Leipzig-Mitte/Verteilerfahrbahn Magdeburg-Dresden,DED51,Wiederitzsch,A14,A 14 (Ast),1995,66.8,11.2,prestressed concrete,,2.2,2024,III,10,1,9,12.38906,51.40595
+BR-DE-037222,A14 BW40/Verflechtungsspur Magdeburg-Dresden,DED51,Wiederitzsch,A14,,1995,38.0,11.2,prestressed concrete,,2.7,2018,III,1,0,9,12.38464,51.40676
+BR-DE-037223,A14 BW41/Richtungsfahrbahn Magdeburg-Dresden,DED51,Wiederitzsch,A14,K 6570,1998,11.0,18.2,reinforced concrete,restriction for heavy traffic,2.0,2020,II,7,0,9,12.37606,51.40831
+BR-DE-037224,"A14 BW41Ü1, Wiederitzscher Brücke/",DED51,Wiederitzsch,K6529,A 14,1998,136.0,10.5,prestressed concrete,restriction for heavy traffic,2.3,2021,I,3,0,9,12.36186,51.41084
+BR-DE-037225,Brücke über den Zschampert,DED51,Miltitz (zu LEIPZIG),B87,,2014,3.0,13.4,reinforced concrete,,2.2,2025,I,0,0,9,12.25554,51.31697
+BR-DE-037226,Brücke über den Zschampert,DED51,Rückmarsdorf,B181,,1976,4.2,14.4,reinforced concrete,,2.3,2024,II,6,0,9,12.24607,51.34693
+BR-DE-037227,Brücke über d. ehem. Rangierbahnhof Leipzig-Wahren/Überbau West (RFB Leipzig),DED51,Luetzschena,B6,,2002,280.0,10.3,prestressed concrete,,2.4,2020,II,1,0,9,12.29506,51.38988
+BR-DE-037228,Überführung Nathusiusstraße nördlich Leipzig/Überführung der Nathusiusstraße über die B 2,DED51,Leipzig,,B 2,1995,38.0,11.5,prestressed concrete,,2.5,2021,II,5,0,9,12.38842,51.38148
+BR-DE-037229,Überführung Zschortauer Straße nördlich Leipzig/Überführung der Zschortauer Straße über die B 2,DED51,Leipzig,,B 2,1995,33.0,14.7,prestressed concrete,,2.2,2019,,3,0,9,12.38969,51.38723
+BR-DE-037230,Brücke über die Messeallee/Brücke Messeallee - Fahrtrichtung Leipzig,DED51,Leipzig,B2,K 6529,1995,106.0,13.3,prestressed concrete,,2.2,2022,II,6,0,9,12.39139,51.39422
+BR-DE-037231,"Messemulde/B 2, Bw 43, Teilbauwerk West",DED51,Stadt Leipzig,B2,G+R,1995,69.7,18.2,prestressed concrete,,2.3,2019,II,1,0,9,12.39039,51.39638
+BR-DE-037232,Überführung einer Gemeindestraße über die B 6/Überführung der Sommerfelder/Herzberger Straße,DED51,Engelsdorf,,B 6,1998,25.0,11.8,prestressed concrete,,2.4,2021,,2,0,9,12.4896,51.35463
+BR-DE-037233,A14 BW31Ü2 (A14:26) AS Leipzig-Ost/B6 : Fahrtrichtung Paunsdorf (stadtwärts),DED51,Engelsdorf,B6,A 14,1998,70.8,10.2,prestressed concrete,,2.0,2021,II,11,1,9,12.49411,51.35554
+BR-DE-037234,A14 BW36a (A14:24) AS Leipzig-Messegelände/Verteilerfahrbahn RiFa Magdeburg - Dresden,DED51,Seehausen,A14,S 9,1995,56.8,19.0,prestressed concrete,,2.9,2024,III,2,0,9,12.42154,51.3974
+BR-DE-037235,A14 BW36.1/Verteilerfahrbahn Rifa Magdeburg-Dresden,DED51,Seehausen,A14,G+R,2002,15.7,11.2,reinforced concrete,,2.0,2024,II,2,0,9,12.42581,51.39622
+BR-DE-037236,A14 BW33 (A14:25) AS Leipzig-Nordost/Richtungsfahrbahn Magdeburg - Nossen,DED51,Leipzig - Portitz,A14,B 87,2009,46.9,19.7,prestressed concrete,restriction for heavy traffic,2.5,2024,I,5,0,9,12.46807,51.36994
+BR-DE-037237,A14 BW34/Richtungsfahrbahn Magdeburg - Nossen,DED51,Leipzig - Portitz,A14,,2009,17.6,18.5,composite steel and concrete,,2.2,2024,I,1,0,9,12.46531,51.37146
+BR-DE-037238,A14 BW34Ü1/,DED51,Portitz,,A 14,2009,49.5,13.0,reinforced concrete,,2.0,2021,I,20,0,9,12.44923,51.38318
+BR-DE-037239,A14 BW35/Richtungsfahrbahn Magdeburg - Nossen,DED51,Portitz,A14,,2012,39.0,18.5,prestressed concrete,,1.6,2021,I,1,0,9,12.44619,51.38582
+BR-DE-037240,A14 BW36/Richtungsfahrbahn Magdeburg - Nossen,DED51,Plaußig,A14,G+R,2011,5.3,18.5,reinforced concrete,,2.0,2021,I,2,0,9,12.44426,51.38749
+BR-DE-037241,A14 BW36Ü1/Überführung Stralsunder Straße,DED51,Portitz,,A 14,2010,55.0,12.2,prestressed concrete,restriction for heavy traffic,2.3,2021,I,4,0,9,12.43822,51.39202
+BR-DE-037242,Brücke über den Lösegraben westlich Taucha/Fahrtrichtung Taucha (südliches Teilbauwerk),DED51,Taucha,B87,,2011,6.2,10.6,reinforced concrete,restriction for heavy traffic,2.2,2022,I,13,0,9,12.47139,51.3711
+BR-DE-037243,"B87 BW53a, Radwegbrücke über den Lösegraben/südliche Radwegbrücke (RFB Taucha)",DED51,Taucha,,,2011,9.8,3.0,reinforced concrete,,2.0,2022,,13,0,9,12.47139,51.3711
+BR-DE-037244,"B87 BW53b, Radwegbrücke über den Lösegraben/nördliche Radwegbrücke (RFB Leipzig)",DED51,Taucha,,,2011,9.8,3.0,reinforced concrete,,2.0,2022,,13,0,9,12.47139,51.3711
+BR-DE-037245,A14 BW31Ü3/,DED51,Engelsdorf,,A 14,1998,61.3,11.8,prestressed concrete,,2.3,2021,I,10,1,9,12.49006,51.35775
+BR-DE-037246,"Brücke ü. d. Zufluss z. Wildbuschgraben/B 6, BW 77",DED51,Panitzsch (bei Engelsdorf),B6,,1998,6.7,11.0,reinforced concrete,,2.2,2021,II,2,0,9,12.50232,51.35599
+BR-DE-037247,A14 BW29/Richtungsfahrbahn Magdeburg-Dresden,DED51,Kleinpösna,A14,,2003,7.8,15.0,reinforced concrete,,2.3,2020,II,3,0,9,12.52521,51.3169
+BR-DE-037248,A14 BW30/Richtungsfahrbahn Magdeburg-Dresden,DED51,Kleinpösna,A14,,2002,8.0,17.8,reinforced concrete,,2.0,2019,II,4,0,9,12.51364,51.32794
+BR-DE-037249,A14 BW31/Richtungsfahrbahn Magdeburg-Dresden,DED51,Althen,A14,,2003,33.0,17.3,prestressed concrete,restriction for heavy traffic,2.0,2021,III,6,0,9,12.50735,51.34353
+BR-DE-037250,A14 BW30Ü2/Überführung S78n,DED51,Althen,S78,A 14,2016,53.1,13.4,prestressed concrete,,1.8,2021,I,1,0,9,12.50995,51.33707
+BR-DE-037251,A14 BW31Ü1/BW 31Ü1,DED51,Engelsdorf,,A 14,2020,44.5,13.3,prestressed concrete,,1.3,2025,I,1,0,9,12.5035,51.34979
+BR-DE-037252,A14 BW29Ü1 (A14:27) AS Kleinpösna/,DED51,Kleinpösna,K6523,A 14,1939,31.8,8.0,reinforced concrete,restriction for heavy traffic,3.4,2019,III,6,1,9,12.52181,51.31866
+BR-DE-037253,A14 BW30Ü1/,DED51,Hirschfeld,K6520,A 14,1970,33.2,9.5,prestressed concrete,restriction for heavy traffic,2.9,2025,II,0,0,9,12.51327,51.32884
+BR-DE-037254,Brücke i. Z. d. B 186 üb. DB u. Weiße Elster/Brücke über die DB / Weiße Elster,DED51,Knautnaundorf,B186,,1975,163.2,10.5,prestressed concrete,,3.5,2020,III,0,0,9,12.2784,51.25105
+BR-DE-037255,A38 BW41Ü1 (A38:29) AS Leipzig-Südwest/B186 Fahrtrichtung Knautnaundorf (westl. Überbau),DED51,Knautnaundorf,B186,A 38,1999,45.7,10.7,prestressed concrete,restriction for heavy traffic,2.3,2023,II,15,0,9,12.26913,51.26312
+BR-DE-037256,A38 BW42Ü1/,DED51,Knautnaundorf,S75,A 38,2003,45.0,12.0,prestressed concrete,,1.9,2020,II,1,0,9,12.28791,51.26027
+BR-DE-037257,"A38 BW43.1, Elsterbrücke Knautnaundorf/Richtungsfahrbahn Leipzig-Göttingen",DED51,Knautnaundorf,A38,G,2005,293.0,14.9,prestressed concrete,restriction for heavy traffic,2.4,2022,I,1,0,9,12.29624,51.2565
+BR-DE-037258,Brücke bei Rehbach/Brücke Fahrtrichtung Zwenkau,DED51,Rehbach,B186,WiWeg.,2002,6.3,10.0,reinforced concrete,,1.5,2023,II,1,0,9,12.26582,51.27037
+BR-DE-037259,Agra-Brücke/Überbau Fahrtrichtung Gera,DED51,MARKKLEEBERG,B2,,1976,357.0,11.0,prestressed concrete,,3.0,2022,V,3,0,9,12.38183,51.28345
+BR-DE-037260,A38 BW57Ü1/,DED51,Großpösna,,A 38,2005,42.1,6.0,prestressed concrete,,2.0,2022,I,0,0,9,12.48211,51.26576
+BR-DE-037261,A38 BW57Ü2a/,DED51,Großpösna,,A 38,2005,44.5,12.3,prestressed concrete,,2.3,2022,I,4,0,9,12.48666,51.2692
+BR-DE-037262,WW-Brücke über die BAB A 9/,DED52,Großlehna,,A 9,1999,61.6,6.0,prestressed concrete,,2.8,2022,II,2,0,9,12.16055,51.31329
+BR-DE-037263,Brücke über einen Graben und einem Weg/RFB Berlin,DED52,Rodden,A9,,1994,5.6,19.0,reinforced concrete,,2.3,2025,II,1,0,9,12.16748,51.32099
+BR-DE-037264,"Brücke ü. den Wildbuschgraben/B 6, BW 76",DED52,Panitzsch (Dreieckssiedlung),B6,,1998,7.1,11.0,reinforced concrete,,2.2,2021,II,0,0,9,12.50859,51.35537
+BR-DE-037265,Überführung Gemeindestraße südlich Panitzsch/Überführung der Sommerfelder Straße über die B 6,DED52,Panitzsch (bei Engelsdorf),,B 6,1997,16.9,8.0,prestressed concrete,,2.3,2025,,0,0,9,12.5134,51.35491
+BR-DE-037266,"Brücke über die Parthe/B 6, BW 73",DED52,vor OD Engelsdorf,B6,Radweg,2002,16.4,11.5,prestressed concrete,,2.5,2024,II,2,0,9,12.53317,51.35485
+BR-DE-037267,Überführung eines WW nördlich Gerichshain/Überführung des Pehritzscher Weges über die B 6,DED52,Gerichshain,,B 6,2002,21.7,6.0,prestressed concrete,,2.3,2024,,0,0,9,12.5801,51.36163
+BR-DE-037268,A14 BW27/Richtungsfahrbahn Magdeburg-Dresden,DED52,Albrechtshain,A14,,2005,23.9,16.0,reinforced concrete,restriction for heavy traffic,1.3,2022,I,7,0,9,12.55955,51.31034
+BR-DE-037269,A14 BW27Ü1/,DED52,Albrechtshain,K8360,A 14,2004,49.9,10.5,prestressed concrete,,1.9,2022,I,4,0,9,12.55799,51.31045
+BR-DE-037270,A14 BW28/Richtungsfahrbahn Magdeburg-Nossen,DED52,Wolfshain,A14,,2005,8.1,22.7,reinforced concrete,restriction for heavy traffic,1.3,2022,I,2,0,9,12.54384,51.3118
+BR-DE-037271,A38 BW62.1/Richtungsfahrbahn Leipzig-Göttingen,DED52,Albrechtshain,A38,,2006,11.8,15.0,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,12.54096,51.30007
+BR-DE-037272,A38 BW63Ü1/,DED52,Albrechtshain,,A 38,2004,52.1,6.0,prestressed concrete,,1.7,2022,I,0,0,9,12.54506,51.30284
+BR-DE-037273,"A38 BW64.1, AD Parthenaue/Richtungsfahrbahn Leipzig-Göttingen",DED52,Albrechtshain,A38,A 14,2005,43.4,13.8,prestressed concrete,restriction for heavy traffic,1.8,2022,I,1,0,9,12.55398,51.31073
+BR-DE-037274,A38 BW65.1/Verteilerfahrbahn RiFa Göttingen - Leipzig,DED52,Wolfshain,A38,,2004,11.6,15.0,reinforced concrete,restriction for heavy traffic,1.8,2022,I,3,0,9,12.54446,51.31236
+BR-DE-037275,A14 BW24Ü4 (A14:29) AS Naunhof/,DED52,Naunhof,S43,A 14,2007,46.8,12.5,prestressed concrete,restriction for heavy traffic,2.2,2024,I,2,0,9,12.59923,51.30485
+BR-DE-037276,A14 BW25/Richtungsfahrbahn Magdeburg - Nossen,DED52,Kleinsteinberg,A14,,2008,42.0,15.0,reinforced concrete,,2.3,2019,I,2,1,9,12.58013,51.30808
+BR-DE-037277,A14 BW26/Richtungsfahrbahn Magdeburg - Nossen,DED52,Kleinsteinberg,A14,K 8361,2008,21.4,15.0,prestressed concrete,,2.3,2025,I,2,0,9,12.57486,51.30879
+BR-DE-037278,A14 BW26a/,DED52,Naunhof,,,2010,5.7,5.8,reinforced concrete,,1.8,2021,I,2,0,9,12.57497,51.30877
+BR-DE-037279,"Brücke über den Kornhainer Bach/B 6, BW 64a",DED52,v. OD Kornhain,B6,,1935,3.2,42.4,composite steel and concrete,,2.4,2023,II,0,0,9,12.78522,51.35278
+BR-DE-037280,"Brücke über den Ottendorfer Saubach/B 6, BW 70",DED52,westlich Deuben,B6,,1850,2.4,9.1,stone,,2.3,2023,II,4,0,9,12.69105,51.36035
+BR-DE-037281,"Brücke über den Roten Graben/B 6, BW 71",DED52,westlich Deuben,B6,,1952,2.5,9.9,reinforced concrete,,2.0,2023,II,0,0,9,12.68677,51.36111
+BR-DE-037282,"Brücke über den Altenbacher Saubach/B 6, BW 72",DED52,westlich Deuben,B6,,1952,2.5,9.8,reinforced concrete,,2.0,2023,II,1,0,9,12.68271,51.36119
+BR-DE-037283,"Brücke über das Altenhainer Wasser/B 107, BW 23",DED52,bei OD Rothersdorf,B107,,1997,2.0,11.5,steel,,2.3,2025,II,0,0,9,12.73825,51.30431
+BR-DE-037284,"Brücke über das Muldevorland westlich Wurzen/B 6, BW 65, TBW 1, Überbau Süd-Ost (RFB Wurzen)",DED52,nach OD Wurzen,B6,,2007,312.8,11.8,prestressed concrete,restriction for heavy traffic,2.5,2024,I,0,0,9,12.72304,51.36415
+BR-DE-037285,"Brücke über die Mulde westlich Wurzen/B 6, BW 65a",DED52,OU Bennewitz,B6,,2007,210.5,22.2,composite steel and concrete,,2.4,2024,I,2,0,9,12.71988,51.36282
+BR-DE-037286,Brücke über einen Geh-/Radweg bei Zwenkau/Brücke über einen Geh-/Radweg im Zuge der B2,DED52,Zwenkau,B2,,2009,6.3,17.0,steel,,2.3,2021,I,1,0,9,12.32634,51.2041
+BR-DE-037287,Brücke über den Wiesenbach,DED52,Quesitz,B87,,1973,7.2,10.6,reinforced concrete,,2.3,2022,II,0,0,9,12.19578,51.28905
+BR-DE-037288,A38 BW35Ü1/,DED52,Eisdorf,,A 38,1999,43.0,6.0,prestressed concrete,,2.3,2023,III,2,0,9,12.20085,51.23591
+BR-DE-037289,A38 BW36Ü1/,DED52,Großschkorlopp,,A 38,1999,48.3,10.5,prestressed concrete,,2.2,2023,I,0,0,9,12.21453,51.24117
+BR-DE-037290,A38 BW38Ü1/,DED52,Großschkorlopp,S76,A 38,1999,45.1,11.0,prestressed concrete,,2.2,2023,II,1,0,9,12.22848,51.2483
+BR-DE-037291,A38 BW39Ü1/,DED52,Großschkorlopp,,A 38,1999,49.1,10.0,prestressed concrete,,2.4,2023,I,0,0,9,12.24298,51.25571
+BR-DE-037292,A38 BW45Ü1/,DED52,Hartmannsdorf,,A 38,2005,37.0,6.0,prestressed concrete,,1.9,2022,I,0,0,9,12.31991,51.2482
+BR-DE-037293,Brücke über ein Abschlagsgerinne östlich Zitzschen/BW 7 - Brücke über Abschlagsbauwerk Weiße Elster,DED52,Zitzschen,B186,,2012,28.3,11.5,prestressed concrete,restriction for heavy traffic,2.2,2018,I,2,0,9,12.27593,51.21917
+BR-DE-037294,Brücke über eine Werkbahnstrecke bei Zwenkau/Brücke über Werkbahnstrecke,DED52,ZWENKAU,B2,,2011,19.0,12.1,prestressed concrete,,1.4,2022,I,0,0,9,12.34833,51.21352
+BR-DE-037295,Brücke über eine Wildquerung östlich Zwenkau/Brücke über eine Wildquerung,DED52,ZWENKAU,B2,,2011,15.9,12.1,prestressed concrete,,2.2,2022,I,0,0,9,12.35128,51.21362
+BR-DE-037296,Überführung S 46 über die B 2 östlich Markkleeberg/Brücke über die B 2,DED52,MARKKLEEBERG,S46,B 2,1972,49.2,10.5,prestressed concrete,,2.8,2024,III,20,0,9,12.38238,51.27299
+BR-DE-037297,Brücke über die Mönchereistraße/Richtungsfahrbahn Gera,DED52,Markkleeberg,B2,G+R,1973,7.2,12.0,reinforced concrete,,2.2,2024,II,1,0,9,12.38348,51.2776
+BR-DE-037298,Brücke über die kleine Pleiße/Brücke über die kleine Pleiße östlich Markkleeberg,DED52,MARKKLEEBERG,B2,,1972,2.7,32.0,reinforced concrete,,2.0,2022,II,0,0,9,12.38342,51.28035
+BR-DE-037299,Brücke über die Mühlpleiße/Überbau Fahrtrichtung Gera - Überbau West,DED52,MARKKLEEBERG,B2,,1972,13.2,11.8,prestressed concrete,,2.4,2023,III,0,0,9,12.38339,51.28051
+BR-DE-037300,Brücke über die Strecke der Preßnitztalbahn/Richtungsfahrbahn Leipzig - Borna,DED52,Rötha,B95,,1977,67.2,11.8,prestressed concrete,,3.0,2023,II,0,0,9,12.41951,51.20178
+BR-DE-037301,Brücke im Zuge der B 95 über Knotenast B 95/Richtungsfahrbahn Leipzig - Borna,DED52,Rötha,B95,B 95 (Ast),1975,11.5,12.4,prestressed concrete,,2.8,2019,II,0,0,9,12.41618,51.20331
+BR-DE-037302,Brücke im Zuge der B 95 über die Gösel/Richtungsfahrbahn Borna - Leipzig,DED52,Rötha,A72,,1974,19.4,12.8,prestressed concrete,,2.3,2020,II,1,0,9,12.4024,51.20856
+BR-DE-037303,Brücke im Zuge der B95 über Wirtschaftsweg/Richtungsfahrbahn Leipzig - Borna,DED52,Rötha,A72,WiWeg.,1974,8.7,12.0,reinforced concrete,,2.7,2023,III,2,0,9,12.40061,51.20919
+BR-DE-037304,Brücke im Zuge der B95 über Zulaufgerinne/Richtungsfahrbahn Leipzig - Borna,DED52,Rötha,A72,,1974,52.8,12.0,reinforced concrete,,2.9,2018,II,0,0,9,12.39282,51.21237
+BR-DE-037305,A38 BW46.1/Richtungsfahrbahn Leipzig-Göttingen,DED52,Hartmannsdorf,A38,G+R,2005,70.0,15.0,composite steel and concrete,restriction for heavy traffic,2.0,2023,I,0,0,9,12.33732,51.24673
+BR-DE-037306,A38 BW48.1/Richtungsfahrbahn Leipzig-Göttingen,DED52,Gaschwitz,A38,WiWeg.,2005,70.0,15.0,composite steel and concrete,restriction for heavy traffic,1.8,2023,I,0,0,9,12.36072,51.2471
+BR-DE-037307,A38 BW48Ü2/,DED52,Gaschwitz,,A 38,2005,37.0,6.0,prestressed concrete,,1.9,2022,I,1,0,9,12.36874,51.24724
+BR-DE-037308,"A38 BW49.1, Bahnquerung Gaschwitz/Richtungsfahrbahn Leipzig-Göttingen",DED52,Gaschwitz,A38,S 72,2006,455.0,14.7,prestressed concrete,,2.2,2023,III,0,0,9,12.38081,51.24797
+BR-DE-037309,"A38 BW50Ü1, AS Leipzig-Süd/B2 : RiFa Leipzig - Chemnitz (westlicher Überbau)",DED52,Gaschwitz,B2,A 38,2006,87.9,27.0,steel,restriction for heavy traffic,2.9,2023,I,5,0,9,12.39247,51.24827
+BR-DE-037310,A38 BW49.2/Richtungsfahrbahn Leipzig-Göttingen,DED52,Gaschwitz,A38,WiWeg.,2005,15.5,15.0,reinforced concrete,,2.0,2022,I,0,0,9,12.37371,51.24746
+BR-DE-037311,A38 BW51Ü1/,DED52,Auenhain,,A 38,2005,40.8,6.0,prestressed concrete,,2.3,2023,I,1,0,9,12.40406,51.24785
+BR-DE-037312,A38 BW52.1 Gewässerverbundbrücke/Richtungsfahrbahn Leipzig-Göttingen,DED52,Auenhain,A38,WiWeg.,2006,60.0,15.0,composite steel and concrete,restriction for heavy traffic,2.0,2023,I,1,0,9,12.42393,51.24935
+BR-DE-037313,A38 BW53Ü1/,DED52,Güldengossa,,A 38,2005,44.2,6.0,prestressed concrete,,2.0,2022,I,1,0,9,12.43456,51.25591
+BR-DE-037314,A38 BW53Ü2/,DED52,Güldengossa,K7923,A 38,2005,46.0,10.5,prestressed concrete,,2.0,2022,I,1,0,9,12.4364,51.25754
+BR-DE-037315,A38 BW54Ü1/,DED52,Güldengossa,,A 38,2005,50.7,10.0,prestressed concrete,,1.8,2022,I,1,0,9,12.44645,51.26211
+BR-DE-037316,A38 BW56Ü1 (A38:32) AS Leipzig-Südost/,DED52,Störmthal,S38,A 38,2005,52.8,13.0,reinforced concrete,,2.1,2022,I,2,0,9,12.46654,51.26216
+BR-DE-037317,A38 BW57Ü3/,DED52,Großpösna,,A 38,2004,43.4,5.0,prestressed concrete,,2.2,2022,I,0,0,9,12.48923,51.27265
+BR-DE-037318,A72-N BW64Ü1/A72 BW64Ü1,DED52,Rötha,,A 72 N,2021,44.0,4.6,composite steel and concrete,,1.0,2022,I,0,0,9,12.42077,51.20435
+BR-DE-037319,A72-N BW66/Richtungsfahrbahn Chemnitz,DED52,Rötha,A72,WiWeg.,2021,8.4,15.3,reinforced concrete,,2.1,2022,I,1,0,9,12.40428,51.20788
+BR-DE-037320,A72-N BW67/Richtungsfahrbahn Leipzig - Chemnitz,DED52,Rötha,A72,,2022,58.3,15.6,steel,,2.3,2022,I,0,0,9,12.39646,51.21068
+BR-DE-037321,A72-N BW68Ü1/BW 68Ü1 - Brücke im Zuge der K7934 über die A 72,DED52,Böhlen,K7934,A 72 N,2023,66.0,12.1,steel,,2.3,2023,I,0,0,9,12.38778,51.21888
+BR-DE-037322,A72-N BW70Ü1/BW 70Ü - Brücke im Zuge der GVS über die A 72,DED52,Großdeuben,,A 72 N,2023,78.7,16.7,steel,,1.8,2023,I,1,0,9,12.38805,51.2264
+BR-DE-037323,Brücke über die B 2 östlich Gaschwitz/Pylonbrücke Gaschwitz,DED52,Gaschwitz,,B 2,2016,63.8,6.0,steel,,2.0,2022,,2,0,9,12.38523,51.25424
+BR-DE-037324,A38 BW59Ü1/,DED52,Großpösna,K6522,A 38,2005,54.7,12.0,reinforced concrete,,1.9,2022,I,0,0,9,12.49853,51.28369
+BR-DE-037325,A38 BW59Ü2/,DED52,Großpösna,K7923,A 38,2004,61.1,11.5,prestressed concrete,restriction for heavy traffic,2.2,2022,I,3,0,9,12.50804,51.2861
+BR-DE-037326,A38 BW60Ü1/Viehtriebbrücke Seifertshain,DED52,Seifertshain,,A 38,2004,43.2,4.5,prestressed concrete,,1.3,2022,I,0,0,9,12.51361,51.28718
+BR-DE-037327,A38 BW61Ü1/,DED52,Seifertshain,K7901,A 38,2004,43.2,12.0,prestressed concrete,,1.9,2022,I,3,1,9,12.52193,51.28957
+BR-DE-037328,A14 BW24Ü2 (A14:30) AS Klinga/,DED52,Ammelshain,S45,A 14,2007,46.2,12.5,prestressed concrete,restriction for heavy traffic,2.2,2025,I,3,0,9,12.6411,51.28577
+BR-DE-037329,A14 BW24Ü3/,DED52,Ammelshain,K8364,A 14,2006,44.3,11.5,prestressed concrete,restriction for heavy traffic,2.2,2019,I,5,0,9,12.62588,51.29239
+BR-DE-037330,"Brücke über den Kranichbach/B 107, BW 22",DED52,OD Trebsen,B107,,1994,4.7,12.0,reinforced concrete,,1.8,2024,II,0,0,9,12.75397,51.28436
+BR-DE-037331,"Brücke über einen Vorfluter/B 107, BW 21R",DED52,OD Grimma,,,2015,14.7,3.0,steel,,2.3,2020,,0,0,9,12.72585,51.22475
+BR-DE-037332,"Brücke über einen Vorfluter/B 107, BW 21b",DED52,nach OD Grimma,B107,,1999,2.8,27.2,reinforced concrete,,2.2,2023,II,2,0,9,12.74165,51.26693
+BR-DE-037333,"Brücke über den Altenhainer Bach/B 107, BW 22a",DED52,Trebsen,B107,,1999,2.2,24.9,reinforced concrete,,2.2,2024,II,3,0,9,12.75432,51.28954
+BR-DE-037334,A14 BW23/Richtungsfahrbahn Magdeburg-Dresden,DED52,Grimma,A14,K 8365,2005,14.3,15.5,reinforced concrete,restriction for heavy traffic,2.2,2022,I,2,1,9,12.71976,51.25777
+BR-DE-037335,A14 BW24/Richtungsfahrbahn Magdeburg-Dresden,DED52,Grimma,A14,S 47,2005,11.9,14.8,reinforced concrete,,2.3,2022,I,0,0,9,12.69282,51.26493
+BR-DE-037336,Überführung eines WW westlich Grimma/Überführung eines WW über die B 107,DED52,Grimma,,B 107 A,2006,31.6,5.5,reinforced concrete,restriction for heavy traffic,2.3,2023,,0,0,9,12.70407,51.22231
+BR-DE-037337,"Brücke über die DB AG westlich Grimma/B 107, BW 4",DED52,OU Grimma,B107,,2006,21.9,11.5,prestressed concrete,,1.9,2023,I,0,0,9,12.69814,51.23511
+BR-DE-037338,"Brücke über einen Radweg westlich Grimma/B 107n, BW 5",DED52,OU Grimma,B107,Radweg,2006,10.1,11.5,reinforced concrete,restriction for heavy traffic,2.5,2023,I,3,0,9,12.69955,51.24117
+BR-DE-037339,A14 BW21Ü2/,DED52,Zaschwitz,,A 14,1971,57.3,9.5,prestressed concrete,restriction for heavy traffic,3.5,2023,II,1,0,9,12.82352,51.25372
+BR-DE-037340,A14 BW21Ü3/,DED52,Schmorditz,K8329,A 14,1970,57.2,10.0,prestressed concrete,restriction for heavy traffic,3.0,2023,II,0,0,9,12.8071,51.25171
+BR-DE-037341,"A14 BW22, Muldebrücke Grimma/Richtungsfahrbahn Magdeburg - Nossen",DED52,Schmorditz,A14,S 11,1970,342.0,13.6,composite steel and concrete,,2.5,2024,V,1,0,9,12.78245,51.25786
+BR-DE-037342,A14 BW22Ü1/,DED52,Bahren,,A 14,1970,57.2,9.5,prestressed concrete,,2.4,2023,II,2,0,9,12.74182,51.25777
+BR-DE-037343,A14 BW22Ü2 (A14:31) AS Grimma/,DED52,Grimma,B107,A 14,1970,62.5,11.5,steel,restriction for heavy traffic,3.0,2024,V,6,1,9,12.73252,51.25731
+BR-DE-037344,A14 BW24Ü1/,DED52,Grimma,,A 14,1969,53.2,6.5,prestressed concrete,restriction for heavy traffic,2.3,2023,II,2,0,9,12.6806,51.26921
+BR-DE-037345,A14 BW20/Richtungsfahrbahn Magdeburg - Nossen,DED52,Draschwitz,A14,K 8333,2010,11.7,14.8,reinforced concrete,restriction for heavy traffic,2.2,2022,II,2,0,9,12.90614,51.22495
+BR-DE-037346,A14 BW21/Richtungsfahrbahn Magdeburg - Nossen,DED52,Poischwitz,A14,K 8332,2010,14.0,14.8,reinforced concrete,restriction for heavy traffic,2.0,2022,II,0,0,9,12.88822,51.23344
+BR-DE-037347,A14 BW21Ü1 (A14:32) AS Mutzschen/,DED52,Zaschwitz,S38,A 14,2000,54.4,13.0,prestressed concrete,,2.0,2023,II,1,0,9,12.85623,51.24364
+BR-DE-037348,Brücke über den Elstermühlgraben/südlich Elstertrebnitzz,DED52,Elstertrebnitz,B2,,2009,22.5,11.5,prestressed concrete,,2.4,2021,I,1,0,9,12.23004,51.13744
+BR-DE-037349,Brücke über die Weiße Elster südwestlich Pegau/Brücke über die Weiße Elster,DED52,PEGAU,B2,,2005,41.0,11.5,composite steel and concrete,,1.9,2022,I,0,0,9,12.25918,51.16238
+BR-DE-037350,Brücke über die Schnauder,DED52,Audigast,B2,,1962,9.6,9.0,reinforced concrete,,2.0,2021,III,4,0,9,12.28153,51.17374
+BR-DE-037351,Mühlgrabenbrücke in Audigast/Brücke über den Mühlgraben,DED52,Audigast (zu GROITZSCH),B2,,1987,4.2,9.6,reinforced concrete,,2.3,2021,II,2,0,9,12.28566,51.17215
+BR-DE-037352,"BW 14a, Brücke über den Mühlgraben/Brücke westlich Großstolpen",DED52,Großstolpen,B176,,2023,9.2,11.6,reinforced concrete,,2.0,2024,I,0,0,9,12.32448,51.14131
+BR-DE-037353,"BW 14b, Brücke über die Schnauder/Brücke westlich Großstolpen",DED52,Großstolpen,B176,WiWeg.,2023,13.2,11.6,reinforced concrete,,2.0,2024,I,0,0,9,12.32138,51.14143
+BR-DE-037354,Brücke über den Schlumperbach,DED52,GROITZSCH,B176,,1965,2.2,22.0,reinforced concrete,,2.9,2025,III,3,0,9,12.29215,51.14464
+BR-DE-037355,"Brücke i. Z. der B 176 über die Schnauder, BW 17a/Brücke über die Schnauder",DED52,Groitzsch,B176,,1982,16.3,10.0,prestressed concrete,,2.7,2022,II,2,0,9,12.28738,51.1624
+BR-DE-037356,Brücke im Zuge der B 176 über einen Graben/Brücke über einen Graben,DED52,Groitzsch,B176,,1982,11.5,10.0,prestressed concrete,,1.8,2022,II,0,0,9,12.28085,51.1646
+BR-DE-037357,Brücke i. Z. d. B 176 üb. Schnauder und Flutbett/Brücke über die Schnauder/Flutbett,DED52,Pegau,B176,,1982,120.0,10.0,prestressed concrete,,2.9,2022,III,0,0,9,12.27813,51.16565
+BR-DE-037358,Brücke östlich Pegau/Brücke über die Schwenigke/Flutbett,DED52,Pegau,B176,G+R,1980,23.4,10.0,prestressed concrete,,1.9,2022,III,7,0,9,12.27461,51.168
+BR-DE-037359,"Brücke über ehemalige Werkbahn/B 176, BW 8",DED52,Lobstädt,B176,,1994,10.3,11.0,reinforced concrete,,2.8,2023,II,2,0,9,12.44637,51.13693
+BR-DE-037360,"Brücke über die Pleiße/B 176, BW 9",DED52,Lobstädt,B176,,1938,14.0,11.0,reinforced concrete,,2.8,2023,II,2,0,9,12.44587,51.13695
+BR-DE-037361,Fußgängertunnel in Neukieritzsch,DED52,Neukieritzsch,B176,Gehweg,1973,3.2,19.2,reinforced concrete,,2.0,2024,II,1,0,9,12.41328,51.15072
+BR-DE-037362,Brücke über die DB nördlich Neukieritzsch/Überführung der B 176 über die Strecke der DB,DED52,Neukieritzsch,B176,,1973,35.0,11.0,composite steel and concrete,,2.4,2024,III,1,0,9,12.41013,51.15428
+BR-DE-037363,"Brücke über die Wyhra/BW 29, Brücke ü. d. Wyhra in Borna",DED52,BORNA,B93,G+R,2010,25.7,22.5,reinforced concrete,,2.0,2022,I,28,1,9,12.49296,51.12484
+BR-DE-037364,Radwegbrücke über die Pleiße,DED52,Lobstädt,,,2009,13.6,3.1,reinforced concrete,,2.1,2020,,2,0,9,12.44578,51.13696
+BR-DE-037365,"A72-N BW59Ü1, AS Espenhain/Brücke BW59Ü1 i. Z. der S48 über die BAB A72",DED52,Espenhain,A72,A 72,2019,44.6,11.6,prestressed concrete,,1.8,2024,I,5,0,9,12.49054,51.17207
+BR-DE-037366,A72-N BW59.1/Brücke Autobahnzubringer (Äste) über die B95,DED52,Espenhain,A72,B 95,2019,25.2,15.1,reinforced concrete,,2.0,2024,I,4,0,9,12.49125,51.1723
+BR-DE-037367,A72-N BW59.2/Richtungsfahrbahn Leipzig - Chemnitz,DED52,Espenhain,A72,G,2014,10.4,15.5,reinforced concrete,,2.0,2019,I,1,0,9,12.4806,51.17963
+BR-DE-037368,A72-N BW60Ü1/,DED52,Espenhain,,A 72,2014,49.3,10.1,steel,,2.4,2019,I,1,0,9,12.45612,51.18535
+BR-DE-037369,"A72-N BW61Ü1, AS Rötha/",DED52,Espenhain,B95,A 72,2015,80.0,13.3,prestressed concrete,,1.4,2020,I,9,0,9,12.44201,51.19547
+BR-DE-037370,A72-N BW63Ü1/BW 63 Ü1,DED52,Rötha,,A 72,2020,53.5,6.0,prestressed concrete,,2.3,2025,I,3,0,9,12.43981,51.19692
+BR-DE-037371,Brücke über einen Radweg südlich Pödelwitz/B 176 Bw 13B über einen Radweg südlich Pödelwitz,DED52,Pödelwitz,B176,G+R,2012,7.6,21.0,reinforced concrete,,2.3,2023,I,0,0,9,12.34462,51.13954
+BR-DE-037372,Brücke über die Eula in Flößberg/Brücke über die Eula,DED52,Flößberg,B176,,2014,12.8,11.0,reinforced concrete,,2.3,2019,I,0,0,9,12.59237,51.1238
+BR-DE-037373,Brücke über eine Wildquerung in Flößberg/Brücke über abgebaute Reichsbahnstrecke,DED52,Flößberg,B176,,2000,5.1,32.5,steel,,1.4,2017,II,1,0,9,12.5817,51.12343
+BR-DE-037374,A72-N BW53Ü2/Überführung Geschwister-Scholl-Straße,DED52,Borna,,A 72,2005,56.4,12.0,steel,restriction for heavy traffic,2.4,2022,I,2,0,9,12.51629,51.13051
+BR-DE-037375,A72-N BW53Ü1/Überführung Lausicker Straße,DED52,Borna,,A 72,2005,61.0,9.0,steel,restriction for heavy traffic,2.0,2022,I,2,0,9,12.51812,51.12259
+BR-DE-037376,Brücke über den Saubach,DED52,Kesselshain,B176,,2006,3.4,12.2,steel,,2.0,2023,I,0,0,9,12.51466,51.14535
+BR-DE-037377,A72-N BW50/,DED52,Borna - Zedlitz,A72,,2012,8.1,55.7,steel,,1.2,2024,I,2,0,9,12.52339,51.09966
+BR-DE-037378,A72-N BW51Ü1/,DED52,Borna - Zedtlitz,,A 72,2012,47.0,6.0,prestressed concrete,,1.3,2024,I,1,0,9,12.5208,51.10372
+BR-DE-037379,A72-N BW52Ü1 (A72:25) AS Borna-Süd/,DED52,Borna - Zedtlitz,A72,A 72,2012,78.5,11.6,reinforced concrete,,1.9,2024,I,2,0,9,12.51854,51.1121
+BR-DE-037380,"A72-N BW54Ü1/Brücke über die BAB A72, BW 54 Ü1",DED52,Borna,,A 72,2017,45.8,4.0,reinforced concrete,restriction for heavy traffic,2.2,2022,,3,0,9,12.50992,51.13687
+BR-DE-037381,"A72-N BW55Ü1, AS Borna - Nord/",DED52,Borna,B93,A 72,2017,55.8,24.5,prestressed concrete,,1.4,2022,I,3,0,9,12.50577,51.14237
+BR-DE-037382,A72-N BW56/A72-N BW 56 RiFa Chemnitz,DED52,Borna,A72,WiWeg.,2015,6.6,17.5,reinforced concrete,,2.0,2020,I,1,0,9,12.50392,51.14588
+BR-DE-037383,A72-N BW57/Richtungsfahrbahn Leipzig - Chemnitz,DED52,Borna,A72,,2017,54.8,15.6,prestressed concrete,,2.0,2023,I,2,0,9,12.50291,51.14847
+BR-DE-037384,"A72-N BW58.1/Öko - Durchlaß ""Goldener Born""",DED52,Borna,A72,,2014,3.0,48.0,reinforced concrete,,2.0,2019,I,2,0,9,12.50189,51.15272
+BR-DE-037385,A72-N BW58Ü1/,DED52,Eula,,A 72,2014,50.0,10.4,composite steel and concrete,,2.4,2019,I,2,0,9,12.5019,51.15261
+BR-DE-037386,"Brücke über den Heinersdorfer Bach/B 176, BW 4",DED52,OD Bad Lausick,B176,,1999,5.8,11.5,reinforced concrete,,2.4,2022,II,1,0,9,12.62246,51.14312
+BR-DE-037387,Brücke über den Schwarzbach südlich Colditz/B 107 Teilerneuerung Bw 16,DED52,Colditz/Möseln,B107,,2022,11.0,9.4,reinforced concrete,,2.4,2017,I,1,0,9,12.80701,51.10773
+BR-DE-037388,"Brücke über einen Vorfluter/B 107, BW 17",DED52,bei Zschetzsch,B107,,2000,7.9,8.5,reinforced concrete,,3.0,2022,II,3,0,9,12.77806,51.14222
+BR-DE-037389,"Brücke über den Leitenbach/B 107, BW 18",DED52,vor OD Leisenau,B107,,2003,5.8,13.0,reinforced concrete,,2.2,2019,II,0,0,9,12.76114,51.16306
+BR-DE-037390,"Brücke über den Weißebach/B 107, BW 20",DED52,OD Grossbothen,B107,,1994,3.0,15.7,reinforced concrete,,2.3,2023,II,1,0,9,12.75677,51.18386
+BR-DE-037391,"Brücke über den Schaddelgraben/B 107, BW 21",DED52,OD Grossbothen,B107,,1994,2.6,10.7,reinforced concrete,,1.5,2023,II,1,0,9,12.75073,51.18877
+BR-DE-037392,"Brücke über die Zwickauer Mulde/B 176, BW 2",DED52,OD Colditz,B176,,2009,62.0,11.5,reinforced concrete,,2.5,2019,I,6,0,9,12.80282,51.13087
+BR-DE-037393,"Brücke über einen Vorfluter/B 176, BW 3",DED52,OD Colditz/Ballendorf,B176,,2023,3.1,14.5,reinforced concrete,,2.2,2023,I,0,0,9,12.74666,51.13742
+BR-DE-037394,"Brücke über den Kohlbach/B 107, BW 16a",DED52,OD Colditz,B107,,1900,4.0,10.0,reinforced concrete,,2.9,2024,II,0,0,9,12.79928,51.12267
+BR-DE-037395,Brücke über die Eula östlich Niedergräfenhain/Brücke über die Eula,DED52,Niedergräfenhain (zu GEITHAIN),B7,,1993,6.7,10.5,reinforced concrete,,2.7,2023,II,1,0,9,12.65832,51.05505
+BR-DE-037396,Brücke über die Eula in Niedergräfenhain/Brücke über die Eula,DED52,Niedergräfenhain (zu GEITHAIN),B7,,1993,6.7,10.5,reinforced concrete,,2.0,2023,II,0,0,9,12.64938,51.05509
+BR-DE-037397,Brücke über die Wyhra südlich Frohburg/Brücke über die Wyhra,DED52,Streitwald (zu FROHBURG),B7,,2014,14.2,11.1,reinforced concrete,,2.3,2025,I,0,0,9,12.56991,51.0459
+BR-DE-037398,A72-N BW35Ü1/,DED52,Niedergräfenhain,,A 72,2012,48.5,12.5,reinforced concrete,,1.7,2024,I,2,0,9,12.6575,51.04629
+BR-DE-037399,A72-N BW36Ü1 (A72:23) AS Geithain/,DED52,Niedergräfenhain,B7,A 72,2010,57.4,11.5,prestressed concrete,restriction for heavy traffic,1.9,2021,I,2,0,9,12.63634,51.04893
+BR-DE-037400,A72-N BW37/Richtungsfahrbahn Leipzig-Hof,DED52,Niedergräfenhain,A72,WiWeg.,2012,12.5,19.0,reinforced concrete,,1.3,2024,I,1,0,9,12.62752,51.05302
+BR-DE-037401,A72-N BW38/Richtungsfahrbahn Leipzig-Hof,DED52,Frauendorf,A72,,2010,44.3,15.0,reinforced concrete,restriction for heavy traffic,2.0,2021,I,1,0,9,12.62202,51.05901
+BR-DE-037402,A72-N BW39/Richtungsfahrbahn Leipzig-Hof,DED52,Frauendorf,A72,K 7990,2012,15.6,18.0,reinforced concrete,restriction for heavy traffic,1.9,2024,I,1,0,9,12.61429,51.06796
+BR-DE-037403,"A72-N BW41Ü1, Grünbrücke Frauendorf/",DED52,Frauendorf,,A 72,2012,34.7,52.0,reinforced concrete,,1.2,2024,I,1,0,9,12.59674,51.07588
+BR-DE-037404,A72-N BW42Ü1,DED52,Nenkersdorf,,A 72,2012,49.5,6.0,prestressed concrete,,1.2,2023,I,0,0,9,12.58379,51.07752
+BR-DE-037405,"A72-N BW43/BW 43A, Brücke über eine Geländesenke",DED52,Nenkersdorf,A72,,2012,22.8,32.7,reinforced concrete,,1.8,2024,I,0,0,9,12.57719,51.07751
+BR-DE-037406,A72-N BW44/BW 44 Brücke im Zuge der A72,DED52,Nenkerdorf,A72,,2012,21.5,37.0,reinforced concrete,,1.3,2024,I,0,0,9,12.57401,51.07746
+BR-DE-037407,A72-N BW47/Richtungsfahrbahn Leipzig - Chemnitz,DED52,Frohburg - Bubendorf,A72,WiWeg.,2011,64.0,16.0,reinforced concrete,,1.4,2022,I,2,0,9,12.55394,51.07739
+BR-DE-037408,A72-N BW48Ü2/A72-N BW48 Ü2 Füßgängerbrücke,DED52,Frohburg - Bubendorf,,A 72,2011,50.6,2.5,steel,restriction for heavy traffic,1.7,2022,,1,0,9,12.54008,51.08199
+BR-DE-037409,A72-N BW48.3/Richtungsfahrbahn Leipzig - Chemnitz,DED52,Borna - Neukirchen,A72,G+R,2012,3.4,15.1,reinforced concrete,,1.8,2024,I,2,0,9,12.53404,51.08924
+BR-DE-037410,"A72-N BW49, Talbrücke Zedtlitzer Grund/Richtungsfahrbahn Leipzig - Chemnitz",DED52,Borna - Zedlitz,A72,K 7933,2012,315.0,14.8,steel,,1.5,2023,I,1,0,9,12.52581,51.09707
+BR-DE-037411,A72-N BW45a/Richtungsfahrbahn Leipzig - Chemnitz,DED52,Frohburg - Bubendorf,A72,S 11,2012,12.6,15.0,reinforced concrete,restriction for heavy traffic,1.1,2022,I,3,0,9,12.56212,51.07734
+BR-DE-037412,Brücke über Strecke der DBAG/Brücke in Geithain,DED52,GEITHAIN,B7,,1995,37.9,11.0,reinforced concrete,,2.4,2023,II,0,0,9,12.7101,51.05232
+BR-DE-037413,Brücke über die Eula,DED52,GEITHAIN,B7,,2006,12.2,13.0,reinforced concrete,,2.0,2023,I,1,0,9,12.6764,51.05323
+BR-DE-037414,A72-N BW27Ü1/,DED52,Rathendorf,,A 72,2012,52.2,6.9,reinforced concrete,restriction for heavy traffic,1.4,2023,I,0,0,9,12.69039,50.99904
+BR-DE-037415,A72-N BW29Ü1,DED52,Rathendorf,,A 72,2012,52.4,10.1,reinforced concrete,restriction for heavy traffic,1.4,2023,I,1,0,9,12.68488,51.00743
+BR-DE-037416,A72-N BW30/Richtungsfahrbahn Leipzig-Hof,DED52,Rathendorf,A72,,2012,12.0,19.8,reinforced concrete,,1.2,2024,I,1,0,9,12.68337,51.01085
+BR-DE-037417,A72-N BW31Ü1/,DED52,Narsdorf,,A 72,2012,49.0,12.0,reinforced concrete,,1.9,2024,I,2,0,9,12.6829,51.01585
+BR-DE-037418,"A72-N BW32, Ossabachtalbrücke Narsdorf/Richtungsfahrbahn Leipzig - Chemnitz",DED52,Narsdorf,A72,K 7938,2011,219.0,14.8,prestressed concrete,restriction for heavy traffic,2.0,2022,I,0,0,9,12.68439,51.02107
+BR-DE-037419,A72-N BW33Ü1/,DED52,Narsdorf,,A 72,2012,53.5,5.5,reinforced concrete,,1.4,2024,I,2,0,9,12.68606,51.02562
+BR-DE-037420,A72-N BW34Ü1,DED52,Bruchheim,K7943,A 72,2012,53.5,10.6,reinforced concrete,restriction for heavy traffic,1.8,2023,I,1,0,9,12.68569,51.0342
+BR-DE-037421,A72-N BW35/Richtungsfahrbahn Leipzig-Hof,DED52,Bruchheim,A72,,2012,9.0,15.0,reinforced concrete,restriction for heavy traffic,1.8,2024,I,0,0,9,12.67063,51.04459
+BR-DE-037422,A72-N BW26Ü1 (A72:22) AS Rochlitz/,DED52,Rathendorf,A72,A 72,2009,43.2,11.5,prestressed concrete,restriction for heavy traffic,2.3,2020,I,0,0,9,12.69138,50.99608
+BR-DE-037423,Brücke über den Schleifbach,DED53,Bad Düben,B2,,2004,8.7,12.0,reinforced concrete,,2.3,2023,II,3,0,9,12.57641,51.60079
+BR-DE-037424,Brücke über den Hammerbach,DED53,Bad Düben,B2,,2005,5.6,13.2,reinforced concrete,restriction for heavy traffic,2.4,2022,I,0,0,9,12.58281,51.60448
+BR-DE-037425,"Brücke über den Grünen Mühlbach/B 182, BW 14",DED53,OD Vogelgesang,B182,,1997,4.4,11.5,reinforced concrete,,2.0,2019,II,0,0,9,12.91069,51.61581
+BR-DE-037426,"Brücke über den Grenzbach/B 182, BW 16",DED53,OD Dommitzsch,B182,,2004,7.5,12.8,reinforced concrete,,2.0,2021,II,2,0,9,12.8801,51.64229
+BR-DE-037427,Brücke über eine Wildwechselroute/Brücke westlich Delitzsch,DED53,Storkwitz,B183,,1975,33.6,10.5,prestressed concrete,,2.2,2022,III,0,0,9,12.30672,51.52784
+BR-DE-037428,Südeinführung B 184/Brücke über die DB AG und die C.-F.-Benz-Straße,DED53,Delitzsch,B184,G,1992,60.2,9.5,prestressed concrete,,2.5,2018,II,1,0,9,12.30861,51.51353
+BR-DE-037429,Brücke über den Lober in Delitzsch/Brücke in Delitzsch / Westtangente B 184,DED53,Delitzsch,B184,G+R,1990,16.2,12.6,prestressed concrete,,2.8,2018,II,1,0,9,12.31667,51.53081
+BR-DE-037430,Brücke über den Lober/Brücke bei Rödgen,DED53,Rödgen,B184,,2013,13.5,13.8,reinforced concrete,,2.0,2019,I,0,0,9,12.32535,51.54753
+BR-DE-037431,Überführung K 7441 nördlich Delitzsch/Überführung K 7441 über die B 184,DED53,Rödgen,K7441,B 184,1994,45.0,11.8,prestressed concrete,,2.8,2021,II,2,0,9,12.31151,51.55529
+BR-DE-037432,Wegebrücke über die BAB A 9/,DED53,Doberstau,,A 9,2002,54.1,4.5,prestressed concrete,,1.9,2019,II,0,0,9,12.19706,51.52191
+BR-DE-037433,Straßenbrücke (S4 Leipz.)über die BAB A 9/,DED53,Doberstau,S4,A 9,2003,52.1,10.5,prestressed concrete,,2.4,2020,II,1,0,9,12.19768,51.51516
+BR-DE-037434,Brücke über die DB-AG Halle-Eilenburg/RFB Berlin,DED53,Gollma,A9,,1998,24.0,18.0,prestressed concrete,,2.0,2021,III,0,0,9,12.20019,51.50556
+BR-DE-037435,Überführung einer kommunalen Straße in Delitzsch/Überführung kommunale Straße über die B 183A,DED53,Delitzsch,,B 183 A,1998,14.5,9.8,reinforced concrete,,2.3,2019,II,4,0,9,12.34413,51.52803
+BR-DE-037436,Brücke über die Leine/Brücke über die Leine in Lindenhayn,DED53,Lindenhayn,B2,,1993,8.4,11.5,reinforced concrete,,2.3,2023,II,1,0,9,12.49982,51.52009
+BR-DE-037437,Muldeflutbettbrücke/B2 BW 48 Muldeflutbrücke,DED53,Bad Dueben,B2,,1995,152.9,13.0,prestressed concrete,,2.5,2022,II,2,0,9,12.57654,51.58929
+BR-DE-037438,Muldeflutbettbrücke/B2 BW 49 Muldeflutbrücke,DED53,Bad Dueben,B2,,1995,114.9,13.0,prestressed concrete,,2.9,2022,II,0,0,9,12.57842,51.59001
+BR-DE-037439,Brücke über die Mulde/Muldebrücke,DED53,BAD DUEBEN,B2,,1995,70.4,13.0,steel,,2.5,2020,II,3,0,9,12.58011,51.59072
+BR-DE-037440,"Brücke über den Schwarzen Graben/B 87, BW 37",DED53,OD Torgau,B87,,1996,12.5,17.6,reinforced concrete,,2.2,2023,II,10,0,9,12.99339,51.55704
+BR-DE-037441,Brücke über die DB AG in Torgau/BW 38 - Brücke über die DB AG,DED53,Torgau,B87,,2014,24.5,12.0,reinforced concrete,,2.0,2019,I,0,0,9,12.96736,51.55137
+BR-DE-037442,"Brücke über den Röhrgraben/B 87, BW 39",DED53,Torgau,B87,,2014,3.4,39.0,steel,,1.3,2019,I,0,0,9,12.96459,51.5509
+BR-DE-037443,"Brücke über die Rote Furth/B 87, BW 40",DED53,Torgau,B87,,1929,9.8,8.8,reinforced concrete,,2.5,2023,III,1,0,9,12.93409,51.5411
+BR-DE-037444,"Brücke über den Horstgraben nördlich Klitzschen/B 87, BW 42",DED53,Klitzschen,B87,,1993,3.3,27.5,steel,,1.5,2023,II,0,0,9,12.91548,51.53682
+BR-DE-037445,"Brücke über den Schwarzen Graben/B 182, BW 11",DED53,Torgau,B182,,1978,12.4,12.0,prestressed concrete,,3.0,2023,II,3,0,9,12.9982,51.54521
+BR-DE-037446,"Brücke über die DB AG/B 182, TBW 12a, Überbau Süd/West",DED53,Torgau,B182,,1982,119.0,11.0,steel,,2.4,2024,II,4,0,9,12.98535,51.55983
+BR-DE-037447,"Brücke über Anschlußgleis Muna in Torgau/B 183, BW 1",DED53,OD Torgau,B183,,1976,10.2,13.5,prestressed concrete,,3.0,2023,II,1,0,9,12.96567,51.55288
+BR-DE-037448,"Brücke über den Weidenhainer Bach/B 183, BW 2",DED53,OD Weidenhain,B183,,1990,2.2,11.5,reinforced concrete,,2.3,2023,III,0,0,9,12.845,51.56685
+BR-DE-037449,Brücke über den Röhrgraben,DED53,Süptitz,B183,,2014,2.6,11.7,reinforced concrete,,1.3,2019,I,0,0,9,12.92998,51.5642
+BR-DE-037450,WW-Brücke über die Rote Furth nördlich Klitzschen/B 87 Bw 43 W,DED53,Klitzschen,,,2019,6.6,4.5,reinforced concrete,,2.0,2024,,0,0,9,12.88818,51.52966
+BR-DE-037451,Brücke über die Rote Furth nördlich Klitzschen/Brücke über die Rote Furth,DED53,Klitzschen,B87,,2017,8.8,16.7,reinforced concrete,,1.4,2022,I,0,0,9,12.88821,51.52968
+BR-DE-037452,Otterquerung nördlich Klitzschen/B 87 Bw 42A - Otterquerung,DED53,Melpitz,B87,,2010,2.4,14.8,reinforced concrete,,2.3,2025,,0,0,9,12.9154,51.5368
+BR-DE-037453,Brücke über den Teichgraben/Überführung eines Geh-/Radweges,DED53,OD Zwethau,,,1900,7.0,6.5,stone,,2.3,2024,,1,0,9,13.0392,51.5793
+BR-DE-037454,"Brücke über den Teichgraben/B 87, BW 33a",DED53,OD Zwethau,B87,,1990,2.6,13.5,reinforced concrete,,2.0,2023,III,1,0,9,13.0392,51.5793
+BR-DE-037455,"Brücke über die DB AG westlich Kreischau/B 87, BW 34",DED53,Kreischau,B87,,2006,16.4,13.2,composite steel and concrete,,2.3,2023,I,0,0,9,13.02404,51.56796
+BR-DE-037456,"Brücke über den Eulenauer Graben/B 87, BW 35",DED53,Kreischau,B87,,1964,13.0,16.5,reinforced concrete,,2.4,2022,II,0,0,9,13.02134,51.56408
+BR-DE-037457,"Brücke über die Elbe in Torgau/B 87, TBW 36A",DED53,OD Torgau,B87,G,1993,386.0,15.0,composite steel and concrete,,2.4,2020,II,3,0,9,13.01075,51.55778
+BR-DE-037458,"A14 BW41Ü6, AS Schkeuditz/S8 : Fahrtrichtung Schkeuditz (stadtwärts)",DED53,Freiroda,S8,A 14,1998,64.0,10.0,prestressed concrete,,2.3,2021,II,6,0,9,12.25776,51.41954
+BR-DE-037459,Überführung S 8 über die B 6 östlich Schkeuditz/Bw 83a,DED53,Schkeuditz,S8,B 6,2001,79.9,10.5,prestressed concrete,,2.4,2024,I,0,0,9,12.23909,51.40366
+BR-DE-037460,Brückenbauwerk Bw 84/Bw 84 - RIFA Leipzig,DED53,Schkeuditz,B6,WiWeg.,2002,70.3,10.4,prestressed concrete,,3.0,2019,II,2,0,9,12.19844,51.40224
+BR-DE-037461,Brücke über einen Rad-/Gehweg/Bw 83b - RIFA Leipzig,DED53,Schkeuditz,B6,G+R,2002,5.1,9.4,reinforced concrete,,2.0,2024,II,0,0,9,12.22856,51.40306
+BR-DE-037462,"Brückenbauwerk Bw 84a/Bw 84a - Unterführung Rad- und Gehweg ""Am Rossberg",DED53,Schkeuditz,B6,G+R,2001,5.1,20.5,reinforced concrete,,2.3,2024,II,1,0,9,12.19588,51.40158
+BR-DE-037463,43Ü1 neu - BAB A9/14 Autobahnkreuz Schkeuditz/,DED53,Werlitzsch,K7433,A 14,2001,81.5,10.0,prestressed concrete,,2.4,2024,I,1,0,9,12.18887,51.42964
+BR-DE-037464,Autobahnkreuz Schkeuditz BAB A 9/A 14/Hauptbauwerk RFB Dresden,DED53,Wiesena,A14,A 9,2002,68.7,18.0,prestressed concrete,,2.3,2019,III,8,0,9,12.19839,51.42805
+BR-DE-037465,Brücke ü. die BAB A 9S AK Schkeud. Unterflieger L/M/Hauptbauwerk RFB Dresden,DED53,Wiesenena,A14,A 14 (Ast),2000,21.2,18.0,prestressed concrete,,2.2,2023,III,5,0,9,12.19537,51.42857
+BR-DE-037466,Wegbrücke über die BAB A 9/,DED53,Wiedemar,,A 9,2001,55.7,6.0,prestressed concrete,,2.3,2024,II,2,1,9,12.2118,51.48287
+BR-DE-037467,AS Wiedemar - Straßenbrücke (S1 Leipz.)über die A9/,DED53,Wiedemar,S1,A 9,2001,53.1,13.0,prestressed concrete,,2.4,2024,III,1,0,9,12.21671,51.46516
+BR-DE-037468,Straßenbrücke über die BAB A 9/BW52Ü5,DED53,Wiedemar,,A 9,2001,57.0,10.0,prestressed concrete,,2.3,2024,I,3,0,9,12.21496,51.45698
+BR-DE-037469,Strengbachbrücke/RFB Berlin,DED53,Glesien,A9,,2002,5.6,18.0,reinforced concrete,,2.2,2025,II,6,0,9,12.20939,51.44716
+BR-DE-037470,BW 53 Ü 1 - Überführung der K 7431 über die BAB A/,DED53,Glesien,K7431,A 9,2001,55.5,10.0,prestressed concrete,,2.0,2024,I,3,0,9,12.20858,51.44575
+BR-DE-037471,Neue Straßenbrücke (K7433) über die BAB A 9/,DED53,Werlitzsch,K7433,A 9,2001,55.5,10.5,prestressed concrete,,2.2,2024,I,3,0,9,12.20359,51.43709
+BR-DE-037472,Brücke im Zuge der Verbindungsrampe über die A9/,DED53,Schkeuditz,A14,A 9,2000,66.5,13.2,prestressed concrete,,2.5,2023,III,5,0,9,12.19946,51.42994
+BR-DE-037473,Brücke über den Kabelskebach/RFB Berlin,DED53,Beuditz,A9,,2002,5.5,24.0,reinforced concrete,,1.9,2025,II,5,0,9,12.19274,51.41826
+BR-DE-037474,Brücke über die DB-AG/RFB Berlin,DED53,Schkeuditz,A9,,2002,57.7,19.0,prestressed concrete,,2.4,2024,III,2,0,9,12.18615,51.40688
+BR-DE-037475,Brücke im Zuge der B 6 über die BAB A 9/RFB Halle,DED53,Schkeuditz,B6,A 9,2000,55.8,10.8,prestressed concrete,,2.0,2018,III,3,0,9,12.18223,51.40003
+BR-DE-037476,Brücke über einen Bach/RFB Berlin,DED53,Werlitzsch (SN),A9,,2002,4.1,26.6,reinforced concrete,,1.9,2025,II,4,0,9,12.20146,51.4334
+BR-DE-037477,Brücke über den alten Lober/Brücke über den alten Lober bei Zschortau,DED53,Zschortau,B184,,1986,2.6,19.0,reinforced concrete,,1.5,2023,II,0,0,9,12.35849,51.47157
+BR-DE-037478,Überführung Gehweg westlich Rackwitz/Überführung Gehweg über die B 184,DED53,Rackwitz,,B 184,2004,41.1,2.0,timber,,2.4,2021,,5,0,9,12.36836,51.43468
+BR-DE-037479,Brücke über den Brodauer Ableiter,DED53,Brodau,B184,,2006,3.4,18.2,steel,,2.0,2023,I,0,0,9,12.33356,51.48972
+BR-DE-037480,Brücke über einen Vorfluter,DED53,Gordemitz (zu Jesewitz),B87,,1993,2.4,15.3,steel,,2.0,2023,II,0,0,9,12.55026,51.4176
+BR-DE-037481,Brücke über den Lindelbach,DED53,Groitzsch,B107,WiWeg.,2014,28.2,11.6,reinforced concrete,,2.3,2019,I,0,0,9,12.63377,51.42053
+BR-DE-037482,Überführung S 4 über die B 107 westlich Eilenburg/Überführung der S 4 über die Bundesstraße 107,DED53,EILENBURG,S4,B 107,1995,47.4,11.7,prestressed concrete,,2.0,2022,I,5,0,9,12.61108,51.45858
+BR-DE-037483,Brücke über die DB westlich Eilenburg/Brücke über die DB-Strecke Leipzig-Eilenburg,DED53,Eilenburg,B107,WiWeg.,1996,23.9,14.2,prestressed concrete,,2.2,2023,II,1,0,9,12.61372,51.44478
+BR-DE-037484,Brücke über die DB westlich Eilenburg/Brücke über die DB-Strecke Halle-Eilenburg,DED53,Eilenburg,B107,,1996,16.0,14.2,prestressed concrete,,2.2,2023,II,0,0,9,12.61355,51.44575
+BR-DE-037485,Überführung des Mittelweges westlich Eilenburg/Überführung des Mittelweges über die B 107,DED53,EILENBURG,,B 107,1995,43.0,11.6,prestressed concrete,,2.3,2022,,0,0,9,12.61274,51.45037
+BR-DE-037486,Überführung Geh- & Radweg westlich Eilenburg/Überführung eines Geh- und Radweges über die B 107,DED53,Eilenburg,,B 107,1998,31.5,2.7,composite steel and concrete,,2.4,2022,,1,0,9,12.61173,51.45597
+BR-DE-037487,Brücke im Zuge der B 87 über die Knatter/Brücke über die Knatter,DED53,Eilenburg,B87,WiWeg.,2002,10.9,18.5,reinforced concrete,,2.2,2023,II,2,0,9,12.61368,51.4432
+BR-DE-037488,Überführung B 107 über die B 87 südlich Eilenburg/Kreuzungsbauwerk B87/B107,DED53,Wedelwitz,B107,B 87,2002,74.5,14.2,prestressed concrete,,2.5,2019,II,2,0,9,12.61397,51.44335
+BR-DE-037489,Brücke über die Kurt-Bennewitz-Straße/Brücke i. Z. der B87 (neu) ü. d. Kurt-Bennewitz-Str.,DED53,Eilenburg,B87,G,2001,6.7,19.0,reinforced concrete,,2.3,2024,II,0,0,9,12.6183,51.44542
+BR-DE-037490,Brücke über den Mühlgraben/BW 04 Mühlgrabenbrücke,DED53,Eilenburg,B87,WiWeg.,2003,54.3,16.2,steel,,2.2,2020,II,1,0,9,12.62922,51.44851
+BR-DE-037491,Muldebrücke Eilenburg/BW 5 Muldebrücke - Vorlandbrücke Ri. Leipzig,DED53,Eilenburg,B87,WiWeg.,2003,147.1,16.2,prestressed concrete,,2.2,2020,II,1,0,9,12.64897,51.45578
+BR-DE-037492,"B 87 Ortsumgehung Eilenburg, BW 6/Brücke über eine Strecke der DB",DED53,Eilenburg,B87,,2003,18.3,19.0,prestressed concrete,,2.3,2020,II,0,0,9,12.66031,51.45949
+BR-DE-037493,Überführung S 11 über die B 87 in Eilenburg/Brücke über die B 87,DED53,Eilenburg,S11,B 87,2004,22.3,23.0,reinforced concrete,restriction for heavy traffic,2.4,2020,II,11,0,9,12.6649,51.46162
+BR-DE-037494,Brücke über die DB südlich Doberschütz/Brücke,DED53,Eilenburg,B87,,1939,19.7,13.4,composite steel and concrete,,3.0,2020,II,2,0,9,12.72857,51.48592
+BR-DE-037495,"B 87, BW 9.1, Geh - und Radwegunterführung",DED53,Eilenburg,B87,G+R,2003,4.5,11.5,reinforced concrete,,2.2,2020,II,1,0,9,12.67629,51.46633
+BR-DE-037496,"Brücke über den Krausnitzbach südlich Liebersee/B 182, BW 9",DED53,Liebersee,B182,,1967,3.0,14.0,reinforced concrete,,1.7,2024,II,0,0,9,13.1564,51.45782
+BR-DE-037497,"Brücke über den Flutgraben/B 182, BW 8",DED53,Seydewitz,B182,,1978,2.6,21.0,reinforced concrete,,2.4,2023,II,0,0,9,13.18446,51.42376
+BR-DE-037498,"Brücke über den Ackergraben in Staritz/B 182, BW 8a",DED53,OD Staritz,B182,,2022,3.8,10.0,reinforced concrete,,1.4,2022,,0,0,9,13.17489,51.44541
+BR-DE-037499,Brücke über die Luppe,DED53,Dölzig,B186,,2009,77.0,13.2,prestressed concrete,,2.2,2021,I,2,0,9,12.21794,51.37601
+BR-DE-037500,Überführung eines WW über die B 181 südlich Dölzig/WW an der AS Halle-West,DED53,Dölzig,,B 181,2000,36.4,6.5,prestressed concrete,,2.4,2023,,5,0,9,12.1914,51.34717
+BR-DE-037501,"Brücke über einen Graben/RFB Berlin, unterhalb",DED53,Rübsen,A9,,2004,2.5,48.8,reinforced concrete,restriction for heavy traffic,2.0,2020,II,3,0,9,12.18153,51.38914
+BR-DE-037502,Brücke über einen Graben/RFB Berlin,DED53,Rübsen,A9,,2004,2.5,32.2,reinforced concrete,,2.5,2025,II,7,1,9,12.18208,51.38748
+BR-DE-037503,Brücke über einen Graben/RFB Berlin,DED53,Maßlau,A9,,2003,2.3,25.2,reinforced concrete,,2.0,2022,II,1,0,9,12.18593,51.37557
+BR-DE-037504,Brücke über einen Graben/RFB Berlin,DED53,Möritzsch,A9,,1991,2.7,28.6,reinforced concrete,,2.1,2021,II,2,0,9,12.18931,51.36448
+BR-DE-037505,Brücke über die L 170/RFB Berlin,DED53,Rübsen,A9,L 170,2003,12.0,19.0,reinforced concrete,restriction for heavy traffic,2.5,2020,II,2,0,9,12.18112,51.39035
+BR-DE-037506,Brücke über die Weiße Elster/RFB Berlin,DED53,Schkeuditz,A9,,2003,36.5,18.0,composite steel and concrete,,2.0,2020,III,6,0,9,12.18375,51.38236
+BR-DE-037507,"Brücke über die Neue Luppe/Deichweg durch nördl. Widerlager, RFB Berlin",DED53,Maßlau,A9,G+R,2003,104.8,19.8,prestressed concrete,,2.7,2021,III,8,0,9,12.18506,51.37821
+BR-DE-037508,"Brücke über die ""Luppe""/RFB Berlin",DED53,Klein Liebenau,A9,,2003,28.2,18.0,prestressed concrete,,2.4,2020,III,6,0,9,12.18696,51.37248
+BR-DE-037509,Brücke über die Parthe,DED53,TAUCHA,B87,,1967,22.0,11.0,reinforced concrete,,2.4,2022,II,1,0,9,12.49856,51.3847
+BR-DE-037510,A14 BW32/Richtungsfahrbahn Magdeburg - Nossen,DED53,Leipzig - Portitz,A14,,2009,6.2,19.2,reinforced concrete,,2.0,2019,I,0,0,9,12.47428,51.36655
+BR-DE-037511,"Brücke über die Döllnitz/B6, BW 61",DED53,Oschatz (Ortslage),B6,,2000,17.7,13.8,reinforced concrete,,2.4,2023,II,8,0,9,13.1125,51.29995
+BR-DE-037512,"Brücke über den Strießgraben/B 6, BW 62",DED53,n. OD Oschatz,B6,,1993,3.5,17.2,reinforced concrete,,2.1,2025,II,5,0,9,13.07875,51.31491
+BR-DE-037513,"Brücke über den Altenhainer Bach/B 6, BW 64",DED53,OD Calbitz,B6,,1967,8.7,10.5,reinforced concrete,,2.7,2019,III,4,0,9,13.01042,51.32761
+BR-DE-037514,Brücke südlich Schirmenitz/Brücke über die Dahle,DED53,OD Schirmenitz,B182,,1999,23.7,11.2,prestressed concrete,,2.0,2019,II,0,0,9,13.18502,51.38972
+BR-DE-037515,"Brücke über die Tauschke/B 182, BW 7",DED53,OD Schirmenitz,B182,,2009,4.2,10.9,reinforced concrete,restriction for heavy traffic,2.4,2025,I,1,0,9,13.18479,51.39197
+BR-DE-037516,A14 BW19Ü1/,DED53,Draschwitz,S37,A 14,1970,58.2,11.0,prestressed concrete,,3.5,2022,III,1,0,9,12.92142,51.22081
+BR-DE-037517,"Brücke über den Sandbach/B 6, BW 60",DED53,Lonnewitz,B6,,1963,6.4,11.5,reinforced concrete,,2.3,2022,III,4,0,9,13.15361,51.28613
+BR-DE-037518,"Brücke über die Jahna/B 169, BW 59",DED53,Hof,B169,,1994,7.6,11.0,reinforced concrete,,2.2,2023,II,0,0,9,13.18814,51.23515
+BR-DE-037519,"Brücke über einen Vorfluter/B 169, BW 60",DED53,v. OD Stauchitz,B169,,2000,12.9,11.5,reinforced concrete,,1.9,2023,II,0,0,9,13.19896,51.23814
+BR-DE-037520,brug Torgau,DED53,,,waterway,,,,,,,,,2,0,9,13.01108,51.55791
+BR-DE-037521,spoorbrug Torgau,DED53,,,waterway,,,,,,,,,0,0,9,13.00867,51.56703
+BR-DE-037522,brug Mühlberg,DED53,,,waterway,,,,,,,,,1,0,9,13.19152,51.43876
+BR-DE-037523,brug haven Torgau,DED53,,,waterway,,,,,,,,,0,0,9,13.01124,51.5542

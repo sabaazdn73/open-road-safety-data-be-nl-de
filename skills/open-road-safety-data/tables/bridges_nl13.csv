@@ -1,0 +1,244 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-001639,Soldaat der 1e kl Wesley Schol,NL131,Assen,28,,Rijkswaterstaat,2015,,,,,,0,0,6.54417,52.95615
+BR-NL-001640,Rhee,NL131,Assen,,,Rijkswaterstaat,1970,,,,,,1,0,6.57156,53.02894
+BR-NL-001641,Kleuvenveen 2014,NL131,Aa en Hunze,33,,Rijkswaterstaat,2014,,,,,,0,0,6.68999,52.99072
+BR-NL-001642,De Passage 2014,NL131,Assen,33; 28,,Rijkswaterstaat,2014,,,,,,0,0,6.54808,52.97029
+BR-NL-001643,Laaghalen,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1973,,,,,,2,0,6.53225,52.91954
+BR-NL-001644,Tynaarlo,NL131,Tynaarlo,28,,Rijkswaterstaat,1971,,,,,,1,0,6.60368,53.08025
+BR-NL-001647,Brug Anreeperdiep,NL131,Assen,33,,Rijkswaterstaat,2014,,,,,,0,0,6.54618,52.97065
+BR-NL-001648,De Colonnade,NL131,Assen,28; 33,,Rijkswaterstaat,2014,,,,,,0,0,6.55125,52.97069
+BR-NL-001649,Witte Zand,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1973,,,,,,0,0,6.53436,52.9251
+BR-NL-001651,Deurzerdiep,NL131,Aa en Hunze,33,,Rijkswaterstaat,1968,,,,,,0,0,6.59732,52.96948
+BR-NL-001652,Oude Gracht,NL131,Assen,28,,Rijkswaterstaat,1972,,,,,,2,0,6.52562,52.99348
+BR-NL-001654,Boskamp,NL131,Assen,33,,Rijkswaterstaat,1972,,,,,,0,0,6.54286,52.97316
+BR-NL-001656,Drentse Punt,NL131,Tynaarlo,28,,Rijkswaterstaat,1967,,,,,,2,0,6.61018,53.1266
+BR-NL-001657,Kloosterveen,NL131,Assen,28,waterway,Rijkswaterstaat,1970,,,,,,0,0,6.52571,52.99738
+BR-NL-001658,Molenveen,NL131,Aa en Hunze,33,,Rijkswaterstaat,2011,,,,,,1,0,6.74604,53.00978
+BR-NL-001659,Diepstroeten,NL131,Assen,33,,Rijkswaterstaat,1970,,,,,,1,0,6.56265,52.96901
+BR-NL-001660,Asserwijk,NL131,Assen,28,,Rijkswaterstaat,1970,,,,,,3,0,6.52684,53.00142
+BR-NL-001662,Brug in de A28 Heidenheim,NL131,Tynaarlo,,waterway,Rijkswaterstaat,1971,,,,,,0,0,6.60176,53.06183
+BR-NL-001663,Plattenveld,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1967,,,,,,2,0,6.513,52.87766
+BR-NL-001664,Gietsenveen,NL131,Aa en Hunze,33,,Rijkswaterstaat,2011,,,,,,1,0,6.74854,53.01026
+BR-NL-001668,Rolde,NL131,Aa en Hunze,33,,Rijkswaterstaat,1970,,,,,,0,0,6.65184,52.97545
+BR-NL-001669,Ter Horsterzand,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1971,,,,,,0,0,6.48054,52.83697
+BR-NL-001670,Beilervaart,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1968,,,,,3.8,0,0,6.49623,52.85837
+BR-NL-001671,Graswijk,NL131,Assen,28,,Rijkswaterstaat,1975,,,,,,0,0,6.55474,52.97019
+BR-NL-001672,Andersche Diep,NL131,,33,,Rijkswaterstaat,1968,,,,,,0,0,6.6822,52.98533
+BR-NL-001673,Witten,NL131,Assen,28,,Rijkswaterstaat,1972,,,,,,0,0,6.52692,52.98321
+BR-NL-001674,Bedeldijk,NL131,Assen,,,Rijkswaterstaat,1975,,,,,,3,0,6.5465,52.96744
+BR-NL-001675,Zwanemeer,NL131,Aa en Hunze,33,,Rijkswaterstaat,2011,,,,,,1,0,6.75073,53.0107
+BR-NL-001676,Spier,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1988,,,,,,1,0,6.46201,52.8153
+BR-NL-001677,De Haar,NL131,Assen,28,,Rijkswaterstaat,1972,,,,,,3,0,6.54145,52.97203
+BR-NL-001679,Witterbroek,NL131,Assen,,,Rijkswaterstaat,1972,,,,,,0,0,6.53783,52.97425
+BR-NL-001680,Oostbroeken,NL131,Tynaarlo,28,,Rijkswaterstaat,1971,,,,,,1,0,6.61169,53.10993
+BR-NL-001682,Beilerstroom,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1969,,,,,,0,0,6.4944,52.85536
+BR-NL-001683,Oranjekanaal,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1973,,,,,,0,0,6.52826,52.89191
+BR-NL-001684,Brunsting,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1970,,,,,,1,0,6.5026,52.86732
+BR-NL-001685,Twijfelveld,NL131,Assen,33; 28,,Rijkswaterstaat,1975,,,,,,0,0,6.54839,52.9716
+BR-NL-001686,Assen 2014,NL131,Assen,,,Rijkswaterstaat,2014,,,,,,0,0,6.54891,52.97012
+BR-NL-001687,De Meandering,NL131,Aa en Hunze,,,Rijkswaterstaat,2014,,,,,,0,0,6.81924,53.03985
+BR-NL-001688,Oude Tol,NL131,Midden-Drenthe,28,,Rijkswaterstaat,1973,,,,,,1,0,6.53968,52.94413
+BR-NL-001689,Bareveld,NL131,Aa en Hunze,33,,Rijkswaterstaat,1998,,,,,,0,0,6.84302,53.04848
+BR-NL-001691,Brug Ter Aard Assen,NL131,Assen,,waterway,Rijkswaterstaat,1964,,,,,,0,0,6.54942,53.01867
+BR-NL-001693,Montessoribrug,NL131,Assen,,waterway,,,,,,,,4,1,6.53264,52.99979
+BR-NL-001694,Lonerbrug,NL131,Assen,,waterway,,,,,,,,1,0,6.60063,53.01281
+BR-NL-001695,Van Liersbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,0,0,6.48516,52.98631
+BR-NL-001696,Oosterbroeksebrug,NL131,Tynaarlo,,waterway,,,,,,20.0,,1,0,6.60469,53.13957
+BR-NL-001697,Brug in de N381 Hoogersmilde,NL131,Midden-Drenthe,,waterway,,,,,,,,1,0,6.40218,52.90953
+BR-NL-001698,Pieter Hummelenbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,1,0,6.39737,52.90505
+BR-NL-001699,Brug Leutingewolde,NL131,Noordenveld,,waterway,,,,,,,,0,0,6.44051,53.16423
+BR-NL-001700,Jonkersbrug Smilde,NL131,Midden-Drenthe,,waterway,,,,,,,,4,0,6.4574,52.96062
+BR-NL-001701,Kloosterbrug Assen,NL131,Assen,,waterway,,,,,,,,5,0,6.51121,52.99556
+BR-NL-001702,Wittewijksbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,1,0,6.43042,52.93594
+BR-NL-001703,Leembrug,NL131,Midden-Drenthe,,waterway,,,,,,,,0,0,6.42092,52.92689
+BR-NL-001704,Oudemolensebrug,NL131,Tynaarlo,,waterway,,,,,,,,1,0,6.60839,53.04848
+BR-NL-001705,Grietmansbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,4,1,6.46671,52.96924
+BR-NL-001706,Taarlosebrug,NL131,Tynaarlo,,waterway,,,,,,,,0,0,6.60641,53.03724
+BR-NL-001707,Veenhoopsbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,0,0,6.43817,52.9428
+BR-NL-001708,Spiersbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,2,0,6.40931,52.9162
+BR-NL-001709,Mr. Sickensbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,1,0,6.4761,52.97795
+BR-NL-001710,Tentingerdraai,NL131,Midden-Drenthe,,waterway,,,,,,,,2,0,6.42989,52.93516
+BR-NL-001711,Brug de Punt,NL131,Tynaarlo,,waterway,,,,,,,,4,1,6.60584,53.12467
+BR-NL-001712,Brug Asserwijk,NL131,Assen,,waterway,,,,,,,,10,0,6.53117,52.99884
+BR-NL-001713,De Groeve,NL131,Tynaarlo,,waterway,,,,,,,,0,0,6.70437,53.1063
+BR-NL-001714,Polakkenbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,5,0,6.44794,52.95184
+BR-NL-001715,Europabrug Assen,NL131,Assen,,waterway,,,,,,,3.5,1,0,6.58757,53.0054
+BR-NL-001716,Norgerbrug,NL131,Midden-Drenthe,,waterway,,,,,,,,3,0,6.49222,52.99286
+BR-NL-001717,Brug over benedenhoofd sluis De Punt,NL131,Tynaarlo,,waterway,,,,,,,,2,0,6.60483,53.11703
+BR-NL-001718,Vriezerbrug,NL131,Tynaarlo,,waterway,,,,,,,,0,0,6.59254,53.07927
+BR-NL-001719,Markebrug Assen,NL131,Assen,,waterway,,,,,,,,0,0,6.58861,53.02516
+BR-NL-001720,Schilhoekbrugje,NL131,Westerkwartier,,waterway,,,,,,,,0,0,6.40334,53.16796
+BR-NL-001721,Brug over benedenhoofd sluis Peelo,NL131,Assen,,waterway,,,,,,,,1,0,6.57185,53.0221
+BR-NL-001722,Enkeerdbrug,NL131,Assen,,waterway,,,,,,,,0,0,6.60126,53.01971
+BR-NL-001723,Brug over benedenhoofd sluis Vries,NL131,Tynaarlo,,waterway,,,,,,,,0,0,6.59903,53.09628
+BR-NL-001724,Koopbakkersdraai,NL131,Midden-Drenthe,,waterway,,,,,,,,2,0,6.4434,52.94764
+BR-NL-001725,Hendrik Oostdraai,NL131,Midden-Drenthe,,waterway,,,,,,,,1,1,6.39091,52.89908
+BR-NL-001726,Blauwe boog,NL131,Assen,,waterway,,,,,,,,5,0,6.53221,52.99802
+BR-NL-001727,Witterbrug,NL131,Assen,,waterway,,,,,,,,4,0,6.5504,52.99406
+BR-NL-001728,Veenlustbrug,NL131,Assen,,waterway,,,,,,,,2,0,6.53266,52.99777
+BR-NL-001729,Weiersbrug,NL131,Assen,,waterway,,,,,,,,5,0,6.5555,52.99702
+BR-NL-001730,Koning Willem III brug,NL131,Assen,,waterway,,,,,,,,0,0,6.55277,52.9941
+BR-NL-001731,Venebrug,NL131,Assen,,waterway,,,,,,,2.1,2,0,6.55873,52.99828
+BR-NL-001732,Molenbrug Assen,NL131,Assen,,waterway,,,,,,,2.0,8,0,6.56216,52.99903
+BR-NL-001733,Groningerbrug,NL131,Assen,,waterway,,,,,,,,5,0,6.5657,52.99911
+BR-NL-001734,De Blauwe Klap,NL131,Assen,,waterway,,,,,,,,1,0,6.57096,52.99964
+BR-NL-001735,Sandebuursebrug,NL131,Noordenveld,,waterway,,,,,,,,0,0,6.44047,53.16417
+BR-NL-001736,Hendriksklabbe,NL131,Aa en Hunze,,waterway,,,,,,,,1,0,6.82572,53.0624
+BR-NL-001737,Het Bruggetje,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.84348,53.05112
+BR-NL-001738,De Fabrieksbrug,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.838,53.0546
+BR-NL-001739,Brongersklabbe,NL131,Aa en Hunze,,waterway,,,,,,,,1,0,6.79054,53.08503
+BR-NL-001740,Windmuldersbadde,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.79206,53.08381
+BR-NL-001741,Boddeveldbadde,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.7974,53.08041
+BR-NL-001742,Roelf Roetert draaigie,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.80257,53.07712
+BR-NL-001743,Boerenbadde,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.8067,53.07449
+BR-NL-001744,Kremers draaigie,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.80588,53.07499
+BR-NL-001745,Hovenkampsbadde,NL131,,,waterway,,,,,,,,0,0,6.8137,53.07005
+BR-NL-001746,Hulshofbadde,NL131,Aa en Hunze,,waterway,,,,,,3.0,,0,0,6.82042,53.06578
+BR-NL-001747,Hovenkamps draaigie,NL131,Aa en Hunze,,waterway,,,,,,,,0,0,6.82397,53.06353
+BR-NL-001749,Eldijk,NL132,Coevorden,37,,Rijkswaterstaat,1995,,,,,,0,0,6.79521,52.72651
+BR-NL-001751,Oosterveen,NL132,Emmen,37,,Rijkswaterstaat,2006,,,,,,0,0,6.95946,52.73339
+BR-NL-001753,Klazienaveen,NL132,Emmen,,,Rijkswaterstaat,2006,,,,,,0,0,6.97561,52.73534
+BR-NL-001754,Boerdijk,NL132,Emmen,37,,Rijkswaterstaat,2006,,,,,,0,0,6.84173,52.72587
+BR-NL-001755,Holsloot,NL132,Coevorden,37,,Rijkswaterstaat,1970,,,,,,0,0,6.78914,52.72794
+BR-NL-001756,Wachtum,NL132,Coevorden,37,,Rijkswaterstaat,1985,,,,,,0,0,6.73114,52.72447
+BR-NL-001757,Veenstukkenbrug Den Hool,NL132,Coevorden,,waterway,Rijkswaterstaat,1975,,,,,,0,0,6.80928,52.72477
+BR-NL-001759,Zwinderen,NL132,Coevorden,37,,Rijkswaterstaat,1960,,,,,,1,0,6.66029,52.7202
+BR-NL-001760,Het Spoor,NL132,Emmen,,,Rijkswaterstaat,2006,,,,,,0,0,6.85208,52.72511
+BR-NL-001761,Vastenow,NL132,Emmen,,,Rijkswaterstaat,2006,,,,,,1,0,6.9862,52.73484
+BR-NL-001762,Brug in de N37 Oranjedorp,NL132,Emmen,37,waterway,Rijkswaterstaat,1977,,,,,,0,0,6.95586,52.73246
+BR-NL-001763,Glaswijk,NL132,Emmen,37,,Rijkswaterstaat,1972,,,,,,0,0,7.01023,52.7337
+BR-NL-001765,Marchienewijk,NL132,Emmen,37,,Rijkswaterstaat,1975,,,,,,0,0,6.8681,52.72382
+BR-NL-001766,Zwartemeer,NL132,Emmen,37,,Rijkswaterstaat,2007,,,,,,0,0,7.04024,52.72972
+BR-NL-001767,Dikke Wijk,NL132,Emmen,37,,Rijkswaterstaat,1978,,,,,,7,1,6.87741,52.72302
+BR-NL-001770,Oosterhesselerbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.7202,52.73527
+BR-NL-001771,Fietsbrug Het Vonder,NL132,Coevorden,,waterway,,,,,,,,0,0,6.75348,52.6663
+BR-NL-001772,Oosterveenschebrug,NL132,Emmen,,waterway,,,,,,,,0,0,6.94085,52.70845
+BR-NL-001773,Drieklapsbrug,NL132,Emmen,,waterway,,,,,,,,0,0,6.86696,52.69688
+BR-NL-001774,Fietsbrug 't Vonder,NL132,Emmen,,waterway,,,,,,,,1,0,6.85585,52.71575
+BR-NL-001775,Brug over benedenhoofd Stieltjeskanaalsluis,NL132,Emmen,,waterway,,,,,,,,0,0,6.85397,52.68949
+BR-NL-001776,Kerkbrug Nieuw-Amsterdam,NL132,Emmen,,waterway,,,,,,,,1,0,6.86286,52.71514
+BR-NL-001777,Brug Poppenhare,NL132,Coevorden,,waterway,,,,,,,,0,0,6.75743,52.66876
+BR-NL-001778,Brug Bladderswijk,NL132,Emmen,,waterway,,,,,,,,0,0,6.96996,52.723
+BR-NL-001779,Voetgangersbrug Langerak,NL132,Coevorden,,waterway,,,,,,,,0,0,6.60941,52.72585
+BR-NL-001780,Veenbrug (KW027),NL132,Emmen,,waterway,,,,,,,,1,0,6.85019,52.71623
+BR-NL-001781,Spoorbrug Coevorderstadsgracht,NL132,Coevorden,,waterway,,,,,,,,0,0,6.73634,52.65896
+BR-NL-001782,Zwinderse brug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.67647,52.72774
+BR-NL-001783,Jan Kuipersbrug,NL132,Coevorden,,waterway,,,,,,,,2,0,6.74726,52.66217
+BR-NL-001784,Bargerbrug,NL132,Emmen,,waterway,,,,,,,,0,0,6.9248,52.75324
+BR-NL-001785,Klenckerbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.76655,52.74133
+BR-NL-001786,Brug Klazinaveen,NL132,Emmen,,waterway,,,,,,,,4,0,6.97964,52.72525
+BR-NL-001787,Ericasebrug,NL132,Emmen,,waterway,,,,,,,,5,0,6.92543,52.70981
+BR-NL-001788,Hesselerbrug,NL132,Coevorden,,waterway,,,,,,,,2,0,6.73294,52.7378
+BR-NL-001789,Hans Kiersbrug,NL132,Emmen,,waterway,,,,,,,,0,0,6.97092,52.72314
+BR-NL-001790,Pampertbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.7447,52.66026
+BR-NL-001791,Spoorbrug Veenoord,NL132,Emmen,,waterway,,,,,,,,0,0,6.84786,52.71663
+BR-NL-001792,Geesbrug,NL132,Coevorden,,waterway,,,,,,,,1,0,6.63366,52.72882
+BR-NL-001793,Brug in de N34 Holsloot,NL132,Coevorden,,waterway,,,,,,,,2,0,6.79556,52.73221
+BR-NL-001794,Hoolbrug,NL132,Coevorden,,waterway,,,,,,4.0,,1,0,6.80767,52.72571
+BR-NL-001795,Bentheimerbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.74211,52.65857
+BR-NL-001796,Brug in de N853,NL132,Emmen,,waterway,,,,,,,,1,0,6.88173,52.71349
+BR-NL-001797,Holslootsbrug,NL132,Coevorden,,waterway,,,,,,,,2,0,6.79812,52.73084
+BR-NL-001798,Monierbrug,NL132,Coevorden,,waterway,,,,,,,,1,0,6.73652,52.65491
+BR-NL-001799,Oshaarbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.81217,52.67402
+BR-NL-001800,Bentheimer Eisenbahn,NL132,Coevorden,,waterway,,,,,,,,1,0,6.737,52.65527
+BR-NL-001801,Westerveenschebrug,NL132,Emmen,,waterway,,,,,,,,1,0,6.88255,52.71345
+BR-NL-001802,Brug 23,NL132,Emmen,,waterway,,,,,,,3.3,2,0,6.94399,52.74043
+BR-NL-001803,Driftbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.69696,52.7295
+BR-NL-001804,Haarbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.78733,52.7367
+BR-NL-001805,Leeuwerikkenbrug,NL132,Coevorden,,waterway,,,,,,,,0,0,6.73171,52.65613
+BR-NL-001806,St Jozefbrug Barger-Compascuum,NL132,Emmen,,waterway,,,,,,,,0,0,7.0419,52.75737
+BR-NL-001807,Spoorbrug Veenparksluis,NL132,Emmen,,waterway,,,,,,,,0,0,7.02596,52.75821
+BR-NL-001808,Callunabrug,NL132,,,waterway,,,,,,,,0,0,7.02139,52.75809
+BR-NL-001809,Smeulveenschebrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.02882,52.75633
+BR-NL-001810,Meulenwiekebrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.00466,52.75656
+BR-NL-001811,W. A. Scholtensbrug,NL132,Emmen,,waterway,,,,,,,,0,0,6.99903,52.75267
+BR-NL-001812,De Trambrug,NL132,Emmen,,waterway,,,,,,,3.0,0,0,6.99751,52.74175
+BR-NL-001813,Ecobrug,NL132,Emmen,,waterway,,,,,,,,0,0,6.99191,52.7422
+BR-NL-001814,Wethouder J. G. Hartmannbrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.04344,52.7715
+BR-NL-001815,Viertorenbrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.04457,52.78578
+BR-NL-001816,De Doorsnee,NL132,Emmen,,waterway,,,,,,,,1,0,7.04534,52.79542
+BR-NL-001817,De Koepelbrug,NL132,Emmen,,waterway,,,,,,,2.8,2,0,7.0467,52.81116
+BR-NL-001818,Paul Krugerbrug,NL132,Emmen,,waterway,,,,,,,,1,0,7.04949,52.81283
+BR-NL-001819,Kleindraaigie,NL132,Emmen,,waterway,,,,,,,,0,0,7.05785,52.81749
+BR-NL-001820,De Twee Provinciënbrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.08005,52.83597
+BR-NL-001821,De Vennenbrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.07323,52.83026
+BR-NL-001822,Munsterscheveldbrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.06871,52.82648
+BR-NL-001823,Schniedersbrug,NL132,Emmen,,waterway,,,,,,,,0,0,7.06288,52.82164
+BR-NL-001824,Voormalige spoorbrug NAM,NL132,Coevorden,,waterway,,,,9.3,,,,0,0,6.84988,52.68653
+BR-NL-008019,Hofstee,NL132,Coevorden,37,,Rijkswaterstaat,1989,,,,,,0,0,6.75253,52.72821
+BR-NL-001825,Pesse,NL133,Hoogeveen,28,,Rijkswaterstaat,1972,,,,,,2,0,6.44733,52.77471
+BR-NL-001826,Brug in de Slenkenweg De Wijk,NL133,De Wolden,,waterway,Rijkswaterstaat,1973,,,,,,0,0,6.29958,52.68048
+BR-NL-001828,Zuidwolder Waterlossing,NL133,De Wolden,28,,Rijkswaterstaat,1973,,,,,,3,0,6.40573,52.69367
+BR-NL-001829,De Osse,NL133,De Wolden,28,,Rijkswaterstaat,1973,,,,,,0,0,6.33996,52.67684
+BR-NL-001831,De Snikke,NL133,Meppel,,,Rijkswaterstaat,1973,,,,,,0,0,6.26872,52.68466
+BR-NL-001832,Mr. Cramerviaduct,NL133,Hoogeveen,37,,Rijkswaterstaat,1995,,,,,,0,0,6.51751,52.71616
+BR-NL-001833,Alteveer,NL133,Hoogeveen,37,,Rijkswaterstaat,1968,,,,,,0,0,6.4761,52.70902
+BR-NL-001834,Spiekampen,NL133,Hoogeveen,28,,Rijkswaterstaat,1973,,,,,,0,0,6.41876,52.70214
+BR-NL-001835,'t Meer,NL133,Hoogeveen,37,,Rijkswaterstaat,1988,,,,,,0,0,6.57274,52.71392
+BR-NL-001836,Nieuwlande,NL133,Hoogeveen,37,,Rijkswaterstaat,1983,,,,,,1,0,6.61032,52.71236
+BR-NL-001837,Zuidwolderwaterlossing,NL133,De Wolden,48,,Rijkswaterstaat,1969,,,,,,0,0,6.44796,52.69108
+BR-NL-001838,Ten Arlo,NL133,Hoogeveen,28,,Rijkswaterstaat,1973,,,,,,1,0,6.43567,52.70642
+BR-NL-001839,Oosterweg,NL133,De Wolden,48,,Rijkswaterstaat,1997,,,,,,0,0,6.44489,52.67214
+BR-NL-001842,Linderweg,NL133,De Wolden,,,Rijkswaterstaat,1997,,,,,,0,0,6.4359,52.64429
+BR-NL-001843,De Veltkamp,NL133,Meppel,28,,Rijkswaterstaat,1982,,,,,,2,0,6.23666,52.68553
+BR-NL-001844,Riegshoogten,NL133,Hoogeveen,37,,Rijkswaterstaat,1983,,,,,,0,0,6.53654,52.71548
+BR-NL-001846,Veeningen,NL133,De Wolden,28,,Rijkswaterstaat,1973,,,,,,0,0,6.38943,52.68649
+BR-NL-001847,Veeningerwijk,NL133,De Wolden,,,Rijkswaterstaat,1973,,,,,,0,0,6.34408,52.67712
+BR-NL-001849,Brug in de A28 Hoogeveen,NL133,Hoogeveen,,waterway,Rijkswaterstaat,1978,,,,,,1,0,6.46174,52.71182
+BR-NL-001850,Venesluis,NL133,Hoogeveen,28,,Rijkswaterstaat,1973,,,,,,0,0,6.46467,52.71916
+BR-NL-001851,De Koppeling,NL133,Hoogeveen,28,,Rijkswaterstaat,1969,,,,,,0,0,6.46427,52.72564
+BR-NL-001853,Klaverblad Hoogeveen,NL133,Hoogeveen,28,,Rijkswaterstaat,1978,,,,,,4,0,6.45821,52.70787
+BR-NL-001855,Het Oude Diep,NL133,Hoogeveen,28,,Rijkswaterstaat,1973,,,,,,0,0,6.46523,52.73409
+BR-NL-001856,Fluitenberg,NL133,Hoogeveen,28,,Rijkswaterstaat,1974,,,,,,1,0,6.46502,52.73892
+BR-NL-001857,Veendijk,NL133,Meppel,32,,Rijkswaterstaat,1984,,,,,,1,0,6.19519,52.74096
+BR-NL-001858,Oude Vaart Oost,NL133,Meppel,32,,Rijkswaterstaat,1994,,,,,,1,0,6.20528,52.7172
+BR-NL-001859,Brug in de A32 Havelte,NL133,Meppel,,waterway,Rijkswaterstaat,1984,,,,,,0,0,6.2016,52.72893
+BR-NL-001863,Wold AA,NL133,Meppel,32,,Rijkswaterstaat,1993,,,,,,0,0,6.20729,52.70366
+BR-NL-001864,Wold AA,NL133,Meppel,32,,Rijkswaterstaat,1993,,,,,,0,0,6.20587,52.70359
+BR-NL-001865,Hoogeveensche Vaart - Oost,NL133,Meppel,32,,Rijkswaterstaat,1993,,,,,,0,0,6.20751,52.69305
+BR-NL-001867,De Reest - West,NL133,Meppel,32,,Rijkswaterstaat,1992,,,,,,2,0,6.20151,52.68468
+BR-NL-001869,Blankenstein 2,NL133,Meppel,32,,municipality,1964,,,,,,0,0,6.20622,52.70643
+BR-NL-001871,,NL133,Meppel,32,,province,1964,,,,,,0,0,6.20646,52.70576
+BR-NL-001872,Spoor viaduct Lankhorst,NL133,Staphorst,32,,,,,,,,,1,0,6.19637,52.68115
+BR-NL-001874,Wold AA,NL133,Meppel,32,,Rijkswaterstaat,1993,,,,,,0,0,6.20854,52.70362
+BR-NL-001875,Wittelterbrug,NL133,Westerveld,,waterway,,,,,,,,1,0,6.3131,52.82416
+BR-NL-001876,Brug in Alteveerstraat Hoogeveen,NL133,Hoogeveen,,waterway,,,,,,,,0,0,6.47638,52.71084
+BR-NL-001877,Boazbrug,NL133,Meppel,,waterway,,,,,,,,1,0,6.18835,52.69543
+BR-NL-001878,Tweelandenbrug,NL133,Hoogeveen,,waterway,,,,,,,,2,0,6.45482,52.71224
+BR-NL-001879,Emmabrug Meppel,NL133,Meppel,,waterway,,,,,,,,6,0,6.19507,52.69567
+BR-NL-001880,Bekinkbrug,NL133,Hoogeveen,,waterway,,,,,,,,0,0,6.49022,52.72862
+BR-NL-001881,Brug in de N375 Meppel,NL133,Meppel,,waterway,,,,,,,,0,0,6.18965,52.70855
+BR-NL-001882,Pijlebrug,NL133,Westerveld,,waterway,,,,,,,,1,0,6.20284,52.7303
+BR-NL-001883,Brug over benedenhoofd Noordscheschutsluis,NL133,Hoogeveen,,waterway,,,,,,1.0,,1,0,6.53546,52.72618
+BR-NL-001884,2e Uffelterbrug,NL133,Westerveld,,waterway,,,,,,,,1,0,6.2812,52.78506
+BR-NL-001885,Ossesluisbrug,NL133,De Wolden,,waterway,,,,,,,,0,0,6.3402,52.67935
+BR-NL-001886,Vlinderbrug,NL133,Hoogeveen,,waterway,,,,,,,,1,0,6.44811,52.71261
+BR-NL-001887,Brug over benedenhoofd Nieuwe Brugsluis,NL133,Hoogeveen,,waterway,,,,,,,,1,0,6.43672,52.71323
+BR-NL-001888,Brug over benedenhoofd Rogatsluis,NL133,Meppel,,waterway,,,,,,,,0,0,6.26081,52.6899
+BR-NL-001889,Brug in de N851 Meppel,NL133,Meppel,,waterway,,,,,,,,0,0,6.23393,52.68858
+BR-NL-001890,Brug in Weg om de Oost Hoogeveen,NL133,Hoogeveen,,waterway,,,,,,,,0,0,6.52103,52.72738
+BR-NL-001891,Boschkampsbrug (in Rijksweg ZZ),NL133,Westerveld,,waterway,,,,,,,,2,0,6.2328,52.76009
+BR-NL-001892,Geeuwenbrug,NL133,Westerveld,,waterway,,,,,,,,0,0,6.37063,52.8728
+BR-NL-001893,Oldendieverbrug,NL133,Westerveld,,waterway,,,,,,,,0,0,6.33213,52.83814
+BR-NL-001894,Kleine Kaapbrug,NL133,Meppel,,waterway,,,,,,,,0,0,6.17977,52.69633
+BR-NL-001895,Kaapbrug,NL133,Meppel,,waterway,,,,,,,,0,0,6.17939,52.69678
+BR-NL-001896,Kromme Jakken brug,NL133,Hoogeveen,,waterway,,,,,,,,0,0,6.54469,52.72547
+BR-NL-001897,Havelterbrug,NL133,Westerveld,,waterway,,,,,,,,0,0,6.24797,52.76616
+BR-NL-001898,Echtenbrug,NL133,Hoogeveen,,waterway,,,,,,,,1,0,6.41038,52.70775
+BR-NL-001899,Brug over buitenhoofd Meppelersluis,NL133,Meppel,,waterway,,,,,,,,1,0,6.18604,52.69479
+BR-NL-001900,Spoorbrug over de Drentse Hoofdvaart,NL133,Meppel,,waterway,,,,,,,,0,0,6.19827,52.72245
+BR-NL-001901,1e Uffelterbrug,NL133,Westerveld,,waterway,,,,,,,,1,1,6.28867,52.79286
+BR-NL-001902,Boschkampsbrug,NL133,Westerveld,,waterway,,,,,,,,2,0,6.23304,52.76024
+BR-NL-001903,Het Schoolvonder,NL133,Hoogeveen,,waterway,,,,,,,,0,0,6.52325,52.72728
+BR-NL-001904,Trambrug Nieuweroord,NL133,Hoogeveen,,waterway,,,,,,45.0,,0,0,6.56813,52.72458
+BR-NL-001905,Lokbrug,NL133,Westerveld,,waterway,,,,,,,,1,0,6.22097,52.75059
+BR-NL-001906,Galgenkampsbrug,NL133,Meppel,,waterway,,,,,,,,3,0,6.18495,52.70206
+BR-NL-001907,Dieverbrug,NL133,Westerveld,,waterway,,,,,,,,0,0,6.34211,52.84719
+BR-NL-001908,Eshuisbrug,NL133,Meppel,,waterway,,,,,,,,0,0,6.1737,52.69442
+BR-NL-001909,Brug in de N852 Hoogeveen,NL133,Hoogeveen,,waterway,,,,,,,,1,0,6.51633,52.71923
+BR-NL-001910,Zuiderbrug Meppel,NL133,Meppel,,waterway,,,,,,,,3,0,6.19066,52.6955
+BR-NL-001911,Edisonbrug,NL133,Hoogeveen,,waterway,,,,,,,,1,0,6.50359,52.72806
+BR-NL-001912,Willem Moesweg brug,NL133,De Wolden,,waterway,,,,,,60.0,,0,0,6.37649,52.68647
+BR-NL-001913,Krakeelbrug,NL133,Hoogeveen,,waterway,,,,,,,,0,0,6.51856,52.72151
+BR-NL-008020,Linderweg Fietspad,NL133,De Wolden,48,,,2024,,,,,,1,0,6.43593,52.64439
+BR-NL-008021,Lankhorst,NL133,Staphorst,32,,Rijkswaterstaat,1987,,,,,,0,0,6.19679,52.68146

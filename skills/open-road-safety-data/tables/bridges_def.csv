@@ -1,0 +1,1350 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-038816,B 200 / L 16 (AS Flensburg-Duburg)/Rifa DK - Husum,DEF01,Flensburg,B200,L 16,1967,30.5,10.4,prestressed concrete,,2.5,2024,II,17,0,9,9.40934,54.79835
+BR-DE-038817,"Gem. Str. ""Frösleeweg"" / B 200/",DEF01,Flensburg,,B 200,1967,34.0,10.5,prestressed concrete,,2.4,2024,III,2,0,9,9.40481,54.80601
+BR-DE-038818,"B 200 / Gem. Str. ""Bauer Landstraße""/Rifa DK - Husum",DEF01,Flensburg,B200,G,1966,10.1,10.4,reinforced concrete,,2.1,2024,II,1,0,9,9.40628,54.80932
+BR-DE-038819,"B 200 / Geh- und Radweg ""Klueser Weg""/",DEF01,Flensburg,B200,G+R,1966,4.2,21.0,reinforced concrete,,2.2,2024,II,2,0,9,9.41282,54.81456
+BR-DE-038820,K 12 (FL) / B 200 (AS Klues)/,DEF01,Flensburg,K12,B 200,1966,55.5,10.5,prestressed concrete,,2.7,2024,V,1,0,9,9.4163,54.81774
+BR-DE-038821,B 199 / B 200 (AS Flensburg-Süd) (BW 2005)/Rifa FL - Husum,DEF01,Flensburg,B199,B 200,1982,43.7,11.2,prestressed concrete,,2.2,2021,III,1,0,9,9.43059,54.75749
+BR-DE-038822,K 25 (FL) / B 200/,DEF01,Flensburg,K25,B 200,1965,62.5,20.5,prestressed concrete,,2.8,2024,V,4,0,9,9.42177,54.7686
+BR-DE-038823,K 24 (FL) / B 199/,DEF01,Flensburg,K24,B 199,1975,70.8,11.0,prestressed concrete,,2.4,2021,I,0,0,9,9.36721,54.77651
+BR-DE-038824,"B 199 / Viehtrift ""Schäferhaus""/",DEF01,Flensburg,B199,,1975,3.4,35.0,reinforced concrete,,1.9,2021,III,2,0,9,9.37732,54.77797
+BR-DE-038825,B 199 / L 17 (Schäferhaus)/Rifa Flensburg-Niebüll,DEF01,Flensburg,B199,L 17,1975,25.7,17.2,prestressed concrete,,2.3,2021,III,1,0,9,9.38197,54.77788
+BR-DE-038826,B 199 / DB (Schäferhaus)/Rifa Flensburg-Niebüll,DEF01,Flensburg,B199,,1976,16.7,15.7,prestressed concrete,,2.7,2021,III,1,0,9,9.38437,54.77765
+BR-DE-038827,"Geh- und Radweg (Wasserwerk) / B 200/""Alte Hertie-Brücke""",DEF01,Flensburg,,B 200,2001,53.8,4.0,steel,,2.3,2024,,1,0,9,9.42745,54.76354
+BR-DE-038828,"B 200 / Geh- und Radweg ""Marienhölzung""/",DEF01,Flensburg,B200,G+R,1965,4.2,24.8,reinforced concrete,,2.5,2024,II,7,0,9,9.40959,54.79628
+BR-DE-038829,B 200 / Scherrebek/,DEF01,Flensburg,B200,,1964,3.1,67.4,reinforced concrete,,2.5,2021,III,2,0,9,9.41966,54.77019
+BR-DE-038830,"B 200 / DB + Gem. Str. ""Nikolaiallee""/Rifa DK - Husum",DEF01,Flensburg,B200,G,1965,46.1,10.6,prestressed concrete,,2.2,2021,I,3,0,9,9.41889,54.77075
+BR-DE-038831,B 200 / B 199 (AS Flensburg-Exe)/Rifa DK - Husum,DEF01,Flensburg,B200,B 199,1965,39.4,10.5,prestressed concrete,,2.7,2024,II,24,0,9,9.41039,54.77675
+BR-DE-038832,"B 200 / K 15 (FL) ""Westerallee""/Rifa DK - Husum",DEF01,Flensburg,B200,K 15,1965,15.5,10.4,prestressed concrete,,2.7,2021,III,1,0,9,9.40484,54.78257
+BR-DE-038833,"Gem. Str. ""Marienhölzungsweg"" / B 200/",DEF01,Flensburg,,B 200,1965,46.0,10.5,prestressed concrete,,1.9,2024,V,2,0,9,9.40762,54.79215
+BR-DE-038834,"K 11 (FL) ""Schleswiger Str."" / B 199 ""Osttangente""/",DEF01,Flensburg,K11,B 199,1985,42.8,12.8,prestressed concrete,restriction for heavy traffic,2.3,2023,I,3,0,9,9.43642,54.75725
+BR-DE-038835,"B 199 ""Osttangente"" / Westenwatt/Rifa von Kappeln nach Flensburg-Süd",DEF01,Flensburg,B199,,2001,10.5,11.8,reinforced concrete,,1.7,2022,II,1,0,9,9.44573,54.76007
+BR-DE-038836,"B 199 ""Osttangente"" / Geh-/Radweg ""Eckernf. LStr.""/Rifa von Kappeln nach Flensburg-Süd",DEF01,Flensburg,B199,G+R,2001,5.4,10.8,reinforced concrete,,2.2,2022,II,17,0,9,9.45021,54.76137
+BR-DE-038837,"B 199 ""Osttangente"" / Peelwatt/Rifa Kappeln - Flensburg-Süd",DEF01,Flensburg,B199,,2001,26.0,9.8,prestressed concrete,restriction for heavy traffic,2.4,2022,III,0,0,9,9.45754,54.76401
+BR-DE-038838,"Geh- und Radweg ""Munketoft"" / B 199 ""Osttangente""/",DEF01,Flensburg,,B 199,2009,42.5,3.0,reinforced concrete,,2.0,2021,,20,0,9,9.46008,54.77095
+BR-DE-038839,"Geh-/Radw. ""Sünderuper Weg"" / B 199 ""Osttangente""/",DEF01,Flensburg,,B 199,2001,39.8,4.2,composite steel and concrete,,2.3,2022,,9,0,9,9.46158,54.77645
+BR-DE-038840,"Geh- und Radweg ""Adelbylund"" / B 199 ""Osttangente""/",DEF01,Flensburg,,B 199,2001,39.8,3.0,composite steel and concrete,,2.0,2022,,15,0,9,9.46348,54.78118
+BR-DE-038841,"Geh- und Radweg / B 199 ""Osttangente""/""Adelbyer Kirchenweg""",DEF01,Flensburg,,B 199,2005,43.0,4.2,steel,,2.0,2022,,2,1,9,9.46458,54.78485
+BR-DE-038842,"B 199 ""Osttangente"" / Geh-/Radw. ""Trögelsbyer Weg""/",DEF01,Flensburg,B199,G+R,2005,6.2,20.5,reinforced concrete,,1.9,2022,I,1,0,9,9.46513,54.7877
+BR-DE-038843,"B 199 ""Osttangente"" / Lautrupsbachtal/",DEF01,Flensburg,B199,G,2006,245.0,18.8,prestressed concrete,,2.4,2022,I,1,0,9,9.46243,54.79006
+BR-DE-038844,"Geh-/Radw.""Richard-Wagner-Str."" / B 199 ""Osttang.""/",DEF01,Flensburg,,B 199,2005,43.5,4.2,reinforced concrete,,2.0,2022,,2,0,9,9.46386,54.79262
+BR-DE-038845,K 5 (KI) / B 503/,DEF02,Altenholz-Klausdorf,K5,B 503,1966,26.4,12.5,reinforced concrete,,1.9,2020,I,15,0,9,10.13687,54.41055
+BR-DE-038846,A 215 / A 210 (AK Kiel-West)/Rifa Mettenhof - AD Bordesholm (BW 1037),DEF02,Kiel-Mettenhof,A215,A 210 (Ast),1975,82.2,16.2,prestressed concrete,,2.4,2012,I,1,0,9,10.05422,54.30722
+BR-DE-038847,Wi-Weg / A 210 (BW 1038)/,DEF02,Kiel-Russee,,A 210 (Ast),1973,54.1,6.5,prestressed concrete,,2.3,2018,III,2,0,9,10.04825,54.30703
+BR-DE-038848,K 28 (KI) / A 215 (BW 1017)/,DEF02,Kiel,K28,A 215,1971,87.7,13.9,prestressed concrete,,2.8,2018,V,4,0,9,10.05329,54.30241
+BR-DE-038849,Ast der A 215 / A 215 (BW 1020)/,DEF02,Kiel-Mettenhof,A215,A 215,1974,138.4,12.0,prestressed concrete,,2.4,2021,IV,3,0,9,10.05531,54.30469
+BR-DE-038850,Ast der A 210 / A 215 (BW 1021)/,DEF02,Kiel-Mettenhof,A210,A 215,1974,73.8,19.9,prestressed concrete,,2.5,2021,IV,2,0,9,10.05809,54.30719
+BR-DE-038851,"K 9 (KI) ""Russeer Weg"" / A 215 (BW 1023)/",DEF02,Kiel,K9,A 215,1972,103.0,12.4,prestressed concrete,,2.4,2018,II,3,0,9,10.0683,54.31045
+BR-DE-038852,A 215 / Struckdieks Au (BW 1023a)/,DEF02,Kiel,A215,,1971,2.2,51.4,reinforced concrete,,2.5,2018,III,2,0,9,10.07272,54.31094
+BR-DE-038853,"Gem. Str. ""Aubrook"" / A 215 (BW 1025)/",DEF02,Kiel,,A 215,1971,95.1,10.8,prestressed concrete,,2.4,2018,II,1,0,9,10.07455,54.31119
+BR-DE-038854,"Gem. Str. ""Uhlenkrog"" / A 215 (BW 1026)/",DEF02,Kiel,,A 215,1971,112.1,12.9,prestressed concrete,,2.5,2018,I,6,0,9,10.08977,54.31522
+BR-DE-038855,"B 503 / NOK (Hochbr. Holtenau ""Prinz-Heinr.-Br."")/Rifa Sprenge - Kiel",DEF02,Kiel,B503,G,1996,518.4,17.5,steel,,2.3,2019,II,12,0,9,10.12144,54.36881
+BR-DE-038856,Äste der A 215 / DB (BW 1039)/Rifa Mettenhof - AD Bordesholm,DEF02,Kiel-Mettenhof,A215,G,1987,21.4,20.2,reinforced concrete,,2.5,2021,III,0,0,9,10.05492,54.31018
+BR-DE-038857,"L 321 ""Eckernförder Str."" / B 76 (BW 1262)/",DEF02,Kiel,L321,B 76,1987,31.8,62.8,prestressed concrete,,2.9,2021,II,33,1,9,10.10965,54.3349
+BR-DE-038858,"B 76 / K 36 (KI) ""Olshausenstraße"",/Rifa Lübeck",DEF02,Kiel,B76,K 36,1988,49.7,14.8,prestressed concrete,,2.3,2021,III,19,0,9,10.11521,54.34097
+BR-DE-038859,"B 76 / NOK (Hochbrücke ""Levensau"")/",DEF02,Kiel,B76,,1983,365.0,27.5,steel,,2.4,2020,III,7,0,9,10.07738,54.36833
+BR-DE-038860,"B 503 / NOK (Hochbrücke Holtenau ""Olympia-Brücke"")/Rifa Kiel - Sprenge",DEF02,Kiel,B503,G,1972,518.4,18.5,steel,,3.0,2020,V,12,0,9,10.12198,54.36851
+BR-DE-038861,"B 76 / Geh- und Radweg ""Stadtparkweg""/",DEF02,Kiel-Suchsdorf,B76,G+R,1981,5.6,29.5,reinforced concrete,,2.4,2021,II,0,0,9,10.08874,54.36177
+BR-DE-038862,"K 7 (KI) ""Steenbeker Weg"" / B 76/Geh- und Radweg",DEF02,Kiel,,B 76,1984,43.6,9.6,prestressed concrete,,2.5,2021,I,15,0,9,10.09445,54.35736
+BR-DE-038863,"Geh- und Radweg ""Lernweg"" / B 76/",DEF02,Kiel,,B 76,1988,53.2,3.5,steel,,2.8,2024,,9,0,9,10.11726,54.34321
+BR-DE-038864,"Geh- und Radweg ""Neufeldtstraße"" / B 76/",DEF02,Kiel,,B 76,1988,108.7,3.5,prestressed concrete,,2.3,2024,,9,0,9,10.11927,54.3458
+BR-DE-038865,Äste der B 76 / Ast der B 503 (BW 1255a)/Rifa Eckernförde - Kiel,DEF02,Kiel,B76,B 503 (Ast),1986,24.8,13.5,prestressed concrete,,2.3,2021,III,4,0,9,10.11777,54.35057
+BR-DE-038866,"B 76 / Geh- und Radweg ""Schwarzer Weg""/",DEF02,Kiel,B76,G+R,1985,10.7,31.2,reinforced concrete,,2.3,2024,II,0,0,9,10.11397,54.3513
+BR-DE-038867,Ast der B 503 / Ast der B 76 (BW 1257)/,DEF02,Kiel,B503,B 76 (Ast),1986,28.2,9.5,prestressed concrete,,2.2,2021,II,11,0,9,10.12191,54.3475
+BR-DE-038868,Wi-Weg / B 76/,DEF02,Kiel,,B 76,1984,52.9,4.5,prestressed concrete,,1.9,2021,III,0,0,9,10.09614,54.3562
+BR-DE-038869,B 503 / MAK-Bahn/,DEF02,Altenholz-Stift,B503,,1965,12.8,14.0,reinforced concrete,,2.5,2021,II,0,0,9,10.13722,54.39646
+BR-DE-038870,"K 17 (KI) ""Fördestraße"" / B 503/",DEF02,Altenholz-Stift,K17,B 503,1970,30.6,16.8,prestressed concrete,,2.2,2024,III,13,0,9,10.13925,54.39237
+BR-DE-038871,"B 503 / Gem. Str. ""Friedrichsruher Weg""/Rifa Kiel - Sprenge",DEF02,Altenholz-Stift,B503,G,1970,13.4,11.5,reinforced concrete,,2.0,2021,III,0,0,9,10.14206,54.38954
+BR-DE-038872,B 503 / K 5 (KI)/Rifa Kiel-Sprenge,DEF02,Altenholz-Stift,B503,K 5,1970,43.4,11.5,prestressed concrete,,3.0,2024,III,5,0,9,10.1405,54.38482
+BR-DE-038873,"Ast der B 503 / Geh- u. Radweg ""Schusterkrug""/",DEF02,Altenholz-Stift,B503,G+R,1970,5.0,9.5,reinforced concrete,,2.0,2021,II,4,0,9,10.14098,54.38432
+BR-DE-038874,"B 503 / Geh- und Radweg ""Schusterkrug""/",DEF02,Altenholz-Stift,B503,G+R,1971,4.1,28.6,reinforced concrete,,2.4,2024,III,5,0,9,10.13734,54.38298
+BR-DE-038875,"Geh-/Radweg ""Manrade"" / B 503 (BW 1145)/",DEF02,Kiel,,B 503,1970,72.0,3.5,prestressed concrete,,1.7,2024,,6,1,9,10.11992,54.35905
+BR-DE-038876,"B 503 / Gem. Str. ""Wasserwerksweg"" (BW 1146)/",DEF02,Kiel,B503,G,1970,8.3,28.5,reinforced concrete,,2.0,2024,III,5,0,9,10.12221,54.36179
+BR-DE-038877,"Ast der B 503, Rifa Holtenau-Wik / Geh- u. Radweg/",DEF02,Kiel,B503,G+R,1969,3.5,26.4,reinforced concrete,,2.0,2024,III,5,0,9,10.1237,54.36239
+BR-DE-038878,"Äste der B 503 / Geh- und Radweg ""Wiker Knoten""/Rifa Wik - Kiel",DEF02,Kiel,B503,G+R,2004,3.4,8.1,reinforced concrete,restriction for heavy traffic,2.3,2021,II,3,0,9,10.12415,54.36297
+BR-DE-038879,"Ast der B 503, Rifa Holtenau-Wik / B 503 (BW 1149)/",DEF02,Kiel,B503,B 503,1970,90.5,12.6,prestressed concrete,,2.7,2024,IV,11,0,9,10.1222,54.36306
+BR-DE-038880,"B 503 / K 22 (KI) ""Oskar-Kusch-Straße""/Rifa Kiel - Sprenge",DEF02,Kiel,B503,K 22,1970,21.9,14.8,prestressed concrete,,2.2,2021,IV,14,0,9,10.12669,54.37292
+BR-DE-038881,Ast der B 503 / B 503 (SöGö)/,DEF02,Kiel,B503,B 503,1971,306.7,12.7,prestressed concrete,,2.9,2021,V,14,0,9,10.1275,54.37322
+BR-DE-038882,Ast der B 503 / B 503 (BW 1153)/,DEF02,Kiel,B503,B 503,1970,65.1,11.6,prestressed concrete,,2.8,2021,IV,0,0,9,10.1294,54.37532
+BR-DE-038883,"K 36 (KI) ""Torfmoorkamp"" / B 76/",DEF02,Kiel-Suchsdorf,K36,B 76,1984,44.1,12.7,prestressed concrete,,2.5,2021,I,1,0,9,10.10436,54.3526
+BR-DE-038884,Äste B 76 u. B 503 / B 503 u. Ast B 76 (BW 1258)/,DEF02,Kiel,B76,B 503,1986,62.0,11.2,prestressed concrete,,2.3,2021,II,3,0,9,10.12002,54.34813
+BR-DE-038885,Ast der B 76 / B 503 (BW 1256)/,DEF02,Kiel,B76,B 503,1987,106.0,15.5,prestressed concrete,,2.4,2021,III,6,0,9,10.11988,54.34963
+BR-DE-038886,Ast der B 76 / B 76 u. Ast der A 215 (BW 1267 B)/,DEF02,Kiel,A215,B 76,1994,70.9,11.0,prestressed concrete,,2.4,2021,III,7,0,9,10.10152,54.31606
+BR-DE-038887,"L 194 ""Kronshagener Weg"" / B 76/Rifa Kiel - Kronshagen",DEF02,Kiel,L194,B 76,1995,49.4,17.2,prestressed concrete,,2.4,2024,I,23,0,9,10.09934,54.32847
+BR-DE-038888,Geh- und Radweg / B 76 u. Ast der A 215 (BW 1271)/,DEF02,Kiel,,A 215 (Ast),1997,101.3,3.0,prestressed concrete,,2.3,2021,,6,0,9,10.1007,54.31691
+BR-DE-038889,"Geh- und Radweg ""Kollhorst"" / B 76/",DEF02,Kiel,,B 76,1997,55.7,3.5,prestressed concrete,,2.2,2024,,5,0,9,10.09799,54.32557
+BR-DE-038890,Ast der B 76 Rifa Eckernförde / A 215/,DEF02,Kiel,A215,A 215,1994,120.6,11.0,prestressed concrete,,2.3,2018,III,12,0,9,10.10092,54.31526
+BR-DE-038891,"B 503 / B 503 Rifa Wik-Kiel, Wiker Knoten (BW 1.3)/Rifa Kiel - Sprenge",DEF02,Kiel,B503,B 503 (Ast),2004,8.4,13.1,reinforced concrete,,2.6,2021,II,9,0,9,10.12208,54.36336
+BR-DE-038892,B 76 / A 215 (BW 1266) (AS Kiel-Mitte)/Rifa HL-Eck,DEF02,Kiel,B76,A 215,2000,50.4,15.4,composite steel and concrete,,2.4,2021,III,14,0,9,10.10287,54.31526
+BR-DE-038893,"K 10 (KI) ""Saarbrückenstr."" / B 76 (BW 1268)/",DEF02,Kiel,K10,B 76,2000,26.3,60.7,reinforced concrete,,1.9,2021,II,31,0,9,10.1086,54.31132
+BR-DE-038894,"B 503 / Geh- und Radweg, Wiker Knoten (BW 2.2)/Rifa Kiel - Wik",DEF02,Kiel,B503,G+R,2004,10.3,8.8,reinforced concrete,,2.3,2021,II,4,0,9,10.12414,54.36265
+BR-DE-038895,"B 76 / AKN ""VKP"" und Gem. Str./Rifa von Plön nach Kiel",DEF02,Kiel,B76,B 76 (Ast),2011,20.1,16.7,steel,restriction for heavy traffic,2.3,2022,I,8,0,9,10.15167,54.29895
+BR-DE-038896,"Geh- u. Radweg ""Mettenhofer Weg"" / Äste der A 215/",DEF02,Kiel,,A 215 (Ast),2019,37.0,3.9,reinforced concrete,,2.0,2024,,0,0,9,10.05498,54.31569
+BR-DE-038897,"Geh- u. Radweg ""Roskilder Weg"" / Äste der A 215/",DEF02,Kiel,,A 215 (Ast),2019,37.0,3.9,reinforced concrete,,1.9,2024,,2,0,9,10.05519,54.31261
+BR-DE-038898,"B 76 / Geh- und Radweg ""Kuckucksweg""/",DEF02,Kiel,B76,G+R,1970,5.8,35.1,reinforced concrete,,2.0,2022,III,3,0,9,10.16075,54.29759
+BR-DE-038899,"B 404 / Geh- und Radweg ""Karlburg II""/",DEF02,Kiel,B404,G+R,1959,6.9,10.0,reinforced concrete,,2.0,2019,II,3,1,9,10.12734,54.29166
+BR-DE-038900,B 404 / Äste der B 404 (BW 101)/,DEF02,Kiel,B404,B 404 (Ast),1995,54.2,14.8,prestressed concrete,,2.3,2019,III,3,1,9,10.12794,54.29233
+BR-DE-038901,B 404 / DB u. Gem. Str./,DEF02,Kiel-Meimersdorf,B404,G,1955,120.3,14.1,prestressed concrete,,2.7,2019,V,3,0,9,10.1307,54.29023
+BR-DE-038902,"B 404 / Gem. Str. ""Kieler Weg""/",DEF02,Kiel-Kronsburg,B404,G,1955,32.0,12.0,prestressed concrete,restriction for heavy traffic,2.8,2022,II,6,0,9,10.13277,54.28765
+BR-DE-038903,"B 404 / Wi-Weg ""Hamann""/",DEF02,Kiel,B404,WiWeg.,1955,5.2,26.6,reinforced concrete,,2.2,2022,II,0,0,9,10.1496,54.26743
+BR-DE-038904,B 404 / Schlüsbek/,DEF02,Kiel,B404,,1955,4.6,17.6,reinforced concrete,,2.2,2022,II,1,0,9,10.14903,54.26004
+BR-DE-038905,"A 215 / Geh- u. Radweg ""Ihlsee""/",DEF02,Kiel,A215,G+R,1971,3.9,30.0,reinforced concrete,,2.3,2018,III,1,0,9,10.05057,54.29833
+BR-DE-038906,"B 404 / K 1 (KI) ""Wellseedamm""/Rifa Segeberg - Kiel",DEF02,Kiel-Wellsee,B404,K 1,2006,25.2,15.7,prestressed concrete,,2.0,2022,I,5,0,9,10.1418,54.27709
+BR-DE-038907,"B 404 / Geh- und Radweg ""Neumeimersdorf""/",DEF02,Neumeimersdorf,B404,G+R,2007,4.4,31.0,reinforced concrete,,1.2,2022,I,0,0,9,10.13599,54.28109
+BR-DE-038908,"B 76 / K 1 (KI) ""Villacher Straße""/",DEF02,Kiel-Elmschenhagen,B76,K 1,1971,28.3,33.5,reinforced concrete,,2.7,2022,I,22,0,9,10.17246,54.29659
+BR-DE-038909,"Gem. Str. ""Wiener Allee"" / B 76/Geh- u. Radweg",DEF02,Kiel-Elmschenhagen,,B 76,1977,25.8,13.0,prestressed concrete,,2.5,2019,II,29,0,9,10.18385,54.29595
+BR-DE-038910,"Gem. Str. ""Reichenberger Allee"" / B 76/",DEF02,Kiel-Elmschenhagen,,B 76,1977,25.6,13.0,prestressed concrete,,2.5,2019,II,27,0,9,10.18499,54.29587
+BR-DE-038911,Geh- u. Radweg / B 76/,DEF02,Kiel-Elmschenhagen,,B 76,1978,96.4,4.0,prestressed concrete,,2.3,2019,,9,0,9,10.18828,54.29603
+BR-DE-038912,"B 76 ""Preetzer Ch."" / Geh- und Radweg/",DEF02,Kiel-Elmschenhagen,B76,G+R,1977,4.4,53.0,reinforced concrete,,2.3,2019,II,13,0,9,10.17663,54.29636
+BR-DE-038913,"K 27 (HL) ""Vorwerker Str."" / A 1 (BW 67)/",DEF03,Hansestadt Lübeck,K27,A 1,1971,56.2,12.6,composite steel and concrete,,3.5,2019,V,21,0,9,10.679,53.89955
+BR-DE-038914,A 1 / Geh- u. Radweg u. Tremser Teich (BW 68)/Rifa Puttgarden-Hamburg,DEF03,Hansestadt Lübeck,A1,G+R,2018,5.2,20.7,reinforced concrete,,2.8,2024,I,0,0,9,10.68411,53.90348
+BR-DE-038915,A 226 / L 290 (BW 03) (AS Dänischburg)/Rifa Lübeck,DEF03,Sereetz,A226,L 290,1975,21.9,16.0,prestressed concrete,,3.0,2020,IV,56,0,9,10.73537,53.91644
+BR-DE-038916,A 226 / Geh- und Radweg (BW 04)/Rifa Travemünde - HL,DEF03,Dänischburg,A226,G+R,1978,4.4,16.0,reinforced concrete,,2.4,2019,III,2,0,9,10.7435,53.91519
+BR-DE-038917,"A 226 / Gem. Str. ""Herrenmoorweg"" (BW 05)/Rifa Travemünde - HL",DEF03,Lübeck-Siems,A226,G,1966,8.9,15.2,reinforced concrete,,2.7,2020,III,2,0,9,10.77032,53.91017
+BR-DE-038918,B 104 / A 226 (Viadukt) (AS Siems)/,DEF03,Lübeck-Siems,B104,A 226,1967,195.3,10.5,prestressed concrete,,3.0,2024,V,1,0,9,10.78191,53.90878
+BR-DE-038919,A 226 / Ast der A 226 (BW 400)/Rifa Travemünde - Lübeck,DEF03,Lübeck-Kücknitz,A226,A 226 (Ast),1968,36.6,10.6,prestressed concrete,,2.4,2024,V,2,0,9,10.78373,53.90893
+BR-DE-038920,"B 75 / Gem. Str. ""Ünnerdörch"" (BW 401)/",DEF03,Lübeck-Kücknitz,B75,G,1970,10.8,48.0,reinforced concrete,,2.5,2020,III,2,0,9,10.79108,53.91148
+BR-DE-038921,"K 20 (HL) ""Solmitzstraße"" / B 75 (BW 402)/",DEF03,Lübeck-Kücknitz,K20,B 75,1971,52.4,16.6,composite steel and concrete,,2.2,2020,V,7,0,9,10.79938,53.9141
+BR-DE-038922,"Geh- und Radweg ""Hohenstern"" / B 75 (BW 403)/",DEF03,Lübeck,,B 75,1981,33.6,3.0,prestressed concrete,,2.3,2020,,0,0,9,10.82048,53.92779
+BR-DE-038923,"Gem. Str. ""Surenfeld"" / B 75 (BW 404)/",DEF03,Lübeck,,B 75,1981,42.8,10.0,prestressed concrete,,2.8,2020,II,1,0,9,10.82537,53.93059
+BR-DE-038924,Äste der B 75 / B 75 (BW 405)/Zubringer Skandinavienkai,DEF03,Lübeck-Travemünde,B75,B 75,1980,43.5,11.5,prestressed concrete,,2.8,2020,IV,4,0,9,10.83075,53.93474
+BR-DE-038925,"Wi-Weg ""Langensegen"" / B 75 (BW 409)/",DEF03,Lübeck-Travemünde,,B 75,1985,48.4,6.0,prestressed concrete,,1.8,2020,,0,0,9,10.84214,53.96346
+BR-DE-038926,Anschl. B 76 / B 75 (BW 410)/,DEF03,Lübeck-Travemünde,B76,B 75,1984,38.2,11.5,prestressed concrete,,2.7,2020,II,4,0,9,10.84839,53.96677
+BR-DE-038927,K 10 (HL) / B 75 (BW 406)/,DEF03,Lübeck-Travemünde,K10,B 75,1981,41.0,10.0,prestressed concrete,,2.5,2020,III,1,0,9,10.83451,53.9409
+BR-DE-038928,"Gem. Str. ""Rönnauer Weg"" / B 75 (BW 407)/",DEF03,Lübeck-Travemünde,,B 75,1982,48.4,6.0,prestressed concrete,,2.4,2020,,0,0,9,10.83687,53.95182
+BR-DE-038929,B 75 / Rönnautal (BW 407a)/Rifa Travemünde - Lübeck,DEF03,Lübeck-Travemünde,B75,,1985,28.6,12.4,prestressed concrete,,2.7,2020,II,0,0,9,10.8371,53.95359
+BR-DE-038930,"K 30 (HL) ""Teutendorfer Weg"" / B 75 (BW 408)/",DEF03,Lübeck-Travemünde,K30,B 75,1981,40.9,11.2,prestressed concrete,,2.5,2020,V,1,0,9,10.8394,53.96011
+BR-DE-038931,"A 1 / K 26 (HL) ""Stockelsdorfer Str."" (BW 2)/Nebenfahrbahn der Rifa Hamburg",DEF03,Lübeck,A1,K 26,1986,29.7,19.1,prestressed concrete,,3.0,2021,II,12,0,9,10.66275,53.88112
+BR-DE-038932,A 1 / L 332 (BW 65)/Nebenfahrbahn Rifa Puttgarden - Hamburg,DEF03,Lübeck,A1,L 332,1988,23.0,12.8,prestressed concrete,,2.4,2024,III,20,0,9,10.66011,53.87908
+BR-DE-038933,K 13 (HL) / A 1 (AS Lübeck-Moisling) (BW 61)/,DEF03,Lübeck-Moisling,K13,A 1,1967,39.0,16.0,prestressed concrete,,2.5,2024,I,18,0,9,10.6235,53.86306
+BR-DE-038934,A 1 / Gemeindeweg (BW 62)/,DEF03,Lübeck,A1,G,1972,10.1,37.5,reinforced concrete,,2.3,2024,III,1,0,9,10.63612,53.86827
+BR-DE-038935,"A 1 / K 5 (HL) ""Schönböckener Str."" (BW 63)/",DEF03,Lübeck,A1,K 5,1973,17.9,37.5,prestressed concrete,,2.9,2024,I,9,1,9,10.63834,53.86922
+BR-DE-038936,"A 1 / Gem. Str. ""Sibeliusstr."" (BW 64)/",DEF03,Lübeck,A1,G,1969,9.8,37.1,reinforced concrete,,2.3,2024,I,2,0,9,10.64765,53.87317
+BR-DE-038937,"Ast A 1 / Radweg ""Padelügger Weg"" (AS Moisling)/",DEF03,Lübeck-Moisling,A1,G+R,1995,7.1,9.8,reinforced concrete,,2.3,2024,II,10,0,9,10.62496,53.8623
+BR-DE-038938,Ast der A 1 / Geh- und Radweg (BW 3)/,DEF03,Hansestadt Lübeck,A1,G+R,1987,5.6,9.5,reinforced concrete,,1.3,2024,II,26,0,9,10.66446,53.88094
+BR-DE-038939,"A 20 / Trave (BW 1.08) ""Travequerung""/Rifa Segeberg",DEF03,West: Hamberge/Hansfelde; Ost: Lübeck Moisling,A20,WiWeg.,2001,185.0,14.9,composite steel and concrete,,2.5,2024,III,3,0,9,10.60875,53.84073
+BR-DE-038940,"Gem. Str. ""Oberbüssauer Weg"" / A 20 (BW 1.09a)/",DEF03,Lübeck-Moisling,,A 20,1999,53.2,6.0,prestressed concrete,,2.7,2024,II,0,0,9,10.62572,53.8324
+BR-DE-038941,A 20 / Elbe-Lübeck-Kanal (BW 1.10)/Vorlandbr. West Rifa HRO - SE,DEF03,Lübeck-Moisling,A20,Betriebsweg,2001,72.8,14.9,prestressed concrete,,2.5,2024,III,0,0,9,10.64096,53.83137
+BR-DE-038942,Äste der A 20 / A 20 (BW 1.11) (AS Genin)/,DEF03,Genin,A20,A 20,1999,42.8,11.5,prestressed concrete,,2.4,2024,III,1,0,9,10.64343,53.8308
+BR-DE-038943,"A 20 / Gehweg ""Sauerbruchgraben"" (BW 1.12)/Rifa Segeberg",DEF03,Lübeck,A20,Gehweg,2003,15.5,16.6,reinforced concrete,,2.3,2020,II,1,0,9,10.64824,53.82927
+BR-DE-038944,L 92 / A 20 (BW 1.13)/,DEF03,Lübeck,L92,A 20,2003,43.2,12.8,prestressed concrete,,2.5,2020,I,0,0,9,10.65504,53.82609
+BR-DE-038945,"Wi-Weg ""Raabrede"" / A 20 (BW 2.01)/",DEF03,Lübeck,,A 20,2002,52.0,4.5,prestressed concrete,,2.3,2020,II,3,0,9,10.66336,53.816
+BR-DE-038946,A 20 / Niemarker Landgraben (BW 2.02)/Rifa Rostock - Segeberg,DEF03,Lübeck,A20,,2004,23.9,15.0,reinforced concrete,,2.3,2021,III,3,0,9,10.66458,53.80858
+BR-DE-038947,"Gehweg ""Falkenfeld"" / A 1 (BW 66a)/",DEF03,Lübeck-Falkenfeld,,A 1,2015,70.8,3.0,prestressed concrete,,2.2,2020,,5,0,9,10.67063,53.89214
+BR-DE-038948,"B 75 u. Gem. Str. / DB ""Hafenverbindungsbahn""/Rifa Travemünde-Lübeck",DEF03,Lübeck,B75,Gehweg,1979,15.2,20.7,reinforced concrete,,2.4,2020,III,3,0,9,10.71264,53.88614
+BR-DE-038949,"B 75 / Gehweg (Tunnel ""Volksfestplatz"")/",DEF03,Lübeck,B75,Gehweg,1963,3.4,34.4,reinforced concrete,,2.8,2020,III,3,0,9,10.71686,53.88745
+BR-DE-038950,"B 75 / Gehweg (Tunnel ""Jungborn"")/",DEF03,Lübeck,B75,Gehweg,1963,3.4,27.0,reinforced concrete,,2.6,2020,III,1,0,9,10.72697,53.89049
+BR-DE-038951,"Gehweg ""Israelsdorf"" / B 75/",DEF03,Lübeck,,B 75,1965,38.0,3.0,reinforced concrete,,2.5,2020,,0,0,9,10.73634,53.89327
+BR-DE-038952,B 104 / B 104 (B 75 alt) (Kreuzwegbrücke)/,DEF03,Lübeck,B104,B 104,1964,27.8,15.0,reinforced concrete,,2.5,2020,III,8,0,9,10.74936,53.89709
+BR-DE-038953,"Gem. Str. ""Karkfeld"" / A 20 (BW 2.03)/",DEF03,Lübeck-Wulfsdorf,,A 20,2003,44.2,10.0,prestressed concrete,,2.5,2020,I,1,0,9,10.67508,53.80063
+BR-DE-038954,B 207 / Niemarker Landgraben (BW 207.02)/,DEF03,Hansestadt Lübeck,B207,,2007,23.0,11.5,reinforced concrete,restriction for heavy traffic,1.7,2024,I,0,0,9,10.69134,53.82509
+BR-DE-038955,Wi-Weg / B 207 und DB (BW 207.02a)/,DEF03,Lübeck,,B 207,2007,52.2,10.6,composite steel and concrete,,2.0,2024,I,0,0,9,10.69452,53.81463
+BR-DE-038956,K 8 (HL) / B 207 und DB (BW 207.3)/,DEF03,Lübeck,K8,B 207,2007,54.0,12.2,prestressed concrete,,2.4,2024,I,0,0,9,10.69772,53.80431
+BR-DE-038957,B 104 / Schlutuper Bach/TBW A nordwestlich des Baches,DEF03,Schlutup,B104,,1991,7.5,15.4,steel,,2.2,2024,II,1,0,9,10.77654,53.87476
+BR-DE-038958,"B 104 ""OU Schlutup"" / Niederung/",DEF03,Lübeck-Schlutup,B104,,2009,60.0,11.5,composite steel and concrete,restriction for heavy traffic,2.3,2021,I,1,0,9,10.76969,53.88875
+BR-DE-038959,"B 207 / Geh- und Radweg ""Nord""/",DEF03,Lübeck,B207,G+R,2001,5.0,20.5,reinforced concrete,,2.0,2020,II,2,0,9,10.68518,53.84285
+BR-DE-038960,B 207 / DB/,DEF03,Lübeck,B207,,2001,38.7,13.2,reinforced concrete,,2.5,2021,II,4,0,9,10.6853,53.8425
+BR-DE-038961,"B 207 / Geh- und Radweg ""Süd""/",DEF03,Lübeck,B207,Gehweg,2001,5.0,20.5,reinforced concrete,,2.3,2020,II,5,0,9,10.68542,53.84215
+BR-DE-038962,"K 11 (HL) ""Schanzenbergweg"" / A 20 (BW 2.04)/",DEF03,Lübeck,K11,A 20,2003,44.1,12.2,prestressed concrete,,2.5,2020,I,2,0,9,10.68849,53.78826
+BR-DE-038963,A 20 / Blankenseer Grenzgraben (BW 2.05)/Rifa Rostock - Segeberg,DEF03,"Lübeck, Ortsteil Beidendorf",A20,,2004,16.0,14.2,reinforced concrete,,2.3,2020,II,0,0,9,10.69697,53.78488
+BR-DE-038964,"K 11 (HL) ""Schanzenbergweg"" / B 207 + DB/(BW 207.04)",DEF03,Lübeck,K11,B 207,2006,64.2,12.2,composite steel and concrete,,2.4,2024,I,6,0,9,10.70127,53.79327
+BR-DE-038965,"""Eidechsenquerung"" / B 207 (BW 207.04a)/",DEF03,Lübeck,,B 207,2007,24.5,12.6,reinforced concrete,,1.9,2024,,0,0,9,10.70294,53.78872
+BR-DE-038966,L 328 / A 7 (AS Neumünster/Nord) (BW 419)/Rifa Jevenstedt - Neumünster,DEF04,Krogaspe,L328,A 7,1968,48.8,10.5,prestressed concrete,,3.5,2024,I,6,0,9,9.95251,54.12138
+BR-DE-038967,"A 7 / DB AG ""NMS-FL"" (BW417)/Rifa FL-HH",DEF04,Neumünster,A7,,2018,20.1,18.3,prestressed concrete,,2.0,2023,I,3,0,9,9.94495,54.11129
+BR-DE-038968,A 7 / K 1 (Stadt NMS) (BW418)/Rifa FL-HH,DEF04,Krogaspe,A7,K 11,2016,12.8,17.6,prestressed concrete,,1.8,2022,I,2,0,9,9.94818,54.11547
+BR-DE-038969,A 7 / Stover Graben (BW416a)/Rifa FL-HH,DEF04,Neumünster,A7,,2016,8.0,17.6,reinforced concrete,,1.5,2022,I,3,0,9,9.9374,54.10152
+BR-DE-038970,"B 430 ""Klaus-Groth-Str."" / Schwale/",DEF04,Neumünster,B430,G+R,1961,12.0,19.9,reinforced concrete,,2.3,2021,III,18,0,9,9.99624,54.07502
+BR-DE-038971,B 430 / Bullenbek/,DEF04,Neumünster,B430,,1953,3.2,30.2,reinforced concrete,,2.9,2020,III,3,0,9,9.93354,54.06872
+BR-DE-038972,B 430 / DB + L 318 (Max-Johannsen-Brücke)/,DEF04,Neumünster,B430,L 318,1973,480.2,21.0,prestressed concrete,,2.8,2023,IV,0,0,9,9.9846,54.09003
+BR-DE-038973,"B 205 / Wi-Weg ""Wittorf"" (BW 04)/",DEF04,Neumünster,B205,WiWeg.,1994,10.3,19.0,reinforced concrete,,2.2,2024,II,3,0,9,9.96285,54.04178
+BR-DE-038974,B 205 / L 319 (BW 05)/,DEF04,Neumünster,B205,L 319,1995,37.0,19.0,prestressed concrete,,2.3,2024,II,5,0,9,9.96668,54.04164
+BR-DE-038975,"B 205 / Wi-Weg ""Ochsenweg"" (BW 06)/",DEF04,Neumünster,B205,WiWeg.,1993,14.2,13.1,prestressed concrete,,2.2,2024,II,2,1,9,9.96851,54.04159
+BR-DE-038976,"Gem. Str. ""Saalestraße"" / B 205 (BW 07)/",DEF04,Neumünster,,B 205,1994,28.4,13.2,reinforced concrete,,2.4,2024,I,2,0,9,9.98254,54.04172
+BR-DE-038977,"Wi-Weg ""Prehnsfelder Weg"" / A7 (BW 416)/",DEF04,Neumünster,,A 7,2016,53.7,6.0,prestressed concrete,,1.9,2022,I,3,0,9,9.93433,54.09728
+BR-DE-038978,B 205 / AKN und Wi-Weg (BW 08)/,DEF04,Neumünster,B205,Sonstige Straße,1995,39.8,16.0,prestressed concrete,,2.5,2024,III,1,0,9,10.00996,54.03806
+BR-DE-038979,B 205 / K 18 (NMS) (BW 09)/,DEF04,Neumünster,B205,K 18,1997,26.8,19.0,reinforced concrete,,2.2,2024,III,10,0,9,10.01308,54.03852
+BR-DE-038980,B 205 / DB AG (KBS 142 bei Neumünster) (BW 11)/Brücke,DEF04,Neumünster-Gadeland,B205,,1996,7.9,16.0,reinforced concrete,,2.3,2019,II,2,0,9,10.02272,54.03955
+BR-DE-038981,Ast der B 205 / B 205 (BW 12) (AS Gadeland)/,DEF04,Neumünster-Gadeland,B205,B 205,1996,26.2,11.0,prestressed concrete,,2.3,2022,II,0,0,9,10.02853,54.0381
+BR-DE-038982,"B 205 / Wi-Weg ""Panzerstraße"" (BW 10)/",DEF04,Boostedt,B205,WiWeg.,1996,39.9,13.1,prestressed concrete,,2.5,2022,III,0,0,9,10.0188,54.03943
+BR-DE-038983,Äste der B 205 / Wanderweg (BW 18)/,DEF04,Neumünster,B205,G+R,1996,7.2,20.2,reinforced concrete,,2.2,2022,II,0,0,9,10.03032,54.03919
+BR-DE-038984,L 155 / B 5 (BW 10-1)/,DEF05,Tönning,L155,B 5,1973,30.8,9.5,prestressed concrete,,2.5,2020,I,0,0,9,8.96784,54.29938
+BR-DE-038985,B 5 / Äste der B 5 (BW 12-1)/,DEF05,Tönning,B5,B 5 (Ast),1971,26.7,22.0,prestressed concrete,,2.5,2020,III,3,0,9,8.95875,54.30855
+BR-DE-038986,"B 5 / Eider (""Eiderbrücke Tönning"")/Vorlandbrücke Süd",DEF05,Tönning,B5,,1972,205.6,14.0,prestressed concrete,restriction for heavy traffic,3.0,2021,III,2,0,9,8.95677,54.31468
+BR-DE-038987,Wirtschaftsweg / B 5 (BW 8-1)/,DEF05,Hemme,,B 5,1975,23.0,6.5,prestressed concrete,,2.2,2020,III,0,0,9,8.99535,54.28321
+BR-DE-038988,B 5 / Nesserdeicher Hauptau (BW 9-1)/,DEF05,Hemme,B5,,1974,3.8,19.7,reinforced concrete,,2.4,2020,II,0,0,9,8.98762,54.28754
+BR-DE-038989,B 5 / K 68 (Kr. Dithmarschen) (BW 9-2)/,DEF05,Hemme,B5,K 68,1975,23.0,13.6,prestressed concrete,,2.5,2020,II,0,0,9,8.98184,54.29086
+BR-DE-038990,B 5 / Karolinenkooger Au (BW 9-3)/,DEF05,Hemme,B5,,1975,2.4,32.5,steel,,2.8,2020,II,1,0,9,8.97902,54.29252
+BR-DE-038991,B 5 / Wirtschaftsweg (Privat) (BW 9-4)/,DEF05,Hemme,B5,WiWeg.,1975,4.2,14.9,steel,,2.3,2020,II,1,0,9,8.97893,54.29256
+BR-DE-038992,Hauptwirtschaftsweg / B 5 (BW 12.02)/,DEF05,Heide,,B 5,1984,44.0,6.0,prestressed concrete,,2.0,2020,II,1,0,9,9.04536,54.20062
+BR-DE-038993,"B 5 / Wi-Weg ""Bauerweg"" (BW 12.03)/",DEF05,Heide,B5,WiWeg.,1984,18.9,13.6,reinforced concrete,,3.0,2020,II,1,0,9,9.0435,54.21964
+BR-DE-038994,B 5 / DB (BW 12.04)/,DEF05,Heide,B5,,1985,20.1,13.6,reinforced concrete,,2.4,2020,II,3,2,9,9.04194,54.22331
+BR-DE-038995,K 58 / B 5 (BW 12.05)/,DEF05,Hemme,K58,B 5,1984,25.0,11.8,reinforced concrete,,2.2,2020,I,1,0,9,9.03824,54.24291
+BR-DE-038996,B 5 / L 156 (BW 7-1)/,DEF05,Hemme,B5,L 156,1978,22.8,16.6,reinforced concrete,,2.9,2020,II,1,0,9,9.00717,54.27667
+BR-DE-038997,L 149 / B 203/,DEF05,Tellingstedt,L149,B 203,1978,24.4,11.8,reinforced concrete,,2.5,2021,II,0,0,9,9.28554,54.2157
+BR-DE-038998,"B 203 / Eider (""Eiderbrücke Lexfähre"")/Klappenkeller West",DEF05,Lexfähre,B203,,1936,11.6,14.5,steel,,2.8,2021,II,0,0,9,9.43625,54.22241
+BR-DE-038999,B 203 / Warwerorter Kanal/,DEF05,Warwerort,B203,,2006,14.8,13.2,reinforced concrete,,1.9,2023,I,1,0,9,8.91982,54.15165
+BR-DE-039000,Gem. Str. / A 23 (BW 9b.05)/,DEF05,Nordhastedt,,A 23,1990,45.5,6.0,prestressed concrete,,2.0,2024,II,1,0,9,9.15528,54.16465
+BR-DE-039001,A 23 / Landgraben (BW 9b.04)/Rifa Heide - Hamburg,DEF05,Heide,A23,,1990,13.9,13.2,reinforced concrete,,2.4,2024,II,0,0,9,9.13364,54.16739
+BR-DE-039002,Gem. Str. / A 23 (BW 9b.03)/,DEF05,Heide,,A 23,1990,53.2,6.0,prestressed concrete,,2.3,2024,III,1,0,9,9.11676,54.16734
+BR-DE-039003,A 23 / Dunkerstrom (BW 9b.02)/Rifa Heide - Hamburg,DEF05,Heide,A23,,1990,14.1,12.6,reinforced concrete,,2.5,2024,II,1,0,9,9.10756,54.16698
+BR-DE-039004,A 23 / Viehtrift (BW 9b.01)/Rifa Heide - Hamburg,DEF05,Hemmingstedt,A23,,1990,3.5,13.2,reinforced concrete,,2.3,2024,II,0,0,9,9.10394,54.16708
+BR-DE-039005,A 23 / DB + Gem. Str. (BW 10.01)/Rifa Heide - Hamburg,DEF05,Heide,A23,G,1989,33.0,13.2,prestressed concrete,,2.5,2024,II,1,0,9,9.09308,54.16827
+BR-DE-039006,A 23 / B 5 (BW 10.02) (AS Heide - Süd)/Rifa Heide - Hamburg,DEF05,Heide,A23,B 5,1989,31.5,15.6,prestressed concrete,,2.4,2018,II,6,0,9,9.0908,54.16861
+BR-DE-039007,A 23 / Verbandsgraben (BW 10.03a)/,DEF05,Heide,A23,,1989,3.4,37.9,reinforced concrete,,1.4,2024,II,0,0,9,9.07176,54.17186
+BR-DE-039008,K 28 (Kr. Dithm.) / A 23 (BW 10.04)/,DEF05,Lohe,K28,A 23,1986,52.1,10.8,prestressed concrete,,2.8,2018,I,0,0,9,9.06081,54.17595
+BR-DE-039009,A 23 / Norderstrom (BW 10.06)/Rifa Heide - Hamburg,DEF05,Lohe,A23,,1987,3.1,13.2,reinforced concrete,,2.3,2024,II,0,0,9,9.05198,54.1821
+BR-DE-039010,"Gem. Str. ""Pehrsenweg"" / A 23 (BW 10.05)/",DEF05,Lohe-Rickelshof,,A 23,1987,53.2,6.0,prestressed concrete,,3.0,2018,II,0,0,9,9.05224,54.18185
+BR-DE-039011,B 203 / A 23 (BW 12.01) (AS Heide - West)/,DEF05,Heide,B203,A 23,1984,43.1,16.2,prestressed concrete,,2.2,2018,II,2,0,9,9.04647,54.18951
+BR-DE-039012,"B 203 ""Stadtbrücke Heide"" / DB + Gem. Str./",DEF05,Heide,B203,G,1974,255.3,11.0,prestressed concrete,,3.4,2021,V,16,0,9,9.10119,54.19557
+BR-DE-039013,Lärmschutzwall über Vorfluter an der A 23/,DEF05,Lohe,,,1988,3.4,15.8,steel,,2.0,2024,II,0,0,9,9.05201,54.18208
+BR-DE-039014,Wi-Weg / A 23 (BW 9a.03)/,DEF05,Tensbüttel,,A 23,1988,48.4,6.0,prestressed concrete,,2.3,2018,II,0,0,9,9.26207,54.11031
+BR-DE-039015,"A 23 / Wi-Weg u. Graben ""Forbek"" (BW 9b.14)/",DEF05,Albersdorf,A23,WiWeg.,1990,15.2,36.3,reinforced concrete,,2.0,2018,II,0,0,9,9.2526,54.13339
+BR-DE-039016,"A 23 / Wildwechsel u. Graben ""Moorbek"" (BW 9b.13)/",DEF05,Albersdorf,A23,,1990,6.7,34.8,reinforced concrete,,1.8,2024,II,2,0,9,9.247,54.14274
+BR-DE-039017,A 23 / Wi-Weg (BW 9b.12)/,DEF05,Albersdorf,A23,WiWeg.,1990,7.7,31.4,reinforced concrete,,1.5,2018,II,0,0,9,9.24176,54.14819
+BR-DE-039018,Gem. Str. / A 23 (BW 9b.11)/,DEF05,Nordhastedt,,A 23,1989,99.0,6.0,prestressed concrete,,2.3,2018,I,1,0,9,9.22022,54.15922
+BR-DE-039019,"Wi-Weg ""Osterwohld"" / A 23 (BW 9b.10)/",DEF05,Nordhastedt,,A 23,1989,46.1,4.5,prestressed concrete,,2.2,2018,II,1,0,9,9.21056,54.16167
+BR-DE-039020,A 23 / Mühlenbach (BW 9b.09)/Rifa Heide - Hamburg,DEF05,Nordhastedt,A23,,1990,7.7,13.2,reinforced concrete,,2.5,2018,II,1,0,9,9.20185,54.16333
+BR-DE-039021,A 23 / Viehtrift (BW 9b.07)/Rifa Heide - Hamburg,DEF05,Nordhastedt,A23,,1990,4.0,13.2,reinforced concrete,,3.0,2018,II,0,0,9,9.17732,54.16398
+BR-DE-039022,B 431 / A 23 (BW 9a.01) (AS Albersdorf)/,DEF05,Albersdorf,B431,A 23,1988,59.6,13.2,prestressed concrete,,2.2,2018,II,3,0,9,9.2593,54.11724
+BR-DE-039023,B 431 / Wi-Weg u. Südermiele/,DEF05,Dellbrück,B431,WiWeg.,1965,9.2,13.5,reinforced concrete,,2.4,2021,II,0,0,9,9.19095,54.10354
+BR-DE-039024,L 147 / A 23 (BW 9b.06)/,DEF05,Nordhastedt,L147,A 23,1989,39.7,10.5,prestressed concrete,,2.3,2018,I,0,0,9,9.16708,54.16401
+BR-DE-039025,L 236 / A 23 (BW 9b.08)/,DEF05,Nordhastedt,L236,A 23,1989,46.5,12.8,prestressed concrete,,2.3,2018,I,2,0,9,9.19408,54.16383
+BR-DE-039026,K 34 (Kr. Dithmarschen) / A 23 (BW 9b.15)/,DEF05,Albersdorf,K34,A 23,1989,47.5,11.8,prestressed concrete,,2.3,2018,I,1,0,9,9.25487,54.12827
+BR-DE-039027,Wi-Weg / A 23 (BW 9a.05)/,DEF05,Tensbüttel,,A 23,1988,53.2,6.0,prestressed concrete,,2.7,2018,II,3,0,9,9.26576,54.09975
+BR-DE-039028,B 5 / Trennewurther Fleth/,DEF05,Trennewurth,B5,,1969,4.1,15.1,reinforced concrete,,2.5,2020,II,2,0,9,9.02611,54.00111
+BR-DE-039029,B 5 / Meetenstrom (BW 206)/,DEF05,Barlt,B5,,1952,3.3,13.9,reinforced concrete,,2.0,2020,II,1,0,9,9.03258,54.01754
+BR-DE-039030,Radweg entlang B 5 / Meetenstrom (BW 206A)/,DEF05,Barlt,,,1969,18.5,2.5,reinforced concrete,,2.2,2020,,1,0,9,9.03258,54.01754
+BR-DE-039031,B 5 / Norderstrom (BW 207)/,DEF05,Barlt,B5,,1952,3.2,13.3,reinforced concrete,,2.5,2020,II,2,0,9,9.03428,54.02072
+BR-DE-039032,Radweg entlang B 5 / Norderstrom (BW 207A)/,DEF05,Barlt,,,1969,18.5,2.5,reinforced concrete,,2.2,2020,,2,0,9,9.03428,54.02072
+BR-DE-039033,Geh-/Radweg entl. B 5 / Brustwehrstrom (BW 208A)/,DEF05,Busenwurth,,,1969,15.0,2.5,reinforced concrete,,2.3,2020,,0,0,9,9.04071,54.03378
+BR-DE-039034,B 5 / Brustwehrstrom (BW 208)/,DEF05,Busenwurth,B5,,1952,2.8,16.2,reinforced concrete,,1.9,2020,II,0,0,9,9.04071,54.03378
+BR-DE-039035,B 5 / Miele (Süderau)/,DEF05,Meldorf,B5,,1963,25.4,14.5,prestressed concrete,,1.8,2020,V,0,0,9,9.05987,54.08165
+BR-DE-039036,B 5 / Nordermiele (Miele)/,DEF05,Meldorf,B5,,1955,16.9,11.8,prestressed concrete,,2.5,2021,II,12,0,9,9.06189,54.09765
+BR-DE-039037,B 431 / DB/,DEF05,Meldorf,B431,G+R,2005,71.0,11.0,prestressed concrete,restriction for heavy traffic,2.7,2022,I,1,0,9,9.08069,54.09206
+BR-DE-039038,A 23 / L 132 (BW 8.21.1)/Rifa Heide - HH,DEF05,Schafstedt,A23,L 132,1988,138.8,13.8,prestressed concrete,,2.9,2017,II,1,0,9,9.30469,54.07173
+BR-DE-039039,A 23 / Mühlenbach (BW 8.22)/,DEF05,Schafstedt,A23,,1985,6.0,89.5,reinforced concrete,,2.5,2022,II,1,0,9,9.29574,54.07312
+BR-DE-039040,A 23 / L 145 (BW 8.23)/Rifa Heide - Hamburg,DEF05,Schafstedt,A23,L 145,1985,19.6,15.6,prestressed concrete,,2.0,2018,II,2,0,9,9.28896,54.07416
+BR-DE-039041,L 175 / A 23 (BW 9a.07)/,DEF05,Schafstedt,L175,A 23,1989,45.1,12.2,prestressed concrete,,2.2,2018,I,4,0,9,9.26727,54.08597
+BR-DE-039042,A 23 / Viehtrift und Rodenbek (BW 9a.08)/,DEF05,Schafstedt,A23,,1988,19.8,26.5,reinforced concrete,,2.5,2018,II,0,0,9,9.26943,54.08262
+BR-DE-039043,L 138 u. K 73 (Kr. Dithmarschen) / B 5 (BW 5.1)/,DEF05,Brunsbüttel,L138,B 5,1983,49.3,15.4,prestressed concrete,,1.3,2020,II,0,0,9,9.1553,53.92436
+BR-DE-039044,"Wi-Weg ""Bauernweg"" / B 5 (BW 4.1)/",DEF05,Brunsbüttel,,B 5,1966,20.6,7.0,prestressed concrete,,2.3,2020,I,2,0,9,9.14009,53.92243
+BR-DE-039045,B 5 / Helser-Kattrepeler Fleet (BW 3.1)/,DEF05,Brunsbüttel,B5,,1966,20.1,14.0,prestressed concrete,,2.8,2024,V,0,0,9,9.13308,53.92069
+BR-DE-039046,"Ast der B 5 ""Olof-Palme-Allee"" / B 5 (BW 2.2)/",DEF05,Brunsbüttel,B5,B 5,1986,49.0,11.5,prestressed concrete,,2.8,2020,II,3,0,9,9.12395,53.91736
+BR-DE-039047,"Gem. Str. ""Krohnweg"" / B 5 (BW 2.1)/",DEF05,Brunsbüttel,,B 5,1985,43.6,6.0,prestressed concrete,,2.0,2020,,1,0,9,9.11755,53.91422
+BR-DE-039048,B 5 / Moorwettern (BW 2-1)/,DEF05,Brunsbüttel,B5,,1966,3.1,14.5,reinforced concrete,,2.3,2020,II,1,0,9,9.1129,53.91192
+BR-DE-039049,B 5 / Lehwettern (BW 1-1)/,DEF05,Brunsbüttel,B5,,1965,3.1,14.5,reinforced concrete,,2.3,2020,II,0,0,9,9.09659,53.90686
+BR-DE-039050,B 5 / Helser Westerfleet/,DEF05,Helse,B5,,1969,4.9,13.2,reinforced concrete,,2.3,2020,II,3,0,9,9.01181,53.97236
+BR-DE-039051,Ast der B 5 / Eddelaker Fleth (BW 5.3)/,DEF05,Brunsbüttel,B5,,1983,2.4,36.5,steel,,1.6,2020,II,3,0,9,9.15726,53.92301
+BR-DE-039052,B 5 / Eddelaker Fleth (BW 5.2)/,DEF05,Brunsbüttel,B5,,1983,2.4,36.2,steel,,1.8,2020,II,0,0,9,9.15633,53.92438
+BR-DE-039053,"B 5 / NOK (Hochbrücke ""Brunsbüttel"")/Rampenbrücke Ost",DEF05,Brunsbüttel,B5,B 5 (Ast),1983,1371.2,21.3,prestressed concrete,,3.3,2023,III,2,0,9,9.1964,53.92184
+BR-DE-039054,"B 5 / NOK (Hochbrücke ""Brunsbüttel"")/Schleppkonstruktion West, Überbau Süd",DEF05,Brunsbüttel,B5,,1983,41.2,10.2,prestressed concrete,,2.5,2023,III,0,0,9,9.17854,53.92306
+BR-DE-039055,"""Hochbrücke Brunsbüttel"" Unterhaltungsweg (BW 7.2)/",DEF05,Brunsbüttel,,,1984,6.2,9.7,steel,,1.0,2020,,1,0,9,9.19148,53.92216
+BR-DE-039056,A 20 / Wakenitz (BW 2.15)/Rifa Rostock - Segeberg,DEF06,Groß Grönau,A20,WiWeg.,2004,295.6,14.9,composite steel and concrete,,2.5,2021,III,0,0,9,10.76719,53.80049
+BR-DE-039057,B 208 / Wohlbek/,DEF06,Berkenthin,B208,,1977,2.8,62.3,steel,,2.2,2022,II,0,0,9,10.66347,53.72535
+BR-DE-039058,B 208 / Göldenitzer Mühlenbach/,DEF06,Kastorf,B208,,1971,2.7,33.6,reinforced concrete,,2.5,2022,II,1,0,9,10.56846,53.74787
+BR-DE-039059,B 208 / Göldenitzer Mühlenbach/,DEF06,Sierksrade,B208,,1914,4.4,8.7,composite steel and concrete,,2.9,2022,II,1,0,9,10.59918,53.73798
+BR-DE-039060,B 208 / Elbe-Lübeck-Kanal/Vorlandbrücke Widerlager West,DEF06,Berkenthin,B208,,2010,59.0,13.8,composite steel and concrete,restriction for heavy traffic,2.4,2023,I,1,0,9,10.64753,53.73376
+BR-DE-039061,B 208 / Göldenitzer Mühlenbach/,DEF06,Sierksrade,B208,,2018,5.9,14.0,steel,,2.2,2023,I,1,0,9,10.61301,53.73341
+BR-DE-039062,B 208 / Geh- und Radweg/,DEF06,Kulpin,B208,G+R,1961,2.8,13.0,reinforced concrete,,2.8,2025,II,1,0,9,10.69672,53.71329
+BR-DE-039063,"B 208 ""Lüneburger Damm"" / Verbindungskanal/",DEF06,Ratzeburg,B208,Gehweg,1990,21.9,15.4,prestressed concrete,,2.5,2018,II,6,0,9,10.76711,53.69892
+BR-DE-039064,"B 207 / Gem. Str. ""Schulweg""/",DEF06,Buchholz,B207,G,1985,11.6,15.4,reinforced concrete,,2.5,2022,II,1,0,9,10.73716,53.73277
+BR-DE-039065,Wi-Weg / A 20 (BW 2.06)/,DEF06,Lübeck,,A 20,2004,50.0,13.4,composite steel and concrete,,2.4,2020,II,4,0,9,10.70344,53.78434
+BR-DE-039066,A 20 / Tüschenbeker Mühlengraben (BW 2.08)/Rifa HRO - SE,DEF06,Lübeck-Blankensee,A20,,2004,16.0,14.2,reinforced concrete,,2.1,2021,II,0,0,9,10.71404,53.7867
+BR-DE-039067,"A 20 / Wi-Weg ""Hornstorfer Weg"" (BW 2.09)/Rifa HRO - SE",DEF06,Lübeck,A20,WiWeg.,2003,15.2,15.0,reinforced concrete,,2.4,2020,II,1,0,9,10.72636,53.79184
+BR-DE-039068,"Gem. Str. ""Grönauer Weg"" / A 20 (BW 2.10)/",DEF06,Lübeck/Groß Grönau,,A 20,2003,52.0,4.5,prestressed concrete,,2.4,2020,II,1,0,9,10.73386,53.7922
+BR-DE-039069,A 20 / Grönau (BW 2.11)/Rifa Rostock - Segeberg,DEF06,Lübeck / Groß Grönau,A20,,2004,53.0,15.0,prestressed concrete,,2.5,2021,III,1,0,9,10.74192,53.7912
+BR-DE-039070,A 20 / Spannseegraben (BW 2.12)/Rifa Rostock - Segeberg,DEF06,Lübeck,A20,,2004,16.0,15.0,reinforced concrete,,2.3,2021,II,1,0,9,10.75002,53.79107
+BR-DE-039071,L 331 / A 20 (BW 2.13) (AS Groß Sarau)/,DEF06,Groß Grönau,L331,A 20,2003,52.4,13.2,prestressed concrete,,2.4,2020,I,0,0,9,10.75691,53.79283
+BR-DE-039072,B 207 / B 208 (BW 2)/,DEF06,Ratzeburg / Harmsdorf,B207,B 208,2004,23.5,20.2,reinforced concrete,restriction for heavy traffic,2.3,2019,II,13,0,9,10.73173,53.70133
+BR-DE-039073,B 207 / Radweg (BW 4)/,DEF06,Harmsdorf,B207,Radweg,2006,8.5,11.5,reinforced concrete,restriction for heavy traffic,2.3,2022,I,2,0,9,10.73159,53.69947
+BR-DE-039074,"B 208 / Wi-Weg ""Harmsdorf"" (BW 1)/",DEF06,Ratzeburg,B208,WiWeg.,2004,15.1,11.0,reinforced concrete,restriction for heavy traffic,2.2,2019,II,0,0,9,10.72255,53.70419
+BR-DE-039075,B 208 / Einhäuser Graben (BW 3)/,DEF06,Harmsdorf / Ratzeburg,B208,,2006,4.7,16.4,steel,restriction for heavy traffic,1.0,2019,I,4,0,9,10.72918,53.70182
+BR-DE-039076,B 207 / A 20 (AS Lübeck-Süd)/,DEF06,Lübeck-Blankensee,B207,A 20,2007,50.2,14.8,composite steel and concrete,,2.3,2024,I,5,0,9,10.70452,53.78439
+BR-DE-039077,B 207 / Grönau/,DEF06,Grönau,A20,,2008,16.8,24.5,reinforced concrete,restriction for heavy traffic,1.4,2019,I,8,0,9,10.70514,53.78307
+BR-DE-039078,K 37 (Kr. Hzgt.-Lauenburg) / B 207/,DEF06,Klein Sarau,K37,B 207,2008,20.7,10.5,reinforced concrete,restriction for heavy traffic,1.3,2020,I,5,0,9,10.71427,53.77323
+BR-DE-039079,B 207 / Scheidebach/BW 207.08,DEF06,Pogeez,B207,,2014,17.8,11.6,reinforced concrete,restriction for heavy traffic,1.9,2019,I,0,0,9,10.71763,53.77047
+BR-DE-039080,"B 207 / DB ""Lübeck - Büchen"" (BW 207.09)/",DEF06,Klein Sarau,B207,,2014,78.0,11.5,prestressed concrete,,2.4,2019,I,1,0,9,10.71962,53.76436
+BR-DE-039081,"Gem. Str. ""Holstendorfer Weg"" / B 207 u. DB/",DEF06,Pogeez,,B 207,2009,54.0,6.0,prestressed concrete,,2.2,2021,I,4,0,9,10.72329,53.76084
+BR-DE-039082,"Gem. Str. ""Holstendorfer Weg"" / B 207/",DEF06,Pogeez,,B 207,2009,38.3,6.0,reinforced concrete,,2.1,2020,I,0,0,9,10.72523,53.75421
+BR-DE-039083,"B 207 / Wi-Weg ""Bornhorstweg"" u. Klosterbach/",DEF06,Pogeez,B207,WiWeg.,2009,41.5,11.5,prestressed concrete,restriction for heavy traffic,2.2,2021,I,0,0,9,10.72441,53.74889
+BR-DE-039084,"Wi-Weg ""Pogeez"" / B 207/",DEF06,Pogeez,,B 207,2014,47.0,6.0,reinforced concrete,,1.7,2024,I,0,0,9,10.72589,53.7448
+BR-DE-039085,"B 208 / DB ""Lübeck - Büchen""/",DEF06,Ratzeburg,B208,,2013,48.0,12.8,prestressed concrete,,1.8,2024,I,0,0,9,10.73726,53.70224
+BR-DE-039086,"B 208 ""Königsdamm"" / Verbindungskanal/Ausbau der südl. Sammelstraße/Anschluss Königsdamm",DEF06,Ratzeburg,B208,,2014,11.0,19.4,reinforced concrete,restriction for heavy traffic,2.0,2018,I,16,0,9,10.77751,53.69894
+BR-DE-039087,"B 207 / Wi-Weg ""Hauptwirtschaftsweg""/",DEF06,Breitenfelde,B207,WiWeg.,1974,9.2,15.4,reinforced concrete,,2.7,2022,II,2,0,9,10.62616,53.60334
+BR-DE-039088,B 207 / Priesterbach/,DEF06,Breitenfelde,B207,,1984,3.7,13.7,steel,,2.5,2022,III,7,0,9,10.63009,53.60648
+BR-DE-039089,B 207 / Wirtschaftsweg/,DEF06,Mölln,B207,WiWeg.,1973,9.1,14.5,reinforced concrete,,2.7,2022,II,3,0,9,10.65729,53.61777
+BR-DE-039090,B 207 / Wirtschaftsweg (BW 1-2)/,DEF06,Mölln,B207,WiWeg.,1974,10.9,33.3,reinforced concrete,,2.5,2022,II,0,0,9,10.66212,53.62007
+BR-DE-039091,B 207 / L 257/,DEF06,Mölln,B207,L 257,1970,23.8,17.8,prestressed concrete,,2.9,2022,III,25,0,9,10.66496,53.62206
+BR-DE-039092,B 207 / Elbe-Lübeck-Kanal/,DEF06,Mölln,B207,G,1975,357.5,14.5,steel,restriction for heavy traffic,3.0,2022,II,1,0,9,10.6709,53.62905
+BR-DE-039093,"B 207 / Gem. Str. ""Am Herzberg"" (BW 3-1)/",DEF06,Mölln,B207,G,1970,12.8,13.9,reinforced concrete,,2.2,2022,II,0,0,9,10.68252,53.63685
+BR-DE-039094,"B 207 / Gem. Str. ""Lankauer Weg""/",DEF06,Mölln,B207,G,1974,19.6,14.6,prestressed concrete,,2.2,2022,II,0,0,9,10.68825,53.6386
+BR-DE-039095,"B 207 / DB ""Lübeck - Büchen""/",DEF06,Mölln,B207,,1974,60.2,14.5,prestressed concrete,restriction for heavy traffic,2.7,2019,I,0,0,9,10.69338,53.64027
+BR-DE-039096,B 207 / L 199/,DEF06,Mölln,B207,L 199,1974,34.1,14.6,prestressed concrete,,2.3,2022,II,7,0,9,10.69752,53.64215
+BR-DE-039097,Radweg entlang B 207 / Pirschbach/,DEF06,Mölln,,,1987,9.0,3.0,timber,,2.1,2025,,2,0,9,10.70575,53.64882
+BR-DE-039098,A 24 / Billetal (BW 12)/Rifa Berlin - Hamburg,DEF06,Witzhave,A24,G+R,1982,161.5,14.8,prestressed concrete,,3.0,2024,I,5,0,9,10.33852,53.56265
+BR-DE-039099,"A 24 / Wildwechsel (BW 12a)/Rifa Berlin - Hamburg, Überbau Nord",DEF06,Witzhave,A24,,1981,4.5,14.8,reinforced concrete,,2.3,2024,III,2,0,9,10.3468,53.56091
+BR-DE-039100,"A 24 / Wi-Weg ""Lindenallee"" (BW 13)/Rifa Berlin - Hamburg",DEF06,Reinbek,A24,WiWeg.,1982,9.4,14.7,reinforced concrete,,2.5,2024,III,2,0,9,10.35284,53.56031
+BR-DE-039101,A 24 / Forstweg (BW 13a)/Rifa Berlin - Hamburg,DEF06,Kuddewörde,A24,Forstw.,1981,6.5,14.8,reinforced concrete,,2.0,2024,III,1,0,9,10.36497,53.56082
+BR-DE-039102,"A 24 / L 208 (BW 14)/Rifa Berlin - Hamburg, Überbau Nord",DEF06,Rotenbek,A24,L 208,1981,29.4,14.8,prestressed concrete,,2.9,2024,IV,2,0,9,10.37216,53.56176
+BR-DE-039103,A 24 / Wildwechsel (BW 14a)/Rifa Berlin - Hamburg,DEF06,Grande,A24,,1981,5.0,14.8,reinforced concrete,,2.2,2024,III,1,0,9,10.37567,53.56218
+BR-DE-039104,"Wi-Weg ""Rotenbek"" / A 24 (BW 15)/",DEF06,Grande,,A 24,1982,54.4,4.5,prestressed concrete,,2.3,2024,III,3,0,9,10.38512,53.56251
+BR-DE-039105,Wi-Weg / A 24 (BW 16)/,DEF06,Kasseburg,,A 24,1982,48.4,6.0,prestressed concrete,,2.4,2024,III,4,0,9,10.40266,53.56095
+BR-DE-039106,B 404 / A 24 (BW 17) (AS Schwarzenbek/Grande)/,DEF06,Kasseburg,B404,A 24,1982,37.7,24.1,prestressed concrete,,2.4,2024,III,13,0,9,10.40944,53.56032
+BR-DE-039107,K 20 (Kr. Hzgt.-Lauenburg) / A 24 (BW 18)/,DEF06,Kasseburg,K20,A 24,1982,43.0,11.8,prestressed concrete,,3.0,2024,I,3,0,9,10.42261,53.55955
+BR-DE-039108,A 24 / Fribek und Wildwechsel (BW 18a)/,DEF06,Kasseburg,A24,,1981,4.6,39.9,reinforced concrete,,2.4,2024,III,1,0,9,10.43506,53.56
+BR-DE-039109,"Wi-Weg ""Möhnsen"" / A 24 (BW 19)/",DEF06,Möhnsen,,A 24,1981,48.4,6.0,prestressed concrete,,2.5,2022,III,4,0,9,10.45464,53.5626
+BR-DE-039110,L 159 / A 24 (BW 20)/,DEF06,Basthorst,L159,A 24,1982,70.0,11.8,prestressed concrete,,2.5,2024,I,2,0,9,10.47048,53.56491
+BR-DE-039111,"A 24 / Wi-Weg ""Basthorst"" (BW 21)/Rifa Berlin - Hamburg",DEF06,Basthorst,A24,WiWeg.,1981,6.1,14.8,reinforced concrete,,2.3,2019,III,2,0,9,10.49012,53.56776
+BR-DE-039112,"B 404 / Wi-Weg ""Sachsenwaldweg""/",DEF06,Kasseburg,B404,WiWeg.,1982,7.5,28.9,reinforced concrete,,2.5,2019,II,3,0,9,10.40783,53.56266
+BR-DE-039113,B 404 / K 20 (Kr. Hzgt.-Lauenburg) (BW 4)/,DEF06,Grande,B404,K 20,1988,21.4,16.6,prestressed concrete,,2.5,2019,II,2,0,9,10.40057,53.57378
+BR-DE-039114,B 404 / Fribek (BW 3a)/,DEF06,Kuddewörde,B404,,1988,3.0,23.5,reinforced concrete,,2.7,2019,II,0,0,9,10.39629,53.58338
+BR-DE-039115,K 7 (Kr. Hzgt.-Lauenburg) / B 404 (BW 3)/,DEF06,Kuddewörde,K7,B 404,1988,78.7,11.5,prestressed concrete,,2.7,2022,I,0,0,9,10.39623,53.58348
+BR-DE-039116,B 207 / DB u. B 404 (BW 1)/,DEF06,Schwarzenbek,B207,B 404,1992,318.0,15.0,prestressed concrete,,2.5,2020,II,11,0,9,10.47761,53.50463
+BR-DE-039117,B 404 / Schwarze Au (BW 1)/,DEF06,Schwarzenbek,B404,,1997,13.5,14.8,reinforced concrete,,2.4,2022,II,1,0,9,10.46413,53.51203
+BR-DE-039118,Geh- und Radweg / B 404 (Umgehung Schwarzenbek)/,DEF06,Schwarzenbek,,B 404,1997,23.5,2.5,reinforced concrete,,2.2,2023,,4,0,9,10.47237,53.51534
+BR-DE-039119,"B 404 ""Umgeh. Schwarzenbek"" / Vorfluter (BW 3)/",DEF06,Schwarzenbek,B404,,1997,2.4,18.4,steel,,1.7,2023,II,9,0,9,10.47254,53.51549
+BR-DE-039120,"B 404 / Geh - und Radweg ""Schwarzenbek""/",DEF06,Schwarzenbek,B404,G+R,1995,5.4,12.0,reinforced concrete,,2.3,2019,II,18,0,9,10.47901,53.50506
+BR-DE-039121,"Rad- u. Wanderweg / B 404, BW 1(OU Schwarzenbek)/",DEF06,Schwarzenbek,,B 404,2022,22.0,18.6,reinforced concrete,,1.0,2022,,0,0,9,10.48501,53.51633
+BR-DE-039122,"Wi-Weg ""Am Buchholz"" / A 24 (BW 21a)/",DEF06,Buchholz,,A 24,1981,48.4,6.1,prestressed concrete,,2.3,2022,III,4,0,9,10.5173,53.56899
+BR-DE-039123,"Wi-Weg ""Fuhlenhagen"" / A 24 (BW 22)/",DEF06,Fuhlenhagen,,A 24,1981,48.4,6.0,prestressed concrete,,2.4,2023,III,1,0,9,10.53046,53.567
+BR-DE-039124,A 24 / Wildwechsel (BW 22a)/,DEF06,Fuhlenhagen,A24,,1982,3.0,36.3,reinforced concrete,,2.2,2023,III,1,0,9,10.54695,53.5634
+BR-DE-039125,B 207 / A 24 (BW 23) (AS Talkau)/,DEF06,Talkau,B207,A 24,1982,43.9,18.8,prestressed concrete,,2.7,2023,II,2,0,9,10.55906,53.56206
+BR-DE-039126,"Wi-Weg ""Talkau-Kankelau"" / A 24 (BW 24)/",DEF06,Talkau,,A 24,1981,48.4,6.0,prestressed concrete,,2.2,2023,III,1,0,9,10.5695,53.5608
+BR-DE-039127,"Wi-Weg ""Wotersen"" / A 24 (BW 25)/",DEF06,Tramm,,A 24,1981,48.4,6.0,prestressed concrete,,2.3,2023,III,2,0,9,10.58953,53.55658
+BR-DE-039128,"Wi-Weg ""Tramm-Wotersen"" / A 24 (BW 25a)/",DEF06,Tramm,,A 24,1981,53.2,6.0,prestressed concrete,,2.4,2023,III,2,0,9,10.61516,53.55346
+BR-DE-039129,Gem. Str. / A 24 (BW 25b)/,DEF06,Tramm,,A 24,1982,43.4,9.5,prestressed concrete,,2.5,2023,I,3,0,9,10.62574,53.55183
+BR-DE-039130,"Wi-Weg ""Lüthjenmoorweg"" / A 24 (BW 26)/",DEF06,Hornbek,,A 24,1981,53.2,6.0,prestressed concrete,,2.4,2023,III,2,0,9,10.63964,53.55157
+BR-DE-039131,L 200 / A 24 (BW 27) (AS Hornbek)/,DEF06,Hornbek,L200,A 24,1982,72.0,11.8,prestressed concrete,,2.2,2023,I,0,0,9,10.64543,53.5518
+BR-DE-039132,A 24 / Wildwechsel (BW 27a)/,DEF06,Hornbek,A24,,1982,4.7,38.0,reinforced concrete,,2.5,2024,III,1,0,9,10.65236,53.55194
+BR-DE-039133,A 24 / K 75 (Kr. Hzgt.-Lauenburg) (BW 28)/Rifa Berlin - Hamburg,DEF06,Hornbek,A24,K 75,1982,12.8,14.8,reinforced concrete,,2.4,2023,III,1,0,9,10.66224,53.55191
+BR-DE-039134,A 24 / DB (BW 29)/Rifa Berlin - Hamburg,DEF06,Hornbek,A24,,1982,9.5,14.8,reinforced concrete,,2.5,2016,III,1,0,9,10.67039,53.55154
+BR-DE-039135,A 24 / Elbe-Lübeck-Kanal (BW 30)/Rifa Berlin - Hamburg,DEF06,Güster,A24,WiWeg.,1982,54.6,15.0,prestressed concrete,,2.3,2024,II,5,0,9,10.6815,53.55049
+BR-DE-039136,A 24 / Wi-Weg (BW 30a)/Rifa Berlin - Hamburg,DEF06,Güster,A24,WiWeg.,1982,5.3,15.0,reinforced concrete,,2.7,2019,I,4,0,9,10.68706,53.54976
+BR-DE-039137,A 24 / Gem. Str (BW 31)/,DEF06,Göttin,A24,G,1939,10.0,30.1,reinforced concrete,,2.3,2024,III,0,0,9,10.69413,53.54848
+BR-DE-039138,A 24 / Forstweg (BW 32)/Rifa Berlin - Hamburg,DEF06,Göttin,A24,Forstw.,1939,4.4,13.5,reinforced concrete,,2.2,2019,III,6,0,9,10.70858,53.5444
+BR-DE-039139,A 24 / L 205 (BW 33) (AS Gudow)/,DEF06,Göttin,A24,L 205,1982,14.0,32.0,prestressed concrete,,2.5,2024,III,0,0,9,10.7305,53.53755
+BR-DE-039140,A 24 / Geh- und Radweg (BW 33a)/Rifa Berlin - Hamburg,DEF06,Gudow,A24,G+R,1981,3.4,20.8,reinforced concrete,,2.0,2019,III,0,0,9,10.73086,53.53746
+BR-DE-039141,A 24 / K 28 (Kr. Hzgt.-Lauenburg) (BW 34)/Rifa Berlin - Hamburg,DEF06,Besenthal,A24,K 28,1982,13.8,14.7,prestressed concrete,,2.5,2024,III,1,0,9,10.74104,53.53516
+BR-DE-039142,"Wi-Weg ""Kirchweg"" / A 24 (BW 35)/",DEF06,Besenthal,,A 24,1982,48.4,6.0,prestressed concrete,,2.4,2019,III,1,0,9,10.76568,53.5302
+BR-DE-039143,A 24 / Forstweg (BW 35b)/Rifa Berlin - Hamburg,DEF06,Segrahn,A24,Forstw.,1982,4.8,15.0,reinforced concrete,,2.4,2019,III,4,2,9,10.78787,53.52504
+BR-DE-039144,Gem. Str. / A 24 (BW 36)/,DEF06,Gudow,,A 24,1982,131.3,7.5,prestressed concrete,,2.7,2024,I,1,0,9,10.81332,53.51866
+BR-DE-039145,"Grünbrücke ""Segrahn"" im Zuge der A 24/",DEF06,Gudow,,A 24,2012,49.2,47.2,composite steel and concrete,,1.9,2024,I,1,0,9,10.78229,53.52639
+BR-DE-039146,Wi-Weg / A 25 (BW 101)/,DEF06,Börnsen,,A 25,1987,48.4,6.0,prestressed concrete,,2.8,2019,II,0,0,9,10.28015,53.46345
+BR-DE-039147,"Wi-Weg ""Gr. Moorredder"" / A 25 (BW 102)/",DEF06,Escheburg,,A 25,1987,48.4,6.0,prestressed concrete,,2.5,2019,II,1,0,9,10.2885,53.46081
+BR-DE-039148,"Gem. Str. ""Speckenweg"" / A 25 (BW 103)/",DEF06,Escheburg,,A 25,1987,43.0,11.2,prestressed concrete,,2.5,2019,I,4,0,9,10.31629,53.45673
+BR-DE-039149,B 404 / AKN u. Wi-Weg (BW 107)/,DEF06,Geesthacht,B404,G+R,1987,31.8,20.5,prestressed concrete,,2.5,2022,II,8,0,9,10.3366,53.45815
+BR-DE-039150,B 404 / Knollgraben/,DEF06,Geesthacht,B404,,1974,3.3,24.0,reinforced concrete,,2.2,2022,II,1,0,9,10.33592,53.44771
+BR-DE-039151,"Gem. Str. ""Besenhorster Weg"" / B 404/",DEF06,Geesthacht,,B 404,1978,20.7,7.5,prestressed concrete,,2.5,2022,V,1,0,9,10.33643,53.44637
+BR-DE-039152,"B 404 / Wi-Weg ""Industriestraße""/",DEF06,Geesthacht,B404,WiWeg.,1975,26.6,14.5,reinforced concrete,,2.5,2022,II,1,0,9,10.3376,53.43955
+BR-DE-039153,B 404 / Elbe-Schleuse + K 63 (Kr. Hzgt.-Lauenburg)/,DEF06,Geesthacht,B404,K 63,1965,175.0,15.5,prestressed concrete,,3.3,2022,III,20,0,9,10.3366,53.43337
+BR-DE-039154,B 209 / Linau/,DEF06,Lütau,B209,,1969,6.1,14.8,steel,,2.2,2021,II,1,0,9,10.55876,53.44349
+BR-DE-039155,B 209 / Wi-Weg/,DEF06,Schwarzenbek,B209,WiWeg.,1969,5.1,19.7,reinforced concrete,,3.0,2019,II,0,0,9,10.50715,53.49579
+BR-DE-039156,"B 5 / Kanal ""Freilauf zum E-Werk""/",DEF06,Lauenburg,B5,,1937,5.4,25.6,reinforced concrete,,2.5,2020,III,4,0,9,10.58531,53.37608
+BR-DE-039157,B 5 / Augang/,DEF06,Lauenburg,B5,,1936,2.3,29.2,reinforced concrete,,1.9,2020,III,5,0,9,10.58599,53.37585
+BR-DE-039158,B 209 / Elbe-Lübeck-Kanal (Hafenbrücke)/Vorlandbrücke,DEF06,Lauenburg,B209,Sonstige Straße,1968,85.0,15.7,steel,restriction for heavy traffic,3.0,2024,III,3,0,9,10.56608,53.37078
+BR-DE-039159,B 5 / Delvenau (Stecknitz)/,DEF06,Lauenburg,B5,,2001,20.7,10.2,prestressed concrete,,2.9,2019,II,7,1,9,10.58719,53.37546
+BR-DE-039160,spoorbrug Grambeck,DEF06,,,waterway,,,,,,,,,0,0,9,10.67189,53.58172
+BR-DE-039161,brug Büchen,DEF06,,,waterway,,,,,,,,,0,0,9,10.63142,53.47971
+BR-DE-039162,brug Mölln,DEF06,,,waterway,,,,,,,,,7,0,9,10.67399,53.62086
+BR-DE-039163,spoorbrug Büchen,DEF06,,,waterway,,,,,,,,,0,0,9,10.6303,53.47139
+BR-DE-039164,brug Güster,DEF06,,,waterway,,,,,,,,,0,0,9,10.68597,53.54058
+BR-DE-039165,spoorbrug Dalldorf,DEF06,,,waterway,,,,,,,,,0,0,9,10.60704,53.42188
+BR-DE-039166,brug Lanze-Buchhorst,DEF06,,,waterway,,,,,,,,,1,0,9,10.584,53.38478
+BR-DE-039167,brug Horsterdamm,DEF06,,,waterway,,,,,,,,,8,0,9,10.5837,53.37651
+BR-DE-039168,brug Witzeeze,DEF06,,,waterway,,,,,,,,,0,0,9,10.62327,53.45217
+BR-DE-039169,brug Dalldorf,DEF06,,,waterway,,,,,,,,,0,0,9,10.61451,53.4342
+BR-DE-039170,brug Basedow-Lanze,DEF06,,,waterway,,,,,,,,,2,0,9,10.59524,53.4111
+BR-DE-039171,Elbbrücke Lauenburg,DEF06,,,waterway,,,,,,,,,2,0,9,10.56108,53.36645
+BR-DE-039172,"Geesthacht, B404",DEF06,,,waterway,,,,,,,,,5,0,9,10.33616,53.43246
+BR-DE-039173,B 5 / Süderau/,DEF07,Süderlügum,B5,,1973,4.5,14.0,reinforced concrete,,1.7,2019,II,1,0,9,8.91031,54.90382
+BR-DE-039174,B 5 / Bosbüller Sielzug/,DEF07,Süderlügum,B5,,1961,3.5,14.0,reinforced concrete,,2.2,2025,II,0,0,9,8.88684,54.82091
+BR-DE-039175,B 5 / Kleiner Strom/,DEF07,Süderlügum,B5,,1962,4.5,14.0,reinforced concrete,,1.8,2022,II,0,0,9,8.9121,54.8961
+BR-DE-039176,"B 5 / Geh- und Radweg ""Klixbüll""/",DEF07,Klixbüll,B5,G+R,1981,3.6,22.5,reinforced concrete,,1.9,2022,II,3,0,9,8.88216,54.80495
+BR-DE-039177,Geh-/Radweg entl. B 5 / Dreiharder Gotteskoogstrom/,DEF07,Süderlügum,,,1986,11.0,3.0,reinforced concrete,,1.1,2022,,1,0,9,8.88823,54.8273
+BR-DE-039178,B 5 / Dreiharder Gotteskoogstrom/,DEF07,Süderlügum,B5,,2020,7.1,11.0,steel,,1.0,2020,I,1,0,9,8.88823,54.82729
+BR-DE-039179,B 5 / Soholmer Au/,DEF07,Bargum,B5,,1970,21.3,14.0,prestressed concrete,,2.4,2024,II,3,0,9,8.95636,54.71622
+BR-DE-039180,B 5 / Lecker Au/,DEF07,Risum-Lindholm,B5,,1976,12.9,14.5,reinforced concrete,,2.0,2021,II,1,0,9,8.89559,54.75374
+BR-DE-039181,"B 5 / Geh- und Radweg ""Lindholm""/",DEF07,Risum-Lindholm,B5,G+R,1979,3.1,17.5,reinforced concrete,,2.4,2024,II,21,0,9,8.85918,54.77186
+BR-DE-039182,B 199 / Lecker Au/,DEF07,Leck,B199,,1963,10.4,14.4,reinforced concrete,,2.1,2021,II,16,0,9,8.9763,54.77081
+BR-DE-039183,B 199 / Lecker Mühlenstrom/,DEF07,Leck,B199,,1865,4.6,10.7,stone,,2.1,2021,III,4,0,9,8.96639,54.77661
+BR-DE-039184,B 199 / Pottgraben/,DEF07,Klixbüll,B199,,1984,3.0,10.5,reinforced concrete,,2.2,2024,II,2,0,9,8.92084,54.79136
+BR-DE-039185,Geh- und Radweg entlang B 199 / Pottgraben/,DEF07,Klixbüll,,,1964,5.2,2.5,reinforced concrete,,2.6,2024,,2,0,9,8.92084,54.79136
+BR-DE-039186,"B 199 / Geh- und Radweg ""Stadum""/",DEF07,Stadum,B199,G+R,1985,3.6,16.2,reinforced concrete,,2.2,2021,II,5,0,9,9.05354,54.74209
+BR-DE-039187,B 5 / Geh- und Radweg u. Vorfluter/,DEF07,Bredstedt,B5,G+R,1996,10.6,11.0,reinforced concrete,,2.2,2019,II,1,0,9,8.96167,54.62916
+BR-DE-039188,L 273 / B 5 (BW 14)/,DEF07,Husum,L273,B 5,1978,22.5,11.8,reinforced concrete,,2.2,2019,I,0,0,9,9.06499,54.51707
+BR-DE-039189,Wirtschaftsweg / B 5 (BW 12)/,DEF07,Husum,,B 5,1984,20.2,4.5,reinforced concrete,,2.3,2019,,0,0,9,9.08834,54.49978
+BR-DE-039190,Wirtschaftsweg / B 5 (BW 13)/,DEF07,Husum,,B 5,1979,26.9,6.0,reinforced concrete,,2.5,2019,,0,0,9,9.08322,54.50438
+BR-DE-039191,K 2 (Kr. NF) / B 5 (BW 15)/,DEF07,Husum,K2,B 5,1980,21.1,10.8,reinforced concrete,,2.3,2019,III,4,0,9,9.05662,54.52371
+BR-DE-039192,B 5 / Jelstrom/,DEF07,Husum,B5,,1883,4.4,10.5,composite steel and concrete,,2.5,2022,III,1,0,9,9.01047,54.54353
+BR-DE-039193,Geh- und Radweg entlang B 5 / Jelstrom/,DEF07,Husum,,,1989,10.2,3.0,reinforced concrete,,2.0,2019,,1,0,9,9.01047,54.54354
+BR-DE-039194,B 5 / Arlau/,DEF07,Strukum,B5,,1989,17.1,12.8,reinforced concrete,,2.3,2019,II,3,0,9,9.0002,54.56605
+BR-DE-039195,B 200 / Imme Au/,DEF07,Viöl,B200,,1963,2.2,12.5,reinforced concrete,,1.7,2021,II,1,0,9,9.1603,54.54947
+BR-DE-039196,B 200 / Arlau/,DEF07,Viöl,B200,,1963,5.0,14.0,reinforced concrete,,2.4,2024,II,1,0,9,9.16773,54.56417
+BR-DE-039197,B 5 / DB und 2 Wirtschaftswege (BW 2)/,DEF07,Husum,B5,WiWeg.,1988,62.6,13.1,prestressed concrete,,3.0,2024,II,1,0,9,9.06772,54.46322
+BR-DE-039198,B 5 / K 24 (Kr. NF) (BW 3)/,DEF07,Husum,B5,K 24,1988,22.7,13.1,prestressed concrete,,1.9,2024,II,1,0,9,9.0718,54.46541
+BR-DE-039199,B 5 / Geh- und Radweg (BW 4)/,DEF07,Husum,B5,G+R,1989,3.7,13.1,reinforced concrete,,2.0,2024,II,2,1,9,9.07643,54.46869
+BR-DE-039200,L 37 / B 5 (BW 6)/,DEF07,Husum,L37,B 5,1985,23.4,15.8,reinforced concrete,,2.4,2024,I,13,0,9,9.08039,54.47234
+BR-DE-039201,B 5 / Mühlenau (BW 7)/,DEF07,Husum,B5,,1987,19.8,13.1,prestressed concrete,,2.2,2024,II,1,0,9,9.08432,54.47622
+BR-DE-039202,B 5 / Viehtrift (BW 7a)/,DEF07,Husum,B5,,1988,4.3,18.3,steel,,2.0,2024,II,0,0,9,9.08554,54.47745
+BR-DE-039203,B 5 / DB und Wirtschaftsweg (BW 8)/,DEF07,Husum,B5,WiWeg.,1988,20.3,13.1,prestressed concrete,,2.0,2024,II,0,0,9,9.08719,54.47916
+BR-DE-039204,B 5 / K 134 (Kr. NF) (BW 9)/,DEF07,Husum,B5,K 134,1988,22.2,13.1,reinforced concrete,,2.3,2024,II,2,0,9,9.08912,54.48136
+BR-DE-039205,B 5 / Viehtrift (BW 9a)/,DEF07,Husum,B5,,1988,4.5,22.1,steel,,2.1,2024,II,3,0,9,9.09029,54.48291
+BR-DE-039206,B 5 / B 201 (BW 10)/,DEF07,Husum,B5,B 201,1986,50.9,13.1,prestressed concrete,,2.5,2021,II,2,0,9,9.0918,54.4854
+BR-DE-039207,"Gem. Str. ""Engelsburger Weg"" / B 5 (BW 10b)/",DEF07,Husum,,B 5,1986,42.2,4.5,prestressed concrete,,2.3,2021,III,1,0,9,9.09275,54.4921
+BR-DE-039208,Geh- und Radweg / B 5 (BW 11a)/,DEF07,Husum,,B 5,1985,23.5,3.0,reinforced concrete,,2.5,2021,,2,0,9,9.09124,54.49607
+BR-DE-039209,B 200 / B 5 (BW 11b)/,DEF07,Husum,B200,B 5,1985,27.2,13.1,reinforced concrete,,2.4,2021,II,2,0,9,9.0903,54.49749
+BR-DE-039210,B 5 / Voßkuhlen Sielzug/(Hamco),DEF07,Husum,B5,,1975,2.4,31.1,steel,,2.0,2024,II,0,0,9,9.04533,54.44128
+BR-DE-039211,B 5 / Großer Sielzug/,DEF07,Husum,B5,,1991,13.4,13.2,reinforced concrete,,2.4,2021,II,3,1,9,9.04766,54.44879
+BR-DE-039212,Geh- und Radweg / B 5 (BW 6a)/,DEF07,Husum,,B 5,1991,35.2,3.0,reinforced concrete,,1.8,2024,,5,0,9,9.07967,54.47164
+BR-DE-039213,B 5 / DB (BW 5)/,DEF07,Husum,B5,,1991,11.8,13.1,reinforced concrete,,1.9,2024,II,1,1,9,9.07694,54.46913
+BR-DE-039214,K 137 (Kr. NF) / B 5/Südanschluss Husum,DEF07,Husum,K137,B 5,2023,22.5,11.6,steel,,1.0,2023,I,0,0,9,9.05677,54.45865
+BR-DE-039215,Geh- und Radweg entlang B 5 / Alte Eider/,DEF07,Oldenswort,,,1989,15.8,3.0,reinforced concrete,,2.5,2019,,0,0,9,8.97179,54.35591
+BR-DE-039216,B 5 / Sielzug/(Hamco),DEF07,Oldenswort,B5,,1972,2.5,31.6,steel,,1.8,2019,II,1,0,9,8.95412,54.32821
+BR-DE-039217,Gemeindeweg / B 5/,DEF07,Tönning,,B 5,1975,81.0,12.6,prestressed concrete,,1.8,2022,I,0,0,9,8.95409,54.32958
+BR-DE-039218,"B 5 / Gem. Str. ""Dithmarscher Straße""/",DEF07,Tönning,B5,G,1972,8.4,14.5,reinforced concrete,,2.5,2019,II,2,1,9,8.95544,54.32066
+BR-DE-039219,B 5 / Geh- und Radweg (BW 13-2)/,DEF07,Tönning,B5,G+R,1972,2.9,16.2,reinforced concrete,,2.3,2019,II,2,1,9,8.95519,54.32177
+BR-DE-039220,B 202 / B 5 (BW 13-3)/,DEF07,Tönning,B202,B 5,1974,27.0,12.0,prestressed concrete,,1.1,2022,II,0,0,9,8.95452,54.32474
+BR-DE-039221,"B 202 / Gem. Str. ""Friedrichstädter Chaussee""/",DEF07,Tönning,B202,G,1975,27.8,20.5,prestressed concrete,,1.7,2022,II,3,0,9,8.95064,54.32471
+BR-DE-039222,B 202 / Wirtschaftsweg (BW 1-1)/,DEF07,Tönning,B202,WiWeg.,1975,6.7,16.5,reinforced concrete,,2.0,2019,II,0,0,9,8.94201,54.32465
+BR-DE-039223,B 202 / DB u. Sielzug/,DEF07,Tönning,B202,,1977,68.0,12.0,prestressed concrete,,2.2,2020,I,1,0,9,8.9376,54.32466
+BR-DE-039224,B 202 / Norderbootfahrt (BW 2-2)/,DEF07,Tönning,B202,,1976,8.4,55.2,reinforced concrete,,2.4,2022,II,0,0,9,8.92052,54.32618
+BR-DE-039225,B 202 / Sielzug XIII/(Hamco),DEF07,Tönning,B202,,1966,3.1,22.6,steel,,1.9,2019,II,1,0,9,8.90455,54.33521
+BR-DE-039226,B 5 / Alte Eider/,DEF07,Oldenswort,B5,,2005,16.2,16.2,reinforced concrete,restriction for heavy traffic,2.0,2022,I,0,0,9,8.97179,54.35591
+BR-DE-039227,B 5 / Alte Eider (Behelfsbrücke)/JSB- Janson Bridge,DEF07,Oldenswort,B5,,2025,23.6,7.0,steel,,2.0,2025,I,0,0,9,8.97179,54.35591
+BR-DE-039228,B 5 / Witzworter Sielzug/(Hamco),DEF07,Witzwort,B5,,1976,4.3,17.5,steel,,2.1,2022,II,5,0,9,9.00799,54.39017
+BR-DE-039229,B 5 / Uelvesbüller Sielzug/,DEF07,Witzwort,B5,,1977,3.9,15.2,reinforced concrete,,2.1,2019,II,2,0,9,9.00381,54.38473
+BR-DE-039230,Geh- und Radweg entl. B 5 / Uelvesbüller Sielzug/,DEF07,Witzwort,,,1989,12.4,2.5,reinforced concrete,,2.0,2019,,2,0,9,9.00381,54.38473
+BR-DE-039231,Geh- und Radweg entl. B 5 / Spitzsieler Sielzug/,DEF07,Witzwort,,,1989,12.7,2.5,reinforced concrete,,1.8,2019,,0,0,9,9.00035,54.37855
+BR-DE-039232,B 5 / Spitzsieler Sielzug/,DEF07,Witzwort,B5,,1976,4.3,11.0,reinforced concrete,,2.2,2022,II,0,0,9,9.00037,54.37858
+BR-DE-039233,"B 5 / Geh- und Radweg ""Bütteleck""/",DEF07,Koldenbüttel,B5,G+R,1987,5.1,14.5,reinforced concrete,,2.0,2021,II,11,0,9,9.0262,54.3955
+BR-DE-039234,B 202 / Ostersielzug (III. Treeneschleuse)/,DEF07,Friedrichstadt,B202,,1959,11.2,13.5,reinforced concrete,,2.4,2024,II,6,0,9,9.09023,54.37277
+BR-DE-039235,B 202 / Ostersielzug (Osterschleuse)/,DEF07,Friedrichstadt,B202,,1959,6.0,13.5,reinforced concrete,,2.3,2024,II,6,0,9,9.08956,54.37293
+BR-DE-039236,B 202 / Treene/,DEF07,Friedrichstadt,B202,,1956,35.6,12.6,prestressed concrete,,2.2,2021,V,2,0,9,9.08334,54.37484
+BR-DE-039237,B 202 / Neuer Sielzug/,DEF07,Friedrichstadt,B202,,1968,6.2,14.0,reinforced concrete,,2.1,2021,II,0,0,9,9.06932,54.38062
+BR-DE-039238,B 202 / B 5 (Bütteleck)/,DEF07,Koldenbüttel,B202,B 5,2012,26.6,12.0,reinforced concrete,restriction for heavy traffic,1.9,2023,I,11,0,9,9.02554,54.39502
+BR-DE-039239,"B 207 + DB / Gem. Str. ""Avendorf""/",DEF08,Avendorf,B207,G,1941,13.4,49.2,reinforced concrete,,2.5,2022,II,0,0,9,11.1223,54.41616
+BR-DE-039240,L 217 / B 207/,DEF08,Avendorf,L217,B 207,1962,51.6,8.5,prestressed concrete,,2.8,2021,V,8,0,9,11.13369,54.42664
+BR-DE-039241,"B 207 / Wi-Weg ""Witt""/",DEF08,Puttgarden,B207,WiWeg.,1962,8.7,14.0,reinforced concrete,,3.2,2022,II,1,0,9,11.21899,54.49119
+BR-DE-039242,L 209 / B 207/,DEF08,Burg auf Fehmarn,L209,B 207,1962,55.0,11.8,prestressed concrete,,3.0,2022,V,10,0,9,11.16959,54.44547
+BR-DE-039243,"Wi-Weg ""Niendorf"" / B 207 und DB/",DEF08,Niendorf / Burg a. Fehm.,,B 207,1961,53.4,6.5,reinforced concrete,,3.0,2021,V,0,0,9,11.1955,54.46095
+BR-DE-039244,"Wi-Weg ""Bannesdorf"" / B 207 und DB/",DEF08,Bannesdorf auf Fehmarn,,B 207,1961,56.8,6.5,reinforced concrete,,2.2,2021,V,1,0,9,11.20252,54.46958
+BR-DE-039245,K 49 (Kr. OH) / B 207 und DB (BW 132)/,DEF08,Bannesdorf auf Fehmarn,K49,B 207,1962,154.0,10.3,prestressed concrete,,3.5,2021,V,0,0,9,11.2099,54.47876
+BR-DE-039246,B 202 / Mühlenau/,DEF08,Weißenhaus,B202,,1966,7.4,14.1,reinforced concrete,,2.5,2019,II,1,0,9,10.75716,54.30077
+BR-DE-039247,"Wi-Weg ""Langer Segen"" / A 1 (BW 704)/",DEF08,Oldenburg,,A 1,1998,42.9,8.2,prestressed concrete,,2.3,2022,I,0,0,9,10.87656,54.2985
+BR-DE-039248,K 41 (Kr. OH) / A 1 (BW 705) (AS Oldenburg Nord)/,DEF08,Oldenburg i. H.,K41,A 1,1999,54.5,11.8,prestressed concrete,,2.5,2024,I,2,0,9,10.88783,54.30118
+BR-DE-039249,A 1 / L 60 (BW 2.01) (AS Jahnshof)/Rifa Puttgarden - Hamburg,DEF08,Oldenburg i. H.,A1,L 60,2005,21.0,15.3,reinforced concrete,restriction for heavy traffic,2.3,2016,II,0,0,9,10.90746,54.30872
+BR-DE-039250,A 1 / Wi-Weg (BW 2.02)/Rifa Puttgarden - Hamburg,DEF08,Oldenburg i. H.,A1,WiWeg.,2004,15.0,14.5,reinforced concrete,restriction for heavy traffic,2.2,2020,II,0,0,9,10.9128,54.31392
+BR-DE-039251,A 1 / Wildwechsel + Wi-Weg (BW 2.03)/Rifa Puttgarden - Hamburg,DEF08,Gremersdorf,A1,WiWeg.,2005,15.0,14.5,reinforced concrete,restriction for heavy traffic,2.2,2022,II,0,0,9,10.92558,54.32095
+BR-DE-039252,K 47 (Kr. OH) / A 1 (BW 2.04)/,DEF08,Gremersdorf,K47,A 1,2007,23.6,30.9,prestressed concrete,restriction for heavy traffic,3.0,2018,I,2,0,9,10.93352,54.3317
+BR-DE-039253,A 1 / Dazendorfer Au (BW 2.05)/Rifa Puttgarden - Hamburg,DEF08,Dazendorf,A1,,2008,13.0,14.5,reinforced concrete,restriction for heavy traffic,2.2,2019,I,0,0,9,10.94316,54.34168
+BR-DE-039254,A 1 / Gemeindestraße (BW 2.06)/Rifa Puttgarden - Hamburg,DEF08,Dazendorf,A1,G,2007,11.6,14.5,reinforced concrete,restriction for heavy traffic,2.3,2018,I,0,0,9,10.9474,54.34587
+BR-DE-039255,A 1 / Wildwechsel (BW 2.07)/Rifa Puttgarden - Hamburg,DEF08,Heiligenhafen,A1,,2007,10.0,14.5,reinforced concrete,restriction for heavy traffic,2.4,2018,I,3,0,9,10.95855,54.35688
+BR-DE-039256,A 1 / Äste A 1 (BW 530) (AS Heiligenhafen Mitte)/Rifa Puttgarden - Hamburg,DEF08,Heiligenhafen,A1,A 1 (Ast),2007,19.0,15.0,reinforced concrete,restriction for heavy traffic,2.2,2019,I,1,0,9,10.9636,54.36111
+BR-DE-039257,"A 1 / Gem. Str. ""G 26""/Rifa Hamburg",DEF08,Heiligenhafen,A1,G,2009,17.1,15.3,reinforced concrete,restriction for heavy traffic,2.1,2020,I,0,0,9,10.97774,54.36287
+BR-DE-039258,"A 1 / Gem. Str. ""Rosseer Weg"" (BW 532)/Rifa Hamburg",DEF08,Heiligenhafen,A1,G,2011,14.0,15.5,reinforced concrete,restriction for heavy traffic,2.2,2016,I,0,0,9,10.98507,54.36231
+BR-DE-039259,K 42 (Kr. OH) / B 207/,DEF08,Großenbrode,K42,B 207,1962,43.0,9.5,prestressed concrete,,3.0,2022,II,4,0,9,11.08732,54.37931
+BR-DE-039260,B 501 / Teschenbek (Dazendorfer Au)/,DEF08,Neukirchen,B501,,1963,11.7,9.5,reinforced concrete,,2.8,2021,II,0,0,9,11.02279,54.32989
+BR-DE-039261,"B 501 / Viehtrift ""Löhrstorf""/",DEF08,Löhrstorf,B501,,1963,4.1,9.5,reinforced concrete,,2.5,2020,II,0,0,9,11.02431,54.33243
+BR-DE-039262,"B 207 / Viehtrift ""Mittelhof""/",DEF08,Großenbrode,B207,,1963,3.8,17.4,steel,,2.8,2020,II,1,0,9,11.06917,54.37381
+BR-DE-039263,B 207 / K 42 (Kr. OH)/,DEF08,Lütjenbrode,B207,K 42,1962,43.0,14.0,prestressed concrete,,3.4,2021,II,0,0,9,11.03032,54.36441
+BR-DE-039264,B 207 / Gelände (ehem. Bahngleis)/,DEF08,Lütjenbrode,B207,,1961,43.0,14.0,prestressed concrete,,3.0,2020,II,0,0,9,11.03439,54.36512
+BR-DE-039265,"B 207 / Wi-Weg ""Voß""/",DEF08,Lütjenbrode,B207,WiWeg.,1961,4.4,14.0,reinforced concrete,,2.3,2020,II,0,0,9,11.04076,54.36669
+BR-DE-039266,"Wi-Weg ""Mittelhof"" / B 207/",DEF08,Großenbrode,,B 207,1961,36.6,6.5,reinforced concrete,,3.0,2022,V,2,1,9,11.05313,54.37002
+BR-DE-039267,G/Rw. entl. B 501 / Teschenbek (Dazendorfer Au)/,DEF08,Neukirchen,,,2002,10.4,2.5,reinforced concrete,,2.1,2020,,0,0,9,11.02247,54.32936
+BR-DE-039268,Geh- und Radweg entlang B 501 / Viehtrift/,DEF08,Löhrstorf,,,2002,10.0,2.5,reinforced concrete,,2.3,2020,,0,0,9,11.0243,54.33242
+BR-DE-039269,A 1 / B 501 (BW 533) (AS Heiligenhafen Ost)/Rifa Hamburg,DEF08,Heiligenhafen,A1,B 501,2011,25.4,15.0,reinforced concrete,,2.3,2016,I,5,0,9,11.0097,54.36274
+BR-DE-039270,B 202 (BW 53) / Testorfer Au/,DEF08,Farve,B202,,1987,5.8,15.5,reinforced concrete,,2.0,2019,II,1,0,9,10.79822,54.28942
+BR-DE-039271,Geh- u. Radweg entl. B 202 / Testorfer Au/,DEF08,Farve,,,2013,9.5,2.5,steel,,2.2,2024,,1,0,9,10.79819,54.28943
+BR-DE-039272,"A 1 / Gem. Str. ""Manhagener Weg"" (BW 406)/Rifa Puttgarden - HL",DEF08,Lensahn,A1,G,1977,8.5,14.2,reinforced concrete,,2.0,2024,III,0,0,9,10.90013,54.2076
+BR-DE-039273,L 58 / A 1(BW 407) (AS Lensahn)/,DEF08,Lensahn,L58,A 1,1977,47.6,14.8,prestressed concrete,,3.3,2022,I,4,0,9,10.9021,54.21659
+BR-DE-039274,"Gem. Str. ""Schwienkuhler Weg"" / A 1 (BW 408)/",DEF08,Lensahn,,A 1,1978,63.2,7.5,prestressed concrete,,2.3,2022,III,2,0,9,10.90198,54.22124
+BR-DE-039275,"A 1 / Gem. Str. ""Brunskruger Weg"" (BW 501)/Rifa Lübeck",DEF08,Lensahn,A1,G,1980,12.4,13.2,reinforced concrete,,2.8,2022,III,0,0,9,10.89954,54.22754
+BR-DE-039276,"A 1 / Wi-Weg ""Forstweg"" (BW 502)/Rifa Lübeck",DEF08,Damlos,A1,WiWeg.,1979,6.3,14.8,reinforced concrete,,2.2,2024,III,0,0,9,10.89286,54.23792
+BR-DE-039277,A 1 / K 39 (Kr. OH) (BW 503)/Rifa Puttgarden - HH,DEF08,Damlos,A1,K 39,1978,12.3,13.2,reinforced concrete,,2.4,2024,III,0,0,9,10.88969,54.24466
+BR-DE-039278,"Gem. Str. ""Sebenter Weg"" / A 1 (BW 504)/",DEF08,Oldenburg i. H.,,A 1,1978,40.0,10.0,prestressed concrete,,2.5,2022,II,1,0,9,10.88918,54.26082
+BR-DE-039279,"A 1 / Gem. Str. ""Sebenter Weg"" (BW 505)/Rifa Puttgarden - Lübeck",DEF08,Oldenburg i. H.,A1,G,1979,10.9,10.4,reinforced concrete,,2.4,2024,III,0,0,9,10.88816,54.26794
+BR-DE-039280,A 1 / DB (BW 506)(BEBO-Bogen)/,DEF08,Oldenburg i. H.,A1,,1979,28.3,25.1,reinforced concrete,,2.9,2015,III,0,0,9,10.88716,54.269
+BR-DE-039281,"Wi-Weg ""Lübbersdorf"" / A 1 (BW 507)/",DEF08,Oldenburg i. H.,,A 1,1980,30.8,6.0,prestressed concrete,,2.5,2024,III,2,0,9,10.8837,54.27435
+BR-DE-039282,K 59 (Kr. OH) / A 1 (BW 508)/,DEF08,Oldenburg i. H.,K59,A 1,1980,46.0,12.8,prestressed concrete,,2.5,2024,I,1,0,9,10.88197,54.2776
+BR-DE-039283,"A 1 / Geh- und Radweg ""Lübbersdorf"" (BW 509/700)/Rifa Puttgarden - HL (altes BWK)",DEF08,Oldenburg i. H.,A1,G+R,1980,5.0,10.8,reinforced concrete,,2.0,2024,III,0,0,9,10.87823,54.28234
+BR-DE-039284,A 1 / Oldenburger Graben/Rifa Puttgarden - HH,DEF08,Oldenburg i. H.,A1,,1998,14.6,32.2,reinforced concrete,,2.8,2024,III,0,0,9,10.87226,54.28963
+BR-DE-039285,K 48 (Kr. OH) / A 1 (BW 703)/,DEF08,Oldenburg i. H.,K48,A 1,1998,45.3,16.5,prestressed concrete,,2.5,2020,I,4,0,9,10.87149,54.29513
+BR-DE-039286,A 1 / B 202 (AS Oldenburg-Süd)/Rifa Puttgarden - HH,DEF08,Oldenburg i. H.,A1,B 202,1999,46.4,14.7,prestressed concrete,,2.5,2024,III,1,0,9,10.87466,54.28667
+BR-DE-039287,B 202 / Johannisbek/,DEF08,Oldenburg i. H.,B202,,1966,3.5,14.1,reinforced concrete,,1.4,2019,II,1,0,9,10.84053,54.28865
+BR-DE-039288,B 202 / Johannisbek/,DEF08,Oldenburg i. H.,B202,,1966,8.6,14.1,reinforced concrete,,2.0,2019,II,2,0,9,10.8394,54.28857
+BR-DE-039289,B 501 / Oldenburger Graben/,DEF08,Grube,B501,,1977,25.7,10.0,prestressed concrete,,2.7,2021,II,0,0,9,11.03222,54.24181
+BR-DE-039290,"B 76 ""OU Eutin"" / Amphibienwechsel (BW 8.3)/",DEF08,Eutin,B76,,1995,4.5,35.7,steel,,2.2,2020,II,0,0,9,10.62243,54.11537
+BR-DE-039291,"B 76 ""OU Eutin"" / Amphibienwechsel (BW 8.2)/",DEF08,Eutin,B76,,1995,4.5,27.7,steel,,2.4,2020,II,1,0,9,10.62907,54.11666
+BR-DE-039292,"B 76 ""OU Eutin"" / Wi-Weg ""Roever""/",DEF08,Eutin,B76,WiWeg.,1992,5.1,14.8,reinforced concrete,,2.3,2021,II,0,0,9,10.58222,54.12399
+BR-DE-039293,"L 176 / B 76 ""OU Eutin""/",DEF08,Eutin,L176,B 76,1993,25.2,11.8,prestressed concrete,,2.5,2021,I,1,0,9,10.57931,54.12628
+BR-DE-039294,"Ast der B 76 / B 76 ""OU Eutin"" (BW 1)/",DEF08,Eutin,B76,B 76,1993,27.0,13.2,prestressed concrete,,2.3,2022,II,1,0,9,10.57698,54.12826
+BR-DE-039295,"Äste der B 76 ""OU Eutin"" / Geh- u. Radweg/",DEF08,Eutin,B76,G+R,1993,3.2,12.4,reinforced concrete,,2.2,2023,II,11,0,9,10.63916,54.12012
+BR-DE-039296,"B 76 ""OU Eutin"" / DB (BW 11)/",DEF08,Eutin,B76,,1993,19.0,14.8,reinforced concrete,,2.0,2024,II,0,0,9,10.64889,54.11694
+BR-DE-039297,"B 76 ""OU Eutin"" / Wi-Weg ""Schattenhagen"" (BW 12)/",DEF08,Eutin,B76,WiWeg.,1993,15.1,14.8,reinforced concrete,,2.0,2023,II,3,1,9,10.6529,54.1165
+BR-DE-039298,"Gem. Str. ""Braaker Str."" / B 76 ""OU Eutin""/",DEF08,Eutin,,B 76,1993,25.0,9.0,prestressed concrete,,2.4,2021,,2,0,9,10.58795,54.12352
+BR-DE-039299,"L 184 / B 76 ""OU Eutin"" (BW 6)/",DEF08,Eutin,L184,B 76,1993,21.0,13.2,prestressed concrete,,2.3,2021,I,5,0,9,10.59955,54.12292
+BR-DE-039300,"Gem. Str. ""Meinsdorfer Weg"" / B 76 ""OU Eutin"" (BW8)/",DEF08,Eutin,,B 76,1993,23.7,11.2,prestressed concrete,,2.3,2020,I,1,0,9,10.61306,54.11809
+BR-DE-039301,"Gem. Str.""Braaker Mühlenweg"" / B 76 ""OU Eutin""/",DEF08,Eutin,,B 76,1994,24.0,4.5,reinforced concrete,,2.4,2021,II,0,0,9,10.60424,54.12149
+BR-DE-039302,"L 57 / B 76 ""OU Eutin"" (BW 9)/",DEF08,Eutin,L57,B 76,1993,31.1,12.2,prestressed concrete,,2.0,2020,I,19,0,9,10.63833,54.11928
+BR-DE-039303,"B 76 ""OU Eutin"" / Viehtrift ""Roever"" (BW 3)/",DEF08,Eutin,B76,,1995,3.4,20.1,steel,,2.4,2023,II,0,0,9,10.58104,54.12454
+BR-DE-039304,"B 76 ""OU Eutin"" / Lindenbruchgraben (BW 8.1)/",DEF08,Eutin,B76,,1995,5.1,34.6,steel,,2.4,2020,II,1,0,9,10.61998,54.11568
+BR-DE-039305,"B 501 / Wi-Weg ""Bentfeld""/",DEF08,Merkendorf,B501,WiWeg.,1967,6.2,17.3,reinforced concrete,,2.9,2021,II,0,0,9,10.82844,54.12558
+BR-DE-039306,K 61 (Kr. OH) / A 1 (BW 302)/,DEF08,Neustadt,K61,A 1,1967,47.6,8.5,prestressed concrete,,2.8,2024,III,3,0,9,10.78057,54.10115
+BR-DE-039307,"A 1 / Gem. Str. ""Sierhagen"" (BW 303)/Rifa Puttgarden - HH",DEF08,Neustadt,A1,G,1966,13.0,9.7,reinforced concrete,,2.8,2024,III,5,0,9,10.7816,54.105
+BR-DE-039308,"A 1 / Wi-Weg ""Jarkau"" (BW 304)/",DEF08,Neustadt,A1,WiWeg.,1966,6.2,23.0,reinforced concrete,,3.0,2024,III,1,0,9,10.79164,54.12047
+BR-DE-039309,A 1 / Viehtrift (BW 305)/,DEF08,Neustadt,A1,,1967,3.6,40.4,reinforced concrete,,2.2,2024,III,0,0,9,10.7994,54.12328
+BR-DE-039310,A 1 / Lachsau (BW 306)/,DEF08,Neustadt,A1,,1966,12.1,50.4,reinforced concrete,,2.8,2024,III,1,0,9,10.80013,54.12341
+BR-DE-039311,A 1 / DB + Wi-Weg (BW 307)/Rifa Hamburg,DEF08,Neustadt,A1,WiWeg.,1967,46.4,11.5,prestressed concrete,,2.8,2018,III,2,0,9,10.80424,54.12403
+BR-DE-039312,A 1 / Binnenwasser (BW 308)/Rifa Hamburg,DEF08,Neustadt,A1,,1967,23.8,11.4,prestressed concrete,,2.8,2024,II,1,0,9,10.81328,54.12507
+BR-DE-039313,"Gem. Str. ""Altenkrempe"" / A 1(BW 309)/",DEF08,Neustadt,,A 1,1967,60.3,11.5,prestressed concrete,,2.0,2024,I,1,0,9,10.82174,54.12651
+BR-DE-039314,B 501 / A 1 (BW 310) (AS Neustadt i. H-Pelzerhaken)/,DEF08,Altenkrempe,B501,A 1,1967,34.4,14.0,prestressed concrete,,1.9,2024,II,11,0,9,10.82588,54.12765
+BR-DE-039315,"Wi-Weg ""Logeberg"" / A 1 (BW 311)/",DEF08,Logeberg,,A 1,1967,23.0,6.0,prestressed concrete,,2.5,2024,III,1,0,9,10.83977,54.13676
+BR-DE-039316,"Gem. Str. ""Krummbek"" / A 1 (BW 312)/",DEF08,Neustadt,,A 1,1968,43.3,8.5,prestressed concrete,,2.3,2024,III,1,0,9,10.84927,54.14969
+BR-DE-039317,K 59 (Kr. OH) / A 1 (BW 401)/,DEF08,Lensahn,K59,A 1,1978,80.6,14.5,prestressed concrete,,2.8,2024,I,1,0,9,10.86768,54.16239
+BR-DE-039318,"A 1 / Gem. Str. ""Hoheliethweg"" (BW 403)/Rifa Lübeck",DEF08,Beschendorf,A1,G,1978,6.2,14.2,reinforced concrete,,2.5,2024,III,1,0,9,10.88655,54.17471
+BR-DE-039319,"A 1 / Wi-Weg ""Beschendorf"" (BW 404)/Rifa Lübeck",DEF08,Beschendorf,A1,WiWeg.,1977,6.1,14.2,reinforced concrete,,2.3,2024,III,0,0,9,10.89326,54.18312
+BR-DE-039320,A 1 / Wildwechsel (BW 404a)/Rifa Lübeck,DEF08,Beschendorf,A1,,1978,4.2,14.2,reinforced concrete,,2.2,2024,III,0,0,9,10.89624,54.19149
+BR-DE-039321,K 58 (Kr. OH) / A 1 (BW 405)/,DEF08,Lensahn,K58,A 1,1978,45.5,10.8,prestressed concrete,,2.4,2020,II,0,0,9,10.89762,54.19696
+BR-DE-039322,"B 501 / Wi-Weg ""Hospitalmühle""/",DEF08,Merkendorf,B501,WiWeg.,1967,6.2,17.8,reinforced concrete,,2.4,2021,II,0,0,9,10.83543,54.12192
+BR-DE-039323,B 501 / L 309/,DEF08,Merkendorf,B501,L 309,1968,21.5,16.0,reinforced concrete,,2.4,2021,II,4,0,9,10.84403,54.12016
+BR-DE-039324,"B 501 / Wi-Weg ""Sachau""/",DEF08,Merkendorf,B501,WiWeg.,1968,4.5,13.0,reinforced concrete,,2.5,2021,II,0,0,9,10.85466,54.1199
+BR-DE-039325,"B 501 / Wi-Weg ""Beusloe""/",DEF08,Merkendorf,B501,WiWeg.,1962,8.1,13.0,reinforced concrete,,2.4,2021,II,0,0,9,10.8744,54.1217
+BR-DE-039326,"B 501 / Wi-Weg ""Albersdorf""/",DEF08,Grömitz,B501,WiWeg.,1962,6.2,13.0,reinforced concrete,,2.0,2021,II,3,1,9,10.92455,54.1374
+BR-DE-039327,"B 501 / Wi-Weg ""Körnick""/",DEF08,Albersdorf,B501,WiWeg.,1962,6.2,13.0,reinforced concrete,,2.0,2021,II,1,0,9,10.93148,54.14469
+BR-DE-039328,"A 1 / Wi-Weg ""Luschendorf Süd"" (BW 110)/Rifa Puttgarden - HH",DEF08,Luschendorf,A1,WiWeg.,1973,15.9,15.2,reinforced concrete,,2.5,2021,I,2,0,9,10.73096,53.99967
+BR-DE-039329,L 102 / A 1 (BW 111) (AS Pansdorf)/,DEF08,Luschendorf,L102,A 1,1973,68.1,11.6,prestressed concrete,,2.9,2024,I,4,0,9,10.72913,54.0058
+BR-DE-039330,"Wi-Weg ""Luschendorf Nord"" / A 1/(BW 112)",DEF08,Luschendorf,,A 1,1974,45.8,6.5,prestressed concrete,,2.4,2024,III,2,0,9,10.72877,54.01176
+BR-DE-039331,"A 1 / Gem. Str. ""Schürsdorf"" (BW 201)/Rifa Puttgarden - HH",DEF08,Scharbeutz,A1,G,1974,10.7,14.8,reinforced concrete,,2.1,2024,III,4,0,9,10.73055,54.01854
+BR-DE-039332,"A 1 / Wi-Weg ""Schürsdorf"" (BW 202)/Rifa Puttgarden - HH",DEF08,Scharbeutz,A1,WiWeg.,1974,9.0,14.8,reinforced concrete,,1.9,2024,II,1,0,9,10.7313,54.02225
+BR-DE-039333,"A 1 / Gem. Str. ""Klingberg"" (BW 203)/Rifa Hamburg",DEF08,Scharbeutz,A1,G,1974,17.0,14.8,reinforced concrete,,2.2,2024,I,0,0,9,10.73119,54.02786
+BR-DE-039334,B 432 / A 1 (BW 204) (AS Scharbeutz)/Rifa Scharbeutz - Pönitz,DEF08,Scharbeutz,B432,A 1,1974,47.0,11.6,prestressed concrete,,3.0,2024,II,6,0,9,10.7293,54.03465
+BR-DE-039335,A 1 / B 76 (BW 207) (AS Eutin)/Rifa Puttgarden - HH,DEF08,Haffkrug,A1,B 76,1974,30.5,14.8,prestressed concrete,,2.8,2019,I,7,0,9,10.73374,54.05222
+BR-DE-039336,"A 1 / Gem. Str. ""Altona"" (BW 210)/Rifa Puttgarden - HH",DEF08,Sierksdorf,A1,G,1974,10.3,16.5,reinforced concrete,,2.3,2024,II,1,0,9,10.75332,54.06638
+BR-DE-039337,"A 1 / Wi-Weg ""Övelgönne"" (BW 211)/Rifa Puttgarden - HH",DEF08,Neustadt,A1,WiWeg.,1974,13.4,14.8,reinforced concrete,,2.0,2024,I,2,0,9,10.76618,54.08649
+BR-DE-039338,A 1 / ehem. DB (BW 212)/Rifa Hamburg,DEF08,Neustadt,A1,,1974,9.0,14.8,reinforced concrete,,2.4,2024,III,1,0,9,10.7702,54.08961
+BR-DE-039339,L 309 / A 1 (BW 301) (AS Neustadt i. H.-Mitte)/,DEF08,Neustadt,L309,A 1,1967,83.3,13.0,prestressed concrete,,3.0,2019,I,10,0,9,10.7759,54.09464
+BR-DE-039340,B 432 / Schwartautal u. ehm. DB/,DEF08,Pönitz,B432,WiWeg.,1966,178.5,14.0,prestressed concrete,,3.3,2022,V,0,0,9,10.66788,54.04272
+BR-DE-039341,B 432 / DB/,DEF08,Pönitz,B432,,1966,43.0,14.0,prestressed concrete,,2.5,2019,II,1,0,9,10.67114,54.04192
+BR-DE-039342,"B 432 / DB ""HL - Puttgarden""/",DEF08,Scharbeutz,B432,,1974,12.7,18.0,reinforced concrete,,2.5,2019,III,1,1,9,10.73452,54.03439
+BR-DE-039343,"L 309 / B 76, Süselerbaum/",DEF08,Süsel,L309,B 76,1998,26.8,12.2,reinforced concrete,,2.2,2021,I,0,0,9,10.69672,54.08099
+BR-DE-039344,"Gem. Str. ""Middelburger Weg"" / B 76/",DEF08,Süsel,,B 76,1971,58.5,9.0,prestressed concrete,,2.9,2023,II,3,0,9,10.68837,54.08662
+BR-DE-039345,"Gem. Str. ""Musenredder"" / B 76 (BW 901)/",DEF08,Süsel,,B 76,1981,21.3,4.5,reinforced concrete,,2.0,2021,III,0,0,9,10.70029,54.07853
+BR-DE-039346,"Gem. Str. ""Lehmkamper Weg"" / B 76 (BW 902)/",DEF08,Süsel,,B 76,1981,27.6,6.0,reinforced concrete,,2.4,2021,,0,0,9,10.70863,54.07307
+BR-DE-039347,"Gem. Str. ""Süseler Feld"" / B 76 (BW 903)/",DEF08,Süsel,,B 76,1981,22.2,6.0,reinforced concrete,,2.4,2021,,0,0,9,10.71397,54.06423
+BR-DE-039348,B 76 / Wirtschaftsweg (BW 904)/,DEF08,Süsel,B76,WiWeg.,1980,6.2,13.6,reinforced concrete,,2.1,2021,II,1,0,9,10.71923,54.06062
+BR-DE-039349,"Gem. Str. ""Steinredder"" / B 76 (BW 905)/",DEF08,Süsel,,B 76,1981,22.8,9.5,reinforced concrete,,1.7,2021,,2,0,9,10.72462,54.05868
+BR-DE-039350,B 76 / Waldweg (BW 10a)/,DEF08,Haffkrug,B76,G+R,1983,4.5,14.5,reinforced concrete,,1.8,2021,III,7,0,9,10.73707,54.05148
+BR-DE-039351,"B 76 / Gem. Str. ""Hamburger-Ring""/",DEF08,Scharbeutz,B76,G,1972,67.7,11.2,prestressed concrete,,2.8,2021,II,2,0,9,10.74816,54.02799
+BR-DE-039352,"Gehweg ""Lindenallee"" / B 76/",DEF08,Scharbeutz,,B 76,1984,90.0,3.0,prestressed concrete,,2.5,2021,,8,0,9,10.76174,54.02029
+BR-DE-039353,"B 76 / Wi-Weg ""Timmendorfer Strand""/",DEF08,Timmendorfer Strand,B76,WiWeg.,1960,12.1,11.5,reinforced concrete,,2.8,2021,III,0,0,9,10.76724,54.0077
+BR-DE-039354,"B 76 / Biotop ""Kohlborn""/",DEF08,Süsel,B76,,1988,45.0,16.6,prestressed concrete,,2.4,2023,II,0,0,9,10.69452,54.08247
+BR-DE-039355,B 432 / L 309/,DEF08,Pönitz,B432,L 309,2000,19.2,13.2,reinforced concrete,,2.2,2023,II,1,0,9,10.68042,54.04135
+BR-DE-039356,K 37 (Kr. OH) / A 20 (BW 3.08)/,DEF08,Krumbeck,K37,A 20,2007,53.0,10.5,prestressed concrete,,2.4,2024,I,1,0,9,10.55339,53.9108
+BR-DE-039357,A 20 / Krumbecker Bach (BW 3.10)/,DEF08,Krumbeck,A20,,2005,5.5,38.6,steel,,2.0,2024,I,0,0,9,10.55481,53.91039
+BR-DE-039358,B 76 / Geh- und Radweg/,DEF08,Niendorf (Ostsee),B76,G+R,1991,4.8,14.6,reinforced concrete,,2.5,2020,II,5,0,9,10.82505,53.99093
+BR-DE-039359,Äste der A 1 / Tremser Teich (BW 68a)/,DEF08,Bad Schwartau,A1,,1973,5.2,39.1,reinforced concrete,,2.5,2024,III,2,0,9,10.68448,53.90592
+BR-DE-039360,A 1 / L 230 (BW 69)/Rifa Hamburg,DEF08,Bad Schwartau,A1,L 230,1973,25.3,20.5,prestressed concrete,,2.0,2021,I,30,0,9,10.68832,53.90681
+BR-DE-039361,A 1 / L 309 (BW 70)/Rifa Hamburg,DEF08,Bad Schwartau,A1,L 309,1973,29.9,18.8,prestressed concrete,,1.9,2021,I,13,0,9,10.69196,53.90811
+BR-DE-039362,A 1 / DB (BW 71)/Rifa Puttgarden - HH (Überbau Nord),DEF08,Bad Schwartau,A1,,1976,167.3,16.8,prestressed concrete,,1.5,2016,I,2,0,9,10.69471,53.90912
+BR-DE-039363,"A 1 / Gem. Str. ""Elisabethstraße"" (BW 72)/Rifa Hamburg",DEF08,Bad Schwartau,A1,G,2018,8.5,18.8,reinforced concrete,,2.2,2024,I,3,0,9,10.70155,53.91266
+BR-DE-039364,A 1 / Schwartaukanal (BW 73)/,DEF08,Bad Schwartau,A1,G+R,1976,13.7,42.8,reinforced concrete,,2.7,2019,I,0,0,9,10.71611,53.91582
+BR-DE-039365,A 226 / Schwartaukanal (BW 01)/,DEF08,Bad Schwartau,A226,G+R,1975,13.4,15.0,prestressed concrete,,2.4,2019,I,0,0,9,10.71583,53.91537
+BR-DE-039366,A 226 / Schwartaukanal (BW 02)/,DEF08,Bad Schwartau,A226,Gehweg,1973,14.2,15.0,prestressed concrete,,2.8,2019,,0,0,9,10.71626,53.91634
+BR-DE-039367,A 1 / A 226 (BW 74) (AD Bad Schwartau)/,DEF08,Sereetz,A1,A 226 (Ast),1976,41.4,29.5,prestressed concrete,,3.0,2020,III,3,0,9,10.72006,53.91709
+BR-DE-039368,"A 1 / Gem. Str. ""Kaltenhöfer Straße"" (BW 75)/Rifa Hamburg",DEF08,Sereetz,A1,G,1976,28.3,16.0,reinforced concrete,,2.4,2019,I,9,0,9,10.72242,53.9185
+BR-DE-039369,A 1 / L 181 (BW 11) (AS Sereetz)/Rifa Hamburg,DEF08,Sereetz,A1,L 181,1975,29.8,17.0,prestressed concrete,,2.4,2020,I,6,0,9,10.72362,53.91954
+BR-DE-039370,"A 1 / Gem. Str. ""Schwartauer Str."" (BW 12)/Rifa Hamburg",DEF08,Sereetz,A1,G,1973,23.0,15.8,prestressed concrete,,2.4,2024,I,1,0,9,10.72561,53.92261
+BR-DE-039371,A 1 / L 290 (BW 101)/Rifa Hamburg,DEF08,Ratekau,A1,L 290,2025,27.7,15.8,reinforced concrete,,1.0,2024,I,4,0,9,10.73417,53.93428
+BR-DE-039372,"A 1 / Gem. Str. ""Ratekau"" (BW 102)/Rifa Puttgarden - HH",DEF08,Ratekau,A1,G,1973,15.2,15.2,prestressed concrete,,2.8,2024,III,1,0,9,10.7428,53.94034
+BR-DE-039373,"Wi-Weg ""Kreuzkamp"" / A 1 (BW 103)",DEF08,Ratekau,,A 1,1973,59.7,8.0,prestressed concrete,,3.0,2024,IV,3,0,9,10.74683,53.94526
+BR-DE-039374,A 1 / L 181 (BW 104)/Rifa Puttgarden - HH,DEF08,Ratekau,A1,L 181,1973,25.1,19.5,prestressed concrete,,2.5,2024,IV,6,0,9,10.74782,53.94904
+BR-DE-039375,A 1 / DB + Gem. Str. (BW 106)/Rifa Puttgarden - HH,DEF08,Ratekau,A1,G,1974,31.7,15.2,prestressed concrete,,2.9,2018,IV,2,0,9,10.74666,53.95419
+BR-DE-039376,"A 1 / Wi-Weg ""Ruppersdorf"" (BW 107)/Rifa Puttgarden - Hamburg",DEF08,Ratekau,A1,WiWeg.,1974,16.0,15.2,reinforced concrete,,2.4,2025,III,3,0,9,10.74054,53.96151
+BR-DE-039377,L 180 / A 1 (BW 109)/,DEF08,Pansdorf,L180,A 1,1973,47.0,11.0,prestressed concrete,,2.4,2024,I,2,1,9,10.7338,53.98858
+BR-DE-039378,Geh- und Radweg / B 76/,DEF08,Timmendorfer Strand,,B 76,1972,110.6,3.0,prestressed concrete,,2.4,2023,,5,0,9,10.77675,53.99228
+BR-DE-039379,B 76 / Timmendorfer Mühlengraben/,DEF08,Timmendorfer Strand,B76,,1987,8.6,38.2,reinforced concrete,,2.3,2023,II,4,0,9,10.79265,53.9889
+BR-DE-039380,"A 1 / Gehweg ""Sereetzerfeld"" (BW 13)/Rifa Hamburg",DEF08,Ratekau,A1,G+R,2019,5.3,19.6,steel,,2.0,2024,I,2,0,9,10.7272,53.92733
+BR-DE-039381,B 76 / Aalbek/,DEF08,Niendorf (Ostsee),B76,,2018,15.4,13.3,reinforced concrete,,1.2,2023,I,13,0,9,10.81542,53.99136
+BR-DE-039382,"Gem. Str. ""Bahnhofstraße"" / B 76/",DEF08,Timmendorfer Strand,,B 76,2021,21.2,10.5,composite steel and concrete,,1.5,2022,I,3,0,9,10.76606,53.99527
+BR-DE-039383,B 76 / L 181/,DEF08,Timmendorfer Strand,B76,L 181,2020,23.2,12.1,composite steel and concrete,,1.2,2020,I,8,0,9,10.77296,53.99262
+BR-DE-039384,Gemeindestraße / A 23 (BW 407)/,DEF09,Sparrieshoop,,A 23,1981,45.8,9.0,prestressed concrete,,2.0,2019,III,2,0,9,9.68533,53.80136
+BR-DE-039385,L 288 / A 23 (BW 408)/,DEF09,Klein Offenseth,L288,A 23,1979,52.1,12.0,prestressed concrete,,2.4,2019,I,6,0,9,9.67597,53.80689
+BR-DE-039386,Geh- und Radweg entlang B 4 / Krückau/,DEF09,Heidkaten,,,1961,8.3,2.5,reinforced concrete,,2.2,2020,,4,0,9,9.87852,53.80399
+BR-DE-039387,B 4 / Krückau/,DEF09,Heidkaten,B4,,1964,8.2,11.5,reinforced concrete,,2.3,2023,II,4,0,9,9.87852,53.80399
+BR-DE-039388,B 431 / Radweg/,DEF09,Groß Nordende,B431,Radweg,1967,3.5,10.6,reinforced concrete,,2.7,2022,II,7,0,9,9.64758,53.70894
+BR-DE-039389,B 431 / Geh- und Radweg/,DEF09,Elmshorn,B431,G+R,1983,3.5,12.0,reinforced concrete,,2.3,2022,II,2,0,9,9.6471,53.73443
+BR-DE-039390,B 431 / Krückau/,DEF09,Elmshorn,B431,,1961,18.0,15.3,prestressed concrete,,2.9,2019,II,21,0,9,9.65772,53.75352
+BR-DE-039391,B 431 / Hauptwettern/,DEF09,Raa-Besenbek,B431,,1967,14.5,14.8,reinforced concrete,,1.9,2019,II,4,0,9,9.60683,53.74279
+BR-DE-039392,"Wi-Weg ""Rantzau"" / A 23 (BW 303)/",DEF09,Kummerfeld,,A 23,1974,51.0,7.0,prestressed concrete,,2.5,2019,V,4,0,9,9.77652,53.69886
+BR-DE-039393,A 23 / Bilsbek (BW 304)/,DEF09,Kummerfeld,A23,,1973,6.2,35.0,reinforced concrete,,2.2,2019,III,9,0,9,9.77524,53.70059
+BR-DE-039394,L 110 / A 23 (BW 308)/,DEF09,Kummerfeld,L110,A 23,1974,48.0,13.2,prestressed concrete,,2.2,2019,I,17,0,9,9.75564,53.71685
+BR-DE-039395,"Wi-Weg ""Asperhorner Weg"" / A 23 (BW 307)/",DEF09,Kummerfeld,,A 23,1974,48.9,7.0,prestressed concrete,,2.4,2019,II,6,1,9,9.76062,53.71418
+BR-DE-039396,"Wi-Weg ""Seeth"" / A 23 (BW 309)/",DEF09,Seeth,,A 23,1973,47.5,7.0,prestressed concrete,,2.8,2019,III,2,0,9,9.72869,53.72819
+BR-DE-039397,A 23 / Ekholter Au + Viehtrift (BW 310)/Rifa Heide - HH,DEF09,Ekholt,A23,,1973,8.6,14.8,reinforced concrete,,2.8,2019,III,4,0,9,9.71673,53.73799
+BR-DE-039398,B 431 / A 23 (BW 312) (AS Elmshorn)/,DEF09,Elmshorn,B431,A 23,1978,72.3,16.2,prestressed concrete,,2.8,2019,I,13,0,9,9.71269,53.74403
+BR-DE-039399,K 10 (Kr. Pinneberg) / A 23 (BW 401)/,DEF09,Kölln-Reisiek,K10,A 23,1981,44.2,13.0,prestressed concrete,,2.0,2019,II,2,0,9,9.70878,53.75619
+BR-DE-039400,A 23 / Krückau + 2 Wi-Wege (BW 402)/Rifa Heide - HH,DEF09,Elmshorn,A23,WiWeg.,1977,24.4,14.8,prestressed concrete,,2.4,2019,IV,2,0,9,9.70756,53.7665
+BR-DE-039401,L 75 / A 23 (BW 403)/,DEF09,Elmshorn,L75,A 23,1981,42.8,12.8,prestressed concrete,,2.4,2019,I,6,0,9,9.70594,53.77772
+BR-DE-039402,A 23 / Offenau (BW 405)/Rifa Heide - HH,DEF09,Elmshorn,A23,,1979,9.9,14.8,reinforced concrete,,2.4,2019,III,1,0,9,9.70214,53.78605
+BR-DE-039403,L 113 / A 23 (BW 406)/,DEF09,Sparrieshoop,L113,A 23,1979,51.2,11.8,prestressed concrete,,2.0,2019,I,2,0,9,9.69335,53.79553
+BR-DE-039404,"Wi-Weg ""Syltkuhlen"" / A 7 (BW 106)/",DEF09,Hasloh,,A 7,1968,73.1,6.0,prestressed concrete,,1.9,2023,III,1,0,9,9.94261,53.70282
+BR-DE-039405,"Gem. Str. ""Harksheider Weg"" / A 7 (BW 107)/",DEF09,Quickborn,,A 7,1968,44.2,9.1,prestressed concrete,,2.0,2023,II,2,0,9,9.9396,53.72493
+BR-DE-039406,A 7 / Gronau (BW 108)/,DEF09,Quickborn,A7,,1967,5.1,41.0,reinforced concrete,,1.0,2017,III,6,0,9,9.94264,53.7328
+BR-DE-039407,"Gem. Str. ""Ulzburger Landstr."" / A 7 (BW 109)/",DEF09,Quickborn,,A 7,1967,91.0,6.5,prestressed concrete,,1.9,2023,III,5,0,9,9.94524,53.73811
+BR-DE-039408,L 76 / A 7 (BW 110) (AS Quickborn)/,DEF09,Quickborn,L76,A 7,1968,47.2,17.3,prestressed concrete,,2.2,2023,I,11,0,9,9.94789,53.74415
+BR-DE-039409,Radweg entlang B 4 / Pinnau/,DEF09,Quickborn,,,1961,12.5,2.5,reinforced concrete,,2.4,2020,,1,0,9,9.88637,53.74742
+BR-DE-039410,B 4 / Pinnau/,DEF09,Ouickborn,B4,,1999,12.8,9.5,reinforced concrete,,2.3,2023,III,1,0,9,9.88637,53.74742
+BR-DE-039411,A 23 / Düpenau (BW 1)/,DEF09,Rellingen,A23,,1963,5.5,27.5,reinforced concrete,,3.0,2019,III,4,0,9,9.8276,53.64694
+BR-DE-039412,Ast der A 23 / Mühlenau (BW 4) (AS Pinnberg Süd)/,DEF09,Rellingen,A23,,1962,11.4,10.5,reinforced concrete,,2.7,2019,III,14,0,9,9.82586,53.64908
+BR-DE-039413,"Gem. Str. ""Thesdorfer Straße"" / A 23 (BW 2)/",DEF09,Rellingen,,A 23,1964,28.8,11.2,prestressed concrete,,2.4,2019,V,12,0,9,9.82392,53.64906
+BR-DE-039414,A 23 / Mühlenau (BW 3)/Rifa Heide - HH,DEF09,Rellingen,A23,,1963,13.7,15.0,reinforced concrete,,2.9,2019,III,7,0,9,9.82276,53.65014
+BR-DE-039415,"Gehweg ""Ehmschen"" / A 23 (BW 12)/",DEF09,Rellingen,,A 23,1964,72.5,3.0,prestressed concrete,,2.5,2019,V,11,0,9,9.82157,53.65235
+BR-DE-039416,L 106 / A 23 (BW 6) (AS Pinneberg-Mitte)/,DEF09,Rellingen,L106,A 23,1964,57.5,14.6,prestressed concrete,,2.4,2019,V,22,0,9,9.82117,53.65499
+BR-DE-039417,A 23 / Tangstedter Straße (BW 7)/Rifa Heide - HH,DEF09,Pinneberg,A23,G,1963,31.4,13.8,reinforced concrete,,2.9,2022,III,6,0,9,9.81896,53.66178
+BR-DE-039418,A 23 / Pinnau + Geh- und Radweg (BW 8)/,DEF09,Pinneberg,A23,G+R,1966,18.5,27.5,reinforced concrete,,2.4,2019,III,1,0,9,9.81301,53.66673
+BR-DE-039419,"Gem. Str. ""Haidkamp"" / A 23 (BW 9)/",DEF09,Pinneberg,,A 23,1965,54.1,9.0,prestressed concrete,,2.4,2019,V,4,0,9,9.80529,53.67236
+BR-DE-039420,L 76 / A 23 (BW 10) (AS Pinneberg-Nord)/,DEF09,Pinneberg,L76,A 23,1965,57.5,12.0,prestressed concrete,,2.4,2019,V,13,0,9,9.7974,53.67858
+BR-DE-039421,K 21 (Kr. Pinneberg) / A 23 (BW 14)/,DEF09,Pinneberg,K21,A 23,1967,31.2,11.5,prestressed concrete,,2.9,2019,I,6,0,9,9.79315,53.68237
+BR-DE-039422,"Gem. Str. ""Prisdorfer Straße"" / A 23 (BW 301)/",DEF09,Kummerfeld,,A 23,1974,48.0,10.8,prestressed concrete,,2.4,2019,V,2,1,9,9.78626,53.6886
+BR-DE-039423,"Wi-Weg ""Ophof"" / A 23 (BW 302)/",DEF09,Kummerfeld,,A 23,1973,52.0,6.5,prestressed concrete,,2.0,2019,V,4,0,9,9.78085,53.69379
+BR-DE-039424,B 431 / Holmau/,DEF09,Holm,B431,,1966,4.8,15.0,reinforced concrete,,2.3,2019,II,2,0,9,9.67081,53.63692
+BR-DE-039425,"B 431 / Pinnau (""Klappbrücke Uetersen"")/Vorlandbrücke Süd",DEF09,Uetersen,B431,,1951,14.0,11.2,prestressed concrete,restriction for heavy traffic,3.3,2022,III,16,0,9,9.67712,53.67824
+BR-DE-039427,Wi-Weg entlang A 23 / Düpenau/,DEF09,Pinneberg,,,1998,6.0,4.2,reinforced concrete,,1.8,2021,III,5,0,9,9.82775,53.64686
+BR-DE-039431,"Gehweg ""Schwanenstraße"" / A 23 (BW 101)/",DEF09,Krupunder,,A 23,1963,69.4,3.1,prestressed concrete,,2.5,2019,V,3,0,9,9.87766,53.62726
+BR-DE-039432,K 5 (Kr. Pinneberg) / A 23 (BW 102) (AS Krupunder)/,DEF09,Rellingen,K5,A 23,1984,58.5,15.2,prestressed concrete,,2.5,2019,I,11,1,9,9.87066,53.62876
+BR-DE-039433,"Geh- u. Radweg ""Laubenstraße"" / A 23 (BW 103)/",DEF09,Rellingen,,A 23,1985,45.6,3.0,prestressed concrete,,2.2,2019,,3,0,9,9.85086,53.63515
+BR-DE-039434,L 104 / A 23 (BW 104) (AS Halstenbek/Rellingen)/,DEF09,Halstenbek,L104,A 23,1983,66.2,14.0,prestressed concrete,,2.4,2019,I,3,0,9,9.8387,53.63997
+BR-DE-039435,A 23 + Zufahrt / Rad- und Gehweg (BW 13/105)/Abschnitt II - Brücke A 23,DEF09,Rellingen,A23,G+R,1983,5.0,9.5,reinforced concrete,,2.8,2019,III,8,0,9,9.83664,53.64109
+BR-DE-039436,Geh- und Radweg entlang B 4 / Mühlenau/,DEF09,Bönningstedt,,,1964,13.0,2.5,reinforced concrete,,2.8,2020,,2,0,9,9.90733,53.6527
+BR-DE-039437,"Gehweg ""Hallstraße/Hauptstraße"" / A 23 (BW 103a)/",DEF09,Rellingen,,A 23,1987,47.8,3.0,prestressed concrete,,2.5,2019,,4,1,9,9.84169,53.63873
+BR-DE-039438,A 7 / Vorfluter Rugenwedelsau (BW101)/Rifa FL-HH,DEF09,Bönningstedt,A7,,2016,9.7,17.6,reinforced concrete,,1.0,2017,I,7,1,9,9.93282,53.65914
+BR-DE-039439,B 4 / Mühlenau/,DEF09,Bönningstedt,B4,,1935,5.2,11.0,reinforced concrete,,3.0,2020,III,2,0,9,9.90733,53.6527
+BR-DE-039440,K 5 (Kr. Pinneberg) / A 7 (BW102)/,DEF09,Bönningstedt,K5,A 7,2016,59.6,11.8,reinforced concrete,,1.5,2022,I,5,0,9,9.93419,53.66164
+BR-DE-039441,B 431 / Wedeler Au/,DEF09,Wedel,B431,,1993,8.2,16.6,reinforced concrete,,2.0,2016,II,14,0,9,9.70126,53.58201
+BR-DE-039442,B 502 / Schönberger Au/,DEF0A,Schönberg,B502,,1980,4.9,17.3,reinforced concrete,,2.4,2019,II,0,0,9,10.368,54.40168
+BR-DE-039443,B 502 / Hagener Au/,DEF0A,Lutterbek,B502,,1964,7.1,34.8,reinforced concrete,,2.5,2019,II,0,0,9,10.27991,54.38966
+BR-DE-039444,"B 502 / Wi-Weg ""Lutterbek""/",DEF0A,Lutterbek,B502,WiWeg.,1964,13.2,14.0,reinforced concrete,,2.3,2019,II,1,0,9,10.28163,54.39079
+BR-DE-039445,Geh- und Radweg / B 502 (BW 11)/,DEF0A,Schönkirchen,,B 502,1996,44.6,3.0,prestressed concrete,,2.0,2022,,3,0,9,10.20497,54.33696
+BR-DE-039446,Gem. Str. / B 502 (BW 13) (AS Schönkirchen)/,DEF0A,Schönkirchen,,B 502,1997,48.8,11.0,prestressed concrete,,2.5,2022,I,2,0,9,10.20932,54.34121
+BR-DE-039447,"Gem. Str. ""Dorfstraße"" / B 502 (BW 14)/",DEF0A,Schönkirchen,,B 502,1997,37.9,12.8,prestressed concrete,,2.2,2022,I,0,0,9,10.21141,54.34442
+BR-DE-039448,Geh- und Radweg / B 502 (BW 15)/,DEF0A,Mönkeberg,,B 502,1998,56.9,3.0,prestressed concrete,,1.6,2022,,2,0,9,10.20926,54.35021
+BR-DE-039449,"B 502 / Wildwechsel ""Mönkeberg"" (BW 15a)/",DEF0A,Mönkeberg,B502,,1998,7.6,31.2,reinforced concrete,,1.1,2022,II,0,0,9,10.20794,54.35172
+BR-DE-039450,K 24 (Kr. Plön) / B 502 (BW 24) (AS Laboe)/,DEF0A,Brodersdorf,K24,B 502,2002,30.0,16.0,prestressed concrete,,2.2,2022,I,16,0,9,10.25385,54.38042
+BR-DE-039451,B 502 / Graben 1.2 (BW 27)/,DEF0A,Neuheikendorf,B502,,2002,6.8,14.7,reinforced concrete,,1.1,2022,II,1,0,9,10.24673,54.37748
+BR-DE-039452,"Gem. Str. ""Zubringer Heikendorf"" / B 502 (BW 22)/",DEF0A,Heikendorf,,B 502,2000,28.1,12.8,prestressed concrete,,2.3,2022,I,2,0,9,10.22585,54.36958
+BR-DE-039453,"Wi-Weg ""Silberturmer Weg"" / B 502 (BW 23)/",DEF0A,Heikendorf,,B 502,2000,25.5,6.0,prestressed concrete,,1.9,2022,,2,1,9,10.23618,54.37328
+BR-DE-039454,K 52 (Kr. Plön) / B 502 (AS Heikendorf)/BW 16,DEF0A,Heikendorf,K52,B 502,1999,41.8,16.2,prestressed concrete,,2.3,2022,I,0,0,9,10.20696,54.35942
+BR-DE-039455,B 502 / Wildpfad u. Mühlenbach (BW 25)/,DEF0A,Heikendorf,B502,,1999,8.1,21.0,reinforced concrete,,2.0,2022,II,0,0,9,10.21382,54.36458
+BR-DE-039456,"Wi-Weg ""Schulredder"" / B 502/",DEF0A,Heikendorf,,B 502,1999,24.3,6.0,reinforced concrete,,1.9,2022,II,1,0,9,10.21641,54.36596
+BR-DE-039457,B 502 / Graben 1.3 (BW 26)/,DEF0A,Brodersdorf,B502,,2002,8.4,20.6,steel,,2.3,2019,II,2,0,9,10.26061,54.38308
+BR-DE-039458,L 49 u. L 307 / B 404/,DEF0A,Klein Barkau,L307,B 404,1988,38.1,14.2,prestressed concrete,,2.5,2022,I,1,0,9,10.14628,54.22352
+BR-DE-039459,B 202 / Schwentine/,DEF0A,Raisdorf,B202,G+R,1984,24.3,14.5,prestressed concrete,,1.8,2025,II,5,0,9,10.26563,54.28079
+BR-DE-039460,Geh- u. Radweg entl. B 202 / Schwentine/,DEF0A,Raisdorf,,G+R,1973,24.0,2.5,prestressed concrete,,1.3,2025,,5,0,9,10.26563,54.28079
+BR-DE-039461,"B 76 / Gem. Str. ""Klosterweg""/",DEF0A,Schwentinental,B76,G,1978,14.4,42.0,reinforced concrete,,2.0,2019,I,7,0,9,10.19486,54.29668
+BR-DE-039462,B 76 / L 52/Rifa Kiel - Plön,DEF0A,Schwentinental,B76,L 52,1981,19.8,15.6,reinforced concrete,,1.9,2019,I,10,0,9,10.20831,54.29138
+BR-DE-039463,"Gem. Str. ""Klausdorfer Str."" / B 76/",DEF0A,Raisdorf,,B 76,1982,60.8,13.0,prestressed concrete,,2.0,2019,I,20,0,9,10.2273,54.28846
+BR-DE-039464,"Gem. Str. ""Fernsichtweg"" / B 76/",DEF0A,Raisdorf,,B 76,1983,39.9,16.2,prestressed concrete,,2.4,2019,I,12,0,9,10.23458,54.28602
+BR-DE-039465,"Geh- und Radweg ""Rathaus"" / B 76/",DEF0A,Raisdorf,,B 76,1983,35.0,4.0,prestressed concrete,,2.3,2019,,7,0,9,10.23976,54.28359
+BR-DE-039466,"Gehweg ""Bahnhof"" / B 76 u. DB/",DEF0A,Raisdorf,,B 76,1982,91.6,3.0,prestressed concrete,,2.2,2019,,4,0,9,10.24347,54.28157
+BR-DE-039467,B 76 / B 202/,DEF0A,Raisdorf,B76,B 202,1960,21.3,20.6,reinforced concrete,,1.8,2022,I,36,0,9,10.24712,54.27925
+BR-DE-039468,"B 76 / Geh- und Radweg ""Rosenheim""/",DEF0A,Raisdorf,B76,G+R,2018,6.3,21.7,reinforced concrete,,2.5,2023,I,2,0,9,10.24907,54.27784
+BR-DE-039469,"B 202 / Geh- und Radweg ""Dütschfeldredder""/",DEF0A,Raisdorf,B202,G+R,1995,3.5,19.4,reinforced concrete,,2.4,2019,II,29,0,9,10.24901,54.2799
+BR-DE-039470,B 202 / L 211 (Rastorfer Kreuz)/,DEF0A,Rastorf,B202,L 211,1996,24.4,25.1,prestressed concrete,,1.8,2025,II,2,0,9,10.30241,54.27708
+BR-DE-039471,"B 76 / Ast der B 76 (BW 3) ""Weinberg""/",DEF0A,Preetz,B76,B 76 (Ast),2001,15.7,15.8,reinforced concrete,restriction for heavy traffic,2.2,2022,II,6,1,9,10.27666,54.24894
+BR-DE-039472,B 76 / Schwentine (Schwentinebrücke Preetz) (BW 5)/,DEF0A,Preetz,B76,Forstw.,2003,296.0,11.5,composite steel and concrete,,2.2,2019,II,4,0,9,10.28508,54.24803
+BR-DE-039473,"B 76 / Gem. Str. ""Wakendorfer Straße"" (BW 6)/",DEF0A,Preetz,B76,G,2001,20.0,16.0,reinforced concrete,,2.0,2022,II,13,0,9,10.28998,54.24891
+BR-DE-039474,"Ast der B 76 ""Abfahrt Bredeneek"" / Graben (BW 7)/",DEF0A,Preetz,B76,,2000,3.7,26.2,steel,,2.0,2022,II,17,0,9,10.29147,54.24922
+BR-DE-039475,"Gem. Str. ""Moorweg"" / B 76/",DEF0A,Preetz,,B 76,2001,18.6,8.5,reinforced concrete,,2.0,2022,,0,0,9,10.29486,54.24799
+BR-DE-039476,"Gem. Str. ""Rethwischer Weg"" / B 76/",DEF0A,Preetz,,B 76,2001,18.9,11.2,reinforced concrete,,2.2,2022,I,2,0,9,10.30337,54.24484
+BR-DE-039477,"B 76 / Graben ""Lehmkuhlen"" (BW 10)/",DEF0A,Preetz,B76,,2001,13.7,16.2,reinforced concrete,,1.8,2022,II,1,0,9,10.31367,54.23853
+BR-DE-039478,"B 202 / Gehweg ""Bellin""/",DEF0A,Bellin,B202,Gehweg,1975,3.1,14.7,steel,,2.2,2019,II,1,0,9,10.47529,54.28276
+BR-DE-039479,"B 430 / Kossau/""Schönweide""",DEF0A,Schönweide,B430,,1864,4.8,10.5,stone,,2.4,2019,II,0,0,9,10.49834,54.22115
+BR-DE-039480,"Gem. Str. ""Falkendorfer Weg"" / B 76 (BW 11)/",DEF0A,Falkendorf,,B 76,2002,19.0,10.2,reinforced concrete,,2.3,2022,,1,0,9,10.33423,54.22979
+BR-DE-039481,"B 76 / Wildwechsel ""Sophienhof"" (BW 11.1)/",DEF0A,Sophienhof,B76,,2001,8.6,11.0,reinforced concrete,,2.0,2022,II,2,0,9,10.34904,54.2165
+BR-DE-039482,B 76 / Geh- und Radweg (BW 12)/,DEF0A,Preetz,B76,G+R,2000,3.5,13.8,reinforced concrete,,2.0,2022,II,8,0,9,10.34898,54.21358
+BR-DE-039483,"B 76 / K 53 (Kr. Plön) ""Trenter Weg"" (BW 13)/",DEF0A,Trent,B76,K 53,2001,14.2,13.4,reinforced concrete,restriction for heavy traffic,2.3,2022,II,4,0,9,10.34239,54.20793
+BR-DE-039484,"B 76 / Graben ""Sophienhof"" (BW 14)/",DEF0A,Schellhorn,B76,,2004,4.6,23.0,steel,,1.7,2019,II,0,0,9,10.34309,54.20463
+BR-DE-039485,Geh- und Radweg entlang B 430 / Kossau/,DEF0A,Schönweide,,,2000,12.0,2.5,timber,,2.1,2024,,0,0,9,10.49789,54.22064
+BR-DE-039486,B 202 / B 430 (AS Lütjenburg-Mitte)/,DEF0A,Lütjenburg,B202,B 430,1961,39.9,17.2,prestressed concrete,,2.3,2025,II,10,0,9,10.58363,54.2881
+BR-DE-039487,Geh- und Radweg / B 202/,DEF0A,Lütjenburg,,B 202,1966,38.0,3.0,reinforced concrete,,2.2,2019,,0,0,9,10.59559,54.29034
+BR-DE-039488,B 202 / Kossau/,DEF0A,Lütjenburg,B202,,1963,13.2,27.9,reinforced concrete,,2.3,2021,II,1,0,9,10.60316,54.29055
+BR-DE-039489,B 202 / Schmiedeau/,DEF0A,Futterkamp,B202,,2003,3.0,13.6,steel,,2.2,2025,II,0,0,9,10.64617,54.28676
+BR-DE-039490,B 202 / Mühlenau/,DEF0A,Futterkamp,B202,,2003,2.8,16.0,steel,,2.0,2021,II,1,0,9,10.64964,54.28549
+BR-DE-039491,B 430 / Kossau (Rantzau I)/,DEF0A,Rantzau,B430,,1864,6.3,10.5,stone,,2.1,2022,II,3,0,9,10.51388,54.23352
+BR-DE-039492,B 430 / Kossau (Rantzau II)/,DEF0A,Rantzau,B430,,1975,6.0,17.8,reinforced concrete,,2.5,2025,II,1,0,9,10.51572,54.23562
+BR-DE-039493,B 430 / Vogelsdorfer Au/,DEF0A,Lütjenburg,B430,,1984,3.1,29.3,reinforced concrete,,2.5,2025,II,1,0,9,10.58053,54.28413
+BR-DE-039494,"B 202 / Geh- und Radweg ""Seekrug""/",DEF0A,Gottesgabe,B202,G+R,1995,3.6,21.2,reinforced concrete,,2.0,2022,II,14,0,9,10.51634,54.29275
+BR-DE-039495,Geh- und Radweg entlang B 430 / Kossau/,DEF0A,Rantzau,,,2001,15.0,2.5,reinforced concrete,,1.8,2021,,3,0,9,10.51388,54.23352
+BR-DE-039496,"Gem. Str. ""Bocksberg"" / A 21/",DEF0A,Stolpe,,A 21,1972,57.1,6.5,prestressed concrete,,2.3,2019,III,0,0,9,10.21515,54.13423
+BR-DE-039497,Gem. Str. / A 21/,DEF0A,Stolpe,,A 21,1972,34.2,10.2,prestressed concrete,,2.1,2019,II,2,0,9,10.21656,54.13083
+BR-DE-039498,"A 21 / Gem. Str. ""Pflegeheimweg""/Rifa Segeberg - Kiel",DEF0A,Wankendorf,A21,G,1971,11.3,16.2,reinforced concrete,,1.9,2019,III,2,0,9,10.21862,54.12365
+BR-DE-039499,K 14 (Kr. Plön) / A 21/Brunnenweg,DEF0A,Wankendorf,K14,A 21,1972,37.8,9.2,prestressed concrete,,3.0,2019,II,0,0,9,10.2146,54.11112
+BR-DE-039500,"Gem. Str. ""Perdöler Weg"" / A 21/",DEF0A,Wankendorf,,A 21,1972,37.8,8.8,prestressed concrete,,2.3,2019,III,0,0,9,10.21454,54.11097
+BR-DE-039501,Ast der A 21 / A 21 (AS Wankendorf)/,DEF0A,Wankendorf,A21,A 21,1972,60.4,11.5,prestressed concrete,,2.7,2019,II,0,0,9,10.21803,54.12051
+BR-DE-039502,A 21 / K 43 (Kr. Plön)/,DEF0A,Wankendorf,A21,K 43,1972,124.0,29.0,prestressed concrete,,2.2,2019,III,0,0,9,10.21287,54.10372
+BR-DE-039504,A 21 / Nettelau (BW 05)/,DEF0A,Nettelsee,A21,,2015,5.8,37.1,reinforced concrete,,1.3,2020,I,0,0,9,10.20356,54.16249
+BR-DE-039505,A 21 / Nettelau (BW 07)/,DEF0A,Nettelsee,A21,,2015,7.4,58.5,reinforced concrete,,2.0,2020,I,0,0,9,10.2034,54.15778
+BR-DE-039506,A 21 / Wildwechsel (BW 08)/,DEF0A,Stolpe,A21,,2013,52.6,36.1,reinforced concrete,restriction for heavy traffic,1.9,2023,I,0,0,9,10.20969,54.14495
+BR-DE-039507,L 49 + L 67 / A 21 (BW 12)/,DEF0A,Nettelsee,L49,A 21,2014,53.5,12.3,steel,,2.0,2020,I,5,0,9,10.2041,54.16445
+BR-DE-039508,"A 21 / Gem. Str. ""Drögenkuhlen""/Rifa SE - KI",DEF0A,Wankendorf,A21,G,2018,14.0,14.8,prestressed concrete,,2.0,2023,I,1,0,9,10.21296,54.09978
+BR-DE-039509,"B 430 / Schwentine ""Plön-Spitzenort""/",DEF0A,Plön,B430,,1974,10.0,13.4,reinforced concrete,,2.2,2019,II,1,0,9,10.39806,54.14774
+BR-DE-039510,Geh- und Radweg entl. B 430 / Kunstau/,DEF0A,Plön,,,1966,12.0,2.5,reinforced concrete,,1.8,2019,,2,0,9,10.40162,54.15051
+BR-DE-039511,B 430 / Kunstau/,DEF0A,Plön,B430,,1984,2.9,11.8,reinforced concrete,,2.8,2019,II,2,0,9,10.40162,54.15051
+BR-DE-039512,B 430 / Stadtgraben/,DEF0A,Plön,B430,,1978,4.4,22.8,reinforced concrete,,2.5,2019,III,10,0,9,10.41329,54.15891
+BR-DE-039513,"B 76 / Radweg ""Bösdorf""/",DEF0A,Plön,B76,G+R,1989,3.5,14.5,reinforced concrete,,2.4,2019,II,12,0,9,10.47709,54.14132
+BR-DE-039514,B 76 / Klinkerteich/,DEF0A,Plön,B76,,1979,109.5,18.0,prestressed concrete,,2.2,2020,V,2,0,9,10.42276,54.16206
+BR-DE-039515,B 76 / Schwanensee/Radweg,DEF0A,Plön,B76,G+R,1979,192.5,21.2,prestressed concrete,,2.5,2020,V,7,0,9,10.41501,54.16084
+BR-DE-039516,B 76 / Trammer Au/,DEF0A,Plön,B76,,1979,2.7,23.8,steel,,2.2,2019,II,0,0,9,10.39258,54.16969
+BR-DE-039517,"B 76 / Geh- und Radweg ""Appelwarder""/",DEF0A,Plön,B76,G+R,1976,4.8,23.9,steel,,2.0,2022,II,1,0,9,10.403,54.16272
+BR-DE-039518,"B 76 / Geh- und Radweg ""Aldi""/",DEF0A,Plön,B76,G+R,1976,4.0,21.2,reinforced concrete,,2.3,2022,III,17,0,9,10.42694,54.16209
+BR-DE-039519,B 76 / Geh- u. Radweg u. DB u. Gem. Str./Geh- und Radwegbereich,DEF0A,Plön,B76,G+R,1974,34.3,21.2,composite steel and concrete,restriction for heavy traffic,1.8,2019,I,17,0,9,10.42809,54.1619
+BR-DE-039520,Geh- u. Radweg. entlang B 76 / DB + Gem. Str./,DEF0A,Plön,,G,1986,46.0,3.0,prestressed concrete,,2.0,2022,,16,0,9,10.42824,54.16187
+BR-DE-039521,"B 76 / Geh- und Radweg ""Wilhelm-Str."" (Plön AOK)/",DEF0A,Plön,B76,G+R,1973,4.0,20.8,reinforced concrete,,2.2,2022,III,2,0,9,10.42912,54.16162
+BR-DE-039522,"B 76 / Geh- und Radweg ""Hotel Touristik""/",DEF0A,Plön,B76,G+R,1975,4.5,15.5,reinforced concrete,,2.2,2022,II,11,0,9,10.43232,54.15971
+BR-DE-039523,"B 76 / Schwentine bei ""Fegetasche""/",DEF0A,Plön,B76,Gehweg,1956,15.9,14.4,prestressed concrete,,2.8,2022,V,1,0,9,10.4496,54.15366
+BR-DE-039524,B 76 / Stadtsee/,DEF0A,Plön,B76,G+R,1979,380.7,12.0,prestressed concrete,,2.0,2023,V,1,0,9,10.40826,54.16031
+BR-DE-039525,B 76 / Kleiner Plöner See/,DEF0A,Plön,B76,,1976,102.0,12.0,steel,,2.2,2023,II,0,0,9,10.40418,54.16205
+BR-DE-039526,B 430 / Schwale/,DEF0A,Gr. Kummerfeld,B430,,1972,3.9,15.9,steel,,2.2,2019,II,2,0,9,10.12096,54.06026
+BR-DE-039527,"A 21 / Gem. Str. ""Schönbökener Weg""/",DEF0A,Bornhöved,A21,G,1971,19.4,29.0,reinforced concrete,,2.0,2019,III,0,0,9,10.21366,54.08872
+BR-DE-039528,"Wi-Weg ""Stegetkoppel"" / A 21/",DEF0A,Bornhöved,,A 21,1972,61.5,6.5,prestressed concrete,,1.9,2019,III,1,0,9,10.21469,54.07781
+BR-DE-039529,"B 203 / Wi-Weg ""Franke""/",DEF0B,Karby,B203,WiWeg.,1972,11.8,11.0,reinforced concrete,,2.2,2023,II,0,0,9,9.9678,54.61364
+BR-DE-039530,"B 203 / Geh- und Radweg ""Karby""/",DEF0B,Karby,B203,G+R,1975,5.1,11.0,reinforced concrete,,2.5,2020,II,0,0,9,9.96568,54.62578
+BR-DE-039531,"Gem. Str. ""Böhnrüher Weg"" / B 203/",DEF0B,Barkelsby,,B 203,1985,21.5,11.5,prestressed concrete,,1.8,2020,I,1,0,9,9.84756,54.49976
+BR-DE-039532,B 203 / Viehtrift/,DEF0B,Barkelsby,B203,,1961,4.6,13.5,reinforced concrete,,2.0,2020,II,3,0,9,9.85275,54.50351
+BR-DE-039533,K 58 (Kr. RD-ECK) / B 203/,DEF0B,Loose,K58,B 203,1966,15.8,10.0,prestressed concrete,,1.0,2020,II,1,0,9,9.88281,54.52179
+BR-DE-039534,"Wi-Weg ""Söby"" / B 203/",DEF0B,Söby,,B 203,1964,22.5,7.0,prestressed concrete,,2.1,2023,V,0,0,9,9.9216,54.55945
+BR-DE-039535,B 203 / Viehtrift/,DEF0B,Vogelsang-Grünholz,B203,,1963,3.6,13.5,reinforced concrete,,2.4,2023,II,0,0,9,9.9438,54.56395
+BR-DE-039536,B 203 / K 61 (Kr. RD-ECK)/,DEF0B,Grünholz,B203,K 61,1970,21.8,13.5,reinforced concrete,,2.4,2020,II,0,0,9,9.95622,54.57392
+BR-DE-039537,Wi-Weg / B 203 (Grünholz I)/,DEF0B,Damp,,B 203,1972,25.1,6.5,reinforced concrete,,2.0,2023,III,0,0,9,9.95757,54.57839
+BR-DE-039538,Wi-Weg / B 203 (Grünholz II)/,DEF0B,Karby,,B 203,1972,25.1,6.5,reinforced concrete,,2.2,2023,III,2,0,9,9.96321,54.58759
+BR-DE-039539,K 63 (Kr. RD-ECK) / B 203/,DEF0B,Grüntal,K63,B 203,1972,26.6,9.5,prestressed concrete,,2.2,2020,II,1,0,9,9.96578,54.59632
+BR-DE-039540,K 42 (Kr. RD-ECK) / A 7 (BW 706)/,DEF0B,Owschlag,K42,A 7,1970,48.5,9.0,prestressed concrete,,2.5,2019,II,1,0,9,9.61556,54.41329
+BR-DE-039541,A 7 / Gemeindeweg (BW 707)/,DEF0B,Brekendorf,A7,G,1970,7.3,30.0,reinforced concrete,,2.3,2019,III,2,0,9,9.60512,54.42046
+BR-DE-039542,A 7 / Gemeindeweg (BW 715)/Rifa HH-FL,DEF0B,Brekendorf,A7,G,1970,4.6,15.5,reinforced concrete,,2.3,2019,III,0,0,9,9.59795,54.42853
+BR-DE-039543,L 265 / A7 (BW705.2) (AS Owschlag)/Überführung,DEF0B,Owschlag,L265,A 7,2024,75.4,17.0,composite steel and concrete,,1.0,2024,I,5,0,9,9.64012,54.40057
+BR-DE-039544,B 76 / B 203/,DEF0B,Eckernförde,B76,B 203,1968,29.4,12.7,prestressed concrete,,2.0,2020,II,3,0,9,9.81322,54.48321
+BR-DE-039545,"B 76 / Geh- und Radweg ""Kosel""/",DEF0B,Kosel,B76,G+R,1986,3.4,15.5,reinforced concrete,,2.3,2020,II,8,1,9,9.74781,54.49138
+BR-DE-039546,B 76 / Osterbek/,DEF0B,Fleckeby,B76,,1850,3.6,15.1,reinforced concrete,,2.9,2020,II,1,0,9,9.71255,54.48682
+BR-DE-039547,B 76 / Große Hüttener Au/neuer Teil oben,DEF0B,Fleckeby,B76,,1995,10.8,13.8,reinforced concrete,,2.0,2020,II,9,0,9,9.70155,54.48314
+BR-DE-039548,"Gem. Str. ""Schleswiger Str."" / B 203/",DEF0B,Eckernförde,,B 203,1965,27.4,13.3,prestressed concrete,,2.0,2023,II,5,0,9,9.81428,54.48393
+BR-DE-039549,"B 203 / Geh- und Radweg ""Eckernförde""/",DEF0B,Eckernförde,B203,G+R,1963,3.9,16.4,reinforced concrete,,2.2,2023,II,2,0,9,9.81694,54.48569
+BR-DE-039550,B 203 / DB/,DEF0B,Eckernförde,B203,,1962,20.2,13.5,prestressed concrete,,2.5,2023,V,2,0,9,9.81926,54.48695
+BR-DE-039551,"B 203 / Radweg ""Goosefeld""/",DEF0B,Goosefeld,B203,G+R,1992,3.5,14.4,reinforced concrete,,2.0,2020,II,2,0,9,9.81624,54.43627
+BR-DE-039552,K 51 (Kr. RD-ECK) / B 203/,DEF0B,Groß Wittensee,K51,B 203,2003,33.8,11.2,reinforced concrete,,2.0,2020,I,2,1,9,9.7694,54.41198
+BR-DE-039553,B 203 / Mühlenbek/,DEF0B,Groß Wittensee,B203,,2004,6.9,16.8,steel,,2.0,2020,II,0,0,9,9.78581,54.4116
+BR-DE-039554,"Wi-Weg ""Kirchhorster Weg"" / B 203 (BW 4)/",DEF0B,Groß Wittensee,,B 203,2003,20.4,4.5,reinforced concrete,,1.8,2020,,0,0,9,9.7553,54.40507
+BR-DE-039555,B 76 / Noorgraben/,DEF0B,Eckernförde,B76,,2011,24.6,23.0,prestressed concrete,,2.0,2020,I,4,0,9,9.82839,54.47035
+BR-DE-039556,B 76 / ehem. Kreisbahn/,DEF0B,Eckernförde,B76,Sonstige Straße,2013,6.7,41.6,reinforced concrete,restriction for heavy traffic,1.7,2023,I,0,0,9,9.82322,54.47589
+BR-DE-039557,B 76 / Zufahrt Kleingärten/,DEF0B,Eckernförde,B76,WiWeg.,2012,4.1,19.0,reinforced concrete,,1.9,2023,I,1,0,9,9.81863,54.47998
+BR-DE-039558,B 76 / Harzhof/,DEF0B,Eckernförde,B76,,1845,3.2,19.4,stone,,2.3,2020,II,5,0,9,9.86335,54.44775
+BR-DE-039559,"B 76 / Radweg ""Lornsenplatz""/",DEF0B,Eckenförde,B76,G+R,1986,5.2,18.1,reinforced concrete,,2.0,2020,II,27,0,9,9.83731,54.46451
+BR-DE-039560,B 203 / L 27/,DEF0B,Eckernförde,B203,L 27,1962,36.3,13.5,reinforced concrete,,2.7,2020,II,5,0,9,9.83761,54.49344
+BR-DE-039561,"B 76 / Gem. Str. ""Neudorf""/",DEF0B,Neudorf,B76,G,1961,13.6,17.5,reinforced concrete,,1.8,2023,II,1,0,9,9.94216,54.43255
+BR-DE-039562,L 285 / B 76/,DEF0B,Eckernförde,L285,B 76,1980,44.9,12.2,prestressed concrete,,2.4,2020,I,3,0,9,9.91463,54.44244
+BR-DE-039563,B 76 / Jordan/,DEF0B,Eckernförde,B76,,1966,2.0,31.5,steel,,1.7,2024,II,2,0,9,9.86985,54.4474
+BR-DE-039564,"B 76 / Geh- und Radweg ""Rothenstein""/",DEF0B,Neudorf-Bornstein,B76,G+R,1995,3.5,17.6,reinforced concrete,,2.2,2023,II,3,0,9,9.92914,54.43796
+BR-DE-039565,L 44 / B 76 (BW 1244)/,DEF0B,Gettorf,L44,B 76,2003,26.2,13.2,composite steel and concrete,,2.0,2020,I,4,0,9,9.98926,54.41486
+BR-DE-039566,"B 76 / Gem. Str. ""Eckerförder Chaussee"" (BW 1243)/",DEF0B,Gettorf,B76,G,2003,18.5,11.5,reinforced concrete,,2.0,2020,II,2,0,9,9.9758,54.41798
+BR-DE-039567,B 76 / Gem. Str. (Robinsonbrücke 2)/,DEF0B,Altenhof,B76,G,2016,8.8,13.8,reinforced concrete,,1.0,2022,I,2,0,9,9.88745,54.44447
+BR-DE-039568,L 44 / B 503/,DEF0B,Sprenge,L44,B 503,1976,30.0,12.8,reinforced concrete,,2.0,2023,II,0,0,9,10.10186,54.45228
+BR-DE-039569,"Wi-Weg ""Horrek"" / B 503/",DEF0B,Scharnhagen,,B 503,1976,23.3,6.5,reinforced concrete,,2.0,2023,III,0,0,9,10.11813,54.4411
+BR-DE-039570,B 503 / K 19 (Kr. RD-ECK)/,DEF0B,Dänischenhagen,B503,K 19,1976,22.4,13.5,prestressed concrete,,2.0,2023,II,0,0,9,10.13183,54.43196
+BR-DE-039571,K 18 (Kr. RD-ECK) / B 503/,DEF0B,Dänischenhagen,K18,B 503,1968,26.4,12.5,reinforced concrete,,2.1,2020,II,6,0,9,10.13482,54.42916
+BR-DE-039572,B 503 / Mühlenau/,DEF0B,Dänischenhagen,B503,,1968,4.1,44.8,reinforced concrete,,2.5,2020,II,3,0,9,10.13772,54.42668
+BR-DE-039573,"B 503 / Wi-Weg ""Dänischenhagen I""/",DEF0B,Dänischenhagen,B503,WiWeg.,1968,5.5,14.0,reinforced concrete,,2.0,2020,II,2,0,9,10.139,54.42555
+BR-DE-039574,"B 503 / Wi-Weg ""Dänischenhagen II""/",DEF0B,Dänischenhagen,B503,WiWeg.,1968,5.5,14.0,reinforced concrete,,2.2,2020,II,1,0,9,10.14071,54.4172
+BR-DE-039575,"Gem. Str. ""Mannhagen"" / B 76/",DEF0B,Mannhagen,,B 76,2003,24.7,11.5,composite steel and concrete,,2.0,2020,I,2,0,9,10.00633,54.39952
+BR-DE-039576,Wi-Weg / B 76/,DEF0B,Gettorf,,B 76,2003,21.0,6.0,reinforced concrete,,1.3,2020,II,2,0,9,10.00024,54.40854
+BR-DE-039577,A 7 / K 1 (Kr. RD-ECK) (BW 702)/Rifa HH-FL,DEF0B,Duvenstedt,A7,K 1,1970,15.0,14.4,reinforced concrete,,2.0,2019,III,1,0,9,9.66422,54.37142
+BR-DE-039578,A 7 / Gemeindestr. (BW 703)/Rifa HH-FL,DEF0B,Alt Duvenstedt,A7,G,1970,15.1,14.4,reinforced concrete,,1.9,2019,III,0,0,9,9.66023,54.37675
+BR-DE-039579,A 7 / Stente (BW 717)/,DEF0B,Alt Duvenstedt,A7,,1970,2.8,73.8,reinforced concrete,,1.9,2021,III,3,0,9,9.65886,54.37896
+BR-DE-039580,A 7 / Gemeindeweg (BW 704)/,DEF0B,Steinsieken,A7,G,1970,7.3,30.0,reinforced concrete,,2.5,2019,III,0,0,9,9.65134,54.39073
+BR-DE-039581,"B 77 / Gem. Str. ""Klinter Weg""/Rifa Schleswig - Jevenstedt",DEF0B,Rendsburg,B77,G,2004,21.9,9.3,prestressed concrete,,2.3,2020,II,0,0,9,9.64272,54.30198
+BR-DE-039582,B 77 / Mühlenau/,DEF0B,Rendsburg,B77,,1960,5.5,20.7,reinforced concrete,,2.2,2020,III,2,0,9,9.6333,54.30571
+BR-DE-039583,"B 77 / B 202 ""Fockbeker Chaussee""/",DEF0B,Rendsburg,B77,B 202,1959,35.1,24.5,prestressed concrete,,2.4,2020,II,7,0,9,9.62746,54.31016
+BR-DE-039584,"K 69 (Kr. RD-ECK) ""Loher Weg"" / B 77/Verbreiterung",DEF0B,Rendburg,K69,B 77,1999,29.0,6.5,reinforced concrete,,2.2,2020,II,6,0,9,9.62227,54.31689
+BR-DE-039585,K 44 (Kr. RD-ECK) / B 77/,DEF0B,Krummenort,K44,B 77,1967,29.0,11.5,reinforced concrete,,2.2,2020,I,1,0,9,9.58485,54.34598
+BR-DE-039586,B 77 / Neue Sorge/,DEF0B,Sorgbrück,B77,,1962,10.9,31.2,reinforced concrete,,2.7,2020,II,0,0,9,9.55546,54.35663
+BR-DE-039587,"B 77 / Geh- und Radweg ""Sorge""/",DEF0B,Sorgbrück,B77,G+R,1961,3.4,17.5,reinforced concrete,,1.9,2020,II,0,0,9,9.55489,54.35734
+BR-DE-039588,B 202 / Garlbek/,DEF0B,Garlbek,B202,,1964,3.4,13.8,reinforced concrete,,2.5,2023,II,1,0,9,9.5541,54.30929
+BR-DE-039589,"B 203 ""OD RD"" / Geh- und Radweg ""Thormannplatz""/",DEF0B,Rendsburg,B203,G+R,1976,5.0,21.7,reinforced concrete,,2.8,2018,III,43,0,9,9.65963,54.30787
+BR-DE-039590,K 1 (Kr. RD-ECK) / B 77/,DEF0B,Rendsburg,K1,B 77,2006,26.0,13.2,reinforced concrete,restriction for heavy traffic,2.0,2023,I,2,0,9,9.62189,54.33021
+BR-DE-039591,B 77 / Bahn (Hamaico)/,DEF0B,Rendsburg,B77,,2008,19.8,12.0,reinforced concrete,,2.0,2020,I,1,0,9,9.62584,54.31185
+BR-DE-039592,B 203 / Geh- und Radweg/,DEF0B,Rendsburg,B203,G+R,2008,5.3,30.0,steel,,1.1,2023,I,4,0,9,9.66421,54.31115
+BR-DE-039593,B 77 / Eider/Rifa von Schleswig nach Itzehoe,DEF0B,Rendsburg,B77,G+R,2023,71.1,10.6,steel,,2.1,2022,I,3,0,9,9.6476,54.30058
+BR-DE-039594,"A 7 / K 75 (Kr. RD-ECK) (BW 527)/Rifa HH - FL, Überbau Ost",DEF0B,Schülldorf,A7,K 75,1971,30.5,20.0,prestressed concrete,,2.0,2018,III,1,0,9,9.75738,54.3014
+BR-DE-039595,A 7 / A 210 (BW 528) (AK Rendsburg)/Rifa HH - FL,DEF0B,Schülldorf,A7,A 210,1971,57.0,26.0,prestressed concrete,,2.3,2018,II,5,0,9,9.75456,54.30533
+BR-DE-039596,L 47 / A 7 (BW 601)/,DEF0B,Schacht-Audorf,L47,A 7,1969,46.5,12.3,prestressed concrete,,2.4,2018,I,5,0,9,9.74801,54.31307
+BR-DE-039597,A 7 / Gemeindestraße (BW 602)/,DEF0B,Schacht-Audorf,A7,G,1969,9.0,52.7,reinforced concrete,,2.5,2018,III,1,0,9,9.73814,54.32246
+BR-DE-039598,"A 7 / NOK (Hochbrücke ""Rader Insel"") (BW 603)/",DEF0B,Rendsburg,A7,WiWeg.,1972,1497.5,29.0,steel,,2.9,2021,III,0,0,9,9.72411,54.33312
+BR-DE-039599,"A 7 / L 42 ""Rendsburger Str."" (BW 604)/Rifa Hamburg - Flensburg",DEF0B,Borgstedt,A7,L 42,1969,24.2,14.6,prestressed concrete,,2.1,2024,V,4,0,9,9.71405,54.33937
+BR-DE-039600,A 7 / Gemeindestraße (BW 606)/,DEF0B,Borgstedt,A7,WiWeg.,1969,5.6,30.0,reinforced concrete,,2.3,2018,III,5,0,9,9.70599,54.34379
+BR-DE-039601,B 203 / A 7 (BW 605) (AS Rendsburg Büdelsdorf)/,DEF0B,Büdelsdorf,B203,A 7,1969,54.4,13.3,prestressed concrete,,2.9,2018,II,5,0,9,9.70036,54.34683
+BR-DE-039602,"Wi-Weg ""Schülldorf"" / A 210 (BW 1302)/",DEF0B,Schülldorf,,A 210,1974,45.9,6.5,prestressed concrete,,2.0,2018,III,1,0,9,9.73452,54.29873
+BR-DE-039603,K 75 (Kr. RD-ECK) / A 210 (BW 1303)/,DEF0B,Schülldorf,K75,A 210,1976,62.8,11.8,prestressed concrete,,2.3,2018,I,3,0,9,9.73881,54.30048
+BR-DE-039604,K 75 (Kr. RD-ECK) / A 210 (BW 1304)/,DEF0B,Ostenfeld,K75,A 210,1973,50.7,6.5,prestressed concrete,,2.0,2018,III,2,0,9,9.7668,54.30814
+BR-DE-039605,"Gem. Str. ""Bahnhofsweg"" / A 210 (BW 1305)/",DEF0B,Ostenfeld,,A 210,1986,46.9,9.8,prestressed concrete,,2.0,2018,I,1,0,9,9.78821,54.3122
+BR-DE-039606,A 210 / Kronsburger Graben (BW 1306)/,DEF0B,Bredenbek,A210,G+R,1986,4.6,26.5,reinforced concrete,,2.4,2018,II,2,0,9,9.82931,54.31698
+BR-DE-039607,Gemeindeweg / A 7 (BW 701)/,DEF0B,Rendsburg,,A 7,1971,47.3,6.5,prestressed concrete,,2.3,2019,III,2,0,9,9.68434,54.3555
+BR-DE-039608,"Wi-Weg ""Schulweg"" / B 203 (BW 1)/",DEF0B,Groß Wittensee,,B 203,2003,18.5,6.0,reinforced concrete,,2.0,2020,,0,0,9,9.7327,54.39462
+BR-DE-039609,K 67 (Kr. RD-ECK) / A 210 (BW 1307) (AS Bredenbek)/,DEF0B,Kronsburg,K67,A 210,1987,45.4,20.8,prestressed concrete,,2.4,2018,I,8,0,9,9.85428,54.31763
+BR-DE-039610,"A 210 / Wi-Weg ""Hohenschulen"" (BW 1318)/",DEF0B,Achterwehr,A210,WiWeg.,1986,15.2,26.5,reinforced concrete,,2.0,2018,II,2,0,9,9.98277,54.31897
+BR-DE-039611,"Gem. Str. ""Rolfshörner Weg"" / A 210 (BW 1309)/",DEF0B,Bredenbek,,A 210,1988,96.1,6.5,prestressed concrete,,2.0,2018,II,0,0,9,9.86856,54.31548
+BR-DE-039612,A 210 / Gehweg und Au (BW 1311)/,DEF0B,Bredenbek,A210,Gehweg,1987,10.1,26.5,reinforced concrete,,2.2,2018,II,0,0,9,9.88444,54.31411
+BR-DE-039613,"Gem. Str. ""Ranzeler Weg"" / A 210 (BW 1320)/",DEF0B,Bredenbek,,A 210,1989,47.0,6.5,prestressed concrete,,2.4,2018,I,1,0,9,9.89203,54.31373
+BR-DE-039614,"Wi-Weg ""Neu Nordsee"" / A 210 (BW 1319)/",DEF0B,Bredenbek,,A 210,1989,53.2,4.5,prestressed concrete,,1.3,2018,II,0,0,9,9.91029,54.31423
+BR-DE-039615,A 210 / Wi-Weg (BW 1313)/,DEF0B,Achterwehr,A210,WiWeg.,1988,11.1,26.5,reinforced concrete,,2.5,2018,II,0,0,9,9.92812,54.31763
+BR-DE-039616,K 67 (Kr. RD-ECK) / A 210 (BW 1312)/,DEF0B,Achterwehr,K67,A 210,1988,97.5,11.8,prestressed concrete,,2.3,2018,I,4,0,9,9.94891,54.31937
+BR-DE-039617,A 210 / Eiderringkanal (BW 1314)/Rifa KI - RD (nördl. Überbau),DEF0B,Achterwehr,A210,WiWeg.,1987,81.0,13.2,prestressed concrete,,2.5,2018,II,0,0,9,9.9681,54.31986
+BR-DE-039618,A 210 / L 194 und DB/Rifa KI - RD (nördl. Überbau),DEF0B,Flemhude,A210,L 194,1988,112.0,13.2,prestressed concrete,,2.5,2018,II,5,0,9,9.97489,54.31958
+BR-DE-039619,"Gem. Str. ""Fegefeuer"" / A 210 (BW 1316)/",DEF0B,Fegefeuer,,A 210,1986,50.2,6.0,prestressed concrete,,2.0,2018,I,0,0,9,10.01038,54.31179
+BR-DE-039620,K 4 (Kr. RD-ECK) / A 210 (BW 1317) (AS Melsdorf)/,DEF0B,Melsdorf,K4,A 210,1980,44.0,14.2,prestressed concrete,,2.3,2018,I,2,0,9,10.03519,54.3064
+BR-DE-039621,"Gem. Str. ""Wulfshagen"" / B 76/",DEF0B,Wulfshagen,,B 76,1972,47.8,13.2,prestressed concrete,,2.5,2021,I,2,0,9,10.01881,54.3932
+BR-DE-039622,"B 76 / MAK-Bahn, Wi-Weg/Rifa Eckernförde - Kiel",DEF0B,Blickstedt,B76,WiWeg.,1985,16.3,13.2,prestressed concrete,,2.3,2021,II,0,0,9,10.04109,54.38004
+BR-DE-039623,B 76 / K 24 (Kr. RD-ECK)/Rifa Eckernförde - Kiel,DEF0B,Blickstedt,B76,K 24,1984,27.0,15.6,prestressed concrete,,2.9,2021,II,0,0,9,10.05787,54.37468
+BR-DE-039624,B 202 / Rinne/,DEF0B,Friedrichsholm,B202,,1976,13.0,9.2,reinforced concrete,,2.3,2020,II,1,0,9,9.43326,54.29246
+BR-DE-039625,"B 203 / Alte Eider ""Alter Eiderarm""/",DEF0B,Lexfähre,B203,,1935,5.0,15.4,reinforced concrete,,2.5,2024,II,1,0,9,9.44217,54.22294
+BR-DE-039626,Geh- und Radweg entlang B 202 / Rinne/,DEF0B,Friedrichsholm,,,1999,15.6,2.5,timber,,2.9,2024,,1,0,9,9.43314,54.29255
+BR-DE-039627,"Gem. Str. ""Danziger Weg"" / B 77/",DEF0B,Rendsburg,,B 77,2007,34.0,9.0,steel,restriction for heavy traffic,2.0,2023,I,1,0,9,9.65794,54.2826
+BR-DE-039628,"Äste der B 77 ""Berliner Str."" / B 77/",DEF0B,Rendsburg,B77,B 77,1958,30.5,19.8,reinforced concrete,,2.7,2023,I,12,0,9,9.65459,54.29444
+BR-DE-039629,B 202 / B 77/,DEF0B,Rendsburg,B202,B 77,1961,35.3,15.0,prestressed concrete,,2.9,2023,I,2,0,9,9.66047,54.27858
+BR-DE-039630,"B 202 / K 27 ""Itzehoer Chaussee"" (Kr. RD-ECK)/",DEF0B,Rendsburg,B202,K 27,1960,11.0,18.0,reinforced concrete,,2.7,2020,II,1,0,9,9.66436,54.27943
+BR-DE-039631,B 77 / L 328/,DEF0B,Jevenstedt,B77,L 328,1978,22.0,21.5,reinforced concrete,,2.2,2020,II,2,0,9,9.67349,54.22806
+BR-DE-039632,B 77 / Jevenau/,DEF0B,Jevenstedt,B77,,1970,7.1,42.7,reinforced concrete,,2.0,2023,III,2,0,9,9.67511,54.22954
+BR-DE-039633,"Wi-Weg ""Schwabe"" / B 77/",DEF0B,Jevenstedt,,B 77,1978,28.6,8.0,reinforced concrete,,2.0,2023,,0,0,9,9.67753,54.23676
+BR-DE-039634,Geh- und Radweg entlang K 27 (Kr. RD-ECK) / B 77/,DEF0B,Jevenstedt,,B 77,1980,53.5,2.5,prestressed concrete,,2.0,2023,,3,0,9,9.6672,54.25228
+BR-DE-039635,K 27 (Kr. RD-ECK) / B 77/,DEF0B,Jevenstedt,K27,B 77,1970,34.6,10.0,prestressed concrete,,2.3,2023,I,3,0,9,9.66716,54.2524
+BR-DE-039636,"Wi-Weg ""Bramkamp-Schwabe"" / B 77/",DEF0B,Jevenstedt,,B 77,1969,30.4,8.0,prestressed concrete,,2.3,2023,II,0,0,9,9.66621,54.25797
+BR-DE-039637,"Gem. Str. ""Dorfstraße"" / B 202/",DEF0B,Osterrönfeld,,B 202,1997,21.8,10.5,reinforced concrete,,2.2,2020,I,4,0,9,9.68619,54.28444
+BR-DE-039638,B 202 / Geh- u. Radweg (Achterkamp) + Viehtrieb/,DEF0B,Osterrönfeld,B202,G+R,1978,12.0,13.5,reinforced concrete,,2.0,2020,II,2,0,9,9.696,54.28782
+BR-DE-039639,"B 202 / Gem. Str. ""Aukamp""/",DEF0B,Osterrönfeld,B202,G,1977,16.1,13.5,reinforced concrete,,1.9,2020,II,1,0,9,9.70076,54.28943
+BR-DE-039640,B 202 / Wehrau/,DEF0B,Osterrönfeld,B202,,1977,8.2,39.3,reinforced concrete,,2.3,2020,II,3,0,9,9.70238,54.28994
+BR-DE-039641,B 202 / L 255 (Bahnhofstr.)/,DEF0B,Osterrönfeld,B202,L 255,1977,14.4,13.5,reinforced concrete,,2.0,2020,II,3,0,9,9.70334,54.29022
+BR-DE-039642,"Gem. Str. ""Kl. Vollstedt"" / A 7 (BW 518)/",DEF0B,Klein Vollstedt,,A 7,1970,47.3,7.8,prestressed concrete,,2.2,2018,III,1,0,9,9.82519,54.23725
+BR-DE-039643,A 7 / Wehrau (BW 519)/,DEF0B,Rendsburg,A7,,1971,3.6,37.8,reinforced concrete,,2.3,2024,III,1,0,9,9.81162,54.24901
+BR-DE-039644,"Gem. Str. ""Bokelholm"" / A 7 (BW 520)/",DEF0B,Bokelholm,,A 7,1970,52.0,6.5,prestressed concrete,,2.3,2018,III,0,0,9,9.81082,54.24975
+BR-DE-039645,"Wi-Weg ""Bokelholm Nord"" / A 7 (BW 521)/",DEF0B,Bokelholm,,A 7,1970,52.0,6.5,prestressed concrete,,2.0,2018,III,3,0,9,9.79858,54.26011
+BR-DE-039646,L 255 / A 7 (BW 522)/,DEF0B,Bokelholm,L255,A 7,1970,47.7,10.5,prestressed concrete,,2.0,2018,I,1,0,9,9.80632,54.25387
+BR-DE-039647,A 7 / Wehrau (BW 523)/,DEF0B,Bokelholm,A7,,1970,3.6,39.3,reinforced concrete,,1.8,2024,III,2,0,9,9.78669,54.26799
+BR-DE-039648,"Wi-Weg ""Branden"" / A 7 (BW 524)/",DEF0B,Bokelholm,,A 7,1970,52.0,6.5,prestressed concrete,,2.0,2018,III,2,0,9,9.78228,54.2712
+BR-DE-039649,"Wi-Weg ""Ohe-Haßmoor"" / A 7 (BW 525)/",DEF0B,Schülldorf,,A 7,1970,52.0,6.5,prestressed concrete,,2.2,2018,III,4,0,9,9.76866,54.28507
+BR-DE-039650,"A 7 / K 30 (Kr. RD-ECK) (BW 526)/Rifa HH - FL, Überbau Ost",DEF0B,Schülldorf,A7,K 30,1971,23.5,15.0,prestressed concrete,,2.4,2018,IV,2,0,9,9.76013,54.29734
+BR-DE-039651,A 210 / Ast der A 210 (AS Schacht-Audorf)(BW 0005)/,DEF0B,Osterrönfeld,A210,A 210 (Ast),1977,20.1,30.4,reinforced concrete,,1.8,2018,III,4,0,9,9.7106,54.2922
+BR-DE-039652,A 210 / ehem. Industriebahn (BW 0006)/,DEF0B,Osterrönfeld,A210,WiWeg.,1974,7.7,38.1,reinforced concrete,,1.2,2018,III,7,0,9,9.71781,54.29372
+BR-DE-039653,"Wi-Weg ""Schülldorf"" / A 210 (BW 1301)/",DEF0B,Schülldorf,,A 210,1974,45.3,7.0,prestressed concrete,,2.9,2018,III,1,0,9,9.72712,54.29603
+BR-DE-039654,L 255 / B 202/,DEF0B,Rendsburg,L255,B 202,2011,47.0,12.5,steel,restriction for heavy traffic,1.3,2020,I,2,0,9,9.67395,54.2815
+BR-DE-039658,A 7 / K 36 (Kr. RD-ECK) (BW 514)/Rifa Hamburg - Flensburg,DEF0B,Warder,A7,K 36,1970,17.7,15.0,prestressed concrete,,2.4,2018,V,2,0,9,9.86492,54.21144
+BR-DE-039659,A 7 / Mühlenau (BW 515)/,DEF0B,Warder,A7,,1970,6.9,63.6,reinforced concrete,,2.0,2024,III,3,0,9,9.86241,54.21348
+BR-DE-039660,A 7 / L 48 (BW 516)/Rifa HH - FL,DEF0B,Alt Mühlendorf,A7,L 48,1970,25.2,16.8,prestressed concrete,,2.4,2018,V,5,0,9,9.86062,54.2149
+BR-DE-039661,K 41 (Kr. RD-ECK) / A 7/(BW 517),DEF0B,Nortorf,K41,A 7,1970,54.9,9.0,prestressed concrete,,2.0,2018,III,3,0,9,9.84508,54.22505
+BR-DE-039662,Gemeindestraße / A 215 (BW 1005)/,DEF0B,Sören,,A 215,1970,46.7,6.5,prestressed concrete,,2.4,2024,III,2,0,9,9.98305,54.20645
+BR-DE-039663,Gemeindestraße / A 215 (BW 1006)/,DEF0B,Blumenthal,,A 215,1970,52.0,6.0,prestressed concrete,,2.4,2024,III,1,0,9,10.00827,54.22185
+BR-DE-039664,L 298 / A 215 (BW 1007)/,DEF0B,Blumenthal,L298,A 215,1971,60.8,12.3,prestressed concrete,,2.9,2024,I,2,0,9,10.01172,54.22476
+BR-DE-039665,A 215 / Wi-Weg (BW 1008)/Rifa Kiel - Bordesholm,DEF0B,Blumenthal,A215,WiWeg.,1971,10.2,15.0,reinforced concrete,,2.3,2024,III,2,0,9,10.01824,54.23274
+BR-DE-039666,"A 215 / Wi-Weg ""Sprenge"" (BW 1009)/Rifa Kiel - Bordesholm",DEF0B,Rumohr,A215,WiWeg.,1971,7.6,15.0,reinforced concrete,,2.2,2024,III,1,0,9,10.02129,54.241
+BR-DE-039667,K 32 (Kr. RD-ECK) / A 215/,DEF0B,Rumohr,K32,A 215,1971,54.2,10.8,prestressed concrete,,2.4,2024,V,1,0,9,10.02719,54.25044
+BR-DE-039668,L 255 / A 215 (BW 1011)/,DEF0B,Rumohr,L255,A 215,1971,78.0,10.5,prestressed concrete,,3.0,2024,I,5,0,9,10.03753,54.25961
+BR-DE-039669,"Gem. Str.""Maaseweg"" / A 215 (BW 1013)/",DEF0B,Mielkendorf,,A 215,1971,46.8,9.0,prestressed concrete,,3.0,2024,II,0,0,9,10.0467,54.28175
+BR-DE-039670,A 215 / K 6 (Kr. RD -ECK) (BW 1014)/Rifa Kiel - AD Bordesholm,DEF0B,Mielkendorf,A215,K 6,1971,15.8,15.0,reinforced concrete,,2.0,2024,III,3,0,9,10.04652,54.28376
+BR-DE-039671,A 215 / Eider (BW 1015)/Rifa Kiel - AD Bordesholm,DEF0B,Mielkendorf,A215,,2007,34.5,15.2,composite steel and concrete,,3.0,2024,I,1,0,9,10.04651,54.2868
+BR-DE-039672,"A 215 / Gem. Str. ""Ihlkatenweg"" (BW 1016)/Rifa Kiel - Bordesholm",DEF0B,Kiel,A215,G,1971,17.1,15.0,prestressed concrete,,2.3,2024,III,1,0,9,10.0476,54.29198
+BR-DE-039673,Gemeindestraße / A 215 (BW 1018)/,DEF0B,Rumohr,,A 215,1971,47.3,7.2,prestressed concrete,,2.4,2024,II,2,0,9,10.04263,54.26571
+BR-DE-039674,A 215 / Wi-Weg (BW 1019)/,DEF0B,Blumenthal,A215,WiWeg.,1971,5.6,31.8,reinforced concrete,,2.3,2018,III,8,0,9,10.01399,54.22706
+BR-DE-039675,"A 215 / Wi-Weg ""Rumohr"" (BW 1041)/",DEF0B,Rumohr,A215,WiWeg.,1971,6.6,30.0,reinforced concrete,,2.3,2024,III,0,0,9,10.03146,54.25428
+BR-DE-039676,Geh- u. Radweg entlang B 77 / Papenau/,DEF0B,Remmels,,,1967,3.1,6.9,steel,,1.0,2020,,0,0,9,9.65404,54.10907
+BR-DE-039677,B 77 / Papenau/,DEF0B,Remmels,B77,,1844,4.5,9.7,stone,,2.2,2020,III,0,0,9,9.65404,54.10907
+BR-DE-039678,B 77 / Barlau (Helenau)/,DEF0B,Nienborstel,B77,,1988,3.0,19.2,steel,,2.0,2020,II,1,0,9,9.64104,54.14162
+BR-DE-039679,B 77 / Luhnau/,DEF0B,Stafstedt,B77,,1844,7.4,10.4,stone,,2.3,2020,III,0,0,9,9.63328,54.17744
+BR-DE-039680,K 9 (Kr. RD-ECK) / A 7 (BW 502)/,DEF0B,Loop,K9,A 7,1969,49.6,9.6,prestressed concrete,,2.7,2024,II,7,0,9,9.96385,54.14708
+BR-DE-039681,"Wi-Weg ""Schönbek"" / A 7 (BW 504)/",DEF0B,Schönbek,,A 7,1969,52.0,6.0,prestressed concrete,,2.3,2018,III,3,0,9,9.96227,54.16479
+BR-DE-039682,"Ast der A 215, Rifa KI - HH / A 7/(BW 505)",DEF0B,Dätgen,A215,A 7,1970,160.7,14.5,prestressed concrete,,2.5,2018,I,2,0,9,9.95681,54.17342
+BR-DE-039683,L 49 / A 7 (AS Bordesholm) (BW 506)/,DEF0B,Dätgen,L49,A 7,2023,51.8,6.0,steel,,2.1,2025,I,3,0,9,9.94946,54.17996
+BR-DE-039684,"Wi-Weg ""Dätgen"" / A 7 (BW 507)/",DEF0B,Dätgen,,A 7,1970,52.0,6.5,prestressed concrete,,2.0,2018,III,1,0,9,9.94186,54.18443
+BR-DE-039685,"Wi-Weg ""Langwedel"" / A 7 (BW 508)/",DEF0B,Dätgen,,A 7,1970,52.0,6.5,prestressed concrete,,2.3,2018,III,2,0,9,9.929,54.18915
+BR-DE-039686,A 7 / Ohlendieksau (BW 509)/,DEF0B,Langwedel,A7,,1970,3.7,47.5,reinforced concrete,,1.9,2024,III,0,0,9,9.92435,54.19031
+BR-DE-039687,"Sonderstraße ""Bundeswehr"" / A 7/BW 510",DEF0B,Langwedel,,A 7,1970,47.4,10.5,prestressed concrete,,2.4,2018,I,1,0,9,9.90836,54.19279
+BR-DE-039688,L 298 / A 7 (BW 511)/,DEF0B,Langwedel,L298,A 7,1970,55.4,12.2,prestressed concrete,,3.0,2018,I,5,0,9,9.9037,54.19346
+BR-DE-039689,A 7 / Wennebeksau (BW 512)/,DEF0B,Eisendorf,A7,,1970,3.2,52.8,reinforced concrete,,2.0,2024,III,0,0,9,9.89771,54.19485
+BR-DE-039690,"Wi-Weg ""Eisendorf"" / A 7 (BW 513)/",DEF0B,Eisendorf,,A 7,1970,46.7,8.0,prestressed concrete,,2.4,2018,V,2,0,9,9.88711,54.19789
+BR-DE-039691,L 49 / Äste der A 215 (BW 1001)/,DEF0B,Dätgen,L49,A 215 (Ast),1970,68.0,12.3,prestressed concrete,,3.0,2024,III,1,0,9,9.95789,54.18222
+BR-DE-039692,Gem. Str. / A 215 (BW 1004)/,DEF0B,Bordesholm,,A 215,1969,52.0,6.0,prestressed concrete,,2.3,2024,III,3,0,9,9.96723,54.19599
+BR-DE-039693,"Wi-Weg ""Schönbek"" / Ast der A 215 (BW 1024)/",DEF0B,Schönbek,,A 215 (Ast),1969,38.5,6.0,reinforced concrete,,2.2,2021,III,1,0,9,9.95927,54.16479
+BR-DE-039694,A 7 / Aalbek (BW 501)/Rifa HH-FL,DEF0B,Neumünster,A7,,2016,7.6,17.6,reinforced concrete,,2.2,2021,I,11,0,9,9.95567,54.12616
+BR-DE-039695,"A 23 / NOK (Hochbrücke ""Hohenhörn"")/",DEF0B,Schafstedt,A23,G,1988,390.5,27.5,steel,,2.9,2017,II,1,0,9,9.3141,54.07006
+BR-DE-039696,A 23 / Iselbek (BW 8.20.1)/,DEF0B,Besdorf,A23,,1986,3.0,59.6,reinforced concrete,,1.8,2022,II,2,0,9,9.33812,54.06534
+BR-DE-039697,A 23 / Wi-Weg (BW 8.20)/,DEF0B,Besdorf,A23,WiWeg.,1986,7.8,31.3,reinforced concrete,,2.5,2022,II,0,0,9,9.3354,54.06593
+BR-DE-039698,"B 430 / Gem. Str. ""Lerchenfelder Weg""/",DEF0B,Hohenwestedt,B430,G,1969,7.6,15.0,reinforced concrete,,1.5,2023,II,0,0,9,9.65888,54.08298
+BR-DE-039699,B 430 / Wapelfelder Au/,DEF0B,Wapelfeld,B430,,1982,2.8,8.5,reinforced concrete,,2.0,2020,II,1,0,9,9.61661,54.0773
+BR-DE-039700,K 84 (Kr. RD-ECK) / B 430/,DEF0B,Wapelfeld,K84,B 430,1980,18.5,10.0,reinforced concrete,,2.0,2023,V,3,0,9,9.60171,54.07866
+BR-DE-039701,B 430 / B 77 (BW 2303)/,DEF0B,Hohenwestedt,B430,B 77,1982,47.3,14.1,prestressed concrete,,2.5,2023,I,1,0,9,9.6511,54.07829
+BR-DE-039702,"Gem. Str. ""Kloster"" / B 430/",DEF0B,Bünzen,,B 430,1968,22.2,8.0,reinforced concrete,,2.2,2023,V,1,0,9,9.81265,54.06992
+BR-DE-039703,B 430 / Bünzau/,DEF0B,Bünzen,B430,,1955,28.7,12.6,reinforced concrete,,2.4,2020,II,0,0,9,9.80731,54.06942
+BR-DE-039704,"B 430 / Geh- und Radweg ""Bünzen""/",DEF0B,Aukrug-Bargfeld,B430,G+R,1980,3.3,15.8,reinforced concrete,,2.3,2023,II,6,0,9,9.78511,54.06881
+BR-DE-039705,L 121 / B 430/,DEF0B,Innien,L121,B 430,1977,34.8,11.8,prestressed concrete,,2.0,2023,I,0,0,9,9.77149,54.06835
+BR-DE-039706,"B 430 / Wi-Weg ""Bucken""/",DEF0B,Bucken,B430,WiWeg.,1958,5.0,15.7,reinforced concrete,,3.0,2020,II,1,0,9,9.72269,54.07576
+BR-DE-039707,B 430 / Buckener Au/,DEF0B,Bucken,B430,,1958,9.3,15.0,reinforced concrete,,2.2,2020,II,2,0,9,9.70737,54.07933
+BR-DE-039708,"Ast der A 7, Rifa NMS - FL / DB (AS NMS-Süd)/",DEF0B,Padenstedt,A7,,1994,17.3,9.0,prestressed concrete,,2.2,2023,II,5,0,9,9.93007,54.04485
+BR-DE-039709,B 430 / Aalbek/,DEF0B,Wasbek,B430,,1954,5.5,17.2,reinforced concrete,,2.5,2020,II,0,0,9,9.89927,54.0686
+BR-DE-039710,B 430 / Bredenbek/,DEF0B,Aukrug,B430,,1954,2.8,17.9,reinforced concrete,,2.9,2020,II,0,0,9,9.84007,54.07007
+BR-DE-039711,"Wi-Weg ""Wasbek"" / B 430/",DEF0B,Wasbek,,B 430,1987,20.7,6.0,reinforced concrete,,1.9,2023,,0,0,9,9.88276,54.06892
+BR-DE-039712,K 37 (Kr. RD-ECK) / A 7 (BW 412)/,DEF0B,Padenstedt,K37,A 7,1968,40.0,12.5,prestressed concrete,,2.2,2023,II,4,1,9,9.92467,54.0551
+BR-DE-039713,"Gehweg ""Matzhornweg"" / A 7 (BW 415)/",DEF0B,Neumünster,,A 7,1970,90.2,3.0,steel,,2.2,2011,V,3,0,9,9.92262,54.06304
+BR-DE-039714,B 430 / A 7 (AS Neumünster-Mitte) (BW 413)/Rifa Hohenwestedt - NMS,DEF0B,Wasbek,B430,A 7,1968,45.3,9.8,prestressed concrete,,1.2,2011,IV,21,0,9,9.92282,54.07003
+BR-DE-039715,"Wi-Weg ""Padenstedt"" / B 205, (BW 03)/",DEF0B,Padenstedt,,B 205,1994,22.5,6.0,prestressed concrete,,2.4,2024,,2,0,9,9.94281,54.04362
+BR-DE-039716,A 7 / Bahnstrecke 1042 NMS-HEI (BW414)/Rifa FL-HH,DEF0B,Padenstedt,A7,WiWeg.,2017,19.5,18.3,prestressed concrete,,3.0,2018,I,4,0,9,9.92474,54.07878
+BR-DE-039717,A 7 / Stör (BW411)/Rifa FL-HH,DEF0B,Padenstedt,A7,,2018,39.2,17.6,reinforced concrete,,1.8,2018,I,2,0,9,9.92567,54.0527
+BR-DE-039718,A 7 / Bahnstrecke 1220 NMS-HH (BW409)/Rifa FL-HH,DEF0B,Padenstedt,A7,,2018,19.4,18.3,prestressed concrete,,1.7,2018,I,7,0,9,9.92934,54.0444
+BR-DE-039719,A 7 / B 205 (AS Neumünster Süd) (BW408)/Rifa FL-HH,DEF0B,Padenstedt,A7,B 205,2018,23.0,18.9,prestressed concrete,,2.0,2018,I,8,0,9,9.92957,54.0438
+BR-DE-039720,A 7 / K 12 (Kr. RD-ECK) (BW410)/Rifa FL-HH,DEF0B,Padenstedt,A7,K 12,2018,15.0,17.7,prestressed concrete,,1.1,2018,I,8,0,9,9.9274,54.04885
+BR-DE-039721,A 7 / Krötenbeek (BW407)/Rifa FL-HH,DEF0B,Padenstedt,A7,,2017,8.7,22.0,reinforced concrete,,1.0,2023,I,5,0,9,9.93065,54.04068
+BR-DE-039722,"A 7 / Wi-Weg ""Russenweg"" (BW406)/",DEF0B,Padenstedt,,A 7,2017,54.0,6.0,prestressed concrete,,1.7,2017,I,1,0,9,9.9323,54.03221
+BR-DE-039723,A 7 / Brokenlander Au (BW405)/Rifa FL-HH,DEF0B,Brokenlande,A7,,2017,10.3,17.2,reinforced concrete,,1.1,2023,I,1,0,9,9.93181,54.01804
+BR-DE-039724,"B 200 / Geh- und Radweg ""Klueser Forst""/",DEF0C,Flensburg,B200,G+R,1967,3.1,21.0,reinforced concrete,,1.9,2024,II,0,0,9,9.41441,54.82653
+BR-DE-039725,"B 200 / Gem. Str. ""Wassersleben""/Rifa DK - Husum",DEF0C,Flensburg,B200,G,1966,16.8,10.6,prestressed concrete,,1.9,2024,II,2,0,9,9.414,54.83049
+BR-DE-039726,"B 199 / Geh- und Radweg ""Munkbrarup""/",DEF0C,Munkbrarup,B199,G+R,1968,2.8,23.3,reinforced concrete,,2.3,2023,II,10,0,9,9.55649,54.80486
+BR-DE-039727,B 199 / Munkbrarupau/,DEF0C,Munkbrarup,B199,,1953,5.8,26.2,reinforced concrete,,2.0,2023,II,1,0,9,9.55804,54.80508
+BR-DE-039728,B 199 / Schulau/,DEF0C,Glücksburg,B199,,1953,4.5,20.7,reinforced concrete,,2.1,2023,II,1,0,9,9.62629,54.79885
+BR-DE-039729,"B 199 / Geh- und Radweg ""Oxbüll""/",DEF0C,Glücksburg,B199,G+R,1996,7.2,16.0,reinforced concrete,,2.2,2025,II,7,0,9,9.53587,54.80242
+BR-DE-039730,"B 199 / Geh- und Radweg ""Hörup""/",DEF0C,Hörup,B199,G+R,1985,3.5,14.0,reinforced concrete,,2.3,2021,II,2,0,9,9.10263,54.74808
+BR-DE-039731,B 199 / Wallsbek/(Hamco),DEF0C,Wallsbüll,B199,,1982,4.4,20.4,steel,,2.4,2024,II,3,0,9,9.23335,54.77314
+BR-DE-039732,"B 199 / Geh- und Radweg ""Wallsbüll""/",DEF0C,Wallsbüll,B199,G+R,1983,3.2,15.8,reinforced concrete,,2.5,2024,II,8,0,9,9.2387,54.77251
+BR-DE-039733,B 199 / Meyner Mühlenstrom/(Hamco),DEF0C,Handewitt,B199,,1977,4.9,22.4,steel,,1.6,2024,II,4,0,9,9.29603,54.77677
+BR-DE-039734,"B 199 / Geh- und Radweg ""Handewitt""/",DEF0C,Handewitt,B199,G+R,1980,3.7,19.3,reinforced concrete,,2.0,2021,II,23,0,9,9.32965,54.77737
+BR-DE-039735,L 96 / A 7 (BW 905)/,DEF0C,Flensburg,L96,A 7,1973,46.9,11.0,prestressed concrete,,2.4,2019,I,2,1,9,9.40271,54.70275
+BR-DE-039736,Gem. Str. / A 7 (BW 906)/,DEF0C,Flensburg,,A 7,1974,45.9,7.8,prestressed concrete,,2.4,2019,III,1,0,9,9.39893,54.71898
+BR-DE-039737,B 200 / A 7 (BW 907) (AS Flensburg)/,DEF0C,Flensburg,B200,A 7,1998,46.0,16.5,composite steel and concrete,,2.0,2019,II,9,0,9,9.38904,54.7339
+BR-DE-039738,"A 7 / Gemeindeweg ""Weding"" (BW 908)/",DEF0C,Flensburg,A7,G,1974,14.3,38.0,reinforced concrete,,2.4,2019,III,0,0,9,9.38589,54.73746
+BR-DE-039739,A 7 / DB und K 126 (Kr. SL-FL) (BW 909)/Rifa HH - FL (Teilbauwerk Ost),DEF0C,Flensburg,A7,K 126,1975,100.4,14.7,prestressed concrete,,2.9,2022,III,1,0,9,9.38222,54.74159
+BR-DE-039740,A 7 / K 85 (Kr. SL-FL) (BW 910)/Rifa HH-DK,DEF0C,Jarplund-Weding,A7,K 85,1973,24.1,16.5,prestressed concrete,,2.4,2019,III,2,0,9,9.3796,54.74453
+BR-DE-039741,"A 7 / Gem. Str. ""Unterlangberg"" (BW 911)/",DEF0C,Handewitt,A7,G,1973,16.0,29.5,reinforced concrete,,2.3,2019,III,2,0,9,9.35358,54.76576
+BR-DE-039742,A 7 / ehemals DB (BW 912)/DB Langberg,DEF0C,Flensburg,A7,,1975,17.1,33.8,reinforced concrete,,2.3,2022,II,4,0,9,9.34874,54.77008
+BR-DE-039743,A 7 / B 199 (BW 913) (AS Flensburg/Harrislee)/Rifa HH-DK,DEF0C,Flensburg,A7,B 199,1974,27.2,19.0,prestressed concrete,,2.9,2019,IV,7,0,9,9.3465,54.7727
+BR-DE-039744,A 7 / K 116 (Kr. SL-FL) (BW 914)/,DEF0C,Flensburg,A7,K 116,1978,19.1,36.2,reinforced concrete,,2.8,2019,III,2,0,9,9.3437,54.77646
+BR-DE-039745,Gem. Str. / A 7 (BW 915)/,DEF0C,Flensburg,,A 7,1977,53.2,6.0,prestressed concrete,,1.9,2019,III,0,0,9,9.3375,54.78766
+BR-DE-039746,A 7; Meyner Mühlenstrom (BW 916)/,DEF0C,Flensburg,A7,,1977,4.2,32.9,reinforced concrete,,2.4,2019,III,0,0,9,9.33538,54.79184
+BR-DE-039747,L 192 / A 7 (BW 917)/,DEF0C,Flensburg,L192,A 7,1977,46.5,12.8,prestressed concrete,,2.5,2019,I,8,1,9,9.33298,54.79655
+BR-DE-039748,"B 200 / Gem. Str. ""Weding"" (BW 2007)/(Hamco)",DEF0C,Jarplund-Weding,B200,G,1981,6.1,20.1,steel,,2.1,2021,II,1,0,9,9.37579,54.73075
+BR-DE-039749,B 200 / DB + K 85 (Kr. SL-FL) + Gem. Str. (BW 2001)/,DEF0C,Flensburg,B200,K 85,1981,45.0,17.5,prestressed concrete,,2.3,2018,II,1,0,9,9.38496,54.73287
+BR-DE-039750,"B 200 / Gem. Str. ""Moorweg"" (BW 2002)/",DEF0C,Flensburg,B200,G,1980,8.3,34.1,reinforced concrete,,2.5,2024,III,0,0,9,9.3973,54.73623
+BR-DE-039751,L 317 / B 200 (BW 2003)/,DEF0C,Flensburg,L317,B 200,1981,43.1,13.8,prestressed concrete,,2.4,2021,II,2,0,9,9.41809,54.74452
+BR-DE-039752,"Gem. Str. ""Norderweg"" / B 200 (BW 2004)/",DEF0C,Flensburg,,B 200,1981,47.3,7.2,prestressed concrete,,2.5,2021,III,0,0,9,9.42619,54.74993
+BR-DE-039753,"B 199 / Geh- und Radweg ""Oberlangberg""/",DEF0C,Flensburg,B199,G+R,1976,2.9,26.5,reinforced concrete,,2.4,2021,III,2,0,9,9.36171,54.77504
+BR-DE-039754,B 199 / Langballigau/,DEF0C,Dollerup,B199,,1953,5.8,25.0,reinforced concrete,,2.5,2023,II,0,0,9,9.66657,54.78534
+BR-DE-039755,"B 199 / Geh- und Radweg ""Streichmühle""/",DEF0C,Dollerup,B199,G+R,1980,3.6,14.0,reinforced concrete,,2.0,2020,II,1,0,9,9.66794,54.7852
+BR-DE-039756,"B 199 / Graben ""E""/Betonrohr",DEF0C,Dollerup,B199,,1953,2.3,26.5,reinforced concrete,,2.2,2023,II,0,0,9,9.6769,54.77856
+BR-DE-039757,B 199 / Lipping Au/,DEF0C,Steinbergkirche,B199,,2016,5.5,27.1,steel,,1.0,2021,I,1,0,9,9.80754,54.75442
+BR-DE-039758,B 199 / Gelting Au/,DEF0C,Gelting,B199,,1963,3.2,15.6,reinforced concrete,,1.9,2023,II,8,0,9,9.8976,54.74618
+BR-DE-039759,Gemeindeweg / A 7 (BW 817)/,DEF0C,Engbrück,,A 7,1976,53.2,6.0,prestressed concrete,,2.4,2022,III,0,0,9,9.45109,54.60314
+BR-DE-039760,K 34 (Kr. SL-FL) / A 7 (BW 818)/,DEF0C,Tarp,K34,A 7,1977,47.1,9.5,prestressed concrete,,2.0,2022,II,3,0,9,9.43859,54.638
+BR-DE-039761,Gemeindeweg / A 7 (BW 819)/,DEF0C,Tarp,,A 7,1976,46.5,9.5,prestressed concrete,,3.0,2022,II,2,0,9,9.43455,54.65419
+BR-DE-039762,A 7 / L 15 (BW 901) (AS Tarp)/Rifa HH-FL,DEF0C,Tarp,A7,L 15,1973,21.0,16.5,prestressed concrete,,2.3,2019,IV,4,0,9,9.43049,54.66403
+BR-DE-039763,A 7 / Treenetal (BW 902)/Rifa HH - FL,DEF0C,Tarp,A7,,1975,146.0,16.5,prestressed concrete,,2.3,2022,I,2,0,9,9.42492,54.67305
+BR-DE-039764,K 135 (Kr. SL-FL) / A 7 (BW 903)/,DEF0C,Tarp,K135,A 7,1974,69.0,12.5,prestressed concrete,,2.4,2019,I,3,0,9,9.42084,54.67829
+BR-DE-039765,A 7 / Gemeindeweg (BW 904)/,DEF0C,Tarp,A7,G,1973,16.8,29.5,reinforced concrete,,2.5,2019,III,0,0,9,9.40852,54.69305
+BR-DE-039766,B 201 / Loiter Au/,DEF0C,Loit,B201,,1973,13.2,12.5,reinforced concrete,,2.2,2023,II,0,0,9,9.6882,54.60378
+BR-DE-039767,B 201 / Schukier Au/,DEF0C,Süderbrarup,B201,,1977,2.2,19.0,reinforced concrete,,2.0,2020,II,1,0,9,9.72644,54.63222
+BR-DE-039768,"Gem. Str. ""Ellerüher Weg"" / B 203/",DEF0C,Kappeln,,B 203,1979,19.3,6.0,reinforced concrete,,2.2,2020,,2,0,9,9.96185,54.63809
+BR-DE-039769,"Gemeindestraße ""Loitmark"" / B 203/",DEF0C,Kopperby,,B 203,1979,19.1,6.0,reinforced concrete,,2.0,2020,,0,0,9,9.95958,54.64438
+BR-DE-039770,"B 203 / Gem. Str. ""Loitmarkfeld""/",DEF0C,Kappeln,B203,G,1979,11.1,11.0,reinforced concrete,,2.2,2020,II,0,0,9,9.95621,54.64953
+BR-DE-039771,B 199 / Neue Grimsnis Aue/,DEF0C,Kappeln,B199,,1952,6.7,11.0,reinforced concrete,,2.8,2023,II,0,0,9,9.93319,54.67355
+BR-DE-039772,"B 199 / Geh- und Radweg ""Rabel""/",DEF0C,Kappeln,B199,G+R,1980,3.6,17.0,reinforced concrete,,2.0,2023,II,1,0,9,9.94544,54.68943
+BR-DE-039773,K 62 (Kr. RD-ECK) / B 203/,DEF0C,Karby,K62,B 203,1975,18.5,12.6,reinforced concrete,,2.2,2020,II,1,0,9,9.96512,54.62758
+BR-DE-039774,B 203 / Schlei (Schleibrücke Kappeln)/Spannbetonbrücke Ost,DEF0C,Kappeln,B203,G+R,2002,97.5,23.0,prestressed concrete,,2.5,2019,II,2,0,9,9.93638,54.65949
+BR-DE-039775,B 201 / Treene/,DEF0C,Treia,B201,,1970,16.8,12.5,prestressed concrete,,2.3,2024,II,0,0,9,9.3171,54.51445
+BR-DE-039776,B 201 / Silberstedter Au/,DEF0C,Silberstedt,B201,,1964,3.6,11.5,reinforced concrete,,2.1,2021,II,2,0,9,9.3794,54.51737
+BR-DE-039777,A 7 / DB (BW 808)/DB Bebo-Brücke,DEF0C,Schleswig,A7,,1976,29.8,44.8,reinforced concrete,,2.9,2022,II,1,0,9,9.49936,54.51014
+BR-DE-039778,A 7 / Gemeindeweg (BW 809)/,DEF0C,Schuby,A7,G,1974,14.0,29.5,reinforced concrete,,3.0,2022,III,1,0,9,9.49338,54.51822
+BR-DE-039779,B 201 / A 7 (BW 810) (AS Schleswig/Schuby)/,DEF0C,Schuby,B201,A 7,1975,46.0,16.0,prestressed concrete,,2.5,2022,II,6,0,9,9.48884,54.52366
+BR-DE-039780,K 24 (Kr. SL-FL) / A 7 (BW 811)/,DEF0C,Schuby,K24,A 7,1975,73.9,11.8,prestressed concrete,,2.5,2022,II,4,0,9,9.48494,54.52716
+BR-DE-039781,"Gemeindeweg ""Lürschau"" / A 7 (BW 812)/",DEF0C,Schuby,,A 7,1975,46.2,6.0,prestressed concrete,,1.9,2022,III,1,0,9,9.47585,54.53447
+BR-DE-039782,"Gemeindeweg ""Arenholz"" / A 7 (BW 820)/",DEF0C,Lürschau,,A 7,1975,47.1,6.0,prestressed concrete,,2.5,2022,III,3,0,9,9.46764,54.54857
+BR-DE-039783,K 40 (Kr. SL-FL) / A 7 (BW 813)/,DEF0C,Arenholz,K40,A 7,1977,46.4,11.8,prestressed concrete,,2.3,2022,II,2,0,9,9.46724,54.55412
+BR-DE-039784,Gemeindeweg / A 7 (BW 821)/,DEF0C,Gammellund,,A 7,1976,48.4,6.0,prestressed concrete,,2.0,2022,III,1,0,9,9.46926,54.57222
+BR-DE-039785,L 28 / A 7 (BW 814)/,DEF0C,Idstedt,L28,A 7,1977,45.8,12.8,prestressed concrete,,2.5,2022,I,1,0,9,9.4688,54.57574
+BR-DE-039786,Gemeindeweg / A 7 (BW 815)/,DEF0C,Bollingstedt,,A 7,1976,48.4,6.0,prestressed concrete,,2.4,2022,III,3,1,9,9.465,54.58534
+BR-DE-039787,A 7 / Bollingstedter Au (BW 816)/,DEF0C,Bollingstedt,A7,,1976,18.0,30.8,reinforced concrete,,2.3,2022,II,0,0,9,9.45623,54.59685
+BR-DE-039788,"B 76 / Gehweg ""Marienbad""/",DEF0C,Schleswig,B76,Gehweg,1959,2.9,27.3,reinforced concrete,,2.0,2024,III,0,0,9,9.55285,54.50214
+BR-DE-039789,B 76 / K 1 (Kr. SL-FL)/Gottorfbrücke,DEF0C,Schleswig,B76,K 1,1961,150.0,17.2,prestressed concrete,,2.5,2021,II,12,0,9,9.5418,54.50711
+BR-DE-039790,Äste der B 76 / Ast der B 76 (AS Schleswig-Mitte)/Stadtabfahrt,DEF0C,Schleswig,B76,B 76 (Ast),1961,23.3,13.4,prestressed concrete,,2.8,2021,V,3,0,9,9.53843,54.50797
+BR-DE-039791,B 76 / Ast der B 76 u. Gem. Str./am Wasserwerk,DEF0C,Schleswig,B76,B 76 (Ast),1967,40.8,25.3,prestressed concrete,,1.8,2021,I,5,0,9,9.53651,54.50741
+BR-DE-039792,B 76 / Pulverteichgraben/(Hamco),DEF0C,Schleswig,B76,,1966,3.1,41.2,steel,,2.3,2021,III,2,0,9,9.52852,54.50799
+BR-DE-039793,B 76 / Wildwechsel/(Hamco),DEF0C,Schleswig,B76,,1997,3.6,25.9,steel,,2.0,2021,II,1,0,9,9.52594,54.50851
+BR-DE-039794,B 76 / Hasselholmer Tal (Hasselholmer Talbrücke)/,DEF0C,Schleswig,B76,WiWeg.,1967,375.0,17.5,steel,,3.0,2022,II,0,0,9,9.52115,54.51007
+BR-DE-039795,"Gem. Str. ""Königswiller Weg"" / B 76/",DEF0C,Schleswig,,B 76,1967,46.2,7.5,prestressed concrete,,2.3,2021,,0,0,9,9.5159,54.51326
+BR-DE-039796,"B 76 / Gem. Str.""Neukrug"" (Alte B 201)/",DEF0C,Schleswig,B76,G,1966,10.8,17.5,reinforced concrete,,2.1,2020,I,0,0,9,9.51193,54.52716
+BR-DE-039797,B 76 / B 201/,DEF0C,Schleswig,B76,B 201,1966,29.0,17.5,reinforced concrete,,2.2,2021,II,6,0,9,9.51128,54.5299
+BR-DE-039798,B 76 / Noorzufluß/Ost,DEF0C,Schleswig,B76,,1874,3.2,12.6,stone,,2.3,2021,II,1,0,9,9.58169,54.5012
+BR-DE-039799,B 76 / Noorzufluß/West,DEF0C,Schleswig,B76,,2014,4.2,12.6,reinforced concrete,,2.0,2024,II,3,0,9,9.57389,54.5005
+BR-DE-039800,K 51 (Kr. SL-FL) / A 7 (BW 807)/,DEF0C,Schleswig,K51,A 7,1975,64.7,13.5,prestressed concrete,,2.4,2022,II,0,0,9,9.50351,54.50596
+BR-DE-039801,B 201 / Viehtrift/,DEF0C,Schleswig,B201,,1969,3.9,12.9,reinforced concrete,,2.3,2021,II,2,0,9,9.50775,54.52928
+BR-DE-039802,"Gem. Str. ""Holpuster Weg"" / B 201/",DEF0C,Schleswig,,B 201,1966,13.7,9.0,reinforced concrete,,2.2,2023,II,1,0,9,9.51688,54.53064
+BR-DE-039803,K 44 (Kr. SL-FL) / B 201/,DEF0C,Schleswig,K44,B 201,1978,15.4,15.8,prestressed concrete,,1.8,2023,II,5,0,9,9.52577,54.53159
+BR-DE-039804,"Wirtschaftsweg ""Schützenredder"" / B 201/",DEF0C,Schleswig,,B 201,1977,17.6,6.0,reinforced concrete,,1.7,2023,III,2,0,9,9.53904,54.53292
+BR-DE-039805,"Geh- und Radweg ""Ratsteich-Haferteich"" / B 201/",DEF0C,Schleswig,,B 201,1977,33.5,2.5,prestressed concrete,,2.0,2020,,2,0,9,9.55481,54.53556
+BR-DE-039806,K 16 (Kr. SL-FL) / B 201/,DEF0C,Schleswig,K16,B 201,1977,15.1,14.5,prestressed concrete,,1.9,2023,III,1,0,9,9.5568,54.53608
+BR-DE-039807,"Gem. Str. ""Berender Redder"" / B 201/",DEF0C,Schleswig,,B 201,1981,19.3,6.0,reinforced concrete,,1.7,2023,,0,0,9,9.56786,54.5393
+BR-DE-039808,B 201 / Viehtrift/,DEF0C,Schleswig,B201,,1984,5.0,11.0,reinforced concrete,,2.0,2023,II,1,0,9,9.57524,54.54183
+BR-DE-039809,"B 201 / Geh- und Radweg ""Triangel""/",DEF0C,Schleswig,B201,G+R,1980,3.6,14.0,reinforced concrete,,2.1,2020,II,8,0,9,9.5804,54.54378
+BR-DE-039810,"B 201 / Geh- und Radweg ""Tolk""/",DEF0C,Tolk,B201,G+R,1983,3.6,16.0,reinforced concrete,,1.9,2023,II,6,0,9,9.64896,54.57505
+BR-DE-039811,B 77 / B 76 (Riesbergbrücke)/,DEF0C,Schleswig,B77,B 76,2009,22.6,21.5,reinforced concrete,restriction for heavy traffic,2.1,2020,I,4,0,9,9.55394,54.49963
+BR-DE-039812,A 7 / Gemeindeweg (BW 708)/,DEF0C,Jagel,A7,G,1970,8.0,29.5,reinforced concrete,,2.4,2019,III,0,0,9,9.5858,54.4483
+BR-DE-039813,Gemeindeweg / A 7 (BW 709)/,DEF0C,Lottorf,,A 7,1970,52.0,6.5,prestressed concrete,,2.5,2019,III,1,0,9,9.57965,54.45573
+BR-DE-039814,A 7 / K 62 (Kr. SL-FL) (BW 710)/Rifa HH-FL,DEF0C,Jagel,A7,K 62,1970,14.1,14.8,reinforced concrete,,2.4,2019,III,0,0,9,9.56877,54.46412
+BR-DE-039815,Gemeindeweg / A 7 (BW 711)/,DEF0C,Jagel,,A 7,1970,52.0,6.5,prestressed concrete,,2.3,2019,III,2,0,9,9.55597,54.47066
+BR-DE-039816,B 77 / A 7 (BW 713)/,DEF0C,Jagel,B77,A 7,1971,52.7,14.8,prestressed concrete,,3.0,2019,II,5,0,9,9.54521,54.4756
+BR-DE-039817,"A 7 / Wi-Weg ""Wanderweg"" (BW 801)/",DEF0C,Schleswig,A7,WiWeg.,1975,10.0,67.5,reinforced concrete,,2.0,2022,II,2,0,9,9.53422,54.48239
+BR-DE-039818,B 77 / A 7 (BW 802) (AS Schleswig/Jagel)/,DEF0C,Busdorf,B77,A 7,1976,61.0,13.8,prestressed concrete,,2.4,2022,I,2,0,9,9.53411,54.48248
+BR-DE-039819,Wirtschaftsweg / A 7 (BW 804)/,DEF0C,Busdorf,,A 7,1975,47.4,6.0,prestressed concrete,,2.0,2022,III,0,0,9,9.52704,54.48861
+BR-DE-039820,K 30 (Kr. SL-FL) / A 7 (BW 805)/,DEF0C,Schleswig,K30,A 7,1975,67.0,13.0,prestressed concrete,,2.9,2022,II,1,0,9,9.51983,54.4945
+BR-DE-039821,Gemeindeweg / A 7 (BW 806)/,DEF0C,Dannewerk,,A 7,1976,51.1,6.5,prestressed concrete,,2.9,2022,III,0,0,9,9.51485,54.49778
+BR-DE-039822,B 77 / B 77 (BW 803)/,DEF0C,Schleswig,B77,B 77,1978,32.0,15.8,prestressed concrete,,2.2,2024,II,4,0,9,9.5474,54.48091
+BR-DE-039823,B 77 / DB + Wi-Wege/,DEF0C,Busdorf,B77,WiWeg.,1961,76.3,20.0,prestressed concrete,,2.8,2021,V,2,0,9,9.54981,54.4844
+BR-DE-039824,"B 77 / Geh- und Radweg ""Selker Kreuz""/",DEF0C,Busdorf,B77,G+R,1980,3.3,29.2,reinforced concrete,,2.0,2021,II,5,0,9,9.55516,54.48997
+BR-DE-039825,"Gem. Str. ""Kirchenweg"" / B 77/",DEF0C,Schleswig,,B 77,1962,43.6,7.0,prestressed concrete,,2.0,2021,III,2,0,9,9.55604,54.49342
+BR-DE-039826,"B 77 / Gem. Str. ""Busdorfer Weg"" (BW 803a)/(Hamco)",DEF0C,Busdorf,B77,G,1978,5.2,20.9,steel,,1.5,2024,II,2,0,9,9.54014,54.48254
+BR-DE-039827,B 202 / Neue Schlote/,DEF0C,Norderstapel,B202,,1959,16.7,11.5,prestressed concrete,,2.8,2021,II,0,0,9,9.27642,54.33982
+BR-DE-039828,B 202 / Große Schlote/,DEF0C,Norderstapel,B202,,1959,10.3,11.5,prestressed concrete,,2.8,2024,II,0,0,9,9.27122,54.34229
+BR-DE-039829,B 202 / Sorge/,DEF0C,Sandschleuse,B202,,1938,22.1,10.8,reinforced concrete,,1.8,2024,II,5,0,9,9.38647,54.32144
+BR-DE-039830,Geh- und Radweg entlang B 202 / Neue Sorge/,DEF0C,Christiansholm,,,2023,21.9,3.0,steel,,1.0,2023,,5,0,9,9.38659,54.32141
+BR-DE-039831,L 319 / A 7 (AS Großenaspe) (BW 403)/,DEF0D,Brokenlande,L319,A 7,1968,83.1,14.3,prestressed concrete,,2.4,2022,I,2,0,9,9.93388,54.00231
+BR-DE-039832,"Wi-Weg ""Brokenlande"" / A 7 (BW 404)/",DEF0D,Brokenlande,,A 7,1968,52.2,6.0,prestressed concrete,,2.2,2022,III,1,0,9,9.93274,54.00623
+BR-DE-039833,"Grünbrücke ""Brokenlande"" / A 7 (BW405a)/",DEF0D,Brokenlande,,A 7,2015,43.4,62.5,reinforced concrete,,1.7,2022,,1,0,9,9.93174,54.0166
+BR-DE-039834,K 52 (Kr. SE) / B 205 (BW 14)/,DEF0D,Rickling,K52,B 205,1969,26.4,11.8,prestressed concrete,,2.9,2022,II,3,0,9,10.16488,54.01472
+BR-DE-039835,K 102 (Kr. SE) / B 205 (BW 14)/,DEF0D,Klein Kummerfeld,K102,B 205,1996,21.8,11.2,reinforced concrete,,2.3,2022,I,0,0,9,10.06278,54.02304
+BR-DE-039836,"Gem. Str. ""Am Bahnhof"" / B 205 u. DB (BW 13)/",DEF0D,Kleinkummerfeld,,B 205,1997,24.0,6.0,prestressed concrete,,2.0,2022,,3,0,9,10.0407,54.03089
+BR-DE-039837,"Gem. Str. ""Braaker Weg"" / B 205 u. DB (BW 15)/",DEF0D,Neumünster,,B 205,2001,30.1,9.0,prestressed concrete,,2.3,2022,,2,0,9,10.09578,54.01422
+BR-DE-039838,"Wi-Weg ""Fladenmoorweg"" / B 205 (BW 16)/",DEF0D,Rickling,,B 205,2000,24.0,6.0,prestressed concrete,,2.4,2022,,2,0,9,10.1151,54.01924
+BR-DE-039839,B 430 / A 21 (AS Bornhöved)/,DEF0D,Bornhöved,B430,A 21,1971,67.2,23.0,prestressed concrete,,2.9,2019,IV,6,0,9,10.21641,54.07266
+BR-DE-039840,"Wi-Weg ""Bornhöved"" / A 21,/",DEF0D,Bornhöved,,A 21,1972,64.8,6.5,prestressed concrete,,2.3,2019,III,1,0,9,10.2189,54.06808
+BR-DE-039841,L 69 / B 430/,DEF0D,Bornhöved,L69,B 430,1971,36.7,11.0,prestressed concrete,,2.3,2019,II,4,0,9,10.22849,54.07349
+BR-DE-039842,B 430 / Alte Schwentine/,DEF0D,Bornhöved,B430,,1971,2.2,28.7,reinforced concrete,,2.5,2019,II,0,0,9,10.23322,54.07315
+BR-DE-039843,"B 430 / Wi-Weg ""Am Schwarzen Berg""/",DEF0D,Bornhöved,B430,WiWeg.,1972,8.7,14.0,reinforced concrete,,2.5,2019,II,1,0,9,10.24037,54.0724
+BR-DE-039844,K 39 (Kr. SE) / B 205 (BW 9)/,DEF0D,Rickling,K39,B 205,1968,35.5,9.5,prestressed concrete,,2.7,2022,II,4,0,9,10.18056,54.00197
+BR-DE-039845,"Wi-Weg ""Rickling"" / B 205 (BW 11)/",DEF0D,Rickling,,B 205,1968,28.8,6.5,reinforced concrete,,2.3,2022,III,1,0,9,10.1741,54.011
+BR-DE-039846,K 39 (Kr. SE) / A 21 (BW 503)/,DEF0D,Daldorf,K39,A 21,1986,43.1,11.8,prestressed concrete,,3.0,2020,I,1,0,9,10.24278,54.01754
+BR-DE-039847,"Wi-Weg ""Wöschenhoff"" / A 21 (BW 504)/",DEF0D,Daldorf,,A 21,2005,42.5,6.0,prestressed concrete,,2.5,2024,I,2,0,9,10.24783,54.01143
+BR-DE-039848,K 52 (Kr. SE) / A 21 (BW 501) (AS Trappenkamp)/,DEF0D,Trappenkamp,K52,A 21,2005,51.8,13.2,prestressed concrete,,2.4,2024,I,1,0,9,10.23852,54.0412
+BR-DE-039849,A 21 / Brandsau (BW 511)/Rifa Bad Segeberg - Kiel,DEF0D,Daldorf,A21,,2005,7.6,14.1,reinforced concrete,restriction for heavy traffic,2.0,2024,I,2,0,9,10.25319,54.00307
+BR-DE-039850,A 21 / K 40 (Kr. SE)/Rifa SE - KI,DEF0D,Bornhöved,A21,K 40,2018,20.5,15.2,prestressed concrete,,2.3,2023,I,1,0,9,10.22167,54.06403
+BR-DE-039851,Geh- und Radweg entl. B 206 / Verbandsgraben Nr.2/,DEF0D,Wrist,,,1997,5.7,2.5,reinforced concrete,,2.1,2021,,2,0,9,9.77409,53.92802
+BR-DE-039852,B 206 / A 7 (AS Bad Bramstedt) (BW 305)/,DEF0D,Bad Bramstedt,B206,A 7,1993,47.7,16.6,prestressed concrete,,2.0,2023,II,9,0,9,9.93692,53.90435
+BR-DE-039853,"Wi-Weg ""Bimöhlen"" / A 7 (BW 307)/",DEF0D,Bimöhlen,,A 7,1969,51.2,6.3,prestressed concrete,,2.2,2011,III,3,0,9,9.9417,53.928
+BR-DE-039854,K 111 (Kr. SE) / A 7 (BW 309)/,DEF0D,Bimöhlen,K111,A 7,1970,92.4,12.2,prestressed concrete,,1.7,2022,I,4,0,9,9.94649,53.93925
+BR-DE-039855,Gem. Str. / A 7 (BW 310)/,DEF0D,Grünplan,,A 7,1969,47.8,9.0,prestressed concrete,,1.9,2017,II,3,0,9,9.95022,53.95409
+BR-DE-039856,"Wi-Weg ""Clashorn"" / A 7 (BW 311)/",DEF0D,Clashorn,,A 7,1969,51.5,6.5,prestressed concrete,,2.0,2011,III,0,0,9,9.93662,53.90796
+BR-DE-039857,"Wi-Weg ""Großenaspe"" / A 7 (BW 312)/",DEF0D,Großenaspe,,A 7,1970,56.8,6.0,prestressed concrete,,2.3,2022,III,5,1,9,9.94902,53.96914
+BR-DE-039858,K 58 (Kr. SE) / A 7 (BW 313)/,DEF0D,Großenaspe,K58,A 7,1970,87.9,9.0,prestressed concrete,,1.8,2022,II,2,0,9,9.94347,53.98277
+BR-DE-039859,B 4 / Schmalfelder Au/,DEF0D,Bad Bramstedt,B4,,1938,15.2,12.7,reinforced concrete,,2.3,2020,III,5,0,9,9.88265,53.9151
+BR-DE-039860,B 4 / Geh- und Radweg (Unterführung)/,DEF0D,Bad Bramstedt,B4,G+R,1986,3.5,13.0,reinforced concrete,,2.3,2020,II,5,0,9,9.8827,53.91524
+BR-DE-039861,"K 96 (Kr. SE) / B 206 ""OU Bad Bramstedt""/",DEF0D,Hitzhusen,K96,B 206,2007,23.4,12.2,reinforced concrete,,2.0,2024,I,0,0,9,9.84339,53.93308
+BR-DE-039862,"L 122 / B 206 ""OU Bad Bramstedt""/",DEF0D,Bad Bramstedt,L122,B 206,2008,29.1,12.2,prestressed concrete,restriction for heavy traffic,2.7,2019,I,0,0,9,9.86953,53.9354
+BR-DE-039863,"Wi-Weg ""Fuhlendorf"" / B 206 ""OU Bad Bramstedt""/",DEF0D,Fuhlendorf,,B 206,2008,24.0,4.5,reinforced concrete,,1.7,2025,I,0,0,9,9.8766,53.93286
+BR-DE-039864,"Gem. Str. ""Kieler Str."" / B 206 ""OU Bad Bramstedt""/",DEF0D,Bad Bramstedt,,B 206,2008,26.2,13.2,prestressed concrete,,2.5,2019,I,0,0,9,9.89156,53.93317
+BR-DE-039865,"B 206 ""OU Bad Bramst."" / Gem. Str.""Großenasper Weg""/",DEF0D,Bad Bramstedt,B206,G,2011,17.0,11.6,reinforced concrete,,2.3,2022,I,0,0,9,9.90776,53.93276
+BR-DE-039866,"B 206 ""OU Bad Bramstedt"" / AKN/",DEF0D,Bad Bramstedt,B206,,2010,15.0,11.6,reinforced concrete,,2.4,2022,I,1,0,9,9.91143,53.93086
+BR-DE-039867,"Wi-Weg / B 206 ""OU Bad Bramstedt""/",DEF0D,Bad Bramstedt,,B 206,2010,24.1,4.5,reinforced concrete,,1.9,2021,I,0,0,9,9.91319,53.92854
+BR-DE-039868,"B 206 ""OU Bad Bramstedt"" / K 111 (Kr. SE)/",DEF0D,Bad Bramstedt,B206,K 111,2011,28.0,15.1,prestressed concrete,,1.8,2022,I,9,0,9,9.91337,53.9262
+BR-DE-039869,"B 206 ""OU Bad Bramstedt"" / Osterau/",DEF0D,Bad Bramstedt,B206,,2011,92.0,11.6,prestressed concrete,restriction for heavy traffic,2.5,2022,I,1,0,9,9.90519,53.91858
+BR-DE-039870,"B 4 ""Lohstücker Weg"" / AKN/",DEF0D,Bad Bramstedt,B4,,2011,17.0,12.2,reinforced concrete,,2.4,2022,I,0,0,9,9.89094,53.91648
+BR-DE-039871,A 7 / Osterau (BW308)/Rifa FL -HH,DEF0D,Bimöhlen,A7,,2016,23.1,17.7,reinforced concrete,,1.7,2022,I,0,0,9,9.94496,53.9355
+BR-DE-039872,Grünbrücke / A 7 (BW7.18)/,DEF0D,Bad Bramstedt,,A 7,2018,42.2,60.0,reinforced concrete,,1.7,2023,,1,1,9,9.93847,53.89851
+BR-DE-039873,A 7 / Flottbek (BW401)/Rifa FL-HH,DEF0D,Brokenlande,A7,,2016,9.0,17.6,reinforced concrete,,1.8,2017,I,4,0,9,9.93627,53.99639
+BR-DE-039874,A 7 / Meiereigraben (BW313a)/Rifa FL-HH,DEF0D,Großenaspe,A7,,2016,7.0,17.6,reinforced concrete,,1.8,2017,I,4,0,9,9.94649,53.97666
+BR-DE-039875,A 7 / Holmau (BW306)/Rifa FL-HH,DEF0D,Clashorn,A7,,2018,12.0,17.6,reinforced concrete,,1.8,2023,I,3,0,9,9.93723,53.91457
+BR-DE-039876,B 432 / Wi-Weg/,DEF0D,Mözen,B432,WiWeg.,1972,9.6,13.8,reinforced concrete,,2.4,2019,II,4,0,9,10.26194,53.90752
+BR-DE-039877,B 432 / Mözener Au/Radwegbereich,DEF0D,Mözen,B432,,1973,11.2,2.8,reinforced concrete,,2.9,2019,III,1,0,9,10.26173,53.90885
+BR-DE-039878,B 432 / Trave/,DEF0D,Bad Segeberg,B432,,1845,9.7,24.2,stone,,2.5,2021,III,2,0,9,10.28144,53.92967
+BR-DE-039879,A 21 / K 102 + DB NMS-OD (BW 603)/Rifa Schwarzenbek-Kiel,DEF0D,Fahrenkrug,A21,K 102,2000,47.6,13.5,prestressed concrete,,3.0,2019,III,2,0,9,10.27669,53.93887
+BR-DE-039880,"Wi-Weg ""Heidkaten"" / B 205 (BW 5)/",DEF0D,Negernbötel,,B 205,1968,22.2,6.4,reinforced concrete,,2.3,2022,III,1,0,9,10.22674,53.97324
+BR-DE-039881,K 103 (Kr. SE) / B 205 (BW 7)/,DEF0D,Fehrenbötel,K103,B 205,1968,21.5,10.5,prestressed concrete,,2.2,2022,I,3,0,9,10.19,53.98688
+BR-DE-039882,B 205 / Rothenmühlenau (BW 8)/,DEF0D,Rickling,B205,,1966,5.6,14.0,reinforced concrete,,2.1,2022,III,0,0,9,10.18362,53.9935
+BR-DE-039883,"Gem. Str. ""Oldesloer Str."" / B 206 (BW 7)/",DEF0D,Bad Segeberg,,B 206,1964,54.4,11.3,prestressed concrete,,2.4,2021,V,35,0,9,10.31952,53.92799
+BR-DE-039884,"B 206 / Gem. Str. ""Stadtstraße"" (BW 5)/",DEF0D,Bad Segeberg,B206,G,1964,10.0,20.5,reinforced concrete,,2.8,2021,III,32,1,9,10.30462,53.9354
+BR-DE-039885,"B 206 / Gem. Str. ""Stadtstraße"" (BW 4.1)/",DEF0D,Bad Segeberg,B206,G,1985,16.1,20.5,reinforced concrete,,1.9,2019,II,33,1,9,10.30424,53.93544
+BR-DE-039886,B 432 / B 206 (BW 1)/,DEF0D,Bad Segeberg,B432,B 206,1966,66.6,15.6,prestressed concrete,,2.7,2021,II,29,0,9,10.29492,53.93674
+BR-DE-039887,B 206 / Trave (BW 1) (Carl-Isenberg-Brücke)/,DEF0D,Bad Segeberg,B206,,1963,16.2,33.8,reinforced concrete,,2.5,2021,III,24,0,9,10.29172,53.93815
+BR-DE-039888,B 432 / Rönnau (BW 3)/,DEF0D,Klein Rönnau,B432,,1918,2.6,8.5,stone,,2.1,2019,II,9,0,9,10.32428,53.96323
+BR-DE-039889,"Gem. Str. ""Lehmberg"" / A 21 (BW 507)/",DEF0D,Negernbötel,,A 21,1988,42.0,6.0,prestressed concrete,,2.4,2024,I,1,0,9,10.23824,53.97886
+BR-DE-039890,K 60 (Kr. SE) / A 21 (BW 508)/,DEF0D,Wahlstedt,K60,A 21,1987,48.3,11.8,prestressed concrete,,2.8,2024,I,1,0,9,10.2394,53.9739
+BR-DE-039891,K 60 (Kr. SE) / B 205 (BW 509)/,DEF0D,Wahlstedt,K60,B 205,1986,29.1,13.8,prestressed concrete,,2.4,2022,I,1,0,9,10.23712,53.97056
+BR-DE-039892,Wi-Weg / A 21 (BW 601)/,DEF0D,Schackendorf,,A 21,1991,53.2,6.0,prestressed concrete,,2.7,2024,II,4,0,9,10.26481,53.95722
+BR-DE-039893,Ast der A 21 / A 21 (BW 510)/,DEF0D,Wahlstedt,A21,A 21,1986,108.0,9.5,prestressed concrete,,2.4,2024,III,0,0,9,10.2456,53.96924
+BR-DE-039894,A 21 / B 206 (BW 27/604) (AS Bad Segeberg-Nord)/Rifa Schwarzenbek-Kiel,DEF0D,Bad Segeberg,A21,B 206,1991,27.1,11.5,reinforced concrete,,2.4,2024,IV,12,0,9,10.27748,53.93421
+BR-DE-039895,A 21 / Mözener Au (BW 29)/Rifa Schwarzenbek - Kiel,DEF0D,Mözen,A21,,1990,6.4,30.1,reinforced concrete,,2.8,2020,III,0,0,9,10.27448,53.91306
+BR-DE-039896,"Wi-Weg ""Mözen-Schwissel"" / A 21 (BW 703)/",DEF0D,Mözen,,A 21,1989,48.4,6.0,prestressed concrete,,2.5,2020,II,1,0,9,10.27558,53.90419
+BR-DE-039897,A 21 / Radweg (BW 506)/,DEF0D,Negernbötel,A21,Radweg,1991,3.5,26.6,reinforced concrete,,2.5,2020,II,0,0,9,10.24017,53.9862
+BR-DE-039898,A 21 / B 432 (BW 701 + 701a) (AS Bad Segeberg-Süd)/Rifa Schwarzenbek - Kiel (BW 701),DEF0D,Högersdorf,A21,B 432,1999,86.4,12.8,prestressed concrete,,3.0,2024,III,11,0,9,10.27379,53.92063
+BR-DE-039899,"Grünbrücke ""Kiebitzholm"" im Zuge der A 21 (BW 505)/",DEF0D,Negernbötel,,A 21,2005,34.5,47.0,prestressed concrete,,2.0,2024,II,0,0,9,10.24919,53.99595
+BR-DE-039900,"A 21 / Wi-Weg ""Schackendorf""/Rifa Schwarzenbek - Kiel",DEF0D,Schackendorf,A21,WiWeg.,2013,6.2,16.7,reinforced concrete,restriction for heavy traffic,2.4,2024,II,7,0,9,10.27461,53.95095
+BR-DE-039901,Geh- und Radweg entl. B 432 / Trave/,DEF0D,Gnissau,,,1991,22.7,2.4,prestressed concrete,,2.5,2019,,0,0,9,10.45474,53.99212
+BR-DE-039902,B 206 / K 7 (Kr. SE) (BW 10)/,DEF0D,Bad Segeberg,B206,K 7,1964,35.3,18.8,reinforced concrete,,2.5,2021,II,4,0,9,10.33375,53.92262
+BR-DE-039903,B 432 / Trave (BW 8)/,DEF0D,Gnissau,B432,,1972,11.7,12.0,prestressed concrete,,2.5,2019,II,0,0,9,10.45474,53.99212
+BR-DE-039904,B 432 / Warder See (Trave)(BW 7)/,DEF0D,Warder,B432,,1972,14.7,12.0,reinforced concrete,,2.4,2019,II,0,0,9,10.38959,53.97621
+BR-DE-039905,Geh- und Radweg entlang B 432 / Warder See/,DEF0D,Wensin,,,1990,29.2,2.5,prestressed concrete,,2.3,2019,,0,0,9,10.38959,53.97621
+BR-DE-039906,L 69 / A 20 (BW 3.02) (AS Geschendorf)/,DEF0D,Geschendorf,L69,A 20,2007,52.0,12.2,prestressed concrete,restriction for heavy traffic,2.5,2024,I,1,0,9,10.45841,53.92255
+BR-DE-039907,"Wi-Weg ""Wohldredder"" / A 20 (BW 4.08)/",DEF0D,Geschendorf,,A 20,2007,52.0,6.0,composite steel and concrete,,2.3,2024,I,2,0,9,10.43667,53.92418
+BR-DE-039908,A 20 / Strukdorfer Au (BW 3.03)/,DEF0D,Strukdorf,A20,,2009,6.2,41.6,steel,,2.5,2020,I,6,0,9,10.4786,53.9256
+BR-DE-039909,Gem. Str. / A 20 (BW 3.04)/,DEF0D,Strukdorf,,A 20,2007,45.7,10.0,prestressed concrete,,2.4,2024,I,0,0,9,10.48406,53.92523
+BR-DE-039910,K 5 (Kr. SE) / A 20 (BW 4.01)/,DEF0D,Weede,K5,A 20,2009,52.0,10.0,composite steel and concrete,,2.3,2020,I,0,0,9,10.36203,53.91913
+BR-DE-039911,"Gem. Str. ""Weede"" / A 20 (BW 4.03) (AS Weede)/",DEF0D,Weede,,A 20,2008,49.5,10.0,prestressed concrete,,2.2,2020,I,3,0,9,10.38272,53.91854
+BR-DE-039912,A 20 / Steinbek (BW 4.04)/Rifa HRO - Bad Segeberg,DEF0D,Steinbek,A20,,2008,16.5,15.2,reinforced concrete,restriction for heavy traffic,1.3,2020,I,2,0,9,10.40224,53.91808
+BR-DE-039913,A 20 / Bißnitz und Wildwechsel (BW 4.06)/Rifa Rostock - Bad Segeberg,DEF0D,Steinbeck,A20,,2009,19.5,14.9,reinforced concrete,,2.4,2024,I,1,0,9,10.41717,53.91911
+BR-DE-039914,K 4 (Kr. SE) / A 20 (BW 4.07)/,DEF0D,Geschendorf,K4,A 20,2009,52.0,12.2,composite steel and concrete,,2.5,2020,I,2,0,9,10.42329,53.92048
+BR-DE-039915,"Grünbrücke ""Hainholz"" im Zuge der A 20 (BW 3.05)/",DEF0D,Strukdorf,,A 20,2007,45.8,49.1,reinforced concrete,,2.6,2024,,2,0,9,10.50153,53.91834
+BR-DE-039916,Wanderweg / A 20 (BW 3.05.1)/,DEF0D,Langniendorf,,A 20,2007,46.0,3.0,prestressed concrete,,2.3,2024,,1,0,9,10.50699,53.9165
+BR-DE-039917,L 71 / A 20 (BW 3.06)/,DEF0D,Langniendorf,L71,A 20,2006,52.0,12.2,prestressed concrete,,2.5,2024,I,0,0,9,10.5232,53.91557
+BR-DE-039918,"Gem. Str. ""IM RÖSCH"" / A 7 (BW 207)/",DEF0D,Alveslohe,,A 7,1969,48.0,7.9,prestressed concrete,,1.0,2022,III,5,0,9,9.93145,53.79904
+BR-DE-039919,K 104 (Kr. Segeberg) / A 7 (BW 209)/,DEF0D,Alveslohe,K104,A 7,1968,91.4,9.7,prestressed concrete,,2.3,2022,I,5,0,9,9.92398,53.81604
+BR-DE-039920,L 210 / A 7 (BW 210)/,DEF0D,Moorkaten,L210,A 7,1969,71.8,12.3,prestressed concrete,,1.9,2022,I,2,0,9,9.92322,53.82535
+BR-DE-039921,Gem. Str. / A 7 (BW 301)/,DEF0D,Nützen,,A 7,1969,47.8,8.9,prestressed concrete,,2.0,2023,II,3,0,9,9.94502,53.86214
+BR-DE-039922,K 81 (Kr. SE) / A 7 (BW 303)/,DEF0D,Schmalfeld,K81,A 7,1969,47.6,8.9,prestressed concrete,,2.9,2023,II,3,0,9,9.94603,53.88097
+BR-DE-039923,B 4 / Dreckau/,DEF0D,Lentföhrden,B4,,1937,2.5,13.0,stone,,2.2,2020,II,2,0,9,9.88852,53.87226
+BR-DE-039924,Ast der A 7 / A 7 (BW 1) (AS Henstedt-Ulzburg)/,DEF0D,Alveslohe,A7,A 7,2000,52.3,13.1,prestressed concrete,,1.8,2022,III,7,0,9,9.92854,53.80388
+BR-DE-039925,A 7 / Schmalfelder Au + Wi-Weg (BW304)/Rifa FL-HH,DEF0D,Schmalfeld,A7,WiWeg.,2018,50.3,17.6,prestressed concrete,,2.3,2023,I,5,0,9,9.94109,53.89244
+BR-DE-039926,A 7 / Ohlau (BW302)/Rifa FL-HH,DEF0D,Nützen,A7,,2018,11.6,17.6,reinforced concrete,,1.7,2023,I,4,0,9,9.94686,53.86835
+BR-DE-039927,L 320 / A 7 (AS Kaltenkirchen) (BW211)/,DEF0D,Kaltenkirchen,L320,A 7,2017,63.4,17.0,prestressed concrete,,1.3,2018,I,13,0,9,9.93564,53.84834
+BR-DE-039928,A 7 / Krückau (BW208)/Rifa FL-HH,DEF0D,Kaltenkirchen,A7,,2016,10.7,17.6,reinforced concrete,,1.2,2017,I,2,0,9,9.9263,53.80921
+BR-DE-039929,"Wi-Weg ""Schirnau"" / A7 (BW213)/",DEF0D,Kaltenkirchen,,A 7,2016,53.2,6.0,reinforced concrete,,1.1,2022,,3,0,9,9.92596,53.83509
+BR-DE-039930,"Wi.-Weg ""Kampen"" / A 7 (BW212)/",DEF0D,Kaltenkirchen,,A 7,2018,54.0,6.5,prestressed concrete,,1.0,2018,I,6,0,9,9.93923,53.85269
+BR-DE-039931,B 432 / Niendorfer Au/,DEF0D,Groß Niendorf,B432,,1958,3.4,20.8,reinforced concrete,,2.9,2021,III,0,0,9,10.24107,53.84898
+BR-DE-039932,B 432 / K 13 (Kr. SE)/,DEF0D,Groß Niendorf,B432,K 13,1972,18.3,12.0,reinforced concrete,,2.5,2021,II,2,0,9,10.24229,53.85088
+BR-DE-039933,B 432 / Leezener Au/,DEF0D,Leezen,B432,,1958,3.7,16.4,reinforced concrete,,2.8,2021,III,6,0,9,10.25365,53.86918
+BR-DE-039934,K 82 (Kr. SE) / A 21 (BW 704) (AS Schwissel)/,DEF0D,Schwissel,K82,A 21,1990,43.6,14.8,prestressed concrete,,2.5,2020,I,1,0,9,10.27812,53.89742
+BR-DE-039935,K 12 (Kr. SE) / A 21 (BW 705)/,DEF0D,Schwissel,K12,A 21,1990,48.8,11.8,prestressed concrete,,2.5,2020,I,1,0,9,10.29737,53.88952
+BR-DE-039936,"Wi-Weg ""Traveweg"" / A 21 (BW 707)/",DEF0D,Bebensee,,A 21,1990,48.4,6.0,prestressed concrete,,2.0,2020,III,1,0,9,10.31056,53.87657
+BR-DE-039937,A 21 / L 167 (BW 709)/Rifa Schwarzenbek-Kiel,DEF0D,Neversdorf,A21,L 167,1990,18.0,13.9,reinforced concrete,,2.4,2020,II,1,0,9,10.30562,53.85764
+BR-DE-039938,"A 21 / Wi-Weg ""Neversdorf"" (BW 708)/Rifa Schwarzenbek-Kiel",DEF0D,Neversdorf,A21,WiWeg.,1986,5.0,11.6,reinforced concrete,,2.4,2024,III,1,0,9,10.30738,53.86307
+BR-DE-039939,"A 21 / Wi-Weg ""Bebensee"" (BW 31/706)/Rifa Schwarzenbek-Kiel",DEF0D,Bebensee,A21,WiWeg.,1989,5.0,11.7,reinforced concrete,,2.8,2024,III,1,0,9,10.30974,53.88116
+BR-DE-039940,A 7 und Wi-Weg / Pinnau (BW 204)/,DEF0D,Alveslohe,A7,,1967,4.5,49.1,reinforced concrete,,1.0,2022,III,6,0,9,9.93975,53.78367
+BR-DE-039941,L 75 / A 7 (BW 205)/,DEF0D,Alveslohe,L75,A 7,1968,84.1,10.9,prestressed concrete,,2.3,2017,I,11,0,9,9.93711,53.78878
+BR-DE-039942,A 7 / Bahn AKN + Gem. Str. (BW201)/Rifa FL-HH,DEF0D,Ellerau,A7,G,2016,29.0,18.3,prestressed concrete,,1.7,2017,I,4,0,9,9.9497,53.75816
+BR-DE-039943,K 24 (Kr. Segeberg) / A 7 (BW203)/,DEF0D,Ulzburg,K24,A 7,2016,55.3,11.8,reinforced concrete,,1.2,2022,I,5,0,9,9.9445,53.77382
+BR-DE-039944,"A 7 / Gem. Str. ""Moortwiete""(BW202)/Rifa FL-HH",DEF0D,Ellerau,A7,G,2016,8.1,17.6,reinforced concrete,,1.7,2017,I,0,0,9,9.94863,53.76343
+BR-DE-039945,Wi.-Weg / Pinnau (BW204a)/,DEF0D,Alveslohe,,,2016,4.8,4.5,reinforced concrete,,1.0,2022,I,6,0,9,9.93975,53.78366
+BR-DE-039946,B 432 / Geh- und Radweg/,DEF0D,Norderstedt,B432,G+R,1965,4.4,11.1,reinforced concrete,,2.3,2022,II,3,0,9,10.06576,53.70689
+BR-DE-039947,B 432 / Alster/,DEF0D,Naherfurth,B432,,1958,7.1,15.2,reinforced concrete,,2.3,2020,III,1,0,9,10.12429,53.77177
+BR-DE-039948,Krohnstieg Unterführung K24.03/Überbau West,DEF0D,Im Zuge Zeppelinstraße B433 über Krohnstieg,B433,B 433,1997,61.5,12.8,prestressed concrete,,2.3,2021,III,6,0,9,9.98578,53.64904
+BR-DE-039949,"Gem. Str. ""Hasloher Weg"" / A 7 (BW105)/",DEF0D,Norderstedt,,A 7,2017,56.2,11.8,prestressed concrete,,1.4,2023,,1,0,9,9.94583,53.68901
+BR-DE-039950,A 7 / Moorbek (BW104)/Rifa FL-HH,DEF0D,Norderstedt,A7,,2017,9.9,17.6,reinforced concrete,,2.0,2023,I,4,0,9,9.94582,53.68819
+BR-DE-039951,"Gem. Str. ""Garstedter Weg"" / A 7 (BW103)/",DEF0D,Garstedt,,A 7,2016,53.4,8.6,prestressed concrete,,1.8,2022,I,4,0,9,9.94316,53.67613
+BR-DE-039952,B 430 / Mühlenau (BW 13.01)/,DEF0E,Hadenfeld,B430,,1989,6.8,12.2,reinforced concrete,,2.3,2021,II,1,0,9,9.45857,54.03006
+BR-DE-039953,A 23 / Mühlenau (BW 8.11)/,DEF0E,Hadenfeld,A23,,1989,6.7,37.7,reinforced concrete,,1.7,2022,II,0,0,9,9.45305,54.02496
+BR-DE-039954,B 430 / A 23 (BW 8.12) (AS Schenefeld)/,DEF0E,Hadenfeld,B430,A 23,1987,43.0,14.8,prestressed concrete,,2.4,2022,II,6,0,9,9.44312,54.02992
+BR-DE-039955,A 23 / Wasserlauf + Wildwechsel (BW 8.13a)/Rifa Heide - HH,DEF0E,Holstenbrook,A23,,1987,2.5,13.2,reinforced concrete,,2.2,2022,II,1,0,9,9.43387,54.03421
+BR-DE-039956,"Wi-Weg ""Holstenbrook"" / A 23 (BW 8.14)/",DEF0E,Kohlenbek,,A 23,1987,42.8,8.0,prestressed concrete,,2.3,2022,I,3,0,9,9.42666,54.03738
+BR-DE-039957,Wi-Weg / A 23 (BW 8.15)/,DEF0E,Nienbüttel,,A 23,1985,48.4,6.0,prestressed concrete,,2.0,2022,III,1,0,9,9.41002,54.04406
+BR-DE-039958,A 23 / Wildwechsel (BW 8.16)/Rifa Heide - HH,DEF0E,Bokhorst,A23,,1985,5.0,13.2,reinforced concrete,,2.3,2022,II,0,0,9,9.40093,54.04738
+BR-DE-039959,"Gem. Str. ""Wackener Weg"" / A 23 (BW 8.17)/",DEF0E,Bokelrehm,,A 23,1986,44.5,9.0,prestressed concrete,,1.9,2022,I,0,0,9,9.39545,54.04926
+BR-DE-039960,A 23 / Wi-Weg (BW 8.18)/Rifa Heide-Hamburg,DEF0E,Besdorf,A23,WiWeg.,1985,6.2,13.2,reinforced concrete,,2.4,2022,II,1,0,9,9.37378,54.05617
+BR-DE-039961,L 131 / A 23 (BW 8.19) (AS Hanerau-Hademarschen)/,DEF0E,Besdorf,L131,A 23,1986,54.4,11.8,prestressed concrete,,2.8,2022,I,0,0,9,9.36242,54.05941
+BR-DE-039962,"Wi-Weg ""Saarener Weg"" / A 23 (BW 8.08)/",DEF0E,Kaaks,,A 23,1986,53.2,6.0,prestressed concrete,,2.3,2022,III,2,0,9,9.47912,54.00512
+BR-DE-039963,"Wi-Weg ""Dorfstraße"" / A 23 (BW 8.09)/",DEF0E,Kaisborstel,,A 23,1986,42.8,8.0,prestressed concrete,,2.8,2022,III,2,0,9,9.46666,54.01634
+BR-DE-039964,A 23 / Wildwechsel (BW 8.08.1)/,DEF0E,Kaisborstel,A23,,1989,4.9,43.2,reinforced concrete,,2.4,2022,II,0,0,9,9.47066,54.01326
+BR-DE-039965,"Wi-Weg ""Hörsten"" / A 23 (BW 8.10)/",DEF0E,Mehlbek,,A 23,1986,53.2,6.0,prestressed concrete,,2.4,2022,III,2,0,9,9.45838,54.02196
+BR-DE-039966,B 77 / Wi-Weg/,DEF0E,Peissen,B77,WiWeg.,1985,7.2,12.8,reinforced concrete,,1.9,2021,II,0,0,9,9.59591,54.02722
+BR-DE-039967,"Wi-Weg ""Reher"" / B 430 (BW 2304)/",DEF0E,Reher,,B 430,1990,25.8,6.0,prestressed concrete,,2.0,2021,,1,0,9,9.56666,54.06946
+BR-DE-039968,"Wi-Weg ""Schotten"" / B 5 (BW 16)/",DEF0E,Schotten,,B 5,1985,266.0,6.0,prestressed concrete,,2.8,2020,,0,0,9,9.3262,53.91262
+BR-DE-039969,B 5 / Schottener Wettern (BW 15)/,DEF0E,Schotten bei Wilster,B5,,1983,3.2,60.1,steel,,1.0,2021,II,0,0,9,9.31646,53.91387
+BR-DE-039970,B 5 / Nortorfer Kanal/,DEF0E,Nortorf bei Wilster,B5,,1983,2.2,56.9,steel,,1.4,2021,II,0,0,9,9.29238,53.91493
+BR-DE-039971,"Gehweg ""Wetterndorf"" / B 5 (BW 13.3)/",DEF0E,Landscheide,,B 5,1985,55.5,2.5,reinforced concrete,,2.7,2021,,0,0,9,9.28036,53.91508
+BR-DE-039972,B 431 / B 5 (BW 11.2)/,DEF0E,Landscheide,B431,B 5,1985,308.0,15.4,prestressed concrete,,2.7,2020,II,1,0,9,9.2553,53.91719
+BR-DE-039973,"B 5 / NOK (Hochbrücke ""Brunsbüttel"")/Schleppkonstruktion Ost, Überbau Süd",DEF0E,Brunsbüttel,B5,B 5 (Ast),1983,41.2,12.6,prestressed concrete,,3.0,2023,III,0,0,9,9.22065,53.92019
+BR-DE-039974,B 431 / Harrwettern/,DEF0E,Landscheide,B431,,2003,4.7,18.2,steel,,1.8,2021,II,0,0,9,9.26098,53.91118
+BR-DE-039975,A 23 / Lübschenkamper Wettern/Rifa Heide - Hamburg,DEF0E,Itzehoe-Wellenkamp,A23,,2007,4.8,25.6,reinforced concrete,restriction for heavy traffic,2.9,2024,III,0,0,9,9.48147,53.91581
+BR-DE-039976,"A 23, Rifa HH / B 5 ""Lindenstraße""/",DEF0E,Itzehoe,A23,B 5,2014,49.9,16.3,reinforced concrete,,2.0,2019,I,7,0,9,9.48203,53.93339
+BR-DE-039977,L 127 / A 23 (BW 8.01) (AS Itzehoe Nord)/,DEF0E,Edendorf,L127,A 23,1988,43.5,13.8,prestressed concrete,,2.4,2019,I,4,0,9,9.49036,53.95692
+BR-DE-039978,A 23 / Wi-Weg (BW 8.02.1)/,DEF0E,Ottenbüttel,A23,WiWeg.,1988,14.2,26.5,reinforced concrete,,2.3,2019,II,2,0,9,9.49192,53.96756
+BR-DE-039979,A 23 / Mühlenbach (BW 8.02)/,DEF0E,Ottenbüttel,A23,,1989,4.6,55.6,reinforced concrete,,2.0,2019,II,0,0,9,9.49187,53.96988
+BR-DE-039980,A 23 / Wi-Weg (BW 8.03)/,DEF0E,Ottenbüttel,A23,WiWeg.,1988,14.3,26.5,reinforced concrete,,2.2,2019,II,1,0,9,9.49185,53.97237
+BR-DE-039981,K 62 (Kr. Steinburg) / A 23 (BW 8.04)/,DEF0E,Kaaks,K62,A 23,1989,43.2,11.8,prestressed concrete,,2.4,2019,I,2,0,9,9.49014,53.98716
+BR-DE-039982,A 23 / Tiertunnel (BW 8.04.1)/Rifa Heide - HH,DEF0E,Kaaks,A23,,1989,3.5,13.2,reinforced concrete,,2.2,2019,II,2,0,9,9.48996,53.98767
+BR-DE-039983,A 23 / Bekau (BW 8.05)/Rifa Heide - HH,DEF0E,Kaaks,A23,WiWeg.,1989,16.0,12.6,prestressed concrete,,2.9,2019,II,1,0,9,9.48742,53.99332
+BR-DE-039984,A 23 / Geh- und Radweg (BW 8.06)/Rifa Heide - HH,DEF0E,Kaaks,A23,G+R,1989,4.6,13.2,reinforced concrete,,2.4,2019,II,3,0,9,9.48551,53.99652
+BR-DE-039985,B 5 / Bekau (BW 604)/,DEF0E,Bekdorf,B5,,1990,15.2,16.0,reinforced concrete,,2.5,2021,II,0,0,9,9.43441,53.9361
+BR-DE-039986,L 327 / B 5 und DB AG (Brückenkreuz Bekdorf)/Brücke in der L 327 ( ehem. B 431 ),DEF0E,Bekdorf,L327,B 5,1992,293.0,12.2,prestressed concrete,,2.5,2021,I,3,0,9,9.42897,53.93514
+BR-DE-039987,L 135 / B 5 (BW 607)/,DEF0E,Wilster,L135,B 5,1992,24.6,12.8,prestressed concrete,,2.7,2021,I,1,0,9,9.4052,53.92501
+BR-DE-039988,B 5 / K 13 (Kr. Steinburg) + Wilsterau (BW 708)/,DEF0E,Wilster,B5,K 13,1975,77.4,13.6,prestressed concrete,,2.3,2021,II,1,0,9,9.38857,53.91562
+BR-DE-039989,B 5 / L 136 (BW 709)/,DEF0E,Wilster,B5,L 136,1975,39.2,20.5,prestressed concrete,,2.0,2021,I,1,0,9,9.3767,53.9127
+BR-DE-039990,B 5 / Kampritter Wettern (BW 710)/,DEF0E,Dammfleth,B5,,1985,2.4,22.1,steel,,1.5,2021,II,0,0,9,9.35456,53.91078
+BR-DE-039991,K 63 (Kr. Steinburg) / B 5 (BW 18.1)/,DEF0E,Wilster,K63,B 5,1985,414.0,11.0,prestressed concrete,,2.5,2022,I,0,0,9,9.35167,53.91077
+BR-DE-039992,K 36 (Kr. Steinburg) / B 5 (BW 602)/,DEF0E,Heiligenstedten,K36,B 5,1986,22.0,11.8,reinforced concrete,,2.3,2021,I,5,0,9,9.47025,53.93617
+BR-DE-039993,"A 23 / Stör/Vorlandbrücke Süd, Rifa Heide - HH",DEF0E,Itzehoe,A23,K 61,2015,454.8,15.0,composite steel and concrete,,2.5,2021,I,2,0,9,9.4794,53.9238
+BR-DE-039994,"A 23 / Stör/Strombrücke West, Rifa Heide - HH",DEF0E,Itzehoe,A23,,2015,120.0,15.0,composite steel and concrete,,2.3,2021,I,4,0,9,9.47975,53.92637
+BR-DE-039995,"A 23 / Stör/Vorlandbrücke Nord, Rifa Heide - HH",DEF0E,Itzehoe,A23,G,2015,584.2,15.0,composite steel and concrete,,2.5,2021,I,0,0,9,9.4803,53.9295
+BR-DE-039996,"A 23 (Rifa Heide) / B 206 ""Lindenstraße""/",DEF0E,Itzehoe,A23,B 206,2007,48.9,15.8,prestressed concrete,restriction for heavy traffic,2.0,2018,I,8,0,9,9.48215,53.93337
+BR-DE-039997,"A 23, Rifa HH - Heide / Heiligenstedter Wettern/",DEF0E,Itzehoe,A23,,2007,3.1,29.4,reinforced concrete,restriction for heavy traffic,1.9,2024,I,0,0,9,9.47996,53.91938
+BR-DE-039998,"Wi-Weg entl. A 23, Rifa HH - HEI / Heilig. Wettern/",DEF0E,Itzehoe,,,2007,7.5,4.5,reinforced concrete,,1.3,2024,I,0,0,9,9.47996,53.91938
+BR-DE-039999,"A 23 / L 120 ""Kamper Weg""/Rifa Heide - Hamburg",DEF0E,Wellenkamp,A23,L 120,2013,29.5,14.8,prestressed concrete,,2.3,2022,I,4,0,9,9.48616,53.9096
+BR-DE-040000,"A 23 / Gem. Str. ""Kremper Weg""/Rifa Heide - Hamburg",DEF0E,Wellenkamp,A23,G,2013,24.1,15.0,prestressed concrete,restriction for heavy traffic,2.3,2019,I,2,0,9,9.49641,53.90289
+BR-DE-040001,A 23 / DB + Geh- u. Radweg/Rifa Heide - Hamburg,DEF0E,Wellenkamp,A23,G+R,2013,43.0,15.0,prestressed concrete,restriction for heavy traffic,2.3,2019,I,1,0,9,9.49568,53.90324
+BR-DE-040002,"A 23 / DB + Wi-Weg ""Hundeplatz""/Rifa HEI - HH / DB",DEF0E,Itzehoe-Sude,A23,WiWeg.,2012,17.3,16.0,prestressed concrete,restriction for heavy traffic,2.2,2022,I,4,0,9,9.48316,53.93513
+BR-DE-040003,"A 23 / Wi-Weg ""Julianka""/Rifa Heide - Hamburg",DEF0E,Itzehoe,A23,WiWeg.,2013,6.8,15.0,reinforced concrete,restriction for heavy traffic,1.7,2022,I,2,0,9,9.4848,53.93789
+BR-DE-040004,"Geh- und Radweg ""Kirchweg"" / A 23 (BW 314.35)/",DEF0E,Itzehoe,,A 23,2011,58.1,4.0,prestressed concrete,,1.5,2022,,1,0,9,9.48749,53.94838
+BR-DE-040005,B 5 / Moorhusener Wettern/,DEF0E,Wilster,B5,,2018,19.2,16.6,reinforced concrete,,2.4,2023,I,1,0,9,9.40252,53.92249
+BR-DE-040006,"B 206 ""Lindenstraße"" / DB/",DEF0E,Itzehoe,B206,,1990,22.8,18.0,prestressed concrete,,2.4,2021,II,4,0,9,9.50135,53.93181
+BR-DE-040007,B 206 / Rantzau/,DEF0E,Hohenlockstedt,B206,,1968,4.6,28.1,reinforced concrete,,1.9,2021,II,1,0,9,9.59154,53.95031
+BR-DE-040008,"B 206 / Geh- und Radweg ""Schlotfeld""/Brücke",DEF0E,Schlotfeld,B206,G+R,1995,4.0,19.2,reinforced concrete,,2.4,2024,II,4,0,9,9.58509,53.94942
+BR-DE-040009,"K 55 (Kr. Steinburg) ""Birkenweg"" / A 23/",DEF0E,Wellenkamp,K55,A 23,2014,61.1,13.3,reinforced concrete,,1.9,2019,I,2,0,9,9.50594,53.89939
+BR-DE-040010,B 206 / Mühlenbarbeker Au/,DEF0E,Mühlenbarbek,B206,,1884,3.6,11.0,composite steel and concrete,,2.8,2021,III,0,0,9,9.66984,53.95667
+BR-DE-040011,B 206 / Wi-Weg/,DEF0E,Kellinghusen,B206,WiWeg.,1977,29.0,13.6,prestressed concrete,,1.9,2021,II,0,0,9,9.69307,53.95078
+BR-DE-040012,L 115 / B 206/,DEF0E,Kellinghusen,L115,B 206,1976,25.9,10.0,reinforced concrete,,2.4,2021,II,0,0,9,9.70915,53.94422
+BR-DE-040013,B 206 / Geh- u. Radweg/,DEF0E,Kellinghusen,B206,G+R,1977,4.5,15.2,steel,,2.0,2021,II,0,0,9,9.71252,53.94279
+BR-DE-040014,B 206 / Stör/,DEF0E,Kellinghusen,B206,,1976,41.4,13.6,prestressed concrete,,2.0,2021,III,0,0,9,9.71342,53.94243
+BR-DE-040015,Wi-Weg / B 206/,DEF0E,Kellinghusen,,B 206,1977,26.8,9.8,prestressed concrete,,2.5,2021,II,0,0,9,9.72298,53.94004
+BR-DE-040016,B 431 / Harrwettern/,DEF0E,Sankt Margarethen,B431,,1991,6.6,11.8,reinforced concrete,,2.1,2021,II,0,0,9,9.2618,53.88062
+BR-DE-040017,B 431 / Vierstieg-Hufener Kanal/,DEF0E,Sankt Margarethen,B431,,1991,8.8,11.8,reinforced concrete,,1.5,2021,II,1,0,9,9.27581,53.87852
+BR-DE-040018,B 431 / Brokdorfer Hauptwettern/,DEF0E,Brokdorf,B431,,1981,5.7,13.4,reinforced concrete,,1.5,2021,II,0,0,9,9.31869,53.86426
+BR-DE-040019,B 431 / Hollerwettern/,DEF0E,Osterende,B431,,1980,15.5,11.8,reinforced concrete,,2.3,2021,II,3,0,9,9.35783,53.85146
+BR-DE-040020,B 431 / Geh- und Radweg (BW 111)/,DEF0E,Wewelsfleth,B431,G+R,2000,5.1,23.6,steel,restriction for heavy traffic,2.4,2021,II,3,0,9,9.38854,53.83845
+BR-DE-040021,B 431 / Hafenpriel (BW 110)/,DEF0E,Wewelsfleth,B431,,2000,5.1,35.5,steel,restriction for heavy traffic,2.3,2021,II,3,0,9,9.3887,53.8383
+BR-DE-040022,B 431 / Graben/,DEF0E,Wewelsfleth,B431,,1980,5.0,16.8,steel,,2.4,2024,II,0,0,9,9.3903,53.83609
+BR-DE-040023,B 431 / Graben/,DEF0E,Wewelsfleth,B431,,1980,5.0,18.1,steel,,2.2,2021,II,0,0,9,9.39198,53.83402
+BR-DE-040024,B 431 / Graben/,DEF0E,Wewelsfleth,B431,,1980,5.0,19.3,steel,,2.4,2021,II,0,0,9,9.39324,53.8326
+BR-DE-040025,B 431 / Wirtschaftsweg/,DEF0E,Wewelsfleth,B431,WiWeg.,1980,5.6,17.9,steel,,2.7,2021,II,0,0,9,9.39586,53.83022
+BR-DE-040026,B 431 / Graben/,DEF0E,Wewelsfleth,B431,,1980,5.0,41.8,steel,,2.5,2021,II,0,0,9,9.39839,53.8282
+BR-DE-040027,B 431 / K 8 (Kr. Steinburg) (BW 101)/,DEF0E,Ivenfleth,B431,K 8,1986,11.1,24.5,reinforced concrete,,1.8,2021,II,2,0,9,9.4059,53.82275
+BR-DE-040028,"A 23 / Wi-Weg ""Heisterender Weg"" (BW 410)/",DEF0E,Horst,A23,WiWeg.,1980,13.4,33.4,reinforced concrete,,2.3,2019,III,2,0,9,9.64224,53.82412
+BR-DE-040029,L 112 / A 23 (BW 411)/,DEF0E,Hohenfelde,L112,A 23,1979,50.8,16.0,prestressed concrete,,2.3,2019,I,2,0,9,9.59919,53.84361
+BR-DE-040030,A 23 / Kremper Au (BW 412)/,DEF0E,Hohenfelde,A23,,1980,7.8,30.5,reinforced concrete,,1.9,2019,III,2,0,9,9.59478,53.84567
+BR-DE-040031,A 23 / Viehtrift (BW 413)/Rifa Heide - HH (Verbreiterung),DEF0E,Hohenfelde,A23,,2003,16.4,2.5,reinforced concrete,restriction for heavy traffic,1.8,2019,III,4,0,9,9.5939,53.8461
+BR-DE-040032,A 23 / Neuenbrooker Hauptwettern (BW 501A)/,DEF0E,Hohenfelde,A23,,1981,5.5,28.5,reinforced concrete,,1.9,2019,III,1,0,9,9.58059,53.85415
+BR-DE-040033,K 10 (Kr. Steinburg) / A 23 (BW 501)/,DEF0E,Rethwisch,K10,A 23,1981,46.7,11.8,prestressed concrete,,2.5,2019,II,1,0,9,9.56852,53.8641
+BR-DE-040034,Ast der A 23 / A 23 (BW 502) (AS Lägerdorf)/,DEF0E,Lägerdorf,A23,A 23,1978,46.2,11.5,prestressed concrete,,2.5,2019,IV,1,0,9,9.55944,53.87233
+BR-DE-040035,"Gem. Str. ""Dägelinger Weg"" / A 23/(BW 503)",DEF0E,Dägeling,,A 23,1980,48.4,6.0,prestressed concrete,,2.2,2019,III,2,0,9,9.55645,53.8749
+BR-DE-040036,"Gem. Str. ""Münsterdorfer Weg"" / A 23/(BW 504)",DEF0E,Lägerdorf,,A 23,1980,48.4,6.0,prestressed concrete,,2.4,2019,III,5,0,9,9.5355,53.88809
+BR-DE-040037,A 23 / Industriebahn (BW 505)/Rifa Heide - HH,DEF0E,Itzehoe,A23,,1981,12.9,16.3,reinforced concrete,,2.2,2019,III,1,0,9,9.53011,53.89023
+BR-DE-040038,A 23 / Wi-Weg (BW 506)/Rifa Heide - HH (Verbreiterung),DEF0E,Itzehoe,A23,WiWeg.,2004,24.4,2.4,reinforced concrete,restriction for heavy traffic,2.2,2019,III,0,0,9,9.52277,53.89273
+BR-DE-040039,L 119 / A 23 (BW 314.11) (AS Itzehoe-Süd)/,DEF0E,Itzehoe,L119,A 23,2011,49.4,13.3,prestressed concrete,restriction for heavy traffic,2.2,2022,I,7,0,9,9.51382,53.89627
+BR-DE-040040,A 23 / Wi-Weg und DB/Rifa Heide - Hamburg,DEF0E,Horst,A23,WiWeg.,2012,24.0,15.2,prestressed concrete,restriction for heavy traffic,2.2,2023,I,1,0,9,9.64568,53.82238
+BR-DE-040041,B 431 / Schwarzwasser/,DEF0E,Glückstadt,B431,,2022,19.5,14.9,reinforced concrete,,1.0,2021,I,8,0,9,9.42767,53.7836
+BR-DE-040042,B 431 / Herzhorner Rhin/,DEF0E,Glückstadt,B431,,2022,29.7,13.0,reinforced concrete,,1.2,2021,I,9,0,9,9.42704,53.78442
+BR-DE-040043,B 431 / Langenhalsener Wettern/,DEF0E,Strohdeich,B431,,2019,20.0,13.3,prestressed concrete,,2.2,2024,I,3,0,9,9.4738,53.75142
+BR-DE-040044,B 431 + Geh- und Radweg / Lühnhüserdeich Wettern/Straßenbrücke,DEF0E,Kollmar,B431,,1977,10.9,2.7,reinforced concrete,,2.3,2019,III,0,0,9,9.5205,53.74086
+BR-DE-040045,B 431 / Moorhusener Wettern/,DEF0E,Neuendorf,B431,,2014,3.0,19.1,steel,,2.2,2019,I,0,0,9,9.54814,53.73768
+BR-DE-040046,A 20 / Reinsbek (BW 3.07)/,DEF0F,Krumbek,A20,,2009,5.5,35.4,steel,,2.0,2020,I,0,0,9,10.53746,53.91424
+BR-DE-040047,A 20 / Reinsbek (BW 3.11)/Rifa HRO - Bad Segeberg,DEF0F,Mönkhagen,A20,,2008,17.1,15.0,reinforced concrete,restriction for heavy traffic,2.4,2019,I,0,0,9,10.56238,53.90751
+BR-DE-040048,A 20 / Heilsau (BW 3.12)/,DEF0F,Mönkhagen,A20,,2009,5.5,37.1,steel,,2.1,2020,I,0,0,9,10.56456,53.90614
+BR-DE-040049,L 332 / A 20 (BW 3.13) (AS Mönkhagen)/,DEF0F,Mönkhagen,L332,A 20,2006,52.2,13.2,prestressed concrete,,2.5,2024,I,2,0,9,10.56847,53.89947
+BR-DE-040050,L 226 / A 21 (BW 9.1)/,DEF0F,Bad Oldesloe - OT Blumendorf,L226,A 21,1986,50.3,11.8,prestressed concrete,,2.8,2024,I,0,0,9,10.31786,53.80422
+BR-DE-040051,"A 21 / Wi-Weg ""Ziegeleiweg"" (BW 8.8)/Rifa Schwarzenbek - Kiel",DEF0F,Bad Oldesloe - OT Blumendorf,A21,WiWeg.,1986,7.2,12.6,reinforced concrete,,2.3,2024,II,1,0,9,10.32244,53.81004
+BR-DE-040052,L 226 / A 21 (BW 8.7) (AS Bad Oldesloe-Nord)/,DEF0F,Bad Oldesloe - OT Wolkenwehe,L226,A 21,1986,43.0,15.2,prestressed concrete,,2.4,2024,I,2,0,9,10.32456,53.81291
+BR-DE-040053,A 21 / K 65 (Kr. Stormarn) (BW 8.5)/Rifa Schwarzenbek - Kiel,DEF0F,Nütschau,A21,K 65,1987,16.8,12.8,reinforced concrete,,2.5,2024,II,1,0,9,10.32123,53.82409
+BR-DE-040054,A 21 / Wi-Weg (BW 8.4)/Rifa Kiel,DEF0F,Nütschau,A21,WiWeg.,1986,5.8,9.6,reinforced concrete,,2.5,2024,III,0,0,9,10.31291,53.83096
+BR-DE-040055,A 21 / Wi-Weg (BW 8.3)/,DEF0F,Tralau,A21,WiWeg.,1957,3.4,26.2,reinforced concrete,,3.0,2024,II,0,0,9,10.30975,53.83727
+BR-DE-040056,Wi-Weg / A 21 (BW 8.2)/,DEF0F,Tralau,,A 21,1986,43.0,6.0,prestressed concrete,,2.9,2024,II,2,0,9,10.308,53.84479
+BR-DE-040057,A 21 / Wildwechsel (BW 8.1 A) (Waldtunnel)/Rifa Kiel,DEF0F,Tralau,A21,,1987,5.9,12.6,reinforced concrete,,2.3,2024,II,0,0,9,10.30679,53.84793
+BR-DE-040058,"Wi-Weg ""Tralau"" / A 21 (BW 8.1)/",DEF0F,Tralau,,A 21,1986,37.3,6.0,prestressed concrete,,2.4,2024,I,2,0,9,10.30612,53.85031
+BR-DE-040059,"Gehweg ""Travebad"" / B 75/",DEF0F,Bad Oldesloe,,B 75,1978,20.4,2.5,prestressed concrete,,2.2,2021,,4,0,9,10.36817,53.81151
+BR-DE-040060,B 75 / Geh- und Radweg/,DEF0F,Bad Oldesloe,B75,G+R,1976,6.6,11.5,reinforced concrete,,2.3,2020,II,3,0,9,10.37025,53.81216
+BR-DE-040061,B 75 / Trave/,DEF0F,Bad Oldesloe,B75,,1977,56.6,16.5,prestressed concrete,,2.5,2021,II,1,0,9,10.37315,53.81249
+BR-DE-040062,A 1 / K 68 (Kr. Stormarn) (BW 49)/Rifa Hamburg (2.BA),DEF0F,Meddewade,A1,K 68,1974,10.6,20.5,reinforced concrete,,3.0,2021,III,2,1,9,10.4447,53.79993
+BR-DE-040063,A 1 / K 69 (Kr. Stormarn) (BW 50)/,DEF0F,Reinfeld,A1,K 69,1979,13.1,37.5,reinforced concrete,,2.4,2021,III,3,0,9,10.46145,53.80992
+BR-DE-040064,A 1 / Trave (BW 51)/Rifa Lübeck - Hamburg,DEF0F,Reinfeld,A1,WiWeg.,1980,63.6,20.0,prestressed concrete,,1.2,2021,I,3,0,9,10.47796,53.81789
+BR-DE-040065,A 1 / L 85 (BW 52)/,DEF0F,Reinfeld,A1,L 85,1935,10.8,37.5,steel,,2.9,2021,III,2,0,9,10.49329,53.81996
+BR-DE-040066,B 75 / Heilsau (Mühlenau)/,DEF0F,Reinfeld,B75,,1836,7.8,10.0,stone,,2.9,2020,III,10,0,9,10.47299,53.82157
+BR-DE-040067,B 208 / Trave/,DEF0F,Bad Oldesloe,B208,G+R,1956,26.4,17.0,prestressed concrete,,2.9,2021,II,5,0,9,10.38037,53.81025
+BR-DE-040068,B 75 / Zwißradebek/,DEF0F,Steinfelderhude,B75,,1992,2.7,22.7,steel,,2.2,2023,II,0,0,9,10.44359,53.821
+BR-DE-040069,Gem. Str. / A 1 (AS Reinfeld) (BW 52a)/Zubringer AS Reinfeld,DEF0F,Reinfeld,,A 1,2023,49.9,14.1,reinforced concrete,,1.3,2024,I,1,0,9,10.50624,53.8203
+BR-DE-040070,A 1 / K 71 (Kr. Stormarn) (BW 53)/Rifa Hamburg,DEF0F,Gr. Wesenberg,A1,K 71,1970,10.8,18.5,reinforced concrete,,2.7,2021,III,5,0,9,10.53493,53.82375
+BR-DE-040071,A 1 / Ratzbek (BW 56)/Verbreiterung Rifa HH,DEF0F,Ratzbek,A1,,1934,2.7,39.0,reinforced concrete,,2.5,2024,III,1,0,9,10.56061,53.83449
+BR-DE-040072,B 75 / A 1 (BW 57)/,DEF0F,Hamberge,B75,A 1,1976,128.4,13.8,prestressed concrete,,3.0,2024,II,2,0,9,10.56658,53.83758
+BR-DE-040073,A 1 / Gem. Str. (BW 58)/,DEF0F,Hamberge,A1,G,1935,7.4,41.0,reinforced concrete,,2.8,2019,III,4,0,9,10.57787,53.84287
+BR-DE-040074,"A 1 / Landgraben (BW 59)/Verbreiterung, Rifa Puttgarden - Hamburg",DEF0F,Lübeck,A1,,1999,3.2,11.3,reinforced concrete,,2.5,2024,III,6,0,9,10.59072,53.84877
+BR-DE-040075,"Wi-Weg ""Hohenleuchte"" / A 20 (BW 1.01)/",DEF0F,Hamberge,,A 20,2007,72.0,5.0,composite steel and concrete,,2.3,2024,I,1,0,9,10.58872,53.85194
+BR-DE-040076,"Äste der A 20 / Landgraben ""Mühlenbach"" (BW 1.02)/",DEF0F,Lübeck,A20,,2000,4.4,42.0,steel,,2.5,2024,II,0,0,9,10.59292,53.85187
+BR-DE-040077,"Ast der A 20 / Landgraben ""Mühlenbach"" (BW 1.03a)/",DEF0F,Lübeck,A20,,2000,4.1,34.0,steel,,2.4,2024,II,3,0,9,10.59038,53.84954
+BR-DE-040078,Ast der A 20 / Landgraben (BW 1.03b) AK Lübeck/,DEF0F,Hamberge,A20,,2002,2.6,80.7,steel,,2.3,2020,II,0,0,9,10.59206,53.8482
+BR-DE-040079,"Wi-Weg ""Hohenleuchte"" / A 1 (BW 1.04) (AK Lübeck)/",DEF0F,Hamberge,,A 1,1999,72.0,5.0,composite steel and concrete,,2.3,2024,III,2,0,9,10.5887,53.84784
+BR-DE-040080,A 1 / A 20 (BW 1.06) (AK Lübeck)/Nebenfahrbahn Rifa Puttgarden - HH,DEF0F,Hamberge,A1,A 20,2001,70.8,11.2,prestressed concrete,,2.5,2024,III,10,1,9,10.59364,53.85011
+BR-DE-040081,B 75 / A 20 (BW 1.07)/,DEF0F,Hansfelde,B75,A 20,1999,44.8,12.8,prestressed concrete,,2.5,2024,II,0,0,9,10.60582,53.8439
+BR-DE-040083,K 78 (Kr. Stormarn) / A 20 (BW 3.18)/,DEF0F,Badendorf,K78,A 20,2005,52.0,12.2,prestressed concrete,,2.5,2024,I,1,0,9,10.56673,53.86342
+BR-DE-040084,A 20 / Eckhorster Lauf (BW 3.14)/Rifa HRO - Bad Segeberg,DEF0F,Mönkhagen,A20,,2008,21.0,15.2,reinforced concrete,restriction for heavy traffic,2.8,2019,I,0,0,9,10.5669,53.89425
+BR-DE-040085,A 20 / Eckhorster Lauf (BW 3.15)/,DEF0F,Heilshoop,A20,,2007,4.4,47.0,steel,restriction for heavy traffic,2.3,2019,I,1,0,9,10.56276,53.88656
+BR-DE-040086,"Gem. Str. ""G 52"" / A 20 (BW 3.16)/",DEF0F,Heilshoop,,A 20,2007,60.0,10.0,prestressed concrete,,2.2,2019,I,2,0,9,10.56209,53.88531
+BR-DE-040087,Wi-Weg / A 1/Südlicher Überbau,DEF0F,Ratzbek,,A 1,1974,54.4,5.3,composite steel and concrete,,2.2,2019,V,7,0,9,10.55515,53.83167
+BR-DE-040088,Wi-Weg / A 1/Nördlicher Überbau,DEF0F,Ratzbek,,A 1,1974,54.4,5.3,composite steel and concrete,,2.3,2019,V,7,0,9,10.55533,53.83176
+BR-DE-040089,B 432 / Mühlenau/,DEF0F,Tangstedt,B432,,1964,2.3,16.6,reinforced concrete,,2.4,2020,II,3,0,9,10.114,53.73645
+BR-DE-040090,B 75 / Alster/,DEF0F,Kayhude,B75,,1982,8.5,12.2,reinforced concrete,,2.5,2019,II,0,0,9,10.13319,53.75211
+BR-DE-040091,A 21 / DB u. K 61 (Kr. Stormarn) (BW 10.05)/Rifa Schwarzenbek - Kiel,DEF0F,Kupfermühle,A21,K 61,1998,57.7,13.0,prestressed concrete,,2.5,2021,III,0,0,9,10.32154,53.75945
+BR-DE-040092,A 21 / Grootbek (BW 10.07)/Verbreiterung Rifa Kiel,DEF0F,Tremsbüttel,A21,,1996,4.8,7.3,reinforced concrete,,2.5,2024,III,0,0,9,10.32343,53.74805
+BR-DE-040093,B 75 / Geh- und Radweg/,DEF0F,Neritz,B75,G+R,1988,3.5,13.1,reinforced concrete,,2.3,2020,II,0,0,9,10.30242,53.78862
+BR-DE-040094,A 21 / Süderbeste (BW 10.03)/Rifa Schwarzenbek - Kiel (Verbreiterung),DEF0F,Höltenklinken,A21,,1997,7.9,20.8,reinforced concrete,,2.5,2020,III,0,0,9,10.32632,53.77508
+BR-DE-040095,A 21 / K 88 (Kr. Stormarn) (BW 10.02)/Rifa Schwarzenbek - Kiel,DEF0F,Höltenklinken / Rümpel,A21,K 88,1996,17.1,12.8,reinforced concrete,,2.5,2019,II,2,0,9,10.32707,53.77706
+BR-DE-040096,A 21 / Norderbeste (BW 10.01)/Rifa Schwarzenbek - Kiel (Verbreiterung),DEF0F,Bad Oldesloe,A21,,1997,7.6,7.5,reinforced concrete,,2.5,2020,III,2,0,9,10.32205,53.7871
+BR-DE-040097,A 21 / B 75 (BW 9.3) (AS Bad Oldesloe-Süd)/Rifa Schwarzenbek - Kiel,DEF0F,Bad Oldesloe,A21,B 75,1987,27.5,16.0,prestressed concrete,,2.7,2020,III,2,0,9,10.31564,53.79355
+BR-DE-040098,A 21 / Wi-Weg (BW 9.2)/,DEF0F,Bad Oldesloe,A21,WiWeg.,1986,7.6,29.6,reinforced concrete,,1.9,2019,II,0,0,9,10.3144,53.79624
+BR-DE-040099,"Gem. Str. ""Anschlußstr."" / B 75/",DEF0F,Neritz,,B 75,1969,18.6,9.5,prestressed concrete,,2.8,2021,I,0,0,9,10.28221,53.78268
+BR-DE-040100,B 75 / Beste/,DEF0F,Neritz,B75,,1968,7.0,40.0,reinforced concrete,,2.0,2020,II,0,0,9,10.29108,53.78474
+BR-DE-040101,B 75 / Gem. Str. (Neritz Ost)/,DEF0F,Neritz,B75,G,1968,13.4,11.0,reinforced concrete,,2.7,2020,II,0,0,9,10.2923,53.78522
+BR-DE-040102,"A 21 / Wi-Weg ""Sensenmühle"" (BW 10.04)/Rifa Kiel",DEF0F,Sensenmühle,A21,WiWeg.,1998,14.8,12.2,reinforced concrete,,2.2,2020,II,1,0,9,10.32012,53.7674
+BR-DE-040103,"A 21 / Wi-Weg ""Hammoor"" (BW 10.10)/Rifa Schwarzenbek",DEF0F,Hammoor,A21,WiWeg.,1996,8.6,12.3,reinforced concrete,,2.7,2019,II,2,0,9,10.3263,53.72204
+BR-DE-040104,A 21 / Geh- und Radweg (BW 10.09)/Rifa Schwarzenbek - Kiel,DEF0F,Tremsbüttel,A21,G+R,1997,7.6,22.8,reinforced concrete,,2.4,2020,II,2,0,9,10.32388,53.73442
+BR-DE-040105,"A 21 / Wi-Weg ""Am Herrenholz"" (BW 10.06)/Rifa Kiel (1. BA)",DEF0F,Tremsbüttel,A21,WiWeg.,1998,7.8,12.6,reinforced concrete,,2.5,2019,II,2,0,9,10.32408,53.74926
+BR-DE-040106,K 12 (Kr. Stormarn) / A 21 (BW 10.08)/,DEF0F,Tremsbüttel,K12,A 21,1997,43.6,13.2,prestressed concrete,,2.5,2017,I,5,1,9,10.3203,53.74204
+BR-DE-040107,B 404 (A 21) / A 1 (BW 36) (AS Bargteheide)/Behelfsbrücke 2024 bis 2025,DEF0F,Hammoor,B404,A 1,2024,68.6,10.0,steel,restriction for heavy traffic,1.5,2024,,7,0,9,10.2759,53.64182
+BR-DE-040108,L 89 / A 21/,DEF0F,Hammoor,L89,A 21,1964,57.2,12.0,prestressed concrete,,2.9,2020,V,6,1,9,10.33249,53.71662
+BR-DE-040109,L 89 / A 1 (BW 36a) (AS Bargteheide)/,DEF0F,Hammoor,L89,A 1,1964,69.1,12.0,prestressed concrete,restriction for heavy traffic,3.2,2019,V,3,0,9,10.33816,53.71795
+BR-DE-040110,B 404 / L 90/,DEF0F,Hammoor,B404,L 90,1963,46.0,13.5,prestressed concrete,,2.7,2019,V,2,0,9,10.34128,53.71458
+BR-DE-040111,"B 404 / Gem. Str. ""Zum Mühlenteich""/",DEF0F,Todendorf,B404,G,1962,6.1,17.1,reinforced concrete,,2.0,2020,III,1,0,9,10.34635,53.71326
+BR-DE-040112,A 1 / Beste (BW 37)/Verbreiterung Rifa HH,DEF0F,Hammoor,A1,,1936,3.5,32.4,reinforced concrete,,2.3,2020,III,9,0,9,10.34345,53.72395
+BR-DE-040113,K 12 (Kr. Stormarn) / A 1 (BW 38)/,DEF0F,Lasbek,K12,A 1,1979,50.0,11.8,prestressed concrete,,2.8,2024,II,3,1,9,10.35218,53.73384
+BR-DE-040114,A 1 / Geh- und Radweg (BW 40)/,DEF0F,Barkhorst,A1,G+R,1973,12.8,37.5,reinforced concrete,,2.9,2021,III,1,0,9,10.36779,53.75063
+BR-DE-040115,A 1 / K 79 (Kr. Stormarn) (BW 41)/,DEF0F,Barkhorst,A1,K 79,1968,8.2,38.8,reinforced concrete,,2.7,2021,III,3,0,9,10.37038,53.75274
+BR-DE-040116,A 1 / L 90 (BW 42)/,DEF0F,Pölitz,A1,L 90,1936,11.6,37.1,composite steel and concrete,,2.7,2021,III,3,0,9,10.38494,53.76426
+BR-DE-040117,K 101 (Kr. Stormarn) / A 1 (BW 43)/,DEF0F,Pölitz,K101,A 1,1975,53.8,11.8,prestressed concrete,,2.9,2021,II,3,0,9,10.39334,53.76888
+BR-DE-040118,A 1 / Barnitz (BW 44)/Verbreiterung Rifa HL - HH,DEF0F,Pölitz,A1,,1936,6.1,52.3,reinforced concrete,,2.7,2021,III,2,0,9,10.39759,53.77119
+BR-DE-040119,A 1 / Gemeindeweg (BW 46)/Rifa HL - HH,DEF0F,Bad Oldesloe / Rethwisch,A1,G,1968,8.5,19.6,reinforced concrete,,2.9,2021,III,2,0,9,10.41249,53.78044
+BR-DE-040120,B 208 / A 1 (BW 47) (AS Bad Oldesloe)/,DEF0F,Rethwischfeld,B208,A 1,1980,50.8,17.1,prestressed concrete,,2.5,2019,I,9,0,9,10.41791,53.78462
+BR-DE-040121,B 208 / Mühlengraben/,DEF0F,Rethwisch,B208,,1963,2.3,30.1,reinforced concrete,,2.9,2023,II,1,0,9,10.41164,53.78612
+BR-DE-040122,B 208 / Mühlgraben/,DEF0F,Rethwisch,B208,,1963,2.6,21.9,reinforced concrete,,2.5,2023,II,4,0,9,10.41,53.78786
+BR-DE-040123,"B 208 / Gem. Str. ""Zur Düpenau""/",DEF0F,Bad Oldesloe,B208,G,1960,14.8,14.0,reinforced concrete,,2.7,2022,II,0,0,9,10.40671,53.79505
+BR-DE-040124,B 404 / L 296/,DEF0F,Mollhagen,B404,L 296,2023,19.8,16.6,reinforced concrete,,1.5,2023,I,2,0,9,10.36673,53.70135
+BR-DE-040125,B 404 / Forstweg/,DEF0F,Mollhagen,B404,WiWeg.,2023,5.8,16.6,reinforced concrete,,1.5,2023,I,1,0,9,10.36151,53.70471
+BR-DE-040126,L 92 und K 107 (Kr. Stormarn) / A 1 (BW 22)/,DEF0F,Stapelfeld,L92,A 1,1981,49.7,11.8,prestressed concrete,,2.5,2020,I,7,0,9,10.23091,53.60787
+BR-DE-040127,A 1 / L 222 (BW 23) (AS Stapelfeld)/Rifa Hamburg,DEF0F,Stapelfeld,A1,L 222,1978,21.8,22.8,prestressed concrete,,2.5,2021,I,13,0,9,10.23316,53.61573
+BR-DE-040128,Gem. Str. / A 1 (BW 24)/,DEF0F,Stapelfeld / Braak,,A 1,1979,50.0,11.8,prestressed concrete,,2.5,2021,II,6,0,9,10.23668,53.62093
+BR-DE-040129,Gem. Str. / A 1 (BW 25)/,DEF0F,Meilsdorf / Ahrensfelde,,A 1,1982,48.1,6.5,prestressed concrete,,2.3,2020,I,3,0,9,10.25754,53.63519
+BR-DE-040130,L 224 / A 1 (BW 26) (AS Ahrensburg)/,DEF0F,Schmalenbeck,L224,A 1,1983,113.8,13.6,prestressed concrete,,2.4,2020,I,7,0,9,10.2759,53.64182
+BR-DE-040131,"Gem. Str. ""Sieker Landstraße"" / A 1 (BW 27)/",DEF0F,"Ahrensburg, Großhansdorf",,A 1,1983,50.8,12.8,prestressed concrete,,2.5,2020,I,8,0,9,10.27886,53.64298
+BR-DE-040132,"Gem. Str. ""Wöhrendamm"" / A 1 (BW 28)/",DEF0F,Großhansdorf,,A 1,1974,47.1,6.7,composite steel and concrete,,2.5,2020,V,5,0,9,10.28923,53.65009
+BR-DE-040133,Gehweg / A 1 (BW 29)/,DEF0F,"Großhansdorf, Ahrensburg",,A 1,1973,49.0,2.6,steel,,2.0,2020,V,2,0,9,10.29459,53.65438
+BR-DE-040134,"L 91 ""Hoisdorfer Landstraße"" / A 1 (BW 30)/",DEF0F,Großhansdorf,L91,A 1,1984,43.1,11.8,prestressed concrete,,3.0,2020,I,5,0,9,10.29712,53.6575
+BR-DE-040135,Gehweg / A 1 (BW 31)/,DEF0F,Großhansdorf,,A 1,1980,60.0,2.5,prestressed concrete,,2.4,2020,,1,0,9,10.29917,53.66042
+BR-DE-040136,A 1 / Forstweg (BW 32)/,DEF0F,Großhansdorf,A1,Forstw.,1967,5.3,37.5,reinforced concrete,,3.0,2020,III,1,0,9,10.30164,53.66394
+BR-DE-040137,A 1 / Gölmbach (BW 33)/,DEF0F,Großhansdorf,A1,,1982,3.3,38.9,reinforced concrete,,3.0,2020,III,1,0,9,10.31478,53.68268
+BR-DE-040138,"Wi-Weg ""Forstweg"" / A 1 (BW 34)/",DEF0F,Hammoor,,A 1,1974,46.8,6.0,composite steel and concrete,,2.4,2020,V,2,0,9,10.31662,53.68529
+BR-DE-040139,Gemeindestr. / A 1 (BW 35)/,DEF0F,Todendorf / Hammoor,,A 1,1983,46.9,11.2,prestressed concrete,,3.0,2020,I,4,0,9,10.32466,53.69703
+BR-DE-040141,L 160 / B 404/,DEF0F,Trittau,L160,B 404,1968,25.0,11.3,prestressed concrete,,2.2,2021,I,0,0,9,10.38518,53.59943
+BR-DE-040142,"B 404 / Wi-Weg ""Oberer Ziegelbergweg""/",DEF0F,Trittau,B404,WiWeg.,1967,6.9,20.0,reinforced concrete,,1.4,2020,III,1,0,9,10.3797,53.60991
+BR-DE-040143,B 404 / K 30 (Kr. Stormarn)/,DEF0F,Trittau,B404,K 30,1966,16.0,20.0,prestressed concrete,,2.7,2021,II,4,0,9,10.38566,53.6266
+BR-DE-040144,B 404 / Stenzenbek/,DEF0F,Trittau,B404,,1967,2.3,41.9,reinforced concrete,,2.2,2021,II,0,0,9,10.38938,53.63
+BR-DE-040145,"B 404 / Gem. Str. ""Zum Moor""/",DEF0F,Grönwohld,B404,G,1963,6.9,17.5,reinforced concrete,,1.2,2020,II,0,0,9,10.39796,53.65047
+BR-DE-040146,"B 404 / Gem. Str. ""Finkhorster Weg""/",DEF0F,Lütjensee,B404,G,1964,11.4,20.0,reinforced concrete,,2.0,2019,III,1,0,9,10.3803,53.67638
+BR-DE-040147,"B 404 / Wi-Weg ""Martens""/",DEF0F,Sprenge,B404,WiWeg.,1962,4.7,20.0,reinforced concrete,,1.8,2020,II,0,0,9,10.38023,53.68224
+BR-DE-040148,K 37 (Kr. Stormarn) / B 404/,DEF0F,Sprenge,K37,B 404,1962,49.5,11.0,prestressed concrete,,2.5,2021,V,2,0,9,10.37613,53.69149
+BR-DE-040149,K 31 (Kr. Stormarn) / B 404/,DEF0F,Grönwohld,K31,B 404,1964,21.5,12.0,prestressed concrete,,2.9,2023,V,1,0,9,10.39036,53.63574
+BR-DE-040150,B 404 / Ripsbek/,DEF0F,Grönwohld,B404,,2019,9.4,16.6,reinforced concrete,,1.0,2020,I,0,0,9,10.39025,53.63656
+BR-DE-040151,B 404 / L 93/,DEF0F,Trittau,B404,L 93,2014,25.1,17.1,reinforced concrete,,1.7,2019,I,4,0,9,10.37862,53.6156
+BR-DE-040152,B 404 / L 92/,DEF0F,Lütjensee,B404,L 92,2023,28.3,18.6,reinforced concrete,,1.2,2024,I,4,0,9,10.38374,53.66539
+BR-DE-040153,AK Hamburg-Ost - nördliches Bauwerk,DEF0F,Im Zuge A1 Rampe Ri. West A24 ü. AS HH-Ost A24,A1,A 24,1981,172.0,11.5,prestressed concrete,,3.0,2019,IV,4,0,9,10.15576,53.56208
+BR-DE-040154,A 24 / A 1 (BW 12) (AK Hamburg-Ost)/,DEF0F,Barsbüttel,A24,A 1,1994,130.5,15.0,composite steel and concrete,,2.9,2016,III,10,0,9,10.16091,53.56095
+BR-DE-040155,Gem. Str. / A 24 (BW 11)/,DEF0F,"Hamburg-Jenfeld, Barsbüttel",,A 24,1980,85.2,6.0,prestressed concrete,,2.4,2024,I,0,0,9,10.1525,53.56317
+BR-DE-040156,"Wi-Weg ""Barsbüttel"" / A 1 (BW 14)/",DEF0F,Barsbüttel,,A 1,1973,46.8,6.5,composite steel and concrete,,3.0,2019,V,11,0,9,10.179,53.56281
+BR-DE-040157,K 29 (Kr. Stormarn) / A 1 (BW 18)/,DEF0F,Barsbüttel,K29,A 1,1982,47.4,12.8,prestressed concrete,,2.5,2024,I,8,0,9,10.18979,53.56773
+BR-DE-040158,"Wi-Weg ""Stellau"" / A 1 (BW 20)/",DEF0F,Stapelfeld,,A 1,1977,53.2,6.0,prestressed concrete,,3.0,2020,III,4,0,9,10.21335,53.58803
+BR-DE-040159,A 1 / L 222 (BW 21)/Rifa HL - HH,DEF0F,Stapelfeld,A1,L 222,1972,14.1,19.1,reinforced concrete,,2.5,2020,I,4,0,9,10.22295,53.59634
+BR-DE-040160,"Gem. Str. ""Oststeinbeker Weg"" / A 24 (BW 1)/",DEF0F,Willinghusen,,A 24,1977,46.6,12.2,prestressed concrete,,2.9,2016,II,2,0,9,10.1936,53.55747
+BR-DE-040161,"A 24 / Gem. Str. ""Willinghusen"" (BW 2)/Rifa Berlin - Hamburg",DEF0F,Willinghusen,A24,G,1977,8.6,14.8,reinforced concrete,,2.4,2024,III,1,0,9,10.20194,53.55703
+BR-DE-040162,A 24 / Glinder Au (BW 4)/,DEF0F,Willinghusen,A24,,1938,4.5,32.6,reinforced concrete,,2.4,2024,III,1,0,9,10.21561,53.55765
+BR-DE-040163,"Geh- und Radweg ""Radwanderweg"" / A 24 (BW 5)/",DEF0F,Glinde,,A 24,1977,52.7,4.0,prestressed concrete,,2.2,2024,,1,0,9,10.21992,53.55797
+BR-DE-040164,K 80 (Kr. Stormarn) / A 24 (BW 6) (AS Reinbek)/,DEF0F,Glinde,K80,A 24,1981,57.5,17.0,prestressed concrete,,2.8,2017,I,16,0,9,10.22934,53.5592
+BR-DE-040165,A 24 / L 222 (BW 7)/Rifa Berlin - Hamburg,DEF0F,Stemwarde,A24,L 222,1980,21.2,14.8,reinforced concrete,,2.5,2017,IV,2,0,9,10.24859,53.56225
+BR-DE-040166,A 24 / Forstweg (BW 9)/,DEF0F,Witzhave,A24,WiWeg.,1938,8.0,32.3,reinforced concrete,,2.3,2024,III,2,0,9,10.29952,53.56815
+BR-DE-040167,L 94 / A 24 (BW 10) (AS Witzhave)/,DEF0F,Witzhave,L94,A 24,1981,50.8,16.0,prestressed concrete,,2.8,2017,I,7,0,9,10.32589,53.56571
+BR-DE-040168,"Gem. Str. ""Oher Weg"" / A 24 (BW 11)/",DEF0F,Witzhave,,A 24,1981,46.7,8.0,prestressed concrete,,2.8,2017,III,1,0,9,10.3309,53.5645
+BR-DE-040169,K 80 (Kr. Storman) / A 1 (BW 19a) (AS Barsbüttel)/,DEF0F,Barsbüttel,K80,A 1,2005,50.8,20.2,prestressed concrete,,2.4,2019,I,25,0,9,10.19856,53.57523
+BR-DE-040171,"A 1 / A 24 (Brücke vor dem Tunnel ""Barsbüttel"")/",DEF0F,Barsbüttel / Hamburg,A1,A 24,1982,15.2,1.5,prestressed concrete,restriction for heavy traffic,2.0,2024,III,5,0,9,10.17273,53.56152
+BR-DE-040174,"Wi-Weg ""Kronshorster Weg"" / A 24 (BW 8)/",DEF0F,Witzhave,,A 24,2016,43.5,6.0,composite steel and concrete,,2.1,2021,I,2,0,9,10.27935,53.56654
+BR-DE-040175,K 109 (Kr. Stormarn) / A 24 (BW 3)/,DEF0F,Barsbüttel (Willinghusen),K109,A 24,2017,44.6,12.3,composite steel and concrete,,2.5,2021,I,1,0,9,10.20861,53.55728
+BR-DE-040176,B 404 / Bille (BW 2)/,DEF0F,Kuddewörde,B404,,1987,19.2,16.6,prestressed concrete,,2.4,2021,II,1,0,9,10.39481,53.58584
+BR-DE-040177,L 94 / B 404 (BW 1)/,DEF0F,Grande,L94,B 404,1987,113.8,12.8,prestressed concrete,,2.7,2022,I,2,0,9,10.39331,53.58802

@@ -1,0 +1,741 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-014429,Brücke über den Schlangengraben/,DE401,Bohnenland,B102,,1964,5.7,10.0,reinforced concrete,,2.8,2019,II,1,0,9,12.49515,52.45343
+BR-DE-014430,Radwegbrücke Schlangengraben/Geh- und Radwegbrücke,DE401,Bohnenland,,,1998,8.4,2.5,timber,,2.5,2024,,1,0,9,12.49515,52.45343
+BR-DE-014431,Brücke über die Havel/Westhavellandbrücke,DE401,Plaue,B1,,2003,240.0,13.2,composite steel and concrete,,2.3,2020,II,2,0,9,12.42516,52.41212
+BR-DE-014432,Brücke über den Quenzgraben/,DE401,KFS Brandenburg,B1,,1923,2.7,23.3,reinforced concrete,,2.2,2020,III,6,0,9,12.48779,52.41616
+BR-DE-014433,Brücke über den Emster Kanal/,DE401,Gollwitz,B1,,2002,21.0,13.2,prestressed concrete,,2.4,2019,II,1,0,9,12.63297,52.41145
+BR-DE-014434,Brücke über die DB AG/,DE401,Gollwitz,B1,,2010,54.0,13.2,prestressed concrete,,2.3,2022,I,0,0,9,12.64193,52.41
+BR-DE-014435,Brücke über einen Radweg/Zufahrt zur Magdeburger Straße,DE401,Brandenburg,B1,Radweg,1999,5.5,7.2,reinforced concrete,,2.4,2021,II,5,0,9,12.5317,52.41171
+BR-DE-014436,Behelfsbrücke für Geh-u. Radweg/Altstädter Bahnhof/Behelfsbrücke Geh- und Radweg,DE401,Brandenburg,,,2021,36.0,2.5,steel,,2.0,2021,,22,0,9,12.52944,52.41274
+BR-DE-014437,Brücke über den Pumpergraben/,DE401,KFS Brandenburg,B1,,1978,8.7,13.0,reinforced concrete,restriction for heavy traffic,2.2,2020,IV,9,0,9,12.55944,52.39949
+BR-DE-014438,Brücke über die Havel / Brandenburger Niederhavel/Teilbauwerk Ost,DE401,KFS Brandenburg,B1,,1997,92.5,11.6,prestressed concrete,,2.5,2021,III,4,0,9,12.53815,52.40477
+BR-DE-014439,"Brücke im Zuge der A 2 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE401,GÖTTIN,A2,WiWeg.,1997,6.1,18.0,reinforced concrete,,2.2,2025,II,1,0,9,12.58148,52.35091
+BR-DE-014440,"Brücke im Zuge der A 2 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE401,GÖTTIN,A2,WiWeg.,1997,8.0,18.0,reinforced concrete,,1.8,2025,II,0,0,9,12.55949,52.35119
+BR-DE-014441,"Brücke im Zuge der A 2 über den Sandflutgraben/Überbau 1, linke Richtungsfahrbahn",DE401,BRANDENBURG,A2,,1999,25.6,18.0,prestressed concrete,,2.3,2022,III,1,0,9,12.51073,52.33916
+BR-DE-014442,"A 2, ÜF WiWeg von Reckahn nach Brandenburg/",DE401,BRANDENBURG,,A 2,1998,51.8,6.0,prestressed concrete,,1.9,2021,III,1,0,9,12.50556,52.33504
+BR-DE-014443,Brücke über den Piperfenngraben/,DE401,Schmerzke,B102,,2022,9.9,16.2,reinforced concrete,,2.3,2023,,0,0,9,12.59917,52.38516
+BR-DE-014444,Brücke über den Großen Stechgraben/,DE401,Schmerzke,B102,,2022,11.8,16.2,reinforced concrete,,1.4,2023,,1,0,9,12.60088,52.39132
+BR-DE-014445,Seegartenbrücke,DE401,,,waterway,,,,,,,,,2,0,9,12.41176,52.40058
+BR-DE-014446,"Brücke über die DB/Brücke über die DB, linker Überbau",DE402,Willmersdorf,B168,,1990,14.2,10.8,prestressed concrete,,2.9,2019,III,0,0,9,14.38726,51.81704
+BR-DE-014447,Brücke über die Kohlebahn/,DE402,Heinersbrück,B97,,2013,23.6,12.4,reinforced concrete,,2.3,2024,I,2,0,9,14.49247,51.80483
+BR-DE-014448,Brücke über die Heizleitung,DE402,bei Willmersdorf,B168,,2011,33.3,7.1,reinforced concrete,,1.3,2022,I,0,0,9,14.38686,51.81763
+BR-DE-014449,"A 15, ÜF Gemeindestraße nach Sachsendorf/Brücke",DE402,GROSS GAGLOW,,A 15,1992,42.1,18.0,prestressed concrete,,2.3,2022,I,1,0,9,14.31857,51.71974
+BR-DE-014450,"A 15, ÜG eines WiWeges nach Sachsendorf/Brücke",DE402,GROSS GAGLOW,,A 15,1993,44.5,13.0,prestressed concrete,,2.3,2022,I,3,0,9,14.32563,51.71863
+BR-DE-014451,Brücke über die Tranitz/,DE402,Cottbus,B169,,1976,2.2,52.4,reinforced concrete,,2.7,2021,II,0,0,9,14.37135,51.78344
+BR-DE-014452,"Brücke über den Abzugsgraben/Richtungsfahrbahn Cottbus, 1.Überbau",DE402,Lakoma,B168,,1949,2.9,9.5,steel,,2.9,2019,II,0,0,9,14.3794,51.79475
+BR-DE-014453,"Brücke im Zuge der A 15 über die L 50/Überbau 1, linke Richtungsfahrbahn",DE402,GROSS GAGLOW,A15,L 50,1993,18.4,14.8,reinforced concrete,,2.0,2024,II,6,0,9,14.33615,51.71751
+BR-DE-014454,"Brücke im Zuge der A 15 über die B 97/Überbau 1, linke Richtungsfahrbahn",DE402,GALLINCHEN,A15,B 97,1993,19.8,14.8,reinforced concrete,restriction for heavy traffic,2.0,2024,II,5,0,9,14.34998,51.71691
+BR-DE-014455,"Spreebrücke Cottbus/Überbau 1, linke Richtungsfahrbahn",DE402,KIEKEBUSCH,A15,,2004,199.9,15.0,composite steel and concrete,,2.4,2021,III,0,0,9,14.35655,51.71688
+BR-DE-014456,"Brücke im Zuge der A 15 über die K 7113/Überbau 1, linke Richtungsfahrbahn",DE402,KIEKEBUSCH,A15,K 7113,1993,10.8,15.2,reinforced concrete,,2.0,2023,II,3,0,9,14.3687,51.71682
+BR-DE-014457,"Brücke im Zuge der A 15 über DB/Überbau 1, linke Richtungsfahrbahn",DE402,KIEKEBUSCH,A15,,1993,26.6,14.8,prestressed concrete,,2.0,2020,III,0,0,9,14.37594,51.71678
+BR-DE-014458,"A 15, ÜF einer Gemeindestraße nach Koppatz/Brücke",DE402,KAHREN,,A 15,1993,30.2,9.5,prestressed concrete,,2.3,2023,I,2,0,9,14.42574,51.70678
+BR-DE-014459,"Brücke im Zuge der A 15 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE402,Kahren,A15,,2002,2.5,14.6,reinforced concrete,,1.9,2025,II,0,0,9,14.42816,51.70704
+BR-DE-014460,Brücke über die Tagebauentwässerung/,DE402,Gross Lieskow,B97,,1977,2.6,8.5,reinforced concrete,,2.7,2021,II,1,0,9,14.47491,51.78793
+BR-DE-014461,Brücke über die Heizleitungen/,DE402,Cottbus,B169,,1985,2.6,25.2,reinforced concrete,,3.0,2020,II,0,0,9,14.36753,51.77942
+BR-DE-014462,"Brücke über die DB/Brücke über die DB, 1.Überbau",DE402,Merzdorf,B169,,1999,47.8,9.9,composite steel and concrete,,2.8,2023,III,0,0,9,14.37023,51.78225
+BR-DE-014463,Brücke über das Tranitzfließ/,DE402,Cottbus,B168,,2011,7.1,11.6,reinforced concrete,restriction for heavy traffic,2.2,2023,I,0,0,9,14.40327,51.75972
+BR-DE-014464,Brücke über die B168 i. Z. der OV Dissenchen-Schliec/,DE402,Cottbus/ Dissenchen,,B 168,2012,22.6,10.2,reinforced concrete,,2.2,2023,I,1,0,9,14.40374,51.76385
+BR-DE-014465,Brücke über den Hammergraben u. e. Wirtschaftsweg/,DE402,Cottbus,B168,,2012,21.5,19.1,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,9,14.38087,51.78439
+BR-DE-014466,Brücke über die B169/,DE402,"Cottbus, Merzdorf",B168,B 168,2012,33.0,11.6,prestressed concrete,,2.2,2023,I,0,0,9,14.37394,51.78665
+BR-DE-014467,"Brücke über die DB/CB-B 003, 1.Tbw.",DE402,Cottbus,B169,,2002,230.1,12.6,prestressed concrete,,2.0,,III,0,0,9,14.33922,51.7492
+BR-DE-014468,"Brücke über die Spree/CB-B 006, 1.Tbw.",DE402,Cottbus,B169,,2002,96.2,12.4,prestressed concrete,,2.2,,II,1,0,9,14.34469,51.75027
+BR-DE-014469,"Brücke über die Deutsche Bahn/CB-B 009, 1.Tbw.",DE402,Cottbus,B169,,1997,24.3,13.6,reinforced concrete,,2.1,,III,1,0,9,14.35746,51.7559
+BR-DE-014470,"Brücke über die Deutsche Bahn/CB-B 010, 1.Tbw.",DE402,Cottbus,B169,,1972,23.5,13.0,prestressed concrete,,2.6,,III,0,0,9,14.35867,51.75796
+BR-DE-014471,"Brücke über den Hammergraben/CB-B 013, 1.Tbw.",DE402,Cottbus,B169,,2005,14.1,16.2,reinforced concrete,,2.7,,II,2,1,9,14.3617,51.77333
+BR-DE-014472,"Brücke im Zuge der A 12 über einen Rad-und Gehweg/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,G+R,1999,4.0,16.8,reinforced concrete,restriction for heavy traffic,2.0,2022,II,1,0,9,14.48037,52.32042
+BR-DE-014473,Brücke über die Straßenbahn/,DE403,Markendorf,B87,,1987,12.3,10.1,reinforced concrete,,2.8,2020,II,0,0,9,14.49646,52.31578
+BR-DE-014474,Brücke im Zuge eines Weges über die A 12/,DE403,FRANKFURT/ODER,,A 12,1999,45.8,7.0,prestressed concrete,,2.3,2022,III,4,0,9,14.42174,52.32039
+BR-DE-014475,Brücke im Zuge eines Weges über die A 12/,DE403,FRANKFURT/ODER,,A 12,1999,58.0,9.5,prestressed concrete,,2.0,2022,I,2,0,9,14.45432,52.32071
+BR-DE-014476,Brücke im Zuge der B 112N über die A 12/,DE403,FRANKFURT/ODER,B112,A 12,1998,47.7,18.5,composite steel and concrete,,2.0,2021,II,0,0,9,14.47483,52.32041
+BR-DE-014477,Brücke über die Nuhnenstraße/,DE403,Frankfurt(Oder),B112,G,1997,13.9,15.7,reinforced concrete,,2.7,2021,II,0,0,9,14.47424,52.31778
+BR-DE-014478,Brücke über die B112n/,DE403,Frankfurt (Oder),,B 112,2000,25.4,12.5,prestressed concrete,,2.4,2023,I,0,0,9,14.47415,52.3275
+BR-DE-014479,Brücke über die DB AG/,DE403,Frankfurt(Oder),B112,,2004,51.0,16.2,composite steel and concrete,,2.8,2021,II,3,0,9,14.48166,52.33921
+BR-DE-014480,Brücke über die DB AG/,DE403,Frankfurt (Oder),B112,,2004,98.0,16.2,composite steel and concrete,,2.7,2021,II,0,0,9,14.48135,52.34083
+BR-DE-014481,Brücke über das Klingefließ/,DE403,Frankfurt/Oder,B112,,2004,7.5,16.2,reinforced concrete,,2.2,2021,II,0,0,9,14.4756,52.34711
+BR-DE-014482,Brücke Booßener Straße über die B 112n/,DE403,Frankfurt (Oder),,B 112,2002,26.0,10.8,prestressed concrete,,2.3,2019,I,0,0,9,14.47047,52.36116
+BR-DE-014483,Brücke Wirtschaftsweg über die B112n/,DE403,Frankfurt(Oder),,B 112,2002,24.6,4.5,prestressed concrete,,2.0,2019,III,0,0,9,14.45759,52.37247
+BR-DE-014484,Brücke über das Mühlenfließ/,DE403,Frankfurt(Oder),B112,,2002,10.2,22.6,reinforced concrete,,2.3,2019,II,1,0,9,14.45805,52.37426
+BR-DE-014485,Brücke über die B 112 i. Z. d. Anbindung KV-Terminal/,DE403,Frankfurt (Oder),B112,B 112,2013,29.1,13.6,composite steel and concrete,,2.2,2024,I,0,0,9,14.4732,52.35843
+BR-DE-014486,Brücke über DB AG/,DE403,Booßen,B5,,1953,16.9,10.1,stone,,3.9,2022,V,3,0,9,14.48702,52.37038
+BR-DE-014487,Brücke im Zuge der B 87 über die A 12/,DE403,Frankfurt/ Oder,B87,A 12,2000,68.4,13.2,composite steel and concrete,,2.4,2023,II,3,0,9,14.50474,52.31996
+BR-DE-014488,"Brücke im Zuge der A 12 über die B 112/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,B 112,1992,15.2,14.8,reinforced concrete,,2.0,2020,II,3,0,9,14.52033,52.31912
+BR-DE-014489,"Brücke im Zuge der A 12 über DB/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,,1938,15.6,14.8,reinforced concrete,,2.3,2020,II,1,0,9,14.5287,52.3168
+BR-DE-014490,"Brücke im Zuge der A 12 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,WiWeg.,1992,9.0,14.8,reinforced concrete,,1.4,2020,II,2,0,9,14.54758,52.31442
+BR-DE-014491,"Brücke im Zuge der A 12 über die Gemeindestraße/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,G,1953,14.6,14.8,reinforced concrete,,2.0,2020,II,2,0,9,14.5548,52.31465
+BR-DE-014492,"Brücke im Zuge der A 12 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,,1955,4.5,12.0,reinforced concrete,,1.5,2020,II,4,0,9,14.56559,52.31455
+BR-DE-014493,"Brücke im Zuge der A 12 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,WiWeg.,1952,5.3,12.0,reinforced concrete,,1.6,2020,II,1,0,9,14.57012,52.31478
+BR-DE-014494,"Oderbrücke/Überbau 1, linke Richtungsfahrbahn",DE403,FRANKFURT/ODER,A12,waterway,1995,569.0,14.9,reinforced concrete,,2.9,2021,III,0,0,9,14.57791,52.31557
+BR-DE-014495,Brücke im Zuge eines Weges über die A 12,DE403,FRANKFURT/ODER,,A 12,1953,32.6,8.6,reinforced concrete,restriction for heavy traffic,2.3,2024,V,1,0,9,14.54138,52.31437
+BR-DE-014496,Brücke über die Oder/Strombrücke von Achse 60 bis 30,DE403,Frankfurt (Oder),B5,G,2003,149.0,14.1,composite steel and concrete,,2.3,2020,II,4,0,9,14.555,52.34783
+BR-DE-014497,Brücke im Zuge eines Weges über die A 12/,DE403,Frankfurt/ Oder,,A 12,2003,75.0,4.0,reinforced concrete,,2.0,2020,,7,0,9,14.49899,52.32007
+BR-DE-014498,Brücke über das Fließ/Radwegbrücke,DE403,Frankfurt (Oder),,,2008,59.6,3.0,steel,,2.3,2019,,1,0,9,14.52382,52.37021
+BR-DE-014499,Brücke Kieler Straße über die Klinge,DE403,Frankfurt (Oder),B5,,1986,3.4,71.4,reinforced concrete,,2.8,2025,II,5,0,9,14.53189,52.35092
+BR-DE-014500,Fußgängerbrücke über die B87 Leipziger Straße/,DE403,Frankfurt (Oder),,B 87,1983,29.0,4.0,steel,,2.0,2025,,0,0,9,14.53988,52.34486
+BR-DE-014501,Brücke über die B87 (Thälmannbrücke)/,DE403,Frankfurt (Oder),,B 87,1985,20.9,19.0,prestressed concrete,restriction for heavy traffic,3.5,2025,III,6,0,9,14.5404,52.343
+BR-DE-014502,Brücke B 5 ü. Weg (zw. Sobkowski- und Luisenstr.)/,DE403,Frankfurt (Oder),B5,Sonstige Straße,1985,6.3,29.4,reinforced concrete,,2.4,2019,II,1,0,9,14.53664,52.34747
+BR-DE-014503,Brücke B 5 ü. Weg (zw. Berg-/Lienaustr.)/,DE403,Frankfurt (Oder),B5,Sonstige Straße,1986,6.4,39.7,reinforced concrete,,2.3,2020,II,9,0,9,14.53168,52.35131
+BR-DE-014504,Brücke über die B 112n/,DE403,Lossow,,B 112,2004,31.3,12.2,reinforced concrete,,2.8,2021,I,0,0,9,14.54373,52.28368
+BR-DE-014505,spoorbrug Frankfurt/Oder,DE403,,,waterway,,,,,,,,,0,0,9,14.5768,52.32088
+BR-DE-014506,"Brücke im Zuge der A 10 über die B 273/Überbau 1, linke Richtungsfahrbahn Werder",DE404,MARQUARDT,A10,B 273,2022,14.6,12.3,reinforced concrete,,1.3,2022,I,2,0,9,12.95246,52.47378
+BR-DE-014507,"Brücke im Zuge der A 10 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE404,UETZ-PAAREN,A10,WiWeg.,2022,7.6,12.4,reinforced concrete,,1.3,2022,I,1,0,9,12.9446,52.46816
+BR-DE-014508,"Brücke im Zuge der A 10 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE404,UETZ-PAAREN,A10,WiWeg.,2022,12.5,12.2,reinforced concrete,,1.7,2022,I,0,0,9,12.94121,52.46524
+BR-DE-014509,"Brücke i. Z. der A 10 ü. d. Sacrow-Paretzer-Kanal/Überbau 1, linke Richtungsfahrbahn",DE404,Töplitz,A10,,1981,75.0,11.8,steel,,2.8,2025,IV,4,0,9,12.93668,52.45482
+BR-DE-014510,"A10, ÜF WiWeg von Paaren nach Kartzow/",DE404,SATZKORN,,A 10,1978,40.4,6.5,prestressed concrete,,2.5,2020,III,1,0,9,12.96337,52.48936
+BR-DE-014511,"Brücke über die Zufahrt zum Gewerbepark/Überbau 1, RF Wustermark",DE404,Marquardt,B273,G,1996,28.0,13.2,prestressed concrete,,2.4,2019,II,2,0,9,12.96153,52.46864
+BR-DE-014512,Brücke über die DB AG/,DE404,Marquardt,B273,,2011,23.6,13.3,composite steel and concrete,,2.2,2022,I,1,0,9,12.96838,52.46627
+BR-DE-014513,Geh-u. Radwegbrücke über den Fahrländer Hauptgraben/,DE404,Marquardt,,,2012,9.8,3.0,reinforced concrete,,1.1,2023,,1,0,9,12.97865,52.45398
+BR-DE-014514,Brücke über den Sacrow-Paretzer-Kanal/,DE404,Marquardt,B273,,2015,99.9,13.3,steel,,1.4,2021,I,0,0,9,12.98023,52.45163
+BR-DE-014515,Glienicker Brücke und Treppenanlage/Glienicker Brücke,DE404,Zehlendorf,B1,,1907,146.5,17.0,steel,,2.9,2022,V,2,0,9,13.09021,52.41347
+BR-DE-014516,"Brücke im Zuge der A 115 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE404,Potsdam,A115,,2000,8.0,20.6,reinforced concrete,,1.2,2023,II,4,0,9,13.14155,52.36252
+BR-DE-014517,"Brücke über die DB AG/B2, BW 51 Nesselgrundbrücke, Brücke ü. d. DB Anlage",DE404,Potsdam,B2,,2010,49.5,13.3,reinforced concrete,,1.5,2023,I,6,0,9,13.04425,52.35578
+BR-DE-014518,Parkbrücke Berlin,DE404,,,waterway,,,,,,,,,6,0,9,13.10098,52.40851
+BR-DE-014519,Enver-Pascha-Brücke Berlin,DE404,,,waterway,,,,,,,,,2,0,9,13.10313,52.40809
+BR-DE-014520,Brücke im Zuge der A 11 über einen Graben/Weg/linke Richtungsfahrbahn,DE405,ALTHÜTENDORF / GLAMBECK,A11,WiWeg.,1938,4.0,12.0,reinforced concrete,restriction for heavy traffic,1.7,2025,II,1,0,9,13.82804,53.02053
+BR-DE-014521,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,PARLOW/GLAMBECK,A11,WiWeg.,2020,6.3,14.4,reinforced concrete,,2.0,2025,II,1,0,9,13.82829,53.02145
+BR-DE-014522,"A 11, ÜF Gemeindestraße nach Altkünkendorf/Brücke",DE405,ALTKÜNKENDORF,,A 11,2001,35.0,4.5,reinforced concrete,,1.9,2024,III,0,0,9,13.82304,53.00138
+BR-DE-014523,Brücke im Zuge der L 239 über die A 11/Brücke,DE405,GLAMBECK,L239,A 11,1996,44.9,9.0,prestressed concrete,,1.5,2020,II,4,0,9,13.83251,53.03733
+BR-DE-014524,"A 11, ÜF Gemeindestraße nach Redernswalde/Brücke",DE405,Glambeck,,A 11,2002,35.0,4.5,reinforced concrete,,2.0,2025,III,3,0,9,13.83531,53.04764
+BR-DE-014525,"A 11, ÜF der K 6016 nach Neugrimnitz/Brücke",DE405,Althüttendorf,K6016,A 11,2000,43.3,9.0,prestressed concrete,,1.4,2023,II,2,0,9,13.81598,52.97066
+BR-DE-014526,Brücke im Zuge der L 220 über die A 11/Brücke,DE405,ALTHÜTTENDORF,B198,A 11,2007,51.3,11.5,prestressed concrete,restriction for heavy traffic,2.0,2024,I,3,0,9,13.80635,52.95232
+BR-DE-014527,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,GOLZOW,A11,WiWeg.,1935,6.5,12.2,reinforced concrete,,2.0,2025,IV,4,0,9,13.75086,52.91048
+BR-DE-014528,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,GOLZOW,A11,WiWeg.,1935,6.5,12.4,reinforced concrete,,2.0,2025,IV,2,0,9,13.74296,52.906
+BR-DE-014529,Brücke im Zuge eines Weges über die A 11/Brücke,DE405,Joachimsthal,,A 11,2000,35.0,4.5,reinforced concrete,,1.8,2023,III,0,0,9,13.77084,52.92183
+BR-DE-014530,"A 11, ÜF WiWeg nach Groß- Ziethen/Brücke",DE405,ALTHÜTTENDORF,,A 11,1997,45.5,4.5,prestressed concrete,,2.3,2020,III,1,0,9,13.8093,52.95603
+BR-DE-014531,"A 11, ÜF WiWeg nach Groß-Ziethen/Brücke",DE405,ALTHÜTTENDORF,,A 11,1938,30.0,7.1,reinforced concrete,,1.9,2020,III,0,0,9,13.81324,52.96331
+BR-DE-014532,"Brücke im Zuge der A 11 über die L 23/Überbau 1, linke Richtungsfahrbahn",DE405,Golzow,A11,L 23,2006,12.2,16.5,reinforced concrete,restriction for heavy traffic,2.4,2023,I,1,0,9,13.79204,52.93776
+BR-DE-014533,"Brücke im Zuge der A 11 über DB/Überbau 1, linke Richtungsfahrbahn",DE405,Althüttendorf,A11,,2010,9.0,15.2,reinforced concrete,restriction for heavy traffic,1.3,2021,I,1,0,9,13.79642,52.94201
+BR-DE-014534,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,Joachimsthal,A11,WiWeg.,2010,6.3,14.1,reinforced concrete,restriction for heavy traffic,1.3,2021,I,2,0,9,13.81918,52.98011
+BR-DE-014535,"Brücke im Zuge der A 11 über das Finowfließ/Überbau 1, linke Richtungsfahrbahn",DE405,FINOWFURT,A11,,1998,15.0,14.8,prestressed concrete,,2.5,2024,IV,0,0,9,13.65393,52.82734
+BR-DE-014536,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,FINOWFURT,A11,WiWeg.,1936,9.6,12.3,composite steel and concrete,,2.3,2025,IV,1,0,9,13.66348,52.84012
+BR-DE-014537,"Brücke im Zuge der A 11 über den Finowkanal/Überbau 1, linke Richtungsfahrbahn",DE405,FINOWFURT,A11,,1995,28.7,14.4,prestressed concrete,,1.9,2024,III,2,0,9,13.66447,52.84355
+BR-DE-014538,Brücke im Zuge eines Weges über die A 11/,DE405,FINOWFURT,,A 11,1996,35.0,6.0,reinforced concrete,,1.9,2025,III,1,0,9,13.63669,52.81393
+BR-DE-014539,Brücke im Zuge eines Weges über die A 11/Brücke,DE405,FINOWFURT,,A 11,1996,35.0,6.0,reinforced concrete,,2.0,2025,III,4,0,9,13.65624,52.82949
+BR-DE-014540,Brücke im Zuge eines Weges über die A 11/Brücke,DE405,Biesenthal,,A 11,2000,35.0,4.5,reinforced concrete,,1.8,2023,III,1,0,9,13.61994,52.80574
+BR-DE-014541,Brücke im Zuge der B 167 über die A 11/,DE405,FINOWFURT,B167,A 11,1936,28.3,9.0,composite steel and concrete,,3.0,2023,II,2,0,9,13.66795,52.8519
+BR-DE-014542,"Brücke im Zuge der A 11 über den Oder-Havel-Kanal/Überbau 1, linke Richtungsfahrbahn",DE405,FINOWFURT,A11,,2009,102.2,16.2,composite steel and concrete,,2.0,2020,III,1,0,9,13.67224,52.85745
+BR-DE-014543,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,FINOWFURT,A11,WiWeg.,1935,5.5,11.4,reinforced concrete,,2.5,2020,II,1,0,9,13.68332,52.86744
+BR-DE-014544,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,WERBELLIN,A11,WiWeg.,2008,6.3,15.0,reinforced concrete,restriction for heavy traffic,2.2,2024,I,0,0,9,13.69673,52.87831
+BR-DE-014545,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,WERBELLIN,A11,WiWeg.,2008,6.3,16.0,reinforced concrete,restriction for heavy traffic,1.9,2024,I,2,0,9,13.70679,52.88545
+BR-DE-014546,"Brücke im Zuge der A 11 über die L 238/Überbau 1, linke Richtungsfahrbahn",DE405,LICHTERFELDE,A11,L 238,2008,10.8,16.5,reinforced concrete,restriction for heavy traffic,1.4,2024,I,1,0,9,13.71867,52.89226
+BR-DE-014547,Brücke über den Finow-Kanal/Brücke über einen Weg (Süd),DE405,Finowfurt,B167,WiWeg.,1959,19.6,13.2,reinforced concrete,,3.0,2019,III,0,0,9,13.6901,52.84591
+BR-DE-014548,Brücke über die Schwärze/,DE405,Eberswalde,B167,,1959,8.8,20.0,reinforced concrete,,2.3,2020,IV,13,0,9,13.81824,52.83501
+BR-DE-014549,Brücke im Zuge eines Weges über die A 11/,DE405,FINOWFURT,,A 11,1936,29.5,4.8,reinforced concrete,,2.3,2022,V,4,0,9,13.66562,52.84723
+BR-DE-014550,Brücke im Zuge eines Weges über die A 11/,DE405,Werbellin,,A 11,1998,46.0,2.5,prestressed concrete,,1.5,2021,,1,0,9,13.72724,52.89707
+BR-DE-014551,Brücke über die DB/Überbau 1,DE405,Eberswalde-Finow,B167,,2005,95.9,11.6,composite steel and concrete,restriction for heavy traffic,2.7,2023,III,16,0,9,13.7979,52.83462
+BR-DE-014552,Brücke über den Stadtgraben/,DE405,Oderberg,B158,,1973,2.6,57.0,reinforced concrete,,2.7,2019,III,5,0,9,14.0453,52.86604
+BR-DE-014553,Behelfsbrücke über den Oder-Havel-Kanal/,DE405,Oderberg,B158,,2024,40.1,7.5,steel,,2.9,2024,II,0,0,9,14.04524,52.86452
+BR-DE-014554,Brücke über die Briese/,DE405,Wandlitz,B273,,1995,4.8,10.5,reinforced concrete,,2.3,2024,II,0,0,9,13.42847,52.74929
+BR-DE-014555,Brücke über die Niederbarn. Eisenbahn/Bahnpromenade/,DE405,Wandlitz,B273,G+R,2010,19.3,13.3,prestressed concrete,restriction for heavy traffic,2.2,2021,I,0,0,9,13.46208,52.74127
+BR-DE-014556,Geh- und Radwegbrücke über die Briese,DE405,Wandlitz,,,2021,4.4,2.8,reinforced concrete,,1.9,2020,,0,0,9,13.4285,52.74923
+BR-DE-014557,"Brücke im Zuge der A 11 über die L 29/Überbau 1, linke Richtungsfahrbahn",DE405,Lanke,A11,L 29,1998,15.2,14.8,reinforced concrete,,1.9,2020,II,3,0,9,13.54596,52.75914
+BR-DE-014558,"Oberseebrücke/Überbau 1, linke Richtungsfahrbahn",DE405,Lanke,A11,,1998,147.0,14.7,prestressed concrete,,2.0,2022,III,0,0,9,13.54683,52.7603
+BR-DE-014559,"Brücke im Zuge der A 11 über eine Straße/Überbau 1, linke Richtungsfahrbahn",DE405,Lanke,A11,WiWeg.,2000,6.3,15.0,reinforced concrete,,1.4,2023,II,0,0,9,13.55021,52.76384
+BR-DE-014560,"Brücke im Zuge der A 11 über die L 31/Überbau 1, linke Richtungsfahrbahn",DE405,Lanke,A11,L 31,2000,11.7,16.0,reinforced concrete,restriction for heavy traffic,1.8,2023,II,3,0,9,13.56332,52.77279
+BR-DE-014561,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,Prenden,A11,WiWeg.,2000,7.0,15.2,reinforced concrete,,1.7,2023,II,3,0,9,13.57363,52.77947
+BR-DE-014562,"Brücke im Zuge der A 11 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,BIESENTHAL,A11,WiWeg.,1998,6.3,15.0,reinforced concrete,,2.3,2025,IV,4,0,9,13.59147,52.79103
+BR-DE-014563,"Brücke im Zuge der A 11 über die L 294/Überbau 1, linke Richtungsfahrbahn",DE405,BIESENTHAL,A11,L 294,1998,11.3,15.0,reinforced concrete,,1.9,2020,IV,3,0,9,13.59924,52.79572
+BR-DE-014564,Brücke im Zuge eines Weges über die A 11/,DE405,BERNAU,,A 11,1997,45.5,4.5,prestressed concrete,,1.8,2020,III,0,0,9,13.55148,52.70361
+BR-DE-014565,Brücke im Zuge eines Weges über die A 11/,DE405,Lobetal,,A 11,1998,45.5,4.5,prestressed concrete,,1.7,2022,III,1,0,9,13.54234,52.72103
+BR-DE-014566,Brücke im Zuge eines Weges über die A 11/,DE405,Lanke,,A 11,2000,35.0,4.5,reinforced concrete,,1.9,2023,III,3,0,9,13.54155,52.74383
+BR-DE-014567,Brücke im Zuge eines Weges über die A 11/,DE405,Prenden,,A 11,2000,35.0,4.5,reinforced concrete,,1.9,2023,III,2,0,9,13.58369,52.78598
+BR-DE-014568,Brücke über den Geh-und Radweg/,DE405,Wandlitz,B273,G+R,1968,4.2,18.1,reinforced concrete,,2.4,2024,II,0,0,9,13.51013,52.72744
+BR-DE-014569,Brücke im Zuge der B 273 über die A 11,DE405,Lobetal,B273,A 11,1967,58.9,11.5,reinforced concrete,,1.9,2023,II,8,0,9,13.54041,52.7283
+BR-DE-014570,Brücke im Zuge der L 305 über bei A 10/BW 86Ü1 Brücke im Zuge der L305 über die A10,DE405,Schönerlinde,L305,A 10,2019,66.3,12.4,reinforced concrete,,2.0,2025,I,1,0,9,13.40904,52.66244
+BR-DE-014571,Brücke im Zuge der A 10 über den Mühlengraben L183/BW86b RiFa-HH (2.BA),DE405,Mühlenbeck,A10,,2021,34.4,18.2,reinforced concrete,,1.1,2022,I,2,0,9,13.41379,52.6556
+BR-DE-014572,Brücke im Zuge der A 114 über die A 10/Brücke Direktrampe Süd/West über A10,DE405,Schönerlinde,A114,A 10,2021,122.0,14.6,prestressed concrete,,1.3,2021,I,5,0,9,13.42644,52.64348
+BR-DE-014573,Brücke im Zuge der A 114 über die A 10/Brücke Halbdirektrampe (A10) Ost/Süd über A10,DE405,Schönerlinde,A114,A 10,2021,163.4,11.6,steel,,1.3,2021,I,5,0,9,13.4319,52.64008
+BR-DE-014574,Brücke im Zuge der A 114 über die A 114/Brücke Halbdirektrampe über A114,DE405,Schönerlinde,A114,A 114,2021,156.0,11.6,steel,,1.3,2021,I,1,0,9,13.42686,52.63779
+BR-DE-014575,Brücke im Zuge der L 200 über die A 11/,DE405,Bernau,L200,A 11,1938,213.9,16.6,composite steel and concrete,,2.4,2022,III,3,0,9,13.5682,52.64967
+BR-DE-014576,Brücke im Zuge der A 11 über die Panke u. einen Weg/linke Richtungsfahrbahn,DE405,BERNAU,A11,G+R,1938,5.8,12.0,reinforced concrete,,2.4,2023,II,0,0,9,13.56885,52.66754
+BR-DE-014577,"Brücke im Zuge der A 11 über DB/Überbau 1, linke Richtungsfahrbahn",DE405,Bernau,A11,,2001,20.2,15.0,composite steel and concrete,,2.4,2024,III,0,0,9,13.56815,52.66921
+BR-DE-014578,"Brücke im Zuge der A 11 über die L 314/Überbau 1, linke Richtungsfahrbahn",DE405,BERNAU,A11,L 314,2001,23.0,15.0,composite steel and concrete,,2.0,2024,III,15,0,9,13.56646,52.67326
+BR-DE-014579,Brücke im Zuge der L 30 über die A 11/,DE405,BERNAU,L30,A 11,1999,46.1,12.2,prestressed concrete,,2.0,2022,I,1,0,9,13.56286,52.68183
+BR-DE-014580,Brücke im Zuge eines Weges über die A 10/,DE405,BLUMBERG,,A 10,2001,55.1,6.0,prestressed concrete,,2.0,2019,III,0,0,9,13.59848,52.60539
+BR-DE-014581,Bärenbrücke im Zuge der L 313 über die A 11/alte Bärenbrücke; rechte Richtungsfahrbahn,DE405,BIRKHOLZ,L313,A 11,1936,32.1,10.4,prestressed concrete,,2.7,2022,I,2,0,9,13.56393,52.62536
+BR-DE-014582,Brücke im Zuge der B 158 über die A 10/hinterer Überbau,DE405,BLUMBERG,B158,A 10,2001,54.3,10.1,prestressed concrete,,2.3,2024,II,10,0,9,13.60685,52.60088
+BR-DE-014583,Brücke im Zuge der L 304 über die A 11/,DE405,BERNAU,L304,A 11,1994,94.0,14.0,prestressed concrete,,2.4,2023,I,10,0,9,13.5578,52.69182
+BR-DE-014584,Brücke über den Entwässerungsgraben/,DE405,Lindenberg,B2,,2004,6.4,18.7,reinforced concrete,restriction for heavy traffic,2.2,2021,II,30,0,9,13.52385,52.60431
+BR-DE-014585,Brücke im Zuge des Abzweigs A 10 über die A 10/,DE405,Lindenberg,A10,A 10,2012,153.6,14.6,composite steel and concrete,restriction for heavy traffic,1.9,2024,I,4,0,9,13.54957,52.61478
+BR-DE-014586,Brücke im Zuge der B 2n über die A 10/,DE405,Neuschwanebeck,A10,A 10,2013,83.5,23.8,prestressed concrete,,1.9,2024,I,4,0,9,13.55859,52.61401
+BR-DE-014587,Brücke im Zuge der B2 über die A 10/,DE405,Lindenberg,L200,A 10,2012,73.7,13.1,prestressed concrete,,2.0,2024,I,0,0,9,13.5379,52.61552
+BR-DE-014588,Brücke im Zuge der Rampe A 11 über die A 10/,DE405,Neuschwanebeck,A10,A 10,2012,170.8,13.2,composite steel and concrete,restriction for heavy traffic,2.2,2024,I,4,0,9,13.56397,52.61334
+BR-DE-014589,Brücke im Zuge der Rampe A 10-A 11 über A 11-Äste/,DE405,Neuschwanebeck,A10,A 10 (Ast),2012,85.0,13.4,prestressed concrete,restriction for heavy traffic,1.9,2024,I,3,0,9,13.5609,52.61653
+BR-DE-014590,Brücke im Zuge der Rampe A 11 - A 10 über die A 11/,DE405,Neuschwanebeck,A10,A 11,2012,131.4,16.8,prestressed concrete,,2.0,2024,I,1,0,9,13.56055,52.61878
+BR-DE-014591,Brücke im Zuge eines Weges über die A 10/,DE405,Neuschwanebeck,,A 10,2012,66.9,6.0,prestressed concrete,,1.3,2024,I,1,0,9,13.56996,52.61252
+BR-DE-014592,Brücke im Zuge eines Weges über Rampe A 11 - A 10/,DE405,Neuschwanebeck,,A 10 (Ast),2012,27.4,6.0,prestressed concrete,,1.8,2024,I,1,0,9,13.56958,52.61162
+BR-DE-014593,Erweiterte Bärenbrücke im Zuge der L 313 ü. d. A 11/linke Richtungsfahrbahn,DE405,Birkholz,L313,A 11,2012,32.7,10.4,prestressed concrete,,2.2,2024,I,2,0,9,13.56393,52.62538
+BR-DE-014594,Brücke im Zuge der L 312 über die A 11/,DE405,Bernau,L312,A 11,2014,45.0,10.6,composite steel and concrete,restriction for heavy traffic,1.2,2025,I,17,0,9,13.56792,52.64781
+BR-DE-014595,Brücke im Zuge eines Weges über die A 10/,DE405,Lindenberg,,A 10,2016,60.9,8.6,prestressed concrete,,1.4,2022,I,4,0,9,13.51901,52.61689
+BR-DE-014596,Brücke im Zuge eines Wirtschaftsweges über die A10/,DE405,Mehrow,,A 10,2003,61.5,6.0,prestressed concrete,,2.2,2020,III,5,0,9,13.64725,52.56952
+BR-DE-014597,Brücke im Zuge eines Weges über die A10/,DE405,Blumberg,,A 10,2002,58.2,6.0,prestressed concrete,,1.4,2025,III,0,0,9,13.61738,52.5936
+BR-DE-014598,Brücke im Zuge eines Weges über die A 10/,DE405,Mehrow,,A 10,2001,55.9,6.0,prestressed concrete,,2.4,2019,III,2,0,9,13.63343,52.58249
+BR-DE-014599,"Brücke im Zuge der A 10 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE405,MEHROW,A10,WiWeg.,2004,10.5,18.5,reinforced concrete,,2.0,2019,II,1,0,9,13.64122,52.57614
+BR-DE-014600,"Brücke im Zuge der A 10 über einen Graben/Überbau1, linke Richtungsfahrbahn",DE405,Mehrow,A10,,2004,2.9,21.0,reinforced concrete,restriction for heavy traffic,2.0,2025,II,4,0,9,13.64754,52.56918
+BR-DE-014601,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE405,Blumberg,A10,,2004,4.1,18.0,reinforced concrete,restriction for heavy traffic,2.3,2025,II,1,0,9,13.62007,52.59173
+BR-DE-014602,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE405,Mehrow,A10,,2004,24.2,18.0,prestressed concrete,,2.0,2025,III,2,0,9,13.63671,52.5802
+BR-DE-014603,brug sluis Wolfswinkel,DE405,,,waterway,,,,,,,,,0,0,9,13.75798,52.8423
+BR-DE-014604,Fußgängerbrücke Gerosteig,DE406,Treptow,,A 113,2006,33.5,4.5,steel,restriction for heavy traffic,2.0,2024,,6,0,9,13.52013,52.40085
+BR-DE-014605,"Brücke über die B96/Bauwerk 1, BW-Nord, RF Teltow, li. RF",DE406,Mahlow,B96,B 96,2004,49.4,15.0,prestressed concrete,,2.8,2021,II,4,0,9,13.42449,52.36701
+BR-DE-014606,Brücke über den Entwässerungsgraben/RF Teltow,DE406,Mahlow,B96,,2004,21.2,14.8,prestressed concrete,restriction for heavy traffic,2.3,2021,II,1,0,9,13.43459,52.36638
+BR-DE-014607,Brücke über die DB AG/1,DE406,Selchow,B96,,2007,32.8,14.7,composite steel and concrete,restriction for heavy traffic,2.8,2024,I,2,0,9,13.44715,52.3622
+BR-DE-014608,"Brücke im Zuge der A 10 über eine Straße/Überbau 1, linke Richtungsfahrbahn",DE406,Niederlehme,A10,L 30,2002,13.9,18.0,reinforced concrete,restriction for heavy traffic,2.0,2024,II,3,0,9,13.6546,52.31151
+BR-DE-014609,"Brücke i. Z. der A 10 ü. die Karl-Marx-Str (ehem. L30)/Überbau 1, linke Richtungsfahrbahn",DE406,Niederlehme,A10,Sonstige Straße,2002,18.1,18.0,prestressed concrete,,2.0,2024,II,4,1,9,13.64855,52.31093
+BR-DE-014610,"Brücke über die Dahme/Überbau 1, linke Richtungsfahrbahn",DE406,Niederlehme,A10,WiWeg.,2002,121.9,18.0,composite steel and concrete,restriction for heavy traffic,2.4,2024,III,3,0,9,13.64483,52.31075
+BR-DE-014611,"Brücke über L401 und DB (Wildauer Brücke)/Überbau 1, linke Richtungsfahrbahn",DE406,Wildau,A10,L 401,2002,144.5,18.0,prestressed concrete,,2.0,2018,III,17,0,9,13.63323,52.31033
+BR-DE-014612,Brücke im Zuge eines Weges über die A 10/Brücke,DE406,WILDAU,,A 10,1997,51.3,6.0,prestressed concrete,,1.9,2020,III,10,0,9,13.61576,52.31092
+BR-DE-014613,"Brücke im Zuge der B 179 über die A 10/Überbau 1, hinterer Überbau (westlich)",DE406,WILDAU,B179,A 10,1998,62.8,9.9,prestressed concrete,,2.2,2021,II,4,0,9,13.60278,52.31269
+BR-DE-014614,Brücke im Zuge eines Weges über die A 10/Brücke,DE406,KIEKEBUSCH,,A 10,1998,64.2,6.0,prestressed concrete,,1.8,2021,III,2,0,9,13.57051,52.31947
+BR-DE-014615,Brücke im Zuge eines Weges über die A 10/,DE406,BRUSENDORF,,A 10,1991,53.2,6.0,prestressed concrete,,1.8,2022,III,6,0,9,13.52534,52.3187
+BR-DE-014616,Brücke im Zuge einer Gemeindestraße (ehemals L75)/,DE406,BRUSENDORF,,A 10,1992,53.2,12.8,prestressed concrete,,2.4,2024,I,1,0,9,13.50812,52.31922
+BR-DE-014617,"Brücke im Zuge der A 13 über die A 10/Überbau 1, linke Richtungsfahrbahn",DE406,Kiekebusch,A13,A 10,1998,55.0,19.2,composite steel and concrete,,2.4,2021,III,20,1,9,13.55463,52.319
+BR-DE-014618,Bärenbrücke/,DE406,RAGOW,,A 13,1997,97.5,6.0,prestressed concrete,,2.0,2020,III,1,0,9,13.55508,52.31334
+BR-DE-014619,Brücke im Zuge der L 402 über die A 113/,DE406,KIEKEBUSCH,L402,A 113,1998,58.3,11.8,prestressed concrete,,1.8,2020,I,0,0,9,13.55527,52.34375
+BR-DE-014620,"Brücke i. Z. der A 113 ü. den Selchower Flutgraben/Überbau 1, linke Richtungsfahrbahn",DE406,Kiekebusch,A113,,2002,7.6,17.6,reinforced concrete,,2.2,2020,II,2,0,9,13.5534,52.35036
+BR-DE-014621,"Brücke im Zuge der A 117 über DB und Weg/Überbau 2, rechte Richtungsfahrbahn",DE406,Waltersdorf,A117,WiWeg.,1962,22.4,12.0,reinforced concrete,,3.0,2021,IV,0,0,9,13.56408,52.38761
+BR-DE-014622,Brücke über die Fußgängerunterführung/,DE406,Schönefeld,B96,,1984,13.2,40.0,prestressed concrete,,2.6,2024,III,1,0,9,13.51394,52.39052
+BR-DE-014623,"Brücke im Zuge der A10 über die L30/Überbau 1, linke Richtungsfahrbahn",DE406,Niederlehme,A10,L 30,2000,11.5,19.2,reinforced concrete,,1.8,2023,II,3,0,9,13.66289,52.31286
+BR-DE-014624,Verbindungsrampe A 10 über A 113/Brücke,DE406,Kiekebusch,A10,A 113,1999,210.5,13.2,composite steel and concrete,,2.3,2022,III,7,0,9,13.55473,52.32147
+BR-DE-014625,Brücke Verbindungsrampe A 13 über A 10/Brücke,DE406,KIEKEBUSCH,A10,A 10,2000,144.0,13.2,composite steel and concrete,,1.8,2022,III,5,0,9,13.55912,52.31913
+BR-DE-014626,Verbindungsrampe A 10 über A 13/,DE406,KIEKEBUSCH,A10,A 13,2000,152.0,13.2,composite steel and concrete,,2.3,2022,III,0,0,9,13.55444,52.3164
+BR-DE-014627,Brücke Verbindungsrampe A 113 über A 10/Brücke,DE406,Kiekebusch,A10,A 10,1999,132.0,13.2,composite steel and concrete,,2.4,2022,III,4,0,9,13.55194,52.31892
+BR-DE-014628,Brücke im Zuge der A 113n über DB/Verteilerfahrbahn links,DE406,SCHÖNEFELD,A113,G+R,2001,63.5,11.9,composite steel and concrete,restriction for heavy traffic,2.2,2022,III,8,0,9,13.5209,52.39498
+BR-DE-014629,"Brücke im Zuge der A 113n über die L 751/Überbau 1, linke Richtungsfahrbahn",DE406,Schönefeld,A113,L 751,2004,119.0,17.1,prestressed concrete,restriction for heavy traffic,2.2,2023,III,24,0,9,13.51887,52.39727
+BR-DE-014630,Brücke im Zuge der Rampe A 113alt über die A 113n/Brücke,DE406,Waltersdorf,A113,A 113,2002,95.0,13.5,prestressed concrete,,2.2,2019,III,2,0,9,13.54832,52.36444
+BR-DE-014631,"Brücke im Zuge der A 113n über die B 96a/Überbau 1, linke Richtungsfahrbahn",DE406,Schönefeld,A113,B 96 A,2005,60.6,16.8,prestressed concrete,restriction for heavy traffic,2.0,2023,III,25,0,9,13.52316,52.39284
+BR-DE-014632,Brücke im Zuge der K 6162 über die A113/Brücke,DE406,Waltersdorf,,A 113,2007,53.6,10.5,prestressed concrete,,2.0,2024,I,1,0,9,13.54833,52.36919
+BR-DE-014633,Zufahrtrampe Flughafen/hinterer (nördlicher) Überbau,DE406,Kienberg,A113,A 113,2009,69.0,11.0,prestressed concrete,restriction for heavy traffic,2.0,2019,I,5,0,9,13.54664,52.37338
+BR-DE-014634,"Brücke im Zuge der A 113n über DB und 2 Wege/Überbau 1, linke Richtungsfahrbahn",DE406,Schönefeld,A113,G,2007,49.3,23.8,prestressed concrete,,2.2,2021,I,2,0,9,13.54258,52.37856
+BR-DE-014635,Zufahrtrampe Flughafen/Brücke,DE406,Schönefeld,,A 113,2008,50.2,11.5,prestressed concrete,restriction for heavy traffic,1.4,2019,I,0,0,9,13.53232,52.38578
+BR-DE-014636,Brücke im Zuge einer Gemeindestraße über die A 117/,DE406,Waltersdorf,,A 117,2009,46.8,11.8,composite steel and concrete,,2.3,2020,I,1,0,9,13.5536,52.36669
+BR-DE-014637,Brücke im Zuge der L 39 über die A 12/,DE406,DANNENREICH,L39,A 12,2000,56.0,10.5,prestressed concrete,,1.9,2023,I,6,0,9,13.77948,52.31994
+BR-DE-014638,"Brücke im Zuge der A10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE406,Zernsdorf,A10,,2000,10.4,18.0,reinforced concrete,,1.9,2023,II,0,0,9,13.72578,52.32434
+BR-DE-014639,Brücke im Zuge eines Weges über die A 10/,DE406,Wernsdorf,,A 10,2000,51.3,7.5,prestressed concrete,,2.0,2023,II,2,0,9,13.71679,52.32462
+BR-DE-014640,Brücke im Zuge eines Weges über die A 10/Brücke,DE406,Wernsdorf,,A 10,2000,51.3,6.0,prestressed concrete,,1.5,2024,III,2,0,9,13.6986,52.32108
+BR-DE-014641,"Brücke im Zuge der A 12 über den Torfgraben/Brücke ü. d. Torfgraben, RF AD Spreeau, li. RF",DE406,Friedersdorf,A12,,2015,14.0,15.0,reinforced concrete,restriction for heavy traffic,2.0,2025,I,3,1,9,13.82196,52.31054
+BR-DE-014642,Brücke über den Nottekanal,DE406,Telz,B246,,2013,30.9,13.3,reinforced concrete,,2.2,2024,I,0,0,9,13.49292,52.23809
+BR-DE-014643,Brücke im Zuge der L 40 über die A13/AS Ragow,DE406,Ragow,L40,A 13,2004,52.0,12.2,composite steel and concrete,,2.5,2021,I,1,0,9,13.55989,52.29162
+BR-DE-014644,"Brücke im Zuge der A 13 über Nottekanal/Überbau 1, linke Richtungsfahrbahn",DE406,MITTENWALDE,A13,,2006,28.8,15.5,prestressed concrete,restriction for heavy traffic,2.2,2022,III,2,0,9,13.56692,52.28069
+BR-DE-014645,Brücke im Zuge eines Weges über die A 13/,DE406,SCHENKENDORF,,A 13,2003,53.2,4.5,prestressed concrete,,2.0,2020,III,2,0,9,13.5715,52.27356
+BR-DE-014646,Brücke im Zuge der L 30 über die A13/Brücke,DE406,Mittenwalde,L30,A 13,2004,52.0,15.2,composite steel and concrete,,2.0,2021,I,12,0,9,13.57677,52.26538
+BR-DE-014647,"Brücke im Zuge der A 13 über DB und Weg/Überbau 1, linke Richtungsfahrbahn",DE406,MITTENWALDE,A13,WiWeg.,2006,13.2,15.4,reinforced concrete,restriction for heavy traffic,1.8,2022,II,3,1,9,13.57951,52.2611
+BR-DE-014648,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE406,MITTENWALDE,A13,WiWeg.,2006,6.8,15.5,reinforced concrete,restriction for heavy traffic,1.8,2022,II,2,0,9,13.58324,52.25531
+BR-DE-014649,Brücke im Zuge der B 246 über die A 13/Brücke,DE406,GALLUN,B246,A 13,2001,50.3,13.2,prestressed concrete,,1.9,2024,II,2,0,9,13.58897,52.24641
+BR-DE-014650,"Brücke im Zuge der A 13 über die L 743/Überbau 1, linke Richtungsfahrbahn",DE406,Motzen,A13,L 743,2002,13.3,15.7,reinforced concrete,,2.0,2019,II,0,0,9,13.60052,52.21686
+BR-DE-014651,Brücke über die DB AG/,DE406,Mittenwalde,B246,,1976,36.4,10.5,reinforced concrete,,2.8,2023,II,0,0,9,13.54312,52.25825
+BR-DE-014652,Brücke über den Nottekanal/,DE406,Mittenwalde,B246,,1976,18.5,10.6,prestressed concrete,,2.5,2023,II,10,0,9,13.53546,52.25851
+BR-DE-014653,Brücke über den Durchstich zum Zülowkanal/,DE406,Mittenwalde,B246,,1967,6.8,10.7,reinforced concrete,,2.8,2023,III,10,0,9,13.53435,52.25823
+BR-DE-014654,Brücke über den Verbindungskanal/,DE406,Körbiskrug,B179,,1951,10.0,10.8,stone,,2.4,2020,II,0,0,9,13.65138,52.25796
+BR-DE-014655,Brücke über die Glunze/,DE406,Bestensee,B246,,1997,5.3,12.8,reinforced concrete,,2.3,2020,II,5,0,9,13.64583,52.24155
+BR-DE-014656,Brücke über die B179n/Geh- und Radwegbrücke,DE406,Königs Wusterhausen,,B 179,2002,26.0,2.5,steel,,2.0,2024,,3,0,9,13.60181,52.29882
+BR-DE-014657,"Geh-und Radwegbrücke über den Nottekanal/Radweg Mittenwalde - Telz, Brücke ü. d. Nottekanal",DE406,Mittenwalde,,,2010,23.0,3.0,prestressed concrete,,2.0,2022,,10,0,9,13.53547,52.25851
+BR-DE-014658,"Radwegbrücke über den Durchstich zum Zülowkanal/B246, Radwegbrücke ü. d. Durchstich zum Zülowkanal",DE406,Mittenwalde,,,2010,11.7,2.5,timber,,2.4,2024,,10,0,9,13.5344,52.25827
+BR-DE-014659,Brücke über den Forstweg/,DE406,OU Königs Wusterhausen,B179,Forstw.,2010,6.1,18.1,reinforced concrete,restriction for heavy traffic,2.3,2021,I,0,0,9,13.61199,52.28001
+BR-DE-014660,Brücke über die Gleise der DBAG und der L30/BW 2,DE406,OU Königs Wusterhausen,B179,G,2012,36.7,11.6,prestressed concrete,,2.0,2023,I,4,0,9,13.6094,52.28051
+BR-DE-014661,Brücke über den Nottekanal/,DE406,OU Königs Wusterhausen,B179,,2012,38.2,13.3,composite steel and concrete,restriction for heavy traffic,1.5,2023,I,1,1,9,13.60364,52.291
+BR-DE-014662,Brücke über die Dahme/,DE406,Prieros,B246,waterway,1955,48.8,9.0,reinforced concrete,,2.3,2023,II,0,0,9,13.76518,52.22622
+BR-DE-014663,Brücke über den Landgraben/,DE406,Gräbendorf,B246,,1935,2.5,8.9,reinforced concrete,,2.8,2023,II,1,0,9,13.70401,52.24321
+BR-DE-014664,Radwegbrücke entlang der B 246/Geh- Radwegbrücke über den Gräbendorfer Landgraben,DE406,Gräbendorf,,,2011,2.8,3.0,reinforced concrete,,1.9,2022,,1,0,9,13.70396,52.24321
+BR-DE-014665,"Brücke im Zuge der A 13 über die L 742/Überbau 1, linke Richtungsfahrbahn",DE406,GROSS KÖRIS,A13,L 742,2004,12.2,16.0,reinforced concrete,,2.0,2020,II,4,0,9,13.64732,52.15831
+BR-DE-014666,"Brücke im Zuge der A 13 über den Zemmin-See/Überbau 1, linke Richtungsfahrbahn",DE406,Groß Köris,A13,,2001,31.5,14.2,prestressed concrete,,2.2,2024,III,1,0,9,13.6442,52.16235
+BR-DE-014667,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE406,GROSS KÖRIS,A13,WiWeg.,2004,12.8,15.0,reinforced concrete,,1.7,2020,II,2,0,9,13.64074,52.16597
+BR-DE-014668,Brücke im Zuge der L 74 über die A 13/Brücke,DE406,Teupitz,L74,A 13,2000,54.1,10.5,composite steel and concrete,,2.0,2023,I,6,0,9,13.64642,52.12018
+BR-DE-014669,"A 13, ÜF WiWeg von Groß Köris nach Motzen/Brücke",DE406,MOTZEN,,A 13,2001,53.2,6.0,prestressed concrete,,2.0,2024,III,3,0,9,13.61527,52.19615
+BR-DE-014670,"A 13, ÜF WiWeg von Löpten nach Teupitz/Brücke",DE406,Schwerin,,A 13,2000,53.2,6.0,prestressed concrete,,1.5,2023,III,2,0,9,13.64862,52.14238
+BR-DE-014671,Grünbrücke über die A13/Grünbrücke,DE406,Teupitz Tornow,,A 13,2011,46.0,61.2,composite steel and concrete,,1.3,2022,,1,0,9,13.64642,52.10923
+BR-DE-014672,Brücke über die Dahme/,DE406,Märkisch Buchholz,B179,,1958,21.7,9.9,reinforced concrete,,2.9,2022,II,1,0,9,13.75976,52.11131
+BR-DE-014673,Brücke über den Verbindungskanal/,DE406,Neubrück,B179,,1995,28.2,12.2,prestressed concrete,,2.8,2024,II,0,0,9,13.70359,52.18538
+BR-DE-014674,"A 13, ÜF der K 6150 von Freidorf nach Dornswalde/Brücke",DE406,FREIDORF,K6150,A 13,2002,52.2,11.5,composite steel and concrete,,1.9,2019,I,1,0,9,13.65288,52.06272
+BR-DE-014675,Brücke im Zuge der L 711 über die A 13/Brücke,DE406,Rietz-Neuendorf,L711,A 13,2000,52.0,10.5,composite steel and concrete,,1.3,2023,I,5,0,9,13.69644,52.01537
+BR-DE-014676,"Brücke im Zuge der A 13 über die Dahme/Überbau 1, linke Richtungsfahrbahn",DE406,Staakow,A13,,2002,18.6,15.0,prestressed concrete,,2.0,2019,II,2,0,9,13.68663,52.02113
+BR-DE-014677,"A 13, ÜF WiWeg von Rietzneuendorf nach Staakow/Brücke",DE406,STAAKOW,,A 13,2002,53.2,6.0,prestressed concrete,,1.5,2019,III,1,0,9,13.68183,52.02603
+BR-DE-014678,"A 13, ÜF WiWeg von Brand nach Waldow/Brücke",DE406,Waldow,,A 13,2000,53.2,4.5,prestressed concrete,,1.9,2024,III,0,0,9,13.71839,52.00429
+BR-DE-014679,Brücke über die Pretschener Spree/,DE406,Kuschkow,B179,,1968,8.7,10.1,reinforced concrete,,2.8,2024,II,0,0,9,13.92558,52.06216
+BR-DE-014680,Brücke über die Spree/,DE406,Leibsch,B179,,1959,61.0,9.9,reinforced concrete,,3.0,2023,II,2,0,9,13.8792,52.0787
+BR-DE-014681,Brücke über den Dahme-Umflutkanal/,DE406,Leibsch,B179,,1959,21.6,9.8,composite steel and concrete,,2.9,2023,III,0,0,9,13.87054,52.08488
+BR-DE-014682,Brücke über den Landgraben/,DE406,Gröditsch,B179,,1998,5.8,11.0,reinforced concrete,,2.0,2021,II,0,0,9,13.99315,52.05267
+BR-DE-014683,Brücke über die Alte Spree/,DE406,Leibsch,B179,,2011,15.2,13.3,reinforced concrete,restriction for heavy traffic,2.0,2021,I,0,0,9,13.8843,52.07875
+BR-DE-014684,Brücke über die Gleise der DB AG,DE406,Golßen,B96,,2017,18.6,11.8,reinforced concrete,,2.7,2022,I,0,0,9,13.5707,51.98191
+BR-DE-014685,Brücke über den Siebgraben bei Golßen/B96 Straßenbrücke über den Siebgraben bei Golßen,DE406,Golßen,B96,,2000,4.9,10.5,reinforced concrete,,2.3,2023,II,0,0,9,13.61494,51.96698
+BR-DE-014686,Brücke über die Dahme/,DE406,Prierow,B115,,2003,10.3,13.2,reinforced concrete,,2.3,2020,II,1,0,9,13.61862,51.97485
+BR-DE-014687,Brücke über die Dahme,DE406,Golßen,B96,,2004,14.4,10.4,reinforced concrete,restriction for heavy traffic,2.7,2021,II,0,0,9,13.61837,51.96367
+BR-DE-014688,Brücke über den Seichgraben (Kaulscher Graben)/,DE406,bei Zützen,B96,,2007,4.1,11.5,reinforced concrete,,1.9,2025,I,2,0,9,13.62659,51.95997
+BR-DE-014689,Brücke über den Fabrikgraben/,DE406,Golßen,B96,,2017,6.3,11.0,reinforced concrete,,1.0,2022,I,0,0,9,13.57393,51.98121
+BR-DE-014690,Radwegbrücke über den Seichgraben (Kaulscher Grabe/Radwegbrücke,DE406,Zützen,,,2018,5.6,2.5,reinforced concrete,,1.8,2022,,2,0,9,13.62662,51.95995
+BR-DE-014691,Brücke über die Dahme,DE406,Golßen,,,2018,12.8,3.5,reinforced concrete,,1.8,2022,,0,0,9,13.61819,51.96374
+BR-DE-014692,Brücke im Zuge der B 115 über die A 13/Brücke,DE406,FREIWALDE,B115,A 13,1993,48.4,12.5,prestressed concrete,,2.0,2022,II,4,0,9,13.76681,51.95394
+BR-DE-014693,Brücke im Zuge der L 71 über die A 13/Brücke,DE406,Schönwalde,L71,A 13,2001,52.0,10.5,composite steel and concrete,,1.9,2024,I,2,0,9,13.75584,51.96971
+BR-DE-014694,"Brücke im Zuge der A 13 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE406,FREIWALDE,A13,,2005,7.5,15.0,reinforced concrete,restriction for heavy traffic,2.0,2021,II,3,0,9,13.76578,51.9606
+BR-DE-014695,"Brücke im Zuge der A 13 über den Graben Berste/Überbau 1, linke Richtungsfahrbahn",DE406,NIEWITZ,A13,,2004,14.3,15.0,reinforced concrete,restriction for heavy traffic,1.9,2021,II,0,0,9,13.76571,51.94994
+BR-DE-014696,"Brücke im Zuge der A 13 über den Flutgraben/Überbau 1, linke Richtungsfahrbahn",DE406,NIEWITZ,A13,,2005,6.8,15.0,reinforced concrete,restriction for heavy traffic,1.9,2021,II,1,1,9,13.76458,51.94621
+BR-DE-014697,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE406,DUBEN,A13,WiWeg.,2005,6.3,17.1,reinforced concrete,restriction for heavy traffic,1.3,2021,II,0,0,9,13.79962,51.90829
+BR-DE-014698,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE406,DUBEN,A13,WiWeg.,2005,7.8,17.0,reinforced concrete,restriction for heavy traffic,1.1,2021,II,2,0,9,13.80514,51.9049
+BR-DE-014699,"A 13, ÜF Gemeindestraße nach Freiwalde/Brücke",DE406,Schönwalde,,A 13,2000,60.1,10.0,prestressed concrete,,1.9,2023,I,2,0,9,13.74005,51.97954
+BR-DE-014700,"A 13, ÜF WiWeg von Freiwalde nach Klein Lubolz/Brücke",DE406,Freiwalde,,A 13,2003,53.2,6.0,prestressed concrete,,1.7,2020,III,3,0,9,13.76588,51.96038
+BR-DE-014701,"A 13, ÜF WiWeg von Niewitz nach Schiebsdorf/Brücke",DE406,NIEWITZ,,A 13,2002,53.2,6.0,prestressed concrete,,1.4,2019,III,2,1,9,13.76306,51.93987
+BR-DE-014702,"A 13, ÜF WiWeg nach Kreblitz/Brücke",DE406,NIEWITZ,,A 13,2003,53.2,6.0,prestressed concrete,,1.9,2020,III,4,0,9,13.77216,51.92658
+BR-DE-014703,"Brücke im Zuge der A 13 über die B 87/Überbau 1, linke Richtungsfahrbahn",DE406,DUBEN,A13,B 87,2005,14.0,17.0,reinforced concrete,,2.0,2021,II,3,0,9,13.81387,51.89903
+BR-DE-014704,Brücke über die Schuge/,DE406,bei Rüdingsdorf,B96,,2009,5.8,11.5,reinforced concrete,restriction for heavy traffic,2.7,2021,I,0,0,9,13.67429,51.90418
+BR-DE-014705,Brücke über den Roten Nil/,DE406,Lübben,B87,,1950,9.6,12.0,reinforced concrete,,2.9,2024,III,9,0,9,13.90945,51.9414
+BR-DE-014706,Brücke über die Spree/,DE406,Lübben,B87,,1993,28.9,17.0,reinforced concrete,,2.8,2025,II,10,0,9,13.89562,51.93954
+BR-DE-014707,Brücke über den Stadtgraben/,DE406,Lübben,B87,,1958,9.0,13.3,reinforced concrete,,2.8,2021,III,6,0,9,13.89081,51.93887
+BR-DE-014708,Brücke über die Berste/,DE406,Lübben,B115,,1949,20.2,12.0,reinforced concrete,,3.0,2024,III,9,0,9,13.88977,51.94451
+BR-DE-014709,Brücke über den Spree-Umflut-Kanal,DE406,Lübben,B87,,2022,32.0,14.0,composite steel and concrete,,2.3,2022,I,7,0,9,13.90551,51.94122
+BR-DE-014710,Brücke über den Schutzgraben/,DE406,Lübben,B87,,2023,12.1,13.5,reinforced concrete,,2.0,2024,I,6,0,9,13.90117,51.94066
+BR-DE-014711,Brücke über das Ressener Mühlenfließ/,DE406,Siegadel,B320,,1968,4.2,15.8,reinforced concrete,,2.8,2021,II,0,0,9,14.11601,51.99545
+BR-DE-014712,Brücke über das Mühlenfließ/,DE406,Lieberose,B168,,2001,9.7,10.6,reinforced concrete,,2.4,2024,II,1,0,9,14.30211,51.98915
+BR-DE-014713,Brücke über den Graben/,DE406,Jamlitz,B320,,2001,5.5,10.5,reinforced concrete,,2.3,2024,II,0,0,9,14.34021,51.98997
+BR-DE-014714,Brücke über den Kohlegraben/,DE406,Riedebeck,B96,,1993,5.5,15.0,reinforced concrete,,2.7,2022,II,0,0,9,13.67695,51.81323
+BR-DE-014715,Brücke über die Beke/,DE406,Luckau,B102,,1959,8.1,8.7,reinforced concrete,,3.0,2023,III,1,0,9,13.67321,51.85401
+BR-DE-014716,"Brücke im Zuge der A 13 über DB/Überbau 1, linke Richtungsfahrbahn",DE406,TERPT,A13,,2005,12.9,15.0,reinforced concrete,restriction for heavy traffic,1.8,2021,II,2,0,9,13.82903,51.89164
+BR-DE-014717,Brücke über das Mühlenfließ/,DE406,Wierigsdorf,B96,,2002,4.4,12.0,reinforced concrete,,2.3,2025,II,0,0,9,13.69708,51.87461
+BR-DE-014718,Brücke über die L52/,DE406,Luckau,B87,L 52,2003,19.8,11.5,prestressed concrete,,2.3,2020,II,2,0,9,13.73426,51.86342
+BR-DE-014719,Brücke über das Cahnsdorfer Fließ/,DE406,Luckau,B87,,2003,14.8,11.5,reinforced concrete,,2.2,2020,II,2,0,9,13.72544,51.86361
+BR-DE-014720,Brücke über die B 87n/,DE406,Luckau,,B 87,2003,22.8,6.0,prestressed concrete,,2.7,2020,II,0,0,9,13.71991,51.8653
+BR-DE-014721,Brücke über die Berste/,DE406,Luckau,B87,,2003,11.5,11.5,reinforced concrete,,2.2,2020,II,1,0,9,13.71736,51.86596
+BR-DE-014722,Brücke über die B87n/,DE406,Luckau,,B 87,2003,25.8,6.0,prestressed concrete,,2.3,2020,III,0,0,9,13.7135,51.86639
+BR-DE-014723,Brücke über die Beke/,DE406,Wierigsdorf,B96,,2003,11.9,13.2,reinforced concrete,,2.0,2020,II,1,0,9,13.7016,51.86607
+BR-DE-014724,Brücke über die B87n/,DE406,Luckau,B96,B 87,2003,22.2,19.8,prestressed concrete,,2.2,2020,II,9,0,9,13.70242,51.86458
+BR-DE-014725,Brücke über die DB AG/,DE406,Luckau,B87,WiWeg.,2004,15.0,11.5,reinforced concrete,,2.4,2021,II,0,0,9,13.68782,51.85648
+BR-DE-014726,Brücke über die B102/,DE406,Luckau,B87,B 102,2003,23.9,11.5,prestressed concrete,,2.4,2021,II,3,0,9,13.68622,51.85344
+BR-DE-014727,Brücke über den Waltersdorfer Weg/,DE406,Luckau,B96,Radweg,2003,4.8,11.5,reinforced concrete,,2.7,2021,II,1,0,9,13.67767,51.83736
+BR-DE-014728,Brücke über das Berstefließ/,DE406,bei Riedebeck,B96,,2007,6.4,11.5,reinforced concrete,,1.7,2024,I,0,0,9,13.67686,51.81363
+BR-DE-014729,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE406,TERPT,A13,WiWeg.,2005,7.6,17.8,reinforced concrete,restriction for heavy traffic,1.8,2021,II,0,0,9,13.84498,51.88756
+BR-DE-014730,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE406,TERPT,A13,WiWeg.,2005,5.0,17.8,reinforced concrete,restriction for heavy traffic,1.7,2021,II,0,0,9,13.84901,51.88667
+BR-DE-014731,"A 13, ÜF WiWeg nach Groß Radden/Brücke",DE406,Terpt,,A 13,2009,53.2,6.0,prestressed concrete,,1.5,2020,I,0,0,9,13.8633,51.88356
+BR-DE-014732,brug Bindow,DE406,,,waterway,,,,,,,,,0,0,9,13.73862,52.28152
+BR-DE-014733,spoorbrug Königs Wusterhausen,DE406,,,waterway,,,,,,,,,0,0,9,13.64579,52.30343
+BR-DE-014734,Klappbrücke Neue Mühle,DE406,,,waterway,,,,,,,,,10,0,9,13.65043,52.29721
+BR-DE-014735,Wernsdorfer brug,DE406,,,waterway,,,,,,,,,2,0,9,13.70742,52.37242
+BR-DE-014736,Brücke über den Werftgraben,DE407,Horst,B101,,2004,7.9,13.2,reinforced concrete,restriction for heavy traffic,2.3,2022,II,1,0,9,13.1637,51.82642
+BR-DE-014737,Brücke über den Sorgengraben/,DE407,in Hartmannsdorf,B101,,2012,3.3,12.5,reinforced concrete,restriction for heavy traffic,2.0,2023,I,1,0,9,13.14602,51.83708
+BR-DE-014738,Brücke über das Schweinitzer Fließ/,DE407,Brandis,B101,,1994,9.4,15.0,reinforced concrete,,2.2,2022,II,0,0,9,13.17892,51.79824
+BR-DE-014739,Brücke über den Kremitzbach/,DE407,Herzberg,B87,,1993,7.9,13.0,reinforced concrete,,2.4,2022,II,0,0,9,13.27193,51.71252
+BR-DE-014740,Brücke über den Geh- und Radweg/,DE407,Bernsdorf,B101,G+R,1980,2.6,12.9,reinforced concrete,,2.7,2025,II,1,0,9,13.20917,51.75164
+BR-DE-014741,Brücke über den Viehtrieb/,DE407,Bernsdorf,B101,G+R,1980,3.2,12.9,reinforced concrete,,2.8,2019,III,1,0,9,13.20963,51.75225
+BR-DE-014742,Brücke über die Kremitz,DE407,Bernsdorf,B101,,2005,13.2,11.5,reinforced concrete,restriction for heavy traffic,2.3,2022,I,3,1,9,13.20637,51.74936
+BR-DE-014743,Brücke über den Grasensteig/,DE407,Hohenbucko,B87,Forstw.,1993,6.3,13.0,reinforced concrete,,2.7,2022,II,0,0,9,13.47378,51.76744
+BR-DE-014744,Brücke über die DB/,DE407,Herzberg,B87,,1994,32.8,13.2,prestressed concrete,,2.8,2023,II,1,0,9,13.20462,51.67683
+BR-DE-014745,Brücke über die DB/,DE407,Fermerswalde,B87,,1995,21.0,16.8,prestressed concrete,,2.5,2019,II,0,0,9,13.17599,51.64168
+BR-DE-014746,Brücke über den Stadtgraben/,DE407,Herzberg,B87,,1985,2.6,216.9,reinforced concrete,,2.8,2020,III,1,0,9,13.23059,51.69319
+BR-DE-014747,Brücke über den Neugraben/,DE407,Fermerswalde,B87,,2003,7.1,13.2,reinforced concrete,,2.2,2020,II,0,0,9,13.17964,51.644
+BR-DE-014748,Brücke über den Weissen Graben/,DE407,Fermerswalde,B87,,2003,3.2,13.2,reinforced concrete,,2.8,2019,II,0,0,9,13.16942,51.63695
+BR-DE-014749,Brücke über den Ziethgraben/,DE407,Wiederau,B101,,2004,10.2,13.2,reinforced concrete,,2.2,2021,II,0,0,9,13.32217,51.62634
+BR-DE-014750,Brücke über das Elsterkolk/,DE407,Herzberg,B87,,2010,14.7,11.8,reinforced concrete,,2.2,2021,I,7,0,9,13.24412,51.69495
+BR-DE-014751,Brücke über die Lapine/Brücke über die Lapine in Herzberg,DE407,Herzberg,B87,,2010,2.8,14.0,reinforced concrete,,2.2,2021,I,8,0,9,13.22658,51.69169
+BR-DE-014752,Brücke über die Schwarze Elster/,DE407,Herzberg,B87,,2012,38.0,13.0,composite steel and concrete,restriction for heavy traffic,2.2,2023,I,2,0,9,13.24605,51.69495
+BR-DE-014753,Brücke über den Mühlengraben/,DE407,Langennauendorf,B101,,2004,7.2,13.2,reinforced concrete,,2.7,2021,II,1,0,9,13.33585,51.61102
+BR-DE-014754,Brücke über die Kleine Elster/,DE407,Münchhausen,B96,,1999,9.4,11.0,reinforced concrete,,2.3,2022,II,1,0,9,13.64241,51.66957
+BR-DE-014755,Brücke über die Museumseisenbahn/,DE407,Finsterwalde,B96,,1999,5.8,13.2,reinforced concrete,,2.2,2022,II,1,0,9,13.69328,51.64519
+BR-DE-014756,Brücke über den Graben bei Finsterwalde/Brücke über den Ponnsdorfer Graben,DE407,Finsterwalde,B96,,2018,7.9,12.8,reinforced concrete,,2.6,2023,I,0,0,9,13.71678,51.64419
+BR-DE-014757,Brücke über die DB/BW02,DE407,Finsterwalde,B96,,2018,58.3,11.1,prestressed concrete,,2.3,2023,I,0,0,9,13.72341,51.64248
+BR-DE-014758,Brücke über den Röder Landgraben/,DE407,Bönitz,B183,,1996,4.2,12.8,reinforced concrete,,2.3,2020,II,0,0,9,13.32218,51.5282
+BR-DE-014759,Brücke über den Graben am Weg/,DE407,"Bad Liebenwerda (OU,BW 7)",B101,,2002,7.5,13.8,reinforced concrete,,2.2,2019,II,7,0,9,13.42737,51.51483
+BR-DE-014760,Brücke über den Mühlgraben/,DE407,"Bad Liebenwerda (OU,BW 6)",B101,WiWeg.,2003,9.8,11.5,reinforced concrete,,2.3,2019,II,0,0,9,13.42603,51.51834
+BR-DE-014761,Brücke über den Grenzgraben u. Viehtrieb/,DE407,"Bad Liebenwerda (OU,BW 5)",B101,,2003,8.3,23.4,reinforced concrete,,2.5,2020,II,0,0,9,13.42099,51.5276
+BR-DE-014762,Brücke über die L653/,DE407,"Bad Liebenwerda (OU,BW 4)",B101,L 653,2002,15.6,11.5,reinforced concrete,,2.8,2019,II,0,0,9,13.41994,51.52881
+BR-DE-014763,Brücke über die B101 i. Z. d. L652/,DE407,"Bad Liebenwerda (OU,BW 2)",L653,B 101,2002,22.0,10.5,prestressed concrete,,2.5,2019,I,0,0,9,13.41104,51.53096
+BR-DE-014764,Brücke über den Maasdorfer Weg/,DE407,"OU Bad Liebenwerda, BW 1",B101,G+R,2003,4.8,11.5,reinforced concrete,,2.2,2019,II,0,0,9,13.40798,51.53081
+BR-DE-014765,Brücke über die Kleine Elster/,DE407,Winkel,B101,,2006,15.9,13.4,reinforced concrete,,2.2,2023,I,0,0,9,13.39521,51.54178
+BR-DE-014766,Brücke über die DB und einen Wirtschaftsweg,DE407,OU Bad Liebenwerda Bw 8,B183,WiWeg.,2018,34.6,11.6,composite steel and concrete,,2.4,2023,I,0,0,9,13.41967,51.50882
+BR-DE-014767,Brücke über den Zeischaer Weg (ehem. K 6210)/,DE407,OU Bad Liebenwerda Bw 7,B183,G,2017,14.1,28.5,reinforced concrete,,1.9,2023,I,1,0,9,13.41698,51.50795
+BR-DE-014768,Brücke über die Schwarze Elster,DE407,OU Bad Liebenwerda Bw 6,B183,,2018,192.0,11.6,prestressed concrete,,2.4,2023,I,0,0,9,13.41331,51.50678
+BR-DE-014769,Brücke ü. d. Retentionsfläche d. Schwarzen Elster/,DE407,OU Bad Liebenwerda Bw 5,B183,,2016,112.0,11.6,prestressed concrete,,2.3,2023,I,0,0,9,13.40962,51.50559
+BR-DE-014770,Brücke über die L 59/,DE407,OU Bad Liebenwerda Bw 4,B183,L 59,2014,16.1,11.6,reinforced concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,13.40519,51.50417
+BR-DE-014771,Brücke über den Lauchgraben und einen Radweg/,DE407,OU Bad Liebenwerda Bw 3,B183,G+R,2018,9.2,17.2,reinforced concrete,,1.9,2022,I,0,0,9,13.40059,51.50304
+BR-DE-014772,Brücke über den Kleehorstgraben/Brücke ü. den Kleehorstgraben,DE407,OU Bad Liebenwerda Bw 2,B183,,2015,10.0,15.8,reinforced concrete,,1.5,2020,I,0,0,9,13.38296,51.50858
+BR-DE-014773,Brücke über den Lausitzer Graben u. einen Viehtrieb/Brücke ü. den Lausitzer Graben u. einen Viehtrieb,DE407,OU Bad Liebenwerda Bw 1,B183,,2015,10.4,21.2,reinforced concrete,,2.0,2020,I,0,0,9,13.37854,51.51074
+BR-DE-014774,Brücke über den Schachtgraben/,DE407,Beutersitz,B101,,2020,3.2,11.9,reinforced concrete,,1.5,2021,I,0,0,9,13.35798,51.5778
+BR-DE-014775,Brücke über den Rutengraben/,DE407,Beutersitz - Bahnhof,B101,,2020,2.8,12.5,reinforced concrete,,2.5,2021,I,1,0,9,13.35694,51.59203
+BR-DE-014776,Brücke ü. d. Plessa-HaidaerBinnengraben(am Westbogen/,DE407,Elsterwerda,B101,,2019,9.5,14.0,reinforced concrete,,2.3,2024,I,3,0,9,13.49897,51.46569
+BR-DE-014777,Brücke über den Hammergraben/,DE407,Plessa,B169,,1958,7.3,8.4,reinforced concrete,,2.8,2023,III,0,0,9,13.65167,51.46897
+BR-DE-014778,Brücke über die Pulsnitz bei Elsterwerda/,DE407,Elsterwerda,B101,,2007,15.0,14.0,reinforced concrete,restriction for heavy traffic,2.0,2024,I,1,0,9,13.51662,51.44834
+BR-DE-014779,Brücke ü. d. Plessa-Haidaer Binnengraben(Tankstelle)/,DE407,Elsterwerda,B101,,2011,4.8,11.2,reinforced concrete,,2.0,2021,I,6,0,9,13.52946,51.46392
+BR-DE-014780,Brücke über den Flossgraben/,DE407,Plessa,B169,,2007,4.7,13.2,reinforced concrete,,2.3,2024,I,0,0,9,13.63536,51.46636
+BR-DE-014781,Brücke über die Schwarze Elster/,DE407,Elsterwerda,B101,,2010,34.3,14.0,composite steel and concrete,,2.0,2021,I,3,0,9,13.52473,51.45537
+BR-DE-014782,Brücke über den Thaugraben/,DE407,Elsterwerda,B101,,2008,3.0,14.0,reinforced concrete,,2.2,2020,I,6,0,9,13.51851,51.45555
+BR-DE-014783,Brücke über die DB AG,DE407,Elsterwerda,B101,Sonstige Straße,2019,90.7,11.0,composite steel and concrete,,2.3,2024,I,2,0,9,13.51771,51.46351
+BR-DE-014784,Brücke ü. d. Plessa-Haidaer Binnengraben(neben DBAG)/,DE407,Elsterwerda,B101,,2019,6.8,13.1,reinforced concrete,,2.0,2024,I,7,0,9,13.51495,51.46368
+BR-DE-014785,Brücke über den Flöthgraben/,DE408,Altgarz,B102,,2004,10.7,13.2,reinforced concrete,restriction for heavy traffic,2.2,2021,II,0,0,9,12.36957,52.77978
+BR-DE-014786,Brücke über die Dosse/,DE408,Großderschau,B102,,2004,18.8,13.2,prestressed concrete,,2.4,2021,II,0,0,9,12.36915,52.78136
+BR-DE-014787,Brücke über den Mühlenrhin,DE408,Altgarz,B102,,2007,23.0,13.2,prestressed concrete,,2.0,2024,I,0,0,9,12.36385,52.76555
+BR-DE-014788,Brücke über den Bültgraben,DE408,Altgarz,B102,,2007,21.2,13.2,prestressed concrete,restriction for heavy traffic,2.3,2024,I,0,0,9,12.3639,52.76633
+BR-DE-014789,Brücke über den Kleinen Havelländischen Hauptkanal/,DE408,Friesack,B5,,1979,11.5,10.7,prestressed concrete,,3.3,2021,III,0,0,9,12.57424,52.74444
+BR-DE-014790,Brücke über die DB AG/,DE408,Friesack,B5,,2003,31.0,14.2,reinforced concrete,,2.5,2021,II,0,0,9,12.55737,52.78104
+BR-DE-014791,Brücke über den Rhinkanal/,DE408,Friesack,B5,,2018,24.2,15.3,reinforced concrete,,2.7,2023,I,0,0,9,12.56164,52.77299
+BR-DE-014792,Fußgängerbrücke über die A 24/,DE408,Tietzow,,A 24,2016,44.8,3.5,steel,restriction for heavy traffic,1.8,2021,,7,0,9,12.95062,52.72158
+BR-DE-014793,"Brücke im Zuge der A 24 ü. ein stillgelegtes Gleis/Überbau Brücke FR Hamburg, BW1 der A24",DE408,Tietzow,A24,,2020,11.5,20.0,reinforced concrete,,2.0,2025,I,3,0,9,12.959,52.71956
+BR-DE-014794,Brücke über die Hohennauener Wasserstraße/,DE408,Hohennauen,B102,,1962,17.5,13.2,prestressed concrete,,2.3,2020,II,0,0,9,12.33596,52.66405
+BR-DE-014795,Brücke i. Z. der B 188n über die DB AG/,DE408,Rathenow,B188,,2006,14.5,21.3,reinforced concrete,restriction for heavy traffic,2.2,2024,I,1,0,9,12.36423,52.60028
+BR-DE-014796,Brücke (Viertellandsweg) über die DB AG/,DE408,Rathenow,B188,,2006,42.0,13.2,composite steel and concrete,,2.3,2023,I,0,0,9,12.36546,52.60146
+BR-DE-014797,"Fußgängerunterführung/BW 7-1, Verlängerung Fußgängertunnel",DE408,Rathenow,B188,,2007,4.3,27.1,reinforced concrete,restriction for heavy traffic,2.0,2024,I,1,0,9,12.35546,52.5989
+BR-DE-014798,"Brücke über den Havelländischen Großen Hauptkanal/Überbau 1, Fahrtrichtung Pessin",DE408,Pessin,B5,,1950,23.8,6.3,reinforced concrete,,2.2,2020,II,2,0,9,12.64409,52.65555
+BR-DE-014799,Brücke über den Buchtgraben/,DE408,Landin,B188,,1977,8.7,9.5,reinforced concrete,,3.0,2021,III,0,0,9,12.52471,52.67104
+BR-DE-014800,Brücke über den Havelländischen Großen Hauptkanal/,DE408,Landin,B188,,1953,12.6,8.8,reinforced concrete,,2.9,2021,III,0,0,9,12.51219,52.66725
+BR-DE-014801,"Brücke im Zuge der A 10 ü. d. Havell. Kanal/Überbau 1, linke Richtungsfahrbahn",DE408,BREDOW,A10,,1979,14.2,12.7,prestressed concrete,,2.4,2019,IV,2,0,9,12.9746,52.61425
+BR-DE-014802,Brücke im Zuge der L 201 über die A 10/Brücke,DE408,NAUEN,L201,A 10,1979,61.2,10.6,prestressed concrete,,2.4,2019,III,0,0,9,12.97752,52.61838
+BR-DE-014803,"A 10, ÜF WiWeg von Bredow nach Brieselang/Brücke",DE408,BRIESELANG,,A 10,1996,53.2,12.8,prestressed concrete,,2.2,2025,II,0,0,9,12.9701,52.60315
+BR-DE-014804,Brücke über den Großen Havelländischen Hauptkanal/,DE408,Nauen,B273,,2009,20.0,13.2,reinforced concrete,,2.3,2020,I,4,0,9,12.89073,52.6191
+BR-DE-014805,Brücke im Zuge der L 16 über die A 10/Brücke,DE408,PERWENITZ,L16,A 10,1978,47.2,9.5,prestressed concrete,,2.3,2021,III,2,0,9,12.99923,52.64934
+BR-DE-014806,"Brücke über die B188n/Wirtschaftswegbrücke , BW: 2.1",DE408,Rathenow,,B 188,2005,25.8,5.5,prestressed concrete,,2.0,2022,I,0,0,9,12.27985,52.59006
+BR-DE-014807,Brücke über die Havel/Teilbauwerk A: Vorlandbrücke (Achse 10 - 30),DE408,Rathenow,B188,,2010,90.0,11.5,composite steel and concrete,restriction for heavy traffic,2.4,2021,I,0,0,9,12.32476,52.59307
+BR-DE-014808,Brücke über den Graben/,DE408,Döberitz,B102,,1965,7.2,10.4,reinforced concrete,,2.5,2024,III,1,0,9,12.3915,52.51965
+BR-DE-014809,Brücke über den Graben/,DE408,Döberitz,B102,,1965,7.2,14.3,reinforced concrete,,2.2,2024,II,2,0,9,12.38982,52.52008
+BR-DE-014810,Brücke über die Anlagen der DB AG/Brücke über die Anlagen der DB AG (BW 6.1),DE408,Rathenow,B188,,2005,22.0,11.5,composite steel and concrete,restriction for heavy traffic,2.5,2023,I,2,0,9,12.33524,52.59512
+BR-DE-014811,Brücke über die B102/Brücke über die Milower Landstraße (BW: 6.2),DE408,Rathenow,B188,B 102,2006,24.1,11.5,prestressed concrete,restriction for heavy traffic,2.3,2023,I,2,0,9,12.33778,52.59563
+BR-DE-014812,Radwegbrücke über den Graben/BW1 - Fußgänger - und Radwegbrücke,DE408,Döberitz,,,2012,10.8,3.0,reinforced concrete,restriction for heavy traffic,1.2,2023,,1,0,9,12.39161,52.51962
+BR-DE-014813,"Trogbauwerk (Unterführung der DB AG) Grünauer Weg/Brücke ""Viertellandsweg"" im Zuge der B188n, Block7",DE408,Rathenow,B188,B 188,1997,16.0,10.9,reinforced concrete,,2.0,2021,II,6,0,9,12.34054,52.59658
+BR-DE-014814,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE408,PRIORT,A10,,1939,7.8,13.3,reinforced concrete,,2.4,2020,IV,1,0,9,12.96122,52.51472
+BR-DE-014815,Brücke im Zuge der A 10 über die K 6305/Brücke,DE408,BUCHOW-KARPZOW,A10,K 6305,1978,11.2,13.5,reinforced concrete,,2.0,2020,II,3,0,9,12.96338,52.51852
+BR-DE-014816,"Brücke im Zuge der A 10 über eine Gemeindestr./Überbau 1, linke Richtungsfahrbahn",DE408,WUSTERMARK,A10,G,1978,17.2,14.7,prestressed concrete,,2.8,2023,IV,4,0,9,12.96398,52.54234
+BR-DE-014817,Brücke im Zuge der A 10 über einen Weg/Brücke,DE408,WUSTERMARK,A10,WiWeg.,1978,11.2,13.5,reinforced concrete,,2.2,2025,II,1,0,9,12.9634,52.54599
+BR-DE-014818,"Brücke im Zuge der A 10 über DB/Überbau 1, linke Richtungsfahrbahn",DE408,WUSTERMARK,A10,,2005,71.0,18.0,composite steel and concrete,,2.5,2021,I,2,0,9,12.96357,52.55036
+BR-DE-014819,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE408,ZEESTOW,A10,,1978,17.2,12.5,prestressed concrete,,2.5,2020,IV,2,0,9,12.97088,52.56808
+BR-DE-014820,Brücke im Zuge der L 202 über die A 10/Brücke,DE408,ZEESTOW,L202,A 10,1978,40.4,9.5,prestressed concrete,,2.3,2020,III,2,0,9,12.97251,52.5734
+BR-DE-014821,Brücke ü. den Ferbitzer Weg(Kasernenstraße)/,DE408,Elstal,B5,G,1935,5.6,38.9,reinforced concrete,,2.3,2022,IV,0,0,9,12.99396,52.5352
+BR-DE-014822,"A 10, ÜF WiWeg von Zeestow nach Wustermark/Bereich AS Spandau",DE408,WUSTERMARK,,A 10,1978,41.2,6.5,prestressed concrete,,2.2,2020,V,5,0,9,12.96784,52.56191
+BR-DE-014823,Brücke über die K6304/Brücke Süd,DE408,Wustermark,B5,K 6304,1999,13.1,15.5,reinforced concrete,,2.0,2021,II,3,0,9,12.97652,52.53911
+BR-DE-014824,Brücke über die B5 (Knoten Zeestow)/,DE408,Wustermark,L202,B 5,2001,44.6,12.2,prestressed concrete,,2.8,2024,I,0,0,9,12.95325,52.55655
+BR-DE-014825,"Brücke über den Havelkanal/OU Wustermark-BW 2-Überbau 1, RF Berlin",DE408,Wustermark,B5,G,2001,150.0,14.7,composite steel and concrete,,2.8,2024,II,0,0,9,12.95977,52.55655
+BR-DE-014826,"Brücke über Gleise der DB AG/OU Wustermark-BW4/5-Überbau 1, RF Berlin",DE408,Wustermark,B5,Sonstige Straße,2001,172.0,14.2,prestressed concrete,,2.8,2018,II,0,0,9,12.96899,52.54987
+BR-DE-014827,Brücke über die DB AG/OU Wustermark-BW 7-Südlicher Überbau,DE408,Wustermark,B5,WiWeg.,2000,39.3,15.5,composite steel and concrete,,2.7,2024,II,1,0,9,12.97454,52.53962
+BR-DE-014828,Brücke i. Z. der Verbindungsrampe B 5N ü. A 10/Brücke,DE408,WUSTERMARK,A10,A 10,2000,54.9,11.5,prestressed concrete,,2.0,2024,III,1,0,9,12.96475,52.54024
+BR-DE-014829,Brücke i. Z. der Rampe A 10 über die B 5/Brücke,DE408,WUSTERMARK,A10,G,2000,26.4,11.5,prestressed concrete,,1.9,2022,III,2,0,9,12.96821,52.54124
+BR-DE-014830,Brücke i. Z. der Rampe zur A 10 ü. die B 5/Brücke,DE408,WUSTERMARK,A10,G,2000,52.3,11.5,prestressed concrete,,2.5,2022,III,1,0,9,12.96791,52.54134
+BR-DE-014831,Brücke i. Z. der Rampe zur A 10 ü. die B 5N/Brücke,DE408,WUSTERMARK,A10,B 5,2000,45.2,11.5,prestressed concrete,,2.7,2022,III,4,0,9,12.96988,52.54166
+BR-DE-014832,Brücke im Zuge der B 5N über die A 10/hinterer Überbau,DE408,WUSTERMARK,B5,A 10,2000,67.6,14.7,prestressed concrete,,2.5,2024,III,3,0,9,12.96498,52.55575
+BR-DE-014833,Brücke über die B5 (Knoten Wernitz)/Brücke Knoten Wernitz,DE408,Wustermark,L204,B 5,2002,44.8,12.2,prestressed concrete,,2.8,2019,I,3,1,9,12.92707,52.55976
+BR-DE-014834,"Brücke im Zuge der A 10 über DB AG und K 6303/Überbau 1, linke Richtungsfahrbahn",DE408,Bredow,A10,K 6303,2010,44.6,18.0,composite steel and concrete,restriction for heavy traffic,2.3,2019,I,0,0,9,12.97113,52.59038
+BR-DE-014835,Brücke über die B 5 (Knoten Bredow)/,DE408,bei Bredow,L161,B 5,2007,46.8,10.5,prestressed concrete,restriction for heavy traffic,2.4,2024,I,1,0,9,12.90677,52.57821
+BR-DE-014836,"Brücke im Zuge der A 10 über den Havelkanal/Überbau 1, linke Richtungsfahrbahn",DE408,Zeestow,A10,,2011,106.0,18.0,composite steel and concrete,restriction for heavy traffic,2.2,2021,I,2,0,9,12.97254,52.58532
+BR-DE-014837,Brücke über die B5 bei Elstal/,DE408,Elstal,,B 5,1998,47.5,11.0,prestressed concrete,,2.0,2021,,3,0,9,12.99923,52.53411
+BR-DE-014838,Radwegbrücke über die B5 Rhinslake/,DE408,Elstal,,B 5,2004,48.0,2.5,steel,,2.8,2021,,0,0,9,13.01662,52.53336
+BR-DE-014839,Brücke über die Zufahrt zum Havel-Park/Richtungsfahrbahn Nauen-Berlin,DE408,Dallgow,B5,G,1998,20.9,16.0,prestressed concrete,,2.4,2024,II,5,0,9,13.08618,52.53259
+BR-DE-014840,Brücke über die L20/Richtungsfahrbahn von Nauen nach Berlin,DE408,Falkensee,B5,L 20,1997,16.6,16.0,prestressed concrete,,2.8,2020,II,4,0,9,13.11057,52.52924
+BR-DE-014841,Brücke ü. d. B5 i. Z. d. Mühlenstraße,DE408,Dallgow,B5,B 5,2003,36.6,11.2,prestressed concrete,,2.3,2020,II,4,0,9,13.04505,52.53411
+BR-DE-014842,Brücke i. Z. d. B5 ü. d. Wilmsstraße/Überbau Süd,DE408,Dallgow,B5,G,2003,19.3,14.4,prestressed concrete,restriction for heavy traffic,1.3,2020,II,10,0,9,13.06025,52.53417
+BR-DE-014843,Brücke über die B5 Pferdebrücke/Geh- und Radwegbrücke,DE408,Dallgow,,B 5,2002,47.8,4.0,prestressed concrete,,2.0,2019,,2,1,9,13.07653,52.53437
+BR-DE-014844,brug Strodehne,DE408,,,waterway,,,,,,,,,0,0,9,12.2201,52.76906
+BR-DE-014845,Brücke über die Oder in Hohenwutzen,DE409,Hohenwutzen,B158,waterway,1957,215.2,12.9,steel,,3.0,2020,V,0,0,9,14.12348,52.84318
+BR-DE-014846,Brücke über die Alte Oder/,DE409,Schiffmühle,B158,,2006,40.9,11.8,composite steel and concrete,,2.5,2023,I,1,0,9,14.04502,52.80598
+BR-DE-014847,Brücke über den Graben/,DE409,Falkenberg (Papierfabrik),B167,,1968,8.8,10.3,reinforced concrete,,2.5,2024,III,6,0,9,13.98084,52.79679
+BR-DE-014848,Brücke über den Landgraben/,DE409,Bad Freienwalde,B167,,1999,12.6,16.5,reinforced concrete,,2.8,2022,II,17,0,9,14.03285,52.78918
+BR-DE-014849,Brücke über das Altkietzer Fließ/,DE409,Bad Freienwalde,B167,,1996,4.8,14.0,reinforced concrete,,2.0,2019,II,0,0,9,14.0191,52.78769
+BR-DE-014850,Brücke über die B167n/,DE409,Wriezen,L33,B 167,2001,25.0,11.5,prestressed concrete,,2.7,2024,I,0,0,9,14.12181,52.70578
+BR-DE-014851,Brücke über die B167n/,DE409,Wriezen,,B 167,2001,23.4,4.5,prestressed concrete,,2.4,2024,III,0,0,9,14.11805,52.71788
+BR-DE-014852,Brücke über den Erlengraben/,DE409,Altranft,B167,,2002,9.8,16.2,reinforced concrete,,2.3,2019,II,0,0,9,14.08216,52.77682
+BR-DE-014853,Brücke über den Rohrstieggraben/,DE409,Altranft,B167,,2002,8.8,16.2,reinforced concrete,,2.3,2019,II,0,0,9,14.07119,52.78443
+BR-DE-014854,Brücke über den Wirtschaftsweg und den Graben/,DE409,Bad Freienwalde,B167,WiWeg.,2002,14.0,16.2,reinforced concrete,,2.4,2019,II,0,0,9,14.06509,52.79026
+BR-DE-014855,Brücke über den Zuleiter Schöpfwerk/,DE409,Bad Freienwalde,B167,,2002,9.8,16.2,reinforced concrete,,2.0,2019,II,0,0,9,14.04879,52.79709
+BR-DE-014856,Brücke über den Graben/,DE409,Wriezen,B167,,2002,6.3,16.2,reinforced concrete,,2.1,2019,II,1,0,9,14.11448,52.73242
+BR-DE-014857,Brücke über die DB AG/,DE409,Wriezen,B167,,2003,25.9,16.2,prestressed concrete,,2.4,2020,II,0,0,9,14.11466,52.7362
+BR-DE-014858,Brücke über den Wirtschaftsweg/,DE409,Wriezen,B167,WiWeg.,2002,6.3,25.5,reinforced concrete,,2.3,2019,II,0,0,9,14.11497,52.73718
+BR-DE-014859,Brücke über den Schülergraben/,DE409,Rathsdorf,B167,,2003,6.3,16.2,reinforced concrete,,2.2,2020,II,0,0,9,14.10834,52.74628
+BR-DE-014860,Brücke über die Gemeindestraße und einen Graben/,DE409,Rathsdorf,B167,G,2003,24.4,16.2,prestressed concrete,,2.3,2020,II,0,0,9,14.1074,52.75089
+BR-DE-014861,Brücke über den Schlenkergraben/,DE409,Altranft,B167,,2003,7.8,16.2,reinforced concrete,,2.2,2020,II,0,0,9,14.10414,52.76075
+BR-DE-014862,Brücke über den Weg (Viehtrift)/,DE409,Altranft,B167,WiWeg.,2003,6.6,16.2,reinforced concrete,,2.4,2020,II,0,0,9,14.10055,52.76295
+BR-DE-014863,Brücke über den Landgraben/,DE409,Altranft,B167,,2003,14.3,16.2,reinforced concrete,,2.4,2020,II,0,0,9,14.09405,52.76755
+BR-DE-014864,Brücke über den Schleusengraben/,DE409,Altranft,B167,,2002,8.8,16.2,reinforced concrete,,2.0,2019,II,0,0,9,14.0915,52.77053
+BR-DE-014865,Brücke über den Vorfluter/,DE409,Prötzel,B168,,1996,3.6,10.5,reinforced concrete,,1.3,2019,II,0,0,9,13.97852,52.63954
+BR-DE-014866,Brücke über das Sophienfließ/,DE409,Prädikow,B168,,1993,2.1,8.3,steel,,2.2,2024,II,0,0,9,14.01668,52.62367
+BR-DE-014867,Brücke über die Stobberow/,DE409,Altfriedland,B167,,1920,3.2,10.2,stone,,3.5,2023,III,2,0,9,14.20729,52.61094
+BR-DE-014868,Brücke über die Stobberow/,DE409,Altfriedland,B167,,1964,5.8,10.0,reinforced concrete,,2.9,2023,II,1,0,9,14.20637,52.61173
+BR-DE-014869,Brücke im Zuge eines Weges über die A 10/Brücke,DE409,Hönow,,A 10,2001,53.2,6.0,prestressed concrete,,2.2,2024,III,0,0,9,13.65521,52.56302
+BR-DE-014870,Brücke über das Neuenhagener Fließ,DE409,Dahlwitz-Hoppegarten,B1,,1989,17.2,22.1,prestressed concrete,,2.7,2024,III,0,0,9,13.65103,52.4993
+BR-DE-014871,Brücke im Zuge der L 33 über die A 10/hinterer Überbau,DE409,ALTLANDSBERG,L33,A 10,2002,57.6,10.5,composite steel and concrete,,2.5,2019,II,20,0,9,13.67704,52.55094
+BR-DE-014872,Brücke über das Fredersdorfer Fließ/,DE409,Vogelsdorf,B1,,1989,2.6,21.1,reinforced concrete,,2.8,2024,IV,1,0,9,13.72707,52.50072
+BR-DE-014873,"Brücke im Zuge der A 10 über einen Wirtschaftsweg/Überbau 1, linke Richtungsfahrbahn",DE409,HÖNOW,A10,WiWeg.,2004,8.0,18.0,reinforced concrete,,2.0,2019,II,1,0,9,13.66623,52.55689
+BR-DE-014874,"Brücke im Zuge der A 10 über die K 6425/Überbau 1, linke Richtungsfahrbahn",DE409,NEUENHAGEN,A10,K 6425,2006,14.4,18.0,reinforced concrete,restriction for heavy traffic,1.8,2022,II,3,0,9,13.69968,52.53746
+BR-DE-014875,"Brücke im Zuge der A 10 über eine Straße/Überbau 1, linke Richtungsfahrbahn",DE409,NEUENHAGEN,A10,WiWeg.,2004,14.8,18.0,reinforced concrete,,1.5,2021,II,3,0,9,13.71211,52.52774
+BR-DE-014876,"Brücke im Zuge der A 10 über ein Fließ/Überbau 1, linke Richtungsfahrbahn",DE409,NEUENHAGEN,A10,,2004,9.8,18.0,reinforced concrete,restriction for heavy traffic,2.3,2021,II,3,1,9,13.71607,52.52452
+BR-DE-014877,"Brücke im Zuge der A 10 über die K 6422/Überbau 1, linke Richtungsfahrbahn",DE409,FREDERSDORF,A10,K 6422,2006,15.0,18.0,reinforced concrete,restriction for heavy traffic,2.0,2021,II,3,0,9,13.73684,52.50772
+BR-DE-014878,"Brücke im Zuge der A 10 über Fredersdorf. Fließ/Überbau 1, linke Richtungsfahrbahn",DE409,VOGELSDORF,A10,,2006,14.4,23.8,reinforced concrete,restriction for heavy traffic,2.0,2021,II,1,0,9,13.73876,52.50636
+BR-DE-014879,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE409,VOGELSDORF,A10,,2005,3.8,18.0,reinforced concrete,restriction for heavy traffic,1.9,2021,II,1,0,9,13.74661,52.50084
+BR-DE-014880,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE409,Altlandsberg,A10,,2004,2.9,27.5,reinforced concrete,restriction for heavy traffic,1.4,2025,II,7,0,9,13.67384,52.5527
+BR-DE-014881,Brücke im Zuge eines Weges über die A 10/,DE409,Neuenhagen,,A 10,2002,65.2,12.8,prestressed concrete,,2.2,2019,I,4,0,9,13.72673,52.51584
+BR-DE-014882,Brücke i. Z. eines Wirtschaftsweges über die A 10/,DE409,Vogelsdorf,,A 10,2003,63.8,11.8,prestressed concrete,,2.7,2020,I,1,0,9,13.74542,52.50168
+BR-DE-014883,"Brücke im Zuge der A 10 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE409,Altlandsberg,A10,,2006,3.6,19.5,reinforced concrete,restriction for heavy traffic,1.5,2021,II,1,0,9,13.68697,52.54543
+BR-DE-014884,Brücke im Zuge eines Weges über die A 10/,DE409,Altlandsberg,,A 10,2003,55.7,6.0,prestressed concrete,,1.4,2020,III,3,0,9,13.6811,52.54867
+BR-DE-014885,Brücke über den Zehnbuschgraben/Geh- und Radwegbrücke,DE409,Vogelsdorf,,,2006,3.8,2.5,reinforced concrete,,2.0,2020,,8,0,9,13.74614,52.4988
+BR-DE-014886,Brücke über die Stöbber/,DE409,Waldsieversdorf,B168,,1993,2.3,8.4,steel,,2.2,2019,II,2,0,9,14.05748,52.53939
+BR-DE-014887,Geh-u. Radwegbrücke ü. einen Graben entl. d. B168/,DE409,bei Müncheberg,,,2015,86.7,3.0,steel,,2.4,2020,,1,1,9,14.10579,52.52166
+BR-DE-014888,Brücke über den Graben/,DE409,Diedersdorf,B1,,1910,3.2,11.8,stone,,2.1,2020,III,3,0,9,14.321,52.51112
+BR-DE-014889,Brücke über den Graben/,DE409,Jahnsfelde,B1,,1971,3.8,12.3,stone,,2.2,2024,III,1,1,9,14.2534,52.50917
+BR-DE-014890,Brücke über das Fließ/,DE409,Platkow,B167,,2007,6.2,9.8,reinforced concrete,restriction for heavy traffic,2.2,2024,I,1,0,9,14.32643,52.58325
+BR-DE-014891,Brücke über den Hauptgraben/,DE409,Alt Tucheband,B1,,1971,11.2,10.5,prestressed concrete,,2.7,2024,III,1,0,9,14.43084,52.54034
+BR-DE-014892,Brücke Pflaumenweg über die B 1n/,DE409,Seelow,,B 1,2004,23.0,5.5,prestressed concrete,,2.2,2021,III,0,0,9,14.36169,52.54022
+BR-DE-014893,Brücke L 37 über die B 1n/,DE409,Seelow,L37,B 1,2004,25.1,10.5,prestressed concrete,,2.8,2021,I,0,0,9,14.38071,52.54498
+BR-DE-014894,Brücke über die DB AG/,DE409,Seelow,B1,,2005,11.8,11.5,reinforced concrete,,2.7,2022,II,0,0,9,14.39366,52.54655
+BR-DE-014895,Brücke über den Graben/,DE409,Seelow,B1,,2005,9.7,11.8,reinforced concrete,restriction for heavy traffic,2.8,2022,II,0,0,9,14.40782,52.54287
+BR-DE-014896,Brücke Oderbruchstraße über die B1n/,DE409,Seelow,,B 1,2005,26.2,6.0,prestressed concrete,,2.2,2022,I,0,0,9,14.40605,52.54384
+BR-DE-014897,Brücke B1 über die B167/,DE409,Seelow,B1,B 167,2004,28.9,11.5,prestressed concrete,,2.2,2021,II,0,0,9,14.35321,52.53091
+BR-DE-014898,Brücke G-Straße über die B167/,DE409,Seelow,,B 167,2005,32.0,12.2,prestressed concrete,,2.3,2022,I,0,0,9,14.3594,52.52432
+BR-DE-014899,Brücke im Zuge der K6439 über die B167n/,DE409,Seelow,K6439,B 167,2004,26.6,12.2,prestressed concrete,restriction for heavy traffic,2.7,2021,I,0,0,9,14.37963,52.50874
+BR-DE-014900,Brücke über den Graben/Geh- und Radwegbrücke,DE409,Friedersdorf,,,1998,4.7,2.5,timber,,2.2,2024,,1,0,9,14.40127,52.50069
+BR-DE-014901,Brücke über den Graben/Geh- und Radwegbrücke,DE409,Dolgelin,,,1998,8.9,2.5,timber,,2.3,2024,,0,0,9,14.40419,52.49945
+BR-DE-014902,Brücke über den Graben/,DE409,Seelow,B1,,2005,5.8,11.5,reinforced concrete,,2.7,2022,II,0,0,9,14.40638,52.54368
+BR-DE-014903,Brücke über den Graben/,DE409,Seelow,B1,,2005,8.0,35.8,reinforced concrete,restriction for heavy traffic,2.2,2022,II,0,0,9,14.39629,52.54645
+BR-DE-014904,Brücke über den Soldatengraben/,DE409,Gusow/Platkow,B167,,2006,5.4,12.2,reinforced concrete,restriction for heavy traffic,1.3,2023,II,0,0,9,14.33428,52.58211
+BR-DE-014905,Brücke über den Schülergraben/,DE409,Seelow,B1,,2005,2.2,38.0,reinforced concrete,,2.2,2022,II,0,0,9,14.38738,52.54595
+BR-DE-014906,Geh-u. Radwegbrücke über den Hauptgraben/,DE409,bei Alttucheband/Seelow,,,2018,14.0,2.5,reinforced concrete,,2.0,2023,,1,0,9,14.43084,52.54034
+BR-DE-014907,Brücke über den Graben/Brücke über den Hauptgraben,DE409,Gusow,B167,,2013,9.4,10.5,reinforced concrete,restriction for heavy traffic,2.0,2024,I,0,0,9,14.34397,52.57773
+BR-DE-014908,Brücke über den Hauptgraben/,DE409,Küstrin-Kietz,B1,,2007,8.7,13.2,reinforced concrete,restriction for heavy traffic,2.3,2024,I,1,0,9,14.57645,52.56057
+BR-DE-014909,Brücke über die DB AG/,DE409,Küstrin-Kietz,B1,,2007,20.2,11.5,prestressed concrete,restriction for heavy traffic,2.7,2024,I,0,0,9,14.58772,52.56648
+BR-DE-014910,Brücke Gemeinde-Straße über die B1/,DE409,Küstrin-Kietz,,B 1,2004,27.8,6.0,composite steel and concrete,,2.2,2021,II,0,0,9,14.60008,52.57204
+BR-DE-014911,"Brücke über den Norkgr., die DB AG, den Odervorfl/",DE409,Küstrin-Kietz,B1,,2008,564.5,11.5,composite steel and concrete,restriction for heavy traffic,2.0,2019,I,1,0,9,14.6193,52.57383
+BR-DE-014912,Brücke über die Alte Oder/,DE409,Manschnow,B1,,2007,9.8,11.1,reinforced concrete,restriction for heavy traffic,2.3,2024,I,0,0,9,14.56655,52.55919
+BR-DE-014913,Brücke im Zuge der B 1 über die A 10/südlicher Überbau,DE409,VOGELSDORF,B1,A 10,2003,121.9,13.9,prestressed concrete,restriction for heavy traffic,2.3,2020,III,2,0,9,13.75042,52.4981
+BR-DE-014914,"Brücke über das Mühlenfließ/Überbau 1, linke Rifa, AS Rüdersdorf",DE409,RÜDERSDORF,A10,L 30,1995,742.2,17.9,steel,restriction for heavy traffic,3.5,2021,III,1,1,9,13.76937,52.47282
+BR-DE-014915,"Brücke im Zuge der A 10 über die Puschkinstraße/Überbau 1, linke Richtungsfahrbahn",DE409,RÜDERSDORF,A10,G,1992,16.3,19.1,reinforced concrete,,2.2,2022,II,3,0,9,13.77977,52.46873
+BR-DE-014916,"Brücke über den Kalkgraben/Überbau 1, linke Richtungsfahrbahn",DE409,RÜDERSDORF,A10,,1996,237.3,18.2,composite steel and concrete,,2.5,2022,III,0,0,9,13.78289,52.46727
+BR-DE-014917,"Brücke im Zuge der A 10 über die Waldstraße/Überbau 1, linke Richtungsfahrbahn",DE409,RÜDERSDORF,A10,Straße,1996,14.3,17.6,prestressed concrete,,2.3,2022,II,3,0,9,13.78527,52.46617
+BR-DE-014918,"Brücke im Zuge der A 10 über eine Straße/Überbau 1, linke Richtungsfahrbahn",DE409,RÜDERSDORF,A10,Straße,1997,14.9,18.2,prestressed concrete,,2.2,2020,II,1,0,9,13.79368,52.46158
+BR-DE-014919,"Brücke im Zuge der A 10 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE409,WOLTERSDORF,A10,WiWeg.,1997,7.8,23.6,reinforced concrete,,1.9,2020,II,1,0,9,13.80144,52.444
+BR-DE-014920,Brücke im Zuge eines Weges über die A 10/,DE409,RÜDERSDORF,,A 10,1997,53.8,10.0,prestressed concrete,,2.0,2020,I,1,0,9,13.75404,52.48695
+BR-DE-014921,Brücke im Zuge eines Weges über die A 10/,DE409,RÜDERSDORF,,A 10,1997,56.8,6.0,prestressed concrete,,1.9,2020,III,3,1,9,13.80004,52.45039
+BR-DE-014922,Brücke im Zuge d. Abzw. zur L 302 über die A 10/,DE409,RÜDERSDORF,A10,A 10,1997,56.0,11.5,prestressed concrete,,2.2,2020,III,3,0,9,13.75872,52.47721
+BR-DE-014923,Brücke über das Rüdersdorfer Mühlenfließ/,DE409,Tasdorf,B1,,1996,46.9,13.5,reinforced concrete,,3.0,2024,III,0,0,9,13.79284,52.49151
+BR-DE-014924,Brücke über die Werkbahn/,DE409,Tasdorf,B1,,2004,8.5,10.4,reinforced concrete,,2.8,2021,II,4,0,9,13.77489,52.4943
+BR-DE-014925,Brücke über den Stöbberbach/,DE409,Heidekrug,B1,,1946,4.1,11.4,reinforced concrete,,2.9,2024,II,3,0,9,13.96342,52.47975
+BR-DE-014926,Brücke über die Werkstraße/,DE409,OU Herzfelde,B1,Straße,2016,8.4,11.6,reinforced concrete,,2.4,2021,I,0,0,9,13.85636,52.48856
+BR-DE-014927,Brücke B1 über die Anschlußgleise u. Eichenstraße/,DE409,Herzfelde,B1,Sonstige Straße,2014,27.2,11.6,reinforced concrete,,2.2,2019,I,0,0,9,13.86293,52.48916
+BR-DE-014928,Brücke über das Zinndorfer Mühlenfließ/,DE409,Lichtenow,B1,,2000,7.0,13.5,reinforced concrete,,2.2,2023,II,0,0,9,13.9017,52.48081
+BR-DE-014929,Brücke über die B1n/,DE409,Müncheberg,,B 1,1999,24.6,6.0,prestressed concrete,,2.7,2022,II,1,0,9,14.15007,52.49222
+BR-DE-014930,Brücke über die B1n/,DE409,Müncheberg,,B 1,1999,22.6,10.0,prestressed concrete,,2.8,2022,I,0,0,9,14.11749,52.4927
+BR-DE-014931,Brücke über die B1n/Geh- und Radwegbrücke,DE409,Müncheberg,,B 1,2001,21.3,3.0,prestressed concrete,,2.3,2024,,0,0,9,14.14091,52.49262
+BR-DE-014932,Brücke über den Feldweg/,DE409,Müncheberg,B1,,1999,3.2,24.3,reinforced concrete,,2.4,2021,II,1,0,9,14.16661,52.49515
+BR-DE-014933,Brücke über den Abflußgraben/,DE409,Treplin,B5,,1998,3.1,22.7,reinforced concrete,,2.2,2021,II,1,0,9,14.37276,52.40107
+BR-DE-014934,Brücke über ein Fließ/,DE409,Wüste Kunersdorf/Lebus,B112,,1900,3.9,9.4,stone,,2.0,2019,III,3,0,9,14.52482,52.40888
+BR-DE-014935,Brücke über den Vorflutgraben/Radwegbrücke,DE409,Podelzig,B112,,2005,3.3,4.9,steel,,2.0,2022,I,0,0,9,14.53751,52.47936
+BR-DE-014936,Brücke über ein Fließ/Radwegbrücke,DE409,Lebus,,,2008,222.8,3.0,steel,,2.2,2019,,1,0,9,14.52445,52.40807
+BR-DE-014937,"brug Kietz, B1",DE409,,,waterway,,,,,,,,,0,0,9,14.62886,52.57908
+BR-DE-014938,spoorbrug Kietz,DE409,,,waterway,,,,,,,,,0,0,9,14.62662,52.57989
+BR-DE-014939,spoorbrug Neurüdnitz,DE409,,,waterway,,,,,,,,,0,0,9,14.22335,52.81269
+BR-DE-014940,Brücke über die Havelschleuse/,DE40A,Fürstenberg,B96,,1968,16.3,14.3,prestressed concrete,restriction for heavy traffic,3.2,2021,III,5,0,9,13.14438,53.18145
+BR-DE-014941,Brücke über die Gänsehavel/,DE40A,Fürstenberg,B96,,1927,9.2,10.4,composite steel and concrete,,2.9,2019,II,4,0,9,13.14519,53.18324
+BR-DE-014942,Brücke über die Schulhavel/,DE40A,Fürstenberg,B96,,2000,5.7,12.0,reinforced concrete,,2.0,2023,II,3,0,9,13.14632,53.18697
+BR-DE-014943,Brücke über die Iserdiek/,DE40A,Fürstenberg,B96,,2000,6.7,12.0,reinforced concrete,,2.3,2023,II,1,0,9,13.14565,53.18822
+BR-DE-014944,Brücke über den Baumgraben/,DE40A,Gransee,B96,,2002,6.0,13.0,reinforced concrete,,3.0,2019,II,3,1,9,13.18382,53.01878
+BR-DE-014945,Brücke über den Wentowkanal/,DE40A,Dannenwalde,B96,,2006,20.0,10.8,reinforced concrete,restriction for heavy traffic,2.2,2023,I,1,0,9,13.18174,53.07549
+BR-DE-014946,Brücke über die DB/,DE40A,Dannenwalde,B96,,2017,59.2,13.4,composite steel and concrete,,2.2,2022,I,0,0,9,13.18253,53.09175
+BR-DE-014947,Brücke über den Horstgraben/,DE40A,Falkenthal,B109,,2008,7.4,11.5,reinforced concrete,restriction for heavy traffic,2.7,2020,I,0,0,9,13.32227,52.92182
+BR-DE-014948,Brücke über die Havel (Kampbrücke),DE40A,Zehdenick,B109,,2013,26.3,13.3,reinforced concrete,,2.3,2019,I,0,0,9,13.34124,52.97778
+BR-DE-014949,Brücke über den Soldatengraben/Überbau Süd (RF Oranienburg = linke RF),DE40A,Nassenheide,B96,Gehweg,1975,8.3,12.0,reinforced concrete,,2.9,2022,II,5,0,9,13.2214,52.81483
+BR-DE-014950,Brücke über den Teschendorfer Graben/Überbau Süd (in Stationierungsrichrtung links),DE40A,Nassenheide,B96,,1975,8.7,10.2,reinforced concrete,,2.8,2022,II,3,0,9,13.20754,52.82711
+BR-DE-014951,Brücke über den Fließgraben/,DE40A,Teschendorf,B96,,1951,2.9,9.1,stone,,2.4,2020,IV,1,0,9,13.16548,52.86544
+BR-DE-014952,Brücke über den Graben/,DE40A,Falkenthal,B167,,1973,8.7,10.2,reinforced concrete,,2.7,2021,II,0,0,9,13.32618,52.89055
+BR-DE-014953,Radwegbrücke über den Fließgraben/Radwegbrücke,DE40A,Teschendorf,,,2015,11.7,3.0,steel,,2.4,2019,,1,0,9,13.16548,52.86544
+BR-DE-014954,Brücke über den Havelableiter/,DE40A,Liebenwalde,B167,,1955,13.1,11.0,reinforced concrete,,2.2,2021,III,4,0,9,13.38375,52.86946
+BR-DE-014955,Brücke über den Vossgraben/,DE40A,Liebenwalde,B167,,2001,8.0,12.8,reinforced concrete,,2.0,2024,II,2,0,9,13.38722,52.87097
+BR-DE-014956,Brücke über die Schnelle Havel/,DE40A,Liebenwalde,B167,,2009,28.5,13.2,prestressed concrete,restriction for heavy traffic,2.0,2021,I,3,0,9,13.36624,52.87336
+BR-DE-014957,"A 24, ÜF der K 6524 von Kremmen nach Kuhhorst/Brücke",DE40A,FLATOW,K6524,A 24,2003,56.0,10.5,prestressed concrete,,2.0,2021,I,3,0,9,12.93574,52.72773
+BR-DE-014958,Brücke im Zuge der B 273 über die A 24/,DE40A,Staffelde,B273,A 24,2014,56.6,13.3,prestressed concrete,,2.0,2021,I,6,0,9,12.97775,52.7174
+BR-DE-014959,"Brücke im Zuge der A 24 über den Grenzgraben/Überbau Brücke FR Hamburg, BW1a der A24 (2.BA)",DE40A,Tietzow,A24,,2020,11.1,16.8,reinforced concrete,,2.0,2025,I,3,0,9,12.90553,52.74216
+BR-DE-014960,Brücke im Zuge der L 161 über die A 10/Brücke,DE40A,Neu-Vehlefanz,L161,A 10,2000,54.2,10.5,prestressed concrete,,2.4,2023,I,3,0,9,13.04758,52.70694
+BR-DE-014961,"Brücke im Zuge der A 10 über DB und Weg/Überbau 1, linke Richtungsfahrbahn",DE40A,BÄRENKLAU,A10,WiWeg.,1997,23.1,18.0,composite steel and concrete,,2.2,2025,III,1,0,9,13.1405,52.70583
+BR-DE-014962,"A 10, ÜF WiWeg von Paaren nach Schönwalde/Brücke",DE40A,NEU-VEHLEFANZ,,A 10,1978,40.4,6.5,prestressed concrete,,2.7,2020,III,1,0,9,13.01053,52.69907
+BR-DE-014963,Brücke im Zuge der L 17 über die A 10/BW 75Ü2,DE40A,Vehlefanz,L17,A 10,2019,58.7,13.3,composite steel and concrete,,1.9,2025,I,4,0,9,13.1051,52.70719
+BR-DE-014964,Brücke im Zuge der Rampe A 10 zur A 24 über A 10/,DE40A,Großziethen,A10,A 10,2013,100.1,11.6,prestressed concrete,restriction for heavy traffic,2.0,2024,I,1,0,9,13.01362,52.70915
+BR-DE-014965,Brücke im Zuge der A 10 über die A 24/,DE40A,Großziethen,A10,A 10,2013,148.5,15.1,composite steel and concrete,restriction for heavy traffic,2.0,2024,I,1,0,9,13.0196,52.71168
+BR-DE-014966,Brücke im Zuge der Rampe A 10 über A 24/,DE40A,Großziethen,A10,A 24,2014,197.5,11.6,composite steel and concrete,,2.0,2025,I,0,0,9,13.01065,52.71325
+BR-DE-014967,"Brücke A10 ü. den Vehlefanzer Stausee (BW 75a)/Brücke A10 ü. den Vehlefanzer Stausee, FR Rostock",DE40A,Vehlefanz,A10,,2019,12.8,21.6,reinforced concrete,,1.1,2025,I,1,0,9,13.08658,52.70527
+BR-DE-014968,"Brücke im Zuge der A 10 über den Wendemarker Weg/BW77, Fahrtrichtung Hamburg",DE40A,Bärenklau,A10,G,2020,10.0,18.3,reinforced concrete,,1.4,2025,I,1,0,9,13.14763,52.70567
+BR-DE-014969,Brücke im Zuge der A 10 über einen Graben/Brücke i. Z. d. A 10 über einen Graben - RF Hamburg,DE40A,Bärenklau,A10,,2020,2.3,24.0,reinforced concrete,,1.7,2025,I,4,0,9,13.15147,52.70567
+BR-DE-014970,"Brücke im Zuge der A10 über den Mühlgraben/Überbau 1, linke Richtungsfahrbahn",DE40A,Velten,A10,,2002,11.8,20.0,reinforced concrete,,2.2,2024,II,2,0,9,13.20418,52.70409
+BR-DE-014971,Brücke im Zuge der B 96n über die A 111,DE40A,Velten,A10,A 111,2002,160.0,13.5,composite steel and concrete,,2.5,2020,III,0,0,9,13.19792,52.69946
+BR-DE-014972,Radwegbrücke über den Oranienburger Kanal/Geh- und Radwegbrücke,DE40A,Oranienburg,,,2006,31.1,4.0,composite steel and concrete,,2.0,2024,,2,0,9,13.22167,52.7517
+BR-DE-014973,Brücke im Zuge der B 96 neu über die A 10/hinterer Überbau,DE40A,Velten,A10,A 10,2002,72.2,14.5,composite steel and concrete,,2.4,2019,III,6,0,9,13.20167,52.70449
+BR-DE-014974,Brücke im Zuge der B 96 neu über die A 10/mittlerer Überbau,DE40A,Velten,A10,A 10,2002,73.8,10.8,composite steel and concrete,,2.5,2019,III,6,1,9,13.208,52.70346
+BR-DE-014975,Brücke über das Grabenfließ/Überbau 1,DE40A,Oranienburg,B96,,2001,13.0,14.8,reinforced concrete,,2.4,2024,II,1,0,9,13.21419,52.71218
+BR-DE-014976,Brücke über die B 96n/,DE40A,Oranienburg,B96,B 96,2001,38.6,11.5,prestressed concrete,,2.8,2024,II,1,0,9,13.21778,52.72022
+BR-DE-014977,Brücke über die B96n/,DE40A,Oranienburg,,B 96,2001,40.5,13.2,prestressed concrete,,2.8,2024,I,4,0,9,13.20732,52.73953
+BR-DE-014978,Brücke über das Grabenfließ/,DE40A,Oranienburg,B96,,2000,5.2,31.9,reinforced concrete,,2.5,2019,II,3,0,9,13.19876,52.74454
+BR-DE-014979,Brücke über die B96n/,DE40A,Oranienburg,,B 96,2002,92.5,10.5,prestressed concrete,,2.5,2019,I,3,0,9,13.19796,52.74513
+BR-DE-014980,Brücke im Zuge der L 170 über die B96/,DE40A,Oranienburg,L170,B 96,2002,53.4,13.2,prestressed concrete,,2.4,2019,I,0,0,9,13.19591,52.74944
+BR-DE-014981,Brücke über das Grabenfließ Bw. 10/,DE40A,Oranienburg,B96,,2003,6.8,27.5,reinforced concrete,,2.3,2020,II,0,0,9,13.21005,52.76696
+BR-DE-014982,Brücke über die B 96n Bw. 11/,DE40A,Oranienburg,,B 96,2003,39.6,11.8,prestressed concrete,,2.3,2020,I,0,0,9,13.21025,52.76714
+BR-DE-014983,Brücke über den Meliorationsgraben Bw. 11.1/,DE40A,Oranienburg,B96,,2003,6.6,27.5,reinforced concrete,,2.8,2020,II,1,0,9,13.2163,52.77278
+BR-DE-014984,Brücke über den Ruppiner Kanal/1.Überbau - Fahrtrichtung Berlin,DE40A,Oranienburg,B96,,2003,62.6,14.4,prestressed concrete,,1.9,2020,II,0,0,9,13.21938,52.77567
+BR-DE-014985,Brücke im Zuge d. L191 über d. B96n/Bauwerk 13,DE40A,Oranienburg,L191,B 96,2004,46.0,12.2,prestressed concrete,,2.5,2022,I,0,0,9,13.23339,52.79242
+BR-DE-014986,"A 10, ÜF eines Wirtschaftsweges nach Birkenwerder/Brücke im Zuge eines Weges über die A 10",DE40A,Borgsdorf,,A 10,2021,54.6,8.6,reinforced concrete,,1.3,2021,I,1,1,9,13.27105,52.70007
+BR-DE-014987,Brücke im Zuge eines Gehweges über die A 10,DE40A,Birkenwerder,,A 10,2021,56.0,2.5,steel,restriction for heavy traffic,1.2,2021,,2,0,9,13.27856,52.6998
+BR-DE-014988,Br. ü. d. Oranienburger Havel(Schloßbr. Oranienburg)/Brücke über die Oranienburger Havel (Schlossbr.),DE40A,Oranienburg,B273,,2008,36.4,14.7,composite steel and concrete,,2.3,2019,I,17,0,9,13.23786,52.75418
+BR-DE-014989,Brücke über den Stintgraben/,DE40A,Oranienburg,B273,,2015,9.0,12.3,reinforced concrete,,2.0,2020,I,20,1,9,13.287,52.76497
+BR-DE-014990,"Brücke im Zuge der A 10 über die L 172/BW 78, Fahrtrichtung Hamburg",DE40A,Velten,A10,L 172,2020,16.1,22.7,reinforced concrete,,2.3,2025,I,5,0,9,13.16949,52.70573
+BR-DE-014991,Brücke im Zuge der L 20 über die A 10/BW 80Ü1 - Brücke im Zuge der L 20 über die A 10,DE40A,Borgsdorf,L20,A 10,2020,177.8,12.3,steel,,2.4,2025,I,0,0,9,13.2279,52.70032
+BR-DE-014992,Brücke im Zuge der A 10 über den Oder-Havel-Kanal/Brücke RF Oranienburg (A10) (1.BA),DE40A,Velten,A10,,2021,74.6,18.7,composite steel and concrete,,1.2,2022,I,1,0,9,13.25729,52.69972
+BR-DE-014993,Brücke im Zuge der A 111 über die A 10,DE40A,Leegebruch,A111,A 10,2019,161.6,14.6,composite steel and concrete,,2.0,2025,I,2,0,9,13.19692,52.70123
+BR-DE-014994,Brücke im Zuge der A 111 über den Moorgraben,DE40A,Leegebruch,A10,,2019,12.3,14.6,reinforced concrete,,1.8,2025,I,1,0,9,13.1957,52.70273
+BR-DE-014995,Grenzwegbrücke,DE40A,Reinickendorf,,A 111,1982,30.4,9.4,prestressed concrete,,2.3,2020,II,1,0,9,13.24164,52.62799
+BR-DE-014996,Brücke über die DB/Überbau Nord,DE40A,Bergfelde,B96,,1962,11.8,10.1,reinforced concrete,,3.2,2022,II,9,0,9,13.31742,52.67105
+BR-DE-014997,"Brücke über die DB, Bahnhofsbrücke Birkenwerder/",DE40A,Birkenwerder,B96,,1997,49.3,11.6,prestressed concrete,,2.3,2025,II,11,0,9,13.28903,52.6875
+BR-DE-014998,Brücke im Zuge der L 171 über die A 111/Brücke,DE40A,STOLPE-SÜD,L171,A 111,2004,66.3,13.0,composite steel and concrete,,2.3,2021,I,8,1,9,13.24391,52.65233
+BR-DE-014999,"Brücke im Zuge der A 111 über DB und die L 177/Überbau 1, linke Richtungsfahrbahn",DE40A,VELTEN,A111,L 177,1982,17.2,14.8,prestressed concrete,,3.2,2020,IV,7,0,9,13.22907,52.67618
+BR-DE-015000,"Brücke i. Z. d. A 111 ü. d. Oder-Havel-Kanal/Überbau 1, linke Richtungsfahrbahn",DE40A,STOLPE-SÜD,A111,,1982,71.5,14.6,composite steel and concrete,,2.2,2020,I,2,0,9,13.23384,52.67287
+BR-DE-015001,Fußgängerbrücke über die A 111,DE40A,STOLPE-SÜD,,A 111,1982,29.5,3.5,prestressed concrete,,2.3,2020,,0,0,9,13.24297,52.66064
+BR-DE-015002,Brücke im Zuge einer Straße über die A 111,DE40A,STOLPE-DORF,A111,A 111,1982,49.2,9.5,prestressed concrete,,2.9,2024,IV,3,0,9,13.24283,52.64572
+BR-DE-015003,Brücke im Zuge einer Straße über die A 111/Brücke im Zuge einer Sraße über die A 111,DE40A,STOLPE-SÜD,A111,A 111,1982,49.2,9.5,prestressed concrete,,3.2,2024,IV,4,0,9,13.24155,52.63803
+BR-DE-015004,Brücke über die DB/,DE40A,Hohen Neuendorf,B96,,1954,22.0,12.7,composite steel and concrete,,2.4,2024,II,3,0,9,13.28022,52.67413
+BR-DE-015005,Brücke über die Briese/,DE40A,Birkenwerder,B96,,1996,5.4,13.0,reinforced concrete,,2.3,2019,II,3,0,9,13.2794,52.6898
+BR-DE-015006,Brücke im Zuge der L 20 über die A 111/Brücke,DE40A,VELTEN,L20,A 111,2002,104.5,12.0,prestressed concrete,,2.3,2019,I,3,0,9,13.20497,52.69128
+BR-DE-015007,Brücke über Triftstrasse im Zuge der B96/,DE40A,Hohen Neuendorf,B96,G,2001,15.4,12.4,reinforced concrete,,2.7,2019,II,19,0,9,13.28003,52.67252
+BR-DE-015008,Brücke über das Tegeler Fließ/,DE40A,OL Schildow,B96,,1999,8.9,12.0,reinforced concrete,,2.4,2023,II,0,0,9,13.37951,52.63492
+BR-DE-015009,Brücke im Zuge der A 10 über die L 21/Überbau FR Berlin (BA 1),DE40A,Mühlenbeck,A10,L 21,2019,14.5,19.0,reinforced concrete,,2.0,2025,I,8,1,9,13.37459,52.68101
+BR-DE-015010,"Brücke im Zuge der A 10 über das Tegeler Fließ/Überbau Brücke FR Hamburg, BW84 der A10(2.BA)",DE40A,Mühlenbeck,A10,,2020,12.6,19.6,reinforced concrete,,2.0,2025,I,1,0,9,13.39276,52.67693
+BR-DE-015011,"Brücke im Zuge der A 10 über die L 30/BW 85, Überbau FR HH (2.BA)",DE40A,Mühlenbeck,A10,L 30,2020,16.1,18.5,reinforced concrete,,2.0,2025,I,3,0,9,13.40036,52.67256
+BR-DE-015012,"Brücke im Zuge der A 10 über die NEB/BW 86, FR Hamburg (2.BA)",DE40A,Mühlenbeck,A10,,2020,9.2,18.6,reinforced concrete,,1.8,2025,I,0,0,9,13.40272,52.67054
+BR-DE-015013,"Brücke im Zuge der A 10 über den Klärwerkableiter/Überbau Brücke FR Hamburg, BW86a der A10",DE40A,Mühlenbeck,A10,,2020,13.4,19.3,reinforced concrete,,1.9,2025,I,0,0,9,13.4084,52.66339
+BR-DE-015014,"A 10, ÜF eines WiWeges von Summt nach Mühlenbeck/83Ü1",DE40A,Mühlenbeck,,A 10,2020,45.0,6.0,composite steel and concrete,,1.9,2025,I,1,0,9,13.38577,52.67929
+BR-DE-015015,Brücke im Zuge der L 55 über die A 15/Brücke,DE40B,GROSS LÜEBBENAU,L55,A 15,1994,44.0,12.2,prestressed concrete,,2.0,2022,I,0,0,9,13.97599,51.83327
+BR-DE-015016,"Brücke im Zuge der A 13 über die Schrake/Überbau 1, linke Richtungsfahrbahn",DE40B,LICHTENAU (ZU KITTLITZ),A13,,1993,7.7,14.8,composite steel and concrete,,2.1,2022,II,0,0,9,13.89899,51.81969
+BR-DE-015017,"Brücke im Zuge der A 15 über das Dobra-Fließ/Überbau 1, linke Richtungsfahrbahn",DE40B,GROSS KLESSOW,A15,,1993,16.0,14.8,prestressed concrete,,2.0,2025,II,0,0,9,13.96404,51.83653
+BR-DE-015018,"Brücke im Zuge der A 15 über DB und Grubenbahn/Überbau 1, linke Richtungsfahrbahn",DE40B,GROSS LÜBBENAU,A15,,1995,28.7,14.8,prestressed concrete,,2.3,2018,II,3,0,9,13.96767,51.83541
+BR-DE-015019,"Brücke im Zuge der A 15 über eine Straße/Überbau 1, linke Richtungsfahrbahn(Berlin)",DE40B,GROSS LÜBBENAU,A15,G,1993,10.0,14.8,reinforced concrete,,2.2,2022,II,3,0,9,13.98894,51.82991
+BR-DE-015020,Brücke im Zuge der K6636 über die A 13/Brücke,DE40B,Kittlitz,K6636,A 13,1999,46.8,13.2,prestressed concrete,,1.8,2022,I,1,0,9,13.9118,51.83109
+BR-DE-015021,Fußgängerbrücke im Zuge eines Weges über die A 13/Brücke,DE40B,LICHTENAU (ZU KITTLITZ),,A 13,1996,44.0,2.5,prestressed concrete,restriction for heavy traffic,2.3,2022,,0,0,9,13.89757,51.81846
+BR-DE-015022,"A 15, ÜF der Gemeindesstraße nach Groß Klessow/Brücke",DE40B,GROSS KLESSOW,,A 15,1993,31.6,11.0,reinforced concrete,,2.0,2022,I,1,0,9,13.93743,51.84019
+BR-DE-015023,Brücke im Zuge der K 6636 über die A 15/Brücke,DE40B,Groß Klessow,K6636,A 15,2001,58.4,11.5,composite steel and concrete,,1.9,2022,I,1,0,9,13.94133,51.83999
+BR-DE-015024,"A 15, ÜF WiWeg nach Lübbenau/Brücke",DE40B,GROSS KLESSOW,,A 15,1994,30.2,9.8,reinforced concrete,,2.2,2022,I,1,0,9,13.95075,51.83966
+BR-DE-015025,"A 15, ÜF WiWeg nach Boblitz/Brücke",DE40B,GROSS KLESSOW,,A 15,1938,32.1,9.0,reinforced concrete,,2.4,2022,II,0,0,9,13.95731,51.839
+BR-DE-015026,Brücke im Zuge der L 526 über die A 13/Brücke,DE40B,Gross Beuchow,L526,A 13,2007,62.5,13.0,prestressed concrete,restriction for heavy traffic,2.0,2024,I,4,0,9,13.91243,51.84986
+BR-DE-015027,"Brücke im Zuge der A 13 über die K 6631/Überbau 1, linke Richtungsfahrbahn",DE40B,Ragow,A13,K 6631,2012,9.0,15.0,reinforced concrete,restriction for heavy traffic,1.8,2022,I,2,0,9,13.886,51.87773
+BR-DE-015028,"A 13, ÜF WiWeg von Krimnitz nach Klein Radden/Brücke",DE40B,Klein Radden,,A 13,2010,46.2,10.0,prestressed concrete,restriction for heavy traffic,1.3,2021,I,0,0,9,13.89775,51.8692
+BR-DE-015029,"Brücke im Zuge der A 13 über einen Ottergraben/Überbau 1, linke Richtungsfahrbahn",DE40B,Klein Radden,A13,,2012,14.1,15.0,reinforced concrete,restriction for heavy traffic,1.8,2022,I,0,0,9,13.88236,51.87912
+BR-DE-015030,"Brücke im Zuge der A 13 über die A 15/Überbau 1, linke Richtungsfahrbahn",DE40B,Groß Beuchow,A13,A 15,2010,36.2,12.8,prestressed concrete,restriction for heavy traffic,1.9,2021,I,3,0,9,13.92445,51.8443
+BR-DE-015031,"A 13, ÜF WiWeg nach Gr. Beuchow/Teilerneuerung BW 22 Ü1",DE40B,Eisdorf (zu Kittlitz),,A 13,2017,30.2,8.6,reinforced concrete,,1.9,2022,I,0,0,9,13.91942,51.83906
+BR-DE-015032,"Brücke im Zuge der A 15 über einen Forstweg/Überbau 1, linke Richtungsfahrbahn (Berlin)",DE40B,RADDUSCH,A15,WiWeg.,1993,8.0,14.8,reinforced concrete,,2.3,2022,II,1,0,9,14.01262,51.82073
+BR-DE-015033,"Brücke im Zuge der A 15 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE40B,RADDUSCH,A15,WiWeg.,1995,10.3,14.8,reinforced concrete,,2.5,2020,II,2,0,9,14.02464,51.81325
+BR-DE-015034,"Brücke im Zuge der A 15 über einen Weg/Überbau 1, linke Richtungsfahrbahn (AD Spreewald)",DE40B,RADDUSCH,A15,WiWeg.,1994,8.4,16.5,reinforced concrete,,2.2,2022,II,0,0,9,14.0448,51.80035
+BR-DE-015035,"Brücke im Zuge der A 15 über eine Gemeindestraße/Überbau 1, linke Richtungsfahrbahn",DE40B,GÖRITZ,A15,G,1995,10.0,15.0,reinforced concrete,,2.0,2022,II,0,0,9,14.04489,51.80029
+BR-DE-015036,Brücke im Zuge der L 52 über die A 13/Brücke,DE40B,GROSS JEHSER,L52,A 13,1999,48.7,10.5,composite steel and concrete,,2.0,2022,I,1,0,9,13.87636,51.78474
+BR-DE-015037,"Brücke im Zuge der A 13 über DB und K 6618/Überbau 1, linke Richtungsfahrbahn",DE40B,GOLLMITZ,A13,K 6618,1999,23.9,15.0,composite steel and concrete,,1.9,2022,III,1,0,9,13.89665,51.70725
+BR-DE-015038,Brücke im Zuge der K 6625 über die A 13/Brücke,DE40B,Graupe,K6625,A 13,2000,30.2,10.0,composite steel and concrete,,1.9,2023,I,0,0,9,13.8836,51.72151
+BR-DE-015039,"Brücke im Zuge der A 13 über die K 6626/Überbau 1, linke Richtungsfahrbahn",DE40B,GROSS JEHSER,A13,K 6626,1998,12.4,15.0,prestressed concrete,,1.9,2021,II,0,0,9,13.86945,51.77462
+BR-DE-015040,"Brücke im Zuge der A 13 über die Schrake/Überbau 1, linke Richtungsfahrbahn",DE40B,MALLENCHEN (ZU GROSS JEHSER),A13,,1998,8.7,15.3,composite steel and concrete,,1.7,2021,II,0,0,9,13.86468,51.76214
+BR-DE-015041,"A 13, ÜF WiWeg nach Buckow/Brücke",DE40B,MALLENCHEN (ZU GROSS JEHSER),,A 13,1998,30.2,7.3,prestressed concrete,,1.4,2022,III,0,0,9,13.86373,51.75804
+BR-DE-015042,"A 13, ÜF WiWeg nach Buckow/Brücke",DE40B,KLEIN MEHSSOW,,A 13,2000,40.0,4.5,prestressed concrete,,1.3,2023,III,1,0,9,13.86514,51.73726
+BR-DE-015043,"Brücke im Zuge der A 15 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,STRADOW,A15,,1938,3.9,14.8,reinforced concrete,,2.0,2023,II,0,0,9,14.05354,51.79475
+BR-DE-015044,"Brücke im Zuge der A 15 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,STRADOW,A15,,1938,2.5,16.0,reinforced concrete,,1.8,2023,II,0,0,9,14.06024,51.78979
+BR-DE-015045,"Brücke im Zuge der A 15 über die L 54/Überbau 1, linke Richtungsfahrbahn",DE40B,VETSCHAU,A15,L 54,1993,12.1,14.4,prestressed concrete,,2.0,2022,II,1,0,9,14.0658,51.78437
+BR-DE-015046,"Brücke im Zuge der A 15 über die Lukaize/Überbau 1, linke Richtungsfahrbahn",DE40B,VETSCHAU,A15,,1994,8.2,19.3,reinforced concrete,,1.8,2023,II,1,0,9,14.06791,51.78234
+BR-DE-015047,"Brücke im Zuge der A 15 über die L 525/Überbau 1, linke Richtungsfahrbahn",DE40B,VETSCHAU,A15,L 525,1995,12.3,14.8,prestressed concrete,,2.3,2022,II,1,1,9,14.07314,51.77922
+BR-DE-015048,Fußgängerbrücke über A 15 und L 49/Brücke,DE40B,VETSCHAU,,A 15,1993,59.8,2.6,reinforced concrete,restriction for heavy traffic,2.6,2023,,2,0,9,14.08633,51.77431
+BR-DE-015049,Brücke im Zuge der L 55 über die A 13/Brücke,DE40B,BRONKOW,L55,A 13,1998,49.0,11.8,prestressed concrete,,2.0,2021,I,1,0,9,13.91029,51.66449
+BR-DE-015050,Brücke im Zuge der L 553 über die A 13/Brücke,DE40B,Bronkow,L553,A 13,2000,47.5,10.5,composite steel and concrete,,1.8,2023,I,0,0,9,13.90047,51.67961
+BR-DE-015051,Brücke im Zuge der K 6633 über die A 13/Brücke,DE40B,LUG,K6633,A 13,1996,31.6,11.5,prestressed concrete,,2.2,2022,I,1,0,9,13.94122,51.63183
+BR-DE-015052,"Brücke im Zuge der A 13 über einen Wildtunnel/Überbau 1, linker Überbau",DE40B,BRONKOW,A13,,1998,3.3,43.0,reinforced concrete,,1.2,2020,II,1,0,9,13.91584,51.66213
+BR-DE-015053,"Brücke im Zuge der A 13 über DB/Überbau 1, linke Richtungsfahrbahn",DE40B,LIPTEN,A13,Sonstige Straße,2008,20.2,15.0,prestressed concrete,,1.9,2018,I,0,0,9,13.94214,51.6411
+BR-DE-015054,"A 13, ÜF eines Wirtschaftsweges nach Rutzkau/Brücke",DE40B,BRONKOW,,A 13,2002,44.4,6.0,prestressed concrete,,1.9,2024,III,2,0,9,13.90416,51.66912
+BR-DE-015055,"A 13, ÜF WiWeg nach Lipten/Brücke",DE40B,LIPTEN,,A 13,1939,30.2,7.6,reinforced concrete,,2.4,2021,III,1,0,9,13.9375,51.65326
+BR-DE-015056,Wildbrücke über die A 13/Brücke,DE40B,BARZIG,,A 13,1940,30.2,8.5,reinforced concrete,,2.7,2021,,1,0,9,13.9539,51.60466
+BR-DE-015057,Brücke im Zuge der B 96 über die A 13/Brücke,DE40B,FREIENHUFEN,B96,A 13,1997,52.5,13.1,prestressed concrete,,2.2,2020,II,0,0,9,13.94075,51.58815
+BR-DE-015058,"Brücke im Zuge der A 13 über die K 6612/Überbau 1, linke Richtungsfahrbahn",DE40B,DROCHOW,A13,G,1997,12.5,15.0,reinforced concrete,,2.2,2020,II,3,0,9,13.92541,51.56346
+BR-DE-015059,"Brücke im Zuge der A 13 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,KLETTWITZ,A13,,2000,6.4,15.0,reinforced concrete,,1.9,2020,II,0,0,9,13.91203,51.55151
+BR-DE-015060,"Brücke im Zuge der A 13 über die L 551/Überbau 1, linke Richtungsfahrbahn",DE40B,Klettwitz,A13,L 551,1998,14.5,15.4,prestressed concrete,,1.7,2020,II,2,0,9,13.909,51.53666
+BR-DE-015061,"Brücke im Zuge der A 13 über die Pößnitz/Überbau 1, linke Richtungsfahrbahn",DE40B,Klettwitz,A13,,1998,13.0,15.0,prestressed concrete,,2.0,2021,II,3,0,9,13.90656,51.53071
+BR-DE-015062,"Brücke im Zuge der A 13 über die K 6610/Überbau 1, linke Richtungsfahrbahn",DE40B,Schipkau,A13,K 6610,1998,10.6,15.0,reinforced concrete,,2.2,2021,II,0,0,9,13.90531,51.52295
+BR-DE-015063,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE40B,SCHIPKAU,A13,Radweg,1998,15.2,15.0,prestressed concrete,,2.3,2021,II,1,0,9,13.90563,51.52107
+BR-DE-015064,"Brücke im Zuge der A 13 über die Pößnitz/Überbau 1, linke Richtungsfahrbahn",DE40B,Schipkau,A13,,1998,13.0,15.0,prestressed concrete,,1.9,2021,II,1,0,9,13.90624,51.51655
+BR-DE-015065,"Brücke i. Zuge der A 13 ü. d. L 55 und einen Gehweg/Überbau 1, linke Richtungsfahrbahn",DE40B,Schipkau,A13,L 55,1998,11.0,15.0,reinforced concrete,,2.0,2021,II,0,0,9,13.9025,51.50275
+BR-DE-015066,"A 13, ÜF WiWeg von Großräschen nach Barzig/Brücke",DE40B,BARZIG,,A 13,1940,30.2,7.4,reinforced concrete,,2.7,2019,III,0,0,9,13.95256,51.59826
+BR-DE-015067,"A 13, ÜF der Gemeindestraße nach Freienhufen/Brücke",DE40B,BARZIG,,A 13,1995,46.6,9.0,prestressed concrete,,2.4,2023,I,0,0,9,13.94714,51.59217
+BR-DE-015068,"A 13, ÜF WiWeg nach Drochow/Brücke",DE40B,FREIENHUFEN,,A 13,1997,30.3,7.5,prestressed concrete,,2.4,2020,III,0,0,9,13.93166,51.57589
+BR-DE-015069,Brücke im Zuge der K 6611 über die A 13/Brücke,DE40B,ANNAHÜTTE,K6611,A 13,1997,45.9,11.8,prestressed concrete,,2.7,2020,I,1,0,9,13.91418,51.55465
+BR-DE-015070,"A 13, ÜF WiWeg von Meuro nach Klettwitz/Brücke",DE40B,KLETTWITZ,,A 13,1940,30.2,7.5,reinforced concrete,,2.0,2022,III,0,0,9,13.91119,51.54939
+BR-DE-015071,"A 13, ÜF WiWeg von Meuro nach Klettwitz/Brücke",DE40B,KLETTWITZ,,A 13,1940,30.2,7.5,reinforced concrete,,2.0,2022,III,0,0,9,13.91036,51.54403
+BR-DE-015072,"Brücke im Zuge der A 13 über den Luggraben/Überbau 1, linke Richtungsfahrbahn",DE40B,FREIENHUFEN,A13,,1997,3.3,21.2,reinforced concrete,,1.7,2019,II,0,0,9,13.94371,51.58996
+BR-DE-015073,"Brücke im Zuge der A 13 über den Drochower Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,DROCHOW,A13,,1997,3.3,18.8,reinforced concrete,,1.6,2019,II,1,0,9,13.92736,51.56535
+BR-DE-015074,"Brücke im Zuge der A 13 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,KLETTWITZ,A13,,1997,3.4,15.0,reinforced concrete,,1.8,2020,II,0,0,9,13.90999,51.54102
+BR-DE-015075,Brücke über die B169/,DE40B,"OU Senftenberg, BW 6",K6612,B 169,2005,22.8,9.5,prestressed concrete,restriction for heavy traffic,2.4,2022,I,2,0,9,13.99073,51.53334
+BR-DE-015076,Brücke über die B169/,DE40B,"OU Senftenberg, BW 5",L60,B 169,2004,30.6,16.8,composite steel and concrete,restriction for heavy traffic,2.4,2021,I,5,0,9,13.96637,51.52637
+BR-DE-015077,"Brücke über die DBAG/OU Senftenberg, BW 4",DE40B,"OU Senftenberg, BW 4",B169,,2007,66.1,16.2,prestressed concrete,restriction for heavy traffic,2.4,2024,I,0,0,9,13.95718,51.50823
+BR-DE-015078,Brücke über die Gleisanlage der Fa. WIG/,DE40B,"OU Senftenberg, BW 3",B169,,2008,8.6,16.2,reinforced concrete,restriction for heavy traffic,1.7,2024,I,0,0,9,13.95736,51.50402
+BR-DE-015079,Brücke über den Anschl. zum Knoten Brieske/,DE40B,"OU Senftenberg, BW 2",B169,B 169 (Ast),2008,16.5,22.5,reinforced concrete,,2.2,2024,I,0,0,9,13.95663,51.50151
+BR-DE-015080,Brücke über den Verbindungsstollen/,DE40B,Koschen,B96,,1970,3.2,400.0,reinforced concrete,,2.1,1997,II,1,0,9,14.06399,51.50052
+BR-DE-015081,"Brücke über die Schwarze Elster/Teilbauwerk A, Brücke über die Schwarze Elster",DE40B,Senftenberg,B96,G+R,1990,26.9,16.8,prestressed concrete,,3.5,2023,V,1,0,9,14.02154,51.51666
+BR-DE-015082,Brücke über die DB/Richtungsfahrbahn Allmosen,DE40B,Allmosen,B169,,1964,97.4,6.0,reinforced concrete,,2.9,2020,III,1,0,9,14.08009,51.57453
+BR-DE-015083,Brücke über die Rainitza/,DE40B,Senftenberg-Buchwalde,B96,,1988,16.2,13.3,prestressed concrete,,2.7,2023,III,0,0,9,14.02144,51.51852
+BR-DE-015084,Brücke über die DB/,DE40B,Großräschen,B96,,1988,71.2,10.5,prestressed concrete,,2.7,2023,III,0,0,9,14.01668,51.58323
+BR-DE-015085,Brücke über den Rainitzagraben/,DE40B,"OU Senftenberg, BW 9",B169,,2006,16.3,11.5,reinforced concrete,,2.8,2023,I,0,0,9,14.02296,51.53243
+BR-DE-015086,Brücke über die B169alt/,DE40B,"OU Senftenberg, BW 8",B169,B 169 (Ast),2006,21.6,11.5,prestressed concrete,,2.0,2022,I,2,0,9,14.01653,51.53032
+BR-DE-015087,Brücke über die DBAG/Brücke i. Z. d. B169 ü. d. DB,DE40B,"OU Senftenberg, BW 7",B169,,2006,170.0,11.5,composite steel and concrete,,2.4,2023,I,1,0,9,14.01434,51.53237
+BR-DE-015088,Brücke über einen Kanal/,DE40B,Grossräschen,B96,,1979,2.6,22.1,reinforced concrete,,3.0,2020,II,2,0,9,14.00799,51.58491
+BR-DE-015089,Brücke über den Fernradwanderweg/,DE40B,bei Kleinkoschen,B96,G+R,2010,4.7,24.0,reinforced concrete,,2.2,2023,I,1,0,9,14.06448,51.49949
+BR-DE-015090,Brücke über den Überleiter 12/,DE40B,bei Kleinkoschen,B96,,2010,8.1,56.0,reinforced concrete,,2.0,2022,I,6,0,9,14.06486,51.49894
+BR-DE-015091,Brücke über den Binnengraben/,DE40B,Lauchhammer,B169,,1954,4.0,34.7,reinforced concrete,,2.1,2022,II,0,0,9,13.79005,51.4665
+BR-DE-015092,Brücke über die DB/,DE40B,Lauchhammer,B169,,1954,10.8,9.7,reinforced concrete,,3.0,2020,II,0,0,9,13.78892,51.46602
+BR-DE-015093,"A 13, ÜF WiWeg von Jannowitz nach Frauendorf/Brücke",DE40B,ARNSDORF (ZU RUHLAND),,A 13,1938,31.1,6.8,reinforced concrete,,2.3,2023,III,2,0,9,13.80835,51.41667
+BR-DE-015094,"A 13, ÜF WiWeg von Kroppen nach Frauendorf/Brücke",DE40B,KROPPEN,,A 13,1969,30.6,7.8,reinforced concrete,,1.7,2024,III,1,0,9,13.78451,51.40382
+BR-DE-015095,"Brücke im Zuge der A 13 über den Frauendorfer Bach/Überbau 1, linke Richtungsfahrbahn",DE40B,KROPPEN,A13,,1998,7.0,15.0,reinforced concrete,,2.2,2021,II,2,0,9,13.79798,51.4096
+BR-DE-015096,Brücke über den Binnengraben/,DE40B,Lauchhammer,B169,,1997,7.7,11.5,reinforced concrete,,2.3,2022,II,0,0,9,13.73685,51.46591
+BR-DE-015097,Brücke über die DB,DE40B,Schwarzheide,B169,,1988,81.5,11.7,prestressed concrete,,2.8,2024,V,1,0,9,13.87944,51.46466
+BR-DE-015098,Brücke im Zuge der B 169 über die A 13/Brücke,DE40B,SCHWARZHEIDE,B169,A 13,1997,44.8,16.8,composite steel and concrete,,2.0,2021,II,7,0,9,13.86156,51.46709
+BR-DE-015099,Brücke im Zuge der L 55 über die A 13/Brücke,DE40B,SCHWARZHEIDE,L55,A 13,1995,62.3,12.8,composite steel and concrete,,2.3,2023,I,2,0,9,13.89043,51.49024
+BR-DE-015100,"Brücke im Zuge der A 13 über DB/Überbau 1, linke Richtungsfahrbahn",DE40B,SCHWARZHEIDE,A13,,1997,38.2,15.0,prestressed concrete,,2.2,2020,III,0,0,9,13.87015,51.475
+BR-DE-015101,"Brücke im Zuge der A 13 über die K 6608/Überbau 1, linke Richtungsfahrbahn",DE40B,SCHWARZHEIDE,A13,K 6608,1996,14.0,15.0,reinforced concrete,,2.5,2020,II,9,0,9,13.86732,51.47239
+BR-DE-015102,"Elsterbrücke/Elsterbrücke, linke Richtungsfahrbahn",DE40B,RUHLAND,A13,,1997,127.0,14.1,composite steel and concrete,,2.2,2020,III,0,0,9,13.85851,51.46428
+BR-DE-015103,"Brücke im Zuge der A 13 über den Sieggraben/Überbau 1, linke Richtungsfahrbahn",DE40B,RUHLAND,A13,,1999,16.6,15.0,reinforced concrete,,1.8,2022,II,1,0,9,13.83485,51.44125
+BR-DE-015104,"A 13, ÜF WiWeg von Ruhland nach Lauchhammer/Brücke",DE40B,RUHLAND,,A 13,1997,45.5,6.0,prestressed concrete,,1.9,2021,III,3,0,9,13.84949,51.45597
+BR-DE-015105,"A 13, ÜF WiWeg von Arnsdorf nach Barhaus/Brücke",DE40B,RUHLAND,,A 13,1997,45.0,4.5,reinforced concrete,,2.2,2020,III,0,0,9,13.8383,51.44498
+BR-DE-015106,"Brücke im Zuge der A 13 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,SCHWARZHEIDE,A13,,1996,5.3,18.7,reinforced concrete,,1.9,2020,II,0,0,9,13.86012,51.46576
+BR-DE-015107,"Brücke im Zuge der A 13 über einen Bach/Überbau 1, linke Richtungsfahrbahn",DE40B,ARNSDORF (ZU RUHLAND),A13,,2000,7.0,15.0,reinforced concrete,,2.0,2021,II,0,0,9,13.81253,51.42205
+BR-DE-015108,Brücke über die Pößnitz/,DE40B,Schwarzheide,B169,,2001,9.1,14.0,reinforced concrete,,2.3,2020,II,1,0,9,13.89349,51.4722
+BR-DE-015109,"Brücke über die DBAG/B169, OU Senftenberg, Brücke über die DBAG",DE40B,"OU Senftenberg, BW 1",B169,,2008,25.6,16.2,prestressed concrete,restriction for heavy traffic,2.5,2019,I,2,0,9,13.94148,51.49147
+BR-DE-015110,Brücke im Zuge der L 59 über die A 13/Brücke,DE40B,Ortrand,L59,A 13,1998,49.8,13.5,prestressed concrete,,1.9,2021,I,2,0,9,13.74885,51.38456
+BR-DE-015111,"A 13, ÜF der K 6606 von Ortrand nach Frauenhof/Brücke",DE40B,ORTRAND,K6606,A 13,1999,55.6,10.0,prestressed concrete,,2.0,2022,I,3,0,9,13.76622,51.39599
+BR-DE-015112,"Brücke im Zuge der A 13 über die Neue Pulsnitz/Überbau 1, linke Richtungsfahrbahn",DE40B,ORTRAND,A13,,1998,15.1,15.0,prestressed concrete,,1.9,2021,II,1,0,9,13.74692,51.3767
+BR-DE-015113,"Brücke im Zuge der A 13 über die K 6635/Überbau 1, linke Richtungsfahrbahn",DE40B,GROSSKMEHLEN,A13,K 6635,1998,12.3,15.0,prestressed concrete,,1.9,2021,II,1,0,9,13.74684,51.37618
+BR-DE-015114,"Brücke im Zuge der A 13 über einen Weg/Überbau 1, linke Richtungsfahrbahn",DE40B,GROSSKMEHLEN,A13,WiWeg.,1998,8.2,15.0,reinforced concrete,,1.9,2021,II,0,0,9,13.74642,51.37362
+BR-DE-015115,"Brücke im Zuge der A 13 über die L 55/Überbau 1, linke Richtungsfahrbahn",DE40B,GROSSKMEHLEN,A13,L 55,1998,14.0,14.8,prestressed concrete,,2.0,2021,II,0,0,9,13.7424,51.36572
+BR-DE-015116,"Brücke im Zuge der A 13 über die Alte Pulsnitz/Überbau 1, linke Richtungsfahrbahn",DE40B,Ortrand,A13,,1998,16.2,15.0,prestressed concrete,,2.0,2021,II,3,1,9,13.74754,51.38059
+BR-DE-015117,"Brücke im Zuge der A 13 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,KROPPEN,A13,,1998,4.2,15.0,reinforced concrete,,2.2,2021,II,0,0,9,13.77995,51.40187
+BR-DE-015118,"Brücke im Zuge der A 13 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40B,ORTRAND,A13,,1998,7.9,18.3,reinforced concrete,,1.9,2021,II,0,0,9,13.75053,51.38701
+BR-DE-015119,"Brücke im Zuge der A 10 über die L 38/Überbau 1, linke Richtungsfahrbahn",DE40C,ERKNER,A10,L 38,1997,17.4,19.2,prestressed concrete,,1.8,2020,II,7,0,9,13.78615,52.42367
+BR-DE-015120,"Brücke im Zuge der A 10 über die Löcknitz/Überbau 1, linke Richtungsfahrbahn",DE40C,Erkner,A10,,2000,31.2,17.9,prestressed concrete,,2.0,2018,III,0,0,9,13.78519,52.41791
+BR-DE-015121,"Brücke im Zuge der A 10 über die Löcknitz/Überbau 1, linke Richtungsfahrbahn",DE40C,Erkner,A10,,2000,31.4,17.9,prestressed concrete,,2.0,2018,III,1,0,9,13.78564,52.41422
+BR-DE-015122,Brücke im Zuge eines Weges über die A 10/Brücke,DE40C,Erkner,,A 10,1999,53.4,6.0,prestressed concrete,,1.9,2022,III,1,0,9,13.78586,52.4125
+BR-DE-015123,Brücke im Zuge eines Weges über die A 10/,DE40C,Erkner,,A 10,2000,65.2,6.0,prestressed concrete,,2.0,2018,III,1,1,9,13.7864,52.40037
+BR-DE-015124,Brücke im Zuge der A 12 über die A 10/,DE40C,Dannenreich,A10,A 10,2000,122.0,14.5,composite steel and concrete,,2.3,2023,III,0,0,9,13.745,52.32489
+BR-DE-015125,"Brücke i. Z. der A 10 über den Oder-Spree-Kanal/Überbau 1, linke Richtungsfahrbahn",DE40C,Hartmannsdorf,A10,waterway,1998,56.5,18.0,composite steel and concrete,,2.3,2021,III,6,0,9,13.75722,52.35007
+BR-DE-015126,"Brücke im Zuge der A 10 über die L 39/Überbau 1, linke Richtungsfahrbahn",DE40C,Hartmannsdorf,A10,L 39,1998,27.4,18.5,composite steel and concrete,,1.8,2021,III,3,1,9,13.75874,52.35458
+BR-DE-015127,"Brücke im Zuge der A 10 über Flutöffnung Spree/Überbau 1, linke Richtungsfahrbahn",DE40C,Neu-Zittau,A10,,2000,10.8,17.7,reinforced concrete,,1.8,2024,II,1,0,9,13.77676,52.37915
+BR-DE-015128,"Brücke im Zuge der A 10 über Flutöffnung Spree/Überbau 1, linke Richtungsfahrbahn",DE40C,Neu-Zittau,A10,,2000,10.8,22.1,reinforced concrete,,1.5,2024,II,0,0,9,13.77878,52.38078
+BR-DE-015129,"Brücke über die Spree/Überbau 1, linke Richtungsfahrbahn",DE40C,Neu-Zittau,A10,WiWeg.,2000,130.0,18.2,composite steel and concrete,,2.3,2024,III,1,0,9,13.78119,52.38273
+BR-DE-015130,"Bärenbrücke,Brücke im Zuge eines Weges über d. A 12/",DE40C,DANNENREICH,,A 12,1998,52.0,6.0,prestressed concrete,,2.0,2021,III,2,0,9,13.76035,52.3233
+BR-DE-015131,Brücke im Zuge eines Weges über die A 10/,DE40C,Erkner,,A 10,2000,59.6,6.0,prestressed concrete,,1.9,2018,III,3,0,9,13.78434,52.38533
+BR-DE-015132,Brücke im Zuge eines Weges über die A 10/,DE40C,Hartmannsdorf,,A 10,1998,52.7,10.0,prestressed concrete,,2.2,2021,I,3,0,9,13.77417,52.37706
+BR-DE-015133,Brücke im Zuge eines Weges über die A 10/,DE40C,Hartmannsdorf,,A 10,1998,55.5,6.0,prestressed concrete,,2.2,2021,III,2,0,9,13.75268,52.3357
+BR-DE-015134,Brücke im Zuge der L 38 über die A 10/,DE40C,Freienbrink,L38,A 10,2000,58.0,11.5,prestressed concrete,,2.0,2018,I,7,0,9,13.78645,52.38873
+BR-DE-015135,Brücke Verbindungsrampe A 12 über A 10/Brücke,DE40C,Hartmannsdorf,A10,A 10,1999,148.0,13.2,composite steel and concrete,,1.9,2022,III,0,0,9,13.74858,52.32679
+BR-DE-015136,Verbindungsrampe A 10 über A 12/,DE40C,Dannenreich,A10,A 12,1999,186.0,13.2,composite steel and concrete,,2.5,2022,III,4,0,9,13.75187,52.32329
+BR-DE-015137,Verbindungsrampe A 12 über einen Weg,DE40C,Dannenreich,A10,WiWeg.,1999,6.3,13.0,reinforced concrete,,1.8,2022,II,1,0,9,13.75017,52.32722
+BR-DE-015138,Brücke im Zuge der L 38 über die A 10/,DE40C,Freienbrink,L38,A 10,2024,57.9,11.6,prestressed concrete,,1.4,2024,,8,0,9,13.7865,52.38895
+BR-DE-015139,Brücke im Zuge der L 23 über die A 12/AS Storkow,DE40C,MARKGRAFPIESKE,L23,A 12,1998,46.6,13.2,composite steel and concrete,,2.0,2021,I,4,0,9,13.90178,52.31636
+BR-DE-015140,"Brücke im Zuge der A 12 über einen Graben/Brücke ü. d. Hauptgraben, RF AD Spreeau, li. RF",DE40C,Spreenhagen,A12,,2018,9.0,15.1,reinforced concrete,,2.0,2023,I,5,0,9,13.90306,52.31626
+BR-DE-015141,Brücke im Zuge der A 12 über die Lebbiner Str./A12 BW4 li Rifa,DE40C,Markgrafpieske,A12,K 6752,2015,11.0,15.0,reinforced concrete,restriction for heavy traffic,1.4,2025,I,1,0,9,13.9479,52.31172
+BR-DE-015142,Brücke im Zuge der A 12 über die K 6744/A12 BW5 li Rifa,DE40C,Markgrafpieske,A12,K 6744,2015,11.1,15.0,reinforced concrete,restriction for heavy traffic,1.3,2025,I,1,1,9,13.96861,52.3125
+BR-DE-015143,"Brücke im Zuge der A 12 ü. d. Graben ""Fauler See""/A12 BW5a li Rifa",DE40C,Markgrafpieske,A12,,2015,8.7,14.8,reinforced concrete,restriction for heavy traffic,1.8,2025,I,1,0,9,13.9929,52.31608
+BR-DE-015144,"Brücke im Zuge der A 12 über die L 361/Überbau 1, linke Richtungsfahrbahn",DE40C,RAUEN,A12,L 361,1999,22.4,15.0,reinforced concrete,restriction for heavy traffic,1.9,2022,III,6,0,9,14.01146,52.32114
+BR-DE-015145,"Brücke im Zuge der A 12 über die L 35/Überbau 1, linke Richtungsfahrbahn",DE40C,Fürstenwalde,A12,L 35,2001,13.6,15.8,reinforced concrete,,2.0,2023,II,5,0,9,14.07496,52.3347
+BR-DE-015146,"Brücke im Zuge der A 12 über DB und Gemeindestraße/Überbau 1, linke Richtungsfahrbahn",DE40C,Fürstenwalde,A12,G,2001,25.4,15.0,prestressed concrete,,2.0,2023,III,3,0,9,14.08356,52.3348
+BR-DE-015147,Brücke im Zuge einer Gemeindestraße über die A 12/,DE40C,FÜRSTENWALDE,,A 12,2000,52.5,11.8,composite steel and concrete,,2.3,2020,I,1,0,9,14.09427,52.33504
+BR-DE-015148,"Dehmseebrücke/Überbau 1, linke Richtungsfahrbahn",DE40C,BERKENBRÜCK,A12,waterway,1989,134.4,11.3,steel,,3.0,2023,III,4,0,9,14.1607,52.33959
+BR-DE-015149,Brücke im Zuge der B 168 über die A 12/,DE40C,LANGEWAHL,B168,A 12,1999,58.0,11.5,prestressed concrete,,2.7,2022,II,0,0,9,14.11088,52.33545
+BR-DE-015150,Brücke über die Spree/Vorlandbrücke,DE40C,Fürstenwalde,B168,waterway,1999,84.4,13.2,composite steel and concrete,,2.7,2022,II,1,0,9,14.10121,52.34933
+BR-DE-015151,Brücke über die B168/,DE40C,Langewahl,,B 168,1999,13.6,6.0,reinforced concrete,,2.2,2022,II,0,0,9,14.1166,52.32516
+BR-DE-015152,Brücke über das Ketschendorfer Luch/,DE40C,Fürstenwalde,B168,,1999,5.6,11.5,reinforced concrete,,2.3,2022,II,1,0,9,14.10615,52.34026
+BR-DE-015153,Brücke über die DB AG/,DE40C,Fürstenwalde,B168,,1999,21.3,11.3,prestressed concrete,,2.8,2022,II,1,0,9,14.10425,52.36127
+BR-DE-015154,Brücke über den Graben/,DE40C,Fürstenwalde/ Spree,B168,,1999,5.2,11.5,reinforced concrete,,2.3,2022,II,0,0,9,14.09308,52.36898
+BR-DE-015155,Brücke über die B168/,DE40C,Fürstenwalde,,B 168,1999,22.8,6.0,prestressed concrete,,2.8,2022,II,0,0,9,14.08842,52.37148
+BR-DE-015156,Brücke über den Hauptgraben/,DE40C,Fürstenwalde/Spree,B168,,1999,5.7,11.5,reinforced concrete,,2.8,2022,II,1,0,9,14.08692,52.37742
+BR-DE-015157,Brücke über den Geh- und Radweg/,DE40C,Fürstenwalde,B168,G+R,1999,3.3,21.7,reinforced concrete,,2.7,2022,II,0,0,9,14.10451,52.36302
+BR-DE-015158,"Brücke im Zuge der A 12 über einen Wirtschaftsweg/Überbau 1, linke Richtungsfahrbahn",DE40C,Rauen,A12,WiWeg.,2009,7.6,15.0,reinforced concrete,restriction for heavy traffic,1.4,2025,I,3,1,9,14.02308,52.32431
+BR-DE-015159,"Brücke im Zuge der A 12 über einen Wirtschaftsweg/Überbau1, linke Richtungsfahrbahn",DE40C,Rauen,A12,WiWeg.,2009,7.6,15.0,reinforced concrete,restriction for heavy traffic,2.3,2019,I,3,1,9,14.03521,52.32788
+BR-DE-015160,"Brücke im Zuge der A 12 über einen Wirtschaftsweg/Überbau 1, linke Richtungsfahrbahn",DE40C,Fürstenwalde,A12,WiWeg.,2009,10.7,15.0,reinforced concrete,,1.4,2019,I,2,0,9,14.06707,52.33452
+BR-DE-015161,"Brücke im Zuge der A 12 über einen Wirtschaftsweg/Überbau 1, linke Richtungsfahrbahn",DE40C,Fürstenwalde,A12,WiWeg.,2009,10.7,15.0,reinforced concrete,restriction for heavy traffic,1.8,2019,I,3,0,9,14.07269,52.33465
+BR-DE-015162,"Brücke im Zuge der A 12 über einen Bach/Überbau 1, linke Richtungsfahrbahn",DE40C,BERKENBRÜCK,A12,,1999,10.5,15.2,reinforced concrete,,1.9,2022,II,1,0,9,14.18785,52.34329
+BR-DE-015163,"Brücke im Zuge der A 12 über ein Mühlenfließ/Überbau 1, linke Richtungsfahrbahn",DE40C,BRIESEN,A12,,1996,15.0,14.8,prestressed concrete,,2.0,2025,II,1,0,9,14.25512,52.3338
+BR-DE-015164,"Brücke im Zuge der A 12 über einen Graben/Überbau 1, linke Richtungsfahrbahn",DE40C,JACOBSDORF,A12,,1999,5.0,15.0,reinforced concrete,restriction for heavy traffic,1.2,2021,II,1,0,9,14.32693,52.32296
+BR-DE-015165,Brücke im Zuge eines Weges über die A 12/,DE40C,BRIESEN,,A 12,2003,42.6,6.0,prestressed concrete,,1.5,2020,III,2,0,9,14.24991,52.33517
+BR-DE-015166,Brücke im Zuge der K 6734 über die A 12/,DE40C,Briesen,K6734,A 12,2001,45.9,10.0,composite steel and concrete,,2.0,2024,II,2,0,9,14.27166,52.32813
+BR-DE-015167,Brücke im Zuge eines Weges über die A 12/,DE40C,JACOBSDORF,,A 12,2002,53.2,6.0,prestressed concrete,,2.3,2019,III,0,0,9,14.32516,52.32303
+BR-DE-015168,Brücke im Zuge eines Weges über die A 12/,DE40C,Berkenbrück,,A 12,2007,42.8,6.0,prestressed concrete,,2.8,2023,I,1,0,9,14.19231,52.34233

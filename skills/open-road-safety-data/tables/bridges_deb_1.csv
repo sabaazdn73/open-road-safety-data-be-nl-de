@@ -1,0 +1,1080 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-032111,Rheinbrücke Bendorf-UF L126+Rhein+DB+G+B42/Rheinbrücke Bendorf - Seite St. Sebastian; FR FfM,DEB11,Bendorf,A48,L 126,1965,525.4,15.3,prestressed concrete,,2.8,2025,V,6,0,9,7.57252,50.40874
+BR-DE-032112,UF WW/UFG. WW.,DEB11,St. Sebastian,A48,WiWeg.,1964,12.5,15.0,reinforced concrete,,2.5,2025,III,9,0,9,7.566,50.40398
+BR-DE-032113,UF L98/Aachener Straße bei AK Koblenz(A290)/FR Montabaur,DEB11,Rübenach,A48,L 98,1969,21.9,17.0,prestressed concrete,,2.4,2025,IV,3,0,9,7.49088,50.36344
+BR-DE-032114,UEF WW,DEB11,Rübenach,,A 61,1971,46.8,6.5,prestressed concrete,,3.3,2020,III,0,0,9,7.49306,50.35265
+BR-DE-032115,UF WW(A277)/UF WW,DEB11,Mülheim-Kärlich,A48,WiWeg.,1965,8.7,18.0,reinforced concrete,,2.0,2024,III,9,0,9,7.54679,50.39451
+BR-DE-032116,"UF L121+DB,AK Koblenz-Nord Abfahrt A48/B9 FR Bonn/UF L121 + DB; Abfahrt FR Köln",DEB11,Mülheim-Kärlich,A48,L 121,1965,60.7,10.5,prestressed concrete,,2.7,2024,V,7,0,9,7.54571,50.39443
+BR-DE-032117,"UF L121+DB,AK Ko-Nord Auffahrt B9/A48 FR Dernbach/UF L121; Auffahrt FR AD Dernbach",DEB11,Mülheim-Kärlich,A48,L 121,1965,49.5,10.5,prestressed concrete,,2.8,2024,V,7,0,9,7.54816,50.39371
+BR-DE-032118,"UF L121+DB,AK Koblenz-Nord Hauptbauwerk(A279)/UF DB L121, FR Koblenz",DEB11,Mülheim-Kärlich,A48,L 121,1965,55.9,11.0,prestressed concrete,,3.0,2024,II,11,0,9,7.54721,50.3939
+BR-DE-032119,UF B9(A281)/UF B9,DEB11,Mülheim-Kärlich,A48,B 9,1967,37.8,12.3,prestressed concrete,,3.0,2019,IV,12,1,9,7.5447,50.3928
+BR-DE-032120,UEF L127 (A283)/UEF L127 bei Bubenheim,DEB11,Bubenheim,L127,A 48,1968,59.8,11.6,reinforced concrete,,3.0,2022,II,3,0,9,7.53859,50.38471
+BR-DE-032121,UEF WW(A284)/UEF WW,DEB11,Bubenheim,,A 48,1968,49.0,6.5,composite steel and concrete,,2.7,2022,V,1,0,9,7.53568,50.38082
+BR-DE-032122,UF Fußweg(A285)/UF Fußweg,DEB11,Rübenach,A48,G+R,1966,3.0,57.0,reinforced concrete,,2.4,2025,III,8,0,9,7.52506,50.37671
+BR-DE-032123,UEF WW(A286)/UEF WW (A286),DEB11,Rübenach,,A 48,1997,40.0,7.0,steel,,2.4,2022,,5,0,9,7.52054,50.37548
+BR-DE-032124,UEF L125(A287)/ÜFG. L125,DEB11,Rübenach,L125,A 48,1967,42.0,10.5,prestressed concrete,,3.0,2025,II,1,0,9,7.51517,50.37381
+BR-DE-032125,UF Wirtschaftsweg(A288)/UF WW; FR Koblenz,DEB11,Rübenach,A48,WiWeg.,1966,7.6,15.0,reinforced concrete,,2.0,2025,III,1,0,9,7.50318,50.36991
+BR-DE-032126,"B 009, ÜFG. B9/K11/Üfg, Fahrtrichtung Bonn",DEB11,KO-Bubenheim,A48,K 11,1965,10.2,13.2,reinforced concrete,,2.0,2022,III,24,0,9,7.55074,50.38951
+BR-DE-032127,AS Koblenz-Metternich L52(A535)/FR Bad-Neuenahr,DEB11,Rübenach,A61,L 52,1970,32.4,17.0,prestressed concrete,,2.8,2020,IV,12,0,9,7.50147,50.34637
+BR-DE-032128,"B 042, Hochstraße Koblenz-Ehrenbreitstein/Hochstraße (BW 1), einschl. (BW 6)",DEB11,KO-Ehrenbreitstein,B42,,2004,404.6,13.1,reinforced concrete,,2.2,2021,II,8,0,9,7.61,50.35896
+BR-DE-032129,"B 042, BIENHORNTALBRÜCKE/Üfg, Fahrtrichtung Neuwied",DEB11,Koblenz-Pfaffendorf,B42,G+R,1979,87.0,12.8,prestressed concrete,,2.5,2022,II,0,0,9,7.60688,50.34641
+BR-DE-032130,"B 042, ELLINGSHOHLBRÜCKE/Üfg, Fahrtrichtung Neuwied",DEB11,Koblenz-Pfaffendorf,B42,G,1979,11.2,11.2,prestressed concrete,,2.3,2022,III,1,0,9,7.6063,50.34562
+BR-DE-032131,"B 042, ÜFG FUSSWEG/B42 ÜFG FUSSWEG",DEB11,Koblenz-Asterstein,,B 42,1996,69.0,2.3,prestressed concrete,,1.8,2022,,7,0,9,7.60768,50.34918
+BR-DE-032132,"B 049, BR. ü. Emser-Str. u. DB/Br. ü. Emser-Str. u. DB",DEB11,Koblenz-Pfaffendorf,B49,B 49 (Ast),1993,113.9,17.0,prestressed concrete,,2.5,2018,II,18,0,9,7.60839,50.35201
+BR-DE-032133,"B 009, UFG. TIEFKREISEL, Nord-West/Unterführung Tiefkreisel, Fahrtrichtung Bonn",DEB11,KO-Bubenheim,B9,B 9 (Ast),2001,26.6,9.0,prestressed concrete,,2.9,2022,IV,10,0,9,7.56071,50.38575
+BR-DE-032134,"B 009, UFG. TIEFKREISEL Süd-Ost/Unterführung Tiefkreisel, Fahrtrichtung Bonn",DEB11,KO-Bubenheim,B9,K 12,1972,26.0,10.1,prestressed concrete,,2.9,2022,IV,10,0,9,7.56204,50.38524
+BR-DE-032135,"B 327, HOCHSTRASSE HORCHHEIM/",DEB11,KO-Horchheim,B327,B 327 (Ast),1972,389.8,22.0,prestressed concrete,,3.5,2025,V,9,0,9,7.59898,50.3309
+BR-DE-032136,"B 327, SÜDBRÜCKE KOBLENZ/STROMBRÜCKE",DEB11,Koblenz,B327,G+R,1975,448.5,29.0,steel,,3.0,2021,V,7,0,9,7.59531,50.33236
+BR-DE-032137,"B 327, HOCHSTRASSE OBERWERTH/AUFFAHRT RHEINBR.",DEB11,Koblenz,B327,B 327 (Ast),1974,342.9,11.5,prestressed concrete,,3.0,2022,II,4,0,9,7.58714,50.33386
+BR-DE-032138,"B 327, HOCHSTRASSE OBERWERTH/HOCHSTR. B9-B327",DEB11,Koblenz,B327,B 9,1974,510.4,15.2,prestressed concrete,,3.0,2022,IV,16,0,9,7.58398,50.33741
+BR-DE-032139,"B 327, HOCHSTRASSE OBERWERTH/LAUBACHTALBR.",DEB11,Koblenz,B327,B 9,1974,940.5,10.6,prestressed concrete,,3.0,2022,V,6,0,9,7.58292,50.33244
+BR-DE-032140,"B 327, HOCHSTRASSE OBERWERTH/ZUF. LAUBACHTALBR.",DEB11,Koblenz,B327,,1974,101.8,9.0,prestressed concrete,,1.8,2022,I,4,0,9,7.58071,50.33113
+BR-DE-032141,"B 327, HANGBRÜCKE LAUBACHTAL/",DEB11,Koblenz-Oberwerth,B327,G+R,1974,543.0,21.5,prestressed concrete,,2.7,2022,II,0,0,9,7.57519,50.33025
+BR-DE-032142,"B 327, UFG. WALDWEG SÜDTANGENTE/Wwufg, Fahrtrichtung Koblenz",DEB11,Koblenz,B327,WiWeg.,1970,6.6,17.6,reinforced concrete,,2.3,2022,III,3,0,9,7.56859,50.33021
+BR-DE-032143,"B 042, UFG. EMSER-STRASSE/UFG. EMSER-STR.(OST)",DEB11,KO-Ehrenbreitstein,B42,B 49 (Ast),1999,28.5,12.0,prestressed concrete,,2.4,2022,II,29,0,9,7.61058,50.35624
+BR-DE-032144,"B 049, Hangbrücke. u. Stützwand/Hangbrücke",DEB11,Koblenz,B49,,1998,101.7,8.0,reinforced concrete,,2.4,2022,II,5,0,9,7.60788,50.34991
+BR-DE-032145,"B 042, Kreuzungsbauwerk vor Glockenberg-Tunnel/Kreuzungsbauwerk B 42/B 49",DEB11,Koblenz,B42,B 49,2003,17.6,13.1,prestressed concrete,,2.0,2022,II,12,0,9,7.60943,50.35187
+BR-DE-032146,"UF B9-AS Koblenz,Zubringer FR Koblenz/UF B9-AS Koblenz",DEB11,Mülheim-Kärlich,A48,B 9,1998,32.0,11.0,prestressed concrete,,2.0,2019,III,15,0,9,7.5421,50.39419
+BR-DE-032147,"B 009, Überführungsbauwerk ins Gewerbegebiet Nord/Üfg, Fahrtrichtung Gewerbegebiet Nord",DEB11,KO-Bubenheim,B9,L 121,2003,184.5,10.2,prestressed concrete,,2.4,2023,II,14,0,9,7.56182,50.3858
+BR-DE-032148,"B 009, Bubenheimer Kreisel/Geh- und Radwegbrücke",DEB11,KO-Bubenheim,,B 9 (Ast),2003,31.6,2.5,reinforced concrete,,1.7,2022,,10,0,9,7.56254,50.38541
+BR-DE-032149,"B 009, BUBENHEIMER KREISEL, BW-4/ÜFG. DER ACHSE 7+11+22 ÜBER 10",DEB11,KO-Bubenheim,B9,B 9 (Ast),2002,15.9,12.2,prestressed concrete,,2.0,2022,II,7,0,9,7.56157,50.38468
+BR-DE-032150,"B 009, Bubenheimer Kreisel, BW 5/BAUWERK 5",DEB11,KO-Bubenheim,B9,K 12,2001,40.0,14.5,prestressed concrete,,2.3,2022,II,4,0,9,7.56002,50.38406
+BR-DE-032151,"B 327, WWÜFG. KO-KARTHAUSE/Wwüfg. Koblenz-Karthause",DEB11,Koblenz,,B 327 (Ast),1972,33.9,6.0,prestressed concrete,,2.8,2022,,4,1,9,7.56451,50.32916
+BR-DE-032152,"B 327, UFG. ZUF. B327 KARTHAUS/Ufg. Zufahrt, Fahrtrichtung Koblenz",DEB11,Koblenz,B327,B 327 (Ast),1973,38.8,14.8,prestressed concrete,,2.7,2022,III,2,0,9,7.56533,50.32846
+BR-DE-032153,"B 327, UNTERF. ZUF. Südtangente/UNTERF. ZUF. RHEINBR",DEB11,Koblenz,B327,B 327 (Ast),1973,17.8,14.2,prestressed concrete,,2.9,2023,III,3,0,9,7.60339,50.32927
+BR-DE-032154,"B 042, Zufahrt zur Südbrücke/Ufg, Fahrtrichtung Neuwied",DEB11,Koblenz-Horchheim,B42,B 327 (Ast),1973,14.5,9.8,prestressed concrete,,1.9,2024,III,7,0,9,7.6053,50.32778
+BR-DE-032155,"B 042, Unterführung Haukertsweg/Ufg, Fahrtrichtung Lahnstein",DEB11,Koblenz-Horchheim,B42,G,1972,10.4,13.7,reinforced concrete,,2.5,2020,III,9,0,9,7.6052,50.32608
+BR-DE-032156,"B 009, Bubenheimer Kreisel, WWÜFG/Ww-überführung",DEB11,KO-Bubenheim,,B 9 (Ast),2002,40.7,4.7,prestressed concrete,,1.9,2022,,4,0,9,7.5594,50.38421
+BR-DE-032157,"B 049, Kreuzungsbauwerk B42/B49/B327/Südl. Überbau, Richtung Hunsrück - Westerwald",DEB11,Koblenz,B49,B 42,1974,37.4,14.2,prestressed concrete,,2.5,2022,III,10,0,9,7.6055,50.32926
+BR-DE-032158,"B 049, ÜFG. SIEDLUNGS-STR./",DEB11,KO-Horchheimer Höhe,,B 49,1979,31.2,11.2,prestressed concrete,,2.4,2023,I,2,0,9,7.6142,50.33272
+BR-DE-032159,"B 049, UFG IM KEITENBERG/Üfg, Fahrtrichtung Koblenz",DEB11,KO-Horchheimer Höhe,B49,G,1977,63.2,10.6,prestressed concrete,,2.5,2022,III,5,0,9,7.60905,50.33131
+BR-DE-032160,"B 042, ÜFG. STADTSTR. KO-Horchheim/ÜFG. STADTSTR. KO-HM",DEB11,Koblenz,,B 42,1979,42.2,11.5,prestressed concrete,,1.9,2024,I,3,0,9,7.60576,50.33506
+BR-DE-032161,"B 042, ÜFG. ALTE-HEERSTR./ÜFG. ALTE-HEERSTR.",DEB11,Koblenz,,B 42,1980,30.2,10.5,prestressed concrete,,2.0,2023,III,1,0,9,7.60623,50.33141
+BR-DE-032162,"B 042, FUSSG. ÜFG. HORCHHEIM/FUSSG. ÜFG. HORCHHM.",DEB11,Koblenz,,B 42,1980,41.9,2.2,prestressed concrete,,2.0,2023,V,0,0,9,7.60559,50.33708
+BR-DE-032163,"B 042, ÜFG. BALTHASAR-NEUMANN-STR/ÜFG. BALTH. NEUM. STR",DEB11,Koblenz-Pfaffendorf,,B 42,1989,27.1,16.5,prestressed concrete,,2.4,2023,I,4,0,9,7.60615,50.34178
+BR-DE-032164,"B 049, ÜFG. PANZERSTRASSE/ÜFG. PANZERSTRASSE",DEB11,Pfaffendorfer Höhe,,B 49,1983,29.0,12.0,prestressed concrete,,2.4,2023,I,2,0,9,7.61882,50.33482
+BR-DE-032165,"B 049, ZUF. ZUM WASSERWERK/Üfg, Fahrtrichtung Koblenz",DEB11,Koblenz,B49,Sonstige Straße,1983,10.5,10.8,reinforced concrete,,2.3,2020,II,0,0,9,7.62268,50.33988
+BR-DE-032166,"B 049, FUSSG. UFG./FUSSG. UFG.",DEB11,Pfaffendorfer Höhe,B49,G+R,1983,3.9,37.6,reinforced concrete,,1.8,2024,III,0,0,9,7.62581,50.34233
+BR-DE-032167,"B 049, ÜFG. ZUF. ÜBUNGSGELÄNDE/ÜFG. ZUF. ÜBUNGSGEL.",DEB11,Koblenz,,B 49,1983,33.4,9.5,prestressed concrete,,2.0,2023,,0,0,9,7.6264,50.34291
+BR-DE-032168,"B 049, BLINDTALBRÜCKE/Üfg, Fahrtrichtung Koblenz",DEB11,Koblenz,B49,G,1984,34.1,8.9,prestressed concrete,,2.4,2020,II,1,0,9,7.63073,50.34526
+BR-DE-032169,"B 049, GRIESENBACHTALBRÜCKE/Griesenbachtalbrücke",DEB11,Koblenz,B49,,1985,198.0,18.3,prestressed concrete,,3.0,2023,II,1,0,9,7.63682,50.3468
+BR-DE-032170,"B 049, WWÜFG./ÜFG. WW.",DEB11,Koblenz,,B 49,1986,29.2,4.5,prestressed concrete,,2.2,2023,,1,0,9,7.63964,50.34801
+BR-DE-032171,"B 049, WINTERSBORNER-BACHTALBRÜCKE/Wintersborner Bachtalbrücke",DEB11,Koblenz,B49,WiWeg.,1984,246.0,18.3,prestressed concrete,,2.9,2021,II,0,0,9,7.64412,50.34937
+BR-DE-032172,"B 049, WWÜFG./ÜFG. WW.",DEB11,Koblenz-Arzheim,,B 49,1985,28.0,6.0,prestressed concrete,,2.2,2023,,1,0,9,7.64828,50.34937
+BR-DE-032173,"B 327, FUSSG. ÜFG. REMSTECKEN/",DEB11,Koblenz,,B 327,2016,17.2,1.5,steel,,2.3,2020,,12,0,9,7.55396,50.31122
+BR-DE-032174,"B 042, Glockenbergtunnel-FGÜF. PORTAL 1/Fußwegbrücke Portal 1",DEB11,Koblenz-Pfaffendorf,,B 42 (Ast),2003,17.7,12.4,reinforced concrete,,1.7,2022,,6,1,9,7.61041,50.35325
+BR-DE-032175,"B 042, Glockenbergtunnel-FGÜF. PORTAL 2/Füßwegbrücke Portal 2",DEB11,Koblenz-Pfaffendorf,,B 42 (Ast),2003,13.8,9.0,reinforced concrete,,1.0,2022,,6,0,9,7.61018,50.35273
+BR-DE-032176,"B 049, WWUFG. B. ARZHEIM/UFG. WW.",DEB11,Arzheim,B49,WiWeg.,1983,7.8,15.3,reinforced concrete,,2.3,2020,II,0,0,9,7.67825,50.35272
+BR-DE-032177,"B 049, WWUFG. B. DENZERHEIDE/UFG. WW. B. DENZERHEIDE",DEB11,Koblenz-Arenberg,,B 49,1986,30.5,6.0,prestressed concrete,,1.8,2022,,0,0,9,7.68034,50.35938
+BR-DE-032178,"B 049, WWUFG. B. GOLFPLATZ/Wwufg",DEB11,Koblenz-Arenberg,B49,WiWeg.,1984,6.4,13.5,reinforced concrete,,1.8,2022,II,1,0,9,7.68461,50.3628
+BR-DE-032179,"B 009, Bachbrücke bei Rhens/Unterführung Obersberger Bach bei Rhens",DEB11,Rhens,B9,,1954,4.0,35.7,reinforced concrete,,2.4,2022,II,0,0,9,7.60122,50.29338
+BR-DE-032180,"B 327, Fußgängerbrücke Waldesch/FGÜ WALDESCH",DEB11,Waldesch,,B 327,2011,16.6,1.7,steel,,2.5,2022,,1,0,9,7.54954,50.28766
+BR-DE-032181,brug Koblenz-Pfaffendorf,DEB11,,,waterway,,,,,,,,,8,0,9,7.60464,50.35312
+BR-DE-032182,Balduinbrucke,DEB11,,,waterway,,,,,,,,,2,0,9,7.59279,50.36446
+BR-DE-032183,spoorbrug Koblenz-Lutzel,DEB11,,,waterway,,,,,,,,,1,0,9,7.59069,50.36471
+BR-DE-032184,Europabrucke Koblenz-Lutzel,DEB11,,,waterway,,,,,,,,,27,0,9,7.58794,50.36525
+BR-DE-032185,Kurt Schumacher Brucke,DEB11,,,waterway,,,,,,,,,5,0,9,7.56309,50.35912
+BR-DE-032186,spoorbrug Koblenz-Guls,DEB11,,,waterway,,,,,,,,,0,0,9,7.55356,50.34507
+BR-DE-042006,spoorbrug Koblenz-Horchheim,DEB11,,,waterway,,,,,,,,,7,0,9,7.59417,50.33313
+BR-DE-032187,"B 009, BRÜCKE ROLANDSBOGEN/BRÜCKE",DEB12,Rolandseck,B9,,1903,3.4,13.8,stone,,2.0,2020,II,5,0,9,7.20631,50.63627
+BR-DE-032188,"B 267, ROSSBACH-DURCHLASS/ROSSBACH-DURCHLASS 1",DEB12,Altenahr,B257,,1989,4.6,31.9,reinforced concrete,,1.8,2020,II,8,0,9,6.99476,50.52958
+BR-DE-032189,"B 267, Viadukt bei REIMERZHOFEN/Viadukt, ehem. Bahnbrücke",DEB12,Altenahr,,B 267,1910,93.8,3.4,stone,,4.0,2020,,3,0,9,6.9964,50.51685
+BR-DE-032190,"B 267, ALTENAHRBRÜCKE/ALTENAHRBRÜCKE",DEB12,Altenahr,B267,,1937,38.5,9.0,reinforced concrete,,2.2,2020,III,0,0,9,6.98897,50.51642
+BR-DE-032191,"B 257, AHRBRÜCKE UMG. ALTENAHR/AHRBRÜCKE UMG. ALTENAHR",DEB12,Altenahr,B257,G,1991,318.4,14.0,prestressed concrete,,2.5,2022,II,1,1,9,6.98115,50.51128
+BR-DE-032192,"B 257, BOGENTRAGWERK/B257 BOGENTRAGWERK",DEB12,Altenahr,B257,,1994,17.8,7.2,reinforced concrete,,1.8,2020,II,1,0,9,6.98285,50.51497
+BR-DE-032193,"B 257, WWüfg vor Dithschhardtunnel/WW-Überführung",DEB12,Altenahr,,B 257,1995,28.0,4.5,prestressed concrete,,1.9,2020,II,2,0,9,6.98752,50.52191
+BR-DE-032194,"B 257, AMPHIBIENDURCHLASS/AMPHIBIENDURCHLASS",DEB12,Altenahr,B257,,1991,3.0,21.0,reinforced concrete,,1.7,2020,II,2,0,9,6.98723,50.52274
+BR-DE-032195,"B 257, BODENBACHTALBRÜCKE/BODENBACHTALBR.",DEB12,Altenahr,B257,G,1988,79.0,11.0,prestressed concrete,,2.5,2024,II,0,0,9,6.98936,50.52673
+BR-DE-032196,Uf Grafschaft/Ringen/Ufg. Grafschaft/Ringen,DEB12,Ringen,A61,A 61 (Ast),2008,9.4,36.4,reinforced concrete,,2.0,2019,I,9,0,9,7.10802,50.57536
+BR-DE-032197,Überflieger AK Meckenheim (Rheinland Pfalz),DEB12,Gelsdorf,A61,A 61,1971,161.7,11.5,prestressed concrete,,3.0,2024,IV,3,0,9,7.03346,50.59174
+BR-DE-032198,Überführung der L 81,DEB12,Gelsdorf,L81,A 61,1972,103.0,12.0,prestressed concrete,,3.0,2024,II,3,0,9,7.03718,50.5904
+BR-DE-032199,"B 267, BACHBR. u. SW MAYSCHOSS/Bachbrücke Mayschoß",DEB12,Mayschoß,B267,,1921,3.0,9.1,stone,,1.7,2020,II,3,0,9,7.02037,50.52184
+BR-DE-032200,"B 266, Umgeh. Bad Neuenahr (BW 1)/nördlicher Überbau, Fahrtrichtung Ahrweiler",DEB12,Bad Neuenahr,B266,,2010,106.2,10.8,prestressed concrete,restriction for heavy traffic,2.0,2021,I,5,0,9,7.12806,50.54987
+BR-DE-032201,"B 257, BACHBR. GELSDORF/BACHBR. GELSDORF",DEB12,Gelsdorf,B257,,1934,3.8,10.0,reinforced concrete,,1.8,2021,II,1,0,9,7.01845,50.5619
+BR-DE-032202,UF K 34 (A 61)/Teilbauwerk 1,DEB12,Grafschaft-Vettelhoven,A61,K 34,1970,11.2,15.0,reinforced concrete,,2.4,2019,III,2,0,9,7.06245,50.58103
+BR-DE-032203,UF Hauptwirtschaftsweg (A 61)/UF,DEB12,Ringen,A61,WiWeg.,1970,8.5,39.0,reinforced concrete,,2.3,2019,I,4,0,9,7.09718,50.57503
+BR-DE-032204,UF Gemeindestraße (A 61)/Tbw. A - Unterführung,DEB12,Beller,A61,G,1970,11.0,36.5,reinforced concrete,,2.2,2019,I,1,0,9,7.10492,50.57525
+BR-DE-032205,UF Hauptwirtschaftsweg (A 61)/Unterführung,DEB12,Rastplatz Mühlenberg,A61,Gehweg,1972,7.9,48.0,reinforced concrete,,2.0,2019,III,0,0,9,7.13554,50.57229
+BR-DE-032206,Talbrücke Bengen-UF Bengener Bach+Gem. str.(A602)/TB Bengen Überbau Ost,DEB12,Bengen,A61,K 39,1975,968.0,15.1,prestressed concrete,,2.5,2020,II,1,0,9,7.14442,50.56604
+BR-DE-032207,Ahrtalbrücke/FR Köln,DEB12,Bad Neuenahr,A61,B 266,1976,910.2,15.0,prestressed concrete,,3.0,2020,V,0,0,9,7.15901,50.54805
+BR-DE-032208,Ahrtalbrücke/FR Köln,DEB12,Bad Neuenahr,A61,G,1976,611.0,15.0,prestressed concrete,,2.5,2020,V,2,0,9,7.16504,50.5424
+BR-DE-032209,UEF Hauptwirtschaftsweg A61/Überführung,DEB12,Grafschaft-Bengen,,A 61,1974,76.0,6.0,prestressed concrete,,2.5,2019,III,1,0,9,7.11968,50.57558
+BR-DE-032210,"AD Bad Neuenahr-Ahrweiler A61/A573/TBW 1, FR Köln",DEB12,Grafschaft-Karweiler,A61,A 573,1971,41.2,16.3,prestressed concrete,,2.5,2019,V,4,0,9,7.11636,50.57559
+BR-DE-032211,UF L79/A597/UF L79; FR Köln,DEB12,Ringen,A61,L 79,1973,22.5,14.8,prestressed concrete,,2.5,2019,II,8,0,9,7.10055,50.57513
+BR-DE-032212,UEF HWW,DEB12,Bölingen,,A 61,1972,59.7,6.5,prestressed concrete,,2.7,2019,III,2,0,9,7.08999,50.57492
+BR-DE-032213,UEF WW A61/Überführung,DEB12,Grafschaft-Vettelhoven,,A 61,1971,71.6,6.5,prestressed concrete,,2.4,2020,V,1,0,9,7.07531,50.57673
+BR-DE-032214,UEF WW,DEB12,Vettelhoven,,A 61,1972,47.2,6.5,prestressed concrete,,2.9,2019,III,3,0,9,7.06828,50.57888
+BR-DE-032215,UF Swisbach(592A)/Swisbachdurchlass,DEB12,Vettelhoven,A61,,1972,4.0,61.6,reinforced concrete,,2.0,2019,III,1,0,9,7.06417,50.5804
+BR-DE-032216,UF WW A591/UFG. WW.,DEB12,Gelsdorf,A61,WiWeg.,1971,4.5,62.0,reinforced concrete,,2.5,2019,III,3,0,9,7.04088,50.58902
+BR-DE-032217,"Talbrücke Karweiler-UF Bengener Bach+WW (A573)/Talbrücke Karweiler, FR Ringen",DEB12,Karweiler,A573,K 39,1972,500.0,13.5,prestressed concrete,,3.4,2020,II,2,0,9,7.11938,50.56853
+BR-DE-032218,UEF WW KO511/UEF WW,DEB12,Karweiler,,A 573,1973,56.0,6.5,prestressed concrete,,2.5,2020,III,0,0,9,7.11887,50.56455
+BR-DE-032219,UEF WW (BAB A573)/UEF WW,DEB12,Karweiler,,A 573,1974,101.0,6.0,prestressed concrete,,2.5,2025,V,1,0,9,7.11751,50.56122
+BR-DE-032220,UEF WW(KO513)/UEF WW,DEB12,Lantershofen,,A 573,1974,46.6,6.0,prestressed concrete,,2.4,2019,V,2,0,9,7.11666,50.55661
+BR-DE-032221,"AS Bad Neuenahr-Ahrweiler(Dreifingerbauwerk)/Überbau links, FR Altenahr, Wdl Neuenahr",DEB12,Bad Neuenahr,A573,L 83 (Ast),1974,189.7,10.4,prestressed concrete,,3.3,2025,II,27,0,9,7.11988,50.55142
+BR-DE-032222,UEF L81-Grenzbrücke/UEF L81,DEB12,Gelsdorf,L81,A 61,1973,103.0,12.0,prestressed concrete,,2.7,2019,V,3,0,9,7.03729,50.59036
+BR-DE-032223,"B 267, UFG. DOMBERGSTR./UFG. DOMBERGSTR.",DEB12,Walporzheim,B267,G,1990,10.7,10.0,reinforced concrete,,2.1,2020,II,1,0,9,7.07982,50.53398
+BR-DE-032224,"B 267, UFG. SILBERBERGSTR./UFG. SILBERBERGSTR.",DEB12,Ahrweiler,B267,G,1979,15.6,13.0,prestressed concrete,,1.8,2021,II,1,0,9,7.08589,50.53923
+BR-DE-032225,"B 267, Drothenwegüberführung/Drothenwegüberführung",DEB12,Ahrweiler,,B 267,1977,26.0,3.8,prestressed concrete,,2.8,2021,III,2,0,9,7.08938,50.54176
+BR-DE-032226,"B 267, Adenbachwegüberführung/Überführungsbauwerk",DEB12,Ahrweiler,,B 267,1979,25.5,6.5,prestressed concrete,,2.3,2021,III,3,0,9,7.09364,50.54408
+BR-DE-032227,"B 267, ELLIGBRÜCKE/Elligbrücke",DEB12,Ahrweiler,,B 267,1978,36.0,8.0,prestressed concrete,,2.4,2021,III,0,0,9,7.10135,50.547
+BR-DE-032228,"B 267, Gehwegüberführung Ahrweiler/Gehwegüberführung Ahrweiler",DEB12,Ahrweiler,,B 267,1976,36.0,1.8,prestressed concrete,,2.3,2021,,0,0,9,7.1047,50.54676
+BR-DE-032229,"L 084, ÜFG. L84/B267 U. DB/ÜFG. L84/B267 U. DB",DEB12,Bad Neuenahr,L84,B 267,1976,100.2,14.5,prestressed concrete,,2.4,2023,V,16,0,9,7.11376,50.5488
+BR-DE-032230,"B 267, Alter Brückensteg/Alter Brückensteg",DEB12,Reimerzhoven,,,2011,13.6,3.0,stone,restriction for heavy traffic,1.3,2020,,0,0,9,7.00322,50.5197
+BR-DE-032231,"B 266, UFG. SCHWERTSTALWEG/UFG. SCHWERSTTALWEG - FR Ahrweiler (Nord)",DEB12,Bad Neuenahr,B266,G,1981,23.9,15.3,prestressed concrete,,2.3,2021,III,14,0,9,7.14862,50.54856
+BR-DE-032232,"B 266, APOLLINARISBRÜCKE/Brücke, Fahrtrichtung Bad Neuenahr",DEB12,Bad Neuenahr,B266,L 80,1985,216.9,15.8,prestressed concrete,,2.4,2021,II,3,0,9,7.15226,50.54702
+BR-DE-032233,"B 266, AHRBRÜCKE/AHRBRÜCKE",DEB12,Bad Neuenahr,B266,WiWeg.,1982,174.9,13.4,prestressed concrete,,2.5,2023,III,5,0,9,7.16104,50.54541
+BR-DE-032234,"B 266, UFG. HEPPINGER-STRASSE/UFG. HEPPINGER-STR.",DEB12,Heppingen,B266,G,1980,30.0,13.5,prestressed concrete,restriction for heavy traffic,4.0,2021,III,6,0,9,7.1655,50.54628
+BR-DE-032235,"B 267, Ahrradweg bei Reimerzhoven/Aufständerung im Hangwald",DEB12,Reimerzhoven,,,2014,93.2,2.5,steel,,2.0,2020,,0,0,9,7.00276,50.51979
+BR-DE-032236,"AS. GRAFSCHAFT,L83",DEB12,Gelsdorf,A565,L 83,1970,22.3,13.8,prestressed concrete,,2.8,2025,III,9,0,9,7.0262,50.58514
+BR-DE-032237,"B 257, Wwufg. bei Gelsdorf/UFG. WW.",DEB12,Gelsdorf,B257,WiWeg.,1970,8.4,15.4,reinforced concrete,,2.0,2021,II,0,0,9,7.02831,50.58004
+BR-DE-032238,"B 267, SCHUTZBAUWERK RÖMERBAD/Römerbad Überbauung",DEB12,Ahrweiler,B267,,1979,10.8,11.5,reinforced concrete,,2.0,2021,II,0,0,9,7.10409,50.54683
+BR-DE-032239,"B 257, Brücke Industriegebiet Gelsdorf/BR. INDUSTG. GELSDRF",DEB12,Gelsdorf,B257,G,1985,12.1,19.5,reinforced concrete,,2.2,2021,II,1,0,9,7.02782,50.57214
+BR-DE-032240,"B 009, VINXTBACHBRÜCKE/VINXTBACHBR. B9",DEB12,Rheineck,B9,G+R,1940,10.4,7.6,stone,,2.3,2020,II,6,0,9,7.31134,50.50032
+BR-DE-032241,"B 009, FUSSG. UFG. BAD BREISIG/FUSSG. UFG. BREISIG",DEB12,Bad Breisig,B9,G+R,1960,3.9,13.5,reinforced concrete,,1.0,2020,II,19,2,9,7.29835,50.50991
+BR-DE-032242,"B 009, UFG. DB BAD BREISIG/UFG. DB BAD BREISIG",DEB12,zwischen Sinzig und Bad Breisig,B9,,1957,27.0,19.5,reinforced concrete,,3.0,2021,III,5,0,9,7.27777,50.52776
+BR-DE-032243,"B 009, FUSSG. UFG. SINZIG/FUSSG. UFG. SINZIG",DEB12,Sinzig,B9,G+R,1971,4.2,10.2,reinforced concrete,,2.0,2020,III,1,0,9,7.27426,50.52965
+BR-DE-032244,"B 009, ÜFG. INDUSTRIESTR./ÜFG. INDUSTRIESTR.",DEB12,Sinzig,B9,B 9,1971,34.8,9.1,prestressed concrete,,2.2,2020,IV,1,0,9,7.26861,50.53428
+BR-DE-032245,"B 009, Ufg SANDKAULERWEG/Ufg. Sandkaulerweg",DEB12,Sinzig,B9,L 82,1967,16.0,15.3,reinforced concrete,,2.3,2020,III,9,0,9,7.26015,50.54325
+BR-DE-032246,"B 009, Ahrbrücke/Ahrbrücke, Fahrtrichtung Bonn",DEB12,Sinzig,B9,WiWeg.,2022,102.2,10.0,reinforced concrete,,2.3,2025,II,2,0,9,7.25353,50.55213
+BR-DE-032247,"B 009, HOCHSTRASSE SINZIG/HOCHSTRASSE SINZIG, Fahrtrichtung Bonn",DEB12,Sinzig,B9,G,1967,609.8,9.5,prestressed concrete,,2.3,2022,I,6,0,9,7.2568,50.54772
+BR-DE-032248,"B 009, ÜFG. ZUFAHRT SÜD/ÜFG. ZUF. B9,SÜD",DEB12,Sinzig,B9,B 9,1967,52.0,15.2,prestressed concrete,,2.4,2020,II,2,0,9,7.24903,50.55577
+BR-DE-032249,"B 266, ÜFG. B266/L82/ÜFG. B 266 / L 82, - Bad Bodendorf",DEB12,Ahrweiler,B266,L 82,1966,14.0,11.8,reinforced concrete,,2.3,2020,III,18,0,9,7.24388,50.55544
+BR-DE-032250,"B 266, ÜFG. B266/DB/ÜFG. B266/DB",DEB12,Kripp,B266,WiWeg.,1967,38.7,11.5,prestressed concrete,,3.0,2020,II,0,0,9,7.25129,50.55663
+BR-DE-032251,"B 009, ÜFG. ZUFAHRT NORD/ÜFG. ZUF. B9,NORD",DEB12,Sinzig,B9,B 9,1967,54.2,15.2,prestressed concrete,,2.4,2020,II,1,0,9,7.24793,50.55684
+BR-DE-032252,"B 009, ÜFG der L 082/ÜFG der L 082 über die B 009",DEB12,Sinzig,L82,B 9,2010,29.3,11.5,composite steel and concrete,,1.8,2021,I,0,0,9,7.24591,50.56073
+BR-DE-032253,"B 009, ARSBRÜCKE/ARSBRÜCKE",DEB12,Remagen,B9,,1969,9.9,13.1,reinforced concrete,,1.9,2020,II,6,0,9,7.20958,50.59011
+BR-DE-032254,"B 009, Fußgängerunterführung Remagen Nord/Fußgängerunterführung Remagen Nord",DEB12,Remagen,B9,G+R,1992,6.3,17.5,reinforced concrete,,1.8,2020,II,7,0,9,7.22635,50.5786
+BR-DE-032255,"B 266, Armco OD. Lohrsdorf/BR. LOHRSDORF",DEB12,Lohrsdorf,B266,,1924,3.8,7.6,steel,,2.1,2021,II,12,0,9,7.188,50.55065
+BR-DE-032256,UF HWW(A604)/UFG. HWW.,DEB12,Heimersheim,A61,G,1974,7.7,48.0,reinforced concrete,,2.2,2019,III,1,0,9,7.16934,50.53845
+BR-DE-032257,UEF Hauptwirtschaftsweg (A61)/Überführung,DEB12,"Bad Neuenahr-Ahrweiler, OT Heimersheim",,A 61,1974,46.1,6.0,prestressed concrete,,2.5,2019,III,7,0,9,7.17974,50.53159
+BR-DE-032258,"AD Sinzig-UEF A571/TBW 1, FaRi Köln",DEB12,Sinzig-Löhndorf,A571,A 61,1975,50.0,11.8,prestressed concrete,,2.8,2020,II,3,0,9,7.18638,50.52785
+BR-DE-032259,UF WW/Gemeinde/Unterführung WW/Gemeinde,DEB12,Löhndorf,A61,WiWeg.,1974,10.1,67.9,reinforced concrete,,2.0,2019,III,4,0,9,7.18974,50.52543
+BR-DE-032260,UF WW (A61)/UF WW FaRi Koblenz,DEB12,Waldorf,A61,A 0,1973,9.0,15.0,reinforced concrete,,2.3,2020,III,1,0,9,7.21992,50.50671
+BR-DE-032261,UF HWW(A61)/Teilbauwerk 1,DEB12,Waldorf,A61,WiWeg.,1973,8.0,15.0,reinforced concrete,,2.4,2020,III,1,0,9,7.22506,50.49962
+BR-DE-032262,UF Hauptwirtschaftsweg m. Stützw.(A 61)/Teilbauwerk A,DEB12,Sinzig-Löhndorf,A61,WiWeg.,1973,8.3,45.4,reinforced concrete,,2.0,2020,III,1,0,9,7.20708,50.51294
+BR-DE-032263,"B 009, FUSSG. UFG. BREISIG/FUSSG. UFG. BREISIG",DEB12,Bad Breisig,B9,G+R,1979,3.3,16.2,reinforced concrete,,2.0,2020,II,12,0,9,7.30145,50.50734
+BR-DE-032264,UEF HWW(A61)/Überführung,DEB12,Sinzig-Löhndorf,,A 61,1975,49.8,5.3,prestressed concrete,,2.0,2019,III,4,1,9,7.19725,50.51899
+BR-DE-032265,UF L86(A61)/Teilbauwerk 1,DEB12,Sinzig-Franken,A61,L 86,1974,16.0,15.5,prestressed concrete,,2.8,2020,III,2,0,9,7.21457,50.50956
+BR-DE-032266,UF HWW(KO573)/UFG. HWW.,DEB12,Ehlingen,A571,G,1974,7.7,34.5,reinforced concrete,,2.3,2020,III,0,0,9,7.19734,50.54566
+BR-DE-032267,"Zubringer Löhndorf-UF K44-Autobahnbrücke Ehlingen/FR A61, AD Sinzig",DEB12,Heimersheim,A571,K 44,1975,141.0,13.5,prestressed concrete,,3.4,2025,II,2,0,9,7.19694,50.54376
+BR-DE-032268,UF HWW(KO575)/UFG. HWW.,DEB12,Löhndorf,A571,G,1974,7.6,29.4,reinforced concrete,,2.3,2020,III,0,0,9,7.19489,50.5358
+BR-DE-032269,UEF Ast-As Löhnsdorf,DEB12,Löhndorf,A571,A 571,1975,80.0,10.0,prestressed concrete,,3.0,2020,II,0,0,9,7.19424,50.53396
+BR-DE-032270,UF WW(KO577)/UFG. WW.,DEB12,Löhndorf,A571,G,1974,6.1,15.9,reinforced concrete,,1.8,2020,III,5,0,9,7.19653,50.53381
+BR-DE-032271,UF HWW(KO578)/UFG. HWW.,DEB12,Löhndorf,A571,G,1974,8.0,31.0,reinforced concrete,,2.5,2020,III,0,0,9,7.19125,50.53151
+BR-DE-032272,"B 009, Fußgängerbrücke am Krankenhaus/Fußgängerbrücke",DEB12,Remagen,,B 9,1999,39.5,1.5,steel,,1.7,2020,,17,0,9,7.23341,50.57437
+BR-DE-032273,"B 009, Wwufg (Grüner Weg) bei Sinzig/Brücke Grüner Weg",DEB12,Sinzig,B9,G,1963,8.2,43.6,reinforced concrete,,2.3,2020,III,2,0,9,7.25224,50.55334
+BR-DE-032274,"B 266, Ufg. DB Bad Bodendorf/Ufg. DB Bad Bodendorf",DEB12,Bad Bodendorf,B266,WiWeg.,1968,79.0,11.5,prestressed concrete,,2.7,2023,I,1,0,9,7.20082,50.55563
+BR-DE-032275,"B 266, MÜHLBACHBRÜCKE/MÜHLBACHBR.",DEB12,Heimersheim,B266,,1978,5.7,51.8,reinforced concrete,,2.0,2020,III,2,0,9,7.16712,50.54664
+BR-DE-032276,"B 009, ÜFG. WW. SINZIG/ÜFG. WW. SINZIG",DEB12,Bad Breisig,,B 9,1976,39.5,9.0,prestressed concrete,,2.7,2020,III,1,1,9,7.28296,50.52499
+BR-DE-032277,"B 266, ÜFG. B266/ÜFG. B 266",DEB12,Lohrsdorf,B266,B 266,1976,12.6,10.5,prestressed concrete,,1.9,2020,II,0,0,9,7.18264,50.5479
+BR-DE-032278,"B 266, ÜFG. B266/DB LOHRSDORF/ÜFG. B266 / DB LOHRSDORF",DEB12,Lohrsdorf,B266,,1976,113.5,11.2,prestressed concrete,,2.5,2021,V,0,0,9,7.18331,50.54718
+BR-DE-032279,"B 266, ÜFG. B266, HEIMERSHEIM/ÜFG. B266, HEIMERSHEIM",DEB12,Heimersheim,B266,B 266,1976,34.6,14.8,prestressed concrete,,2.9,2020,II,1,0,9,7.18347,50.54618
+BR-DE-032280,"B 266, MÜHLBACHBR. LOHRSDORF/MÜHLBACHBR. LOHRSDORF",DEB12,Heimersheim,B266,,1975,5.2,15.0,reinforced concrete,,2.0,2020,III,0,0,9,7.18462,50.54609
+BR-DE-032281,"B 009, ANSCHL. REMAGEN SÜD/ANSCHL. REMAGEN SÜD",DEB12,Remagen,L82,B 9,1988,25.5,11.5,prestressed concrete,,2.2,2020,I,4,0,9,7.24241,50.56708
+BR-DE-032282,"B 257, BR. Z. LINDENWIRTIN/BR. Z. LINDENWIRTIN",DEB12,Leimbach,B257,,1951,9.5,9.8,reinforced concrete,,2.8,2022,II,1,0,9,6.92681,50.40418
+BR-DE-032283,"B 257, ARMCO Birnsbachmühle/ARMCO-Durchlass",DEB12,Leimbach,B257,,1963,3.6,20.1,steel,,2.7,2022,II,3,0,9,6.92998,50.41414
+BR-DE-032284,"B 257, Umgeh. Hönningen, BW 5/Schulstraßenbrücke",DEB12,Hönningen,,B 257,2001,23.6,7.5,prestressed concrete,,2.0,2022,I,1,0,9,6.9494,50.47151
+BR-DE-032285,"B 257, Umgeh. Hönningen, BW 10/Wirtschaftswegeunterführung",DEB12,Hönnigen,B257,WiWeg.,2002,10.1,11.0,reinforced concrete,,1.0,2022,II,0,0,9,6.95792,50.47421
+BR-DE-032286,"B 257, Umgeh. Hönningen, BW 8/Unterführung Schulstraße",DEB12,Hönningen,B257,G,2002,6.2,11.0,reinforced concrete,,1.2,2022,II,0,0,9,6.95194,50.47388
+BR-DE-032287,"B 257, Brücke Kappellenstraße/Untenliegend Bundesstraße, Feld 2",DEB12,Hönningen,,B 257,1900,23.2,6.3,reinforced concrete,,2.7,2022,II,1,0,9,6.94947,50.47099
+BR-DE-032288,"B 257, KESSELINGERBACHBRÜCKE/Kesselingerbachbrücke in Ahrbrück",DEB12,Ahrbrück,B257,,2007,6.8,14.8,reinforced concrete,restriction for heavy traffic,2.0,2024,I,5,0,9,6.97357,50.48601
+BR-DE-032289,"B 412, PLATTENDURCHLASS/PLATTENDURCHLASS",DEB12,Kempenich,B412,,1987,2.8,42.0,reinforced concrete,,2.5,2023,II,3,0,9,7.12383,50.4234
+BR-DE-032290,"B 412, ÜFG. B412/L83/ÜFG. B412/L83",DEB12,Kempenich,B412,L 83,1987,23.6,11.5,prestressed concrete,,2.2,2023,II,2,1,9,7.12364,50.42399
+BR-DE-032291,"B 412, ÜFG. WW./ÜFG. WW.",DEB12,Kempenich,,B 412,1988,25.6,4.5,prestressed concrete,,2.3,2022,,0,0,9,7.12716,50.42174
+BR-DE-032292,"B 412, UFG. HWW./UFG. HWW.",DEB12,Kempenich,B412,G,1980,8.4,12.0,reinforced concrete,,2.3,2023,II,0,0,9,7.13595,50.41627
+BR-DE-032293,"B 412, Wwufg. bei Weibern/Wwufg.",DEB12,Weibern,B412,WiWeg.,1980,8.4,12.0,reinforced concrete,,2.5,2023,II,0,0,9,7.14496,50.41439
+BR-DE-032294,"B 412, UFG. WW. KEMPENICH/UFG. WW. B412 KEMPENICH",DEB12,Kempenich,B412,Gehweg,1985,9.2,30.9,reinforced concrete,,2.1,2023,II,0,0,9,7.15556,50.41669
+BR-DE-032295,"B 412, ÜFG. B412/AST B412/ÜFG. B412/AST B412",DEB12,Kempenich,B412,B 412 (Ast),1985,10.8,16.2,reinforced concrete,,1.6,2022,II,3,0,9,7.16488,50.41872
+BR-DE-032296,"B 412, BR. JÄGERHEIM/Brücke Jägerheim",DEB12,Burgbrohl,B412,,1904,9.2,6.4,stone,,2.2,2023,II,3,0,9,7.2972,50.45819
+BR-DE-032297,"B 009, BROHLBACHBRÜCKE/Brohlbachbrücke, Fahrtrichtung Bonn",DEB12,Brohl / Rhein,B9,G+R,1964,15.4,18.0,reinforced concrete,,2.2,2022,III,2,0,9,7.33103,50.48398
+BR-DE-032298,UF HWW(A615)/UFG. HWW.,DEB12,Waldorf,A61,WiWeg.,1973,8.0,64.4,steel,,1.7,2020,III,1,0,9,7.21988,50.48085
+BR-DE-032299,UF HWW (A 61)/Unterführung,DEB12,Niederzissen (nördl. T. & R. Brohltal),A61,WiWeg.,1973,8.0,65.8,steel,,2.3,2020,III,8,0,9,7.22658,50.44387
+BR-DE-032300,UEF Hauptwirtschaftsweg (A61)/Überführung,DEB12,Niederzissen,,A 61,1973,47.6,5.8,prestressed concrete,,2.3,2020,III,1,1,9,7.23218,50.45378
+BR-DE-032301,Vinxtbachtalbrücke(A613)/Vinxbachtal; FR Krefeld,DEB12,Waldorf,A61,L 87,1975,695.4,15.4,prestressed concrete,,2.4,2020,V,1,0,9,7.2184,50.48666
+BR-DE-032302,UF Brohl-Brohltalbrücke(A619)/Brohltalbrücke Überbau Ost,DEB12,Niederzissen,A61,B 412,1975,603.3,15.2,prestressed concrete,,2.5,2020,II,1,0,9,7.23389,50.46288
+BR-DE-032303,UF L114(A624)/Unterführung der L 114; Fahrtrichtung Köln,DEB12,Wehr,A61,L 114,1975,64.7,18.7,prestressed concrete,,3.0,2020,V,5,0,9,7.22857,50.42532
+BR-DE-032304,UF Hauptwirtschaftsweg (A 61)/Tbw. 1 (A61-Ost),DEB12,Wehr (nördl. AS Wehr),A61,WiWeg.,1973,7.4,20.6,reinforced concrete,,2.7,2020,III,5,0,9,7.23546,50.41322
+BR-DE-032305,AS Wehr - UEF B412/UEF B412,DEB12,Maria Laach,B412,A 61,1974,51.9,15.3,prestressed concrete,,2.2,2020,II,0,0,9,7.23689,50.40887
+BR-DE-032306,UEF WW,DEB12,südlich T&R Brohltal,,A 61,1974,46.8,5.5,prestressed concrete,,2.2,2020,III,1,0,9,7.22432,50.4384
+BR-DE-032307,UEF WW,DEB12,Niederzissen,,A 61,1974,46.8,5.5,prestressed concrete,,2.5,2020,III,0,0,9,7.23004,50.44982
+BR-DE-032308,"AS Niederzissen-UEF L82/AS. NIEDERZISSEN,L82",DEB12,Niederzissen,A61,A 61,1975,51.3,12.0,prestressed concrete,,3.0,2020,II,0,0,9,7.23209,50.46773
+BR-DE-032309,UEF L82,DEB12,Niederzissen,L82,A 61,1975,95.0,11.0,prestressed concrete,,3.0,2020,II,3,0,9,7.22596,50.4746
+BR-DE-032310,"B 412, ÜFG. L82/B412/ÜFG. L82/B412",DEB12,Andernach,L82,A 61,1974,31.0,14.5,prestressed concrete,,3.2,2022,II,7,0,9,7.23493,50.40812
+BR-DE-032311,"B 412, ÜFG. HWW./ÜFG. HWW.",DEB12,Wehr,,B 412,1979,20.8,6.0,prestressed concrete,,2.0,2022,,1,0,9,7.17195,50.4189
+BR-DE-032312,"B 412, ÜFG. B412/L114/ÜFG. B412/L114",DEB12,Wehr,B412,L 114,1978,48.5,12.0,prestressed concrete,,2.3,2023,II,1,0,9,7.18637,50.41666
+BR-DE-032313,"B 412, TALBRÜCKE WEHR/TALBRÜCKE WEHR",DEB12,Wehr,B412,,1976,382.0,12.0,prestressed concrete,,2.3,2023,I,1,0,9,7.19684,50.4117
+BR-DE-032314,"B 412, Wwüfg. bei Wehr/ÜFG. WW.",DEB12,Wehr,,B 412,1978,51.3,6.0,prestressed concrete,,1.9,2021,,0,0,9,7.20228,50.4089
+BR-DE-032315,"B 412, Ufg. B412 u. BROHLTALBAHN/UFG. B412+BROHLTALB",DEB12,Niederzissen,B412,B 412,1980,48.5,11.8,prestressed concrete,,2.4,2023,II,8,0,9,7.24297,50.4628
+BR-DE-032316,"B 412, ÜFG. K65/B412/ÜFG. K65/B412",DEB12,Wehr,K65,B 412,1979,47.0,10.0,prestressed concrete,,2.8,2022,I,2,0,9,7.17855,50.41843
+BR-DE-032317,"B 412, BRÜCKE SCHEPPENBURG/BR. SCHEPPENBURG",DEB12,Brohl / Rhein,B412,,1989,17.2,11.8,prestressed concrete,,2.2,2022,II,1,0,9,7.30841,50.46586
+BR-DE-032318,"B 412, BROHLBACHBRÜCKE GASTHAUS MÜHLE/BROHLB. BR. GASTH. MÜ",DEB12,Brohl / Rhein,B412,,1989,9.3,30.1,reinforced concrete,,2.1,2022,II,2,0,9,7.32031,50.4764
+BR-DE-032319,"B 009, BR. AM HAFEN BROHL/Fußgängerunterführung",DEB12,Brohl / Rhein,B9,Gehweg,1963,3.4,14.0,reinforced concrete,,2.5,2022,II,2,0,9,7.32756,50.48714
+BR-DE-032320,"B 412, Anschluß Brohl-Lützing/Brücke über DB und B9, Hauptbauwerk",DEB12,Brohl-Lützing,B412,B 9,2003,167.2,11.0,prestressed concrete,,2.7,2020,II,5,0,9,7.3317,50.48354
+BR-DE-032321,"B 258, SERRESBACHDURCHLASS/SERRESBACHDURCHL.",DEB12,Bei Dorsel,B258,,1968,3.5,9.8,reinforced concrete,,1.8,2023,II,0,0,9,6.80947,50.3834
+BR-DE-032322,"B 258, AHRBRÜCKE UMGEH. MÜSCH/AHRB. BR. UMG. MÜSCH",DEB12,Müsch,B258,,1964,43.9,11.5,prestressed concrete,,2.3,2023,II,5,0,9,6.8272,50.38553
+BR-DE-032323,"B 257, ARMCO Müllenbach/ARMCO-Durchlass",DEB12,Müllenbach,B257,,1900,2.7,10.9,steel,,2.7,2023,II,3,0,9,6.91756,50.32067
+BR-DE-032324,"B 258, BR. POTSDAMER PLATZ/BR. POTSDAMER PLATZ",DEB12,zwischen Quiddelbach und Müllenbach,B258,B 257,1971,78.0,11.5,prestressed concrete,,3.0,2023,III,13,0,9,6.92115,50.33534
+BR-DE-032325,"B 257, BR. HARDTSTR./BR. HARDTSTR. Z. B257",DEB12,Breidscheid,B257,,1989,6.4,8.6,reinforced concrete,,2.5,2023,II,0,0,9,6.95158,50.3749
+BR-DE-032326,"B 257, ARMCO Leimbach-Adenau/ARMCO-Durchlass",DEB12,Leimbach,B257,,1966,4.0,15.5,steel,,1.8,2023,II,2,0,9,6.91896,50.3932
+BR-DE-032327,"B 258, TRIERBACHBR. WIRFT/TRIERBACHBR. WIRFT",DEB12,Wirft,B258,,1937,15.1,10.2,stone,,2.2,2023,II,17,0,9,6.83851,50.37075
+BR-DE-032328,"B 258, TRIERBACHBR. MÜSCH/TRIERBACHBR. MÜSCH",DEB12,Kirmutscheid,B258,,1937,14.8,10.4,stone,,2.9,2023,IV,1,0,9,6.83771,50.37215
+BR-DE-032329,"B 257, BR. BREIDSCHEID/BR BREIDSCHEID 257",DEB12,Breidscheid,B257,,1994,10.7,9.6,reinforced concrete,,2.0,2023,II,1,0,9,6.9493,50.3775
+BR-DE-032330,"L 093, ARMCO Meuspath/ARMCO-Durchlass, B 258",DEB12,Meuspath,B258,K 20,1974,9.4,17.5,steel,,2.6,2020,II,3,0,9,6.97235,50.34817
+BR-DE-032331,"B 257, LÄNGSÜBG. ADENAU/LÄNGSÜBG. ADENAU",DEB12,Adenau,B257,,1978,3.9,670.9,reinforced concrete,,2.9,2023,II,8,0,9,6.93713,50.38175
+BR-DE-032332,"B 257, BRUECKE EXBACH/BRUECKE EXBACH",DEB12,Breidscheid,B257,,1993,2.8,11.4,reinforced concrete,,2.2,2023,II,5,0,9,6.94836,50.37884
+BR-DE-032333,TRIERBACH-GRENZBRÜCKE BEI ZERMÜLLEN/BACHBRÜCKE BEI ZERMÜLLEN,DEB12,ZERMÜLLEN,B257,,1984,8.4,11.0,reinforced concrete,,2.0,2022,II,2,0,9,6.90351,50.31329
+BR-DE-032334,"B 258, FUSSG. UFG. NÜRBURGRING/FUSSG. UFG. am Nürburgring",DEB12,Nürburg,B258,G+R,1984,6.0,22.2,reinforced concrete,,2.0,2023,II,3,0,9,6.95304,50.33748
+BR-DE-032335,"B 258, ANTONIUSBRÜCKE/ANTONIUSBRÜCKE",DEB12,Ahrweiler,,B 258,1984,23.4,5.9,prestressed concrete,,2.2,2023,III,2,0,9,6.96037,50.34335
+BR-DE-032336,"B 258, Fussg. Br. Eifeldorf/Fußgängerbrücke Eifeldorf (KVP 1)",DEB12,Nürburgring,,B 258,2009,26.9,5.3,prestressed concrete,,2.2,2022,,6,0,9,6.94493,50.332
+BR-DE-032337,"B 258, Fussg. Br. Welcome Center/Fuß-br. Welcome-Center (KVP 2)",DEB12,Nürburgring,,B 258,2009,40.2,5.1,reinforced concrete,,2.3,2022,,12,0,9,6.94785,50.33384
+BR-DE-032338,B 62 UFG. WW. NDR. GÜDELN/UFG. WW. NDR. GÜDELN,DEB13,Niedergüdeln,B62,WiWeg.,1979,3.8,15.4,reinforced concrete,,2.0,2020,II,1,0,9,7.8012,50.80189
+BR-DE-032339,B 62 DB-UFG. B. FREUSBURG/DB-UFG. B. FREUSBURG,DEB13,Euteneuen,B62,,1959,28.2,14.2,reinforced concrete,,2.3,2020,II,0,0,9,7.91238,50.8205
+BR-DE-032340,B 62 ÜFG Sportplatz Kirchen/ÜFG Sportplatz Kirchen,DEB13,Kirchen,,B 62,2015,15.4,1.6,prestressed concrete,,1.0,2020,,3,0,9,7.88132,50.79986
+BR-DE-032341,B 62 ÜFG. GEM. STR. KIRCHN/ÜFG. GEM. STR. KIRCHN,DEB13,Kirchen,,B 62,1973,34.8,8.2,prestressed concrete,,2.5,2020,III,8,0,9,7.87967,50.80752
+BR-DE-032342,B 62 SIEGBR. KIRCHEN/Siegbrücke,DEB13,Kirchen,B62,L 280,1975,107.7,12.0,prestressed concrete,,1.8,2022,III,12,0,9,7.87866,50.80915
+BR-DE-032343,B 62 Fussgängerbrücke Kirchen/Fussgängerbrücke Kirchen,DEB13,Kirchen,,B 62,2013,70.2,3.0,prestressed concrete,restriction for heavy traffic,2.0,2024,,15,0,9,7.8837,50.80469
+BR-DE-032344,B 8 BACHBR. B. HASSELBACH/MEHRBACHBRÜCKE,DEB13,Hasselbach,B8,,1925,4.0,11.1,steel,,2.2,2023,II,0,0,9,7.5341,50.71044
+BR-DE-032345,B 256 SÖRTHERBR. MAMMELZN/SÖRTHERBR. MAMMELZN,DEB13,Mammelzen,B256,,1974,3.8,20.7,steel,,2.0,2023,II,1,0,9,7.66257,50.70004
+BR-DE-032346,B 62 BACHBR. B. SIEGENTHL/BACHBR. B. SIEGENTHL,DEB13,Siegenthal,B62,,1843,3.2,10.2,stone,,2.5,2020,II,2,0,9,7.76423,50.78887
+BR-DE-032347,B 62 Siegbrücke Wissen/Siegbrücke Wissen,DEB13,Wissen,B62,,2014,78.0,11.5,prestressed concrete,,2.0,2019,I,8,0,9,7.74358,50.78124
+BR-DE-032348,B 62 ÜFG. B62 VOR WISSEN/ÜFG. B62 VOR WISSEN,DEB13,Nisterbrück,K133,B 62,1987,33.1,11.0,prestressed concrete,,1.9,2020,I,5,0,9,7.71472,50.77486
+BR-DE-032349,B 62 SIEGBRÜCKE B. WISSEN/,DEB13,Wissen,B62,,1988,151.3,11.5,prestressed concrete,,2.7,2021,II,3,0,9,7.71509,50.77644
+BR-DE-032350,B 62 SIEGBRÜCKE WISSEN/,DEB13,Wissen,B62,,1987,100.5,12.2,prestressed concrete,,2.3,2021,II,1,0,9,7.71961,50.77893
+BR-DE-032351,B 62 ÜFG. BR. BLÄHAUSSTRASSE/neuer Teil,DEB13,Wissen,,B 62,1987,15.8,9.0,prestressed concrete,,2.4,2020,I,0,0,9,7.72166,50.77974
+BR-DE-032352,B 62 FUßG-UFG. WESTSTR./FGU. WESTSTR. WISSEN,DEB13,Wissen,B62,G+R,1989,4.0,14.0,reinforced concrete,restriction for heavy traffic,1.8,2020,II,11,0,9,7.7273,50.78138
+BR-DE-032353,B 62 BACHBR. B. ÖTTERSHGN/BACHBR. B. ÖTTERSHSN,DEB13,Öttershagen,B62,,1980,3.1,4.8,reinforced concrete,,1.8,2020,II,3,0,9,7.71465,50.77144
+BR-DE-032354,B 62 Brücke ü. d. Nister/Nisterbrücke bei Nisterbrück,DEB13,Nisterbrück,B62,,2003,80.0,11.0,prestressed concrete,,2.4,2021,II,2,0,9,7.71547,50.7736
+BR-DE-032355,B 62 Kreuzungsbauwerk Knoten Roth/Kreuzungsbauwerk Knoten Roth,DEB13,Roth,B62,B 256,1987,23.5,11.5,prestressed concrete,,2.2,2020,II,4,1,9,7.70448,50.7631
+BR-DE-032356,B 62 Fussgängerüberführung/Fussgängerüberführung bei Roth,DEB13,Roth,,B 62,2009,20.2,1.5,prestressed concrete,,1.8,2021,,11,0,9,7.70352,50.76595
+BR-DE-032357,B62 Fussgängerüberführung Öttershagen/Fussgängerüberführung Öttershagen,DEB13,Öttershagen,,B 62,2020,27.9,1.6,prestressed concrete,,1.8,2025,,19,0,9,7.71469,50.76974
+BR-DE-032358,B 62 FUSSWEGUFG. STRUTHOF/Fußwegufg. Strudthof,DEB13,BETZDORF,B62,G+R,1992,5.6,11.7,reinforced concrete,,2.1,2020,II,5,0,9,7.87771,50.79423
+BR-DE-032359,B 62 SIEGBR. BETZDORF/SIEGBR. BETZDORF,DEB13,Betzdorf,B62,G,1976,81.7,9.8,prestressed concrete,,2.7,2024,II,3,0,9,7.8752,50.79025
+BR-DE-032360,B 62 UFG. PARKPL./UFG. PARKPL.,DEB13,Betzdorf,B62,G,1982,6.0,14.8,reinforced concrete,,2.1,2020,II,10,0,9,7.87451,50.78868
+BR-DE-032361,B 8 QUENGELBBR. ALTENK./QUENGELBBR. ALTENK.,DEB13,Altenkirchen,B8,,1957,12.0,15.5,reinforced concrete,,2.9,2020,II,29,0,9,7.64247,50.6864
+BR-DE-032362,B 256 WIEDBR. AN EM. L269/Wiedbr. Bruchermühle,DEB13,Oberlahr,B256,,1852,27.2,10.8,stone,,2.0,2024,I,6,0,9,7.5332,50.62342
+BR-DE-032363,B 8 BACHBR. OBERÖLFEN/BACHBR. OBERÖLFEN,DEB13,Oberölfen,B8,,1986,2.8,32.8,reinforced concrete,,2.0,2020,III,2,0,9,7.61202,50.69528
+BR-DE-032364,B 8 WWUFG B. HELMENZEN/WWUFG B. HELMENZEN,DEB13,Helmenzen,B8,WiWeg.,1996,7.7,15.0,reinforced concrete,,2.1,2020,II,0,0,9,7.61439,50.69223
+BR-DE-032365,B 256 Bachbrücke b. Einm. K12/Ölferbachbrücke,DEB13,Schöneberg,B256,,2007,4.0,11.6,reinforced concrete,,1.8,2024,I,6,0,9,7.60363,50.66881
+BR-DE-032366,B 8 Wiedbrücke Michelbach/Wiedbrücke Michelbach,DEB13,Michelbach,B8,,1998,19.5,12.5,prestressed concrete,,2.3,2020,II,0,0,9,7.66252,50.68218
+BR-DE-032367,B 8 BACHBR. I. ALTENKRCH/BACHBR. I. ALTENKRCH,DEB13,Michelbach,B8,,1976,3.5,19.3,reinforced concrete,,2.5,2020,II,0,0,9,7.66198,50.68247
+BR-DE-032368,B 256 BR. ANSCHL. LEUZBACH/BR. ANSCHL. LEUZBACH,DEB13,Leuzbach bei Altenkirchen (Westerwald),B256,B 256 (Ast),1978,12.4,16.3,reinforced concrete,,2.3,2020,II,3,0,9,7.61654,50.67766
+BR-DE-032369,B 256 UFG. WW. B. LEUZBACH/UFG. WW. B. LEUZBACH,DEB13,Leuzbach bei Altenkirchen (Westerwald),B256,WiWeg.,1978,7.8,17.0,reinforced concrete,,1.9,2020,II,2,0,9,7.62305,50.68273
+BR-DE-032370,B 256 ÜFG. WW. ZW. AK-HELM./ÜFG. WW. ZW. AK-HELM.,DEB13,Helmenzen,,B 256,1978,23.4,4.5,prestressed concrete,,2.0,2020,,0,0,9,7.62557,50.68642
+BR-DE-032371,B 8 / B 256 ÜFG. B8/B256/ÜFG. B8/B256,DEB13,Altenkirchen (Westerwald),B8,B 256,1976,22.5,15.5,prestressed concrete,,2.5,2020,II,16,0,9,7.62722,50.689
+BR-DE-032372,B 256 DRIESCHERW. BR./DRIESCHERW. BR.,DEB13,Altenkirchen (Westerwald),B256,G,1976,10.5,13.6,reinforced concrete,,2.3,2020,II,0,0,9,7.63296,50.69192
+BR-DE-032373,B 256 ÜFG. L267/B256/ÜFG. L267/B256,DEB13,Altenkirchen,L267,B 256,1976,23.7,12.0,prestressed concrete,,2.3,2020,II,5,0,9,7.64243,50.69375
+BR-DE-032374,B 256 TALBRÜCKE ERBACH/,DEB13,Altenkirchen,B256,,1978,141.0,13.6,prestressed concrete,,2.5,2024,II,2,0,9,7.64415,50.69452
+BR-DE-032375,B 256 TALBRÜCKE LEHWIESE/,DEB13,Altenkirchen,B256,,1978,335.0,13.6,prestressed concrete,,2.5,2024,IV,0,0,9,7.65124,50.69634
+BR-DE-032376,B 256 BR. ANSCHL. ALTENK./BR. ANSCHL. ALTENK.,DEB13,Altenkirchen (Westerwald),B256,B 256,1978,17.2,19.0,prestressed concrete,,2.5,2020,II,7,0,9,7.65517,50.69588
+BR-DE-032377,B 414 ÜFG. ZW. ALTK-EM. K36/,DEB13,Altenkirchen,,B 414,1978,25.8,4.5,prestressed concrete,,2.0,2020,,0,0,9,7.65914,50.69504
+BR-DE-032378,B 414 UFG. WW. B. ALTENKN./UFG Wirtschaftsweg bei Altenkirchen,DEB13,Altenkirchen (Westerwald),B414,WiWeg.,2010,6.7,2.9,reinforced concrete,,2.0,2020,II,1,0,9,7.66525,50.69332
+BR-DE-032379,B 256 BIRNBBR. B. OBERNAU/BIRNBACHBR.,DEB13,Obernau,B256,,1972,10.0,14.0,reinforced concrete,,2.3,2020,II,1,0,9,7.57373,50.66762
+BR-DE-032380,B 256 ÜFG. K8/B256/ÜFG. K8/B256,DEB13,Eichen,K8,B 256,1983,24.0,10.5,prestressed concrete,,2.4,2020,I,2,0,9,7.52485,50.63791
+BR-DE-032381,B 8 BR. DAMMWEG/BR. DAMMWEG,DEB13,Altenkirchen,B8,G,1980,11.2,12.6,reinforced concrete,,2.0,2020,II,11,0,9,7.64432,50.68741
+BR-DE-032382,B 8 FWUFG. ALTENKIRCHEN/FWUFG. ALTENKIRCHEN,DEB13,Altenkirchen,B8,G+R,1980,3.7,29.0,reinforced concrete,,2.0,2020,II,10,0,9,7.64471,50.68756
+BR-DE-032383,B 256 UFG. WW. B. FLAMMERSF/UFG. WW. B. FLAMMERSF,DEB13,Flammersfeld,B256,WiWeg.,1982,5.1,35.4,steel,,1.5,2021,II,0,0,9,7.52635,50.63445
+BR-DE-032384,B 8 UFG. WW. OBERÖLFEN/UFG. WW. OBERÖLFEN,DEB13,Oberölfen,B8,WiWeg.,1985,5.8,26.0,steel,,2.0,2021,II,2,0,9,7.61214,50.69522
+BR-DE-032385,B 256 DRIESCHSCHD. BACHBR/DRIESCHSCHD. BACHBR,DEB13,Altenkirchen,B256,,1976,3.0,78.4,reinforced concrete,,2.5,2020,II,0,0,9,7.63398,50.69207
+BR-DE-032386,B 256 Wirtschaftsweg Überführung BW 1/Wirtschftsweg Überführung,DEB13,Schürdt,,B 256,2010,24.9,4.0,prestressed concrete,,1.7,2022,,0,0,9,7.5509,50.66737
+BR-DE-032387,B 256 Schürdt- Obernau WW- Unterführung/WW Unterführung Schürdt - Obernau,DEB13,Schürdt,B256,WiWeg.,2010,6.3,15.5,reinforced concrete,,1.2,2022,I,1,0,9,7.55572,50.66711
+BR-DE-032388,"UF Feldweg bei Krunkel(A03)/Feldwegunterführung bei Krunkel (FR Köln, innen)",DEB13,Krunkel,A3,G,1939,4.9,11.5,reinforced concrete,,2.8,2024,III,8,0,9,7.49872,50.57476
+BR-DE-032389,UEF L270 bei Epgert(A16)/UEF L270 bei Epgert (A16),DEB13,Epgert,L270,A 3,1977,52.7,11.0,prestressed concrete,,2.7,2024,II,4,0,9,7.4897,50.57803
+BR-DE-032390,UEF L270 bei Krunkel(A17)/Überführung der L270 über die A3 bei Krunkel,DEB13,Krunkel,L270,A 3,1977,65.1,11.0,prestressed concrete,,2.9,2024,V,5,0,9,7.50549,50.57343
+BR-DE-032391,TB Pfädchensgraben/TB Pfädchensgraben FR Koblenz,DEB14,Daxweiler,A61,,2018,531.0,17.5,prestressed concrete,,2.0,2022,I,0,0,9,7.71674,49.98024
+BR-DE-032392,UEF Forstweg-Motzenpfad/UEF Motzenpfad,DEB14,Daxweiler,,A 61,2016,42.0,6.5,composite steel and concrete,,2.3,2022,I,1,0,9,7.7255,49.97953
+BR-DE-032393,UF K37/UF K37 FR Köln,DEB14,Daxweiler,A61,K 37,2023,13.6,23.7,reinforced concrete,,2.5,2024,I,5,0,9,7.76081,49.96761
+BR-DE-032394,UF WW,DEB14,Daxweiler,A61,G,2017,7.9,40.3,steel,,1.8,2019,I,0,0,9,7.74715,49.97016
+BR-DE-032395,UF L236/UF L236 - FR Köln,DEB14,Waldlaubersheim,A61,L 236,1963,11.9,16.1,reinforced concrete,,2.3,2020,III,11,0,9,7.82692,49.92509
+BR-DE-032396,UEF WW (A514)/ÜF WW,DEB14,Waldlaubersheim,,A 61,1966,36.0,5.9,prestressed concrete,,2.5,2020,V,5,0,9,7.82088,49.92916
+BR-DE-032397,UF WW(A516)/UF WW,DEB14,Roth,A61,WiWeg.,1964,7.6,28.5,reinforced concrete,,2.0,2020,III,0,0,9,7.80294,49.93966
+BR-DE-032398,UEF WW (A517),DEB14,Roth,,A 61,1966,52.9,8.5,prestressed concrete,,2.8,2020,III,2,0,9,7.79497,49.94342
+BR-DE-032399,AS Stromberg-UEF L214/UEF L214,DEB14,Stromberg,L214,A 61,1964,57.3,14.0,prestressed concrete,,3.0,2020,V,4,0,9,7.79128,49.94872
+BR-DE-032400,UF WW (A519),DEB14,Warmsroth,A61,WiWeg.,1964,6.5,28.5,reinforced concrete,,2.2,2020,III,0,0,9,7.78696,49.95369
+BR-DE-032401,UF WW (A520A),DEB14,Daxweiler,A61,G+R,1968,4.0,39.5,reinforced concrete,,2.8,2020,III,1,0,9,7.7713,49.96014
+BR-DE-032402,UF WW (A520B)/UF WW ARMCO (A520B),DEB14,"Rasthof ""Hunsrück""",A61,Sonstige Straße,1973,3.7,55.2,steel,,2.2,2020,III,5,0,9,7.76895,49.96213
+BR-DE-032403,UEF WW (A521A)/ÜF WW,DEB14,Daxweiler,,A 61,1967,39.2,2.5,prestressed concrete,,2.3,2020,,0,0,9,7.75494,49.96919
+BR-DE-032404,UEF Bergstraße - UEF A61 (A522)/ÜF Bergstraße,DEB14,Daxweiler,,A 61,1967,35.4,7.0,prestressed concrete,,2.9,2020,V,0,0,9,7.75011,49.96982
+BR-DE-032405,Talbrücke Tiefenbach-UF Tiefenbach/TB Tiefenbach (A524),DEB14,Daxweiler,A61,WiWeg.,1967,367.5,28.5,prestressed concrete,,3.0,2018,V,0,0,9,7.73559,49.97368
+BR-DE-032406,Talbrücke Pfädchensgraben(A526)/TB Pfädchensgraben,DEB14,Daxweiler,A61,,1967,531.0,28.5,prestressed concrete,,3.4,2018,V,0,0,9,7.71674,49.98024
+BR-DE-032407,UF K35 (A528),DEB14,Dichtelbach,A61,K 35,1965,14.4,50.2,reinforced concrete,,2.5,2020,III,4,0,9,7.69582,49.99216
+BR-DE-032408,UF K42 (A507)/UF K42 FR Koblenz,DEB14,Dorsheim,A61,K 42,1963,10.0,15.2,reinforced concrete,,2.7,2020,III,2,0,9,7.87265,49.92986
+BR-DE-032409,UF K43 (A508)/UF K43 FR Koblenz,DEB14,Dorsheim,A61,K 43,1963,11.3,15.1,reinforced concrete,,2.2,2020,III,0,0,9,7.8656,49.9282
+BR-DE-032410,UF WW (A509),DEB14,Dorsheim,A61,WiWeg.,1963,5.7,42.5,reinforced concrete,,2.5,2020,III,1,0,9,7.86026,49.9261
+BR-DE-032411,UF WW (A510),DEB14,Dorsheim,A61,WiWeg.,1963,5.8,28.5,reinforced concrete,,2.4,2020,III,1,0,9,7.85349,49.92475
+BR-DE-032412,UEF WW (A511)/ÜF WW,DEB14,Waldlaubersheim,,A 61,1964,32.8,8.0,prestressed concrete,,2.4,2020,V,2,0,9,7.8433,49.92375
+BR-DE-032413,UF WW+Bach/Feldwegunterführung,DEB14,Waldlaubersheim,A61,WiWeg.,1963,9.2,100.0,reinforced concrete,,3.2,2020,V,4,1,9,7.83472,49.92336
+BR-DE-032414,UF Kanal/KANALDURCHLASS,DEB14,Dorsheim,,,1967,2.5,60.0,reinforced concrete,,2.1,2020,III,0,0,9,7.86618,49.92843
+BR-DE-032415,UFG DB/B 48 IN LANGENLONSHEIM/ÜFG DB/B 48 IN LANGELONSHEIM,DEB14,Langenlonsheim,B48,,2008,49.0,12.2,prestressed concrete,,2.2,2022,I,0,0,9,7.90133,49.90995
+BR-DE-032416,ASBACHBR. B. KÖNIGSAU,DEB14,Königsau,B421,,1938,3.3,8.8,reinforced concrete,,2.0,2018,III,1,0,9,7.49015,49.85247
+BR-DE-032417,SIMMERBACHBRÜCKE IN KÖNIGSAU,DEB14,55606 Königsau,B421,,1955,25.0,9.2,reinforced concrete,,2.7,2022,III,1,0,9,7.48762,49.85461
+BR-DE-032418,VORFL. BR. I. KÖNIGSA,DEB14,,B421,,1943,2.3,8.0,reinforced concrete,,2.0,2023,II,1,0,9,7.48728,49.85526
+BR-DE-032419,SIMMERBACHBRÜCKE,DEB14,in Kellenbach,B421,,1981,82.8,11.3,prestressed concrete,,2.2,2023,I,0,0,9,7.493,49.84699
+BR-DE-032420,BACHBRÜCKE B. BRAUWEILER,DEB14,Brauweiler,B421,,1980,3.5,16.7,steel,,1.8,2023,II,0,0,9,7.48184,49.83594
+BR-DE-032421,SIMMERBACHBRÜCKE,DEB14,Simmertal,B41,,1955,24.7,10.0,reinforced concrete,,2.5,2024,III,2,0,9,7.52316,49.80495
+BR-DE-032422,SIMMERBACHBRÜCKE B. SIMMERTAL,DEB14,Simmertal,B421,G,1962,45.8,10.5,reinforced concrete,,2.3,2025,II,2,0,9,7.5118,49.8116
+BR-DE-032423,ETTERBACHBRÜCKE B. WEILER,DEB14,Weiler,B41,,1939,4.5,9.7,reinforced concrete,,2.9,2024,II,0,0,9,7.56452,49.8011
+BR-DE-032424,FELDWEGUNTERF.,DEB14,,B41,WiWeg.,1974,7.5,17.7,steel,,2.2,2024,III,1,0,9,7.7043,49.8134
+BR-DE-032425,ÜFG. WW./B41 BEI STEINHARDT,DEB14,Steinhardt,,B 41,1988,36.2,6.0,prestressed concrete,,1.8,2023,,0,0,9,7.6759,49.80438
+BR-DE-032426,UFG. AS. STEINHARDT,DEB14,Steinhardt,B41,B 41 (Ast),1988,35.2,10.1,prestressed concrete,,2.3,2023,II,0,0,9,7.67952,49.80654
+BR-DE-032427,ÜFG. B41/FUSSW.-BACH B. STEINHARDT/FUSSWEG,DEB14,Steinhardt,B41,G+R,1986,2.9,20.5,reinforced concrete,,2.5,2023,II,2,0,9,7.68385,49.80775
+BR-DE-032428,ÜFG. WW./B41 BEI WEINSHEIM,DEB14,Weinsheim,,B 41,1991,54.4,6.0,prestressed concrete,,1.9,2023,,0,0,9,7.75893,49.82572
+BR-DE-032429,ÜFG. B41/K55 BEI WALDBÖCKELHEIM,DEB14,Waldböckelheim,B41,K 98,2006,20.2,9.8,prestressed concrete,,2.2,2023,I,2,0,9,7.74292,49.82666
+BR-DE-032430,BRÜCKE ÜBER K 53 UMG. WEINSHEIM,DEB14,Weinsheim,B41,K 53,1993,25.0,20.5,prestressed concrete,,2.3,2024,II,0,0,9,7.78019,49.83161
+BR-DE-032431,BRÜCKE Ü. ELLERBACH UMG. WEINSHEIM,DEB14,Weinsheim,B41,WiWeg.,1993,41.4,20.5,reinforced concrete,,2.4,2023,II,0,0,9,7.78758,49.83782
+BR-DE-032432,ÜFG B41/K98 UMG. WEINSHEIM,DEB14,Weinsheim,B41,K 98,1993,27.7,24.2,prestressed concrete,,2.5,2023,II,1,0,9,7.79012,49.83994
+BR-DE-032433,ÜFG. K 52 / B 41 UMG. RÜDESHEIM,DEB14,Rüdesheim / Nahe,K52,B 41,1992,53.2,9.6,prestressed concrete,,2.2,2023,I,1,0,9,7.80351,49.84864
+BR-DE-032434,ÜFG Ww/B41 UMG. RÜDESHEIM,DEB14,Rüdesheim,,B 41,1994,59.3,11.2,prestressed concrete,,2.2,2023,I,5,0,9,7.81176,49.85144
+BR-DE-032435,UFG. KATZENBACH U. WW UMG. RÜDESHEIM,DEB14,Rüdesheim,B41,WiWeg.,1995,24.5,20.5,prestressed concrete,,2.4,2023,II,4,0,9,7.81974,49.85247
+BR-DE-032436,"UFG. L236,GRÄFENBACHBR. BEI HARGESHEIM",DEB14,Rüdesheim,B41,Gemeindestraße,1994,430.0,20.5,prestressed concrete,,2.4,2023,II,1,0,9,7.8272,49.85273
+BR-DE-032437,ÜFG. B 41 BEI ROXHEIM,DEB14,Roxheim,B41,L 236,1994,32.2,27.0,prestressed concrete,,2.3,2023,II,18,0,9,7.81701,49.85227
+BR-DE-032438,UFG WW B 41/UFG WW / B41,DEB14,Waldböckelheim,B41,WiWeg.,2009,6.5,10.4,reinforced concrete,restriction for heavy traffic,1.7,2020,I,0,0,9,7.75893,49.82572
+BR-DE-032439,ÜFG B 41 BEI WALDBÖCKELHEIM/ÜFG B 41 BEI WALDBÖCKWELHEIM,DEB14,Waldböckelheim,L108,B 41,2013,35.1,13.3,prestressed concrete,,2.0,2024,I,3,0,9,7.71947,49.82013
+BR-DE-032440,NAHEBRÜCKE B. EBERNBURG,DEB14,Bad Münster Am Stein,B48,,1950,112.2,10.5,composite steel and concrete,,2.4,2021,V,1,0,9,7.84189,49.80845
+BR-DE-032441,TRIEBW. KANALBR. I. BAD KREUZNACH,DEB14,Bad Kreuznach,B48,,1971,17.4,5.0,reinforced concrete,,2.2,2023,II,4,0,9,7.84884,49.82943
+BR-DE-032442,SALINENBRÜCKE IN KH,DEB14,Bad Kreuznach,B48,,1949,62.0,10.8,reinforced concrete,,2.5,2023,II,8,0,9,7.84794,49.82944
+BR-DE-032443,WILHELMBRÜCKE IN KH,DEB14,Bad Kreuznach,B48,G,2013,61.5,12.2,reinforced concrete,,2.4,2024,II,5,0,9,7.85895,49.8469
+BR-DE-032444,ÜFG B41/DB UMGEH. BAD KREUZNACH,DEB14,Bad Kreuznach,B41,,2009,13.0,14.7,reinforced concrete,restriction for heavy traffic,2.0,2023,II,6,0,9,7.88696,49.86448
+BR-DE-032445,NAHEBRÜCKE MICHELIN BEI KH,DEB14,Bad Kreuznach,B41,,2009,112.3,14.4,prestressed concrete,,2.5,2024,II,2,0,9,7.88806,49.86325
+BR-DE-032446,DB-UFG. B. LANGENLONSHEIM,DEB14,Langenlonsheim,B48,,1940,35.6,11.4,reinforced concrete,,3.0,2022,II,0,0,9,7.90818,49.88976
+BR-DE-032447,GULDENBACHBRÜCKE BEI LANGENLONSHEIM,DEB14,Langenlonsheim,B48,,2025,27.0,12.0,prestressed concrete,,1.0,2025,,2,0,9,7.89852,49.88669
+BR-DE-032448,ÜFG. L 412 ÜBER B 428 BEI HACKENHEIM,DEB14,Hackenheim,L412,B 428,1983,42.9,12.8,prestressed concrete,,2.3,2023,II,10,0,9,7.90698,49.82296
+BR-DE-032449,UFG. WW. UMG. HACKENHEIM,DEB14,Hackenheim,B428,G,1981,8.0,12.0,reinforced concrete,,2.2,2023,II,1,0,9,7.90587,49.82716
+BR-DE-032450,ÜFG B48/DB B. B. MÜNSTER A. ST./EBERNB.,DEB14,Bad Münster a. St.,B48,,1980,96.6,12.8,prestressed concrete,,2.5,2018,I,2,0,9,7.84376,49.81183
+BR-DE-032451,ÜFG. B 41/L244 BEI B. KREUZNACH,DEB14,Bad Kreuznach,B41,B 41 (Ast),1995,67.0,20.5,prestressed concrete,,2.3,2023,II,0,0,9,7.83915,49.85328
+BR-DE-032452,ÜFG B 41/B 48/RADWEG B. BAD KREUZNACH,DEB14,Bad Kreuznach,B41,B 48,2002,27.5,26.0,reinforced concrete,,1.8,2023,II,4,0,9,7.88465,49.86489
+BR-DE-032453,ÜFG. WW ÜBER B41+DB BEI PLANIG,DEB14,Planig,,B 41,1991,61.2,6.0,prestressed concrete,,2.0,2023,,0,0,9,7.90568,49.86548
+BR-DE-032454,APPELBACHBR. UMG. B 41 BEI PLANIG,DEB14,Planig,B41,,1991,10.6,21.0,reinforced concrete,,2.2,2023,II,0,0,9,7.90647,49.86591
+BR-DE-032455,BRÜCKE Ü. DB+B41NEU B. PLANIG,DEB14,Planig,K92,B 41,1992,129.0,10.5,prestressed concrete,,2.3,2023,I,1,0,9,7.91998,49.87356
+BR-DE-032456,ÜBERFÜHRUNG K94 BEI IPPESHEIM,DEB14,Ippesheim,K94,B 41,1993,21.2,8.8,reinforced concrete,,2.0,2023,I,3,0,9,7.92613,49.87606
+BR-DE-032457,ÜFG. Ww(STROMBERGERSTR.)/B41 BEI B. KREUZNACH,DEB14,Bad Kreuznach,,B 41,2000,46.0,6.0,reinforced concrete,,1.8,2023,,4,0,9,7.85586,49.85966
+BR-DE-032458,UFG. FUSSW. I. B. MÜNSTER A. ST./EBERNB.,DEB14,Bad Münster a. Stein / Ebernburg,B48,G+R,1983,5.1,12.0,reinforced concrete,,2.2,2023,II,2,0,9,7.84713,49.81403
+BR-DE-032459,ÜFG. über die B41/Gemeindestraße zwischen Bad Kreuznach und Winzheim,DEB14,Bad Kreuznach,,B 41,1985,38.8,12.2,prestressed concrete,,2.3,2023,I,4,0,9,7.865,49.86088
+BR-DE-032460,ÜFG. Ww(HINKELSTEIN)/B41 BEI B. KREUZNACH,DEB14,Bad Kreuznach,,B 41,1994,47.6,6.0,prestressed concrete,,1.9,2023,,7,0,9,7.84332,49.8542
+BR-DE-032461,FUSSG. UFG. B-KREUZN,DEB14,,B48,G+R,1984,4.4,17.0,reinforced concrete,,2.2,2023,II,11,0,9,7.86053,49.84566
+BR-DE-032462,ÜFG B428/B41/ÜFG B 428 / B 41,DEB14,Bad Kreuznach,B428,B 41,2011,47.4,12.4,reinforced concrete,restriction for heavy traffic,2.1,2022,I,8,0,9,7.89224,49.85905
+BR-DE-032463,ÜFG über B41/Anbindung Gensingerstraße,DEB14,Bad Kreuznach,,B 41,2011,52.2,12.8,reinforced concrete,,2.1,2022,I,2,1,9,7.88904,49.86195
+BR-DE-032464,ÜFG DB u. RuG ÜBER B 428/Rad- und Gehwegbrücke,DEB14,Bad Kreuznach,,B 428,2023,33.5,4.0,steel,,1.0,2023,,10,0,9,7.89279,49.85728
+BR-DE-032465,GROSSBACHBRÜCKE BEI KIRN,DEB14,Kirn,B41,L 182,1962,62.8,11.5,prestressed concrete,,2.3,2017,III,4,0,9,7.45276,49.77351
+BR-DE-032466,GROSSBACHBRÜCKE UMG. KIRN,DEB14,Kirn,B41,,1963,8.6,11.0,reinforced concrete,,2.4,2023,II,4,0,9,7.45211,49.77341
+BR-DE-032467,LOHWEGBRUECKE Umg. Kirn/LOHWEGBRÜCKR Umg. KIRN,DEB14,Kirn,B41,G,1962,8.0,11.5,reinforced concrete,,2.0,2019,II,1,0,9,7.45943,49.78261
+BR-DE-032468,FUSSWEGUNTERFUEHR.,DEB14,Kirn,B41,G+R,1963,3.7,12.0,reinforced concrete,,1.9,2022,II,1,0,9,7.46714,49.78504
+BR-DE-032469,BRUECKE BEI KIRN,DEB14,Kirn,B41,G,1962,8.2,11.5,reinforced concrete,,2.0,2023,II,0,0,9,7.47488,49.78426
+BR-DE-032470,ÜFG. K8/B41 BEI KIRN,DEB14,Kirn,K8,B 41,1963,36.9,10.5,reinforced concrete,,2.5,2023,I,3,0,9,7.48813,49.78717
+BR-DE-032471,BACHBR B. KIRN,DEB14,,B41,,1962,4.1,11.5,reinforced concrete,,2.2,2023,II,2,0,9,7.4887,49.78883
+BR-DE-032472,GROSSBACHBRÜCKE UMG. KIRN,DEB14,Kirn,B41,,1975,12.6,14.2,reinforced concrete,,2.0,2023,II,4,0,9,7.45274,49.77325
+BR-DE-032473,Rad- und Gehweg ÜFG bei Kirn/Brücke über Bärenbach,DEB14,Kirn,,,1989,4.9,4.5,reinforced concrete,,1.1,2023,,0,0,9,7.42944,49.75187
+BR-DE-032474,BÄRENB. BR. B. KIRN,DEB14,,B41,G+R,1989,8.7,19.0,reinforced concrete,,2.0,2023,II,0,0,9,7.42945,49.75187
+BR-DE-032475,UFG. WW. KIRNSULZBCH,DEB14,Kirnsulzbach,B41,G,1991,6.2,15.0,reinforced concrete,,2.2,2023,II,0,0,9,7.43576,49.75584
+BR-DE-032476,JECKENBACHBRÜCKE,DEB14,,B420,,1935,9.8,9.5,stone,,1.1,2023,III,2,0,9,7.6557,49.70185
+BR-DE-032477,ÜFG B420/DB BEI MEISENHEIM,DEB14,Meisenheim,B420,G+R,1953,17.2,11.8,composite steel and concrete,,2.5,2017,III,0,0,9,7.66076,49.71433
+BR-DE-032478,NAHEBR. B. HOCHSTETTEN,DEB14,bei Kirn,B41,L 183,1962,196.0,11.5,prestressed concrete,,2.9,2018,V,0,0,9,7.49909,49.79546
+BR-DE-032479,UEFG. K20/B41 BEI BAD SOBERNHEIM,DEB14,Bad Sobernheim,K20,B 41,1971,19.6,9.5,prestressed concrete,,2.2,2023,I,2,0,9,7.64646,49.79163
+BR-DE-032480,ÜBERF. B 41 / B 41 Ast BAD SOBERNHEIM ( WEST ),DEB14,55566 Bad Sobernheim,B41,B 41 (Ast),1975,18.9,17.5,prestressed concrete,,2.4,2023,II,3,0,9,7.63735,49.78806
+BR-DE-032481,ÜFG. B41/L233,DEB14,Bad Sobernheim,B41,L 233,1988,25.2,20.5,prestressed concrete,,2.3,2023,II,1,0,9,7.662,49.79731
+BR-DE-032482,UFG. FUSS. U. RADWEG,DEB14,,B41,G+R,1987,4.0,21.0,reinforced concrete,,2.1,2023,II,1,0,9,7.65668,49.79509
+BR-DE-032483,FUSSWEGUNTERFÜHRUNG MONZINGEN,DEB14,Monzingen,B41,G+R,2002,5.4,21.4,reinforced concrete,,2.0,2023,II,4,0,9,7.58827,49.79433
+BR-DE-032484,GAULSBACHBRÜCKE IN MONZINGEN,DEB14,Monzingen,B41,,1997,10.4,10.8,reinforced concrete,,2.3,2024,II,3,0,9,7.58907,49.79412
+BR-DE-032485,UNTERFÜHRUNG DER DB,DEB14,Hochstetten,B41,,2017,22.2,19.0,prestressed concrete,,1.2,2022,I,1,0,9,7.50382,49.79645
+BR-DE-032486,BRUCHBACHBRÜCKE BEI CALLBACH,DEB14,Callbach,B420,,1938,2.8,20.6,stone,,2.5,2023,II,0,0,9,7.70783,49.7007
+BR-DE-032487,GLANBRÜCKE BEI MEISENHEIM,DEB14,Meisenheim,B420,Gehweg,1938,64.0,11.7,reinforced concrete,,2.8,2023,II,0,0,9,7.66852,49.71423
+BR-DE-032488,ÜFG B420/MÜHLBACH BEI MEISENHEIM,DEB14,55590 Meisenheim,B420,,1938,5.5,11.7,reinforced concrete,,1.8,2023,II,0,0,9,7.6676,49.71433
+BR-DE-032489,ALSENZBR. BEI HOCHSTÄTTEN,DEB14,Hochstätten,B420,,1953,19.0,10.6,reinforced concrete,,2.3,2019,III,1,0,9,7.8235,49.75633
+BR-DE-032490,UFG. DB BEI HOCHSTÄTTEN,DEB14,Hochstätten,B420,,1938,26.0,9.9,reinforced concrete,,2.3,2022,I,0,0,9,7.82529,49.75673
+BR-DE-032491,ALSENZBRÜCKE IN HOCHSTÄTTEN,DEB14,Hochstätten,B48,,1957,17.8,6.6,stone,,2.2,2019,III,0,0,9,7.83026,49.76357
+BR-DE-032492,LEISCHBACHBRÜCKE IN HOCHSTÄTTEN,DEB14,Hochstätten,B48,,1957,3.6,9.4,reinforced concrete,,2.0,2019,II,0,0,9,7.83085,49.764
+BR-DE-032493,ALSENZBACHBR. IN ALTENBAMBERG,DEB14,Altenbamberg,B48,,1977,14.1,4.1,prestressed concrete,,2.2,2019,II,1,0,9,7.83141,49.78612
+BR-DE-032494,LEISCHBACHBR. BEI HOCHSTÄTTEN,DEB14,Hochstätten,B420,,1938,4.5,9.4,stone,,2.0,2023,II,0,0,9,7.83947,49.76136
+BR-DE-032495,IDARBACHBRÜCKE BEI ALLENBACH,DEB15,Allenbach,B422,,1900,2.6,7.0,stone,,2.3,2019,II,3,0,9,7.12194,49.73924
+BR-DE-032496,IDARBACHBRÜCKE B. ALLENBACH B. EINMÜNDUNG IN B 422,DEB15,Allenbach,B269,,1970,2.5,13.2,steel,,2.1,2022,II,9,0,9,7.12054,49.73972
+BR-DE-032497,IDARBACHBRÜCKE ALLENBACH,DEB15,Allenbach,B422,,1948,8.0,8.1,reinforced concrete,,2.0,2023,II,1,0,9,7.16922,49.75479
+BR-DE-032498,IDARBACHBRÜCKE BEI KATZENLOCH,DEB15,Katzenloch,B422,,1963,15.0,10.5,reinforced concrete,,2.0,2022,III,1,0,9,7.21856,49.76717
+BR-DE-032499,IDARBACHBRÜCKE IN KATZENLOCH,DEB15,Katzenloch,B422,,1948,8.4,7.6,reinforced concrete,,2.5,2023,II,2,0,9,7.22299,49.76692
+BR-DE-032500,IDARBACHBRÜCKE BEI IDAR-OBERSTEIN,DEB15,Idar-Oberstein Kirschweiler-Mühle,B422,,1963,8.9,9.8,reinforced concrete,,1.9,2023,II,1,0,9,7.26446,49.75432
+BR-DE-032501,IDARBACHBRÜCKE IN I. OBERSTEIN,DEB15,I. Oberstein-Tiefenstein,B422,,1965,12.0,11.5,reinforced concrete,,2.2,2023,II,1,0,9,7.27845,49.74248
+BR-DE-032502,IDARBACHBRÜCKE IN I. OBERSTEIN,DEB15,Idar-Oberstein,B422,,1969,10.8,11.5,reinforced concrete,,2.3,2023,II,2,0,9,7.2848,49.73097
+BR-DE-032503,SW. IN IDAR-OBERSTEIN/SW mit Plattenbalken,DEB15,Idar Oberstein,B422,,1955,35.0,4.4,reinforced concrete,,2.5,2024,II,5,0,9,7.29718,49.72438
+BR-DE-032504,GÖTTENBBR. I. I. OBER,DEB15,,B422,,1917,3.0,11.5,stone,,2.1,2011,II,12,0,9,7.31434,49.71066
+BR-DE-032505,IDARBACHBR. IN I. OBERSTEIN (SCHLEIFERPLATZ),DEB15,Idar,B422,,1993,14.0,56.0,reinforced concrete,,2.6,2017,II,20,1,9,7.30164,49.71966
+BR-DE-032506,VOLLMERSBA. BR. I. OB,DEB15,,B422,,1982,3.2,13.0,reinforced concrete,,1.9,2024,II,6,0,9,7.31209,49.71358
+BR-DE-032507,ÜFG. L176/B41 B. I. OBERST./ÜFG. L176/B41 B. I. O,DEB15,Idar-Oberstein,L176,B 41,1965,37.9,10.9,prestressed concrete,,2.5,2020,I,4,0,9,7.29837,49.7009
+BR-DE-032508,NAHEBRÜCKE-WEIBERSWOOG,DEB15,Idar Oberstein,B41,,1968,359.0,15.2,composite steel and concrete,,2.7,2022,II,0,0,9,7.30474,49.70252
+BR-DE-032509,FUSSG. ÜFG. B41 WEINSAUSCHULE,DEB15,Idar Oberstein,,B 41,1973,85.0,3.0,prestressed concrete,,2.8,2023,V,0,0,9,7.31699,49.69903
+BR-DE-032510,SIESBACHBRÜCKE B. ENZWEILER,DEB15,Enzweiler,B41,,1964,6.3,52.4,steel,,2.3,2023,II,1,0,9,7.28556,49.7021
+BR-DE-032511,RAD-UND GEHWEG ÜBER DEN IDARBACH,DEB15,Katzenloch,,,2019,10.0,3.4,steel,,1.0,2024,,0,0,9,7.21061,49.76942
+BR-DE-032512,IDARBACHBRÜCKE BEI KIRSCHWEILER,DEB15,55743 Kirschweiler,B422,,1978,8.8,85.0,steel,,2.2,2019,II,2,0,9,7.23649,49.76383
+BR-DE-032513,NAHESTAUWEHR I-O.,DEB15,,,,1978,46.5,4.5,reinforced concrete,,2.3,2025,,2,0,9,7.30665,49.70077
+BR-DE-032514,SIESBACHBR. B. RÖTSWEILER NOCKENTHAL,DEB15,Rötsweiler-Nockenthal,B41,,1978,4.7,12.5,steel,,2.0,2023,II,0,0,9,7.27106,49.71337
+BR-DE-032515,FUSSG. ÜFG. O. DECKER,DEB15,in Idar-Oberstein,,B 41,1986,126.9,3.0,prestressed concrete,,2.2,2023,,13,0,9,7.32344,49.70135
+BR-DE-032516,NAHEÜBERBAUUNG I-O,DEB15,Idar-Oberstein,B41,,1986,25.0,1056.7,prestressed concrete,,2.8,2017,III,2,0,9,7.3255,49.70186
+BR-DE-032517,FESTHALLENBR.,DEB15,Idar-Oberstein,,B 41,1985,90.0,3.1,prestressed concrete,,2.2,2023,,20,0,9,7.33013,49.70456
+BR-DE-032518,HOCHSTR. IDAR-OBERSTEIN,DEB15,Idar-Oberstein,B422,G,1985,302.0,11.0,prestressed concrete,,2.5,2023,II,4,0,9,7.31988,49.70284
+BR-DE-032519,ÜFG. FUSSW-WASEMSTR/B41 IN IDAR OBERSTEIN,DEB15,Idar Oberstein,,B 41,1985,34.0,3.0,prestressed concrete,,2.0,2023,,9,0,9,7.32734,49.70382
+BR-DE-032520,NAHE-CENTER I. IDAR OBERSTEIN,DEB15,Idar Oberstein,,B 41,1986,80.0,11.9,prestressed concrete,,2.4,2024,,18,0,9,7.32195,49.70127
+BR-DE-032521,ÜBERFÜHRUNG B 41/B 41 Ast (Kreisel) B. NAHBOLLENB.,DEB15,Nahbollenbach,B41,B 41 (Ast),2004,57.0,11.5,prestressed concrete,,2.3,2017,II,3,0,9,7.35988,49.71255
+BR-DE-032522,HACHENBACHBR. IN SIENHACHENBACH/HACHENBACHBR.,DEB15,SIENHACHENBACH,B270,,1959,5.0,25.1,stone,,1.1,2020,II,0,0,9,7.48372,49.70065
+BR-DE-032523,HELMERSBACHBR. BEI SIENHACHENBACH/HELMERSBACHBRÜCKE BEI SIENHACHENBACH,DEB15,SIENHACHENMBACH,B270,,1960,3.7,33.2,stone,,1.7,2020,II,0,0,9,7.48192,49.70224
+BR-DE-032524,BACHBR. NIEDEREIDEN,DEB15,,B270,,1958,3.3,20.0,stone,,2.3,2023,II,1,0,9,7.41404,49.74296
+BR-DE-032525,REIDENBACHBRÜCKE,DEB15,,B41,,1943,3.3,18.8,reinforced concrete,,1.7,2023,II,2,0,9,7.41271,49.74497
+BR-DE-032526,ÜFG. B41 B. WEIERBACH,DEB15,Weierbach,B41,G,1970,106.0,11.5,prestressed concrete,,2.0,2020,V,2,0,9,7.39792,49.73356
+BR-DE-032527,BOLLENBACHBR. BEI NAHBOLLENBACH,DEB15,Nahbollenbach,B41,,1971,4.4,9.8,reinforced concrete,,2.0,2023,II,6,0,9,7.3674,49.71499
+BR-DE-032528,FUSSG. UEFG. B41 BEI NAHBOLLENBACH,DEB15,Nahbollenbach,,B 41,1972,108.5,2.5,prestressed concrete,,2.2,2023,,4,0,9,7.36704,49.71483
+BR-DE-032529,UFG FUSS-U. RADWEG BEI FISCHBACH,DEB15,Fischbach,B41,G+R,1997,4.1,13.3,reinforced concrete,,1.9,2024,I,6,0,9,7.40813,49.73558
+BR-DE-032530,TALBRÜCKE DICKESBACH B. WEIERBACH,DEB15,Idar-Oberstein/Weierb.,B41,,1997,127.9,11.5,prestressed concrete,,2.2,2021,II,0,0,9,7.4097,49.73754
+BR-DE-032531,ÜFG bei Fischbach,DEB15,Fischbach,B41,B 270 (Ast),2013,65.0,11.6,prestressed concrete,restriction for heavy traffic,1.9,2024,I,0,0,9,7.40972,49.74117
+BR-DE-032532,PRIVAT-WEG-ÜBERFÜHRUNG BEI FISCHBACH,DEB15,Fischbach,,B 270,2016,17.5,6.4,prestressed concrete,,2.0,2023,,1,0,9,7.4123,49.74309
+BR-DE-032533,B 41 VERKEHRSKNOTEN WEIERBACH,DEB15,Idar Oberstein / Weierbach,B41,G,2010,18.0,11.6,prestressed concrete,,2.0,2021,I,4,0,9,7.39195,49.73041
+BR-DE-032534,NAHEÜBERBAUUNG I-O,DEB15,Idar-Oberstein,B41,,1986,21.5,829.0,prestressed concrete,,2.7,2017,III,12,0,9,7.33546,49.70267
+BR-DE-032535,ÜFG-FUSSWEG IN IDAR OBERSTEIN,DEB15,Idar Oberstein,,B 41,1991,117.8,3.0,reinforced concrete,,2.7,2023,,1,0,9,7.34217,49.70348
+BR-DE-032536,BRÜCKE GEFALLENER FELS IN IDAR OBERSTEIN,DEB15,Idar Oberstein,B41,G,1992,83.2,11.0,reinforced concrete,,2.3,2023,II,1,0,9,7.3462,49.70416
+BR-DE-032537,NAHEBR. AM US-DEPOT B. I. OBERSTEIN,DEB15,Idar-Oberstein,B41,,1990,164.0,13.1,prestressed concrete,,2.4,2024,II,1,0,9,7.35112,49.70677
+BR-DE-032538,MÖRSBACHBR.,DEB15,,B269,,2013,3.2,13.8,reinforced concrete,,1.1,2020,I,4,0,9,7.15818,49.65059
+BR-DE-032539,ZIMMERBACHBRÜCKE IN BIRKENFELD,DEB15,Birkenfeld,B269,,1956,8.7,11.5,reinforced concrete,,1.8,2021,II,8,0,9,7.16454,49.6469
+BR-DE-032540,TRAUNBACHBRÜCKE BEI NOHFELDEN/NEUBR.,DEB15,Nohfelden,B41,,1912,19.2,9.8,stone,,2.2,2023,II,0,0,9,7.16339,49.60298
+BR-DE-032541,KELLERBACHBRÜCKE B. NOHFELDEN,DEB15,Nohfelden,B41,,1978,3.5,2.4,reinforced concrete,,2.2,2023,III,1,0,9,7.14414,49.60106
+BR-DE-032542,ÜFG. B41/B41A B. NEUBRÜCKE,DEB15,Neubrücke,B41,B 41 A,1978,17.2,15.5,prestressed concrete,,2.1,2021,II,5,0,9,7.16497,49.60353
+BR-DE-032543,GÖTZBACHBRÜCKE BEI OBERHAMBACH,DEB15,Oberhambach,B269,,2010,2.5,9.7,reinforced concrete,,2.0,2022,I,0,0,9,7.14127,49.69327
+BR-DE-032544,ZWINGBACHBRÜCKE B. OBERHAMBACH,DEB15,Oberhambach,B269,,2010,6.1,13.8,reinforced concrete,restriction for heavy traffic,1.8,2022,I,0,0,9,7.14021,49.6882
+BR-DE-032545,UF WW + HSTW/UF WW,DEB15,TüRKISMüHLE,A62,WiWeg.,1987,6.1,37.0,reinforced concrete,,2.3,2020,II,0,0,9,7.13849,49.59914
+BR-DE-032546,UF B41 + Nahe; Achsenschleife/FR Trier,DEB15,NOHFELDEN,A62,B 41,1988,142.5,14.7,prestressed concrete,,2.8,2017,II,1,0,9,7.14436,49.60106
+BR-DE-032547,UFG. WW. B. ELCHWEILER,DEB15,Elchweiler,B41,WiWeg.,1966,6.8,26.7,reinforced concrete,,2.5,2023,II,1,0,9,7.20304,49.67084
+BR-DE-032548,ÜFG. K9/B41 BEI ELCHWEILER,DEB15,Elchweiler,K9,B 41,1966,13.5,8.5,reinforced concrete,,2.3,2023,II,1,0,9,7.20366,49.67122
+BR-DE-032549,UFG. WW. B. ELCHWEILR,DEB15,,B41,WiWeg.,1966,6.2,11.5,reinforced concrete,,1.9,2023,I,1,0,9,7.20742,49.67409
+BR-DE-032550,UFG. WW. B. BURBACH,DEB15,Burbach,B41,WiWeg.,1967,6.2,11.4,reinforced concrete,,1.7,2023,I,0,0,9,7.21697,49.67825
+BR-DE-032551,HAMBACHBRÜCKE B. BURBACH/HAMBACHBR. B. BURBACH,DEB15,BURBACH,B41,,1967,6.6,44.0,reinforced concrete,,1.8,2023,I,1,0,9,7.21871,49.67833
+BR-DE-032552,SCHWOLLBACHBRÜCKE BEI NIEDERBROMBACH,DEB15,Niederbrombach,B41,,1935,6.8,8.6,reinforced concrete,,2.3,2023,III,2,0,9,7.24227,49.68613
+BR-DE-032553,NAHEBR. NEUBRÜCKE,DEB15,Hoppstädten,B41,WiWeg.,1979,83.4,15.8,prestressed concrete,,2.4,2021,I,0,0,9,7.16622,49.60244
+BR-DE-032554,NAHEBR. KAMMERWOOG,DEB15,Idar-Oberstein,B41,,1966,156.0,15.2,prestressed concrete,,3.0,2023,V,1,0,9,7.31357,49.6982
+BR-DE-032555,ÜFG. L 176 / B 41 (ENZWEILER),DEB15,"55743 Idar-Oberstein, OT Enzweiler",L176,B 41,1970,51.2,11.5,steel,,2.0,2023,V,3,0,9,7.2922,49.69404
+BR-DE-032556,NOERDL. HANGBR. ENZW,DEB15,Birkenfeld,B41,,1967,32.0,11.5,prestressed concrete,,1.9,2017,II,1,0,9,7.29488,49.69476
+BR-DE-032557,SIESBACHTALBRÜCKE BEI ENZWEILER,DEB15,Enzweiler,B41,K 18,1966,156.8,12.5,prestressed concrete,,2.0,2021,V,0,0,9,7.29011,49.69453
+BR-DE-032558,NAHEBR. ENZWEILER,DEB15,Enzweiler,B41,G,1966,103.4,10.5,prestressed concrete,,2.2,2022,III,2,0,9,7.29053,49.69316
+BR-DE-032559,UF WW bei Neubrücke/UFG. WW. B. NEUBRÜCKE,DEB15,Birkenfeld,A62,WiWeg.,1980,6.5,57.4,reinforced concrete,,2.3,2022,III,0,0,9,7.172,49.60188
+BR-DE-032560,"UEF B41; AS Birkenfeld/AS. BIRKENFELD,B41",DEB15,Birkenfeld,B41,A 62,1979,38.5,19.0,prestressed concrete,,2.4,2022,II,1,0,9,7.16719,49.60156
+BR-DE-032561,ZIMMERBACHBR. BEI BIRKENFELD,DEB15,Birkenfeld,B41,,1978,10.7,12.0,reinforced concrete,,1.8,2021,II,2,0,9,7.16666,49.64444
+BR-DE-032562,ÜFG. L170/B41 IN BIRKENFELD,DEB15,Birkenfeld,L170,B 41,1978,23.4,11.5,reinforced concrete,,2.0,2020,II,9,0,9,7.16852,49.6452
+BR-DE-032563,ÜFG B41/WW BEI BIRKENFELD,DEB15,Birkenfeld,B41,G,1978,4.5,12.0,reinforced concrete,,2.1,2020,II,4,0,9,7.17212,49.64737
+BR-DE-032564,Überführung B 41 / L 167,DEB15,Birkenfeld,B41,L 167,1978,15.1,12.0,reinforced concrete,,1.8,2023,II,8,0,9,7.17463,49.64922
+BR-DE-032565,SIENBACHBRÜCKE BEI SIEN,DEB15,Sien,B270,G+R,1960,4.7,20.6,stone,,2.2,2023,II,4,0,9,7.50629,49.69497
+BR-DE-032566,UF K63/FR Trier,DEB15,Rückweiler,A62,K 63,1977,11.6,14.8,reinforced concrete,,2.5,2022,III,0,0,9,7.23814,49.57532
+BR-DE-032567,UF K61/FR Trier,DEB15,Hahnweiler,A62,K 61,1977,11.6,14.8,reinforced concrete,,2.4,2022,III,0,0,9,7.22675,49.57823
+BR-DE-032568,UEF K60/,DEB15,Leitzweiler,K60,A 62,1978,42.8,10.0,prestressed concrete,,2.5,2022,V,0,0,9,7.21521,49.5819
+BR-DE-032569,UF L170/FR Trier,DEB15,Gimbweiler,A62,L 170,1977,11.5,14.5,reinforced concrete,,2.5,2022,III,0,0,9,7.19774,49.59132
+BR-DE-032570,UEF WW/,DEB15,Gimbweiler,,A 62,1979,46.8,6.0,prestressed concrete,,2.4,2022,III,0,0,9,7.19083,49.59714
+BR-DE-032571,Talbrücke Maria Laach-UF WW(A629)/Talbrücke Maria Laach; FR Köln,DEB17,Bell,A61,,1975,305.4,18.7,prestressed concrete,,2.7,2020,I,4,0,9,7.24238,50.39861
+BR-DE-032572,"B 412, Ufg. Hauptwirtschaftsweg/UFG. HWW.",DEB17,Wehr (im Zuge des Zubringers Wehr),B412,WiWeg.,1977,7.4,22.6,reinforced concrete,,2.3,2023,II,0,0,9,7.21814,50.40482
+BR-DE-032573,"B 256, Brücke Industriepark Andernach/Brücke Industriepark Andernach",DEB17,Andernach,B256,G,2001,12.6,15.0,reinforced concrete,,2.0,2022,II,3,0,9,7.41766,50.41474
+BR-DE-032574,"B 256, BR. MIESENHEIMER KREUZ/BR. MIESENH. KREUZ",DEB17,Miesenheim,B256,B 256,1964,22.6,14.0,prestressed concrete,,2.7,2022,V,2,0,9,7.40905,50.40833
+BR-DE-032575,"B 009, Nettebrücke bei Andernach/Nettebrücke, Fahrtrichtung Bonn",DEB17,Andernach,B9,WiWeg.,1962,65.0,9.8,prestressed concrete,,3.0,2022,V,6,0,9,7.42512,50.41795
+BR-DE-032576,"B 009, Überführungsbauwerk B9/B256/Überführung B 9/B 256, Fahrtrichtung Bonn",DEB17,Weißenthurm,B9,B 256,1962,42.4,9.8,prestressed concrete,,3.5,2020,V,4,0,9,7.44147,50.41157
+BR-DE-032577,"B 009, Umgeh. Andernach,HEINTGES-ÜFG./HEINTGES ÜFG.",DEB17,Andernach,,B 9,1963,54.0,6.3,prestressed concrete,,2.1,2022,V,2,0,9,7.41228,50.42071
+BR-DE-032578,"L 117, Umgeh. Andernach,ÜFG. L117/B9/ÜFG. der L 117 über die B 009",DEB17,Andernach,L117,B 9,1964,64.2,17.2,prestressed concrete,,2.2,2022,V,15,0,9,7.40634,50.42146
+BR-DE-032579,"B 009, Umgeh. Andernach, WWüfg/Hasenfängerbrücke",DEB17,Andernach,,B 9,1963,51.8,7.0,prestressed concrete,,2.4,2022,V,1,0,9,7.39867,50.42242
+BR-DE-032580,"B 009, Umgeh. Andernach,Üfg. B9/L116/Brücke Rennweg, Fahrtrichtung Bonn",DEB17,Andernach,B9,L 116,1964,13.8,13.1,prestressed concrete,,2.2,2020,III,4,0,9,7.3894,50.42564
+BR-DE-032581,"B 009, Umgeh. Andernach,Wwufg. Deubach/Wwufg, Fahrtrichtung Bonn",DEB17,Andernach,B9,G,1964,10.6,13.2,reinforced concrete,,2.2,2022,III,1,0,9,7.38849,50.42735
+BR-DE-032582,"B 009, Umgeh. Andernach, Kirchberg/Üfg. Kirchberg",DEB17,Andernach,,B 9,1965,47.4,11.5,prestressed concrete,,2.8,2022,V,2,0,9,7.38918,50.43313
+BR-DE-032583,"B 009, Umgeh. Andernach, ANTELTALBRÜCKE/ANTELTALBRÜCKE",DEB17,Andernach,B9,G,1964,160.0,19.5,composite steel and concrete,,3.7,2022,V,1,0,9,7.38983,50.43616
+BR-DE-032584,"B 009, Umgeh. Andernach, Schützenhofweg/Wwufg, Fahrtrichtung Bonn",DEB17,Andernach,B9,G,1964,11.0,10.8,reinforced concrete,,2.6,2022,III,0,0,9,7.39112,50.43765
+BR-DE-032585,"B 009, Umgeh. Andernach, Krahnenbergbrücke/BASTION KRAHNENBERG",DEB17,Andernach,B9,G+R,1964,254.0,18.1,prestressed concrete,,2.7,2022,V,1,0,9,7.3841,50.44567
+BR-DE-032586,"B 009, Umgeh. Andernach, Krahnenbergbrücke/HANGBRÜCKE AM KRAHNENBERG",DEB17,Andernach,B9,G+R,1964,285.8,18.2,prestressed concrete,,2.0,2022,V,0,0,9,7.38857,50.44464
+BR-DE-032587,"B 009, Umgeh. Andernach, Krahnenbergbrücke/HANGBRÜCKE AM KRAHNENBERG",DEB17,Andernach,B9,G+R,1964,285.8,18.2,prestressed concrete,,2.7,2022,V,2,0,9,7.39138,50.44282
+BR-DE-032588,"B 009, Umgeh. Andernach, Krahnenbergbrücke/HANGBRÜCKE AM KRAHNENBERG",DEB17,Andernach,B9,G+R,1964,254.0,18.2,prestressed concrete,,2.5,2022,V,0,0,9,7.39256,50.44056
+BR-DE-032589,"B 009, Umgeh. Andernach, Krahnenbergweg/Unterführung Krahnenbergweg",DEB17,Andernach,B9,G+R,1964,4.8,47.0,reinforced concrete,,2.5,2022,III,0,0,9,7.39202,50.4387
+BR-DE-032590,"B 009, Umgeh. Andernach, Namedybrücke/Namedybrücke",DEB17,Namedy,B9,G,1964,480.0,18.2,prestressed concrete,,3.4,2023,V,1,0,9,7.37978,50.44683
+BR-DE-032591,"B 009, ÜFG. B9/Ast B9 (ehem. L 117/L121)/ÜFG. B9, Fahrtrichtung Bonn",DEB17,Namedy,B9,B 9 (Ast),1964,47.9,9.8,prestressed concrete,,2.4,2022,III,3,0,9,7.37052,50.45217
+BR-DE-032592,"B 009, Ufg. Saffigerstraße bei Weißenthurm/Ufg, Fahrtrichtung Bonn",DEB17,Weißenthurm,B9,G,1961,14.0,9.8,reinforced concrete,,2.0,2020,III,4,0,9,7.44745,50.40925
+BR-DE-032593,"B 009, Wwüfg.(Grüner Weg) bei Weißenthurm/ÜFG. Grüner Weg Weißenthurm",DEB17,Weißenthurm,,B 9,1962,46.2,8.0,reinforced concrete,,1.8,2020,,2,0,9,7.4553,50.40695
+BR-DE-032594,"B 009, ÜFG. B9/K96/ÜFG. B9/K96, Fahrtrichtung Bonn",DEB17,Weißenthurm,B9,K 96,1962,35.5,13.5,prestressed concrete,,2.4,2020,III,8,0,9,7.47542,50.40397
+BR-DE-032595,"B 009, ÜFG. B9/K 87/Ufg, Fahrtrichtung Bonn",DEB17,Weißenthurm,B9,K 87,1961,14.5,15.8,reinforced concrete,,2.2,2020,III,2,0,9,7.46887,50.40456
+BR-DE-032596,"B 009, Kettiger-Hang Brücke/Kettiger-Hang Brücke",DEB17,Weißenthurm,B9,G,1961,509.6,17.6,prestressed concrete,,2.9,2021,V,1,0,9,7.46303,50.40532
+BR-DE-032597,"B 009, WWUFG. URMITZ/WEISSENTHURM/Wwufg Urmitz, Fahrtrichtung Bonn",DEB17,Urmitz-Bahnhof,B9,WiWeg.,1970,13.8,9.8,reinforced concrete,,3.0,2022,III,6,0,9,7.49493,50.40175
+BR-DE-032598,"B 256, Überführung B256/K62/Überführung der B 256 über die K 62",DEB17,Miesenheim,B256,K 62,2001,12.6,15.0,reinforced concrete,,2.2,2022,II,9,0,9,7.40075,50.401
+BR-DE-032599,"B 256, Überführung der B256 über die B009/Ersatzneubau der Überführung",DEB17,Andernach,B256,B 9,2016,32.0,15.8,prestressed concrete,,2.0,2021,I,8,0,9,7.42039,50.41917
+BR-DE-032600,"B 256, RHEINBRÜCKE NEUWIED/Raiffeisenbrücke",DEB17,Neuwied/Weißenthurm,B256,,1978,487.0,35.0,steel,,3.0,2021,II,7,0,9,7.45778,50.42129
+BR-DE-032601,"B 256, RHEINBRÜCKE NEUWIED/Vorlandbrücke Weißenthurm, Fahrtrichtung B 042",DEB17,Neuwied/Weißenthurm,B256,L 121,1978,528.0,13.5,prestressed concrete,,3.2,2022,V,7,0,9,7.45176,50.41867
+BR-DE-032602,"B 256, ÜFG. B256/K63/ÜFG B 256 / K 63",DEB17,Miesenheim,B256,K 63 (Ast),1975,16.2,22.0,prestressed concrete,,2.2,2022,III,5,0,9,7.40594,50.40582
+BR-DE-032603,"B 009, HELLERBACHBRÜCKE/HELLERBACHBR. B9",DEB17,Namedy,B9,,1964,3.4,21.0,reinforced concrete,,2.0,2022,II,0,0,9,7.34643,50.47035
+BR-DE-032604,"B 256, WWufg. bei Weißenthurm/Ufg. Stierweg, Fahrtrichtung B 042",DEB17,Weißenthurm,B256,WiWeg.,1976,11.8,12.8,reinforced concrete,,2.7,2022,III,1,0,9,7.4445,50.41324
+BR-DE-032605,"B 256, Ufg Brückenstraße Weißenthurm/Ufg. Brückenstraße, Fahrtrichtung B 042",DEB17,Weißenthurm,B256,G,1976,22.1,14.8,composite steel and concrete,,2.5,2022,V,13,0,9,7.44704,50.41572
+BR-DE-032606,"B 009, MÜLHEIMERBACHBRÜCKE/MÜLHEIMERBACHBR.",DEB17,Mülheim-Kärlich,B9,,1974,5.8,66.5,reinforced concrete,,2.0,2022,III,5,0,9,7.49006,50.4023
+BR-DE-032607,"B 256, Rheinbrücke Neuwied/Vorlandbrücke Weißenthurm, Fuß.-rampe Unterstrom",DEB17,Neuwied,,,1978,96.6,3.5,prestressed concrete,,2.3,2022,,7,0,9,7.45202,50.41877
+BR-DE-032608,"B 256, Rheinbrücke Neuwied/Vorlandbrücke Weißemthurm, Fuß.-rampe Oberstrom",DEB17,Neuwied,,,1978,81.6,2.5,prestressed concrete,,2.3,2022,,6,0,9,7.4521,50.4188
+BR-DE-032609,UF WW(A262)/UF WW,DEB17,Weitersburg,A48,WiWeg.,1958,5.5,40.0,reinforced concrete,,3.0,2025,III,7,0,9,7.61797,50.42418
+BR-DE-032610,UF WW (Wüstenhof) bei Weitersburg (A263)/HS2/3) FR Montabaur,DEB17,Weitersburg,A48,WiWeg.,1962,5.7,12.8,reinforced concrete,,2.4,2025,III,3,0,9,7.61066,50.41797
+BR-DE-032611,UEF Fußweg(A264)/FUSSWEGÜFG.,DEB17,Weitersburg,,A 48,1958,44.3,2.6,prestressed concrete,,2.0,2025,,2,0,9,7.6092,50.41247
+BR-DE-032612,UEF WW(A265)/ÜFG. WW.,DEB17,Weitersburg,,A 48,1959,59.6,5.5,prestressed concrete,,2.3,2025,V,2,0,9,7.6069,50.40845
+BR-DE-032613,UEF K80(A266)/ÜF K80,DEB17,Weitersburg,K80,A 48,1959,74.8,9.2,prestressed concrete,,2.7,2025,V,2,0,9,7.6006,50.40705
+BR-DE-032614,"UF WW-Talbrücke bei Weitersburg/UF WW-Talbrücke, FR Montabaur",DEB17,Weitersburg,A48,,1960,39.7,15.2,reinforced concrete,,3.0,2020,III,1,0,9,7.59774,50.40774
+BR-DE-032615,UF K80,DEB17,Bendorf,A48,K 80,1959,13.9,15.5,reinforced concrete,,2.5,2025,III,1,0,9,7.59009,50.41181
+BR-DE-032616,"UF B413 bei AS Bendorf-Neuwied/UF B413, FR Montabaur",DEB17,Bendorf,A48,B 413,1962,21.0,15.8,prestressed concrete,,2.8,2025,II,10,0,9,7.58391,50.41428
+BR-DE-032617,"UF Bahnhof Bendorf bei AS Bendorf-Neuwied(B413)/UF Bahnhof Bendorf, Abfahrt Koblenz",DEB17,Bendorf,A48,G,1964,9.6,8.4,prestressed concrete,,2.3,2025,III,3,0,9,7.5833,50.41352
+BR-DE-032618,Rheinbrücke Bendorf-UF L126+Rhein+DB+G+B42/Rheinbrücke Bendorf - Seite Bendorf; FR FfM,DEB17,Bendorf,A48,B 42,1965,505.0,15.3,prestressed concrete,,2.9,2025,II,10,0,9,7.57977,50.41355
+BR-DE-032619,"B 042, UFG. G-STR. A. B42/UFG G-STR, Fahrtrichtung Linz",DEB17,Bendorf,B42,G,1964,11.0,13.6,reinforced concrete,,2.4,2022,III,11,0,9,7.5804,50.41318
+BR-DE-032620,"B 413, SAYNBACHBRÜCKE IN SAYN/SAYNBBR. I. SAYN",DEB17,Bendorf-Sayn,B413,,1952,11.8,10.8,reinforced concrete,,3.0,2022,II,27,0,9,7.57128,50.43643
+BR-DE-032621,"B 413, BACHBRÜCKE I. SAYN/BACHBR. I. SAYN",DEB17,Bendorf-Sayn,B413,,1910,3.0,15.5,reinforced concrete,,2.3,2022,II,26,0,9,7.57078,50.43667
+BR-DE-032622,"B 009, UNTERF. FUSSWEG/Gehwegunterführung, Fahrtrichtung Bonn",DEB17,Urmitz-Bahnhof,B9,G+R,1970,3.6,9.8,reinforced concrete,,2.2,2022,III,4,0,9,7.49994,50.40145
+BR-DE-032623,"B 009, ÜFG. B9/L125/UFG. B9/L125, Fahrtrichtung Bonn",DEB17,Urmitz-Bahnhof,B9,L 125,1971,26.0,14.0,prestressed concrete,,2.9,2022,IV,8,0,9,7.51226,50.39912
+BR-DE-032624,"B 042, ÜFG. GEM. STR. ENGERS/ÜFG. GEM. STR. ENGERS",DEB17,Engers,,B 42,1974,27.3,8.0,prestressed concrete,,2.0,2020,III,1,0,9,7.55454,50.43103
+BR-DE-032625,"B 042, ÜFG. L262/B42/ÜFG. L262 über B42",DEB17,Mülhofen,L262,B 42,1970,43.2,10.5,prestressed concrete,,2.9,2021,II,2,0,9,7.55548,50.43032
+BR-DE-032626,"B 042, Unterführung Hüttenstraße/Ufg, Fahrtrichtung Neuwied",DEB17,Bendorf-Mülhofen,B42,G,1970,10.2,10.2,reinforced concrete,,2.5,2022,III,3,0,9,7.55848,50.42717
+BR-DE-032627,"B 042, ÜFG B42 in MÜLHOFEN/Üfg, Fahrtrichtung Neuwied",DEB17,Bendorf-Mülhofen,B42,,1970,39.3,10.3,prestressed concrete,,3.0,2022,IV,2,0,9,7.55937,50.42612
+BR-DE-032628,"B 042, Unterführung L 307 und DB/Üfg, Fahrtrichtung Neuwied",DEB17,Bendorf,B42,L 307,1973,72.4,14.3,prestressed concrete,,2.9,2022,IV,24,0,9,7.5655,50.42151
+BR-DE-032629,"B 042, F-UFG in BENDORF/Fußgängerunterführung",DEB17,Bendorf,B42,G+R,1971,4.2,27.2,reinforced concrete,,1.9,2022,III,11,0,9,7.56754,50.42046
+BR-DE-032630,"B 042, Unterführung Rheinstraße Bendorf/Ufg, Fahrtrichtung Neuwied",DEB17,Bendorf,B42,G,1970,10.2,9.8,prestressed concrete,,2.4,2022,III,8,0,9,7.57383,50.4168
+BR-DE-032631,"B 042, Saynbachbrücke in Mülhofen/Saynbachbrücke, Fahrtrichtung Neuwied",DEB17,Bendorf,B42,,1971,114.4,10.2,prestressed concrete,,2.4,2022,I,1,0,9,7.56239,50.42262
+BR-DE-032632,"B 042, Durchlaß UNTERGRABEN/",DEB17,Mülhofen,B42,,1969,3.5,52.6,reinforced concrete,,1.8,2022,III,1,0,9,7.55962,50.42574
+BR-DE-032633,"B 413, Mühlgrabendurchlaß ""Kretzersmühle""/MÜHLGRABENDURCHLASS",DEB17,Bendorf-Sayn,B413,,1995,2.7,35.4,reinforced concrete,,2.3,2020,II,1,0,9,7.5773,50.45461
+BR-DE-032634,"B 042, FUSSGÜFG. BENDORF/FUSSGÜFG. BENDORF",DEB17,Bendorf,,B 42,1965,83.6,2.8,prestressed concrete,,2.5,2022,V,14,0,9,7.57768,50.4148
+BR-DE-032635,"B 009, Geh- u. Radwegunterführung/Geh- und Radwegunterführung, Fahrtrichtung Bonn",DEB17,Urmitz-Bahnhof,B9,G+R,1972,4.7,10.2,reinforced concrete,,2.3,2022,III,4,1,9,7.50814,50.4
+BR-DE-032636,"AS Bendorf/Neuwied-UF B42, Nord/Neuwied(KO595)/AS Bendorf/Neuwied-UF B42",DEB17,Bendorf,A48,B 42,1979,31.0,11.0,prestressed concrete,,2.3,2025,IV,7,0,9,7.57855,50.41429
+BR-DE-032637,"UF B42-AS Bendorf/Neuwied(KO596)/AS. BENDRF. B42,VALL",DEB17,Bendorf,A48,B 42,1979,29.8,11.5,prestressed concrete,,2.5,2025,III,13,0,9,7.58468,50.4109
+BR-DE-032638,"B 413, ÜFG. B413/B42 BENDORF/ÜFG. B413/B42 BENDF",DEB17,Bendorf,B413,B 42,1978,59.7,15.5,prestressed concrete,,2.3,2022,II,11,0,9,7.58741,50.41001
+BR-DE-032639,"B 042, Gehwegunterführung am Bahnhof Vallendar/Gehwegunterführung",DEB17,Vallendar,B42,G+R,1978,3.6,27.2,reinforced concrete,,2.5,2022,III,16,0,9,7.61098,50.39953
+BR-DE-032640,"B 413, OBERHAMMER B. SAYN/OBERHAMMER B. SAYN",DEB17,Bendorf-Sayn,B413,,1982,22.2,12.5,prestressed concrete,,2.3,2020,II,2,0,9,7.57819,50.44968
+BR-DE-032641,"B 412, WWUFG. DÖTTINGEN/UFG. WW. DÖTTINGEN",DEB17,Döttingen,B412,WiWeg.,1930,7.8,11.8,stone,,2.3,2023,II,3,0,9,6.9969,50.35612
+BR-DE-032642,"B 258, NITZBACHBRÜCKE/Nitzbachbrücke",DEB17,Virneburg,B258,,1937,7.7,7.3,stone,,2.2,2022,II,0,0,9,7.0782,50.3422
+BR-DE-032643,"B 258, OBERBAARBRÜCKE/OBERBAARBR.",DEB17,Oberbaar,B258,,1936,5.6,9.8,stone,,1.7,2022,IV,1,0,9,7.03327,50.34855
+BR-DE-032644,"B 258, ARMCO Döttingen/Armco-Durchlass",DEB17,Döttingen,B258,WiWeg.,1964,5.0,10.5,steel,,2.8,2022,II,1,0,9,7.0148,50.35611
+BR-DE-032645,"B 256, Umgeh. Kruft, BW 1/Wwüfg. Schlehenhof",DEB17,Kruft,,B 256,2012,20.8,4.6,reinforced concrete,,2.0,2023,,1,0,9,7.31862,50.38152
+BR-DE-032646,"B 256, Umgeh. Kruft, BW 2/Wwüfg. Büschhohl",DEB17,Kruft,,B 256,2012,20.8,4.6,reinforced concrete,,2.0,2023,,0,0,9,7.32026,50.38523
+BR-DE-032647,"B 256, Umgeh. Kruft, BW 3/Üfg. Waldstraße",DEB17,Kruft,,B 256,2012,23.0,7.1,reinforced concrete,,1.8,2023,,2,0,9,7.32099,50.3892
+BR-DE-032648,"B 256, Umgeh. Kruft, BW 5/Üfg. der Nickenicher Straße, L 119",DEB17,Kruft,L119,B 256,2011,26.6,12.0,prestressed concrete,,2.2,2022,I,11,0,9,7.33234,50.39186
+BR-DE-032649,UF Feldweg(A211)/FELDWEGUFG.,DEB17,Polch,A48,WiWeg.,1968,8.1,29.5,reinforced concrete,,2.0,2025,III,0,0,9,7.33059,50.31536
+BR-DE-032650,UF WW bei Polch(A212)/UNTERF. BEI POLCH,DEB17,Polch,A48,WiWeg.,1968,7.6,29.5,reinforced concrete,,2.2,2025,III,3,1,9,7.32223,50.316
+BR-DE-032651,"AS Polch,UF L113(A213)/AS Polch - FR Trier - Koblenz",DEB17,Polch,A48,L 113,1969,15.6,16.2,reinforced concrete,,2.0,2024,II,6,0,9,7.30429,50.31605
+BR-DE-032652,UF K27+RADWEG(A214)/UFG. K27 U. RADWEG,DEB17,Polch,A48,K 27,1974,21.2,14.8,prestressed concrete,,3.0,2024,I,1,0,9,7.30307,50.31578
+BR-DE-032653,UEF WW(A215)/ÜFG. WW,DEB17,Polch,,A 48,1968,46.0,6.5,prestressed concrete,,2.9,2019,V,0,0,9,7.29343,50.31117
+BR-DE-032654,UEF WW(A216)/ÜFG. WW,DEB17,Polch,,A 48,1969,43.0,6.5,prestressed concrete,,2.7,2019,,2,0,9,7.28726,50.30298
+BR-DE-032655,UF WW(A217)/UFG. WW,DEB17,Polch,A48,WiWeg.,1968,7.8,46.3,reinforced concrete,,1.9,2025,III,0,0,9,7.27622,50.29959
+BR-DE-032656,"B 262, UFG. K25/UFG. K25",DEB17,Mayen,B262,K 25,1969,12.3,36.3,reinforced concrete,,2.9,2022,II,1,0,9,7.24005,50.31098
+BR-DE-032657,"B 262, FELDWEGUFG./FELDWEGUFG.",DEB17,Mayen,B262,WiWeg.,1970,7.8,15.2,reinforced concrete,,2.3,2022,II,1,0,9,7.23921,50.31544
+BR-DE-032658,UF Hauptwirtschaftsweg (A 61)/Teilbauwerk 1; FR Köln,DEB17,Maria Laach,A61,WiWeg.,1972,7.9,20.5,reinforced concrete,,2.2,2020,III,3,0,9,7.25272,50.39083
+BR-DE-032659,UF Hauptwirtschaftsweg (A 61)/Teilbauwerk 1; FR Köln,DEB17,Maria Laach,A61,WiWeg.,1973,7.9,18.8,reinforced concrete,,2.2,2020,III,4,0,9,7.24784,50.39376
+BR-DE-032660,UEF K56 (A61)/Überführung,DEB17,Maria Laach,K56,A 61,1974,49.0,10.0,prestressed concrete,,2.3,2020,I,0,0,9,7.24485,50.39609
+BR-DE-032661,UF B626-AS Mendig (A61/B262)/Teilbauwerk 1 (Nord); FR Köln,DEB17,Mendig-Lacherseehaus,A61,B 262,1974,25.0,20.4,prestressed concrete,,2.5,2020,I,7,0,9,7.27015,50.38555
+BR-DE-032662,UEF L 119,DEB17,Kruft,L119,A 61,1974,57.0,10.3,prestressed concrete,,3.0,2020,III,3,0,9,7.33221,50.3962
+BR-DE-032663,UF Hauptwirtschaftsweg (A 61)/Teilbauwerk 1,DEB17,Mendig,A61,WiWeg.,1974,6.4,17.4,reinforced concrete,,2.3,2020,III,6,0,9,7.31235,50.39263
+BR-DE-032664,UEF K53(A636)/ÜFG. K53,DEB17,Kruft,K53,A 61,1974,100.3,10.0,prestressed concrete,,2.5,2020,I,1,0,9,7.29512,50.38691
+BR-DE-032665,UEF HWW.(A635)/ÜFG. HWW.,DEB17,Mendig,,A 61,1973,46.8,6.0,prestressed concrete,,2.3,2020,III,0,0,9,7.29106,50.38605
+BR-DE-032666,UEF HWW.(A634)/ÜFG. HWW.,DEB17,Mendig,,A 61,1973,46.8,6.0,prestressed concrete,,2.5,2020,V,8,0,9,7.27849,50.38495
+BR-DE-032667,"B 258, ÜFG. HWW./ÜFG. HWW.",DEB17,Mayen,,B 258,1989,23.4,6.0,prestressed concrete,,1.8,2022,,2,0,9,7.20537,50.31032
+BR-DE-032668,"B 258, UFG. L98/UFG. L98",DEB17,Mayen,B258,L 98,1990,29.0,14.2,prestressed concrete,,2.5,2022,II,0,0,9,7.18806,50.31542
+BR-DE-032669,"B 258, ÜFG. HWW./ÜFG. HWW.",DEB17,Mayen,,B 258,1990,23.4,6.0,prestressed concrete,,2.3,2022,,2,0,9,7.19102,50.31306
+BR-DE-032670,"B 258, ÜFG. HWW./ÜFG. HWW.",DEB17,Mayen,,B 258,1990,23.4,6.0,prestressed concrete,,2.4,2022,,2,1,9,7.21698,50.30947
+BR-DE-032671,"B 258, ÜFG. RÖNTGENSTR./ÜFG. RÖNTGENSTR.",DEB17,Mayen,,B 258,1990,44.0,8.5,prestressed concrete,,2.5,2022,I,0,0,9,7.22563,50.3123
+BR-DE-032672,"B 258, Üfg. der B 258 über die B 262/ÜFG. B258/B262",DEB17,Mayen,B258,B 262,1989,124.5,18.5,prestressed concrete,,2.2,2022,II,2,0,9,7.23692,50.31772
+BR-DE-032673,"B 262, ÜFG. ABFAHRTSAST/ÜFG. ABF. AST",DEB17,Mayen,B262,L 82,1978,78.2,9.5,prestressed concrete,,2.7,2022,III,5,0,9,7.23646,50.31827
+BR-DE-032674,"B 262, NETTETALBRÜCKE/NETTETALBRÜCKE",DEB17,Mayen,B262,,1978,237.1,15.5,prestressed concrete,,2.4,2021,II,3,0,9,7.24273,50.32078
+BR-DE-032675,"B 262, WwUfg. ""Katzenberger Weg""/WwUfg. ""Katzenberger Weg""",DEB17,Mayen,B262,G,1976,10.6,17.5,reinforced concrete,,2.2,2022,III,2,0,9,7.24738,50.32345
+BR-DE-032676,"B 262, ÜFG. K26/B262/ÜFG. K26/B262",DEB17,Mayen,K26,B 262,1976,44.5,10.5,prestressed concrete,,2.3,2022,I,1,0,9,7.25174,50.32633
+BR-DE-032677,"B 262, ÜFG. B262/L98/ÜFG. B262/L98",DEB17,Hausen,B262,L 98,1979,32.3,19.5,prestressed concrete,,2.9,2022,IV,16,0,9,7.25925,50.32825
+BR-DE-032678,"B 262, UFG. ehem. DB-Strecke Mendig-Mayen/UFG. DB MENDG.-MAY.",DEB17,Hausen(Umgehung Mayen),B262,G+R,1979,23.6,15.5,prestressed concrete,,2.7,2022,IV,2,0,9,7.26383,50.33078
+BR-DE-032679,"B 262, UFG. K20/UFG. K20",DEB17,Hausen(Umgehung Mayen),B262,K 20,1978,10.4,15.5,reinforced concrete,,2.3,2022,III,2,0,9,7.2665,50.3401
+BR-DE-032680,"B 262, UFG. B256/UFG. B256",DEB17,Kottenheim,B262,B 256,1981,30.9,19.5,prestressed concrete,,2.9,2022,IV,16,0,9,7.26631,50.34786
+BR-DE-032681,"B 258, UFG. DB/UFG. DB",DEB17,Mayen,B258,,1991,55.0,14.2,prestressed concrete,,2.4,2022,II,0,0,9,7.19828,50.31242
+BR-DE-032682,"B 262, ÜFG. GEMEINDESTRASSE/ÜFG. GEMEINDESTR.",DEB17,Kottenheim,,B 262,1978,17.4,6.0,prestressed concrete,,2.3,2022,III,0,0,9,7.26753,50.35358
+BR-DE-032683,"B 262, Wirtschaftswegeunterführung/Wwufg. alter Teil",DEB17,Mendig,B262,G,1978,8.0,23.4,reinforced concrete,,2.0,2022,II,0,0,9,7.2693,50.36041
+BR-DE-032684,"B 262, ÜFG. K 55/ÜFG. K55",DEB17,Mendig,K55,B 262,1981,76.6,10.0,reinforced concrete,,2.3,2022,I,4,0,9,7.2697,50.3674
+BR-DE-032685,"B 262, ÜFG. HWW./ÜFG. HWW.",DEB17,Mendig,,B 262,1982,42.7,10.0,prestressed concrete,,2.4,2022,I,1,0,9,7.26911,50.37118
+BR-DE-032686,"L 120, ÜFG. L120/B262/ÜFG. L120/ B 262",DEB17,Mendig,L120,B 262,1979,31.0,15.2,prestressed concrete,,2.5,2022,II,8,0,9,7.26862,50.37494
+BR-DE-032687,"B 262, ÜFG. Hauptwirtschaftsweg/ÜFG. HWW.",DEB17,Mendig,,B 262,1982,51.0,6.8,prestressed concrete,,2.0,2021,III,1,0,9,7.27024,50.37859
+BR-DE-032688,"B 256, BRÜCKE über die DB/B256 BRÜCKE Ü DB",DEB17,Niedermendig,B256,WiWeg.,1996,65.0,14.8,prestressed concrete,,2.3,2022,II,0,0,9,7.30352,50.36774
+BR-DE-032689,"B 256, UNTERFG WW/Wirtschaftswegeunterführung",DEB17,Niedermendig,B256,WiWeg.,1996,16.7,16.8,reinforced concrete,,1.7,2022,II,1,0,9,7.30481,50.36858
+BR-DE-032690,"B 262, UNTERF. HWW./Wwufg. alter Teil",DEB17,Kottenheim,B262,G,1978,7.9,24.1,reinforced concrete,,1.3,2022,II,1,0,9,7.26959,50.36554
+BR-DE-032691,"B 258, FUSSG. UFG. SCHIESSPLATZ/FUSSG. UFG. SCHIESSP",DEB17,Kürrenberg,B258,Gehweg,1966,3.4,21.0,reinforced concrete,,2.0,2022,II,0,0,9,7.17683,50.32862
+BR-DE-032692,"B 258, UFG. HWW./UFG. HWW.",DEB17,Mayen,B258,WiWeg.,1989,6.0,14.2,reinforced concrete,,2.3,2022,II,0,0,9,7.20994,50.30863
+BR-DE-032693,UF B256 bei Kruft/UF B 256,DEB17,Kruft,A61,B 256,2014,24.9,11.4,prestressed concrete,,1.8,2019,I,2,0,9,7.33959,50.39361
+BR-DE-032694,"UF DB,AK Koblenz-A61/A48 FR Montabaur (A291)/Auffahrt A61 nach A48 FR Montabaur",DEB17,Bassenheim,A48,,1969,7.8,11.0,reinforced concrete,,2.5,2025,III,0,0,9,7.48742,50.36043
+BR-DE-032695,"UF DB,AK Koblenz A61/A48-Hauptbauwerk(A292)/UF DB, HS1 FR Montabaur",DEB17,Bassenheim,A48,,1969,7.8,15.2,reinforced concrete,,2.4,2025,III,0,0,9,7.48681,50.36069
+BR-DE-032696,"UF DB,AK Koblenz-A61/A48 FR Bad-Neuenahr(A293)/UF DB, Auffahrt BAB A61",DEB17,Bassenheim,A48,,1969,8.7,11.0,reinforced concrete,,2.3,2025,III,0,0,9,7.48631,50.36091
+BR-DE-032697,"AK Koblenz,UF A61 (A48/A61)/TBW 1 FR Montabaur",DEB17,Bassenheim,A48,A 61,1970,65.0,13.0,prestressed concrete,,3.0,2019,I,5,0,9,7.48404,50.35883
+BR-DE-032698,UF K66/Hengsthof(A298)/UNTERF. K66 FR Koblenz,DEB17,Bassenheim,A48,K 66,1969,10.6,21.2,reinforced concrete,,2.7,2025,III,1,0,9,7.47843,50.35503
+BR-DE-032699,UF WW/UFG. WW.,DEB17,Wolken,A48,WiWeg.,1969,7.8,40.3,reinforced concrete,,2.3,2025,III,1,0,9,7.4735,50.35171
+BR-DE-032700,UEF HWW,DEB17,Bassenheim,,A 48,1970,68.7,7.0,prestressed concrete,,2.5,2019,III,1,0,9,7.46769,50.3478
+BR-DE-032701,UF Eiserne Hand(A201)/UFG. EISERNE HAND,DEB17,Wolken,A48,WiWeg.,1968,8.0,73.4,reinforced concrete,,2.0,2025,III,8,1,9,7.45567,50.3414
+BR-DE-032702,UF K95(A202)/UNTERF. K95; FR Koblenz,DEB17,Ochtendung,A48,K 95,1969,11.1,16.2,reinforced concrete,,2.2,2025,III,0,0,9,7.42394,50.34083
+BR-DE-032703,UF L117(A204)/UNTERF. L117,DEB17,Ochtendung,A48,L 117,1968,18.8,16.2,prestressed concrete,,2.1,2025,III,9,0,9,7.41098,50.33132
+BR-DE-032704,UF WW(A205)/UNTERF. WIWEG,DEB17,Waldorferhöfe (Ochtendung),A48,WiWeg.,1968,7.7,34.7,reinforced concrete,,2.4,2025,III,0,0,9,7.39757,50.32763
+BR-DE-032705,UF WW(A206)/UNTERF. WW.,DEB17,Ochtendung,A48,G,1968,7.7,30.5,reinforced concrete,,2.0,2025,III,1,0,9,7.38047,50.32797
+BR-DE-032706,UF Radweg(A207)/Unterführung Radweg; FR Koblenz,DEB17,Minkelfeld,A48,Radweg,1969,15.6,14.8,reinforced concrete,,2.8,2025,III,0,0,9,7.37253,50.32573
+BR-DE-032707,UF Wirtschaftsweg(A208)/UNTERFG. WIWEG,DEB17,Ruitsch,A48,WiWeg.,1968,7.8,37.2,reinforced concrete,,2.0,2025,III,0,0,9,7.36511,50.32138
+BR-DE-032708,UF Wirtschaftsweg(A209)/UNTERFG. WIWEG,DEB17,Ruitsch,A48,WiWeg.,1968,7.8,50.5,reinforced concrete,,2.2,2025,III,1,0,9,7.3566,50.31754
+BR-DE-032709,UF K49(A210)/UFG. K49,DEB17,Ruitsch,A48,K 49,1968,9.5,40.5,reinforced concrete,,2.3,2025,III,0,0,9,7.34828,50.31615
+BR-DE-032710,UEF L98 bei AK Koblenz/Überführung L 98,DEB17,Bassenheim (AK Koblenz),L98,A 61,1971,78.8,11.3,prestressed concrete,,3.0,2020,II,1,0,9,7.47987,50.36121
+BR-DE-032711,UF Wirtschaftsweg/Unterführung,DEB17,AK Koblenz (37) - AS KO-Metternich (38),A61,WiWeg.,1969,8.8,54.0,reinforced concrete,,2.0,2020,III,2,0,9,7.48938,50.35531
+BR-DE-032712,UF Wirtschaftsweg(A541)/UNTERFG WIWEG,DEB17,Dieblich,A61,WiWeg.,1970,7.2,18.2,reinforced concrete,,2.0,2020,III,1,0,9,7.48685,50.30236
+BR-DE-032713,AS Koblenz-Dieblich B411(A543)/AS Koblenz-Dieblich; FR Koblenz,DEB17,Dieblich-Berg,A61,B 411,1970,23.5,18.8,prestressed concrete,,3.0,2020,V,3,0,9,7.48849,50.30104
+BR-DE-032714,"K 069, ÜFG. K69/B411/",DEB17,Dieblich Berg,K69,A 61,1970,57.7,9.0,prestressed concrete,,3.0,2024,II,3,0,9,7.48769,50.30029
+BR-DE-032715,"B 256, DB-BRÜCKE PLAIDT/DB-BRÜCKE",DEB17,Plaidt,B256,,1960,86.0,13.6,prestressed concrete,,2.5,2022,V,5,0,9,7.38852,50.3961
+BR-DE-032716,"B 256, MÜHLWEGBRÜCKE KRETZ/MÜHLWEGBR. KRETZ",DEB17,Kretz,B256,G,1961,20.6,14.0,reinforced concrete,,2.6,2022,IV,5,0,9,7.35178,50.39366
+BR-DE-032717,"B 416, L 117, Anschluß Kobern/Unterführung der L 117, SOLLIGERBBR. KOBERN",DEB17,Kobern,B416,L 117,1970,16.6,10.7,prestressed concrete,,2.3,2021,V,1,0,9,7.46067,50.30829
+BR-DE-032718,"B 416, EHEM. FÄHRZUFAHRT/ZUFAHRT PARKPL.",DEB17,Kobern,B416,G,1969,6.2,10.5,reinforced concrete,,2.0,2024,II,2,0,9,7.46117,50.31064
+BR-DE-032719,"B 416, BR. ÜB. WEINBERGENTWÄSSERUNG/",DEB17,Kobern,B416,,1939,3.0,11.0,stone,,2.3,2024,II,0,0,9,7.46865,50.31848
+BR-DE-032720,"B 416, BACHBRÜCKE BELLTAL/BACHBR. BELLTAL",DEB17,Kobern,B416,WiWeg.,1939,6.0,10.5,reinforced concrete,,1.9,,II,4,0,9,7.47767,50.32165
+BR-DE-032721,"B 411, TALBR. ZUBR. ZUR A61/Talbr. Dieblich",DEB17,Dieblich,B411,WiWeg.,1971,72.8,11.5,prestressed concrete,,2.9,2022,I,0,0,9,7.46656,50.3067
+BR-DE-032722,"B 411, WWUFG. B. DIEBLICH/",DEB17,Dieblich,B411,WiWeg.,1970,6.8,24.4,reinforced concrete,,2.5,2022,II,0,0,9,7.47945,50.3155
+BR-DE-032723,"B 411, ÜBERF. K68/B411/ÜBERF. K68,WW/ B411",DEB17,Dieblich,K68,B 411,1971,16.6,15.2,prestressed concrete,,2.9,2022,V,0,0,9,7.48633,50.31528
+BR-DE-032724,UF Mosel+B411/49/416+DB-Moseltalbrücke Winningen/Moseltalbrücke Winningen,DEB17,Dieblich,A61,B 49,1972,935.1,30.0,steel,,3.5,2022,V,2,0,9,7.49256,50.31367
+BR-DE-032725,UF WW(A646)/Rahmen unter Fahrtrichtung Köln,DEB17,Saffig,A61,WiWeg.,1972,7.4,14.8,reinforced concrete,,2.0,2020,III,3,0,9,7.42266,50.36665
+BR-DE-032726,"UF Wirtschaftsweg (A 61)/Teilbauwerk 1, FR Köln",DEB17,Saffig,A61,WiWeg.,1972,6.7,15.0,reinforced concrete,,2.3,2020,III,1,1,9,7.40591,50.37648
+BR-DE-032727,"B 411, UFG. K69 B. DIEBLICH/UFG. K69 B. DIEBLICH",DEB17,Dieblich,B411,K 69,1973,81.9,15.2,prestressed concrete,,2.2,2024,II,2,0,9,7.46833,50.31096
+BR-DE-032728,"B 411, FUSSG. ÜFG. DIEBLICH/FUSSG. ÜFG. DIEBLICH",DEB17,Dieblich,,B 411 (Ast),1973,22.8,2.8,prestressed concrete,,2.0,2022,,3,0,9,7.46929,50.31109
+BR-DE-032729,UEF B256-AS Kruft(A640)/UEF B256-AS Kruft,DEB17,Kruft,B256,A 61,1973,69.0,14.5,prestressed concrete,,3.3,2020,II,9,0,9,7.34579,50.39328
+BR-DE-032730,UEF L123 (A 61)/UEF L123,DEB17,Bassenheim,L123,A 61,1973,78.3,10.5,reinforced concrete,,3.2,2020,II,1,0,9,7.44889,50.36579
+BR-DE-032731,UEF WW bei Bassenheim(A61)/UEF WW,DEB17,Bassenheim,,A 61,1973,47.0,10.5,prestressed concrete,,2.5,2020,,1,0,9,7.45864,50.36693
+BR-DE-032732,UF Nette+Gemeindestraße-Nettetalbrücke(A642)/NETTETALBRÜCKE; FR Köln,DEB17,Plaidt,A61,G,1974,730.0,14.6,prestressed concrete,,3.2,2020,II,0,0,9,7.38102,50.3824
+BR-DE-032733,UF K63 (A 61)/UF K63,DEB17,Saffig,A61,K 63,1973,13.5,51.8,reinforced concrete,,2.2,2021,III,4,1,9,7.41075,50.3751
+BR-DE-032734,"UF Lützelbach+Gemeindestraße-TB Lützelbach(A650)/UF Lützelbach, FR Köln",DEB17,Bassenheim,A61,K 88,1974,507.0,14.6,prestressed concrete,,3.4,2020,II,1,0,9,7.47096,50.36511
+BR-DE-032735,UEF Fußweg,DEB17,Kretz,,A 61,1974,80.3,2.2,prestressed concrete,,2.3,2020,,0,0,9,7.35279,50.39201
+BR-DE-032736,UEF Gemeindestraße,DEB17,Kretz,,A 61,1973,46.8,9.5,prestressed concrete,,2.0,2020,,1,0,9,7.36147,50.39123
+BR-DE-032737,UF L117(A643)/UF L117; FR Köln,DEB17,Plaidt,A61,L 117,1973,29.5,16.5,prestressed concrete,,3.0,2020,II,5,0,9,7.38668,50.37904
+BR-DE-032738,UEF WW (A 61)/UEF WW,DEB17,Plaidt (nördl. AS Plaidt),,A 61,1974,49.8,6.5,prestressed concrete,,2.2,2020,III,1,0,9,7.39418,50.37743
+BR-DE-032739,UEF HWW,DEB17,Winningen,,A 61,1972,89.0,6.5,steel,,2.5,2022,V,0,0,9,7.49889,50.31748
+BR-DE-032740,"B 416, HOHESTEINSBACH-BRÜCKE/HOHESTEINSBACH-BR.",DEB17,Kobern,B416,,1950,3.0,10.5,stone,,2.2,2022,II,2,0,9,7.46184,50.31285
+BR-DE-032741,"UEF WW Rab-Denkmal/UEF WW Rab-Denkmal, Bassen",DEB17,Bassenheim,,,1938,10.0,28.0,reinforced concrete,,3.0,2025,V,0,0,9,7.48675,50.36066
+BR-DE-032742,"B 042, Urbar, Zufahrt Kanu-Heim/Überführung über die B 042 und die DB",DEB17,Urbar,,B 42,2013,54.0,4.7,steel,,2.1,2024,I,3,0,9,7.61841,50.37939
+BR-DE-032743,"B 042, BACHBR. MALLENDAR/BACHBR. MALLENDAR",DEB17,Mallendar,B42,,1964,5.2,14.0,reinforced concrete,,2.2,2022,III,12,0,9,7.6186,50.3892
+BR-DE-032744,"B 049, Weltersbachbrücke/Weltersbachbrücke",DEB17,Dieblich,B49,,1920,8.9,10.6,reinforced concrete,,2.2,2020,II,0,0,9,7.50705,50.30684
+BR-DE-032745,"B 049, KONDERBACHBRÜCKE/",DEB17,Lay,B49,,1948,5.4,29.4,stone,,2.7,2020,II,3,0,9,7.51423,50.30754
+BR-DE-032746,"B 009, ANSCHL. GEW. GEB. MÜLH.-KÄRL./Fahrtrichtung Bonn",DEB17,Urmitz-Bahnhof,B9,G,1997,12.8,13.8,reinforced concrete,,2.4,2022,II,1,0,9,7.51883,50.39789
+BR-DE-032747,UEF HWW(A538)/UEF HWW,DEB17,Winningen,,A 61,1972,56.0,6.5,prestressed concrete,,3.0,2020,V,1,0,9,7.50461,50.32081
+BR-DE-032748,UEF HWW,DEB17,Winningen,,A 61,1972,46.8,6.5,prestressed concrete,,2.5,2020,III,0,0,9,7.51205,50.3271
+BR-DE-032749,UEF K89(A536)/UEF K89,DEB17,Winningen,K89,A 61,1971,66.1,9.0,prestressed concrete,,3.3,2020,II,2,0,9,7.51358,50.33269
+BR-DE-032750,"B 009, Ufg. Gemeindestraße/Üfg, Fahrtrichtung Bonn",DEB17,Mülheim-Kärlich,B9,G,1967,11.1,12.1,reinforced concrete,,2.4,2022,III,20,0,9,7.53871,50.39558
+BR-DE-032751,"B 042, Leerbachverrohrung Vallendar/Leerbachverrohrung im Bereich der Bundesstraße",DEB17,Vallendar,B42,,1978,5.5,24.3,reinforced concrete,,2.1,2023,III,23,0,9,7.61324,50.39777
+BR-DE-032752,"B 049, MÜHLGR. KONDERBACH/MÜHLGRABENBRÜCKE",DEB17,Lay,B49,,1948,4.4,16.4,stone,,2.3,2020,II,3,0,9,7.51416,50.30751
+BR-DE-032753,UEF FELDWEG(A449)/UEF Feldweg,DEB17,Polch,,A 48,1967,45.2,6.5,prestressed concrete,,2.8,2019,V,1,0,9,7.25945,50.29504
+BR-DE-032754,"AS Mayen,UF B262/AS Mayen, B262 (FR Koblenz)",DEB17,Alzheim,A48,B 262,1967,16.7,15.8,prestressed concrete,,2.4,2025,III,4,0,9,7.25117,50.29009
+BR-DE-032755,UEF L52 bei AS Mayen/UEF L52,DEB17,Kehrig,L52,A 48,1967,51.3,10.5,prestressed concrete,,3.0,2019,II,0,0,9,7.24459,50.28243
+BR-DE-032756,UF K28(A452)/UF K28 (FR Koblenz),DEB17,Kehrig,A48,K 28,1967,9.9,14.8,reinforced concrete,,1.9,2025,III,1,0,9,7.24155,50.27664
+BR-DE-032757,UF WW(A453)/UF WW (FR Koblenz),DEB17,Kehrig,A48,G,1967,7.3,14.8,reinforced concrete,,2.7,2025,III,1,0,9,7.22971,50.26857
+BR-DE-032758,UF Elzbach + WW-Elztalbrücke(A399)/UF Elzbach,DEB17,Kaifenheim,A48,,1966,379.3,29.5,prestressed concrete,,2.4,2024,II,1,0,9,7.22135,50.2605
+BR-DE-032759,"B 262, WWUFG/UNTERF. WIRTSCH. WEG",DEB17,Mayen,B262,WiWeg.,1970,10.1,19.6,reinforced concrete,,2.2,2022,II,2,0,9,7.24024,50.29756
+BR-DE-032760,"B 416, Gehweg-ufg bei Gondorf/F-UFG. B. GONDORF",DEB17,Gondorf,B416,G+R,1969,4.0,15.5,reinforced concrete,,1.9,2020,II,3,0,9,7.46146,50.29313
+BR-DE-032761,"B 416, Ufg. ehem. Fährzufahrt Gondorf/Ufg. ehem. Fährzufahrt",DEB17,Gondorf,B416,G,1969,7.6,10.5,reinforced concrete,,2.4,2020,II,1,0,9,7.46027,50.29193
+BR-DE-032762,"B 416, ÜFG. B416/L122/Anschluss Lehmen",DEB17,Lehmen,B416,B 416 (Ast),1970,22.6,11.0,prestressed concrete,,2.1,2022,II,1,0,9,7.45585,50.28776
+BR-DE-032763,"B 416, FÄHRWEGUFG. LEHMEN/FÄHRWEGUFG. LEHMEN",DEB17,Lehmen,B416,G,1967,10.2,11.2,reinforced concrete,,2.3,2020,II,0,0,9,7.45552,50.28397
+BR-DE-032764,"B 416, FUSSG. UFG. B. LEHMEN/FUSSG. UFG. B. LEHMEN",DEB17,Lehmen,B416,G+R,1970,3.0,10.6,reinforced concrete,,2.1,2020,II,0,0,9,7.45594,50.2825
+BR-DE-032765,"B 049, ASPELERBACH-BRÜCKE/BACHBR. B. NIEDERFEL",DEB17,Niederfell,B49,,1952,8.2,12.5,stone,,2.9,2020,II,0,0,9,7.46422,50.29446
+BR-DE-032766,"B 049, ALKENERBACHBRÜCKE/Brücke in der Fahrbahnmitte",DEB17,Alken,B49,,1935,5.8,7.8,stone,,2.7,2020,II,0,0,9,7.44618,50.25023
+BR-DE-032767,"B 049, BRODENBACHBRÜCKE/moselseitige Verbreiterung",DEB17,Brodenbach,B49,,1962,6.5,3.8,reinforced concrete,,3.0,2020,III,4,0,9,7.44716,50.22971
+BR-DE-032768,"B 049, Ehrbachbrücke in Brodenbach/EHRBACHBR. I. BRODENB.",DEB17,Brodenbach,B49,,1962,9.7,16.3,reinforced concrete,,2.3,2020,II,3,0,9,7.44439,50.22664
+BR-DE-032769,"B 049, Baybachbrücke in Burgen/BAYBACHBR.",DEB17,Burgen,B49,,1962,8.3,21.6,reinforced concrete,,3.3,2022,II,1,0,9,7.38752,50.21165
+BR-DE-032770,"B 411, WWÜFG. B. DIEBLICH/ÜFG. WW. B. DIEBLICH",DEB17,Dieblich,,B 411,1970,23.0,6.6,reinforced concrete,,2.7,2022,,0,0,9,7.47053,50.29857
+BR-DE-032771,"B 416, Fußgängerunterführung bei GONDORF/F-UFG. B. GONDORF",DEB17,Gondorf,B416,G+R,1970,2.5,10.5,reinforced concrete,,2.1,2020,II,1,0,9,7.46201,50.29536
+BR-DE-032772,"B 416, NOTHBACHBR. GONDORF/LEHMEN/NOTHBACHBRÜCKE GONDORF/LEHMEN",DEB17,Gondorf,B416,,1969,4.0,10.5,reinforced concrete,,1.9,2022,II,0,0,9,7.45814,50.29002
+BR-DE-032773,"B 327, ANSCHLUSS HÜNENFELD/ANSCHLUSS B 327 / K 79",DEB17,Hünenfeld,B327,K 79,2008,10.3,14.8,reinforced concrete,restriction for heavy traffic,1.9,2025,I,2,1,9,7.53732,50.27076
+BR-DE-032774,UF WW(A544)/UF WW,DEB17,Pfaffenheck,A61,WiWeg.,1969,7.4,63.2,reinforced concrete,,2.0,2020,III,0,0,9,7.50018,50.298
+BR-DE-032775,UEF K69,DEB17,Waldesch,K69,A 61,1970,71.2,9.0,prestressed concrete,,2.9,2020,V,1,0,9,7.5099,50.29396
+BR-DE-032776,UEF WW,DEB17,Dieblich-Berg,,A 61,1970,55.0,6.5,prestressed concrete,,3.0,2020,III,0,0,9,7.51031,50.28562
+BR-DE-032777,"B 009, BACHBR. IN RHENS/TAUBERBACHBRÜCKE",DEB17,Rhens,B9,,1920,5.5,9.7,stone,,2.9,2022,III,1,0,9,7.6262,50.27662
+BR-DE-032778,UFG. DB B. SPAY,DEB17,Spay,B9,,1987,30.2,19.0,prestressed concrete,,2.4,2023,II,3,1,9,7.63701,50.24952
+BR-DE-032779,UEF Forstweg(A549)/FORSTWEGÜFG.,DEB17,Waldesch,,A 61,1971,47.0,6.5,prestressed concrete,,2.1,2020,V,2,0,9,7.5157,50.2612
+BR-DE-032780,UEF Forstweg(A548)/UEF Forstweg (A548),DEB17,Mariaroth,,A 61,1971,47.0,6.5,prestressed concrete,,2.7,2020,V,1,0,9,7.50671,50.27255
+BR-DE-032781,"B 009, ÜFG. B9/K78 in Spay/B9/K78 I. SPAY",DEB17,Spay,B9,K 78,1980,9.7,16.2,reinforced concrete,,2.3,2022,II,2,0,9,7.64547,50.25986
+BR-DE-032782,"B 009, Wwufg. SPAY/Wwufg",DEB17,Spay,B9,WiWeg.,1978,5.5,20.0,steel,,2.2,2022,II,0,0,9,7.64271,50.25268
+BR-DE-032783,"B 009, UFG. AS. RHENS-NORD/UFG. AS. RHENS-NORD",DEB17,Rhens,B9,B 9 (Ast),1990,20.0,11.5,prestressed concrete,,2.0,2022,II,1,0,9,7.60697,50.28798
+BR-DE-032784,"B 009, ÜFG. GDE-STR. RHENS/ÜFG. GEM. STR. RHENS",DEB17,Rhens,,B 9,1988,93.5,6.0,prestressed concrete,,2.5,2022,I,2,0,9,7.61001,50.28569
+BR-DE-032785,"L 208, Umgeh. Rhens, ÜFG. L208/B9/ÜFG. L208/B9",DEB17,Rhens,L208,B 9,1988,17.0,10.5,prestressed concrete,,2.4,2022,I,3,0,9,7.61491,50.28134
+BR-DE-032786,"B 009, Umgeh. Rhens/Mühlentalbrücke",DEB17,Rhens,B9,G,1988,169.4,12.0,prestressed concrete,,2.3,2022,II,3,0,9,7.61589,50.28029
+BR-DE-032787,"B 009, ÜFG. JAKOBSBERGERWEG/",DEB17,Rhens,,B 9,1991,22.6,8.5,prestressed concrete,,2.5,2022,I,1,0,9,7.61891,50.27823
+BR-DE-032788,"B 009, FUSSG. UFG. SPAY/",DEB17,Spay,B9,G+R,1982,3.3,22.7,reinforced concrete,,1.2,2022,II,2,0,9,7.6433,50.26394
+BR-DE-032789,"B 327, FGU WALDESCH/FGU WALDESCH",DEB17,Waldesch,B327,G+R,1993,3.8,15.4,reinforced concrete,,2.0,2022,II,0,0,9,7.5495,50.28095
+BR-DE-032790,brug Weißenthurm-Neuwied,DEB17,,,waterway,,,,,,,,,2,0,9,7.45616,50.4206
+BR-DE-032791,Moseltalbrucke (A61),DEB17,,,waterway,,,,,,,,,0,0,9,7.49421,50.31488
+BR-DE-032792,brug Niederfell-Gondorf,DEB17,,,waterway,,,,,,,,,6,1,9,7.46323,50.29729
+BR-DE-032793,brug Alken-Lof,DEB17,,,waterway,,,,,,,,,1,0,9,7.4431,50.2393
+BR-DE-032794,"B 008, ÜFG. B8/L255 VIERWINDEN/ÜFG. B8/L255 VIERWINDEN",DEB18,Griesenbach,B8,L 255,1985,25.8,19.0,prestressed concrete,,1.9,2020,II,16,0,9,7.43765,50.70789
+BR-DE-032795,"B 042, Kreuzungsbauwerk B42/K23 Grenzbrücke zu NRW/Auf- und Abfahrtsrampen",DEB18,Rheinbreitbach,B42,B 42,1991,116.0,11.2,prestressed concrete,,2.4,2020,II,1,0,9,7.21919,50.62647
+BR-DE-032796,"B 042, FUSSG. ÜFG. RHEINBREITBACH/FUSSG. ÜFG. RH. BREIT",DEB18,Rheinbreitbach,,B 42,1988,13.2,1.5,steel,,2.8,2022,,0,0,9,7.21915,50.61933
+BR-DE-032797,"B 042, Üfg. Siebengebirgsstraße/Siebengebirgsstraße",DEB18,Scheuren,,B 42,2008,25.0,10.8,prestressed concrete,,2.0,2019,I,5,0,9,7.21974,50.60722
+BR-DE-032798,"B 042, ÜFG. SCHEURENER STR./ÜFG. SCHEURENER STR.",DEB18,Scheuren,,B 42,2011,19.0,9.0,prestressed concrete,restriction for heavy traffic,2.0,2023,I,2,0,9,7.22126,50.60488
+BR-DE-032799,UEF WW Birken/ÜFG. WW. Birken,DEB18,Birken,,A 3,2011,52.0,6.0,prestressed concrete,,2.0,2022,I,6,0,9,7.3684,50.63486
+BR-DE-032800,"UF K25 bei Windhagen/Unterführung der K25 bei Windhagen (FR Köln,innen)",DEB18,Windhagen,A3,K 25,1997,9.2,11.5,reinforced concrete,,2.0,2024,III,3,0,9,7.34816,50.63987
+BR-DE-032801,UF K32 bei Unterelsaff/Unterführung der K 32 ( FR Köln ),DEB18,Unterelsaff,A3,K 32,1976,10.5,18.8,reinforced concrete,,2.9,2024,III,3,0,9,7.38777,50.62533
+BR-DE-032802,"UF Feldweg bei Elsaff/Feldwegunterführung bei Elsaff ( FR Köln, innen )",DEB18,Etscheid,A3,Sonstige Straße,1974,10.5,16.2,reinforced concrete,,2.4,2024,III,2,0,9,7.39384,50.62308
+BR-DE-032803,UF Hallerbach bei Hammerhof/HALLERBACHDURCHL.; FR Köln,DEB18,Unterelsaff,A3,,1939,11.4,38.0,reinforced concrete,,2.8,2024,III,0,0,9,7.39459,50.62286
+BR-DE-032804,UF Pfaffenbach bei Hammerhof/PFAFFENBACH-DURCHL.; FR Köln,DEB18,WÖLSREEG,A3,,1939,11.7,52.0,reinforced concrete,,2.8,2024,III,1,0,9,7.3986,50.62169
+BR-DE-032805,Wiedbachtalbrücke - UF L255+UF K55+UF Wied/FR Köln (Nord),DEB18,Neustadt / Wied,A3,L 255,1976,387.7,18.5,reinforced concrete,,3.3,2024,IV,2,0,9,7.41164,50.61799
+BR-DE-032806,UEF Feldweg bei Dinkelbach/FELDWEGÜFG.,DEB18,Dinkelbach,,A 3,1978,60.0,6.0,prestressed concrete,,2.4,2024,V,14,0,9,7.38478,50.62764
+BR-DE-032807,UEF K75 (A10)/Überführung der K 75 über die A3 bei Jungfernhof,DEB18,Ammerich,K75,A 3,1976,46.6,10.0,prestressed concrete,,2.5,2024,I,9,0,9,7.42661,50.61129
+BR-DE-032808,AS Neustadt/Wied(A11)/Überführg. K 78 ü A3 bei Jungfernhof,DEB18,Jungfernhof,K78,A 3,1980,55.2,11.0,prestressed concrete,,2.5,2024,I,6,0,9,7.43052,50.60317
+BR-DE-032809,UEF K28 bei Windhagen(A2)/Überführg. K 28 ü. A3 bei Windhagen;,DEB18,Windhagen,K28,A 3,1977,52.3,9.5,prestressed concrete,,2.2,2024,I,2,0,9,7.35354,50.63796
+BR-DE-032810,"B 042, FLUTBRÜCKE/Flutbrücke Unkel",DEB18,Unkel,B42,,1933,67.7,11.8,reinforced concrete,,2.8,2021,III,6,0,9,7.22302,50.59561
+BR-DE-032811,"B 042, Leubsdorferbachbrücke/Leubsdorferbachbrücke",DEB18,Leubsdorf,B42,,2013,2.0,16.2,steel,,2.0,2024,I,2,0,9,7.28689,50.54564
+BR-DE-032812,"B 042, ARIENDORFERBACHBRÜCKE/ARIENDORFERBACHBR.",DEB18,Ariendorf,B42,,1950,3.5,9.9,reinforced concrete,,2.1,2020,II,4,0,9,7.29444,50.53046
+BR-DE-032813,"B 042, ALTERBACHBRÜCKE LINZ/ALTERBACHBR. B42",DEB18,Linz,B42,,1991,4.7,15.6,reinforced concrete,,1.9,2021,II,11,1,9,7.2772,50.56706
+BR-DE-032814,"B 042, Umgehung BAD HÖNNINGEN/Hochstraße Bad Hönningen",DEB18,Bad Hönningen,B42,B 42 (Ast),1973,408.2,11.5,prestressed concrete,,3.0,2024,III,1,0,9,7.30339,50.52093
+BR-DE-032815,"B 042, STAIERBACHTALBRÜCKE/STAIERBACHTALBRÜCKE BAD HÖNNINGEN",DEB18,Bad Hönningen,B42,L 257,1972,169.0,11.5,prestressed concrete,,2.7,2022,III,2,0,9,7.31464,50.51956
+BR-DE-032816,"B 042, F-UFG. BAD HÖNNINGEN/F-UFG. BAD HÖNNINGN",DEB18,Bad Hönningen,B42,G+R,1970,3.5,11.5,reinforced concrete,,2.4,2024,II,3,0,9,7.31801,50.5186
+BR-DE-032817,"B 042, F-UFG. BAD HÖNNINGEN/F-UFG.",DEB18,Bad Hönningen,B42,G+R,1971,3.5,13.8,reinforced concrete,,2.3,2020,II,3,0,9,7.31849,50.51781
+BR-DE-032818,"B 042, ÜFG. WW. BAD HÖNNINGEN/ÜFG. WW./ B 42",DEB18,Bad Hönningen,,B 42,1970,29.0,6.5,prestressed concrete,,2.2,2020,,0,0,9,7.32377,50.51409
+BR-DE-032819,"B 042, ÜFG. G-STR/B42/ÜFG. G-STR/B42",DEB18,Bad Hönningen,,B 42,1972,66.4,9.0,prestressed concrete,,2.9,2020,II,0,0,9,7.32512,50.5117
+BR-DE-032820,"B 042, ÜFG. L87/B42/ÜFG. L87 Ü. B42",DEB18,Bad Hönningen,L87,B 42,1969,21.4,15.0,prestressed concrete,,2.8,2020,II,9,0,9,7.32701,50.50738
+BR-DE-032821,"B 042, BAHLSBACHBRÜCKE/BAHLSBACHBR.",DEB18,Bad Hönningen,B42,,1970,3.5,40.5,reinforced concrete,,2.2,2020,II,1,0,9,7.32561,50.50906
+BR-DE-032822,"B 042, F-UFG. I. BAD HÖNNINGEN/F-UFG. I. BAD HÖNNINGEN",DEB18,Bad Hönningen,B42,G+R,1970,3.5,11.5,reinforced concrete,,2.2,2020,II,1,0,9,7.3169,50.51759
+BR-DE-032823,"B 042, F-UFG. zw. Ariendorf und Bad Hönningen/F-UFG. vor Bad Hönningen",DEB18,Bad Hönningen,B42,G+R,1973,3.2,11.5,reinforced concrete,,2.3,2020,II,5,0,9,7.29839,50.52428
+BR-DE-032824,"B 042, FUSSWEGUFG. LINZ/FUSSWEGUFG. LINZ",DEB18,Linz,B42,G+R,1983,6.6,16.6,reinforced concrete,,2.0,2020,II,6,0,9,7.27829,50.56544
+BR-DE-032825,"B 042, BACHVERROH. KASBACH/",DEB18,Kasbach,B42,,1976,2.3,15.2,reinforced concrete,,2.3,2020,II,2,0,9,7.25897,50.57895
+BR-DE-032826,"B 042, ALWIESBACHBRÜCKE/ALWIESBACHBR. LINZ",DEB18,Linz,B42,,1986,4.9,40.2,reinforced concrete,,2.0,2020,II,4,0,9,7.28025,50.56208
+BR-DE-032827,"B 042, BRÜCKE ÜBER DB/Brücke über die DB bei Unkel",DEB18,Unkel,B42,G+R,2012,52.9,12.1,prestressed concrete,,2.0,2024,I,2,0,9,7.22348,50.59675
+BR-DE-032828,UF K82 bei Fernthal/UNTERF. K82; FR Köln,DEB18,Fernthal,A3,K 82,1978,9.8,14.7,reinforced concrete,,2.1,2024,III,2,0,9,7.43843,50.59792
+BR-DE-032829,UF Gemeindestraße bei Dasbach/Üfg BAB A3 über GV Dasbach-Hombach,DEB18,Dasbach,A3,G,2000,6.8,37.4,reinforced concrete,,2.2,2024,II,7,0,9,7.47286,50.58112
+BR-DE-032830,UF K90 bei Epgert(A15)/UNTERF. K90; FR Köln,DEB18,Epgert,A3,K 90,1968,8.7,14.9,reinforced concrete,,2.5,2024,III,6,0,9,7.48686,50.57944
+BR-DE-032831,UEF Geh+Radweg neben K85/Grübelshof/Geh-/Radwegbrücke über die ICE,DEB18,Fernthal,,A 3,2001,48.4,2.5,prestressed concrete,,2.2,2024,,1,0,9,7.44826,50.59366
+BR-DE-032832,"B 256, Wwufg Bonefeld/",DEB18,Bonefeld,B256,WiWeg.,1999,7.8,10.2,reinforced concrete,,1.6,2021,II,3,0,9,7.48813,50.52815
+BR-DE-032833,UEF L256 bei Fernthal(A12)/Überführung der L256 über die A3 bei Fernthal,DEB18,Fernthal,L256,A 3,1976,46.6,11.0,prestressed concrete,,2.4,2024,II,1,0,9,7.45282,50.59085
+BR-DE-032834,UEF Gemeindestraße-Grubenstraße(A13)/Üfg G.-Str. über die A3 bei Hombach,DEB18,Hombach,,A 3,1978,46.6,9.5,prestressed concrete,,2.2,2024,I,3,0,9,7.46092,50.58586
+BR-DE-032835,"B 042, ÜFG. B 42/K 1/ÜFG. B 42/K 1, Rheinbrohl",DEB18,Rheinbrohl,B42,K 1,1980,11.2,12.2,reinforced concrete,,2.3,2024,II,1,0,9,7.33324,50.50149
+BR-DE-032836,"B 042, FUSSG-UFG. Umgeh. Rheinbrohl/FUSSG-UFG. UMG. RHBR",DEB18,Rheinbrohl,B42,G+R,1981,4.5,12.2,reinforced concrete,,1.0,2021,II,1,1,9,7.33449,50.49927
+BR-DE-032837,"B 256, Umgeh. Rengsdorf, BW 22/Überführung Forstweg",DEB18,Rengsdorf,,B 256,2009,27.0,4.5,prestressed concrete,,1.2,2020,,3,0,9,7.48132,50.50587
+BR-DE-032838,"B 256, Umgeh. Rengsdorf, BW 23/Überführung Wanderweg",DEB18,Rengsdorf,,B 256,2009,28.0,2.8,prestressed concrete,,2.0,2020,,1,0,9,7.48156,50.50963
+BR-DE-032839,"B 256, Umgeh. Rengsdorf, BW 24/Überführung der K 93",DEB18,Rengsdorf,K93,B 256,2011,30.8,13.3,prestressed concrete,,2.0,2022,I,4,0,9,7.48296,50.51368
+BR-DE-032840,UF Feldweg bei Urbach/Feldwegunterführung Urbach; FR Köln,DEB18,Urbach-Überdorf,A3,G,2010,6.1,17.5,reinforced concrete,restriction for heavy traffic,1.9,2024,I,2,0,9,7.57052,50.55648
+BR-DE-032841,"UF L264 bei Urbach-Rüscheid(A20)/Unterführung der L 264 (FR Köln, innen)",DEB18,Dernbach,A3,L 264,1939,15.3,9.1,reinforced concrete,,2.2,2024,IV,5,0,9,7.58228,50.54972
+BR-DE-032842,"UF Dernbach-Rüscheid,(A21)/Unterführung eines Feldweges (FR Köln, innen)",DEB18,Dernbach,A3,G,1966,6.1,3.9,reinforced concrete,,2.1,2024,III,5,0,9,7.59255,50.53912
+BR-DE-032843,UF K120 bei Giershofen/UNTERF. K120; FR Köln,DEB18,Giershofen,A3,K 120,1948,13.4,11.6,reinforced concrete,,2.0,2024,V,1,0,9,7.64678,50.52294
+BR-DE-032844,UF K119(A06)/UNTERF. K119; FR Köln,DEB18,Giershofen,A3,K 119,1975,5.2,3.4,reinforced concrete,,1.8,2024,III,2,0,9,7.65625,50.52318
+BR-DE-032845,"B 413, HOLZBACHBRÜCKE DIERDORF/HOLZBACHBRÜCKE DIERDORF",DEB18,Dierdorf,B413,,1987,12.9,11.3,reinforced concrete,,2.2,2020,II,8,0,9,7.65439,50.54839
+BR-DE-032846,"B 256, Ufg. ICE-Strecke/ÜFG. B 256 ü. DB(ICE)",DEB18,Gierenderhöhe,B256,,2001,19.3,14.6,reinforced concrete,,2.0,2020,II,8,0,9,7.52663,50.56375
+BR-DE-032847,UEF L265+ICE bei Gierend/UEF L265 + ICE bei Gierend,DEB18,Gierend,L265,A 3,2000,133.0,10.5,prestressed concrete,,2.3,2025,I,4,0,9,7.54032,50.55986
+BR-DE-032848,UF DB bei AS Dierdorf/Rampe AS Dierdorf,DEB18,Dierdorf,A3,,1999,21.0,15.0,reinforced concrete,,2.3,2025,II,2,0,9,7.59727,50.53408
+BR-DE-032849,UF B413 bei Kleinmaischeid/UF B413,DEB18,Kleinmaischeid,A3,B 413,1999,16.3,37.5,reinforced concrete,,2.2,2024,II,3,0,9,7.61244,50.52651
+BR-DE-032850,AS Neuwied-UEF B256(A18)bei Willroth/UEF B256,DEB18,Willroth,B256,A 3,1982,70.7,14.5,composite steel and concrete,,3.0,2022,III,10,0,9,7.52652,50.56419
+BR-DE-032851,"AS Dierdorf-UEF L258(A22)/AS. DIERDORF,L258",DEB18,Dernbach,L258,A 3,1980,55.6,11.0,prestressed concrete,,3.0,2024,II,6,0,9,7.59702,50.53542
+BR-DE-032852,"B 413, Wwufg. bei DIERDORF/UFG. WW. B. DIERDORF",DEB18,Dierdorf,B413,WiWeg.,1985,4.5,15.5,reinforced concrete,,1.9,2020,II,0,0,9,7.66537,50.55455
+BR-DE-032853,"B 413, Wwüfg. UMGEH. DIERDORF/ÜFG. WW. UMG. DIERDRF",DEB18,Dierdorf,,B 413,1986,23.4,6.2,prestressed concrete,,2.4,2020,,1,0,9,7.67187,50.55627
+BR-DE-032854,"K 153, ÜFG. K153/B413, Umgeh. Dierdorf/ÜFG. K153/B413",DEB18,Marienhausen,K153,B 413,1986,30.8,10.0,prestressed concrete,,2.2,2020,I,0,0,9,7.67764,50.55674
+BR-DE-032855,"B 413, HOLZBACHBRÜCKE BEI MARIENHAUSEN/HOLZBBR. B. MARIENHS",DEB18,Marienhausen,B413,,1987,9.6,16.2,reinforced concrete,,2.0,2020,II,1,0,9,7.68365,50.55697
+BR-DE-032856,"B 413, Wwüfg MARIENHAUSEN/ÜFG. WW. MARIENHAUSN",DEB18,Marienhausen,,B 413,1987,23.4,6.0,prestressed concrete,,2.1,2020,,0,0,9,7.68778,50.55746
+BR-DE-032857,"B 042, Wiedbrücke Irlich/",DEB18,Neuwied-Irlich,B42,,1964,77.0,11.5,steel,,2.9,2024,V,15,0,9,7.44434,50.44133
+BR-DE-032858,"B 042, OD Hammerstein/Fuß-u. Radwegunterführung Nieder-Hammerstein",DEB18,Hammerstein,B42,G+R,2017,3.0,12.2,reinforced concrete,,1.0,2022,II,2,0,9,7.36734,50.46354
+BR-DE-032859,"B 042, Ufg. Robert-Bosch-Straße Neuwied/Üfg, Fahrtrichtung Neuwied, Innenspur",DEB18,Neuwied,B42,G,1994,12.0,4.8,reinforced concrete,,2.0,2023,II,5,0,9,7.49447,50.44157
+BR-DE-032860,"B 042, Ufg. Bromberger Straße Neuwied/Üfg, Fahrtrichtung Neuwied",DEB18,Neuwied,B42,G,1967,9.8,13.4,reinforced concrete,,2.3,2022,III,5,0,9,7.49242,50.44124
+BR-DE-032861,"B 042, F-Ufg. I. NEUWIED/Fahrtrichtung Linz",DEB18,Neuwied,B42,G+R,1990,3.6,7.4,reinforced concrete,,2.2,2022,III,3,0,9,7.4783,50.44294
+BR-DE-032862,"B 256, Ufg. Allensteiner Straße Neuwied/Üfg, Fahrtrichtung Rengsdorf",DEB18,Neuwied,B256,B 256 (Ast),1972,16.2,15.0,prestressed concrete,,2.2,2022,V,18,0,9,7.48644,50.43784
+BR-DE-032863,"B 256, Ufg. Stettiner Straße Neuwied/Üfg, Fahrtrichtung Rengsdorf",DEB18,Neuwied,B256,G,1978,12.7,15.2,reinforced concrete,,2.2,2022,III,8,0,9,7.48761,50.43508
+BR-DE-032864,"B 256, ÜFG. B 256 über die B 42/Üfg, Fahrtrichtung Rengsdorf",DEB18,Neuwied,B256,B 42,1973,38.5,15.0,composite steel and concrete,,2.5,2021,V,11,0,9,7.48471,50.44191
+BR-DE-032865,"B 256, UFG. GLADBACHER-WEG/Üfg, Fahrtrichtung Rengsdorf",DEB18,Neuwied-Heddesdorf,B256,WiWeg.,1967,9.7,9.8,reinforced concrete,,2.0,2022,III,6,0,9,7.48486,50.44528
+BR-DE-032866,"B 042, Fuß-u. Radweg, Oberhammerstein/Fuß-u. Radweg, Oberhammerstein",DEB18,Hammerstein,B42,G+R,2011,4.2,11.6,reinforced concrete,,2.0,2024,I,0,0,9,7.35411,50.47148
+BR-DE-032867,"B 256, Wwufg ""Hinter Dabach""/Üfg, Fahrtrichtung Rengsdorf",DEB18,Oberbieber,B256,WiWeg.,1997,6.6,10.4,reinforced concrete,,2.1,2022,II,3,1,9,7.48601,50.47368
+BR-DE-032868,"B 042, UNTERFÜHRUNG STADTSTRASSE/Ufg Grosse Fährgasse",DEB18,Leutesdorf,B42,G,1930,5.4,9.4,composite steel and concrete,,2.7,2022,II,0,0,9,7.39029,50.44906
+BR-DE-032869,"B 256, RHEINBRÜCKE NEUWIED/Hauptast, Fahrtrichtung B 042",DEB18,Neuwied/Weißenthurm,B256,G,1978,362.8,10.8,prestressed concrete,,2.5,2023,I,6,0,9,7.46483,50.42317
+BR-DE-032870,"B 256, RHEINBRÜCKE NEUWIED/Hauptast, Fahrtrichtung B 042",DEB18,Neuwied/Weißenthurm,B256,G,1978,146.0,14.5,prestressed concrete,,2.2,2023,I,14,1,9,7.46145,50.42291
+BR-DE-032871,"B 256, Ufg. Anschlußgleis Fa. Dyckerhoff/Ufg. Fahrtrichtung B 042",DEB18,Neuwied,B256,G,1980,70.7,14.5,prestressed concrete,,2.4,2023,IV,2,0,9,7.47524,50.41968
+BR-DE-032872,"B 256, UFG. SANDKAULERWEG/Ufg. Fahrtrichtung B 042",DEB18,Neuwied,B256,G,1980,17.8,14.5,reinforced concrete,,2.3,2022,III,8,1,9,7.4773,50.41964
+BR-DE-032873,"B 256, UFG. HAFENSTR. NEUWIED/Ufg. Hafenstraße, Fahrtrichtung B 042",DEB18,Neuwied,B256,G,1979,15.3,11.0,reinforced concrete,,2.3,2022,III,2,0,9,7.48352,50.42183
+BR-DE-032874,"B 256, Umgeh. Neuwied,Ufg. L307 u. DB/Ufg. L 307 und DB, Fahrtrichtung Neuwieder Kreuz",DEB18,Neuwied,B256,L 307,1981,249.6,11.0,prestressed concrete,,2.9,2023,II,1,0,9,7.48877,50.43114
+BR-DE-032875,"B 042, AS LEUTESDORF SÜD/Üfg. der B42",DEB18,Leutesdorf,B42,G,1992,11.2,11.7,reinforced concrete,,2.0,2022,II,2,0,9,7.39427,50.44655
+BR-DE-032876,"B 042, ÜFG GEMEINDESTR/ÜFG. GEMEINDESTR.",DEB18,Rheinbrohl,,B 42,1983,22.7,8.5,prestressed concrete,,2.2,2022,I,4,1,9,7.33481,50.49563
+BR-DE-032877,"B 042, Umgeh. Rheinbrohl, Kaltenbachtal/Kaltenbachtalbrücke",DEB18,Rheinbrohl,B42,G,1983,95.0,12.2,prestressed concrete,,2.2,2022,II,3,0,9,7.3348,50.49409
+BR-DE-032878,"B 042, WWUFG RHEINBROHL/",DEB18,Rheinbrohl,B42,WiWeg.,1992,11.3,11.5,reinforced concrete,,2.1,2022,II,0,0,9,7.33676,50.48617
+BR-DE-032879,"B 256, Üfg. L258/B256/L258 über B256",DEB18,Neuwied,L258,B 256,1989,30.6,12.2,prestressed concrete,,2.3,2022,I,23,0,9,7.48333,50.45376
+BR-DE-032880,"B 042, FUSSG. UFG. FAHR/FUSSG. UFG. FAHR",DEB18,Neuwied-Fahr,B42,G+R,1987,3.0,11.2,reinforced concrete,,2.3,2022,II,1,0,9,7.41749,50.44551
+BR-DE-032881,"B 042, FUSSG. UFG. FAHR/FUSSG. UFG. FAHR",DEB18,Neuwied-Fahr,B42,G+R,1987,3.0,11.5,reinforced concrete,,1.8,2022,II,0,0,9,7.41901,50.44555
+BR-DE-032882,"B 042, ANSCHLUSS K112/B42/ANSCHL. K-112/B-42",DEB18,Neuwied-Irlich,B42,B 42,1988,103.2,9.5,prestressed concrete,,2.0,2022,II,17,0,9,7.43293,50.44595
+BR-DE-032883,"B 042, FUSSG. UFG. IRLICH/FUSSG. UFG.",DEB18,Neuwied-Irlich,B42,G+R,1987,3.0,13.7,reinforced concrete,,1.8,2022,II,1,0,9,7.43953,50.44384
+BR-DE-032884,"B 042, UFG. GEMDESTR. IRLCH/UFG. GEMDESTR. IRLCH",DEB18,Neuwied-Irlich,B42,G,1987,8.2,11.5,reinforced concrete,,2.0,2022,II,3,0,9,7.44222,50.44252
+BR-DE-032885,"B 256, Wwüfg bei Neuwied/B256 UEBERFG WW",DEB18,Neuwied,,B 256,1994,35.0,4.5,prestressed concrete,,2.2,2022,,9,0,9,7.48496,50.45244
+BR-DE-032886,"B 256, WWÜFG. B. NIEDERBIEBER/",DEB18,Niederbieber,,B 256,1988,28.0,6.0,prestressed concrete,,2.4,2022,,0,0,9,7.4809,50.45887
+BR-DE-032887,"B 256, Üfg. B256/K109/Üfg. B 256, Fahrtrichtung Rengsdorf",DEB18,Neuwied,B256,K 109,1987,22.4,10.4,prestressed concrete,,2.0,2022,II,3,0,9,7.48322,50.46214
+BR-DE-032888,"B 256, Üfg. B256/K116/Üfg, Fahrtrichtung Rengsdorf",DEB18,Niederbieber,B256,K 116,1995,95.5,13.6,prestressed concrete,,2.5,2023,II,12,0,9,7.48718,50.46607
+BR-DE-032889,"B 256, Aubach-Talbrücke/Üfg, Fahrtrichtung Rengsdorf",DEB18,Oberbieber,B256,,1998,321.0,10.0,prestressed concrete,,2.0,2021,II,2,0,9,7.4863,50.46899
+BR-DE-032890,"B 256, ÜFG. K108/B256/ÜFG. DER K108",DEB18,Oberbieber,K108,B 256,1995,35.0,10.0,prestressed concrete,,2.2,2022,I,1,0,9,7.48756,50.47584
+BR-DE-032891,"B 256, WWufg Wallenbusch/Üfg, Fahrtrichtung Rengsdorf",DEB18,Melsbach,B256,WiWeg.,1997,6.2,10.1,reinforced concrete,,2.1,2022,II,3,0,9,7.49335,50.47898
+BR-DE-032892,"B 256, Wallbach-Talbrücke/Üfg, Fahrtrichtung Rengsdorf",DEB18,Neuwied-Oberbieber,B256,WiWeg.,1999,446.5,10.0,prestressed concrete,,2.7,2022,II,2,0,9,7.49528,50.48564
+BR-DE-032893,"B 256, Umgeh. Rengsdorf, BW 16/",DEB18,Rengsdorf,L260,B 256,2007,63.0,10.8,prestressed concrete,restriction for heavy traffic,2.0,2020,I,1,0,9,7.49582,50.48948
+BR-DE-032894,"B 256, Umgeh. Rengsdorf, BW 17/",DEB18,Rengsdorf,K104,B 256,2007,60.1,10.8,prestressed concrete,,1.8,2020,I,0,0,9,7.49502,50.49146
+BR-DE-032895,"B 256, Umgeh. Rengsdorf, BW 18/Talbrücke Dällsborn, Fahrtrichtung Altenkirchen",DEB18,Rengsdorf,B256,,2009,126.0,10.4,prestressed concrete,restriction for heavy traffic,2.3,2021,I,2,0,9,7.49311,50.49363
+BR-DE-032896,"B 256, Umgeh. Rengsdorf, BW 19/Talbrücke Brückenbach",DEB18,Rengsdorf,B256,,2010,151.5,16.4,reinforced concrete,restriction for heavy traffic,2.2,2022,I,1,0,9,7.4872,50.49479
+BR-DE-032897,"B 256, Umgeh. Rengsdorf, BW 20/Überführung der K 106",DEB18,Rengsdorf,K106,B 256,2010,34.0,10.1,prestressed concrete,,2.3,2022,I,6,1,9,7.48167,50.49757
+BR-DE-032898,"B 256, Auf- und ABFAHRT ZUR STADT NR/ABFAHRT ZUR STADT",DEB18,Neuwied,B256,B 256,1978,290.5,11.0,prestressed concrete,,2.5,2022,V,12,0,9,7.4633,50.42349
+BR-DE-032899,"B 256, AUFFAHRT AUS STADT/AUFF. AUS STDT. NEUW",DEB18,Neuwied,B256,,1978,83.5,9.5,prestressed concrete,,2.3,2023,III,12,0,9,7.46517,50.42392
+BR-DE-032900,"B 256, Fussgängerrampe Neuwied/Fußgängerrampe NR, Unterstromseitig",DEB18,Neuwied,,,1978,99.8,3.5,reinforced concrete,,2.9,2022,,11,0,9,7.46187,50.42325
+BR-DE-032901,"B 256, Schneckenrampe Neuwied/Schneckenrampe NR, Oberstromseitig",DEB18,Neuwied,,,1978,92.0,2.5,reinforced concrete,,2.4,2021,,14,1,9,7.46157,50.42268
+BR-DE-032902,"B 413, OMMELSBBR. I. ISENBURG/OMMELSBBR.",DEB18,Isenburg,B413,,1963,2.9,13.7,reinforced concrete,,2.4,2020,III,2,0,9,7.59299,50.47757
+BR-DE-032903,"B 042, Unterführung Rostocker Straße/Ufg, Fahrtrichtung Neuwied",DEB18,Neuwied,B42,G,1994,11.1,13.4,reinforced concrete,,2.3,2023,II,1,0,9,7.50033,50.44191
+BR-DE-032904,"B 042, ÜFG. L259/B42/ÜFG. L 259/B42",DEB18,Block,L259,B 42,1969,34.8,10.5,prestressed concrete,,2.8,2022,V,8,1,9,7.51087,50.43891
+BR-DE-032905,"B 042, Wwufg Neuwied-Block/Ufg, Fahrtrichtung Koblenz",DEB18,Block,B42,WiWeg.,1969,6.6,10.2,reinforced concrete,,2.5,2023,III,1,0,9,7.51636,50.43612
+BR-DE-032906,"B 042, ÜFG. WW. NEUWIED/BENDORF/ÜFG. WW. NEUWD/BENDF",DEB18,Bendorf,,B 42,1969,32.0,8.0,prestressed concrete,,2.5,2022,,1,0,9,7.53769,50.43323
+BR-DE-032907,"B 042, ÜFG. K114/B42/ÜFG. K114/B42",DEB18,Engers,K114,B 42,1970,34.9,10.5,prestressed concrete,,2.8,2022,I,10,0,9,7.54566,50.43283
+BR-DE-032908,"B 413, ISERBBR. I. ISENBURG/ISERBBR. I. ISENBURG",DEB18,Isenburg,B413,,1977,3.1,14.0,reinforced concrete,,2.3,2020,II,2,0,9,7.58876,50.47581
+BR-DE-032909,"B 413, SAYNBACHBR. LACHNITZMÜHLE/BR. LACHNITZM. ISENB",DEB18,Isenburg,B413,,1983,28.8,11.5,prestressed concrete,,2.5,2020,II,1,0,9,7.57947,50.46813
+BR-DE-032910,"B 413, OMMELSBACHBR. ISENBURG/OMMELSBACHBR. ISENB",DEB18,Isenburg,B413,,1976,2.2,10.7,reinforced concrete,,2.3,2020,II,1,0,9,7.59251,50.47665
+BR-DE-032911,spoorbrug Urmitz-Engers,DEB18,,,waterway,,,,,,,,,0,0,9,7.52667,50.42112
+BR-DE-032912,"UF L317 (A58)/UF L317, FR Köln",DEB1A,Nentershausen,A3,L 317,1938,12.8,11.3,reinforced concrete,,2.3,2024,III,2,0,9,7.93428,50.41335
+BR-DE-032913,B 42 FUSSG. UFG./FUSSG. UFG.,DEB1A,Lahnstein,B42,G+R,1987,3.5,4.4,reinforced concrete,,2.1,2022,III,17,0,9,7.61218,50.30245
+BR-DE-032914,B 42 BERGWEGBR./BERGWEGBR.,DEB1A,Lahnstein,B42,G,1972,91.1,12.2,prestressed concrete,,2.0,2023,II,26,0,9,7.61314,50.30149
+BR-DE-032915,B 260 ALLERHEILIGENB. BR./ALLERHEILIGENB. BR.,DEB1A,Lahnstein,B260,B 260 (Ast),1977,501.5,11.5,prestressed concrete,,3.0,2024,II,0,0,9,7.62077,50.31245
+BR-DE-032916,B 42 UFG. PANZERSTRASSE/UFG. PANZERSTRASSE,DEB1A,Lahnstein,B42,B 42 (Ast),1974,66.0,13.7,prestressed concrete,,2.9,2023,III,7,0,9,7.60366,50.32128
+BR-DE-032917,B 42 UFG. BECHERHÖLLSTR./UFG. BECHERHÖLLSTR.,DEB1A,Lahnstein,B42,G,1974,84.0,9.5,prestressed concrete,,1.8,2022,I,9,0,9,7.60262,50.31697
+BR-DE-032918,B 42 UF. ALLERHEILIGENBW/UF. ALLERHEILIGENBW,DEB1A,Lahnstein,B42,G,1977,63.8,9.5,prestressed concrete,,1.9,2021,I,6,0,9,7.60834,50.31179
+BR-DE-032919,B 260 UFG. IN DER GRUB/UFG. IN DER GRUB,DEB1A,Lahnstein,B260,G,1975,9.5,11.4,reinforced concrete,,2.0,2020,II,2,0,9,7.61642,50.31012
+BR-DE-032920,B 42 LAHNBR. AST-B42/LAHNBR. AST-B42,DEB1A,Lahnstein,B42,B 260,1979,340.3,12.0,prestressed concrete,,2.5,2018,II,1,0,9,7.61179,50.30905
+BR-DE-032921,B 260/L 327 LAHNBRÜCKE 2/LAHNBRÜCKE 2,DEB1A,Bad Ems,B260,waterway,1993,58.0,18.1,prestressed concrete,,2.7,2023,II,20,0,9,7.73064,50.32856
+BR-DE-032922,B 260 Fachbach Bad-Ems/Lahnbrücke 1,DEB1A,Bad Ems,B260,G,2003,483.0,13.1,reinforced concrete,,2.7,2019,II,0,0,9,7.68608,50.33796
+BR-DE-032923,B 260 LAHNBR. KOPPELHECK/LAHNBR. KOPPELHECK,DEB1A,Bad Ems,B260,waterway,1994,70.0,9.0,reinforced concrete,,2.3,2025,II,2,0,9,7.78476,50.31716
+BR-DE-032924,B 260 Rad-/Gehwegunterführung Fachbach/Rad- und Gehwegunterführung,DEB1A,Fachbach,B260,G+R,2002,3.8,15.0,reinforced concrete,,2.2,2022,II,3,0,9,7.6834,50.33907
+BR-DE-032925,B 260 Brücke zur Überquerung der Kläranlage in Bad/Brücke über Kläranlage in Bad Ems,DEB1A,Bad Ems,B260,,1998,235.5,11.5,prestressed concrete,,2.4,2023,II,0,0,9,7.69573,50.33334
+BR-DE-032926,B 260 Rad-/Fußwegüberführung Lindenbach (BW 7)/Rad und Fußweg Lindenbach,DEB1A,Bad Ems,,B 260,2000,13.2,3.0,reinforced concrete,,2.0,2022,,5,0,9,7.70591,50.3307
+BR-DE-032927,B 260 BW 12 Fußgängerüberführung/BW 12,DEB1A,Bad Ems,,B 260,2005,31.2,2.7,reinforced concrete,restriction for heavy traffic,2.0,2023,,3,0,9,7.71786,50.33014
+BR-DE-032928,B 417 ERS. F. KETTENBRÜCKE./ERS. F. KETTENBR.,DEB1A,Nassau,B417,waterway,2005,102.9,9.5,steel,,2.2,2023,II,9,0,9,7.79614,50.31153
+BR-DE-032929,B 261 REMY-BR. BAD EMS/REMY-BR. BAD EMS,DEB1A,Bad Ems,B261,,1981,88.0,16.0,prestressed concrete,,2.4,2021,II,0,0,9,7.70932,50.33283
+BR-DE-032930,B 261 LAHNKANAL BRÜCKE BAD EMS/LAHNKANALBRÜCKE,DEB1A,Bad Ems,B261,waterway,1982,22.7,19.0,prestressed concrete,,2.3,2022,II,6,0,9,7.70806,50.33215
+BR-DE-032931,B 261 FUSSGÄNGER UFG. BAD EMS/FUSSG. UFG. BAD EMS,DEB1A,Bad Ems,B261,G+R,1980,3.2,12.5,reinforced concrete,restriction for heavy traffic,2.0,2022,II,4,0,9,7.71104,50.33324
+BR-DE-032932,B 260 Brücke Dausenau/BW 1 Ortskernentlastung Dausenau,DEB1A,Dausenau,B260,waterway,2007,78.5,10.8,prestressed concrete,restriction for heavy traffic,2.0,2020,I,8,0,9,7.75807,50.32871
+BR-DE-032933,B 260 Brücke Dausenau/BW 2 Ortskernentlastung Dausenau,DEB1A,Dausenau,B260,waterway,2012,148.0,11.3,prestressed concrete,restriction for heavy traffic,2.2,2023,I,1,0,9,7.76547,50.32189
+BR-DE-032934,B 260 Rad und Gehweg/Rad und Gehweg unter B 260,DEB1A,Nassau,B260,G+R,1996,3.4,16.4,reinforced concrete,,2.0,2019,II,0,0,9,7.78949,50.31427
+BR-DE-032935,B 260 Geh und Radweg neben Bundesstraße/Geh und Radwegbrücke neben Brücke Mühlbach,DEB1A,Nassau,,,1995,17.0,2.5,reinforced concrete,,2.0,2019,,0,0,9,7.79026,50.31428
+BR-DE-032936,B 260 Mühlbachbrücke/Brücke Mühlbach,DEB1A,Nassau,B260,,1996,9.2,8.4,reinforced concrete,,2.2,2019,II,0,0,9,7.79026,50.31428
+BR-DE-032937,B 417 Unterführung Nassau/Unterführung Bund,DEB1A,Nassau,B417,,1988,4.3,9.4,reinforced concrete,,2.3,2023,,2,0,9,7.79802,50.31189
+BR-DE-032938,B 417 Rad-und Gehwegbrücke/Rad und Gehwegbrücke,DEB1A,Obernhof,,,2000,6.0,2.5,reinforced concrete,,1.3,2022,,0,0,9,7.86935,50.32339
+BR-DE-032939,B 417 GELBACHBR. OBERNHOF/GELBACHBR. OBERNHOF,DEB1A,Obernhof,B417,,1963,23.1,13.0,reinforced concrete,,2.3,2024,II,0,0,9,7.84566,50.3094
+BR-DE-032940,B 417 WASELBACHBR. B417/WASELBACHBR. B417,DEB1A,Laurenburg/Holzappel,B417,,1870,2.9,10.4,stone,,3.0,2022,II,3,0,9,7.9048,50.33688
+BR-DE-032941,B 417 BACHBR. B. ALTENDIEZ/BACHBR. B. ALTENDIEZ,DEB1A,Altendiez,B417,,1870,2.7,7.0,stone,,2.0,2023,II,0,0,9,7.96675,50.37129
+BR-DE-032942,B 417 LAHNBRÜCKE DIEZ/LAHNBRÜCKE DIEZ,DEB1A,Diez,B417,G+R,1950,90.0,12.0,reinforced concrete,,2.2,2020,II,12,0,9,8.00546,50.37005
+BR-DE-032943,B 54 Überführung der B54 über die DB und das Aarta/BW 1 Aartalbrücke,DEB1A,Diez,B54,WiWeg.,1998,150.2,13.1,prestressed concrete,,2.2,2021,II,23,0,9,8.03177,50.36206
+BR-DE-032944,B 417 FUSSG. ÜFG. DIEZ/FUSSG. ÜFG. DIEZ,DEB1A,Diez,,B 417,1975,15.0,2.2,steel,,2.3,2022,,9,0,9,8.01925,50.3699
+BR-DE-032945,B 54 DB-BR. LAHN-STRECKE/DB-BR. LAHN-STRECKE,DEB1A,Diez,B54,G,1987,38.3,16.6,prestressed concrete,,2.3,2023,II,12,0,9,8.03944,50.37449
+BR-DE-032946,B 54 DB-BR. WESTERWLDSTR/DB-BR. WESTERWLDSTR,DEB1A,Diez,B54,,1988,45.6,13.1,prestressed concrete,,2.4,2019,II,7,0,9,8.03929,50.37547
+BR-DE-032947,B 54 GEH U. RADWEGUNTERF/GEH U. RADWEGUNTERF,DEB1A,Diez,B54,G+R,1985,3.8,10.5,reinforced concrete,,2.2,2022,II,3,0,9,8.03232,50.35986
+BR-DE-032948,B 54 BR. HOHE STRASS B54/BR. HOHE STRASS B54,DEB1A,Diez,,B 54,1996,29.8,6.5,prestressed concrete,,2.3,2023,II,2,0,9,8.03384,50.36726
+BR-DE-032949,B 417 Neue Aarbrücke/Neue Aarbrücke,DEB1A,Diez,B417,,2020,15.1,9.6,reinforced concrete,,2.0,2021,I,15,0,9,8.01238,50.37015
+BR-DE-032950,B 417 Brücke Diez/Kasernenbrücke,DEB1A,Diez,B417,,1950,16.5,5.6,reinforced concrete,,2.3,2023,II,14,0,9,8.00746,50.36996
+BR-DE-032951,B 417 Brücke BW 2 kleine Tunnellösung/Kleine Tunnellösung Kasernenplatz,DEB1A,Diez,B417,,2018,16.7,15.5,reinforced concrete,,1.5,2023,I,12,0,9,8.00698,50.36964
+BR-DE-032952,B 42 HEILIGENB. BR. B42/HEILIGENB. BR. B42,DEB1A,Osterspai,B42,,1991,5.4,4.6,reinforced concrete,,2.0,2022,II,1,0,9,7.63902,50.24399
+BR-DE-032953,B 42 DINKHOLDER-BACHBR./DINKHOLDER-BACHBR.,DEB1A,Braubach,B42,,1870,3.6,10.0,stone,,2.9,2022,II,2,0,9,7.65171,50.25035
+BR-DE-032954,B 42 MÜHLBACHBR. BRAUBCH/MÜHLBACHBR. BRAUBCH,DEB1A,Braubach,B42,,1870,3.2,14.0,stone,,2.2,2018,II,3,0,9,7.64479,50.27199
+BR-DE-032955,B 42 UFG. WW./UFG. WW.,DEB1A,Lahnstein,B42,G,1967,5.5,11.5,reinforced concrete,,3.0,2023,II,1,0,9,7.63147,50.28009
+BR-DE-032956,B 42 HERRENGARTENSTR. BR/HERRENGARTENSTR. BR,DEB1A,Lahnstein,B42,Sonstige Straße,1970,5.0,11.5,reinforced concrete,,2.2,2023,II,0,0,9,7.63733,50.27686
+BR-DE-032957,B 42 FUSSWEGUFG./FUSSWEGUFG.,DEB1A,Lahnstein,B42,G+R,1970,3.0,11.5,reinforced concrete,,2.2,2023,II,0,0,9,7.63885,50.27602
+BR-DE-032958,B 42 FUSSWEGUFG./FUSSWEGUFG.,DEB1A,Braubach,B42,G+R,1970,3.5,16.0,reinforced concrete,,1.7,2022,II,6,0,9,7.64173,50.27445
+BR-DE-032959,B 42 UFG. WW./UFG. WW.,DEB1A,Braubach,B42,,1969,4.6,11.5,reinforced concrete,,2.7,2022,II,1,0,9,7.61683,50.2982
+BR-DE-032960,B 42 UNTERFG WIWEG/UNTERFG WIWEG,DEB1A,Niederlahnstein,B42,,1969,8.6,11.5,reinforced concrete,,2.9,2023,II,1,0,9,7.61928,50.29672
+BR-DE-032961,B 42 UNTERFG. HELMES. WEG/UNTERFG. HELMES. WEG,DEB1A,Lahnstein,B42,G,1968,5.1,11.5,reinforced concrete,,2.3,2022,II,1,0,9,7.62194,50.29369
+BR-DE-032962,B 42 UNTERFG. WIWEG/UNTERFG. WIWEG,DEB1A,Lahnstein,B42,WiWeg.,1968,6.1,11.5,reinforced concrete,,2.7,2022,II,0,0,9,7.62473,50.28982
+BR-DE-032963,B 42 UNTERFG. WIWEG/UNTERFG. WIWEG,DEB1A,Lahnstein,B42,WiWeg.,1969,5.2,11.5,reinforced concrete,,2.5,2022,II,0,0,9,7.62552,50.28894
+BR-DE-032964,B 42 KOPPELSTEINBR./KOPPELSTEINBR.,DEB1A,Lahnstein,B42,G,1971,149.5,13.8,prestressed concrete,,2.2,2025,II,8,0,9,7.62706,50.28592
+BR-DE-032965,B 42 UFG. WAGENWEG/UFG. WAGENWEG,DEB1A,Braubach,B42,WiWeg.,1967,5.1,22.0,reinforced concrete,,2.2,2023,II,0,0,9,7.62743,50.28295
+BR-DE-032966,SALZBORNBACHBR.,DEB1A,Bad Salzig,B9,,1964,3.3,27.6,reinforced concrete,,2.0,2025,II,3,0,9,7.63476,50.20706
+BR-DE-032967,ÜFG B9 / FUSSWEG BEI BAD SALZIG,DEB1A,Bad Salzig,B9,G+R,1964,3.9,19.4,reinforced concrete,,2.3,2022,II,3,0,9,7.6349,50.20696
+BR-DE-032968,B 42 FUSSG. UFG. BRAUBACH/FUSSG. UFG. BRAUBACH,DEB1A,Braubach,B42,G+R,1988,4.0,14.1,reinforced concrete,,1.7,2022,II,4,0,9,7.64398,50.27258
+BR-DE-032969,B 274 ÜBERFG WW/B274 ÜBERFG WW,DEB1A,Holzhausen,,B 274,1998,20.6,4.5,prestressed concrete,,2.7,2022,,0,0,9,7.91028,50.20711
+BR-DE-032970,B 274 DÖRSBACHBR. K-BOGEN/DÖRSBACHBR. K-BOGEN,DEB1A,Katzenelnbogen,B274,,1992,11.9,10.0,reinforced concrete,,2.1,2022,II,5,0,9,7.97663,50.26737
+BR-DE-032971,B 274 BAUWERK 10/BAUWERK 10,DEB1A,Nastätten,B274,,1997,7.0,14.5,reinforced concrete,,2.2,2022,II,2,0,9,7.91613,50.21111
+BR-DE-032972,B 274 Unterführung eines Radweges unter der B 274/Radwegunterführung B 274 Holzhausen,DEB1A,Holzhausen,B274,Radweg,2002,4.5,11.1,reinforced concrete,,1.7,2022,II,0,0,9,7.9172,50.22375
+BR-DE-032973,UF Aarbach,DEB1A,bei Reckenroth,B54,,1981,17.6,11.0,prestressed concrete,,2.7,2023,II,1,0,9,8.03473,50.22197
+BR-DE-032974,B 42 BACHBR. B. EHRENTHAL/BACHBR. B. EHRENTHAL,DEB1A,Kestert - Ehrenthal,B42,,1870,3.6,8.0,stone,,2.8,2022,II,1,0,9,7.66082,50.17495
+BR-DE-032975,B 42 Georgenbachbrücke Kestert/Georgenbachbrücke,DEB1A,Kestert,B42,,1870,2.9,7.9,stone,,2.9,2022,II,1,0,9,7.64802,50.18824
+BR-DE-032976,B 42 URBACHBR. B42/URBACHBR. B42,DEB1A,ST. Goarshausen,B42,,1900,4.7,8.0,stone,,2.8,2022,II,0,0,9,7.73391,50.12213
+BR-DE-032977,B 42 BACHBR. ST. GOAHSN-K/BACHBR. ST. GOAHSN-K,DEB1A,St. Goarshausen,B42,,1870,3.7,7.9,stone,,2.5,2023,II,0,0,9,7.73906,50.12577
+BR-DE-032978,B 42 BR. IN ST. GOARSHSN./BR. in St. Goarshausen,DEB1A,St. Goarshausen,B42,WiWeg.,1967,5.0,11.5,stone,,2.3,2023,II,0,0,9,7.72355,50.15089
+BR-DE-032979,B 42 BRÜCKE IN ST. GOARS/BRÜCKE IN ST. GOARS,DEB1A,St. Goarshausen,B42,,1870,4.2,9.9,stone,,2.0,2022,II,0,0,9,7.72245,50.15126
+BR-DE-032980,B 42 BR. IN ST. GOARSHSN./BR. IN ST. GOARSHSN.,DEB1A,St. Goarshausen,B42,,1870,4.2,11.7,stone,,1.7,2022,II,2,0,9,7.72171,50.15158
+BR-DE-032981,B 42 FORSTBACHBR. ARMCO/FORSTBACHBR. ARMCO,DEB1A,ST. Goarshausen,B42,,1971,5.6,10.2,steel,,1.6,2023,II,2,0,9,7.72097,50.15191
+BR-DE-032982,B 42 WELLMICHERBACHBR./WELLMICHERBACHBR.,DEB1A,Wellmich,B42,,1906,6.6,10.2,stone,,2.2,2023,IV,3,0,9,7.69261,50.17084
+BR-DE-032983,B 42 FUSSGÄNGERBR. WELLM/FUSSGÄNGERBR. WELLM,DEB1A,Wellmich,B42,G+R,1935,2.6,11.1,composite steel and concrete,,2.7,2023,II,2,0,9,7.69154,50.17104
+BR-DE-032984,B 274 HASENBACHBR. B274/HASENBACHBR. B274,DEB1A,St. Goarshausen,B274,,1935,5.1,4.7,reinforced concrete,,2.3,2023,II,1,0,9,7.7304,50.1593
+BR-DE-032985,B 274 HASENBACHBR. B274/HASENBACHBR. B274,DEB1A,Reichenberg,B274,,1870,4.1,9.8,stone,,2.9,2023,II,0,0,9,7.7507,50.16227
+BR-DE-032986,B 274 HASENBACHBR. B274/HASENBACHBR. B274,DEB1A,Reichenberg,B274,,1982,9.5,11.1,reinforced concrete,,2.3,2023,II,2,0,9,7.75175,50.1615
+BR-DE-032987,B 274 HASENBACHBR. B274/HASENBACHBR. B274,DEB1A,Reichenberg,B274,,1969,5.8,4.3,reinforced concrete,,2.4,2023,II,2,0,9,7.75913,50.16037
+BR-DE-032988,B 274 DB-BR. B274/ÜFG. B42/B274,DEB1A,ST Goarshausen,B42,B 274,1988,14.2,11.6,reinforced concrete,,2.0,2022,II,4,0,9,7.71349,50.1563
+BR-DE-032989,B 274 Hasenbachbrücke/Hasenbachbrücke,DEB1A,St Goarshausen,B274,,2018,7.0,8.5,reinforced concrete,,1.0,2023,I,0,0,9,7.74623,50.1642
+BR-DE-032990,B 274 MÜHLBACHBR. NASTÄTT/MÜHLBACHBR. NASTÄTT,DEB1A,Nastätten,B274,,1947,8.3,10.2,reinforced concrete,,2.2,2023,II,4,0,9,7.85689,50.19193
+BR-DE-032991,B 274 MÜHLBACHBRÜCKE/MÜHLBACHBRÜCKE,DEB1A,Nastätten,B274,,1975,9.2,10.5,reinforced concrete,,1.8,2022,II,2,0,9,7.85676,50.19635
+BR-DE-032992,B 274 Mühlbachbrücke/Mühlbachbrücke,DEB1A,Nastätten,B274,,2000,155.0,14.0,reinforced concrete,,2.0,2022,II,1,0,9,7.85937,50.19088
+BR-DE-032993,B 274 UNTERFG WW/B274 UNTERFG WW,DEB1A,Nastätten,B274,,1996,15.0,11.0,prestressed concrete,,1.6,2022,II,1,0,9,7.86234,50.18967
+BR-DE-032994,B 274 UNTERFG FUSSW/B274 UNTERFG FUSSW,DEB1A,Naststätten,B274,G+R,1995,3.6,11.0,reinforced concrete,,1.0,2022,II,0,0,9,7.86776,50.18959
+BR-DE-032995,B 274 UNTERFG WW/B274 UNTERFG WW,DEB1A,Nastätten,B274,G+R,1995,6.1,11.0,reinforced concrete,,1.5,2022,II,0,0,9,7.87396,50.19155
+BR-DE-032996,B 274 UNTERFG FUSSW/B274 UNTERFG FUSSW,DEB1A,Nastätten,B274,G+R,1996,7.7,11.0,reinforced concrete,,1.5,2022,II,0,0,9,7.88605,50.19469
+BR-DE-032997,B 42 BLÜCHERBACHBR. KAUB/BLÜCHERBACHBR. KAUB,DEB1A,Kaub,B42,,1870,5.2,12.2,stone,,1.7,2022,II,1,0,9,7.76154,50.08754
+BR-DE-032998,B 42 BACHBR. B. KAUB/BACHBR. B. KAUB,DEB1A,Kaub,B42,,1920,3.3,4.6,composite steel and concrete,,2.8,2022,II,0,0,9,7.74984,50.09727
+BR-DE-032999,B 42 BACHBR. A. D. GRENZE/BACHBR. A. D. GRENZE,DEB1A,Kaub,B42,,1920,2.4,10.0,reinforced concrete,,2.1,2022,III,0,0,9,7.77686,50.06684
+BR-DE-033000,voetbrug sluis Kalkofen,DEB1A,,,waterway,,,,,,,,,0,0,9,7.89608,50.31447
+BR-DE-033001,Oranierbrücke,DEB1A,,,waterway,,,,,,,,,6,0,9,8.00217,50.37929
+BR-DE-033002,spoorbrug Fachingen,DEB1A,,,waterway,,,,,,,,,0,0,9,7.98998,50.35788
+BR-DE-033003,spoorbrug Balduinstein,DEB1A,,,waterway,,,,,,,,,0,0,9,7.96548,50.35307
+BR-DE-033004,voetbrug (kmr 134.5),DEB1A,,,waterway,,,,,,,,,0,0,9,7.62782,50.31513
+BR-DE-033005,brug sluis Ahl,DEB1A,,,waterway,,,,,,,,,4,0,9,7.64018,50.30901
+BR-DE-033006,brug Friedrichssegen,DEB1A,,,waterway,,,,,,,,,16,0,9,7.6467,50.31091
+BR-DE-033007,voetbrug Miellen,DEB1A,,,waterway,,,,,,,,,2,0,9,7.6652,50.32551
+BR-DE-033008,brug Balduinstein,DEB1A,,,waterway,,,,,,,,,0,0,9,7.96766,50.34625
+BR-DE-033009,oude brug Diez,DEB1A,,,waterway,,,,,,,,,3,0,9,8.00487,50.37116
+BR-DE-033010,Kaiserbrücke Bad Ems,DEB1A,,,waterway,,,,,,,,,2,0,9,7.71764,50.3311
+BR-DE-033011,brug (kmr 127.6),DEB1A,,,waterway,,,,,,,,,0,0,9,7.68833,50.33595
+BR-DE-033012,brug sluiskanaal Nievern,DEB1A,,,waterway,,,,,,,,,5,0,9,7.67425,50.33606
+BR-DE-033013,Bahnhofsbrücke Bad Ems,DEB1A,,,waterway,,,,,,,,,13,0,9,7.72996,50.32924
+BR-DE-033014,Kurbrücke Bad Ems,DEB1A,,,waterway,,,,,,,,,7,0,9,7.7276,50.33003
+BR-DE-033015,brug Lahnstein,DEB1A,,,waterway,,,,,,,,,16,0,9,7.604,50.30833
+BR-DE-033016,spoorbrug Lahnstein,DEB1A,,,waterway,,,,,,,,,0,0,9,7.60147,50.30808
+BR-DE-033017,brug Laurenburg,DEB1A,,,waterway,,,,,,,,,4,0,9,7.90462,50.32962
+BR-DE-033018,spoorbrug Nassau,DEB1A,,,waterway,,,,,,,,,0,0,9,7.79098,50.31499
+BR-DE-033019,spoorbrug Obernhof,DEB1A,,,waterway,,,,,,,,,1,0,9,7.84986,50.31565
+BR-DE-042007,spoorbrug Hohenrhein,DEB1A,,,waterway,,,,,,,,,0,0,9,7.62108,50.31214
+BR-DE-033020,B 414 BRÜCKE NISTERMÜHLE 2/BRÜCKE NISTERMÜHLE 2,DEB1B,Hachenburg,,B 414,1968,28.5,6.5,prestressed concrete,,2.9,2020,,0,0,9,7.81904,50.66926
+BR-DE-033021,B 414 BRÜCKE NISTERMÜHLE 1/BRÜCKE .NISTERMÜHLE 1,DEB1B,Hachenburg,B414,,1968,8.2,11.5,reinforced concrete,,2.2,2020,II,0,0,9,7.81173,50.66989
+BR-DE-033022,B 413 BACHBR. MÜNDERSBACH/BACHBR. MÜNDERSBACH,DEB1B,Mündersbach,B413,,1830,3.4,10.5,stone,,2.1,2023,II,1,1,9,7.73644,50.60958
+BR-DE-033023,B 413 BACHBR. MÜNDERSBACH/BACHBR. MÜNDERSBACH,DEB1B,Mündersbach,B413,,2009,3.4,10.5,reinforced concrete,,1.9,2020,I,6,0,9,7.74369,50.61701
+BR-DE-033024,B 413 WIEDBR. HÖCHSTENBCH/WIEDBR. HÖCHSTENBCH,DEB1B,Höchstenbach,B413,,1830,17.0,9.1,reinforced concrete,,2.2,2023,II,4,0,9,7.74969,50.63528
+BR-DE-033025,B 8 GEULSBACHBRÜCKE WAHLRoD/GEULSBACHBR. WAHLROD,DEB1B,Wahlrod,B8,,1975,4.3,10.5,reinforced concrete,,2.0,2020,II,1,0,9,7.7181,50.65035
+BR-DE-033026,"B 413 Fussgängerbrücke B 413/Fussgängerbrücke, Westrandstraße",DEB1B,Hachenburg,,B 413,1995,27.0,2.2,reinforced concrete,,1.3,2022,,2,0,9,7.8071,50.66477
+BR-DE-033027,B 413 Bachbrücke Hachenburg/Westrandumgehung Hachenburg Bachbrücke,DEB1B,Hachenburg,B413,,1995,8.2,9.9,reinforced concrete,,2.0,2020,II,1,0,9,7.80568,50.65934
+BR-DE-033028,B 8 Winkelbach Rohdurchlass/Rohrdurchlass,DEB1B,Winkelbach,B8,,2015,2.5,50.8,reinforced concrete,,1.7,2020,I,0,0,9,7.72167,50.64833
+BR-DE-033029,B 414 ÜFG L 288/Überführung von der L 288 über die B 414,DEB1B,Hachenburg,L288,B 414,2021,34.0,11.1,prestressed concrete,,1.3,2021,I,4,0,9,7.82262,50.66967
+BR-DE-033030,B 255 BACHBR. HÖHN-URDORF/BACHBR. HÖHN-URDORF,DEB1B,Höhn,B255,,1959,3.0,10.0,reinforced concrete,,2.7,2020,II,2,0,9,7.96712,50.61146
+BR-DE-033031,B 414 UFG. ASL. B414/L281/UFG. ASL. B414/L281,DEB1B,Nister,B414,B 414 (Ast),1971,32.4,11.5,prestressed concrete,,2.9,2020,II,10,1,9,7.86308,50.6707
+BR-DE-033032,B 414 TRIEBGRABENBR./TRIEBGRABENBR.,DEB1B,Nister,B414,,1970,12.4,10.5,reinforced concrete,,2.1,2025,II,2,0,9,7.86155,50.67161
+BR-DE-033033,B 414 BRÜCKE NISTERTAL/BRÜCKE NISTERTAL,DEB1B,Nister,B414,B 414 (Ast),1971,35.8,11.7,prestressed concrete,,3.0,2020,II,13,1,9,7.86356,50.67003
+BR-DE-033034,B 414 TRIEBGRABENBR./TRIEBGRABENBR.,DEB1B,Korb,B414,,1970,12.0,10.5,reinforced concrete,,2.2,2025,II,1,0,9,7.86179,50.67111
+BR-DE-033035,B 414 Fußgängerbrücke Kirburg-Schneidmühle/Fußgängerbrücke,DEB1B,Kirburg,,B 414,2005,21.5,2.4,prestressed concrete,,1.7,2022,,4,0,9,7.89734,50.66422
+BR-DE-033036,B 414 NISTERBR. HOF/NISTERBR. HOF,DEB1B,Hof,B414,,1969,5.8,11.6,reinforced concrete,,1.7,2020,II,0,0,9,8.0123,50.66418
+BR-DE-033037,B 414 Durchl. Nister Möhrendorf/DURCHL. NISTER MÖHL,DEB1B,Möhrendorf-Möhrendorf,B414,,1972,2.1,16.8,reinforced concrete,,2.2,2020,II,2,0,9,8.0746,50.65782
+BR-DE-033038,B 414 Fußgängerunterführung im Zuge des Ausbaus de/Fußgängerunterführung im Ausbau der B414,DEB1B,Hof,B414,G+R,2001,3.4,12.2,reinforced concrete,,1.1,2020,II,5,0,9,8.00686,50.66458
+BR-DE-033039,B 54 FUSSG. UFG. RENNEROD/FUSSG. UFG. RENNEROD,DEB1B,Rennerod,B54,G+R,1972,3.1,20.3,reinforced concrete,,2.0,2020,II,0,0,9,8.07717,50.61914
+BR-DE-033040,B 414/ 54 SALZBURGER-KR. I/SALZBURGER-KR. I,DEB1B,Zehnhausen,B54,B 414,1977,18.9,14.8,prestressed concrete,,1.9,2023,II,10,0,9,8.05795,50.66237
+BR-DE-033041,B 414 SALZBURGER-KRZ. II/SALZBURGER-KRZ. II,DEB1B,Salzburg,K35,B 414,1977,26.3,9.0,prestressed concrete,,1.6,2020,I,0,0,9,8.04843,50.66508
+BR-DE-033042,B 255 UFG. WW.+ DB/UFG. WW.+ DB,DEB1B,Rennerod,B255,Sonstige Straße,1979,19.2,13.6,prestressed concrete,,2.4,2019,II,0,0,9,8.06428,50.61778
+BR-DE-033043,B 255 ÜFG. GEMEINDESTR./ÜFG. GEMEINDESTR.,DEB1B,Rennerod,,B 255,1979,36.6,8.5,prestressed concrete,,2.7,2020,,1,0,9,8.0705,50.62357
+BR-DE-033044,B 255 ÜFG. B255/B54/ÜFG. B255/B54,DEB1B,Rennerod,B255,B 54,1979,26.4,13.6,prestressed concrete,,2.2,2020,II,12,0,9,8.07394,50.62559
+BR-DE-033045,B 54 NEUKIRCHNERBRUECKE/NEUKIRCHNERBRUECKE,DEB1B,Neukirch,B54,K 34,1992,25.6,13.1,prestressed concrete,,2.0,2020,II,1,0,9,8.06231,50.67615
+BR-DE-033046,B 54 WEG UNTFRG NEUKIR/WEG UNTFRG NEUKIR,DEB1B,Neukirch,B54,Sonstige Straße,1992,6.5,13.1,reinforced concrete,,2.2,2020,II,1,0,9,8.0603,50.68297
+BR-DE-033047,B 54 Brücke über die Nister Emmerichenhain/Nisterbrücke Emmerichenhain,DEB1B,Emmerichenhain,B54,,2007,6.7,10.5,reinforced concrete,,1.8,2024,I,1,0,9,8.06973,50.62943
+BR-DE-033048,UF WW bei Hof Kutscheid(A25)/UNTERF. KUTSCH. HOF; FR Köln,DEB1B,Deesen,A3,G,1948,5.8,11.0,reinforced concrete,,2.5,2024,III,4,0,9,7.69018,50.5222
+BR-DE-033049,UF L304 bei Deesen/UFG. L304; FR Köln,DEB1B,Deesen,A3,L 304,1979,13.4,11.4,reinforced concrete,,3.0,2024,IV,2,0,9,7.70509,50.51146
+BR-DE-033050,Saynbachbrücke-UF Saynbach/SAYNBACHBR.; FR Köln,DEB1B,Deesen,A3,,1939,16.6,12.3,reinforced concrete,,2.9,2024,III,2,0,9,7.70668,50.5106
+BR-DE-033051,"UF K128 mit LSW FR Köln/UF K128, FR Köln",DEB1B,Oberhaid,A3,K 128,1965,10.1,11.5,reinforced concrete,,2.0,2024,III,1,0,9,7.71546,50.50607
+BR-DE-033052,UEF L306 bei Deesen/UEF L306,DEB1B,Deesen,L306,A 3,1977,47.0,11.0,prestressed concrete,,3.0,2024,II,3,0,9,7.70259,50.51281
+BR-DE-033053,B 8 FURW. UFG. FREILINGE/FURW. UFG. FREILINGE,DEB1B,Freilingen,B8,G+R,1994,4.0,11.4,reinforced concrete,,1.8,2020,II,1,0,9,7.82397,50.56373
+BR-DE-033054,B 413 ÜFG. B413/K4/ÜFG. B413/K4,DEB1B,Herschbach,B413,K 4,1990,26.4,13.1,prestressed concrete,,2.2,2020,II,1,0,9,7.72429,50.57508
+BR-DE-033055,B 413 HOLZBACHBR./HOLZBACHBR.,DEB1B,Herschbach,B413,,1992,33.5,16.6,prestressed concrete,,2.2,2020,II,11,0,9,7.7251,50.57647
+BR-DE-033056,B 413 ÜFG. WW. B. HERSCHBACH/ÜFG. WW. B. HERSCHB.,DEB1B,Herschbach,,B 413,1992,23.4,4.5,prestressed concrete,,2.1,2020,,1,0,9,7.72676,50.57934
+BR-DE-033057,B 8 SAYNBACHBR. FREILIN/SAYNBACHBR. FREILIN,DEB1B,Freilingen,B8,,1970,9.7,11.9,reinforced concrete,,2.5,2020,II,4,0,9,7.83604,50.55839
+BR-DE-033058,B 255 ÜFG. B255/L281/ÜFG. B255/L281,DEB1B,Langenhahn,B255,L 281,1972,29.3,10.0,prestressed concrete,,2.3,2021,II,3,0,9,7.91679,50.58923
+BR-DE-033059,B 255 BACHBR. ROTHENBACH/BACHBR. ROTHENBACH,DEB1B,Rothenbach,B255,,1975,4.8,9.5,reinforced concrete,,2.8,2021,II,3,0,9,7.90026,50.56335
+BR-DE-033060,B 255 Überführung der Anschlussstelle Ettinghausen/ÜBERFüHR. B255,DEB1B,Ettinghausen,B255,B 255,2010,26.8,9.1,prestressed concrete,restriction for heavy traffic,1.7,2022,I,2,0,9,7.87673,50.51909
+BR-DE-033061,B 255 Überführung der Anschlussstelle -B 8 neu/Überführung B255,DEB1B,Niederahr,B255,B 8,2011,26.2,16.2,prestressed concrete,,2.3,2022,I,8,0,9,7.87852,50.52271
+BR-DE-033062,B 255 Durchlass/ÜBERFüHR. B255,DEB1B,Niederahr,B255,,2010,6.5,16.2,reinforced concrete,,2.1,2022,I,0,0,9,7.88116,50.52575
+BR-DE-033063,B 255 Unterführung Wirtschaftsweg/ÜBERFüHR. B255,DEB1B,Niederahr,B255,Sonstige Straße,2010,7.9,16.2,reinforced concrete,,2.1,2022,I,1,0,9,7.88353,50.52865
+BR-DE-033064,B 255 Überführung Anschlussstelle B 8/ÜBERFüHR. B 255,DEB1B,Niederahr,B8,B 255,2011,30.4,11.6,prestressed concrete,,2.0,2022,I,0,0,9,7.8842,50.52979
+BR-DE-033065,B 255 Durchlaß Umgehung Oberahr Ettinghausen/Durchlaß Oberahr,DEB1B,Oberahr,B255,Sonstige Straße,2009,4.6,16.2,reinforced concrete,,1.9,2022,I,1,0,9,7.87727,50.5022
+BR-DE-033066,B 255 Wirtschaftsweg Umgehung Oberahr Ettinghausen/Wirtschaftsweg,DEB1B,Oberahr,B255,WiWeg.,2011,11.0,16.2,reinforced concrete,,2.0,2022,I,0,0,9,7.87777,50.50362
+BR-DE-033067,B 255 Talbrücke Umgehung Oberahr Ettinghausen/Talbrücke Ettinghausen,DEB1B,Ettinghausen,B255,Sonstige Straße,2009,37.0,10.4,prestressed concrete,restriction for heavy traffic,2.1,2021,I,1,0,9,7.87753,50.51362
+BR-DE-033068,B 255 Überführung Hauptwirtschaftsweg/Hauptwirtschaftsweg,DEB1B,Ettinghausen,,B 255,2009,28.1,6.0,prestressed concrete,,2.0,2021,,0,0,9,7.87696,50.51728
+BR-DE-033069,B 255 BW 8 Überführung der K 80/BW8 Überführung K 80,DEB1B,Oberahr,K80,B 255,2013,32.2,10.1,prestressed concrete,,2.0,2019,I,3,0,9,7.87623,50.49812
+BR-DE-033070,B 54 HOLZBACHBR. WALDMÜH/HOLZBACHBR. WALDMÜH,DEB1B,Waldmühlen,B54,,1958,13.4,14.0,reinforced concrete,,1.8,2020,I,1,0,9,8.06299,50.58409
+BR-DE-033071,UEF L307 - AS Höhr-Grenzhausen (A258)/ÜFG. L307,DEB1B,Höhr-Grenzhausen,L307,A 48,1959,60.0,12.5,prestressed concrete,,3.0,2025,IV,15,0,9,7.66352,50.44387
+BR-DE-033072,UF Gemeindestraße(Am Zoll)/UFG. GEMEINDESTR. FR AD Dernbach,DEB1B,Höhr-Grenzhausen,A48,G,1958,12.3,16.0,reinforced concrete,,2.7,2025,III,3,0,9,7.6557,50.44416
+BR-DE-033073,UF L307(A260)/UFG. L307; FR AD Dernbach,DEB1B,Höhr-Grenzhausen,A48,L 307,1958,18.1,16.0,reinforced concrete,,2.5,2025,III,0,0,9,7.64934,50.44141
+BR-DE-033074,UF Waldweg bei Mogendorf(A08)/WALDWEGUF. MOGENDRF,DEB1B,Mogendorf,A3,WiWeg.,1950,4.7,11.5,reinforced concrete,,2.1,2024,V,1,0,9,7.74081,50.49034
+BR-DE-033075,UF L300 bei Ebernhahn/UNTERF. L300,DEB1B,Ransbach,A3,L 300,1947,11.9,12.0,reinforced concrete,,3.0,2024,IV,3,0,9,7.76088,50.47344
+BR-DE-033076,UF DB bei Ebernhahn/Mitte FR Köln,DEB1B,Ebernhahn,A3,,1939,17.3,12.0,reinforced concrete,,3.5,2025,IV,2,0,9,7.76184,50.47122
+BR-DE-033077,UF Feldweg bei Ebernhahn/Überbau Ost Fahrtrichtung Köln (Teilbauw. 1),DEB1B,Ebernhahn,A3,Forstw.,1938,8.2,11.5,reinforced concrete,,2.0,2024,III,3,0,9,7.76258,50.46952
+BR-DE-033078,"AD Dernbach,KB II,UF Zubringer A3 FR Köln/KREUZUNGSBAUW. II; FR Köln u. Ffm/M.",DEB1B,Dernbach (Westerwald),A3,A 3 (Ast),1939,44.2,22.6,composite steel and concrete,,2.8,2022,IV,1,0,9,7.76626,50.46203
+BR-DE-033079,"AD Dernbach,KB I,UF Zubringer A48/Kreuzungsbauwerk I ( Mittleres Teilbauwerk )",DEB1B,Dernbach,A3,A 3 (Ast),1973,33.7,7.4,composite steel and concrete,,2.9,2022,V,3,0,9,7.76852,50.46016
+BR-DE-033080,UF Feldweg bei Dernbach/FELDWEGUNTERF.,DEB1B,Dernbach,A3,WiWeg.,1938,6.2,11.5,reinforced concrete,,2.0,2024,V,2,0,9,7.77642,50.45508
+BR-DE-033081,"UF K149 bei Dernbach/Unterführung der K 149 ( FR Köln, innen )",DEB1B,Dernbach,A3,K 149,1938,7.7,13.0,reinforced concrete,,2.9,2024,III,3,0,9,7.78181,50.44915
+BR-DE-033082,UF L312 bei Elgendorf/HS FR Köln,DEB1B,Elgendorf,A3,L 312,1938,10.2,12.6,reinforced concrete,,2.9,2024,IV,4,0,9,7.79768,50.44626
+BR-DE-033083,UF WW bei Eschelbach/HS FR Köln,DEB1B,Eschelbach,A3,G,1938,6.9,12.7,reinforced concrete,,2.2,2024,IV,3,0,9,7.80854,50.44518
+BR-DE-033084,"Aubachbrücke-UF Aubach+L313+DB bei Eschelbach/Aubachbrücke, FR Köln",DEB1B,Montabaur und Eschelbach,A3,L 313,1975,126.0,18.0,prestressed concrete,,3.0,2024,II,4,0,9,7.81742,50.44568
+BR-DE-033085,"UF Waldweg,AD Dernbach,FR Koblenz von Köln(A261)/UF Waldweg, AD Dernbach",DEB1B,Ransbach-Baumbach,A3,WiWeg.,1958,4.9,20.7,reinforced concrete,,2.8,2024,III,4,0,9,7.76224,50.4594
+BR-DE-033086,"UF Waldweg,AD Dernbach,FR Koblenz von Frankfurt/WALDWEGUNTERF.",DEB1B,Wirges,A3,Forstw.,1958,6.3,14.5,reinforced concrete,,2.0,2024,III,0,0,9,7.77143,50.45989
+BR-DE-033087,"UF Ast A3-AD Dernbach(Lindemann-Bauwerk)/UF Ast A3, AD Dernbach, FR Köln",DEB1B,Dernbach,A3,A 3 (Ast),1970,88.7,14.5,steel,,3.0,2022,II,2,0,9,7.76445,50.45934
+BR-DE-033088,"UEF Waldweg,AD Dernbach,FR Koblenz/UEF Waldweg",DEB1B,Dernbach,,A 3 (Ast),1958,39.0,6.1,reinforced concrete,,2.5,2024,III,0,0,9,7.76747,50.45942
+BR-DE-033089,UF Waldweg bei Ransbach-Baumbach (A253)/UF Waldweg,DEB1B,Baumbach,A48,WiWeg.,1958,5.5,17.5,reinforced concrete,,2.5,2025,III,5,1,9,7.7475,50.45517
+BR-DE-033090,UEF K126 bei Ransbach-Baumbach/UEF K126,DEB1B,Ransbach-Baumbach,K126,A 48,1960,69.6,6.0,prestressed concrete,,2.5,2025,V,1,0,9,7.73096,50.45212
+BR-DE-033091,UEF WALDWEG/WALDWEGÜFG.,DEB1B,Ransbach-Baumbach,,A 48,1958,57.2,7.0,prestressed concrete,,2.9,2025,V,2,0,9,7.71425,50.44961
+BR-DE-033092,"UF Waldweg(A256)/UF Waldweg, FR Montabaur",DEB1B,Hilgert,A48,WiWeg.,1961,6.0,12.8,reinforced concrete,,2.3,2025,III,4,0,9,7.70171,50.44929
+BR-DE-033093,Brexbachtalbrücke-UF Brexbach+K107+L307+G+R/FR Frankfurt,DEB1B,Höhr-Grenzhausen,A48,L 307,1959,232.0,15.0,prestressed concrete,,2.9,2019,V,2,0,9,7.67536,50.44749
+BR-DE-033094,B 49 ÜFG. K168/B49/ÜFG. K168/B49,DEB1B,Montabaur,K168,B 49,1968,21.6,15.5,prestressed concrete,,2.6,2023,I,11,0,9,7.816,50.42272
+BR-DE-033095,"AS Ransbach-Baumbach/Mogendorf,UEF L307(A30)/UEF L307 bei Mogendorf",DEB1B,Mogendorf,L307,A 3,1977,50.3,14.5,prestressed concrete,,2.5,2024,I,7,0,9,7.7502,50.48551
+BR-DE-033096,AS Montabaur/ICE FOC-UF Staudter Straße/TBW Mitte links FR Köln,DEB1B,Montabaur,A3,K 82,2001,18.6,18.1,prestressed concrete,,2.2,2024,II,11,1,9,7.83028,50.44606
+BR-DE-033097,B 49 ÜFG B 49/ L 327/Überführung B 49/ L327,DEB1B,Niederelbert,B49,L 327,2019,21.5,23.1,reinforced concrete,,2.3,2023,I,2,0,9,7.80166,50.41896
+BR-DE-033098,UF Feldweg bei Kleinholbach/UF Feldweg,DEB1B,Kleinholbach,A3,WiWeg.,2005,6.4,19.7,reinforced concrete,,2.2,2024,I,4,0,9,7.91366,50.44426
+BR-DE-033099,UF DB bei AS Montabaur/UF DB FR Köln,DEB1B,Montabaur,A3,,2002,22.8,9.5,prestressed concrete,,2.6,2025,III,1,1,9,7.83556,50.44598
+BR-DE-033100,AS Montabaur-UF B255/TBW Mitte FR Köln,DEB1B,Montabaur,A3,B 255,1939,14.8,12.4,reinforced concrete,,2.9,2024,IV,8,0,9,7.84218,50.44624
+BR-DE-033101,"UF Rheinstraße (A44)/Unterführung Gemeindestr. ( FR Köln, innen )",DEB1B,Heiligenroth,A3,G,1938,10.5,12.5,reinforced concrete,,2.9,2024,III,0,0,9,7.85708,50.45103
+BR-DE-033102,"UF WW bei Heiligenroth(A45)/Feldwegunterführung ( FR Köln, innen )",DEB1B,Heiligenroth,A3,WiWeg.,1939,5.8,13.2,reinforced concrete,,2.2,2024,III,0,0,9,7.86094,50.45333
+BR-DE-033103,UF Ahrbach-Ahrbachbrücke bei Heiligenroth(A46)/AHRBACHBR. FR Köln,DEB1B,Heiligenroth,A3,,1938,8.6,6.4,reinforced concrete,,2.3,2024,III,2,0,9,7.86832,50.45479
+BR-DE-033104,UF Gemeindestraße(Rheinstraße)(A47)/UNTERF. Gem.-Str.; FR Köln,DEB1B,Heiligenroth,A3,G,1938,11.1,18.7,reinforced concrete,,2.2,2024,III,2,0,9,7.86945,50.45483
+BR-DE-033105,UF K101(Hauptstraße)(A48)/UF K101; FR Köln,DEB1B,Ruppach-Goldhausen,A3,K 101,1938,12.1,10.0,reinforced concrete,restriction for heavy traffic,3.7,2024,IV,2,0,9,7.88398,50.4546
+BR-DE-033106,"UF Feldweg(A49)/Feldwegunterführung ( FR Köln, innen )",DEB1B,Großholbach,A3,WiWeg.,1971,6.0,3.1,reinforced concrete,,2.8,2024,III,3,0,9,7.89887,50.45217
+BR-DE-033107,UF L314 mit LSW beidseitig/Unterführung der L314 FR Köln Mitte,DEB1B,Girod,A3,L 314,1938,12.0,12.7,reinforced concrete,,2.4,2024,III,7,0,9,7.90665,50.44846
+BR-DE-033108,UF Eisenbach (A51)/DURCHL. EISENBACH; FR Köln,DEB1B,Girod,A3,,1938,9.4,17.9,reinforced concrete,,1.9,2024,IV,7,0,9,7.91322,50.44464
+BR-DE-033109,UF K154/UFG. K154; FR Köln,DEB1B,Kleinholbach,A3,K 154,1938,11.3,12.2,reinforced concrete,,2.2,2024,IV,5,0,9,7.91649,50.44065
+BR-DE-033110,UF L318 (A54)/UF L318; FR Köln,DEB1B,Nomborn,A3,L 318,1938,15.6,11.2,reinforced concrete,,2.4,2024,IV,5,0,9,7.91841,50.43526
+BR-DE-033111,UF K162/UF K162; FR Köln,DEB1B,Nomborn,A3,K 162,1938,10.6,11.2,reinforced concrete,,2.4,2024,V,4,0,9,7.9215,50.43114
+BR-DE-033112,"UF Feldweg/UF WW, FR Köln",DEB1B,Nentershausen,A3,WiWeg.,1967,5.8,3.8,reinforced concrete,,2.5,2024,III,3,0,9,7.92749,50.42425
+BR-DE-033113,"UF K163/UF K163, FR Köln",DEB1B,Nentershausen,A3,K 163,1938,10.4,11.2,reinforced concrete,,2.8,2024,II,1,0,9,7.92811,50.41956
+BR-DE-033114,"AS Diez,UF L318/UF L318, FR Köln",DEB1B,Görgeshausen,A3,L 318,1938,15.2,11.2,reinforced concrete,,3.2,2024,IV,6,0,9,7.94393,50.41311
+BR-DE-033115,UF K164/UF K164 FR Köln,DEB1B,Görgeshausen,A3,K 164,1990,13.2,11.4,reinforced concrete,,2.9,2024,III,0,0,9,7.9601,50.413
+BR-DE-033116,B 255 FELDWEGÜFG./FELDWEGÜFG.,DEB1B,Montabaur,,B 255,1970,40.0,10.0,prestressed concrete,,2.3,2022,III,11,0,9,7.83913,50.44294
+BR-DE-033117,"B 49 / B 255 ÜFG. L318/B49,B255/ÜFG. L318/B49,B255",DEB1B,Montabaur,L313,B 49,1970,59.9,19.2,prestressed concrete,,3.0,2022,III,12,1,9,7.8418,50.43578
+BR-DE-033118,B 49 GELBACHTALBR./GELBACHTALBR.,DEB1B,Montabaur,B49,G,1970,260.0,15.0,prestressed concrete,,2.5,2022,I,1,0,9,7.84143,50.43169
+BR-DE-033119,B 49 ÜFG. L326/B49/ÜFG. L326/B49,DEB1B,Montabaur,L326,B 49,1967,31.8,11.1,prestressed concrete,,2.4,2021,II,7,0,9,7.83318,50.42886
+BR-DE-033120,B 255 BR. HEILIGENROT LKS/BR. HEILIGENROT LKS,DEB1B,Heiligenroth,B255,B 255 (Ast),1994,60.0,9.9,prestressed concrete,,2.7,2023,II,7,0,9,7.84724,50.45234
+BR-DE-033121,B 255 ANSCHL. BODEN SüD/ANSCHL. BODEN SüD,DEB1B,Boden,B255,B 255,2000,40.4,13.2,prestressed concrete,,2.1,2022,II,2,0,9,7.84868,50.46601
+BR-DE-033122,B 255 FELDWEGÜFG. B255/FELDWEGÜFG. B255,DEB1B,Montabaur,,B 255,1970,28.8,10.5,prestressed concrete,,2.5,2022,I,1,0,9,7.83882,50.43878
+BR-DE-033123,B 255 ÜBERFG. WW/B255 ÜBERFG. WW,DEB1B,Boden,B255,G+R,1997,16.0,20.5,prestressed concrete,,1.7,2022,II,3,0,9,7.85016,50.47302
+BR-DE-033124,B 255 UNTERFG L300/B255 UNTERFG L300,DEB1B,Moschheim - Boden,B255,L 300,1997,34.0,10.1,prestressed concrete,,2.3,2022,II,12,0,9,7.85097,50.47503
+BR-DE-033125,B 255 UNTERF. HWW/UNTERF. HWW,DEB1B,Boden,B255,,1999,8.5,11.7,reinforced concrete,,2.2,2022,II,0,0,9,7.85474,50.47816
+BR-DE-033126,B 255 ANSCHL. BODEN NORD/ANSCHL. BODEN NORD,DEB1B,Boden,B255,L 267,2014,40.0,16.8,composite steel and concrete,restriction for heavy traffic,2.0,2020,I,3,0,9,7.8603,50.48203
+BR-DE-033127,UF Geh- und Radweg/UF Geh-und Radweg; FR Köln,DEB1B,Nentershausen,A3,G+R,1999,3.1,14.0,reinforced concrete,,1.8,2024,II,1,0,9,7.94485,50.4143
+BR-DE-033128,B 255 Umgehung Boden Anschl. Staudt Überführung der/Überführung der K 145,DEB1B,Boden,K145,B 255,2007,41.3,11.0,prestressed concrete,,2.4,2018,I,3,0,9,7.84831,50.45817
+BR-DE-033129,B 255 Wirtschaftsweg Betriebszufahrt Sibelco/Durchlaß Ahrbach,DEB1B,Niederahr,,,2013,6.0,25.0,steel,,1.2,2024,I,0,0,9,7.86444,50.48657
+BR-DE-033130,B 255 BW 5 Brücke Hauptwirtschaftsweg/BW 5 Brücke Hauptwirtschaftsweg über B 255,DEB1B,Niederahr,,B 255,2013,31.3,6.0,prestressed concrete,,1.8,2019,,1,0,9,7.87143,50.49057
+BR-DE-033131,B 255 Durchlaß Ahrbach/Durchlaß Ahrbach im Zuge der B 255,DEB1B,Niederahr,B255,,2013,6.8,16.4,reinforced concrete,,1.9,2024,I,0,0,9,7.86401,50.48617
+BR-DE-033132,B 255 BW 7 Durchlaß im Zuge der B 255/BW 7 Durchlaß im Zuge der B 255,DEB1B,Niederahr-Oberahr,B255,,2013,4.0,9.8,reinforced concrete,,1.7,2019,I,0,0,9,7.87402,50.4948
+BR-DE-033133,B 255 Brücke im Zuge der Betriebszufahrt/Brücke Im Zuge der Betriebszufahrt über die B 255,DEB1B,Niederahr,,B 255,2015,33.3,6.0,prestressed concrete,,2.2,2022,I,0,0,9,7.86523,50.48711
+BR-DE-033134,B 255 Wilddurchlass/Wilddurchlass Boden,DEB1B,Boden,B255,,2015,5.3,21.1,steel,,2.0,2020,I,1,0,9,7.86263,50.48427
+BR-DE-033135,B 261 / B 49 ÜFG. B49/B261/ÜFG. B49/B261,DEB1B,Neuhäusel,B49,B 261,1986,31.2,15.8,prestressed concrete,,2.2,2022,II,17,0,9,7.69327,50.36988
+BR-DE-033136,B 49 BW 1 Überführung Anschlußast und Hauptwirtsch/Überführung Anschlußast und Hauptwirtschaftsweg,DEB1B,Neuhäusel,B49,B 49,2003,24.3,13.2,prestressed concrete,,2.3,2022,II,1,0,9,7.70018,50.3776
+BR-DE-033137,B 49 BW 2 Unterführung Forstweg/Unterführung Forstweg,DEB1B,Neuhäusel,B49,WiWeg.,2003,6.7,11.5,reinforced concrete,,2.2,2022,II,2,1,9,7.69961,50.38211
+BR-DE-033138,B 49 BW 3 Überführung K 113 u. Geh-/Radweg/Überführung K 113 und Geh- / Radweg,DEB1B,Neuhäusel,K113,B 49,2004,28.1,11.8,prestressed concrete,,2.0,2021,I,3,0,9,7.70038,50.3846
+BR-DE-033139,"B 49 Kalterbach Talbrücke , B49/Kalterbachbrücke",DEB1B,Neuhäusel,B49,,2005,332.0,16.2,prestressed concrete,restriction for heavy traffic,2.0,2023,II,0,0,9,7.70593,50.38982
+BR-DE-033140,B 49 Üfg der L 309 über die B49/Überführung der L 309,DEB1B,Neuhäusel,L309,B 49,2005,78.0,10.8,prestressed concrete,restriction for heavy traffic,2.0,2023,I,4,0,9,7.70914,50.3908
+BR-DE-033141,"B 49 Üfg Anschlußast und Forstweg, B49/Überführung Forstweg",DEB1B,Neuhäusel,B49,B 49,2005,30.2,15.8,prestressed concrete,,2.3,2023,I,2,0,9,7.72079,50.39146
+BR-DE-033142,UF. Gem.-Str. ULMEN (A376)/UF. Gem.-Str. bei ULMEN; FR Koblenz,DEB1C,Ulmen,A48,G,1940,12.7,15.0,reinforced concrete,,2.5,2022,III,6,1,9,6.97759,50.21161
+BR-DE-033143,"AS ULMEN-UEF B257/B259/links FR Cochem B259,rechts FR Kehlberg B257",DEB1C,Ulmen,B257,A 48,1954,50.0,15.0,composite steel and concrete,,3.5,2023,V,1,0,9,6.97354,50.20832
+BR-DE-033144,UF K1/Ulmener Straße(A378)/FR Koblenz,DEB1C,Ulmen,A48,K 1,1940,11.2,15.0,reinforced concrete,,2.4,2025,III,2,0,9,6.96839,50.20476
+BR-DE-033145,UF Gemeindestraße/Zur Mühle(A369)/UFG. G-STR. MEISER.,DEB1C,Meiserich,A48,G,1940,9.0,44.8,reinforced concrete,,2.9,2025,III,2,0,9,6.95697,50.20028
+BR-DE-033146,"B 257, BRÜCKE KASERNE/Üfg. K1/B257, BRÜCKE KASERNE",DEB1C,Ulmen,K1,B 257,1963,39.1,10.1,reinforced concrete,,2.8,2022,III,23,0,9,6.97153,50.21244
+BR-DE-033147,"B 257, BRÜCKE BW-SIEDLUNG/BR. BW-SIEDLUNG",DEB1C,Ulmen,B257,G,1964,10.0,18.5,reinforced concrete,,2.3,2022,II,2,0,9,6.97038,50.21403
+BR-DE-033148,UESS BACH-/GRENZBRÜCKE BEI SCHÖNBACH/GRENZBR. SCHÖNBACH,DEB1C,Schönbach,B257,G,1964,10.0,36.0,reinforced concrete,,2.0,2022,II,1,0,9,6.95877,50.21606
+BR-DE-033149,"B 259, FELDWEGBR. ULMEN/FELDWEGBR. ULMEN",DEB1C,Ulmen,,B 259,1964,28.5,8.6,reinforced concrete,,2.2,2022,,0,0,9,6.9762,50.20503
+BR-DE-033150,UEF Feldweg,DEB1C,Kaisersesch,,A 48,1967,53.3,6.5,prestressed concrete,,2.3,2019,V,0,0,9,7.15521,50.22577
+BR-DE-033151,UF Pommerbach(A463)/UF Pommerbach,DEB1C,Kaisersesch,A48,,1964,2.5,124.0,reinforced concrete,,2.7,2025,III,4,0,9,7.14758,50.22515
+BR-DE-033152,AS Kaisersesch L98(A464)/AS Kaisersesch (FR Koblenz),DEB1C,Kaisersesch,A48,L 98,1964,15.0,16.0,prestressed concrete,,2.4,2025,III,4,0,9,7.1436,50.22395
+BR-DE-033153,UEF L52 bei Kaisersesch (A370)/UEF L52 bei Kaisersesch,DEB1C,Kaisersesch,L52,A 48,1941,36.5,11.5,composite steel and concrete,,3.5,2023,III,0,0,9,7.12586,50.21738
+BR-DE-033154,UF WW(A371)/UF WW (FR Koblenz),DEB1C,Leienkaul,A48,G,1968,6.0,14.9,reinforced concrete,,2.4,2025,III,1,0,9,7.10826,50.22098
+BR-DE-033155,"UF L99,AS Laubach, bei Kaisersesch(A372)/UFG. L99 B. LAUBACH; FR Koblenz",DEB1C,Laubach,A48,L 99,1969,11.0,14.8,reinforced concrete,,2.3,2025,III,1,0,9,7.07502,50.23835
+BR-DE-033156,UF L95(A373)/UF L95 (FR Koblenz),DEB1C,Lierstal,A48,L 95,1962,8.6,12.4,reinforced concrete,,2.8,2025,III,1,0,9,7.05332,50.23949
+BR-DE-033157,UF WW(A375)/UF WW (FR Koblenz),DEB1C,Höchstberg,A48,G,1962,6.0,15.0,reinforced concrete,,2.0,2025,III,0,0,9,6.99996,50.22416
+BR-DE-033158,UEF WW,DEB1C,Kaifenheim,,A 48,1966,59.2,6.5,prestressed concrete,,2.4,2019,V,3,0,9,7.21679,50.25078
+BR-DE-033159,"UF L109,AS Kaifenheim(A456)/UF L109",DEB1C,Kaifenheim,L109,A 48,1967,53.4,13.5,prestressed concrete,,2.4,2025,II,4,0,9,7.21657,50.24419
+BR-DE-033160,UF Brohlbach(A457)/UF Brohlbach,DEB1C,Gamlen,A48,,1966,2.5,106.0,reinforced concrete,,2.1,2025,III,2,0,9,7.21186,50.23742
+BR-DE-033161,UEF WW(A458)/ÜFG. WW. B. GAMLEN,DEB1C,Gamlen,,A 48,1966,43.0,6.0,prestressed concrete,,2.0,2019,V,3,0,9,7.20502,50.23462
+BR-DE-033162,UF K25/UF K25 (FR Koblenz),DEB1C,Zettingen,A48,K 25,1967,11.0,14.8,reinforced concrete,,2.9,2025,III,5,0,9,7.19758,50.23279
+BR-DE-033163,UEF L108(A459A)/UEF L108,DEB1C,Zettingen,L108,A 48,1967,46.5,10.5,prestressed concrete,,2.3,2019,II,4,0,9,7.18851,50.23058
+BR-DE-033164,UF K21/UF K21 (FR Koblenz),DEB1C,Hambuch,A48,K 21,1968,11.0,14.8,reinforced concrete,,2.0,2025,III,2,0,9,7.18094,50.22874
+BR-DE-033165,UF K23,DEB1C,Hambuch,A48,K 23,1966,14.1,14.8,reinforced concrete,,2.0,2025,III,2,0,9,7.1702,50.22641
+BR-DE-033166,"B 259, BR. REITERHOF/BR. REITERHOF",DEB1C,Ulmen,B259,,1964,5.6,50.0,reinforced concrete,,2.4,2022,II,0,0,9,6.98822,50.19468
+BR-DE-033167,"B 259, FELDWEGBR. HOF/FELDWEGBR. HOF",DEB1C,Ulmen,,B 259,1964,27.5,6.5,reinforced concrete,,2.0,2022,,1,0,9,6.98544,50.19611
+BR-DE-033168,"B 259, ARMCO Lescherlinde/ARMCO-Durchlass",DEB1C,Faid,B259,WiWeg.,1961,7.8,16.1,steel,,2.8,2022,II,0,0,9,7.14465,50.1362
+BR-DE-033169,"B 259, ÜFG. K18/B259 BRAUHECK/ÜFG. K18/B259 BRAUHECK",DEB1C,Cochem-Brauheck,K18,B 259,1964,29.6,8.5,reinforced concrete,,2.3,2022,II,3,0,9,7.13371,50.13887
+BR-DE-033170,"L 102, ÜFG. L102/B259 AUDERATH/ÜFG. L102/B259 AUDERATH",DEB1C,"zw. Auderath u. Ulmen, bei Kloster Waldfrieden",L102,B 259,1964,33.7,10.5,prestressed concrete,,2.4,2022,II,0,0,9,7.0078,50.19223
+BR-DE-033171,"B 049, FUSSWEGUFG. BREMM/FUSSWEGUFG. BREMM",DEB1C,Bremm,B49,G+R,1979,3.9,13.9,reinforced concrete,,2.4,2020,II,0,0,9,7.119,50.10024
+BR-DE-033172,"B 259, NOTAUSFAHRT FLUGPLATZ BÜCHEL/BR. NOTAUSF. FLUGPL.",DEB1C,Büchel,,B 259,1977,32.5,8.5,reinforced concrete,,2.1,2022,I,1,0,9,7.07044,50.18913
+BR-DE-033173,"B 049, ELLERBACHBRÜCKE ELLER/ELLERBACHBR. ELLER",DEB1C,Eller,B49,,1985,7.8,15.2,reinforced concrete,,2.3,2020,II,1,0,9,7.13881,50.10221
+BR-DE-033174,"B 049, RÜBERBACHBRÜCKE/RÜBERBACHBR.",DEB1C,zwischen Senhals und Poltersdorf,B49,,1967,3.1,13.1,reinforced concrete,,2.6,2023,II,0,0,9,7.19282,50.10933
+BR-DE-033175,"B 259, Brücke vor dem Sehler Friedhof/Wwufg zum Friedhof",DEB1C,Cochem-Sehl,B259,G,1964,8.2,11.5,reinforced concrete,,2.0,2022,II,1,0,9,7.182,50.13532
+BR-DE-033176,"B 259, BR. SEHLER BERG/BR. SEHLER BERG",DEB1C,Cochem-Sehl,K20,B 259,1964,33.2,8.4,reinforced concrete,,2.2,2022,III,4,1,9,7.17448,50.13301
+BR-DE-033177,"B 259, WALDWEGBRÜCKE/WALDWEGBR.",DEB1C,Cochem,B259,WiWeg.,1961,6.2,62.0,reinforced concrete,,2.3,2022,II,10,0,9,7.17007,50.13214
+BR-DE-033178,"B 049, BRÜCKE KLOTTENBACH/BR-KLOTTENBACH B49",DEB1C,Klotten,B49,,1928,4.6,12.2,stone,,2.3,2023,II,1,0,9,7.20476,50.16577
+BR-DE-033179,"B 049, BR. POMMERBACH/BR. POMMERBACH B49",DEB1C,Pommern,B49,,1937,10.0,10.6,stone,,2.1,2023,II,2,0,9,7.27324,50.16896
+BR-DE-033180,"B 049, Moselbrücke Treis-Karden/Teil-BW Karden",DEB1C,Treis,B49,G,1948,159.2,12.4,reinforced concrete,,2.7,2021,IV,3,0,9,7.30014,50.17737
+BR-DE-033181,"B 416, Gehwegunterführung Karden/Gehwegunterführung KARDEN",DEB1C,Karden,B416,G+R,1964,3.3,10.5,reinforced concrete,,2.5,2024,II,3,0,9,7.30045,50.18026
+BR-DE-033182,"B 416, BROHLBACHBR. KARDEN/BROHLBACHBR. KARDEN",DEB1C,Karden,B416,,1963,8.4,10.5,reinforced concrete,,2.8,2023,II,2,0,9,7.30349,50.18418
+BR-DE-033183,"B 049, BR. KUCKUCKSBACH/BR. KUCKUCKSBACH",DEB1C,Senhals,B49,,1967,2.6,12.8,reinforced concrete,,2.7,2024,II,0,0,9,7.18952,50.10336
+BR-DE-033184,"B 049, BRÜCKE STERNEBACH/BR. STERNEBACH B49",DEB1C,Ellenz,B49,,1903,3.4,13.0,stone,,2.9,2024,II,0,0,9,7.22672,50.12156
+BR-DE-033185,"B 049, PFALZBACHBRÜCKE/PFALZBACHBRÜCKE",DEB1C,Cochem,B49,,1903,5.0,10.5,stone,,2.2,2023,II,4,0,9,7.17211,50.1394
+BR-DE-033186,"B 049, FELLERBACHBRÜCKE/FELLERBACHBR. B49",DEB1C,Klotten,B49,,1912,3.3,11.3,stone,,2.0,2023,III,0,0,9,7.22692,50.16929
+BR-DE-033187,"B 049, Gehwegunterführung Ravenéstraße/Gehwegunterführung Ravenéstraße",DEB1C,Cochem,B49,G+R,1980,5.0,12.8,reinforced concrete,,2.0,2019,II,18,0,9,7.16601,50.14748

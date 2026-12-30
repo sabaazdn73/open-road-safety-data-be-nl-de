@@ -1,0 +1,1165 @@
+section_id,road,road_kind,nuts3,length_m,directions,no_overlap,lon,lat,method_of_last_volume,vehicles_per_day_2017,vehicles_per_day_2018,vehicles_per_day_2019,vehicles_per_day_2020,vehicles_per_day_2021,vehicles_per_day_2022,vehicles_per_day_2023,vehicles_per_day_2024,vehicles_per_day_2025,injury_crashes_2017,injury_crashes_2018,injury_crashes_2019,injury_crashes_2020,injury_crashes_2021,injury_crashes_2022,injury_crashes_2023,injury_crashes_2024,injury_crashes_2025
+DE-B3350,A31,motorway,DE947,5597,both,yes,7.32718,53.36965,permanent counter,20422,19928,20458,19341,21352,22413,23281,22865,23492,0,1,1,2,1,0,1,5,3
+DE-B3348,B210,federal road,DE947,6645,both,yes,7.3114,53.46907,permanent counter,14043,14028,13618,13237,13658,13519,13848,12885,13582,5,7,3,10,7,6,9,7,7
+DE-B3311,B72,federal road,DE947,1876,both,yes,7.49974,53.45509,permanent counter,19600,19435,19709,17294,16945,18449,18920,17913,19047,3,13,6,6,11,3,7,5,9
+DE-B3346,B72,federal road,DE947,2057,both,yes,7.32356,53.47595,permanent counter,13311,13592,13069,12875,12782,12488,12668,,13182,1,1,1,3,5,5,5,4,3
+DE-B3371,B213,federal road,DE948,1583,both,yes,8.00281,52.8275,permanent counter,20702,20616,20556,18208,19471,20809,21077,20649,19904,2,0,2,1,0,1,2,0,1
+DE-B3362,B69,federal road,DE948,1617,both,yes,8.22868,52.81055,permanent counter,11123,11398,9615,9895,11010,11159,11261,11585,11591,4,1,4,3,1,2,2,2,4
+DE-B3488,A30,motorway,DE949,2387,both,yes,7.41964,52.32873,permanent counter,,,,,,,,,43599,3,0,5,4,0,3,1,3,3
+DE-B3499,A30,motorway,DE949,5328,both,yes,7.32562,52.3389,permanent counter,36654,37972,40469,34364,34750,39098,41641,41238,41920,4,3,2,2,4,3,5,6,6
+DE-B3369,A31,motorway,DE949,4045,both,yes,7.226,52.87437,permanent counter,17788,17191,18124,15542,17186,18355,,,,0,2,2,1,2,1,4,2,0
+DE-B3370,B213,federal road,DE949,9005,both,yes,7.63633,52.7102,permanent counter,9266,9255,9416,7667,7791,9715,9209,8980,8883,4,3,6,6,5,8,5,9,9
+DE-B3404,B401,federal road,DE949,2528,both,yes,7.27548,52.98405,permanent counter,5655,4748,5332,4916,5618,6235,5264,5595,,2,1,1,1,0,1,2,2,0
+DE-B3359,B402,federal road,DE949,1206,both,yes,7.06648,52.72208,permanent counter,11016,11680,11061,,,11222,11777,12255,,0,0,0,1,0,0,0,1,0
+DE-B3402,B408,federal road,DE949,6948,both,yes,7.09338,52.84664,permanent counter,4772,4947,5287,4568,4300,5263,5613,6756,7624,2,8,5,4,5,2,8,4,6
+DE-B3372,B70,federal road,DE949,6766,both,yes,7.42434,52.36476,permanent counter,7634,7862,7926,6484,5525,6490,6894,7085,7099,5,7,4,5,3,7,2,2,1
+DE-B3451,A29,motorway,DE94A,4468,both,yes,8.01506,53.47378,permanent counter,29432,30335,30069,24698,27004,28249,28681,29706,30786,1,8,2,2,2,3,4,4,3
+DE-B3357,A30,motorway,DE94B,1524,both,yes,7.0575,52.31939,permanent counter,20620,21535,22566,17671,17900,21542,22993,23037,20613,0,0,0,0,2,1,0,1,0
+DE-B3454,A31,motorway,DE94B,6911,both,yes,7.20786,52.48686,permanent counter,23761,24830,25480,20482,22025,25158,26846,27324,28080,2,3,3,2,4,3,6,8,8
+DE-B3498,A31,motorway,DE94B,1522,both,yes,7.25744,52.3265,permanent counter,30934,30435,31964,27332,29114,31205,32523,33188,33458,0,1,1,2,0,1,2,1,2
+DE-B3327,B213,federal road,DE94B,2535,both,yes,7.24431,52.49219,permanent counter,16216,16539,17192,15426,15394,15734,15072,17405,15910,0,0,2,2,2,1,2,3,3
+DE-B3360,B213,federal road,DE94B,1711,both,yes,7.03748,52.40535,permanent counter,9617,9962,10077,7571,6358,9081,10086,10142,10357,0,1,1,1,2,1,0,0,0
+DE-B3403,B403,federal road,DE94B,8006,both,yes,6.80731,52.61478,permanent counter,4484,,,4302,4122,4940,5139,5331,5677,5,6,6,3,3,6,4,4,4
+DE-B3368,A28,motorway,DE94C,1946,both,yes,7.58851,53.25807,permanent counter,24073,22964,23966,21348,23998,24524,27435,29228,28401,0,1,0,2,0,0,0,0,2
+DE-B3358,A280,motorway,DE94C,1387,both,yes,7.22903,53.18079,permanent counter,10947,11230,11403,7925,,9467,11353,12186,12172,0,1,0,0,0,0,0,0,0
+DE-B3497,A31,motorway,DE94C,1400,both,yes,7.39906,53.23046,permanent counter,26816,27282,28783,24382,26582,,,31924,,0,0,0,0,0,0,0,0,0
+DE-B3326,B70,federal road,DE94C,10317,both,yes,7.42952,53.12825,permanent counter,11814,11968,12152,10558,10871,9384,,,11469,8,5,7,18,10,7,5,4,3
+DE-B3400,B72,federal road,DE94C,6079,both,yes,7.63926,53.20282,permanent counter,5918,,,,,,,,7626,1,2,2,0,0,0,0,0,0
+DE-B3455,A1,motorway,DE94D,7146,both,yes,8.47953,52.92123,permanent counter,,51132,52609,44790,47882,50738,,,52354,4,3,7,8,2,4,4,11,4
+DE-B3315,A28,motorway,DE94D,2266,both,yes,8.48809,53.05716,permanent counter,52141,51489,52240,45665,,48587,51093,51390,50833,3,1,2,1,0,1,0,1,1
+DE-B3450,A29,motorway,DE94D,9042,both,yes,8.19936,52.99122,permanent counter,25301,26899,26540,23607,,,25123,25302,,13,10,7,6,10,8,3,6,8
+DE-B3386,B212,federal road,DE94D,5341,both,yes,8.53108,53.11055,permanent counter,6916,7092,7290,6674,6521,,,7315,7697,2,2,4,0,0,2,5,1,2
+DE-B3446,A30,motorway,DE94E,1786,both,yes,8.33461,52.19322,permanent counter,,,,36689,37846,39752,41509,41665,43168,6,0,0,1,1,0,0,1,0
+DE-B3448,A33,motorway,DE94E,3635,both,yes,8.1101,52.21773,permanent counter,29392,29768,32725,33263,33955,37705,39089,,40701,4,2,3,3,1,2,5,4,1
+DE-B3329,B51,federal road,DE94E,1708,both,yes,8.20176,52.33522,permanent counter,15838,15948,15690,17452,18745,19511,19824,20119,19358,4,2,2,2,6,4,3,1,5
+DE-B3395,B51,federal road,DE94E,6762,both,yes,8.01955,52.1154,permanent counter,6286,,,,6669,4232,,6547,6706,1,6,5,6,5,7,4,10,4
+DE-B3373,B68,federal road,DE94E,8176,both,yes,7.9537,52.58944,permanent counter,6424,6372,7052,5988,7059,6682,7533,6674,6381,2,6,3,7,7,2,7,9,2
+DE-B3416,B68,federal road,DE94E,4506,both,yes,8.03552,52.32122,permanent counter,31163,30789,31208,26411,27044,25960,,26596,26867,12,11,7,10,7,13,5,3,9
+DE-B3309,A1,motorway,DE94F,1559,both,yes,8.12047,52.60735,permanent counter,,,,55126,,,,,,1,2,1,3,1,1,0,5,5
+DE-B3380,B211,federal road,DE94G,7014,both,yes,8.35314,53.26998,permanent counter,10859,10404,10436,9615,9593,10446,10783,10718,9258,2,4,8,2,4,2,3,4,8
+DE-B3312,B436,federal road,DE94H,636,both,yes,7.84618,53.44834,permanent counter,10171,10317,10440,9705,9734,9498,10351,9635,10103,1,3,0,1,2,2,1,1,4
+DE-B3313,B437,federal road,DE94H,1969,both,yes,7.84827,53.44777,permanent counter,6255,6193,6209,6115,6142,6013,6441,6350,6782,1,0,1,2,0,1,1,2,1
+DE-B5779,A3,motorway,DEA11,3987,both,yes,6.91448,51.26566,permanent counter,,,,,,,,,132839,,,10,5,9,17,17,18,8
+DE-B5870,A44,motorway,DEA11,778,both,yes,6.73495,51.2692,permanent counter,,,,,,,,,78448,,,1,0,0,0,0,0,1
+DE-B5871,A44,motorway,DEA11,955,both,yes,6.76214,51.27138,permanent counter,,,,,,,,,89625,,,3,2,0,4,0,6,2
+DE-B5872,A44,motorway,DEA11,1902,both,yes,6.78804,51.28973,permanent counter,,,,,,,,,78989,,,3,1,1,2,1,1,6
+DE-B5873,A44,motorway,DEA11,3573,both,yes,6.84243,51.27611,permanent counter,,,,,,,,,42398,,,3,1,1,2,3,0,0
+DE-B5893,A46,motorway,DEA11,1114,both,yes,6.84658,51.18995,permanent counter,,,,,,,,,110648,,,4,6,8,4,7,6,7
+DE-B5894,A46,motorway,DEA11,2166,both,yes,6.89118,51.19071,permanent counter,,,,,,,,,115234,,,7,2,5,7,8,5,6
+DE-B5090,A59,motorway,DEA11,4098,both,yes,6.90881,51.13328,permanent counter,55505,54542,55968,48447,50841,47965,46571,45568,33834,,,3,7,1,7,5,1,2
+DE-B5031,B7,federal road,DEA11,1105,both,yes,6.71503,51.2332,,,,,,,,,,,,,4,5,5,2,5,7,2
+DE-B5665,A3,motorway,DEA12,2558,both,yes,6.81836,51.49445,,,,,,,,,,,,,19,10,19,12,20,14,20
+DE-B5778,A3,motorway,DEA12,3225,both,yes,6.79868,51.41415,permanent counter,,,,,,,,,94397,,,5,7,11,12,13,16,8
+DE-B5063,A42,motorway,DEA12,1790,both,yes,6.69108,51.48073,permanent counter,,,,,71147,73239,80288,80698,83823,,,1,2,0,2,5,1,3
+DE-B5668,A42,motorway,DEA12,1078,both,yes,6.80194,51.48569,permanent counter,86636,89564,,,,,94379,98217,105560,,,7,3,4,5,1,5,5
+DE-B5062,A59,motorway,DEA12,1744,both,yes,6.76316,51.35826,permanent counter,48301,49485,49654,41190,41085,44949,52026,,,,,0,1,0,0,1,3,0
+DE-B5928,A59,motorway,DEA12,1107,both,yes,6.76402,51.49869,permanent counter,,,,,,,,,66606,,,0,5,3,4,1,0,0
+DE-B5929,A59,motorway,DEA12,683,both,yes,6.76558,51.49305,permanent counter,,,,,,,,,84030,,,3,1,1,7,4,1,3
+DE-B5037,A40,motorway,DEA13,1393,both,yes,7.09479,51.46951,permanent counter,,121473,125439,108199,104675,116564,,,,,,9,10,9,14,22,20,12
+DE-B5680,A40,motorway,DEA13,732,both,yes,7.04009,51.45432,permanent counter,,,,69670,,,81675,81065,82074,,,5,1,2,7,5,7,7
+DE-B5681,A40,motorway,DEA13,1328,both,yes,7.0503,51.4586,permanent counter,,,,123083,,,144039,141764,148691,,,9,3,4,9,21,10,14
+DE-B5833,A40,motorway,DEA13,749,both,yes,6.96015,51.44094,permanent counter,,,,,,,,,89149,,,4,1,1,2,3,5,0
+DE-B5834,A40,motorway,DEA13,1033,both,yes,7.07222,51.46432,permanent counter,,,,,,,,,135221,,,3,4,4,6,7,2,7
+DE-B5115,A42,motorway,DEA13,1791,both,yes,7.02814,51.51307,permanent counter,81157,,,,,,77683,63689,72049,,,6,8,3,6,3,13,8
+DE-B5028,A52,motorway,DEA13,1076,both,yes,6.97404,51.41528,,,,,,,,,,,,,1,2,2,2,2,4,5
+DE-B5043,A52,motorway,DEA13,839,both,yes,7.03788,51.44781,permanent counter,,,,53422,,,58465,57064,62387,,,1,2,5,8,3,7,8
+DE-B5912,A52,motorway,DEA13,1922,both,yes,6.9655,51.40783,permanent counter,,,,,,,,,95028,,,2,5,7,3,4,6,4
+DE-B5920,A57,motorway,DEA14,2801,both,yes,6.60871,51.38637,permanent counter,,,,,,,,,75984,,,3,1,7,6,3,3,2
+DE-B5921,A57,motorway,DEA14,2146,both,yes,6.62674,51.36032,permanent counter,,,,,,,,,83578,,,4,3,3,4,8,2,3
+DE-B5231,B288,federal road,DEA14,2806,both,yes,6.65466,51.34739,permanent counter,24526,23874,22108,,21700,22108,24243,21546,22280,,,8,6,8,4,6,7,3
+DE-B5275,B9,federal road,DEA14,3990,both,yes,6.49726,51.39825,permanent counter,9922,9501,9673,8601,9017,9630,9712,9745,10428,,,2,3,3,2,4,2,0
+DE-B5865,A44,motorway,DEA15,1677,both,yes,6.4908,51.22691,permanent counter,,,,,,,,,20542,,,1,1,2,0,1,1,2
+DE-B5904,A52,motorway,DEA15,3598,both,yes,6.42458,51.22295,permanent counter,,,,,,,,,73265,,,7,5,3,7,12,8,8
+DE-B5905,A52,motorway,DEA15,1232,both,yes,6.44073,51.22722,permanent counter,,,,,,,,,86991,,,2,1,3,2,0,6,2
+DE-B5906,A52,motorway,DEA15,1962,both,yes,6.46504,51.2378,permanent counter,,,,,,,,,80393,,,20,3,6,7,7,7,10
+DE-B5042,A61,motorway,DEA15,2389,both,yes,6.42454,51.13484,permanent counter,72774,69601,69217,57634,57126,58016,63632,64490,62542,,,9,4,4,2,3,5,1
+DE-B5948,A61,motorway,DEA15,1367,both,yes,6.37812,51.20344,permanent counter,,,,,,,,,73249,,,4,1,2,5,4,3,2
+DE-B5949,A61,motorway,DEA15,2358,both,yes,6.40134,51.17859,permanent counter,,,,,,,,,63534,,,4,2,4,4,5,9,6
+DE-B5950,A61,motorway,DEA15,2276,both,yes,6.40481,51.17088,permanent counter,,,,,,,,,70061,,,3,3,5,5,1,3,2
+DE-B5951,A61,motorway,DEA15,1702,both,yes,6.40975,51.14944,permanent counter,,,,,,,,,68099,,,2,0,3,2,5,4,7
+DE-B5952,A61,motorway,DEA15,881,both,yes,6.42928,51.11415,permanent counter,,,,,,,,,57850,,,0,0,1,1,0,0,0
+DE-B5273,B57,federal road,DEA15,508,both,yes,6.35048,51.15458,permanent counter,11252,10611,10317,9342,9630,10274,10212,10185,10679,,,0,0,1,1,0,1,1
+DE-B5002,A3,motorway,DEA16,4689,both,yes,6.81907,51.38842,permanent counter,115783,116911,117522,97992,101664,115417,,,102313,,,5,7,14,9,9,8,9
+DE-B5829,A40,motorway,DEA16,1869,both,yes,6.83693,51.44655,permanent counter,,,,,,,,,78044,,,1,1,1,1,3,2,5
+DE-B5830,A40,motorway,DEA16,1272,both,yes,6.84527,51.44882,permanent counter,,,,,,,,,69471,,,4,0,7,4,2,7,6
+DE-B5831,A40,motorway,DEA16,1308,both,yes,6.92325,51.44234,permanent counter,,,,,,,,,87808,,,3,2,3,2,2,4,8
+DE-B5832,A40,motorway,DEA16,725,both,yes,6.94628,51.43735,permanent counter,,,,,,,,,81218,,,1,2,2,0,1,6,2
+DE-B5911,A52,motorway,DEA16,4062,both,yes,6.94018,51.39277,permanent counter,,,,,,,,,90549,,,7,4,9,5,8,10,7
+DE-B5026,A2,motorway,DEA17,2433,both,yes,6.86457,51.53896,permanent counter,126129,126064,128457,108668,110264,112121,,,,,,8,12,9,9,15,13,14
+DE-B5025,A3,motorway,DEA17,863,both,no,6.81333,51.48374,,,,,,,,,,,,,2,4,7,6,9,2,2
+DE-B5070,A3,motorway,DEA17,2414,both,yes,6.81496,51.52389,permanent counter,125898,124074,127098,108181,109130,,112916,,,,,7,3,7,12,7,14,10
+DE-B5667,A3,motorway,DEA17,714,both,yes,6.81317,51.48196,permanent counter,140406,135843,137250,111694,112575,131475,,,,,,4,2,7,3,3,5,4
+DE-B5777,A3,motorway,DEA17,2708,both,yes,6.81222,51.55435,permanent counter,,,,,,,,,70996,,,11,13,2,7,5,8,5
+DE-B5024,A42,motorway,DEA17,1208,both,yes,6.82736,51.48632,permanent counter,,,87334,76836,77139,82924,84858,76404,84132,,,5,3,3,4,4,2,5
+DE-B5843,A42,motorway,DEA17,1349,both,yes,6.87966,51.49634,permanent counter,,,,,,,,,82158,,,3,2,3,10,3,7,7
+DE-B5844,A42,motorway,DEA17,2786,both,yes,6.92418,51.49981,permanent counter,,,,,,,,,84902,,,4,3,3,4,12,7,14
+DE-B5758,A1,motorway,DEA18,3403,both,yes,7.23987,51.2244,permanent counter,,,,,,,,,100626,,,2,4,9,3,2,6,4
+DE-B5759,A1,motorway,DEA18,1914,both,yes,7.23668,51.18625,permanent counter,,,,,,,,,102244,,,7,4,6,4,3,4,2
+DE-B5657,A3,motorway,DEA19,3647,both,yes,6.9668,51.15105,permanent counter,116359,120484,,,,,,,,,,9,5,4,8,6,10,10
+DE-B5203,B229,federal road,DEA19,960,both,yes,7.00256,51.1347,permanent counter,12908,13003,12212,11209,11370,12056,12385,11724,12041,,,3,3,0,0,2,5,2
+DE-B5757,A1,motorway,DEA1A,4696,both,yes,7.22959,51.25611,permanent counter,,,,,,,,,93787,,,9,8,4,5,12,10,4
+DE-B5044,A46,motorway,DEA1A,2275,both,yes,7.23761,51.30762,permanent counter,74612,73001,72553,66295,67279,69517,72851,76637,71837,,,1,4,2,3,5,5,5
+DE-B5045,A46,motorway,DEA1A,883,both,yes,7.09955,51.24801,permanent counter,,89575,89465,84063,83783,,,108496,103210,,,3,4,1,1,2,9,5
+DE-B5897,A46,motorway,DEA1A,1757,both,yes,7.11548,51.26168,permanent counter,,,,,,,,,90472,,,5,6,6,8,4,11,6
+DE-B5248,A535,motorway,DEA1A,4572,both,yes,7.08424,51.26223,permanent counter,37807,38593,39139,33719,34483,35282,37486,,39504,,,2,1,6,4,3,7,7
+DE-B5071,A3,motorway,DEA1B,1655,both,yes,6.17952,51.8851,permanent counter,36159,37148,36815,27949,28755,37804,36882,39510,35179,,,1,1,3,2,3,0,1
+DE-B5772,A3,motorway,DEA1B,3919,both,yes,6.2356,51.86359,permanent counter,,,,,,,,,34739,,,5,1,1,4,0,2,2
+DE-B5773,A3,motorway,DEA1B,3458,both,yes,6.25141,51.86285,permanent counter,,,,,,,,,29617,,,2,0,1,1,3,0,1
+DE-B5018,A40,motorway,DEA1B,4356,both,yes,6.30937,51.38935,permanent counter,41321,42457,42841,34108,33886,39521,40900,40904,41931,,,3,0,0,3,3,2,5
+DE-B5073,A40,motorway,DEA1B,1488,both,yes,6.259,51.3843,permanent counter,34895,35910,36399,28138,27844,33824,34304,34038,34244,,,0,1,1,0,0,0,2
+DE-B5823,A40,motorway,DEA1B,1769,both,yes,6.29031,51.39017,permanent counter,,,,,,,,,37904,,,0,1,1,2,0,0,1
+DE-B5050,A57,motorway,DEA1B,7184,both,yes,6.05478,51.67396,permanent counter,14066,14644,14955,11310,11812,15210,16154,16920,17741,,,4,2,2,3,4,2,2
+DE-B5916,A57,motorway,DEA1B,845,both,yes,6.17306,51.65703,permanent counter,,,,,,,,,23269,,,1,0,0,1,3,0,2
+DE-B5917,A57,motorway,DEA1B,4990,both,yes,6.18887,51.6543,permanent counter,,,,,,,,,20869,,,3,4,6,5,2,4,3
+DE-B5258,B220,federal road,DEA1B,634,both,yes,6.24477,51.86514,permanent counter,13626,13580,13378,11156,11438,13666,13543,13828,14230,,,2,0,1,1,2,1,3
+DE-B5252,B58,federal road,DEA1B,1937,both,yes,6.30528,51.5053,permanent counter,8999,9227,8949,8298,8657,8679,9339,8902,7650,,,6,9,5,8,5,6,7
+DE-B5257,B58,federal road,DEA1B,4802,both,yes,6.22362,51.41042,permanent counter,4266,4484,4671,3741,3465,4239,4679,4911,5041,,,0,1,1,2,2,1,1
+DE-B5254,B8,federal road,DEA1B,5044,both,yes,6.14954,51.8888,permanent counter,2159,2160,2181,1848,1565,1844,1822,2320,2698,,,3,4,1,2,0,3,6
+DE-B5240,B9,federal road,DEA1B,1972,both,yes,6.13029,51.68674,permanent counter,13658,13690,13912,12018,12669,13547,13808,14728,15390,,,0,0,1,3,1,0,1
+DE-B5251,B9,federal road,DEA1B,2458,both,yes,6.30458,51.5054,permanent counter,7418,7701,8027,7421,6641,7267,7654,8191,8536,,,0,2,4,2,0,0,0
+DE-B5255,B9,federal road,DEA1B,722,both,yes,5.96373,51.81241,permanent counter,10509,11082,10555,8830,8805,11389,12013,13467,14574,,,1,0,0,0,0,0,2
+DE-B5065,A3,motorway,DEA1C,2626,both,yes,6.86308,51.34676,permanent counter,101453,105204,100897,88492,92303,106759,108017,108016,103825,,,7,4,3,6,2,1,1
+DE-B5638,A3,motorway,DEA1C,750,both,yes,6.84974,51.35215,,,,,,,,,,,,,1,1,0,1,1,0,1
+DE-B5655,A3,motorway,DEA1C,4351,both,yes,6.92234,51.21862,permanent counter,125904,128819,,,,,136291,136990,134116,,,13,10,10,11,14,22,16
+DE-B5066,A44,motorway,DEA1C,1451,both,yes,7.04988,51.35762,permanent counter,29158,30295,,26995,26965,27366,,,,,,2,2,1,0,2,1,2
+DE-B5067,A44,motorway,DEA1C,1924,both,yes,7.01889,51.33599,permanent counter,,,,,,,,21229,23504,,,1,0,0,0,0,0,1
+DE-B5097,A44,motorway,DEA1C,824,both,yes,6.80579,51.28397,,,,,,,,,,,,,0,2,0,1,0,1,0
+DE-B5874,A44,motorway,DEA1C,1180,both,yes,6.87785,51.28945,permanent counter,,,,,,,,,40272,,,4,0,0,1,2,4,4
+DE-B5023,A46,motorway,DEA1C,842,both,yes,6.94344,51.1955,permanent counter,117594,114788,,,,,,,,,,1,3,2,5,1,2,1
+DE-B5658,A46,motorway,DEA1C,894,both,yes,6.92354,51.19277,permanent counter,113385,111352,,,106844,,,122148,127194,,,4,3,2,4,4,3,5
+DE-B5895,A46,motorway,DEA1C,1491,both,yes,6.96471,51.19828,permanent counter,,,,,,,,,113659,,,3,1,5,0,9,4,5
+DE-B5027,A52,motorway,DEA1C,2298,both,yes,6.84751,51.33878,permanent counter,107284,107583,109758,84360,86878,94808,,,102703,,,9,3,7,6,1,7,6
+DE-B5637,A52,motorway,DEA1C,1000,both,yes,6.85477,51.34726,permanent counter,121126,121437,125475,96284,101064,110397,115506,90707,93014,,,3,1,1,0,3,3,3
+DE-B5639,A52,motorway,DEA1C,1145,both,yes,6.86031,51.35195,permanent counter,,,,,,95452,98093,84478,86724,,,1,1,4,1,3,6,6
+DE-B5910,A52,motorway,DEA1C,2861,both,yes,6.81832,51.31297,permanent counter,,,,,,,,,97150,,,8,11,4,4,11,5,6
+DE-B5039,A524,motorway,DEA1C,3012,both,yes,6.83225,51.3494,permanent counter,25760,26061,25332,,,,,29845,30943,,,0,1,2,0,2,3,2
+DE-B5249,A535,motorway,DEA1C,1512,both,yes,7.047,51.34704,permanent counter,32874,34894,34286,30908,30625,30938,,,36301,,,2,1,0,0,0,1,0
+DE-B5962,A542,motorway,DEA1C,1474,both,yes,6.93913,51.08545,permanent counter,,,,,,,,,18803,,,4,0,1,1,0,0,0
+DE-B5963,A542,motorway,DEA1C,2067,both,yes,6.97162,51.10683,permanent counter,,,,,,,,,22429,,,2,0,0,0,1,1,2
+DE-B5934,A59,motorway,DEA1C,2138,both,yes,6.92337,51.10636,permanent counter,,,,,,,,,28595,,,2,1,5,1,3,3,6
+DE-B5935,A59,motorway,DEA1C,1139,both,yes,6.92915,51.08777,permanent counter,,,,,,,,,34074,,,2,1,1,2,1,1,1
+DE-B5079,A44,motorway,DEA1D,4890,both,yes,6.67168,51.28835,permanent counter,79130,80378,83976,65014,62798,66980,,,,,,5,4,1,4,7,6,4
+DE-B5868,A44,motorway,DEA1D,1456,both,yes,6.62066,51.28893,permanent counter,,,,,,,,,61176,,,0,0,0,2,0,2,1
+DE-B5869,A44,motorway,DEA1D,460,both,yes,6.64514,51.29282,permanent counter,,,,,,,,,81398,,,0,0,3,1,1,0,2
+DE-B5016,A46,motorway,DEA1D,2932,both,yes,6.63151,51.15151,permanent counter,65452,68204,71461,63048,65735,69095,69454,70570,69467,,,9,10,8,4,5,10,4
+DE-B5040,A46,motorway,DEA1D,2772,both,yes,6.77526,51.17116,permanent counter,85285,83230,80233,69870,73592,,,84632,,,,3,0,3,5,3,7,7
+DE-B5041,A46,motorway,DEA1D,2381,both,yes,6.45922,51.09285,permanent counter,,,,,62718,,,,69687,,,3,2,4,5,9,4,6
+DE-B5686,A46,motorway,DEA1D,890,both,yes,6.7651,51.16187,permanent counter,,,,,,,,70691,70067,,,2,3,3,2,2,1,4
+DE-B5891,A46,motorway,DEA1D,2718,both,yes,6.49858,51.09665,permanent counter,,,,,,,,,58846,,,1,3,2,5,1,5,1
+DE-B5892,A46,motorway,DEA1D,1838,both,yes,6.65079,51.16667,permanent counter,,,,,,,,,79280,,,10,12,10,6,11,8,7
+DE-B5907,A52,motorway,DEA1D,5299,both,yes,6.58878,51.23468,permanent counter,,,,,,,,,62105,,,7,1,5,8,4,10,6
+DE-B5908,A52,motorway,DEA1D,884,both,yes,6.62344,51.23667,permanent counter,,,,,,,,,74575,,,3,2,2,1,1,4,2
+DE-B5014,A57,motorway,DEA1D,1337,both,yes,6.72019,51.17279,permanent counter,115204,116894,117136,102916,107166,113560,117845,119036,118258,,,2,4,3,3,4,6,2
+DE-B5030,A57,motorway,DEA1D,1534,both,yes,6.71104,51.18261,permanent counter,53746,53689,53345,46764,45246,46062,47995,44130,38904,,,1,0,1,2,1,0,0
+DE-B5052,A57,motorway,DEA1D,1458,both,yes,6.65838,51.19157,permanent counter,111512,114956,119104,,,116228,118213,119116,124430,,,7,7,6,5,6,3,4
+DE-B5054,A57,motorway,DEA1D,2380,both,yes,6.65184,51.20179,permanent counter,,,,,,,118044,116381,121465,,,12,6,10,5,12,11,9
+DE-B5061,A57,motorway,DEA1D,7991,both,yes,6.79135,51.13005,permanent counter,,,,69095,71826,,,,79255,,,16,8,15,10,7,15,20
+DE-B5088,A57,motorway,DEA1D,2404,both,yes,6.6386,51.28057,permanent counter,81447,83759,88719,76090,78722,83297,85617,83427,,,,3,2,7,4,6,6,4
+DE-B5601,A57,motorway,DEA1D,1828,both,yes,6.73911,51.16686,permanent counter,98636,99901,100540,88020,92743,98800,100680,102411,102969,,,3,2,4,2,5,0,3
+DE-B5602,A57,motorway,DEA1D,332,both,yes,6.67852,51.17856,permanent counter,122645,124897,,111017,115764,121931,124915,,,,,4,4,2,2,6,1,2
+DE-B5670,A57,motorway,DEA1D,1320,both,yes,6.69232,51.17665,permanent counter,124702,126917,127152,113512,116598,122247,,,125845,,,5,1,12,9,4,3,8
+DE-B5922,A57,motorway,DEA1D,2845,both,yes,6.64355,51.25761,permanent counter,,,,,,,,,86190,,,7,4,6,4,7,6,6
+DE-B5924,A57,motorway,DEA1D,3505,both,yes,6.82528,51.07468,permanent counter,,,,,,,,,78525,,,10,6,6,2,2,0,7
+DE-B5238,B230,federal road,DEA1D,4300,both,yes,6.60874,51.17043,permanent counter,8485,9485,9962,9045,9346,9505,9945,10009,10179,,,1,1,1,0,0,1,2
+DE-B5262,B477,federal road,DEA1D,1589,both,yes,6.69676,51.12717,permanent counter,6442,5778,6503,5759,5736,5814,6363,6027,6163,,,1,0,0,0,0,0,0
+DE-B5268,B477,federal road,DEA1D,1389,both,yes,6.68999,51.02579,permanent counter,5638,5563,5599,4758,5039,5197,5220,5243,5405,,,0,0,1,0,1,2,1
+DE-B5267,B9,federal road,DEA1D,3650,both,yes,6.81414,51.11925,permanent counter,11766,10507,10293,10141,10287,10585,11139,10758,10428,,,4,5,4,5,5,4,2
+DE-B5078,A44,motorway,DEA1E,1844,both,yes,6.5018,51.26231,permanent counter,66617,64905,61649,53741,50693,50769,,,62811,,,4,3,6,1,1,4,2
+DE-B5081,A44,motorway,DEA1E,1120,both,yes,6.49098,51.25077,permanent counter,66912,65608,62043,54577,52926,54015,,,,,,2,1,0,3,1,2,0
+DE-B5866,A44,motorway,DEA1E,1931,both,yes,6.50782,51.27472,permanent counter,,,,,,,,,56133,,,2,1,1,0,1,5,2
+DE-B5867,A44,motorway,DEA1E,3284,both,yes,6.56332,51.28684,permanent counter,,,,,,,,,53847,,,3,4,4,2,3,5,6
+DE-B5046,A52,motorway,DEA1E,4222,both,yes,6.26772,51.2018,permanent counter,31529,31877,32714,27374,26920,30948,32793,35652,36179,,,0,3,4,4,0,4,7
+DE-B5085,A52,motorway,DEA1E,1392,both,yes,6.52056,51.23588,permanent counter,53175,53972,53898,45246,48093,53286,54278,54551,55688,,,0,1,3,0,1,0,1
+DE-B5260,A52,motorway,DEA1E,4268,both,yes,6.12412,51.21061,permanent counter,17743,17908,17824,12108,11387,15821,17880,18518,20021,,,2,0,0,4,2,4,2
+DE-B5903,A52,motorway,DEA1E,5534,both,yes,6.14027,51.20977,permanent counter,,,,,,,,,20037,,,2,0,0,1,5,2,6
+DE-B5076,A61,motorway,DEA1E,3066,both,yes,6.17991,51.33226,permanent counter,29190,30416,31276,24423,24605,30222,32668,34493,34666,,,0,1,2,2,0,2,0
+DE-B5940,A61,motorway,DEA1E,1424,both,yes,6.20508,51.33302,permanent counter,,,,,,,,,33617,,,1,2,1,2,4,3,0
+DE-B5941,A61,motorway,DEA1E,1860,both,yes,6.22399,51.31729,permanent counter,,,,,,,,,41542,,,3,2,2,2,1,1,2
+DE-B5942,A61,motorway,DEA1E,3764,both,yes,6.25524,51.29647,permanent counter,,,,,,,,,42283,,,4,1,1,2,2,1,0
+DE-B5943,A61,motorway,DEA1E,3031,both,no,6.25891,51.29485,permanent counter,,,,,,,,,39869,,,2,1,1,3,1,1,0
+DE-B5944,A61,motorway,DEA1E,5635,both,yes,6.30179,51.27785,permanent counter,,,,,,,,,47699,,,2,2,6,4,4,2,5
+DE-B5946,A61,motorway,DEA1E,1774,both,yes,6.36083,51.2495,permanent counter,,,,,,,,,56702,,,2,1,5,2,2,1,2
+DE-B5947,A61,motorway,DEA1E,2677,both,yes,6.36911,51.22105,permanent counter,,,,,,,,,59647,,,2,2,6,4,5,6,4
+DE-B5432,B221,federal road,DEA1E,1489,both,yes,6.19972,51.22489,permanent counter,12345,12603,12710,12088,12024,11629,11910,12312,12427,,,0,2,2,1,0,1,1
+DE-B5001,A3,motorway,DEA1F,4610,both,yes,6.75748,51.62478,permanent counter,61344,60518,62446,51052,50103,,,58206,60008,,,10,5,5,5,4,14,7
+DE-B5776,A3,motorway,DEA1F,3439,both,yes,6.72407,51.66291,permanent counter,,,,,,,,,52562,,,4,1,3,11,2,3,5
+DE-B5022,A40,motorway,DEA1F,816,both,yes,6.60911,51.43626,permanent counter,81802,80674,77923,,,,,,,,,0,1,0,1,1,1,0
+DE-B5663,A40,motorway,DEA1F,3368,both,yes,6.58295,51.43329,permanent counter,60094,60771,61458,,,,57924,58309,58771,,,2,3,4,3,4,2,1
+DE-B5826,A40,motorway,DEA1F,4928,both,yes,6.53562,51.42752,permanent counter,,,,,,,,,53996,,,4,1,3,3,6,6,6
+DE-B5827,A40,motorway,DEA1F,1947,both,yes,6.62677,51.4357,permanent counter,,,,,,,,,66161,,,1,1,5,0,1,2,4
+DE-B5828,A40,motorway,DEA1F,1442,both,yes,6.65842,51.43689,permanent counter,,,,,,,,,73886,,,4,2,4,2,1,3,4
+DE-B5635,A42,motorway,DEA1F,3322,both,yes,6.60932,51.49454,permanent counter,41715,,,,,,58935,59206,59420,,,5,1,1,4,7,6,8
+DE-B5842,A42,motorway,DEA1F,3077,both,yes,6.63648,51.49337,permanent counter,,,,,,,,,73858,,,1,11,7,1,8,7,8
+DE-B5019,A57,motorway,DEA1F,4590,both,yes,6.5647,51.54378,permanent counter,44067,43908,42367,37573,40002,43635,43905,44291,47604,,,3,3,3,8,3,1,6
+DE-B5064,A57,motorway,DEA1F,1488,both,yes,6.57574,51.49237,permanent counter,,,,,,,64008,65320,67121,,,1,0,0,2,2,4,1
+DE-B5636,A57,motorway,DEA1F,1178,both,yes,6.58208,51.48029,permanent counter,,,,,64081,66148,,,78702,,,2,1,4,1,5,3,3
+DE-B5660,A57,motorway,DEA1F,2102,both,yes,6.59694,51.4473,permanent counter,69653,70820,72929,,,,78373,,80916,,,1,4,2,2,1,1,12
+DE-B5662,A57,motorway,DEA1F,3614,both,yes,6.60558,51.42251,permanent counter,76784,80355,79318,,,,,76543,78274,,,4,8,2,9,7,9,6
+DE-B5918,A57,motorway,DEA1F,3076,both,yes,6.3459,51.60738,permanent counter,,,,,,,,,28946,,,4,3,2,3,2,3,2
+DE-B5919,A57,motorway,DEA1F,6200,both,yes,6.35728,51.60053,permanent counter,,,,,,,,,33103,,,3,0,6,0,3,3,2
+DE-B5069,A59,motorway,DEA1F,847,both,yes,6.73915,51.54437,permanent counter,,31348,31702,28850,30372,,,,,,,1,2,0,1,0,1,1
+DE-B5229,B57,federal road,DEA1F,825,both,yes,6.5349,51.59492,permanent counter,9889,10892,10268,9529,10009,9795,9803,9742,10054,,,0,1,0,1,2,0,0
+DE-B5228,B58,federal road,DEA1F,1891,both,yes,6.58941,51.6411,,,,,,,,,,,,,1,1,6,3,3,6,6
+DE-B5230,B58,federal road,DEA1F,2723,both,yes,6.53468,51.59278,permanent counter,12943,12531,12520,11628,12746,12685,12863,13073,14002,,,2,3,1,2,4,0,3
+DE-B5055,A562,motorway,DEA22,493,both,yes,7.15702,50.72304,permanent counter,62770,62361,,,,,,,57959,,,0,0,0,1,0,1,0
+DE-B5634,A565,motorway,DEA22,1461,both,yes,7.12149,50.76332,permanent counter,98709,95133,86860,85150,89833,93500,94343,92287,89400,,,14,2,8,3,7,8,12
+DE-B5970,A565,motorway,DEA22,1123,both,yes,7.10578,50.75954,permanent counter,,,,,,,,,102172,,,10,3,5,4,10,12,10
+DE-B5972,A565,motorway,DEA22,3682,both,yes,7.06508,50.69978,permanent counter,,,,,,,,,47427,,,3,0,6,3,1,2,2
+DE-B5625,A59,motorway,DEA22,2396,both,yes,7.15132,50.73261,permanent counter,66752,66016,,,,,,,,,,5,1,2,2,2,2,0
+DE-B5633,A59,motorway,DEA22,872,both,yes,7.1399,50.75634,permanent counter,88055,86411,83425,74614,76147,79037,,82163,83381,,,7,1,2,1,2,1,1
+DE-B5939,A59,motorway,DEA22,202,both,yes,7.14224,50.74848,permanent counter,,,,,,,,,74729,,,0,0,1,0,0,0,0
+DE-B5627,B42,federal road,DEA22,1102,both,yes,7.16689,50.72065,permanent counter,49670,50927,,,,,,,,,,3,2,0,1,2,5,0
+DE-B5032,A1,motorway,DEA23,4000,both,yes,6.8505,50.95672,,,,,,,,,,,,,7,9,14,13,12,8,17
+DE-B5048,A1,motorway,DEA23,3527,both,yes,6.91166,51.00824,permanent counter,95309,91793,90869,75978,75409,83905,88926,94408,99623,,,11,7,7,5,6,24,11
+DE-B5004,A3,motorway,DEA23,3900,both,yes,7.0142,51.00396,permanent counter,,,,141615,143917,165522,171884,171135,170660,,,20,15,7,22,29,16,17
+DE-B5672,A3,motorway,DEA23,2029,both,yes,7.04676,50.93677,permanent counter,,,184960,163613,166261,,,,,,,22,14,32,33,24,7,30
+DE-B5673,A3,motorway,DEA23,2168,both,yes,7.09135,50.91849,permanent counter,100867,102110,103290,80759,83052,,96714,105958,109023,,,11,6,10,12,8,4,6
+DE-B5781,A3,motorway,DEA23,1763,both,yes,7.02221,50.97942,permanent counter,,,,,,,,,173951,,,6,3,12,9,5,2,14
+DE-B5021,A4,motorway,DEA23,1405,both,yes,7.04194,50.91931,permanent counter,98270,102894,102493,86939,85602,,,,,,,9,8,4,1,6,7,5
+DE-B5049,A4,motorway,DEA23,2794,both,yes,6.98426,50.89416,permanent counter,138067,141759,143581,124784,126870,,,,,,,14,10,10,15,11,11,18
+DE-B5053,A4,motorway,DEA23,5154,both,yes,6.86018,50.92067,permanent counter,122711,125068,124066,108950,,,,,,,,12,16,17,11,18,22,15
+DE-B5790,A4,motorway,DEA23,1812,both,yes,6.82809,50.92899,permanent counter,,,,,,,,,84206,,,4,2,8,4,4,1,4
+DE-B5791,A4,motorway,DEA23,742,both,yes,6.91514,50.89588,permanent counter,,,,,,,,,113651,,,3,2,3,0,1,5,4
+DE-B5792,A4,motorway,DEA23,2270,both,yes,6.94794,50.88419,permanent counter,,,,,,,,,110399,,,12,2,3,8,5,2,5
+DE-B5964,A555,motorway,DEA23,1634,both,yes,6.96983,50.87094,permanent counter,,,,,,,,,92255,,,10,9,6,10,16,14,20
+DE-B5965,A555,motorway,DEA23,1728,both,yes,6.96889,50.85829,permanent counter,,,,,,,,,80886,,,8,3,3,2,4,8,8
+DE-B5086,A559,motorway,DEA23,2066,both,yes,7.05036,50.90766,permanent counter,,,,,,,77303,,,,,6,4,7,8,8,8,6
+DE-B5967,A559,motorway,DEA23,1026,both,yes,7.06829,50.90617,permanent counter,,,,,,,,,52907,,,2,1,0,0,2,1,1
+DE-B5087,A57,motorway,DEA23,2260,both,yes,6.90813,50.98332,permanent counter,,,,,,,96344,97192,100027,,,7,8,8,9,13,6,18
+DE-B5925,A57,motorway,DEA23,2898,both,yes,6.8562,51.02172,permanent counter,,,,,,,,,83756,,,18,9,11,9,8,13,7
+DE-B5926,A57,motorway,DEA23,525,both,yes,6.88336,51.00295,permanent counter,,,,,,,,,110551,,,6,0,1,4,3,2,6
+DE-B5927,A57,motorway,DEA23,663,both,yes,6.92396,50.9639,permanent counter,,,,,,,,,104741,,,1,1,1,1,0,4,3
+DE-B5089,A59,motorway,DEA23,1026,both,yes,7.08928,50.89444,permanent counter,,,,,105266,,114113,109605,104625,,,3,3,7,3,5,2,1
+DE-B5674,A59,motorway,DEA23,1778,both,yes,7.06519,50.91433,permanent counter,63278,64842,64751,60114,63804,,,64221,64890,,,4,1,3,6,5,4,6
+DE-B5035,A1,motorway,DEA24,1759,both,yes,6.98604,51.03758,permanent counter,,,92104,,,,,,,,,2,0,2,3,4,7,8
+DE-B5675,A1,motorway,DEA24,9475,both,yes,7.07119,51.06331,permanent counter,,80660,81999,70378,73289,,,,,,,28,23,21,20,37,40,44
+DE-B5003,A3,motorway,DEA24,1248,both,yes,7.00231,51.04765,permanent counter,125616,133858,137115,114348,108465,132189,,,,,,6,2,3,7,5,8,7
+DE-B5033,A3,motorway,DEA24,2712,both,yes,6.98791,51.06493,permanent counter,115144,,122329,100331,91403,117148,126921,128016,124283,,,6,3,5,6,9,12,5
+DE-B5676,A3,motorway,DEA24,1278,both,yes,7.00958,51.03302,permanent counter,154785,171137,174024,145938,150596,171184,,,,,,13,6,6,6,14,15,19
+DE-B5007,A59,motorway,DEA24,2500,both,yes,6.93857,51.05042,permanent counter,49388,,44634,37671,47228,,,44051,39784,,,10,1,4,3,0,4,3
+DE-B5082,A4,motorway,DEA26,10170,both,yes,6.55008,50.85379,permanent counter,75787,78106,78683,64447,64313,72664,74382,75844,76851,,,17,10,7,9,12,8,18
+DE-B5786,A4,motorway,DEA26,3998,both,yes,6.3481,50.83377,permanent counter,,,,,,,,,76827,,,3,3,12,6,5,9,6
+DE-B5787,A4,motorway,DEA26,2206,both,yes,6.40528,50.83548,permanent counter,,,,,,,,,75360,,,0,3,2,4,3,7,6
+DE-B5788,A4,motorway,DEA26,4546,both,yes,6.46879,50.84293,permanent counter,,,,,,,,,72478,,,9,3,7,4,5,5,7
+DE-B5017,A44,motorway,DEA26,2959,both,yes,6.36623,50.96745,permanent counter,33642,33590,35733,30326,31814,,,,35346,,,3,0,2,2,4,4,3
+DE-B5861,A44,motorway,DEA26,3169,both,yes,6.31521,50.9096,permanent counter,,,,,,,,,37540,,,3,5,0,5,2,5,5
+DE-B5862,A44,motorway,DEA26,1459,both,yes,6.33048,50.91935,permanent counter,,,,,,,,,35508,,,4,0,2,3,2,1,2
+DE-B5246,B264,federal road,DEA26,1597,both,yes,6.38897,50.81323,permanent counter,11913,11918,11848,11059,11658,11930,11267,11879,12374,,,1,0,1,2,1,4,2
+DE-B5265,B264,federal road,DEA26,3081,both,yes,6.57345,50.83432,permanent counter,6708,6744,7083,6586,7426,8340,6974,6753,6764,,,1,3,2,2,1,4,2
+DE-B5232,B265,federal road,DEA26,1306,both,yes,6.55572,50.67061,permanent counter,4270,4428,4191,4212,4354,4384,4326,4556,3938,,,0,0,0,1,0,1,0
+DE-B5010,A1,motorway,DEA27,4112,both,yes,6.79765,50.8388,permanent counter,53405,52627,53578,47161,25296,,,56167,56159,,,4,2,3,3,1,3,1
+DE-B5083,A1,motorway,DEA27,3383,both,yes,6.81141,50.78114,permanent counter,,,,,59308,,,95740,,,,7,4,4,9,11,13,12
+DE-B5703,A1,motorway,DEA27,3383,both,no,6.80141,50.79557,permanent counter,,82680,,,,,,,96152,,,7,4,4,9,11,13,12
+DE-B5760,A1,motorway,DEA27,3702,both,yes,6.81312,50.88803,permanent counter,,,,,,,,,60047,,,3,2,4,6,1,2,4
+DE-B5009,A4,motorway,DEA27,6239,both,no,6.76054,50.92711,,,,,,,,,,,,,17,10,9,12,12,14,11
+DE-B5622,A4,motorway,DEA27,1312,both,yes,6.69168,50.89282,permanent counter,94509,97242,96958,81660,,,,,,,,2,0,2,4,2,0,2
+DE-B5624,A4,motorway,DEA27,4755,both,yes,6.70833,50.90095,permanent counter,100021,101705,101442,84270,95939,,97292,100775,100232,,,16,7,7,10,7,13,11
+DE-B5789,A4,motorway,DEA27,2500,both,yes,6.65793,50.89176,permanent counter,,,,,,,,,80308,,,2,3,2,6,4,9,2
+DE-B5863,A44,motorway,DEA27,4717,both,yes,6.48967,51.03722,permanent counter,,,,,,,,,69779,,,6,3,4,8,6,1,7
+DE-B5029,A553,motorway,DEA27,1794,both,yes,6.83476,50.77989,permanent counter,31886,33888,36180,31323,33118,31549,32959,34175,36368,,,2,2,1,0,2,2,1
+DE-B5036,A555,motorway,DEA27,4343,both,yes,6.9664,50.83851,permanent counter,75560,76259,76296,67079,71113,68142,69587,67116,66859,,,5,7,6,3,0,6,11
+DE-B5059,A61,motorway,DEA27,5005,both,yes,6.68767,50.90778,permanent counter,64964,64723,64553,,50891,,,,61862,,,5,12,9,7,10,6,3
+DE-B5621,A61,motorway,DEA27,3163,both,yes,6.7041,50.8827,permanent counter,51316,51276,52743,42806,32539,,,,53984,,,3,4,4,1,2,4,0
+DE-B5953,A61,motorway,DEA27,6268,both,yes,6.54259,50.9975,permanent counter,,,,,,,,,40564,,,3,3,7,5,4,4,6
+DE-B5954,A61,motorway,DEA27,6651,both,yes,6.5507,50.99249,permanent counter,,,,,,,,,46074,,,5,2,3,1,6,4,7
+DE-B5269,B265,federal road,DEA27,365,both,yes,6.78533,50.80071,permanent counter,12626,12155,13103,11327,7816,10484,11112,11168,,,,0,1,1,0,0,0,0
+DE-B5247,B55,federal road,DEA27,1290,both,yes,6.5953,50.94565,permanent counter,10864,11309,10965,8490,8986,5617,8491,9534,10043,,,1,1,3,3,1,1,1
+DE-B5214,B59,federal road,DEA27,3823,both,yes,6.76057,51.00434,permanent counter,17666,17815,18755,16917,16759,18307,19012,18531,18509,,,3,1,4,2,2,2,3
+DE-B5047,A1,motorway,DEA28,3502,both,yes,6.6707,50.49286,permanent counter,20697,21199,21421,18389,18778,,,24840,24223,,,2,3,3,2,1,0,1
+DE-B5060,A1,motorway,DEA28,1352,both,yes,6.81745,50.75955,permanent counter,50830,51918,52928,47537,42840,47673,52079,53654,53667,,,3,0,7,2,2,2,1
+DE-B5957,A61,motorway,DEA28,3073,both,yes,6.85398,50.75636,permanent counter,,,,,,,,,66695,,,0,1,0,1,1,3,3
+DE-B5958,A61,motorway,DEA28,4014,both,yes,6.88579,50.7268,permanent counter,,,,,,,,,65378,,,5,0,3,2,0,10,6
+DE-B5239,B258,federal road,DEA28,4000,both,yes,6.60035,50.44282,permanent counter,2850,2797,2724,2514,3003,2876,2734,2646,3256,,,0,1,0,1,1,0,1
+DE-B5243,B258,federal road,DEA28,3376,both,yes,6.74139,50.38641,permanent counter,5860,5755,5930,4514,4806,5834,6498,6653,7824,,,1,1,4,2,1,3,2
+DE-B5235,B51,federal road,DEA28,1012,both,yes,6.5103,50.36769,permanent counter,11788,12314,11918,9875,9377,,,12848,11873,,,0,0,0,0,0,0,1
+DE-B5236,B51,federal road,DEA28,973,both,yes,6.69423,50.46194,permanent counter,16715,17466,16548,14327,15254,16325,18030,19070,17519,,,1,0,0,2,0,2,0
+DE-B5075,A46,motorway,DEA29,2435,both,yes,6.17232,51.04823,permanent counter,27154,29810,30969,28274,29734,30028,31175,,33816,,,4,4,6,2,0,2,2
+DE-B5259,B221,federal road,DEA29,1446,both,yes,6.10725,51.03188,permanent counter,15776,15790,15673,14152,14489,14766,15521,15263,15488,,,0,1,0,0,0,0,1
+DE-B5276,B221,federal road,DEA29,1300,both,yes,6.19283,51.13331,permanent counter,5877,5711,5688,5990,5963,6191,6423,6689,6790,,,1,3,1,0,0,0,0
+DE-B5034,A4,motorway,DEA2A,3099,both,yes,7.66096,50.96595,permanent counter,35561,35909,36065,31217,32220,36014,,38225,34200,,,3,1,3,2,0,3,2
+DE-B5068,A4,motorway,DEA2A,5067,both,yes,7.37074,50.97107,permanent counter,50308,51471,51457,43827,45233,50096,51345,50593,49809,,,4,6,8,6,7,9,3
+DE-B5795,A4,motorway,DEA2A,1186,both,yes,7.43346,50.98206,permanent counter,,,,,,,,,48343,,,0,3,0,0,0,1,0
+DE-B5796,A4,motorway,DEA2A,3247,both,yes,7.47282,50.97312,permanent counter,,,,,,,,,42378,,,4,4,2,8,6,2,2
+DE-B5797,A4,motorway,DEA2A,6972,both,yes,7.58219,50.97466,permanent counter,,,,,,,,,34772,,,9,11,7,9,5,13,18
+DE-B5225,B237,federal road,DEA2A,8783,both,yes,7.49301,51.11191,permanent counter,3908,3704,3875,3681,3642,3701,3757,3959,4057,,,4,3,6,9,6,4,7
+DE-B5224,B256,federal road,DEA2A,4478,both,yes,7.50324,51.1003,permanent counter,5943,5502,6030,5548,5281,6000,5808,5792,,,,3,4,3,3,1,2,3
+DE-B5222,B478,federal road,DEA2A,615,both,yes,7.58706,50.86324,permanent counter,7611,7627,7788,7191,7128,7147,7407,7574,7638,,,1,1,0,0,0,0,1
+DE-B5271,B483,federal road,DEA2A,5025,both,yes,7.3647,51.23528,permanent counter,,,,6545,6909,8039,7748,8082,8236,,,5,4,7,2,4,8,7
+DE-B5204,B55,federal road,DEA2A,1886,both,yes,7.37911,50.98224,,,,,,,,,,,,,4,4,2,1,0,5,1
+DE-B5223,B55,federal road,DEA2A,1757,both,yes,7.64194,50.99288,permanent counter,16001,16210,14741,14403,14535,,15377,15697,15337,,,0,0,0,0,1,0,1
+DE-B5264,B55,federal road,DEA2A,3723,both,yes,7.68298,51.02385,permanent counter,11173,11397,11139,10378,10673,10714,10699,11283,10885,,,3,9,2,5,5,4,1
+DE-B5011,A1,motorway,DEA2B,2000,both,yes,7.17334,51.12403,permanent counter,82221,,,,72250,83237,87722,,,,,1,1,2,1,1,0,3
+DE-B5015,A4,motorway,DEA2B,2969,both,yes,7.14458,50.95023,permanent counter,74938,75860,76023,66294,67475,73057,72624,,,,,8,5,10,3,12,10,2
+DE-B5793,A4,motorway,DEA2B,1210,both,yes,7.21392,50.94937,permanent counter,,,,,,,,,64609,,,2,1,1,3,1,3,1
+DE-B5794,A4,motorway,DEA2B,6282,both,yes,7.26001,50.94941,permanent counter,,,,,,,,,56017,,,7,11,9,5,10,14,4
+DE-B5270,B506,federal road,DEA2B,3764,both,yes,7.25894,51.07085,permanent counter,4613,4594,4535,4107,4153,4310,4264,4330,4235,,,1,1,2,2,2,2,2
+DE-B5005,A3,motorway,DEA2C,1575,both,yes,7.21284,50.81499,,,,,,,,,,,,,1,0,3,1,1,2,1
+DE-B5006,A3,motorway,DEA2C,421,both,yes,7.2963,50.67457,permanent counter,,84433,84701,65876,72284,79728,85388,85282,82827,,,0,0,0,1,1,1,8
+DE-B5058,A3,motorway,DEA2C,3465,both,yes,7.24246,50.7808,permanent counter,83849,79020,80071,,,,,,,,,4,2,5,3,10,7,11
+DE-B5631,A3,motorway,DEA2C,10240,both,yes,7.23856,50.72886,permanent counter,85746,82287,84825,,,,,,,,,25,14,24,19,24,21,32
+DE-B5966,A555,motorway,DEA2C,5047,both,yes,7.00778,50.7923,permanent counter,,,,,,,,,64863,,,8,6,9,6,7,7,4
+DE-B5051,A560,motorway,DEA2C,2383,both,yes,7.29569,50.77785,permanent counter,44449,44420,44025,,39400,41152,41276,41778,42460,,,2,1,2,5,1,0,1
+DE-B5630,A560,motorway,DEA2C,1009,both,yes,7.24753,50.77564,permanent counter,55228,,54816,48538,50161,,,,,,,3,3,1,2,3,3,2
+DE-B5632,A560,motorway,DEA2C,502,both,yes,7.23262,50.77656,permanent counter,60204,,59634,56019,60705,,,,,,,1,2,1,0,3,1,2
+DE-B5968,A560,motorway,DEA2C,1315,both,yes,7.19218,50.78926,permanent counter,,,,,,,,,66253,,,4,2,2,4,6,5,3
+DE-B5969,A560,motorway,DEA2C,1843,both,yes,7.20636,50.78455,permanent counter,,,,,,,,,59994,,,0,1,1,4,3,3,1
+DE-B5013,A565,motorway,DEA2C,2374,both,yes,7.05549,50.6379,permanent counter,38455,37909,38581,33936,40023,36238,35103,32915,33411,,,1,1,4,0,1,2,0
+DE-B5973,A565,motorway,DEA2C,4364,both,yes,7.04184,50.61115,permanent counter,,,,,,,,,35116,,,1,0,1,3,3,1,3
+DE-B5056,A59,motorway,DEA2C,1732,both,yes,7.14241,50.76926,permanent counter,120109,118696,115849,101391,105508,109869,,,,,,10,5,4,3,9,1,5
+DE-B5057,A59,motorway,DEA2C,2032,both,yes,7.13984,50.80241,permanent counter,,,,,92144,,97822,91689,87184,,,6,8,4,15,9,4,5
+DE-B5628,A59,motorway,DEA2C,2310,both,no,7.14942,50.78068,permanent counter,,,,,,,109988,107843,106043,,,14,5,7,11,13,11,12
+DE-B5937,A59,motorway,DEA2C,2875,both,yes,7.10493,50.82157,permanent counter,,,,,,,,,78104,,,12,3,9,4,9,4,8
+DE-B5938,A59,motorway,DEA2C,1527,both,yes,7.11704,50.81546,permanent counter,,,,,,,,,84506,,,5,2,7,3,2,3,1
+DE-B5080,A61,motorway,DEA2C,3714,both,yes,6.92731,50.65458,permanent counter,,,51970,42965,,45133,49259,51098,53152,,,1,4,1,0,3,2,2
+DE-B5959,A61,motorway,DEA2C,4375,both,yes,6.91202,50.68278,permanent counter,,,,,,,,,60374,,,3,5,2,1,1,4,5
+DE-B5960,A61,motorway,DEA2C,4170,both,yes,7.01388,50.59905,permanent counter,,,,,,,,,55198,,,5,5,0,6,6,5,2
+DE-B5278,B507,federal road,DEA2C,2612,both,yes,7.35024,50.82542,permanent counter,4927,4898,5182,5547,5341,5321,5530,5686,5661,,,1,3,2,3,1,4,4
+DE-B5220,B56,federal road,DEA2C,4970,both,yes,7.2126,50.81468,permanent counter,22989,22792,23490,22851,22030,22400,23107,22897,22905,,,14,4,14,6,10,10,13
+DE-B5274,B56,federal road,DEA2C,4244,both,yes,7.01839,50.70248,permanent counter,,,15644,14450,14945,13968,12627,12856,14050,,,10,7,6,5,1,1,2
+DE-B5008,A4,motorway,DEA2D,2397,both,yes,6.12857,50.80277,permanent counter,56340,57840,60525,47902,45265,53339,,,,,,2,1,1,2,1,7,5
+DE-B5072,A4,motorway,DEA2D,3568,both,yes,6.02933,50.8143,permanent counter,36593,38463,39722,28511,26781,36262,37052,38009,35224,,,1,0,2,4,1,1,1
+DE-B5651,A4,motorway,DEA2D,2713,both,yes,6.18876,50.80668,permanent counter,77895,79971,79715,64760,65312,73316,,77840,79524,,,7,6,5,7,6,4,1
+DE-B5654,A4,motorway,DEA2D,856,both,yes,6.16429,50.80462,,,,,,,,,,,,,3,1,2,0,0,0,1
+DE-B5783,A4,motorway,DEA2D,2018,both,yes,6.08216,50.80357,permanent counter,,,,,,,,,59692,,,4,1,2,5,8,3,6
+DE-B5784,A4,motorway,DEA2D,3152,both,yes,6.27777,50.82834,permanent counter,,,,,,,,,80010,,,5,3,4,4,5,7,5
+DE-B5020,A44,motorway,DEA2D,1640,both,yes,6.17708,50.77416,permanent counter,,,,,,,,,53098,,,2,2,2,0,1,1,4
+DE-B5074,A44,motorway,DEA2D,593,both,yes,6.12338,50.71967,permanent counter,28962,29360,29799,22871,24112,28986,28984,29690,30441,,,1,0,0,1,0,0,0
+DE-B5077,A44,motorway,DEA2D,332,both,yes,6.12935,50.72341,permanent counter,44081,44629,45143,37851,37327,42960,43134,45196,45526,,,0,1,0,0,0,2,0
+DE-B5650,A44,motorway,DEA2D,1129,both,yes,6.17145,50.809,,,,,,,,,,,,,5,2,0,1,4,2,1
+DE-B5859,A44,motorway,DEA2D,3513,both,no,6.19471,50.84405,permanent counter,,,,,,,,,48168,,,5,3,3,4,1,4,4
+DE-B5860,A44,motorway,DEA2D,3803,both,yes,6.19729,50.8482,permanent counter,,,,,,,,,45038,,,7,5,3,2,2,4,4
+DE-B5653,A544,motorway,DEA2D,555,both,yes,6.1534,50.80147,,,,,,,,,,,,,5,2,2,2,1,1,0
+DE-B5253,B1,federal road,DEA2D,666,both,yes,6.02934,50.76989,permanent counter,13595,13647,13468,10873,9758,,12030,11806,12189,,,1,2,2,1,2,3,1
+DE-B5208,B258,federal road,DEA2D,5632,both,yes,6.1749,50.68727,permanent counter,14901,14936,14939,14896,14251,14964,14243,14629,14678,,,9,8,7,8,13,7,13
+DE-B5250,B258,federal road,DEA2D,31,both,yes,6.17913,50.68644,permanent counter,19087,19069,19221,18781,18565,18785,18372,19035,19017,,,0,0,0,0,0,0,0
+DE-B5277,B258,federal road,DEA2D,967,both,yes,6.26357,50.57355,permanent counter,13612,13803,13529,12544,12520,13300,13165,13415,12864,,,1,2,4,3,1,3,1
+DE-B5261,B264,federal road,DEA2D,5249,both,yes,6.04491,50.735,permanent counter,9721,9509,9383,7744,8268,,8296,8338,8516,,,3,8,1,10,4,7,7
+DE-B5211,B266,federal road,DEA2D,3589,both,yes,6.34033,50.6024,permanent counter,4441,4502,4358,4168,4090,4263,4250,4164,4117,,,4,2,0,3,3,4,1
+DE-B5213,B57,federal road,DEA2D,3290,both,yes,6.14853,50.86484,permanent counter,18146,19526,20179,16022,16261,16847,17301,17900,17567,,,7,9,7,3,6,2,5
+DE-B5263,B57,federal road,DEA2D,5474,both,yes,6.09058,50.73879,permanent counter,8305,8185,8068,6094,6699,7276,7437,7559,7124,,,7,3,2,6,9,3,6
+DE-B5164,A31,motorway,DEA31,2354,both,yes,6.93425,51.62686,permanent counter,,,,,,,,47742,,,,1,0,1,3,2,3,0
+DE-B5165,A31,motorway,DEA31,2123,both,yes,6.94118,51.59893,permanent counter,,,,,49962,51031,54422,51448,51623,,,3,3,3,4,1,2,1
+DE-B5344,B224,federal road,DEA31,1927,both,yes,6.98429,51.5391,permanent counter,41095,41782,41358,36728,38883,41180,42167,42908,42351,,,5,4,8,4,6,7,5
+DE-B5147,A2,motorway,DEA32,2279,both,yes,7.07479,51.56422,permanent counter,90367,89043,89581,80567,75157,77266,78827,85080,82318,,,0,4,3,1,3,6,2
+DE-B5846,A42,motorway,DEA32,1748,both,yes,7.06049,51.51711,permanent counter,,,,,,,,,66800,,,5,2,6,0,6,3,3
+DE-B5142,A52,motorway,DEA32,2941,both,yes,7.03561,51.61958,permanent counter,40219,43121,42561,34423,38297,40997,40813,38682,35969,,,1,1,0,1,1,3,2
+DE-B5913,A52,motorway,DEA32,2283,both,yes,7.03561,51.60079,permanent counter,,,,,,,,,37722,,,2,3,2,1,1,1,3
+DE-B5171,A1,motorway,DEA33,4404,both,yes,7.5522,51.98052,permanent counter,,,,,80186,82117,84258,85901,88085,,,7,5,4,8,8,6,4
+DE-B5109,A43,motorway,DEA33,4225,both,yes,7.51263,51.90605,permanent counter,67027,68026,69273,59526,,,,65324,65670,,,9,5,6,7,3,5,6
+DE-B5506,B481,federal road,DEA33,1798,both,yes,7.67981,52.01308,permanent counter,,,,11566,12124,11637,12244,12658,12878,,,1,0,1,0,2,0,0
+DE-B5774,A3,motorway,DEA34,2411,both,yes,6.43365,51.81921,permanent counter,,,,,,,,,31636,,,1,1,1,1,2,2,0
+DE-B5775,A3,motorway,DEA34,3742,both,yes,6.44967,51.81429,permanent counter,,,,,,,,,31010,,,1,0,2,1,1,4,1
+DE-B5117,A31,motorway,DEA34,9061,both,yes,7.03428,51.9241,permanent counter,,,37265,31514,32379,35344,37196,35638,35777,,,3,9,6,7,5,2,2
+DE-B5161,A31,motorway,DEA34,3769,both,yes,7.08892,52.13143,permanent counter,,,,,,32742,34282,34230,,,,2,2,1,2,4,1,2
+DE-B5705,A31,motorway,DEA34,4797,both,yes,6.99989,51.82856,permanent counter,34443,33844,35020,29861,30303,,,,,,,6,2,8,4,1,3,5
+DE-B5808,A31,motorway,DEA34,7544,both,yes,7.07612,52.07624,permanent counter,,,,,,,,,31664,,,4,5,5,7,8,7,5
+DE-B5809,A31,motorway,DEA34,8151,both,yes,7.06137,52.02966,permanent counter,,,,,,,,,34429,,,5,5,6,1,6,8,8
+DE-B5313,B54,federal road,DEA34,3057,both,yes,6.96859,52.19188,permanent counter,,,,11283,,14217,,17912,18471,,,0,0,0,2,0,0,1
+DE-B5362,B70,federal road,DEA34,8251,both,yes,6.8227,52.01213,permanent counter,,,,6186,6487,6307,6809,6803,7068,,,2,4,1,4,2,4,2
+DE-B5379,B70,federal road,DEA34,2078,both,yes,7.13573,52.11824,permanent counter,4700,5178,4738,4808,4743,4767,5393,4870,4895,,,1,0,2,1,3,0,0
+DE-B5380,B70,federal road,DEA34,8224,both,yes,6.84898,52.07949,permanent counter,5912,5845,5630,4667,4657,5102,5449,5444,5644,,,1,5,3,5,1,9,4
+DE-B5381,B70,federal road,DEA34,4236,both,yes,6.81518,51.76485,permanent counter,2453,2484,2466,2256,2300,2295,2354,2457,2553,,,2,2,0,0,0,0,2
+DE-B5121,A1,motorway,DEA35,8302,both,yes,7.59467,51.83337,permanent counter,67500,66625,66654,56766,,,,,,,,12,10,10,6,4,6,6
+DE-B5751,A1,motorway,DEA35,5138,both,yes,7.65595,51.71745,permanent counter,,,,,,,,,56951,,,8,4,9,3,8,5,7
+DE-B5849,A43,motorway,DEA35,5666,both,yes,7.42604,51.90483,permanent counter,,,,,,,,,56418,,,7,5,7,4,6,6,5
+DE-B5850,A43,motorway,DEA35,3625,both,yes,7.31324,51.86481,permanent counter,,,,,,,,,49857,,,3,1,4,4,2,6,2
+DE-B5345,B235,federal road,DEA35,3120,both,yes,7.36688,51.69755,permanent counter,10579,,12792,11735,11692,11698,9924,9916,,,,2,4,4,1,3,2,2
+DE-B5353,B525,federal road,DEA35,6382,both,yes,7.19328,51.92976,permanent counter,,,,8033,8002,7945,8354,7751,7240,,,5,4,6,4,10,5,3
+DE-B5370,B54,federal road,DEA35,7080,both,yes,7.67591,51.77253,permanent counter,2073,2136,2169,2080,2119,2172,2363,2406,2317,,,0,2,3,1,1,0,2
+DE-B5360,B58,federal road,DEA35,1955,both,yes,7.41021,51.76458,permanent counter,,,,10720,10680,10841,11108,11557,11449,,,1,4,1,0,2,1,1
+DE-B5376,B58,federal road,DEA35,8104,both,yes,7.48547,51.78008,permanent counter,6997,7031,7143,6746,5915,7492,7768,,,,,6,2,1,2,5,1,4
+DE-B5122,A2,motorway,DEA36,2910,both,yes,7.16119,51.57624,permanent counter,92040,89416,87476,,,,,,,,,11,8,7,4,9,6,4
+DE-B5126,A2,motorway,DEA36,2274,both,yes,7.24194,51.59402,permanent counter,83483,82650,83572,74178,75704,78866,80287,83858,83196,,,4,5,7,1,6,4,3
+DE-B5764,A2,motorway,DEA36,4510,both,yes,7.27504,51.59832,permanent counter,,,,,,,,,78912,,,4,12,6,10,11,17,11
+DE-B5162,A31,motorway,DEA36,6656,both,yes,6.96519,51.75358,permanent counter,,,,,35573,37828,39957,38557,38694,,,3,6,9,4,2,2,5
+DE-B5163,A31,motorway,DEA36,2250,both,yes,6.9315,51.64937,permanent counter,,,,,,,,47849,,,,3,3,2,0,1,2,1
+DE-B5810,A31,motorway,DEA36,1648,both,yes,6.92207,51.6874,permanent counter,,,,,,,,,40836,,,3,1,3,0,1,1,3
+DE-B5811,A31,motorway,DEA36,3236,both,yes,6.92886,51.5648,permanent counter,,,,,,,,,50191,,,12,8,4,23,12,15,11
+DE-B5153,A42,motorway,DEA36,1111,both,yes,7.3032,51.56006,permanent counter,,,,,,,53172,51582,53797,,,1,3,1,1,3,1,5
+DE-B5848,A42,motorway,DEA36,2310,both,yes,7.33106,51.56222,permanent counter,,,,,,,,,42403,,,3,1,2,2,5,5,5
+DE-B5131,A43,motorway,DEA36,2613,both,yes,7.15075,51.71302,permanent counter,,,,,,,57416,59261,58675,,,4,0,1,2,4,8,7
+DE-B5132,A43,motorway,DEA36,1774,both,yes,7.18702,51.59278,permanent counter,,,,,,,,,93975,,,2,5,4,4,6,4,11
+DE-B5852,A43,motorway,DEA36,2950,both,yes,7.15711,51.67261,permanent counter,,,,,,,,,50279,,,2,1,0,1,0,4,3
+DE-B5853,A43,motorway,DEA36,1393,both,yes,7.16714,51.63135,permanent counter,,,,,,,,,57185,,,2,1,0,0,2,2,4
+DE-B5914,A52,motorway,DEA36,2781,both,yes,7.06547,51.66937,permanent counter,,,,,,,,,34268,,,3,1,1,0,1,0,2
+DE-B5316,B58,federal road,DEA36,230,both,yes,6.92869,51.70162,permanent counter,,13548,13401,12331,12287,12294,12920,12827,12986,,,0,0,0,0,0,0,0
+DE-B5118,A1,motorway,DEA37,3914,both,yes,7.74398,52.15833,permanent counter,62909,61612,62979,53625,55956,57811,59346,60307,60705,,,0,3,3,3,4,3,2
+DE-B5143,A1,motorway,DEA37,3356,both,yes,7.93623,52.2815,permanent counter,75792,73132,71837,62717,62817,62933,,,,,,2,1,2,5,3,1,2
+DE-B5170,A1,motorway,DEA37,1612,both,yes,7.71022,52.12192,permanent counter,,,,,56802,58661,60572,61376,61487,,,0,1,2,1,0,1,0
+DE-B5112,A30,motorway,DEA37,7789,both,yes,7.81666,52.25454,permanent counter,47438,47876,50231,44069,43934,48048,49818,50004,50863,,,7,5,7,3,2,6,7
+DE-B5157,A30,motorway,DEA37,3628,both,yes,7.51208,52.29596,permanent counter,,,,,39857,44813,46349,46826,,,,1,1,2,3,1,3,0
+DE-B5158,A30,motorway,DEA37,3471,both,yes,7.57549,52.28804,permanent counter,,,,,42226,46734,48686,48463,48664,,,3,4,1,3,0,3,0
+DE-B5159,A30,motorway,DEA37,3691,both,yes,7.68883,52.26234,permanent counter,,,,,44744,48892,50564,51018,51706,,,6,4,4,6,1,5,3
+DE-B5798,A30,motorway,DEA37,4251,both,yes,7.46424,52.31342,permanent counter,,,,,,,,,45088,,,4,1,3,4,3,0,1
+DE-B5800,A30,motorway,DEA37,1730,both,yes,7.90694,52.26783,permanent counter,,,,,,,,,54294,,,3,2,2,2,1,1,0
+DE-B5801,A30,motorway,DEA37,1087,both,yes,7.94627,52.26786,permanent counter,,,,,,,,,70495,,,4,0,0,2,2,4,4
+DE-B5160,A31,motorway,DEA37,6525,both,yes,7.13492,52.22033,permanent counter,,,,,,32063,32994,33614,34273,,,6,1,5,5,2,6,3
+DE-B5350,B219,federal road,DEA37,6139,both,yes,7.61927,52.12867,permanent counter,10127,9868,9781,8889,9106,9057,9321,9557,9486,,,4,3,4,3,3,5,4
+DE-B5385,B475,federal road,DEA37,177,both,yes,7.73456,52.1457,permanent counter,9811,10038,10149,8812,9359,10037,10897,10338,10757,,,0,1,0,2,1,0,1
+DE-B5338,B54,federal road,DEA37,6734,both,yes,7.49501,52.02038,permanent counter,32425,32308,31836,28384,29370,30150,29323,30570,31596,,,1,4,2,2,5,6,3
+DE-B5102,A2,motorway,DEA38,4861,both,yes,8.16591,51.81759,permanent counter,72283,72603,73374,62633,,,,,,,,11,7,11,7,7,3,12
+DE-B5175,A2,motorway,DEA38,7010,both,yes,7.99336,51.74623,permanent counter,,,,,,,,,72111,,,9,13,12,10,12,7,13
+DE-B5766,A2,motorway,DEA38,3993,both,yes,8.09284,51.79824,permanent counter,,,,,,,,,75136,,,7,5,8,5,9,6,8
+DE-B5363,B475,federal road,DEA38,2988,both,yes,8.01989,51.96506,permanent counter,,,,11572,12056,11934,12189,11714,12295,,,1,2,1,0,3,2,0
+DE-B5329,B51,federal road,DEA38,5305,both,yes,7.80613,51.9948,permanent counter,8933,9410,9177,8513,8250,8227,8790,8776,9017,,,2,3,0,4,2,4,1
+DE-B5330,B51,federal road,DEA38,5877,both,yes,7.73424,51.98096,permanent counter,18330,18649,18500,16188,15089,14899,,,,,,7,8,10,6,10,12,9
+DE-B5348,B54,federal road,DEA38,4530,both,yes,7.67406,51.8421,permanent counter,8247,8214,8414,7858,7627,8246,8863,8805,8062,,,3,2,3,3,3,3,5
+DE-B5302,B63,federal road,DEA38,4424,both,yes,7.75924,51.79144,permanent counter,5997,5819,5973,5810,5681,6985,6127,6165,6062,,,2,1,1,2,3,2,2
+DE-B5120,A2,motorway,DEA41,1046,both,yes,8.55824,51.94918,permanent counter,93114,94714,97919,82621,86547,,94620,,,,,4,1,2,2,6,1,2
+DE-B5155,A2,motorway,DEA41,1917,both,yes,8.62558,52.00659,permanent counter,,,,,85227,89728,93086,94141,,,,3,4,3,7,4,4,5
+DE-B5129,A33,motorway,DEA41,904,both,yes,8.53215,51.94313,permanent counter,43651,49909,54983,53033,46172,49305,52449,54663,,,,2,2,1,1,2,2,2
+DE-B5130,A33,motorway,DEA41,3848,both,yes,8.50399,51.95589,permanent counter,40855,48031,54203,52995,54015,58399,62895,65651,67764,,,1,0,2,8,1,5,3
+DE-B5386,B61,federal road,DEA41,1332,both,yes,8.51241,52.01072,permanent counter,,77937,79651,70622,68668,68918,72449,,,,,3,4,3,3,1,6,3
+DE-B5337,B66,federal road,DEA41,498,both,yes,8.61072,51.99711,permanent counter,34530,34977,34181,31069,29797,30392,30705,32593,35166,,,1,1,1,0,0,0,1
+DE-B5176,A2,motorway,DEA42,2566,both,yes,8.34577,51.86028,permanent counter,,,,,74170,78828,82398,83546,85361,,,4,2,1,5,5,4,2
+DE-B5177,A2,motorway,DEA42,1521,both,yes,8.44431,51.88932,permanent counter,,,,,78817,83512,87648,88940,90711,,,3,1,4,2,6,5,3
+DE-B5767,A2,motorway,DEA42,7155,both,yes,8.23655,51.83133,permanent counter,,,,,,,,,75953,,,14,7,5,12,14,11,7
+DE-B5127,A33,motorway,DEA42,3776,both,yes,8.21919,52.09322,permanent counter,,,,,25708,,,31928,33632,,,1,0,0,0,0,0,0
+DE-B5701,A33,motorway,DEA42,7550,both,yes,8.6551,51.86986,permanent counter,,42463,43648,39986,39358,,,,,,,5,5,1,3,1,7,8
+DE-B5812,A33,motorway,DEA42,3804,both,yes,8.34038,52.04926,permanent counter,,,,,,,,,35265,,,0,4,5,3,10,6,4
+DE-B5813,A33,motorway,DEA42,3520,both,yes,8.34196,52.039,permanent counter,,,,,,,,,39765,,,0,0,0,1,0,3,2
+DE-B5815,A33,motorway,DEA42,4840,both,yes,8.4371,52.00528,permanent counter,,,,,,,,,48811,,,3,2,5,3,3,7,3
+DE-B5377,B61,federal road,DEA42,1358,both,yes,8.3364,51.86213,permanent counter,14341,14118,14467,12312,12609,12766,13041,13183,10879,,,1,0,3,1,1,1,0
+DE-B5156,A2,motorway,DEA43,8135,both,yes,8.8145,52.16848,permanent counter,,,,,66401,,74035,73387,74212,,,7,9,8,6,11,8,11
+DE-B5768,A2,motorway,DEA43,1472,both,yes,8.71047,52.0978,permanent counter,,,,,,,,,83811,,,3,0,2,2,4,1,2
+DE-B5769,A2,motorway,DEA43,3102,both,yes,8.74679,52.13715,permanent counter,,,,,,,,,81350,,,8,3,2,6,7,7,5
+DE-B5103,A30,motorway,DEA43,3661,both,yes,8.63038,52.18675,permanent counter,41796,40638,41973,37263,39117,41629,,44688,45409,,,2,2,4,0,4,5,0
+DE-B5358,B239,federal road,DEA44,5734,both,yes,9.33199,51.81194,permanent counter,5934,6315,6626,6753,7205,6214,6267,6254,6288,,,0,1,3,2,2,2,0
+DE-B5384,B241,federal road,DEA44,1541,both,yes,9.35528,51.65947,permanent counter,6244,6211,6011,5821,6084,6252,5909,6056,5928,,,1,3,0,0,3,2,1
+DE-B5340,B252,federal road,DEA44,6548,both,yes,9.1702,51.69907,permanent counter,7543,7838,8042,,,7314,7645,7378,7499,,,0,0,4,2,3,0,1
+DE-B5378,B64,federal road,DEA44,2685,both,yes,9.00531,51.72758,permanent counter,9779,9932,9182,8198,,8956,,,,,,1,0,2,0,1,0,2
+DE-B5331,B7,federal road,DEA44,3011,both,yes,9.124,51.49502,permanent counter,14656,14652,14645,13159,12863,13414,13841,13728,14088,,,7,2,0,0,1,1,1
+DE-B5382,B83,federal road,DEA44,5315,both,yes,9.36628,51.7321,permanent counter,6045,6010,5904,5344,5466,5651,5804,5815,4387,,,3,1,7,2,2,5,1
+DE-B5339,B1,federal road,DEA45,4751,both,yes,8.92867,51.85963,permanent counter,12559,12051,,13911,11454,,12847,13020,13591,,,1,0,2,2,2,2,4
+DE-B5315,B239,federal road,DEA45,1482,both,yes,8.71193,52.08516,permanent counter,23885,23378,21930,20873,20571,21249,22053,22074,22237,,,3,2,3,2,3,6,8
+DE-B5357,B239,federal road,DEA45,2949,both,yes,8.82771,51.97138,permanent counter,15423,15263,15135,,13438,13060,13618,11770,,,,5,6,6,2,9,4,8
+DE-B5347,B514,federal road,DEA45,4145,both,yes,8.93903,52.15823,permanent counter,2270,2290,2373,2290,2212,2274,2299,2323,2295,,,3,3,0,2,2,1,3
+DE-B5770,A2,motorway,DEA46,3509,both,yes,8.91652,52.20963,permanent counter,,,,,,,,,77925,,,2,5,3,4,4,3,1
+DE-B5151,A30,motorway,DEA46,4558,both,yes,8.78218,52.22998,permanent counter,,,,,30992,,,,37264,,,0,1,3,2,3,1,3
+DE-B5805,A30,motorway,DEA46,1537,both,yes,8.81097,52.23427,permanent counter,,,,,,,,,38174,,,1,0,0,0,1,1,2
+DE-B5806,A30,motorway,DEA46,1574,both,yes,8.82312,52.2204,permanent counter,,,,,,,,,47786,,,1,1,0,0,0,1,0
+DE-B5807,A30,motorway,DEA46,895,both,yes,8.82996,52.21557,permanent counter,,,,,,,,,48691,,,1,0,1,2,0,0,2
+DE-B5356,B239,federal road,DEA46,2301,both,yes,8.60753,52.35725,permanent counter,,,,10005,10176,10532,11040,7793,9237,,,0,0,0,1,1,0,1
+DE-B5335,B514,federal road,DEA46,2882,both,yes,8.85404,52.18918,permanent counter,8894,8864,9580,9054,8948,9268,9091,9040,,,,2,0,1,2,1,1,1
+DE-B5336,B61,federal road,DEA46,3511,both,yes,8.95623,52.38733,permanent counter,9101,9374,10136,9382,9531,9943,9875,9729,9434,,,2,1,1,1,0,0,3
+DE-B5368,B61,federal road,DEA46,2146,both,yes,8.91557,52.26085,permanent counter,23599,23739,24525,22111,23036,23546,23430,28441,,,,2,1,0,3,2,0,1
+DE-B5111,A33,motorway,DEA47,5728,both,yes,8.69996,51.81361,permanent counter,43802,45025,47126,41782,41504,44594,47439,49336,52548,,,2,2,2,1,2,1,8
+DE-B5817,A33,motorway,DEA47,3098,both,yes,8.69739,51.76975,permanent counter,,,,,,,,,57792,,,2,2,1,1,2,1,6
+DE-B5819,A33,motorway,DEA47,2001,both,yes,8.70905,51.69433,permanent counter,,,,,,,,,43095,,,3,0,5,0,2,1,1
+DE-B5820,A33,motorway,DEA47,3602,both,yes,8.70878,51.65817,permanent counter,,,,,,,,,43316,,,3,1,1,4,7,5,4
+DE-B5821,A33,motorway,DEA47,2071,both,yes,8.72158,51.63391,permanent counter,,,,,,,,,40290,,,1,1,0,1,0,1,2
+DE-B5822,A33,motorway,DEA47,2818,both,yes,8.7287,51.59136,permanent counter,,,,,,,,,38089,,,2,0,0,2,1,5,3
+DE-B5882,A44,motorway,DEA47,4125,both,yes,8.62622,51.5901,permanent counter,,,,,,,,,35133,,,1,3,5,2,4,2,2
+DE-B5355,B64,federal road,DEA47,3625,both,yes,8.52698,51.77508,permanent counter,10281,10333,10137,9026,9110,9526,9719,9526,9422,,,2,0,1,1,4,2,0
+DE-B5351,B68,federal road,DEA47,8601,both,yes,8.87548,51.63635,permanent counter,,,9538,8351,8327,8388,5915,8214,8254,,,8,3,4,4,2,3,4
+DE-B5113,A40,motorway,DEA51,1367,both,yes,7.16084,51.47732,permanent counter,,,123483,106940,104683,117740,,,,,,8,2,11,9,9,23,3
+DE-B5154,A40,motorway,DEA51,600,both,yes,7.28323,51.49689,permanent counter,,,,,,,112779,95611,107875,,,2,3,2,1,2,1,4
+DE-B5835,A40,motorway,DEA51,1046,both,yes,7.11909,51.47272,permanent counter,,,,,,,,,122548,,,2,5,3,5,8,6,11
+DE-B5836,A40,motorway,DEA51,533,both,yes,7.13167,51.4745,permanent counter,,,,,,,,,120502,,,0,1,0,0,0,3,0
+DE-B5838,A40,motorway,DEA51,531,both,yes,7.2237,51.4982,permanent counter,,,,,,,,,87322,,,2,0,0,1,2,1,0
+DE-B5854,A43,motorway,DEA51,1266,both,yes,7.21905,51.51283,permanent counter,,,,,,,,,76942,,,5,8,3,8,13,12,8
+DE-B5134,A448,motorway,DEA51,2165,both,yes,7.32943,51.45728,permanent counter,,,,,,,55616,63155,,,,2,3,1,4,1,5,3
+DE-B5125,A2,motorway,DEA52,4696,both,yes,7.47745,51.57507,permanent counter,93568,96908,99109,87508,88857,90929,94448,95437,97849,,,12,5,6,12,7,10,11
+DE-B5343,A40,motorway,DEA52,674,both,yes,7.41211,51.4962,permanent counter,,,88649,74964,72770,78660,81032,78079,82914,,,0,1,1,0,1,1,0
+DE-B5840,A40,motorway,DEA52,48,both,yes,7.34939,51.49292,permanent counter,,,,,,,,,92926,,,0,0,1,0,0,0,0
+DE-B5841,A40,motorway,DEA52,796,both,yes,7.37244,51.49725,permanent counter,,,,,,,,,102158,,,2,2,3,3,4,3,3
+DE-B5104,A45,motorway,DEA52,479,both,yes,7.51076,51.44076,permanent counter,84406,83124,82449,69340,72339,69429,71861,73359,72930,,,0,0,0,0,2,2,4
+DE-B5138,A45,motorway,DEA52,69,both,yes,7.36499,51.57705,permanent counter,61718,64441,66110,60060,63533,63769,65952,65886,69047,,,0,0,0,1,0,0,1
+DE-B5139,A45,motorway,DEA52,714,both,yes,7.38673,51.50361,permanent counter,78873,81901,84433,76765,,,,,,,,4,4,4,3,4,7,7
+DE-B5146,A45,motorway,DEA52,1054,both,yes,7.40445,51.46843,permanent counter,58410,59707,60796,51946,53415,50366,51138,53629,50195,,,3,2,2,1,1,5,2
+DE-B5883,A45,motorway,DEA52,1247,both,yes,7.37734,51.52714,permanent counter,,,,,,,,,73832,,,0,2,1,4,6,4,3
+DE-B5884,A45,motorway,DEA52,724,both,yes,7.3914,51.48336,permanent counter,,,,,,,,,54015,,,1,0,2,1,0,0,2
+DE-B5885,A45,motorway,DEA52,162,both,yes,7.45133,51.4417,permanent counter,,,,,,,,,62863,,,0,0,0,0,1,1,1
+DE-B5352,B236,federal road,DEA52,201,both,yes,7.54664,51.4741,permanent counter,29912,30219,30439,27240,24529,27035,29390,32377,33454,,,2,1,0,0,1,1,3
+DE-B5365,B236,federal road,DEA52,190,both,yes,7.51724,51.52291,permanent counter,,70964,72045,64929,,64877,67370,71377,74386,,,0,1,0,1,0,0,0
+DE-B5124,A1,motorway,DEA53,256,both,yes,7.46259,51.40099,permanent counter,100179,90035,88181,,,,,,99597,,,1,0,1,0,2,0,1
+DE-B5141,A46,motorway,DEA53,1289,both,yes,7.53937,51.36925,permanent counter,,,46498,41693,43170,47999,49250,48989,49001,,,1,2,2,1,1,2,1
+DE-B5174,A2,motorway,DEA54,1529,both,yes,7.85607,51.6256,permanent counter,,,,,,75084,77914,79342,79403,,,2,1,1,2,2,2,6
+DE-B5361,B63,federal road,DEA54,3045,both,yes,7.79334,51.71816,permanent counter,,,,8947,9040,8929,9483,9536,9233,,,6,2,1,1,1,1,4
+DE-B5116,A42,motorway,DEA55,394,both,yes,7.1551,51.5421,permanent counter,85215,,,73402,77179,72755,71842,66937,70925,,,0,3,1,2,2,0,1
+DE-B5166,A42,motorway,DEA55,830,both,yes,7.25029,51.55839,permanent counter,,,,,56748,,,,,,,1,2,2,2,3,4,0
+DE-B5107,A43,motorway,DEA55,416,both,yes,7.20995,51.52157,,,,,,,,,,,,,2,0,3,1,3,3,8
+DE-B5364,B226,federal road,DEA55,575,both,yes,7.18314,51.53655,permanent counter,22268,22245,21117,20267,21324,22629,22966,22330,23858,,,4,2,3,1,4,4,4
+DE-B5172,A1,motorway,DEA56,661,both,yes,7.26192,51.29771,permanent counter,,,,,,91811,,,,,,0,0,0,0,1,2,9
+DE-B5108,A43,motorway,DEA56,1612,both,yes,7.26255,51.37966,permanent counter,,,,51392,52464,57809,61880,64125,,,,1,2,6,0,3,1,2
+DE-B5856,A43,motorway,DEA56,1889,both,yes,7.29401,51.44374,permanent counter,,,,,,,,,76315,,,2,3,4,3,1,7,0
+DE-B5876,A448,motorway,DEA56,1714,both,yes,7.37568,51.46021,permanent counter,,,,,,,,,55684,,,4,1,2,0,5,3,3
+DE-B5272,B226,federal road,DEA56,4377,both,yes,7.35326,51.41011,permanent counter,10335,10180,10470,9474,9439,8938,8486,,,,,7,6,5,8,2,6,3
+DE-B5136,A44,motorway,DEA57,5660,both,yes,8.89195,51.53444,permanent counter,52671,52829,52116,43454,45871,53318,53981,53308,,,,8,3,4,3,5,5,6
+DE-B5119,A46,motorway,DEA57,1536,both,yes,8.26901,51.36166,permanent counter,16666,17421,17563,16794,17399,18336,18743,18546,,,,1,0,1,0,1,0,0
+DE-B5149,A46,motorway,DEA57,832,both,yes,8.1133,51.38965,permanent counter,21099,20997,22093,19722,19993,21871,22712,22748,23728,,,2,0,0,0,0,0,2
+DE-B5150,A46,motorway,DEA57,874,both,yes,8.16294,51.36254,permanent counter,20674,20671,21068,19330,19876,21627,22570,,,,,0,0,0,1,0,0,0
+DE-B5901,A46,motorway,DEA57,787,both,yes,8.07758,51.41021,permanent counter,,,,,,,,,25096,,,0,0,0,0,0,0,0
+DE-B5902,A46,motorway,DEA57,855,both,yes,8.19956,51.35949,permanent counter,,,,,,,,,20995,,,3,0,1,0,0,1,2
+DE-B5310,B236,federal road,DEA57,2088,both,yes,8.31391,51.1638,permanent counter,6333,6516,6550,,5860,6072,4490,5091,,,,1,0,1,1,0,0,0
+DE-B5366,B236,federal road,DEA57,406,both,yes,8.52964,51.19453,permanent counter,6124,6261,6261,5507,5570,6558,7036,6782,6715,,,1,0,0,0,1,1,1
+DE-B5367,B236,federal road,DEA57,508,both,yes,8.28047,51.15215,permanent counter,6134,6188,6262,5718,5536,5826,,,,,,0,2,0,0,0,1,2
+DE-B5369,B236,federal road,DEA57,838,both,yes,8.5201,51.19377,permanent counter,6331,6320,5900,,5419,6479,6774,6282,6322,,,0,0,0,1,0,0,0
+DE-B5322,B480,federal road,DEA57,4156,both,yes,8.57153,51.44047,permanent counter,3537,,,3153,3089,3843,,4459,4795,,,0,1,3,3,2,2,2
+DE-B5325,B480,federal road,DEA57,1750,both,yes,8.54007,51.21724,permanent counter,10389,9882,,8988,10082,11677,11926,11710,10930,,,3,0,1,3,3,2,1
+DE-B5311,B511,federal road,DEA57,3108,both,yes,8.31411,51.16532,permanent counter,10517,10576,10497,,9635,9523,,,,,,3,1,2,1,2,3,4
+DE-B5323,B516,federal road,DEA57,7293,both,yes,8.56876,51.44014,permanent counter,5317,,,,5289,5435,,5578,6000,,,6,2,2,4,5,2,2
+DE-B5105,A45,motorway,DEA58,3306,both,yes,7.5798,51.28626,permanent counter,69909,68992,68075,57095,,,,25532,,,,11,5,6,10,4,2,0
+DE-B5169,A45,motorway,DEA58,1214,both,yes,7.66984,51.21256,permanent counter,,,,,,19413,20402,,,,,0,0,1,0,0,1,0
+DE-B5886,A45,motorway,DEA58,1493,both,yes,7.67491,51.13817,permanent counter,,,,,,,,,29506,,,1,2,0,1,0,3,1
+DE-B5898,A46,motorway,DEA58,593,both,yes,7.59697,51.36999,permanent counter,,,,,,,,,45004,,,1,0,0,0,0,0,1
+DE-B5899,A46,motorway,DEA58,1567,both,yes,7.6556,51.37809,permanent counter,,,,,,,,,41976,,,2,0,0,1,1,0,0
+DE-B5321,B229,federal road,DEA58,998,both,yes,7.58697,51.2045,permanent counter,13611,13717,13458,12158,13039,15141,15246,14840,,,,1,2,1,2,3,2,1
+DE-B5309,B236,federal road,DEA58,7463,both,yes,7.81968,51.24575,permanent counter,7219,8353,4842,5920,5679,6646,6589,6617,6613,,,7,4,4,6,5,5,10
+DE-B5304,B54,federal road,DEA58,2777,both,yes,7.66742,51.10331,permanent counter,13093,,,11941,11350,12841,13148,12969,12621,,,2,5,5,13,7,5,4
+DE-B5372,B54,federal road,DEA58,7305,both,yes,7.57401,51.18435,permanent counter,6126,5936,6001,5359,6120,7895,7879,7502,7339,,,4,5,2,5,8,5,5
+DE-B5128,A4,motorway,DEA59,438,both,yes,7.88958,50.99524,permanent counter,19261,20489,20702,17029,16693,16455,17222,16402,,,,0,0,1,0,0,0,1
+DE-B5888,A45,motorway,DEA59,904,both,yes,7.82907,51.0191,permanent counter,,,,,,,,,37338,,,1,1,1,0,0,2,2
+DE-B5889,A45,motorway,DEA59,388,both,yes,7.84943,50.95648,permanent counter,,,,,,,,,39000,,,1,0,0,0,0,0,1
+DE-B5383,B236,federal road,DEA59,1515,both,yes,8.0627,51.11158,permanent counter,14434,14493,14437,13467,12734,12816,13685,13682,,,,2,0,4,1,4,3,3
+DE-B5373,B54,federal road,DEA59,5870,both,yes,7.91812,51.00823,permanent counter,4566,4698,5130,,4682,4921,4393,4814,4899,,,1,4,2,1,2,1,2
+DE-B5342,B55,federal road,DEA59,3803,both,yes,8.02101,51.12183,permanent counter,5725,5263,5418,4027,5580,5717,5180,5246,5216,,,0,2,3,3,2,1,4
+DE-B5106,A45,motorway,DEA5A,2526,both,yes,7.92018,50.89871,permanent counter,59859,,,50108,51195,43570,45077,46542,,,,0,2,3,1,2,2,4
+DE-B5301,B480,federal road,DEA5A,5433,both,yes,8.4076,51.06891,permanent counter,5522,5438,5503,4783,4877,5206,5232,5156,5303,,,3,2,3,4,2,0,4
+DE-B5374,B54,federal road,DEA5A,808,both,yes,7.99761,50.94836,permanent counter,32372,34084,33671,29071,28776,29124,29559,28676,,,,1,0,0,0,1,1,1
+DE-B5354,B62,federal road,DEA5A,74,both,yes,8.12534,50.93281,permanent counter,3595,3552,3652,3361,3472,3329,3486,4108,3906,,,0,0,0,0,0,0,0
+DE-B5110,A44,motorway,DEA5B,1628,both,yes,8.0481,51.54588,permanent counter,59354,59485,58424,47605,50282,54315,,,56205,,,2,2,0,3,0,2,0
+DE-B5877,A44,motorway,DEA5B,4198,both,yes,7.85408,51.53331,permanent counter,,,,,,,,,71539,,,7,8,7,7,10,6,10
+DE-B5878,A44,motorway,DEA5B,1953,both,yes,8.12722,51.54656,permanent counter,,,,,,,,,52470,,,6,1,1,0,2,0,0
+DE-B5879,A44,motorway,DEA5B,3047,both,yes,8.23499,51.57719,permanent counter,,,,,,,,,51061,,,4,2,1,3,2,2,0
+DE-B5137,A445,motorway,DEA5B,139,both,yes,7.88957,51.55919,permanent counter,21251,21234,20829,19153,16936,18945,19262,20214,20187,,,0,0,0,0,0,0,0
+DE-B5167,A445,motorway,DEA5B,1066,both,yes,7.89529,51.52649,permanent counter,,,,,33975,36783,38050,38177,38619,,,1,0,5,1,1,1,0
+DE-B5961,A445,motorway,DEA5B,872,both,yes,7.89162,51.54261,permanent counter,,,,,,,,,22468,,,0,0,1,2,0,0,0
+DE-B5334,B229,federal road,DEA5B,1978,both,yes,8.09044,51.48934,permanent counter,4037,4151,4089,4384,4151,4268,4067,3950,4145,,,0,0,1,0,1,3,0
+DE-B5359,B475,federal road,DEA5B,568,both,yes,8.03313,51.65881,permanent counter,,,,7471,7495,7695,8028,8289,8408,,,0,2,0,1,0,0,0
+DE-B5346,B516,federal road,DEA5B,3690,both,yes,8.04863,51.50472,permanent counter,5817,6215,6281,7624,6078,5689,5634,5639,5713,,,6,2,3,2,0,1,2
+DE-B5375,B55,federal road,DEA5B,8162,both,yes,8.34465,51.42453,permanent counter,7143,7230,7328,6833,6463,6695,7010,6566,6564,,,2,3,2,3,2,3,5
+DE-B5101,A1,motorway,DEA5C,3464,both,yes,7.62596,51.48715,permanent counter,111890,105450,,87600,97000,99256,100630,102197,102868,,,4,4,7,11,14,12,7
+DE-B5144,A1,motorway,DEA5C,41,both,yes,7.66383,51.55125,permanent counter,116263,111034,108991,,101746,104737,104750,,106348,,,0,0,0,0,0,0,0
+DE-B5753,A1,motorway,DEA5C,438,both,yes,7.68386,51.58906,permanent counter,,,,,,,,,94495,,,3,0,1,4,2,0,2
+DE-B5145,A2,motorway,DEA5C,3322,both,yes,7.72218,51.6038,permanent counter,,,,,,90037,95203,96914,97274,,,7,6,7,6,3,5,5
+DE-B5148,A2,motorway,DEA5C,4598,both,yes,7.77659,51.61598,permanent counter,,,,,,86027,88869,90830,90923,,,6,4,4,9,6,7,12
+DE-B5173,A2,motorway,DEA5C,427,both,yes,7.65178,51.59915,permanent counter,,,,,,72656,78680,,,,,1,0,0,2,0,0,2
+DE-B5765,A2,motorway,DEA5C,1460,both,yes,7.52714,51.57851,permanent counter,,,,,,,,,92023,,,3,3,3,1,6,1,2
+DE-B5135,A44,motorway,DEA5C,1457,both,yes,7.68046,51.52014,permanent counter,92660,84535,85846,65698,76508,82993,83712,81747,,,,11,2,6,7,3,4,0
+DE-B5140,A45,motorway,DEA5C,342,both,yes,7.5473,51.42399,permanent counter,90873,90192,89598,77220,77943,65299,,,,,,1,1,1,0,0,0,0
+DE-B5318,B54,federal road,DEA5C,1344,both,yes,7.48424,51.59681,permanent counter,21071,,,19849,,15169,,,,,,8,4,3,5,0,2,1
+DE-B5371,B54,federal road,DEA5C,4471,both,yes,7.56969,51.63706,permanent counter,7918,8156,8588,7620,7601,7201,7143,5557,6473,,,15,12,8,10,12,17,9
+DE-B7131,A48,motorway,DEB11,2927,both,yes,7.56977,50.40671,permanent counter,68661,70082,,,,64564,67721,68744,70327,7,8,12,8,14,10,8,9,13
+DE-B7132,A48,motorway,DEB11,2575,both,yes,7.49064,50.36328,permanent counter,52873,53056,53370,46616,48725,50742,52836,,55437,7,3,2,3,3,4,8,8,8
+DE-B7141,A61,motorway,DEB11,955,both,yes,7.49463,50.35147,permanent counter,51127,52511,53070,43250,41779,48987,49452,,,0,1,0,0,2,0,0,0,0
+DE-B7099,B416,federal road,DEB11,2616,both,yes,7.55258,50.34349,permanent counter,8271,8097,8113,7836,7973,8449,8755,8420,10520,2,2,7,7,5,5,5,3,4
+DE-B7031,B42,federal road,DEB11,3616,both,yes,7.61465,50.37325,permanent counter,19200,19482,20782,17395,,,,,,6,11,13,8,10,6,4,3,6
+DE-B7004,B49,federal road,DEB11,4978,both,yes,7.62302,50.34008,permanent counter,14191,14339,,12027,11893,12463,14920,13163,17711,3,0,3,1,1,6,1,2,5
+DE-B7039,B49,federal road,DEB11,5500,both,yes,7.55548,50.3447,permanent counter,7900,7668,7580,6655,6373,6475,6534,6325,,1,1,5,1,3,3,4,3,0
+DE-B7014,B9,federal road,DEB11,593,both,yes,7.57064,50.38265,permanent counter,81216,83225,83521,71158,69733,75039,77273,75139,76878,2,7,5,4,5,4,5,5,2
+DE-B7016,B9,federal road,DEB11,5302,both,yes,7.59903,50.29636,permanent counter,11624,11383,11591,10402,10168,10071,,,,7,5,6,8,3,5,2,2,4
+DE-B7823,B9,federal road,DEB11,638,both,yes,7.55,50.38993,permanent counter,84280,87178,87029,76999,76834,,84429,83647,82605,7,2,4,3,2,1,4,3,8
+DE-B7650,A571,motorway,DEB12,422,both,yes,7.19095,50.53131,permanent counter,7213,7559,7332,6896,7329,8474,8696,8283,,0,0,0,0,0,0,1,0,1
+DE-B7148,A61,motorway,DEB12,5461,both,yes,7.13938,50.57021,permanent counter,65583,64970,63512,,,61121,59026,,,4,5,3,8,1,3,4,2,3
+DE-B7149,A61,motorway,DEB12,5345,both,yes,7.07095,50.578,permanent counter,76796,76261,77012,64285,61546,72263,71491,,,13,10,20,8,24,12,10,1,3
+DE-B7771,A61,motorway,DEB12,3697,both,yes,7.19587,50.52011,permanent counter,68228,67475,67363,56003,54926,65281,64086,64778,67017,5,4,0,3,4,0,2,1,2
+DE-B7955,A61,motorway,DEB12,2864,both,yes,7.22781,50.44606,permanent counter,66663,65911,,54560,53409,63816,62303,,66325,4,1,8,0,1,1,6,2,2
+DE-B7050,B257,federal road,DEB12,6323,both,yes,6.95129,50.46808,permanent counter,6852,7056,6891,6125,5701,6163,,,,6,4,3,1,6,5,3,4,3
+DE-B7098,B266,federal road,DEB12,3934,both,yes,7.22099,50.55494,permanent counter,15452,15570,15931,14460,13761,13968,14285,14458,14635,5,8,8,6,8,5,4,6,9
+DE-B7147,B267,federal road,DEB12,3746,both,yes,7.00897,50.51817,permanent counter,3909,3878,3572,2821,,,,,,4,1,1,3,2,0,1,2,2
+DE-B7007,B9,federal road,DEB12,1933,both,yes,7.27277,50.53081,permanent counter,20509,20634,20233,18449,17477,17872,19641,19519,19508,3,3,3,2,3,2,3,1,0
+DE-B7009,B9,federal road,DEB12,1534,both,yes,7.23077,50.57595,permanent counter,17648,17802,17249,15747,15387,15944,16876,17007,16648,11,12,6,2,2,6,3,1,5
+DE-B7049,B62,federal road,DEB13,8032,both,yes,7.89051,50.81955,permanent counter,7019,7457,7886,7449,7550,7865,7615,,,3,11,5,3,3,5,6,4,2
+DE-B7233,A61,motorway,DEB14,6642,both,yes,7.75487,49.96922,permanent counter,61427,59803,,,,,,,,7,2,6,2,2,20,11,7,8
+DE-B7245,A61,motorway,DEB14,6058,both,no,7.84676,49.92406,permanent counter,,,59117,48755,48601,55965,58026,,59496,8,9,7,2,1,4,6,3,6
+DE-B7075,B41,federal road,DEB14,3971,both,yes,7.89972,49.86208,,,,,,,,,,,5,2,3,3,0,3,2,1,5
+DE-B7127,B41,federal road,DEB14,1453,both,yes,7.85163,49.85793,permanent counter,28695,29282,30985,,,28086,28521,29584,29390,3,4,3,4,1,2,3,1,0
+DE-B7128,A62,motorway,DEB15,8568,both,yes,7.23397,49.57589,permanent counter,14144,13527,14483,11896,12859,13307,13866,,,2,2,1,1,1,0,2,2,1
+DE-B7008,B41,federal road,DEB15,3510,both,yes,7.15891,49.61809,permanent counter,10831,11476,11098,10304,9722,9727,,,,4,9,2,0,2,1,3,1,0
+DE-B7021,B41,federal road,DEB15,1316,both,yes,7.32668,49.70272,,,,,,,,,,,7,7,3,3,1,7,4,4,0
+DE-B7385,B41,federal road,DEB15,1392,both,yes,7.34705,49.70448,,,,,,,,,,,1,0,1,0,1,0,2,1,1
+DE-B7510,B41,federal road,DEB15,3640,both,yes,7.19221,49.66357,permanent counter,8120,7759,7985,7265,7152,,,,,1,2,1,1,3,1,0,2,1
+DE-B7913,B41,federal road,DEB15,4930,both,yes,7.38865,49.72676,permanent counter,15722,16085,15234,14087,14402,13549,13577,,,6,5,5,4,8,1,4,3,7
+DE-B7133,A48,motorway,DEB17,4477,both,yes,7.47456,50.35243,permanent counter,28858,29180,29622,25710,27159,27178,28584,28576,29244,10,3,7,3,4,4,6,6,5
+DE-B7946,A48,motorway,DEB17,2721,both,yes,7.58912,50.41246,permanent counter,49014,49399,,,,,,,,2,3,1,3,0,4,3,2,5
+DE-B7140,A61,motorway,DEB17,3855,both,yes,7.48693,50.31001,permanent counter,46216,46361,46288,37564,36042,43468,44794,,44411,5,2,5,0,3,0,3,1,1
+DE-B7142,A61,motorway,DEB17,3514,both,yes,7.47656,50.36289,permanent counter,54280,50713,50735,41323,39596,47908,49752,,52159,2,3,1,2,1,2,2,1,3
+DE-B7773,A61,motorway,DEB17,2288,both,yes,7.24984,50.39247,permanent counter,68647,67466,67714,56311,54613,66451,65416,66265,68845,3,3,3,2,0,3,4,2,2
+DE-B7774,A61,motorway,DEB17,3310,both,yes,7.29932,50.38801,permanent counter,55706,55081,55445,45152,42820,52671,54066,55168,58370,3,5,3,2,1,2,0,4,2
+DE-B7775,A61,motorway,DEB17,1687,both,yes,7.38336,50.38068,permanent counter,52189,51527,52084,42197,39641,48933,50178,51811,54426,1,1,0,0,2,0,0,0,1
+DE-B7033,B256,federal road,DEB17,1208,both,yes,7.26928,50.34949,permanent counter,10554,10682,10657,10446,10152,10511,10910,,,1,1,0,1,0,0,1,2,3
+DE-B7051,B256,federal road,DEB17,1152,both,yes,7.45445,50.41983,,,,,,,,,,,5,2,3,1,1,2,1,5,2
+DE-B7067,B258,federal road,DEB17,8012,both,yes,7.02774,50.35085,permanent counter,2172,2136,2119,1843,1859,2110,,,,3,1,2,0,2,2,2,2,2
+DE-B7520,B262,federal road,DEB17,2932,both,yes,7.26972,50.36782,permanent counter,19903,19630,19738,17434,18162,19377,17844,18534,,1,0,0,0,0,2,0,3,2
+DE-B7034,B42,federal road,DEB17,1033,both,yes,7.57247,50.41746,permanent counter,42381,42367,40093,37978,39059,41330,43028,42059,43127,3,2,2,6,3,2,2,3,2
+DE-B7824,B9,federal road,DEB17,1835,both,yes,7.53819,50.39572,permanent counter,47270,,,,,,,52544,,9,6,6,3,3,2,2,4,6
+DE-B7070,A3,motorway,DEB18,3625,both,yes,7.67398,50.52362,permanent counter,73419,76525,76489,58655,64797,74329,76710,77391,76546,5,3,3,3,4,4,5,3,2
+DE-B7121,A3,motorway,DEB18,5429,both,yes,7.44647,50.59476,permanent counter,81166,84368,83640,65123,71801,,84333,83251,85343,10,7,11,11,10,10,14,16,3
+DE-B7781,A3,motorway,DEB18,2051,both,yes,7.59429,50.53744,permanent counter,75810,79118,79449,60370,66744,76640,79065,79040,78706,4,2,4,3,4,4,4,3,5
+DE-B7783,A3,motorway,DEB18,4216,both,yes,7.37034,50.63447,permanent counter,80737,84344,84771,65552,72354,82311,84977,,,3,4,2,2,4,7,6,11,6
+DE-B7020,B42,federal road,DEB18,1736,both,yes,7.21948,50.61745,permanent counter,20825,20535,20249,,,18044,,,,2,1,2,0,0,1,3,3,1
+DE-B7023,B42,federal road,DEB18,6504,both,yes,7.42078,50.44564,permanent counter,11687,11782,11852,11135,11456,11479,11685,11855,12073,3,7,8,7,8,7,5,4,5
+DE-B7996,B42,federal road,DEB18,1156,both,yes,7.3207,50.51657,permanent counter,8456,8477,8427,7754,8200,7867,8194,8325,,1,0,0,0,0,0,0,0,0
+DE-B7800,B42,federal road,DEB1A,831,both,yes,7.61014,50.30557,permanent counter,21287,22639,22545,20039,20336,21104,21663,,,0,1,1,1,1,0,0,0,1
+DE-B7144,A3,motorway,DEB1B,4272,both,yes,7.90611,50.44874,permanent counter,91037,94172,94831,75092,80174,91927,,,,10,1,7,2,9,6,8,9,12
+DE-B7778,A3,motorway,DEB1B,3214,both,yes,7.77734,50.45367,permanent counter,102251,105744,106366,85391,91063,101746,105248,107419,106916,13,7,12,7,7,21,9,15,7
+DE-B7779,A3,motorway,DEB1B,2055,both,yes,7.75625,50.48119,permanent counter,85487,88942,89051,70277,76414,86013,88410,89596,86559,3,8,1,4,0,5,4,2,5
+DE-B7130,A48,motorway,DEB1B,2371,both,yes,7.66158,50.44393,permanent counter,49011,49381,47793,40098,43460,44748,46048,47355,48121,2,1,1,5,1,2,2,1,2
+DE-B7770,A48,motorway,DEB1B,5800,both,yes,7.72417,50.45125,permanent counter,44071,45686,45075,,,,,,,7,1,3,2,2,8,10,4,9
+DE-B7419,B255,federal road,DEB1B,1082,both,yes,7.84862,50.46652,permanent counter,17960,19214,19750,17804,18538,19414,20339,20324,19981,1,0,1,1,0,0,0,2,0
+DE-B7002,B8,federal road,DEB1B,2796,both,yes,7.72334,50.64661,permanent counter,5553,5536,5630,5838,5727,6781,5924,,,0,3,2,2,2,5,1,3,3
+DE-B7088,B259,federal road,DEB1C,492,both,yes,7.05756,50.18562,permanent counter,5634,5816,5857,5308,5379,5646,5865,5690,,0,0,0,0,0,0,0,0,0
+DE-B7019,B49,federal road,DEB1C,3159,both,yes,7.16884,50.15537,permanent counter,5370,5050,5152,4876,4615,,,,,5,4,5,3,0,2,4,2,3
+DE-B7442,A61,motorway,DEB1D,4100,both,yes,7.54765,50.2156,permanent counter,51125,50687,50443,38738,,46432,48275,46782,48643,5,2,2,1,1,4,2,2,2
+DE-B7443,A61,motorway,DEB1D,4050,both,no,7.59448,50.16264,permanent counter,50480,50258,49603,,,,,,,5,1,2,3,0,3,2,4,0
+DE-B7444,A61,motorway,DEB1D,5319,both,yes,7.59528,50.15357,permanent counter,48997,48707,47975,,37136,,,,,6,1,3,4,0,4,2,4,2
+DE-B7445,A61,motorway,DEB1D,4854,both,yes,7.61725,50.07912,permanent counter,47904,47758,47235,37778,36374,43419,44944,44035,45461,2,4,3,3,1,6,3,6,2
+DE-B7446,A61,motorway,DEB1D,4400,both,yes,7.62688,50.07279,permanent counter,47312,47184,46642,37200,35890,42936,44795,44018,45034,3,2,4,2,0,6,1,2,1
+DE-B7966,A61,motorway,DEB1D,857,both,yes,7.51785,50.25318,permanent counter,45244,,,,,,,,,1,0,0,0,0,0,0,0,0
+DE-B7570,B327,federal road,DEB1D,757,both,yes,7.52152,50.25206,permanent counter,12095,12396,,,,,,,,0,0,0,0,0,0,2,0,0
+DE-B7704,B327,federal road,DEB1D,2811,both,yes,7.39934,50.02771,permanent counter,6273,6395,6560,6174,6394,,,,,1,1,2,1,1,3,1,0,2
+DE-B7064,B50,federal road,DEB1D,1224,both,yes,7.41615,49.95774,,,,,,,,,,,1,1,0,1,0,0,1,0,0
+DE-B7001,B9,federal road,DEB1D,7883,both,yes,7.71944,50.11449,permanent counter,3552,3539,3658,3405,3397,3439,3463,3595,3501,10,3,7,4,6,8,2,4,6
+DE-B7323,A602,motorway,DEB21,4628,both,yes,6.70466,49.78312,permanent counter,42474,42187,41801,37321,37356,37691,37495,,,4,7,1,3,0,1,1,5,2
+DE-B7052,B51,federal road,DEB21,1002,both,yes,6.62216,49.7243,permanent counter,27419,27747,27776,24953,24547,25381,,25809,26308,2,1,1,1,1,3,0,1,0
+DE-B7164,A1,motorway,DEB22,3504,both,yes,6.83685,49.87685,permanent counter,36042,34862,34821,30279,32475,,,,,5,6,6,2,9,4,5,9,6
+DE-B7603,A1,motorway,DEB22,3318,both,yes,6.87189,50.0832,permanent counter,24695,24659,24766,20946,22387,23674,24837,,,3,4,2,4,0,1,4,0,4
+DE-B7286,B53,federal road,DEB22,4371,both,yes,6.94975,49.87532,permanent counter,2224,2300,2242,2058,2049,2058,,,,1,1,0,2,1,2,0,1,0
+DE-B7110,A60,motorway,DEB23,7421,both,yes,6.44275,50.10425,,,,,,,,,,,2,5,5,4,3,4,3,2,4
+DE-B7560,A60,motorway,DEB23,4122,both,yes,6.68376,50.00886,permanent counter,12431,12519,12507,10704,12370,13101,,,,1,0,1,1,2,1,0,0,1
+DE-B7950,A60,motorway,DEB23,2504,both,yes,6.18276,50.23494,permanent counter,6923,7309,7279,4732,6939,8146,9250,,,0,0,0,0,0,0,1,1,2
+DE-B7139,B257,federal road,DEB23,1750,both,yes,6.46833,49.88704,permanent counter,8566,9234,9140,7958,,,8697,9193,8126,0,2,0,0,0,0,1,0,0
+DE-B7257,B257,federal road,DEB23,518,both,yes,6.43501,49.81355,permanent counter,,9757,9399,7757,8467,,,,,1,0,0,0,0,0,0,0,0
+DE-B7117,B51,federal road,DEB23,6506,both,yes,6.45553,50.23367,permanent counter,,,9695,7936,8063,8921,10262,10598,,0,2,0,0,2,1,1,0,2
+DE-B7135,B51,federal road,DEB23,715,both,yes,6.51416,49.96405,permanent counter,20768,22341,22701,19240,20724,21063,23182,24166,,0,0,0,0,0,1,0,0,2
+DE-B7569,B51,federal road,DEB23,578,both,yes,6.54152,49.90584,permanent counter,15603,17003,17141,14857,14954,,,16014,16550,0,0,1,0,0,1,0,1,0
+DE-B7044,B257,federal road,DEB24,4365,both,yes,6.91378,50.30125,,,,,,,,,,,3,6,3,2,2,5,2,2,1
+DE-B7081,B410,federal road,DEB24,50,both,yes,6.77476,50.25124,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+DE-B7022,A64,motorway,DEB25,2926,both,yes,6.51332,49.73479,permanent counter,31247,31407,,,,28791,29282,,,1,1,1,0,1,2,2,1,0
+DE-B7849,B49,federal road,DEB25,66,both,yes,6.50695,49.71431,permanent counter,13299,13257,12914,9595,10214,10685,,,13015,0,1,0,1,0,0,0,0,2
+DE-B7549,B51,federal road,DEB25,3827,both,yes,6.53638,49.64404,permanent counter,7068,8816,8996,8269,8652,8985,9440,9842,9684,2,2,1,3,0,4,2,6,6
+DE-B7572,B52,federal road,DEB25,7409,both,yes,6.82307,49.71104,,,,,,,,,,,6,0,2,2,2,1,2,7,2
+DE-B7705,B53,federal road,DEB25,6703,both,yes,6.86273,49.84418,permanent counter,3013,,,2887,2959,1945,,,,0,0,1,2,1,1,0,1,0
+DE-B7155,A6,motorway,DEB31,993,both,yes,8.41296,49.54729,,,,,,,,,,,3,3,1,2,2,2,1,0,2
+DE-B7453,A6,motorway,DEB31,2288,both,yes,8.36,49.55483,permanent counter,38364,45997,,,42046,46644,,,,1,2,1,1,0,2,3,0,1
+DE-B7454,A6,motorway,DEB31,2183,both,yes,8.34623,49.55403,permanent counter,39050,44857,,,42152,46040,,,,1,0,1,2,2,1,0,4,5
+DE-B8002,A6,motorway,DEB31,766,both,yes,8.41761,49.54876,permanent counter,,,,56056,58565,,,,,4,2,1,1,0,0,0,2,0
+DE-B7562,B9,federal road,DEB31,1743,both,yes,8.39664,49.5519,permanent counter,25342,26577,25549,23572,24011,24850,,,,1,0,1,1,0,1,2,1,1
+DE-B7124,A6,motorway,DEB32,3103,both,yes,7.67568,49.4439,permanent counter,64031,64781,63315,,56741,60892,64024,,,4,6,7,3,4,3,3,3,4
+DE-B7125,A6,motorway,DEB32,3837,both,yes,7.71848,49.44915,,,,,,,,,,,7,5,9,5,7,8,10,6,5
+DE-B7343,A6,motorway,DEB32,900,both,yes,7.81391,49.455,permanent counter,36374,36831,38242,31255,33889,,,,,2,1,0,1,0,1,0,0,0
+DE-B7345,A63,motorway,DEB32,6311,both,yes,7.81488,49.46184,,,,,,,,,,,1,4,2,4,5,5,4,2,2
+DE-B7038,B10,federal road,DEB33,2478,both,yes,8.0712,49.20591,permanent counter,29895,29395,28458,25604,25396,26139,,,26437,5,3,3,3,0,2,2,1,0
+DE-B7123,A61,motorway,DEB34,4171,both,yes,8.31215,49.48481,permanent counter,74464,75536,75386,59637,61717,67083,,,,11,9,11,4,2,8,10,13,15
+DE-B7104,A650,motorway,DEB34,620,both,yes,8.37208,49.47904,permanent counter,74891,,,,54422,56466,,,,2,5,2,0,0,0,2,1,0
+DE-B7430,A650,motorway,DEB34,620,both,no,8.37058,49.47928,,,,,,,,,,,2,5,2,0,0,0,2,1,0
+DE-B7431,A650,motorway,DEB34,3081,both,yes,8.38248,49.47796,permanent counter,68994,,,,47508,49534,,,,3,6,3,3,2,2,2,1,2
+DE-B7438,A650,motorway,DEB34,536,both,yes,8.32135,49.47959,permanent counter,43307,,40225,32106,33691,33483,,,,3,0,0,1,0,0,0,0,2
+DE-B7439,A650,motorway,DEB34,2020,both,yes,8.33505,49.48179,permanent counter,46283,,41695,34934,35087,35760,,,,2,0,4,4,1,2,0,3,1
+DE-B7809,A650,motorway,DEB34,371,both,yes,8.30734,49.4757,permanent counter,33411,,32808,28391,29103,,,,,0,0,1,0,0,0,0,0,0
+DE-B7026,B9,federal road,DEB34,1971,both,yes,8.35942,49.47736,permanent counter,55702,53414,52902,50088,48746,51109,48206,,,5,6,3,1,3,8,5,7,5
+DE-B7563,B9,federal road,DEB34,860,both,yes,8.392,49.54344,permanent counter,,,,,41552,42542,,,,2,0,1,1,0,2,0,3,0
+DE-B7564,B9,federal road,DEB34,792,both,yes,8.35809,49.48576,permanent counter,53686,48281,47242,45254,45020,46271,,,,5,4,1,4,0,2,3,2,2
+DE-B7063,A60,motorway,DEB35,338,both,yes,8.31821,49.97278,permanent counter,104373,102942,105541,89761,,,,95787,94796,4,0,1,0,2,2,0,0,1
+DE-B7401,A60,motorway,DEB35,1042,both,yes,8.18719,49.99538,permanent counter,65290,65706,,,,,,,,3,7,5,5,2,3,2,5,4
+DE-B7909,A60,motorway,DEB35,2668,both,yes,8.20164,49.98484,permanent counter,62044,62436,63539,56027,,61835,63498,55800,52258,2,2,4,2,6,6,6,7,1
+DE-B7911,A60,motorway,DEB35,1229,both,yes,8.26184,49.96973,permanent counter,80345,,82128,,,,,,,6,5,3,3,4,2,6,2,3
+DE-B7912,A60,motorway,DEB35,1211,both,yes,8.30525,49.97021,permanent counter,89706,88102,91675,78312,,,,,,3,8,3,6,0,4,3,3,1
+DE-B7928,A60,motorway,DEB35,427,both,yes,8.23474,49.96455,permanent counter,67356,,,,,,,,,1,2,0,0,1,2,0,0,0
+DE-B7786,A63,motorway,DEB35,1869,both,yes,8.23119,49.95767,permanent counter,66303,66211,64662,53049,54822,56257,58832,59261,59437,6,12,7,5,2,7,2,7,5
+DE-B7112,A643,motorway,DEB35,515,both,yes,8.21135,50.03197,permanent counter,62196,64843,63231,,,,,59628,,4,2,2,2,1,0,1,2,1
+DE-B7422,A643,motorway,DEB35,1702,both,yes,8.2108,50.02467,permanent counter,,66482,65181,52063,,47022,49694,58576,66214,7,4,2,2,3,1,1,3,4
+DE-B7424,A643,motorway,DEB35,1444,both,yes,8.19855,50.00955,permanent counter,,56377,56000,50368,,49747,52424,59621,63709,1,0,6,3,1,4,3,4,3
+DE-B7804,B40,federal road,DEB35,301,both,yes,8.24261,49.96729,permanent counter,31682,,,,,,,,,0,0,1,1,0,0,0,0,0
+DE-B7825,B9,federal road,DEB35,656,both,yes,8.3123,49.97286,permanent counter,,,,19405,,,,,,0,1,0,0,1,1,1,1,0
+DE-B7826,B9,federal road,DEB35,490,both,yes,8.31692,49.96733,,,,,,,,,,,1,1,2,2,0,0,1,1,0
+DE-B7005,B10,federal road,DEB37,1348,both,yes,7.58324,49.23123,permanent counter,25758,22312,,,,,,,,0,1,3,0,0,0,0,0,1
+DE-B7119,A61,motorway,DEB38,3023,both,yes,8.44886,49.35317,permanent counter,,58230,,,38848,34602,,,,0,0,1,1,0,2,1,2,5
+DE-B7094,B39,federal road,DEB38,337,both,yes,8.45025,49.31545,permanent counter,27637,27230,,,,,,,21657,1,1,0,0,0,0,0,0,1
+DE-B7010,B9,federal road,DEB38,724,both,yes,8.42403,49.35796,permanent counter,41114,41811,42326,38282,39012,40097,41400,41178,41107,0,0,0,1,0,1,1,1,0
+DE-B7567,B9,federal road,DEB38,439,both,yes,8.4188,49.34944,permanent counter,50765,50853,67784,59611,62659,,,,,3,0,1,1,0,0,0,1,1
+DE-B7224,A61,motorway,DEB39,5672,both,yes,8.28837,49.60386,permanent counter,54960,55001,56186,46176,46196,53223,56072,57503,58408,3,4,2,2,2,4,4,6,5
+DE-B7449,A61,motorway,DEB39,895,both,yes,8.27608,49.66348,permanent counter,52939,53490,,,,,,,,1,2,0,2,0,0,0,1,0
+DE-B7463,A61,motorway,DEB39,5672,both,no,8.28859,49.59566,,,,,,,,,,,3,4,2,2,2,4,4,6,5
+DE-B7080,B47,federal road,DEB39,218,both,yes,8.37771,49.63076,,,,,,,,,,,0,0,0,0,1,0,0,0,1
+DE-B7029,B9,federal road,DEB39,3870,both,yes,8.3577,49.65742,,,,,,,,,,,15,11,11,10,9,3,8,4,6
+DE-B7184,A8,motorway,DEB3A,2996,both,yes,7.36698,49.22653,permanent counter,25692,28211,25890,,21953,23398,24455,,,2,5,3,1,5,4,0,4,2
+DE-B7318,A61,motorway,DEB3B,940,both,yes,8.10806,49.7797,permanent counter,49896,49383,49363,39505,39835,47609,49622,49675,50821,0,0,0,0,0,1,0,0,0
+DE-B7447,A61,motorway,DEB3B,4155,both,yes,8.13152,49.74993,permanent counter,50825,50992,51981,42238,,49919,53002,,,0,2,4,1,2,1,7,2,1
+DE-B7448,A61,motorway,DEB3B,5575,both,yes,8.21458,49.6993,permanent counter,51511,52792,53541,,,,53152,53879,54470,6,3,6,3,4,4,2,3,5
+DE-B7632,A61,motorway,DEB3B,1916,both,yes,8.1221,49.75673,permanent counter,55669,54962,55760,47239,,52755,51922,52562,53482,1,1,1,1,1,1,0,0,2
+DE-B7100,A63,motorway,DEB3B,2075,both,yes,8.12254,49.78101,permanent counter,41176,,41332,34191,35456,39104,41942,,,2,1,4,2,2,2,1,4,4
+DE-B7201,A63,motorway,DEB3B,6148,both,yes,8.1643,49.87161,permanent counter,46143,45475,48077,39897,41885,44561,48143,48909,48379,14,7,10,6,6,5,3,7,4
+DE-B7432,A63,motorway,DEB3B,742,both,yes,8.10465,49.77232,permanent counter,34066,33436,33684,26404,28460,31253,33211,33694,34254,0,0,3,0,1,0,0,1,0
+DE-B7455,A6,motorway,DEB3C,1704,both,yes,8.07368,49.52688,permanent counter,37040,,,31285,34045,35520,36188,36539,37798,4,4,5,4,2,0,3,4,5
+DE-B7604,A6,motorway,DEB3C,4368,both,yes,8.26116,49.55263,permanent counter,45313,46779,47384,39429,42306,44275,44931,44999,45665,3,7,10,4,4,3,1,5,4
+DE-B7903,A63,motorway,DEB3D,3719,both,yes,7.87762,49.55614,permanent counter,26329,27086,27761,21265,22932,,,,,1,0,3,4,0,2,2,0,0
+DE-B7086,B48,federal road,DEB3D,2605,both,yes,7.83245,49.58978,permanent counter,5893,6262,6236,5351,5520,5550,5776,5462,4520,0,4,0,2,1,3,3,1,1
+DE-B7045,A65,motorway,DEB3E,2073,both,yes,8.21339,49.0826,permanent counter,45076,46019,44083,38363,38007,40503,,,,1,1,3,2,2,0,2,3,2
+DE-B7748,B10,federal road,DEB3E,526,both,yes,8.29871,49.03753,permanent counter,72383,71877,,61356,61840,65068,68661,,,0,1,3,0,0,0,2,0,2
+DE-B7027,B35,federal road,DEB3E,649,both,yes,8.38195,49.22807,permanent counter,14130,16159,20049,17275,17230,16366,16270,16860,17580,1,0,0,0,0,0,0,1,1
+DE-B7006,B9,federal road,DEB3E,2135,both,yes,8.16674,48.98796,permanent counter,11175,11596,11137,7738,7188,10045,10817,,,0,0,0,1,0,0,0,0,0
+DE-B7801,B9,federal road,DEB3E,2202,both,yes,8.30238,49.15949,permanent counter,25758,25271,24365,,24448,24845,27056,27191,,0,6,1,1,1,1,3,0,1
+DE-B7118,A6,motorway,DEB3F,5694,both,yes,7.43711,49.38818,permanent counter,37857,39268,39525,31387,33257,36048,38036,38727,39572,4,4,3,0,3,1,5,3,6
+DE-B7120,A6,motorway,DEB3F,7190,both,yes,7.61113,49.42405,permanent counter,60518,61444,62012,51378,53216,57651,60897,61308,62525,5,12,7,5,2,6,8,9,6
+DE-B7338,A6,motorway,DEB3F,6231,both,yes,7.85776,49.46059,permanent counter,33552,34610,35005,28565,30941,32292,,,,4,6,2,3,6,4,4,1,6
+DE-B7456,A6,motorway,DEB3F,3045,both,yes,7.92732,49.47995,permanent counter,32112,33012,33375,27138,29581,30696,31651,31531,32685,2,0,4,3,2,2,2,1,2
+DE-B7457,A6,motorway,DEB3F,6231,both,no,7.90033,49.47131,,,,,,,,,,,4,6,2,3,6,4,4,1,6
+DE-B7458,A6,motorway,DEB3F,3281,both,yes,7.52086,49.41491,permanent counter,42613,44820,45342,37345,39449,41469,44246,44706,46823,4,3,5,0,2,1,0,5,2
+DE-B7459,A6,motorway,DEB3F,1689,both,yes,7.53578,49.41888,permanent counter,61790,63041,63451,50533,55048,58855,63843,63265,59281,4,4,2,2,2,4,4,6,7
+DE-B7150,A62,motorway,DEB3F,3500,both,yes,7.5591,49.39459,permanent counter,10391,6202,,,9174,9592,10121,,,1,1,0,0,0,1,1,0,1
+DE-B7460,A62,motorway,DEB3F,1262,both,yes,7.52495,49.42134,permanent counter,32810,30908,32922,26442,27412,,,,,2,4,2,1,1,1,1,0,2
+DE-B7461,A62,motorway,DEB3F,250,both,yes,7.53117,49.41332,permanent counter,22929,19435,22812,23215,18987,,,,,0,1,0,0,0,0,1,0,0
+DE-B7440,A65,motorway,DEB3H,2472,both,yes,8.15244,49.2905,permanent counter,38591,41529,41193,33436,32918,36665,,,,2,5,4,6,2,2,2,3,0
+DE-B7441,A65,motorway,DEB3H,4934,both,yes,8.15315,49.28152,permanent counter,37644,40856,40331,33133,33866,38849,,,,4,5,2,3,2,3,3,5,2
+DE-B7068,B38,federal road,DEB3H,1500,both,yes,8.02984,49.11304,,,,,,,,,,,0,0,0,0,0,0,1,0,2
+DE-B7838,B38,federal road,DEB3H,1137,both,yes,7.95401,49.04744,permanent counter,5249,5386,5493,2853,3409,4197,4620,4643,4507,1,1,1,0,0,0,0,1,0
+DE-B7242,B427,federal road,DEB3H,50,both,yes,8.09804,49.09599,permanent counter,5760,5685,4787,5222,5133,5028,4989,5101,5290,0,0,0,0,0,0,0,0,0
+DE-B7450,A61,motorway,DEB3I,2941,both,yes,8.32054,49.44768,permanent counter,62328,64645,63640,50473,52967,57745,,,,7,7,4,3,2,4,10,10,10
+DE-B7451,A61,motorway,DEB3I,4683,both,yes,8.34076,49.39708,permanent counter,49989,48961,49064,38609,,,,,,4,2,5,9,1,4,4,4,10
+DE-B7452,A61,motorway,DEB3I,4863,both,yes,8.34067,49.38806,permanent counter,46816,45700,46387,36351,,,,,,3,0,3,0,1,2,2,4,4
+DE-B7434,A65,motorway,DEB3I,1238,both,yes,8.33715,49.44794,permanent counter,34523,34248,34371,29073,27756,28986,,,,1,1,0,0,1,0,1,0,1
+DE-B7435,A65,motorway,DEB3I,927,both,yes,8.34682,49.45172,permanent counter,34371,32858,32773,27512,26579,28174,,,,1,0,2,0,2,0,2,1,0
+DE-B7436,A65,motorway,DEB3I,702,both,yes,8.30123,49.43003,permanent counter,48861,52483,52581,42485,40526,45965,,,,0,0,1,0,1,3,2,0,0
+DE-B7437,A65,motorway,DEB3I,1281,both,yes,8.31054,49.4366,permanent counter,50447,54387,54633,44839,43164,48021,,,,1,3,3,3,0,2,2,6,0
+DE-B7093,B39,federal road,DEB3I,1006,both,yes,8.39947,49.31651,permanent counter,12136,12246,11838,10861,11161,11231,12151,12252,,0,0,0,0,0,0,0,0,0
+DE-B7025,B9,federal road,DEB3I,4299,both,yes,8.37144,49.289,permanent counter,42155,41300,41712,39724,34991,39039,41607,42417,42862,10,15,11,5,7,11,1,7,9
+DE-B7433,B9,federal road,DEB3I,812,both,yes,8.36734,49.44981,permanent counter,38662,37235,38417,36658,36583,37383,,,,0,1,0,2,0,1,2,0,1
+DE-B7109,A60,motorway,DEB3J,2829,both,yes,8.15094,50.00079,permanent counter,69181,69569,70032,60091,61400,62645,64763,65450,66650,4,5,5,3,3,1,4,3,5
+DE-B7409,A60,motorway,DEB3J,1492,both,yes,8.12731,50.00057,permanent counter,65802,66368,66004,56901,58040,60379,61261,62460,64365,3,2,0,0,1,1,2,1,2
+DE-B7633,A60,motorway,DEB3J,5299,both,yes,8.01798,49.97926,permanent counter,54610,55052,55223,46202,49048,,,,,4,3,9,8,5,13,8,4,5
+DE-B7787,A60,motorway,DEB3J,4670,both,yes,8.03983,49.98288,permanent counter,58492,58770,59332,50900,,53386,54609,,,3,3,5,6,2,8,12,4,6
+DE-B7129,A61,motorway,DEB3J,3370,both,yes,7.97811,49.85178,permanent counter,48310,48597,,39365,39034,45953,48415,,,1,2,7,3,3,4,5,3,5
+DE-B7230,A61,motorway,DEB3J,4352,both,yes,7.90622,49.93249,permanent counter,63728,63341,63565,51725,51365,59004,61109,,63407,4,8,5,2,1,2,1,2,3
+DE-B7237,A61,motorway,DEB3J,3626,both,yes,7.80767,49.93889,permanent counter,,,60122,49283,48577,56244,58515,,59539,3,1,4,3,5,4,2,3,2
+DE-B7250,A61,motorway,DEB3J,931,both,yes,7.9246,49.93166,permanent counter,,,62914,51644,51256,58902,61326,,62969,1,3,0,2,2,2,1,1,3
+DE-B7254,A61,motorway,DEB3J,3492,both,yes,7.94856,49.91692,permanent counter,,,63277,52823,50166,59160,61911,,63404,3,5,9,2,3,5,7,9,5
+DE-B7415,A63,motorway,DEB3J,4252,both,yes,8.21455,49.94642,permanent counter,62909,63717,65826,,,,62375,63012,62174,7,4,7,2,4,7,2,5,7
+DE-B7784,A63,motorway,DEB3J,2434,both,yes,8.19221,49.90914,permanent counter,,,,46254,,50533,53028,53559,53407,2,6,6,4,3,3,8,6,6
+DE-B7219,B9,federal road,DEB3J,2146,both,yes,8.3385,49.88715,permanent counter,20479,20354,20344,18091,17497,17418,17670,17569,18456,2,2,3,1,1,2,1,1,0
+DE-B7030,B10,federal road,DEB3K,1845,both,yes,7.89898,49.21976,permanent counter,18056,18107,18255,16117,15215,16059,,17017,,4,2,3,1,3,1,0,0,0
+DE-B7982,B270,federal road,DEB3K,3283,both,yes,7.65524,49.29114,permanent counter,7615,9563,7888,6875,,,,,,0,1,3,1,1,1,2,2,3
+DE-B7908,B424,federal road,DEB3K,1308,both,yes,7.37854,49.17674,,,,,,,,,,,0,1,0,0,1,0,0,0,0
+DE-B7111,B427,federal road,DEB3K,4171,both,yes,7.76907,49.15865,permanent counter,9437,9320,9092,8358,8290,8553,8903,9219,,2,2,4,2,2,2,5,5,4
+DE-B0181,A1,motorway,DEC01,1201,both,yes,7.01464,49.34723,permanent counter,16514,16161,,,,14650,14976,16235,,0,3,1,0,1,0,0,1,0
+DE-B0182,A1,motorway,DEC01,2931,both,yes,6.96266,49.29978,permanent counter,16082,15008,15006,13182,13161,13212,14168,15178,15773,2,2,1,1,2,2,2,1,2
+DE-B0183,A1,motorway,DEC01,2931,both,no,6.96992,49.31428,permanent counter,18012,17000,,,14549,15370,,16888,17417,2,2,1,1,2,2,2,1,2
+DE-B0185,A1,motorway,DEC01,989,both,yes,6.96243,49.27987,permanent counter,19991,,,15478,16451,,,,,1,0,0,2,1,4,0,2,1
+DE-B0304,A1,motorway,DEC01,1507,both,yes,6.9614,49.27114,permanent counter,20349,,,15498,16088,16095,17377,17605,,1,0,0,0,0,0,1,0,0
+DE-B0823,A1,motorway,DEC01,1207,both,yes,6.95722,49.29163,permanent counter,11428,,,,9093,8961,,10782,10853,0,1,0,0,1,0,1,0,3
+DE-B0101,A6,motorway,DEC01,7748,both,yes,7.08073,49.23076,permanent counter,40035,41802,,,36941,37753,39383,39572,,9,14,10,7,9,3,10,11,3
+DE-B0107,A6,motorway,DEC01,4798,both,yes,6.98997,49.20892,,,,,,,,,,,1,1,4,2,2,1,3,3,1
+DE-B0121,A620,motorway,DEC01,3006,both,yes,6.89555,49.24728,permanent counter,53392,53296,,,,,,,,3,5,4,5,2,3,3,5,9
+DE-B0122,A620,motorway,DEC01,943,both,yes,6.85816,49.24179,,,,,,,,,,,2,2,1,0,3,0,0,2,4
+DE-B0123,A620,motorway,DEC01,1962,both,yes,6.83435,49.24578,permanent counter,,,,,36790,36348,37983,37222,,1,5,1,1,4,2,2,4,2
+DE-B0245,A623,motorway,DEC01,3094,both,yes,7.00151,49.27146,permanent counter,39494,40201,40662,33716,,36626,37376,35234,,7,5,4,2,5,5,4,7,2
+DE-B0246,A623,motorway,DEC01,1829,both,yes,7.0323,49.29608,permanent counter,37154,37786,38408,32082,33302,34461,34857,34959,,1,0,4,0,0,3,0,3,2
+DE-B0248,A623,motorway,DEC01,510,both,yes,7.07701,49.31763,permanent counter,34224,35341,35788,30075,31332,,,,30311,2,1,3,0,1,1,1,0,0
+DE-B0521,A623,motorway,DEC01,1500,both,yes,7.02046,49.28754,permanent counter,33465,33935,,,,,,,,1,1,0,1,1,0,0,5,0
+DE-B0544,A623,motorway,DEC01,2144,both,yes,7.06246,49.30883,permanent counter,38994,39626,39964,33903,,36020,35966,34224,,3,6,1,2,3,1,0,3,1
+DE-B0141,A8,motorway,DEC01,2418,both,yes,7.0945,49.31398,permanent counter,55591,56677,55698,47531,48614,50860,51961,51934,52103,5,2,4,6,6,7,3,0,2
+DE-B0142,A8,motorway,DEC01,879,both,yes,7.07611,49.32411,,,,,,,,,,,1,2,4,2,1,1,1,2,3
+DE-B0145,A8,motorway,DEC01,3849,both,yes,6.97158,49.35176,permanent counter,36619,38173,37760,32574,33995,35009,35122,36554,,1,2,5,1,4,2,4,4,5
+DE-B0146,A8,motorway,DEC01,5725,both,yes,6.89451,49.33349,permanent counter,30393,,,26983,27760,28612,28966,29863,,5,5,7,1,5,6,4,3,3
+DE-B0370,B406,federal road,DEC01,107,both,yes,7.02673,49.19234,permanent counter,6936,7361,7182,4955,5557,6056,6603,5872,6251,0,0,0,0,0,1,0,0,0
+DE-B0243,B41,federal road,DEC01,291,both,yes,6.95779,49.20501,permanent counter,10938,11162,11078,8390,8478,10622,10313,9706,,2,0,3,0,2,1,1,2,2
+DE-B0244,B41,federal road,DEC01,1412,both,yes,6.9961,49.25369,permanent counter,,,,,,12039,,11451,,2,1,2,0,1,0,0,0,0
+DE-B0523,B41,federal road,DEC01,510,both,yes,6.99391,49.25578,permanent counter,13960,14175,14360,13258,11869,,,,,1,0,2,0,0,0,0,1,0
+DE-B0267,B51,federal road,DEC01,917,both,yes,7.06806,49.11666,permanent counter,11312,11841,12188,7590,8883,11285,11633,11668,11430,4,4,1,1,3,3,1,2,2
+DE-B0153,A8,motorway,DEC02,1826,both,yes,6.61398,49.45266,permanent counter,27266,,,23689,26057,28337,28690,29025,,0,3,2,2,3,0,2,2,0
+DE-B0154,A8,motorway,DEC02,3178,both,yes,6.6337,49.42157,permanent counter,33289,33876,,,29658,32020,32499,32512,,4,2,1,4,2,4,2,5,2
+DE-B0400,A8,motorway,DEC02,7340,both,yes,6.49865,49.45079,,,,,,,,,,,2,5,2,3,2,5,6,4,3
+DE-B0402,A8,motorway,DEC02,772,both,yes,6.37134,49.4812,permanent counter,,,22923,16712,,,,,,0,0,0,0,0,0,0,0,0
+DE-B0393,B406,federal road,DEC02,4085,both,yes,6.37868,49.54028,permanent counter,6571,12715,13450,10433,5860,6285,6354,6181,6369,2,0,1,3,2,2,2,1,0
+DE-B0394,B406,federal road,DEC02,714,both,yes,6.37467,49.54133,permanent counter,12163,12400,13000,9562,11608,12688,13631,14139,14302,2,0,1,0,0,0,0,0,0
+DE-B0404,B419,federal road,DEC02,640,both,yes,6.37236,49.4706,permanent counter,9072,,9073,7003,9669,10968,11140,11593,12612,0,0,0,0,0,0,0,0,0
+DE-B0406,B419,federal road,DEC02,1208,both,yes,6.37693,49.54126,permanent counter,4793,,,,6014,6157,6678,7231,7138,0,0,0,1,0,0,0,2,0
+DE-B0429,B419,federal road,DEC02,426,both,yes,6.37156,49.47132,permanent counter,,,11481,8889,6762,7497,7977,8372,8527,1,0,0,0,0,0,0,1,1
+DE-B0300,B51,federal road,DEC02,3132,both,yes,6.61923,49.48175,permanent counter,10997,11107,11500,10187,9401,9489,9773,10656,10259,1,2,0,1,2,0,2,0,2
+DE-B0180,A1,motorway,DEC03,2933,both,yes,7.00272,49.36783,permanent counter,32742,33976,32427,,28867,,,,,2,1,3,1,3,1,3,1,3
+DE-B0353,A1,motorway,DEC03,3300,both,yes,6.98199,49.41525,permanent counter,22592,23584,22577,19214,20545,,,21625,22653,1,4,1,1,0,0,4,2,2
+DE-B0136,A8,motorway,DEC03,450,both,yes,7.23739,49.32023,permanent counter,53674,54659,54465,47947,49903,50158,,,,1,0,1,1,2,0,0,1,0
+DE-B0137,A8,motorway,DEC03,3173,both,yes,7.21844,49.3276,permanent counter,43953,44562,44440,38330,,,,,,7,2,4,1,4,4,4,4,0
+DE-B0138,A8,motorway,DEC03,2322,both,yes,7.17363,49.32589,permanent counter,45565,46240,45931,39318,41609,41307,,,,3,3,3,1,4,3,1,2,4
+DE-B0139,A8,motorway,DEC03,1438,both,yes,7.13871,49.32204,permanent counter,51055,51965,51094,43562,,,47426,,,8,8,4,5,5,2,4,1,1
+DE-B0140,A8,motorway,DEC03,1125,both,yes,7.12581,49.32349,permanent counter,53895,,,44587,46668,48473,,,,3,4,3,1,0,2,3,0,5
+DE-B0143,A8,motorway,DEC03,1640,both,yes,7.06357,49.33636,permanent counter,,,,,46731,48355,49685,,,4,2,3,0,1,3,0,5,3
+DE-B0144,A8,motorway,DEC03,2172,both,yes,7.04511,49.34629,permanent counter,48179,,,43241,44826,46611,,,,2,7,5,3,1,1,5,3,6
+DE-B0223,B10,federal road,DEC03,2716,both,yes,6.98096,49.41285,permanent counter,8002,7320,6947,6472,6104,6772,7351,7360,7654,5,7,1,9,3,4,9,0,3
+DE-B0124,A620,motorway,DEC04,4550,both,yes,6.8164,49.2671,permanent counter,39633,,,,,,35023,34526,,4,7,6,3,0,5,4,2,5
+DE-B0125,A620,motorway,DEC04,1278,both,yes,6.77162,49.2789,permanent counter,,,,,,39620,,,,2,1,2,3,0,1,1,4,7
+DE-B0126,A620,motorway,DEC04,1120,both,yes,6.75348,49.29504,permanent counter,,,50256,41808,,,,,,3,4,1,3,1,1,0,5,9
+DE-B0127,A620,motorway,DEC04,1439,both,yes,6.73162,49.30922,permanent counter,50992,,,,43897,44595,45469,46705,,0,1,1,1,2,2,1,0,3
+DE-B0128,A620,motorway,DEC04,1246,both,yes,6.73245,49.32651,permanent counter,,,,,48411,49910,50178,54321,,1,2,2,6,3,1,3,3,1
+DE-B0130,A620,motorway,DEC04,1045,both,yes,6.76228,49.286,,,,,,,,,,,2,3,0,2,4,1,2,5,2
+DE-B0147,A8,motorway,DEC04,4464,both,yes,6.86322,49.31919,permanent counter,,,31027,26469,27507,28264,29319,30165,30896,2,4,2,2,6,3,3,3,3
+DE-B0148,A8,motorway,DEC04,1745,both,yes,6.80376,49.33673,permanent counter,30625,31884,31940,26969,28012,28788,29659,30544,31378,0,1,2,3,3,0,3,1,4
+DE-B0151,A8,motorway,DEC04,1355,both,yes,6.74704,49.34218,permanent counter,,41541,41504,34717,35225,35970,37312,38017,,2,1,1,5,2,1,0,3,2
+DE-B0200,A8,motorway,DEC04,1251,both,yes,6.72979,49.33546,,,,,,,,,,,4,4,1,1,1,3,2,0,0
+DE-B0324,A8,motorway,DEC04,1685,both,no,6.76669,49.34261,permanent counter,38653,,,,33697,34722,35730,35553,35990,2,4,4,5,1,1,1,1,3
+DE-B0407,A8,motorway,DEC04,1557,both,yes,6.69674,49.3584,permanent counter,43963,45341,45921,37609,42242,45221,44663,48243,48089,3,1,1,1,2,2,3,0,0
+DE-B0329,B269,federal road,DEC04,972,both,yes,6.76951,49.28513,permanent counter,,16572,,,,15810,16766,13982,,0,1,1,0,0,0,2,2,1
+DE-B0330,B269,federal road,DEC04,1155,both,yes,6.76141,49.28382,permanent counter,,22180,,,18256,17567,,,,1,1,1,4,3,2,5,1,3
+DE-B0279,B51,federal road,DEC04,1010,both,yes,6.79051,49.27892,permanent counter,15055,15641,14980,13517,14218,15190,15168,15152,15327,5,5,4,9,2,9,7,6,4
+DE-B0102,A6,motorway,DEC05,3013,both,yes,7.15364,49.27283,permanent counter,43213,44812,44818,,38074,40044,41801,42128,42466,8,5,2,4,4,5,4,4,3
+DE-B0103,A6,motorway,DEC05,6196,both,yes,7.22917,49.29785,permanent counter,41939,42527,,,36306,38257,40056,40222,40770,12,8,5,5,5,5,6,5,3
+DE-B0104,A6,motorway,DEC05,4584,both,yes,7.32219,49.35279,permanent counter,39583,41691,41673,34010,34818,38339,40012,40592,41582,10,9,2,6,5,1,3,3,3
+DE-B0105,A6,motorway,DEC05,4252,both,yes,7.2798,49.3304,permanent counter,49293,51523,51215,,,41321,47140,47447,48781,4,8,11,6,7,2,6,6,4
+DE-B0109,A6,motorway,DEC05,2697,both,yes,7.10732,49.26157,permanent counter,46186,46364,46469,38619,39300,41092,,,,1,2,1,2,3,5,9,2,6
+DE-B0132,A8,motorway,DEC05,5802,both,yes,7.28169,49.30135,permanent counter,34512,35988,35173,29837,29788,31118,31705,31895,32895,3,5,1,4,1,2,0,1,1
+DE-B0134,A8,motorway,DEC05,732,both,yes,7.26084,49.30766,permanent counter,44700,46819,45510,41582,43797,44147,42626,42989,43424,1,0,2,3,3,0,1,1,1
+DE-B0135,A8,motorway,DEC05,1168,both,yes,7.24789,49.31169,permanent counter,50521,51876,51589,44645,46690,47531,48091,47528,47431,4,3,2,0,4,2,3,4,2
+DE-B0172,A1,motorway,DEC06,2083,both,yes,6.95678,49.61334,permanent counter,25577,25853,25565,21091,22172,23142,,,,0,0,1,2,2,0,0,0,1
+DE-B0173,A1,motorway,DEC06,1722,both,yes,6.96542,49.601,permanent counter,27431,,27141,22028,22897,23790,24739,25169,,1,4,0,3,4,0,2,2,2
+DE-B0174,A1,motorway,DEC06,1751,both,yes,6.98933,49.58986,permanent counter,20724,,,17538,18034,,,,,2,2,2,1,1,3,0,2,0
+DE-B0175,A1,motorway,DEC06,6710,both,yes,6.97382,49.5706,permanent counter,18025,18465,17742,15136,15663,16221,17352,17290,,4,3,5,0,1,6,1,3,4
+DE-B0177,A1,motorway,DEC06,3946,both,yes,6.97837,49.4764,permanent counter,20637,20954,20186,16928,,18276,19533,19142,19935,3,4,5,3,1,0,4,0,2
+DE-B0133,A62,motorway,DEC06,4595,both,yes,7.10937,49.58453,permanent counter,14067,13749,14501,12150,13264,,,,,1,4,2,0,0,2,1,2,2
+DE-B0191,A62,motorway,DEC06,3782,both,yes,7.25766,49.54525,permanent counter,16877,,,,,,,,,0,0,2,0,2,1,2,1,2
+DE-B0194,A62,motorway,DEC06,7291,both,yes,7.05486,49.59289,permanent counter,,14782,15531,12863,13766,14250,14895,15343,15914,1,1,4,2,3,1,5,2,4
+DE-B4118,A17,motorway,DED21,2479,both,yes,13.60781,51.04631,permanent counter,52520,47064,52232,46092,45498,47617,52524,53985,,1,4,2,1,2,1,0,4,1
+DE-B4120,A4,motorway,DED21,1387,both,yes,13.7477,51.12517,permanent counter,100008,,103293,88737,,93803,96026,97500,95896,14,12,12,10,12,6,9,8,12
+DE-B4116,A4,motorway,DED2C,5963,both,yes,14.16696,51.18317,permanent counter,45789,46385,45778,39781,42336,44930,,,,6,6,7,4,0,4,7,5,7
+DE-B4117,A4,motorway,DED2C,7683,both,yes,13.90806,51.17048,permanent counter,52426,52925,53614,46441,48774,51155,50778,51279,50987,18,13,10,11,13,7,7,10,6
+DE-B4213,B6,federal road,DED2C,8148,both,yes,14.51149,51.16229,permanent counter,9251,9346,9264,8105,8599,8637,6928,8661,6523,8,9,3,3,6,6,6,8,6
+DE-B4208,B97,federal road,DED2C,6306,both,yes,14.2113,51.4235,permanent counter,9556,9895,9815,8686,8481,9191,9201,8767,9050,7,7,10,8,8,8,3,9,4
+DE-B4112,A4,motorway,DED2D,2743,both,yes,15.00491,51.18221,permanent counter,25494,27094,27869,23175,,30391,29006,23340,22497,2,1,0,0,3,2,1,3,3
+DE-B4123,A4,motorway,DED2D,7200,both,yes,14.78887,51.20776,permanent counter,28358,29671,30075,25495,29004,30311,28281,,,3,2,2,2,2,3,1,4,3
+DE-B4209,B115,federal road,DED2D,2231,both,yes,14.9241,51.21526,permanent counter,,,,7961,7727,7837,8296,8307,8340,1,1,1,2,0,1,2,2,2
+DE-B4272,B178,federal road,DED2D,925,both,yes,14.83928,50.90394,permanent counter,,,,1938,2312,3359,3638,3025,3411,0,0,0,0,0,1,0,0,0
+DE-B4111,A13,motorway,DED2E,4627,both,yes,13.72141,51.31998,permanent counter,,,34513,29792,27972,31632,32880,33903,32811,2,4,1,5,4,3,3,1,3
+DE-B4119,A13,motorway,DED2E,2069,both,yes,13.74691,51.14414,permanent counter,44312,,45289,39324,,39821,43292,44965,43829,3,3,0,1,5,0,1,0,1
+DE-B4124,A13,motorway,DED2E,9270,both,yes,13.72654,51.24708,permanent counter,38081,37535,38288,32445,31057,35361,36531,37210,36669,3,2,6,1,7,2,4,6,2
+DE-B4121,A4,motorway,DED2E,6224,both,yes,13.75972,51.14166,permanent counter,62983,62993,64873,56632,58758,60708,62043,62157,60922,14,8,17,8,5,11,7,10,18
+DE-B4207,B6,federal road,DED2E,5509,both,yes,13.45578,51.17859,permanent counter,8886,9057,8855,8065,8286,8439,8508,8480,8609,1,0,2,2,5,1,1,1,2
+DE-B4122,A17,motorway,DED2F,5968,both,yes,13.88097,50.8048,permanent counter,15411,16369,16861,12332,13610,17669,18699,17993,17998,0,2,1,1,1,4,4,3,3
+DE-B4125,A17,motorway,DED2F,3393,both,yes,13.78856,50.98223,permanent counter,41521,41727,43502,36916,36571,39368,42463,43215,42906,1,2,2,1,2,3,3,1,1
+DE-B4105,A4,motorway,DED2F,8071,both,yes,13.48116,51.05931,permanent counter,95819,94016,96943,79821,79154,88034,,,,25,15,21,16,15,23,27,23,12
+DE-B4218,B170,federal road,DED2F,5668,both,yes,13.71093,50.96452,permanent counter,13707,13699,13248,12067,12172,12235,13043,12770,12813,4,2,11,5,3,3,4,9,6
+DE-B4228,B170,federal road,DED2F,4543,both,yes,13.75657,50.73592,permanent counter,1878,2013,,1296,1193,1992,2311,2173,2206,2,1,3,0,0,0,1,0,0
+DE-B4243,B170,federal road,DED2F,1318,both,yes,13.72341,51.00149,permanent counter,,,,,,,,,14794,2,4,4,3,3,3,2,1,0
+DE-B4294,B170,federal road,DED2F,5105,both,yes,13.66886,50.86652,permanent counter,9294,9332,9024,7947,7890,7906,8620,8047,8313,7,3,9,9,9,4,4,6,5
+DE-B4249,B171,federal road,DED2F,3717,both,yes,13.56957,50.80969,permanent counter,,,,1799,1632,1483,1827,1768,1785,2,2,2,1,0,0,1,1,0
+DE-B4223,B172,federal road,DED2F,7488,both,yes,14.23332,50.88882,permanent counter,3110,3340,3449,2163,1924,2894,3140,2996,2873,0,1,0,2,0,1,2,1,1
+DE-B4297,B172,federal road,DED2F,4668,both,yes,14.09194,50.9233,permanent counter,7746,8152,8216,7356,6790,7356,7947,7112,5921,4,1,3,1,3,3,2,3,2
+DE-B4231,B173,federal road,DED2F,1031,both,yes,13.55168,51.03125,permanent counter,11297,12582,13045,12288,12611,12195,12591,12721,13497,3,1,2,1,1,0,0,0,3
+DE-B4298,B173,federal road,DED41,2181,both,yes,12.96392,50.85522,,,,,,,,,,,9,4,8,1,3,5,4,6,4
+DE-B4269,B174,federal road,DED41,2178,both,yes,12.99541,50.79082,permanent counter,22022,22267,22799,19800,19582,20943,21314,20028,20721,0,3,1,2,1,0,0,0,4
+DE-B4108,A72,motorway,DED42,5146,both,yes,12.81648,50.77209,permanent counter,61167,61101,62126,53953,53712,56991,57220,56822,57232,12,10,11,7,8,5,7,13,8
+DE-B4216,B101,federal road,DED42,6260,both,yes,12.71977,50.57163,permanent counter,17359,17244,16815,14737,14441,14655,14775,15047,15709,12,17,13,5,7,8,12,6,14
+DE-B4267,B169,federal road,DED42,10192,both,yes,12.55813,50.54836,permanent counter,3696,4062,3505,3138,2687,2637,2156,2779,2737,6,4,2,2,4,5,3,3,2
+DE-B4296,B171,federal road,DED42,4203,both,yes,13.23848,50.6533,permanent counter,4868,5032,4980,4642,3920,4173,4633,4802,5019,2,5,4,3,1,1,1,0,6
+DE-B4202,B174,federal road,DED42,11331,both,yes,13.16212,50.61489,permanent counter,6792,7206,7123,5522,5382,6372,6778,6654,6893,6,4,3,2,1,3,3,2,1
+DE-B4221,B174,federal road,DED42,2588,both,yes,13.22402,50.5484,permanent counter,5792,6148,6187,4297,4145,5526,5865,5653,5943,0,2,0,0,0,0,0,0,1
+DE-B4220,B95,federal road,DED42,165,both,yes,12.93794,50.41234,permanent counter,,,,,,2596,2736,2821,2746,0,0,0,0,0,0,0,0,0
+DE-B4224,B95,federal road,DED42,4013,both,yes,13.01891,50.44709,permanent counter,3090,3118,3251,1614,2372,2259,3404,3217,2741,0,2,2,0,0,2,1,1,0
+DE-B4103,A14,motorway,DED43,4312,both,yes,13.22592,51.0923,permanent counter,40814,41463,42126,35193,35701,38632,39594,,,2,3,0,2,2,0,3,3,3
+DE-B4106,A4,motorway,DED43,3882,both,yes,13.068,50.95225,permanent counter,64709,64755,65109,55161,55371,60205,,,,5,3,4,3,8,7,10,7,5
+DE-B4126,A72,motorway,DED43,1671,both,yes,12.74518,50.89299,permanent counter,23872,24632,25089,22415,22125,24415,24791,25107,25890,1,1,0,0,1,1,3,0,1
+DE-B4215,B101,federal road,DED43,4970,both,yes,13.33072,50.89169,permanent counter,14819,15098,14852,12742,12829,13524,13257,13677,13858,24,13,14,11,13,15,20,13,19
+DE-B4206,B169,federal road,DED43,2261,both,yes,13.10089,51.13946,permanent counter,9945,10162,10528,7643,8312,8701,7420,7998,9276,1,0,3,3,2,1,2,4,7
+DE-B4230,B169,federal road,DED43,2025,both,yes,13.09904,50.97402,permanent counter,7209,4111,4145,3620,4236,3813,4641,3647,3037,4,0,1,1,0,0,1,2,1
+DE-B4203,B175,federal road,DED43,5786,both,yes,12.78911,51.04479,permanent counter,3988,4046,4002,3650,2629,3616,3094,3173,3452,7,5,6,1,1,2,1,2,2
+DE-B4109,A72,motorway,DED44,3766,both,yes,12.00353,50.39688,permanent counter,38152,38183,38578,32638,33692,35032,35757,35775,,6,0,3,2,0,2,0,1,4
+DE-B4114,A72,motorway,DED44,6459,both,yes,12.25781,50.5399,permanent counter,48210,47441,47724,40002,41105,41926,43248,43400,42926,1,11,7,3,7,6,11,7,6
+DE-B4237,B282,federal road,DED44,1928,both,yes,12.03152,50.54563,permanent counter,,,,,,5787,5382,5867,5888,4,1,2,0,0,1,2,0,1
+DE-B4201,B92,federal road,DED44,5799,both,yes,12.22962,50.35214,permanent counter,7445,6873,7757,,,6507,7404,6042,5413,3,8,4,4,1,4,3,10,6
+DE-B4219,B92,federal road,DED44,9367,both,yes,12.31042,50.18521,permanent counter,1884,1960,2052,1351,1276,2184,2411,2273,1966,5,1,1,3,4,2,2,1,8
+DE-B4107,A4,motorway,DED45,7646,both,yes,12.66326,50.81559,permanent counter,39083,39506,39283,33269,31962,34344,36124,36753,36200,13,16,9,7,15,10,16,15,15
+DE-B4127,A4,motorway,DED45,7955,both,yes,12.37042,50.83605,permanent counter,34534,35328,33796,28444,29202,,31575,,,7,6,6,2,0,1,11,8,4
+DE-B4113,A72,motorway,DED45,5232,both,yes,12.42771,50.63224,permanent counter,42677,42860,43019,36429,37162,38211,38888,39188,38647,3,3,1,3,1,4,2,2,2
+DE-B4210,B173,federal road,DED45,2286,both,yes,12.77039,50.79148,permanent counter,3662,4678,4615,4813,3750,4242,4077,4189,4142,2,3,1,2,1,2,1,1,0
+DE-B4227,B173,federal road,DED45,3562,both,yes,12.59859,50.7482,permanent counter,5805,6127,5947,5367,5280,5683,5438,5562,5234,1,2,0,1,0,3,2,3,2
+DE-B4232,B173,federal road,DED45,2570,both,yes,12.39825,50.67275,permanent counter,7675,7365,7649,6853,6672,7032,6950,7036,6617,2,2,4,5,4,4,0,2,1
+DE-B4101,A14,motorway,DED51,3114,both,yes,12.27833,51.41678,permanent counter,59653,61314,63060,52528,52710,55246,60352,63532,64696,1,5,2,6,1,3,1,3,1
+DE-B4157,A14,motorway,DED51,1561,both,yes,12.53395,51.31418,,,,,,,,,,,2,0,1,2,2,0,1,3,2
+DE-B4158,A14,motorway,DED51,4506,both,yes,12.50403,51.34928,permanent counter,53888,54730,,47339,50882,53578,55772,55571,57006,1,3,5,8,6,5,5,6,10
+DE-B4161,A14,motorway,DED51,1431,both,yes,12.40519,51.40186,permanent counter,57691,59127,58405,52375,55348,57988,60527,,,0,4,1,0,2,1,2,0,3
+DE-B4162,A14,motorway,DED51,1923,both,yes,12.37282,51.40888,permanent counter,67230,67831,63827,57634,59824,63024,67019,69989,70540,3,2,2,2,4,1,5,1,2
+DE-B4163,A14,motorway,DED51,3114,both,no,12.29365,51.4156,permanent counter,60326,61269,,,,,,,,1,5,2,6,1,3,1,3,1
+DE-B4150,A38,motorway,DED51,4007,both,yes,12.25331,51.26041,permanent counter,33692,34014,34170,28541,29408,31667,31914,26148,29959,0,2,0,3,2,1,4,2,4
+DE-B4151,A38,motorway,DED51,2768,both,yes,12.28176,51.26198,permanent counter,36602,36713,37813,31717,33132,35637,36190,32283,34559,1,3,2,0,3,1,1,4,1
+DE-B4154,A38,motorway,DED51,2497,both,yes,12.47713,51.26365,permanent counter,40739,41173,41428,36341,39277,40747,41791,39573,41355,1,2,3,0,1,1,2,1,0
+DE-B4102,A14,motorway,DED52,5049,both,yes,12.69315,51.26481,permanent counter,51112,51681,52218,44319,46251,49106,49808,49114,49739,7,1,6,7,2,2,3,4,4
+DE-B4156,A14,motorway,DED52,2948,both,yes,12.56171,51.31019,permanent counter,56881,58015,58838,49921,52005,55171,55742,,,5,4,4,5,4,4,2,3,3
+DE-B4152,A38,motorway,DED52,5486,both,yes,12.37428,51.24748,permanent counter,37559,37938,39444,32836,34319,36996,38004,34486,36423,1,1,3,1,3,0,2,0,2
+DE-B4153,A38,motorway,DED52,4804,both,yes,12.41156,51.24767,permanent counter,43231,42300,41990,38451,42035,43337,43683,41906,43801,4,5,5,2,3,3,5,2,4
+DE-B4225,B107,federal road,DED52,6092,both,yes,12.74945,51.18958,permanent counter,5365,4563,4182,4400,4408,,,4518,4585,12,2,11,2,6,4,0,3,4
+DE-B4211,B2,federal road,DED52,2020,both,yes,12.38132,51.26786,,,,,,,,,,,3,0,0,2,0,2,0,2,5
+DE-B4234,B2,federal road,DED52,2020,both,no,12.38132,51.26787,,,,,,,,,,,3,0,0,2,0,2,0,2,5
+DE-B4229,B6,federal road,DED52,5347,both,yes,12.56666,51.36022,permanent counter,12101,12366,12539,11915,11215,11165,11102,,,6,3,3,5,3,4,2,1,3
+DE-B4240,B7,federal road,DED52,6137,both,yes,12.52384,51.03578,permanent counter,,,,,,,,,1088,0,2,2,1,2,5,5,0,2
+DE-B3907,A14,motorway,DED53,3479,both,yes,12.2198,51.42462,permanent counter,60333,62855,67710,54064,54165,56190,62190,64514,65646,5,4,4,3,0,7,7,8,3
+DE-B3901,A9,motorway,DED53,3409,both,yes,12.20613,51.44149,permanent counter,62840,61547,61107,53269,49934,,,,,5,5,5,5,7,7,11,5,5
+DE-B3902,A9,motorway,DED53,1828,both,yes,12.18957,51.41276,permanent counter,75079,76098,,66758,62492,,,74070,75408,2,5,1,1,5,4,1,5,2
+DE-B4274,B183,federal road,DED53,5836,both,yes,12.72903,51.57755,permanent counter,,,,1506,1525,1526,1751,1662,1392,1,1,1,1,1,2,2,1,0
+DE-B4275,B183,federal road,DED53,10098,both,yes,13.15714,51.54852,permanent counter,,,,2717,2818,2870,3059,3041,2873,0,3,3,1,0,4,2,2,4
+DE-B4238,B2,federal road,DED53,9940,both,yes,12.53756,51.54275,permanent counter,,,,,,,,,5201,7,8,6,4,7,7,8,5,5
+DE-B4241,B6,federal road,DED53,8376,both,yes,12.95278,51.33158,permanent counter,,,,,,,,,2050,4,3,0,3,2,1,0,3,1
+DE-B4205,B87,federal road,DED53,3573,both,yes,12.94821,51.54494,permanent counter,8416,9077,9279,8325,8890,8416,8644,8587,8910,2,0,3,3,3,4,1,2,0
+DE-B3808,B187,federal road,DEE01,4968,both,yes,12.3118,51.88794,permanent counter,6125,4849,6012,5222,4896,4911,5039,4719,4876,5,3,1,1,1,1,3,2,1
+DE-B3916,A14,motorway,DEE03,1351,both,yes,11.54648,52.07763,permanent counter,39537,40130,42270,37036,38821,41750,42220,44014,50706,1,2,2,2,2,0,1,2,3
+DE-B3937,A2,motorway,DEE03,1580,both,yes,11.59368,52.17996,permanent counter,,,70066,59296,,,68976,71686,77770,2,7,5,0,2,0,3,3,2
+DE-B3822,B188,federal road,DEE04,2354,both,yes,11.29755,52.50918,permanent counter,5039,4907,5008,4502,3837,4538,4693,3116,4694,1,1,0,2,0,0,1,1,3
+DE-B3889,B188,federal road,DEE04,5895,both,yes,11.197,52.48975,permanent counter,4373,4277,4380,4135,3760,3960,4115,4124,4069,4,4,3,2,4,1,4,4,4
+DE-B3886,B190,federal road,DEE04,5534,both,yes,11.21146,52.84046,permanent counter,5812,5703,6119,5183,5214,5966,5629,5183,5178,5,5,4,3,2,9,3,5,3
+DE-B3887,B248,federal road,DEE04,6688,both,yes,11.00956,52.68184,permanent counter,3341,3349,3463,3213,3186,3178,3492,3244,3354,1,1,1,0,0,1,4,1,4
+DE-B3820,B71,federal road,DEE04,1888,both,yes,11.2589,52.69718,permanent counter,5504,5748,5607,4945,4435,4321,4731,4956,5177,0,0,1,0,0,1,0,0,0
+DE-B3811,A9,motorway,DEE05,2867,both,no,12.2231,51.74599,,,,,,,,,,,2,2,4,3,4,1,6,5,9
+DE-B3957,A9,motorway,DEE05,2867,both,yes,12.22174,51.74397,permanent counter,,,,,50665,,,,56196,2,2,4,3,4,1,6,5,9
+DE-B3958,A9,motorway,DEE05,5882,both,yes,12.21032,51.69744,permanent counter,,,,,50289,54218,57713,57819,56719,9,11,10,4,5,8,6,5,10
+DE-B3896,B183,federal road,DEE05,5664,both,yes,12.08832,51.6619,permanent counter,8298,8076,8198,7450,7110,6974,7020,6880,6470,6,6,4,4,6,2,2,4,2
+DE-B3921,B183,federal road,DEE05,9005,both,yes,12.50096,51.61877,permanent counter,2274,2344,2431,2314,1725,2156,2027,2322,,5,1,1,2,2,3,3,3,1
+DE-B3818,B184,federal road,DEE05,4974,both,yes,12.01075,52.01704,permanent counter,5414,5572,5576,4995,4538,3930,3639,4461,4602,3,4,2,2,2,2,2,1,0
+DE-B3823,B184,federal road,DEE05,4702,both,yes,12.22989,51.7329,permanent counter,7009,6764,6306,5920,5825,5612,5875,6121,6019,3,2,0,2,2,1,3,2,2
+DE-B3810,A2,motorway,DEE06,1956,both,yes,12.14493,52.24389,permanent counter,49823,49286,50056,42083,44867,47559,48846,50131,,0,2,3,1,1,4,2,2,3
+DE-B3835,A2,motorway,DEE06,3382,both,yes,11.71016,52.22162,permanent counter,65723,65892,,,,,,66667,67063,4,9,4,7,4,9,5,5,4
+DE-B3940,A2,motorway,DEE06,4671,both,yes,11.88313,52.23154,permanent counter,,,55301,,,,,54720,55622,9,10,7,7,12,12,4,3,1
+DE-B3819,B1,federal road,DEE06,6378,both,yes,11.76366,52.18837,permanent counter,8641,9113,9150,8263,8327,8592,8652,5001,7374,7,5,8,3,5,5,5,4,14
+DE-B3893,B1,federal road,DEE06,6678,both,yes,12.11577,52.37624,permanent counter,5383,5450,5380,4595,4858,,3452,3026,4535,1,1,3,2,3,1,0,1,1
+DE-B3855,B107,federal road,DEE06,4372,both,yes,12.03261,52.49228,permanent counter,6233,6377,6370,5557,5913,5964,5657,5876,5882,1,2,2,0,3,1,0,0,3
+DE-B3838,A14,motorway,DEE07,1713,both,yes,11.54401,52.15509,permanent counter,42369,42800,,,,,,,,2,2,0,4,3,0,2,4,3
+DE-B3839,A14,motorway,DEE07,2976,both,yes,11.54653,52.17751,permanent counter,11904,,,,10460,,,12180,12937,3,0,0,0,0,1,1,1,0
+DE-B3909,A14,motorway,DEE07,1616,both,yes,11.59715,52.05751,permanent counter,42224,43495,45422,40925,42334,45098,44418,44303,45087,0,2,1,1,2,4,1,0,1
+DE-B3917,A14,motorway,DEE07,6646,both,yes,11.53126,52.0957,permanent counter,41466,42332,43957,38646,40466,43562,43747,46141,54316,6,7,5,5,4,1,3,9,22
+DE-B3836,A2,motorway,DEE07,2288,both,yes,11.47245,52.17855,permanent counter,74576,74283,76422,64252,67185,,,73351,74460,4,4,3,10,5,2,2,3,2
+DE-B3837,A2,motorway,DEE07,7184,both,yes,11.1657,52.20768,permanent counter,75213,74595,77143,65477,68962,,,,,8,12,11,3,6,14,11,26,23
+DE-B3825,B1,federal road,DEE07,7937,both,yes,11.20344,52.2231,permanent counter,2439,2598,2691,2098,2058,2041,2310,3829,3076,9,4,4,4,4,2,2,7,6
+DE-B3876,B246,federal road,DEE07,6789,both,yes,11.29932,52.01605,permanent counter,6883,6985,7150,7112,7391,6574,7041,7124,6878,3,7,8,8,6,6,5,11,13
+DE-B3892,B246a,federal road,DEE07,7642,both,yes,11.5848,51.99814,permanent counter,2193,2181,1891,1941,2115,2105,2213,2330,2508,1,5,0,2,1,3,1,3,4
+DE-B3895,B246a,federal road,DEE07,4164,both,yes,11.26847,52.14768,permanent counter,2222,2180,2146,2061,2079,2199,1845,1876,2109,0,0,0,0,0,1,0,0,1
+DE-B3959,B71,federal road,DEE07,763,both,yes,11.44748,52.27618,permanent counter,,,,,,10500,11288,,12348,1,1,0,1,1,0,0,1,0
+DE-B3807,B81,federal road,DEE07,4072,both,yes,11.54437,52.05951,permanent counter,18176,17700,18833,17198,17798,18096,18972,20334,20225,0,1,0,1,0,2,2,1,2
+DE-B3834,A38,motorway,DEE08,3779,both,yes,12.03179,51.24033,permanent counter,31542,31399,,26815,26976,29711,29719,,,1,0,4,0,2,1,2,5,1
+DE-B3910,A38,motorway,DEE08,4724,both,yes,12.12182,51.23576,permanent counter,33408,33377,33539,27986,29118,31214,31085,,,3,2,2,3,3,3,3,1,3
+DE-B3903,A9,motorway,DEE08,6857,both,yes,11.95629,51.11856,permanent counter,,,,,,,,66154,68499,7,17,23,10,8,18,14,18,17
+DE-B3906,A9,motorway,DEE08,2837,both,yes,12.04596,51.22371,permanent counter,72678,72570,72127,61739,61372,65323,69221,71087,71106,3,7,2,5,4,4,3,7,5
+DE-B3918,A9,motorway,DEE08,5829,both,yes,11.94436,51.05163,permanent counter,,,,54024,55906,59500,62621,63051,63877,11,11,14,8,4,7,6,9,8
+DE-B3919,A9,motorway,DEE08,2631,both,yes,11.93909,51.03341,permanent counter,,,,54424,55712,59505,,,,3,2,4,3,0,1,2,5,6
+DE-B3900,B176,federal road,DEE08,3127,both,yes,11.79547,51.20486,permanent counter,4163,3897,4191,3850,3775,4162,4467,,4677,0,1,0,1,0,1,0,0,1
+DE-B3842,B180,federal road,DEE08,4001,both,yes,11.77927,51.1865,permanent counter,5095,7916,,7174,6231,6435,3893,5176,6312,3,4,0,6,1,6,5,1,0
+DE-B3851,B2,federal road,DEE08,4374,both,yes,12.20559,51.12075,permanent counter,5609,5769,5709,5223,5271,5439,5354,5082,5321,6,7,4,1,5,1,0,3,3
+DE-B3897,B2,federal road,DEE08,4177,both,yes,12.12328,51.01224,permanent counter,8788,8554,8412,7793,7770,7951,7751,8154,7300,4,2,3,1,1,2,2,6,2
+DE-B3816,B87,federal road,DEE08,3543,both,yes,11.83845,51.14416,permanent counter,14653,15013,14746,13800,13179,13092,12859,13008,14044,11,10,7,10,7,8,5,9,7
+DE-B3843,B87,federal road,DEE08,6992,both,yes,11.7654,51.14822,permanent counter,,8404,8188,7785,7767,7773,8001,7647,8026,13,16,11,8,10,16,10,10,16
+DE-B3815,B91,federal road,DEE08,3016,both,yes,11.97336,51.23849,permanent counter,12857,13151,,,,12216,,11393,10607,2,5,3,0,5,2,5,3,1
+DE-B3852,B91,federal road,DEE08,5094,both,yes,12.02597,51.15714,permanent counter,11600,11450,11771,11022,9956,10036,10414,,6868,1,6,2,1,3,4,2,1,2
+DE-B3859,A36,motorway,DEE09,374,both,yes,10.88337,51.8399,permanent counter,22982,23570,23785,20558,20618,21752,22073,,,0,0,0,0,0,1,0,0,0
+DE-B3849,B185,federal road,DEE09,1790,both,yes,11.19951,51.71592,permanent counter,1462,1535,1557,1498,1379,1520,1532,1489,1284,1,2,0,1,0,1,0,0,0
+DE-B3850,B244,federal road,DEE09,9345,both,yes,10.77019,51.88159,permanent counter,6032,5926,6253,5292,5311,5274,5406,5445,5517,4,4,3,2,2,6,4,4,3
+DE-B3802,B79,federal road,DEE09,10138,both,yes,10.96012,51.9243,permanent counter,3511,3382,3347,2995,2991,2965,3055,2323,,2,6,5,5,4,3,1,2,2
+DE-B3803,B81,federal road,DEE09,6263,both,yes,10.98515,51.86809,permanent counter,13803,13602,13845,12478,12444,11349,12237,12332,11874,13,12,15,7,7,7,8,7,13
+DE-B3845,B81,federal road,DEE09,1583,both,yes,10.94082,51.81694,permanent counter,6207,6602,6917,6175,6324,6461,6905,5839,4669,0,0,1,1,1,1,3,0,1
+DE-B3854,B81,federal road,DEE09,1016,both,yes,11.09927,51.90778,permanent counter,,8613,8861,7693,7919,7823,7227,7834,7917,0,0,0,1,0,1,0,1,0
+DE-B3912,A38,motorway,DEE0A,2210,both,yes,11.23376,51.45149,permanent counter,28122,28285,28090,23555,25356,26929,26349,25455,,1,2,0,2,0,0,2,3,0
+DE-B3913,A38,motorway,DEE0A,5522,both,yes,11.4344,51.43572,permanent counter,30395,30542,,27105,28985,30581,29839,28685,29653,6,9,2,4,4,3,0,2,5
+DE-B3926,A38,motorway,DEE0A,3816,both,yes,11.35156,51.43686,permanent counter,,,,27734,30017,,30742,29565,30608,10,3,1,3,4,1,2,1,7
+DE-B3927,A38,motorway,DEE0A,8541,both,yes,11.54769,51.44409,permanent counter,,,,25578,27417,28849,27935,27058,27821,9,8,9,6,7,3,10,8,6
+DE-B3827,B242,federal road,DEE0A,3797,both,yes,11.37989,51.62184,permanent counter,3427,3352,3350,3161,3147,3076,3064,2874,2907,2,0,3,0,1,1,0,0,0
+DE-B3920,B242,federal road,DEE0A,8745,both,yes,11.23086,51.59798,permanent counter,2763,2803,2793,2708,2759,2461,2520,2593,2624,4,3,3,7,7,4,4,3,3
+DE-B3833,A14,motorway,DEE0B,3334,both,yes,12.17179,51.43234,permanent counter,49057,51626,53413,46161,47937,50258,54097,53893,53527,1,1,3,1,1,1,5,1,6
+DE-B3908,A14,motorway,DEE0B,7177,both,yes,11.9604,51.56939,permanent counter,35382,37246,40552,35170,37500,39349,40813,41663,41805,6,4,3,1,8,6,5,5,5
+DE-B3840,A143,motorway,DEE0B,380,both,yes,11.85693,51.46684,permanent counter,6762,6573,6451,,,6408,8038,8146,,0,0,1,0,0,0,0,0,0
+DE-B3911,A38,motorway,DEE0B,4447,both,yes,11.92435,51.34376,permanent counter,30755,,,26501,27248,29286,,27676,29696,6,4,4,3,0,2,5,1,3
+DE-B3928,A38,motorway,DEE0B,5307,both,yes,11.6946,51.40577,permanent counter,,,,27747,29686,31133,30466,29387,30412,5,5,3,4,4,2,3,8,3
+DE-B3929,A38,motorway,DEE0B,6032,both,yes,11.7864,51.40251,permanent counter,,,,29356,31862,,32242,31305,32038,5,6,5,4,4,3,4,8,4
+DE-B3930,A38,motorway,DEE0B,2531,both,yes,11.88336,51.40179,permanent counter,,,,26248,27471,28771,28378,27402,29324,2,1,2,2,2,2,3,3,1
+DE-B3931,A38,motorway,DEE0B,2992,both,yes,11.90339,51.39276,permanent counter,,,,27368,28623,30183,29584,28480,30174,4,2,2,1,2,2,0,4,1
+DE-B3932,A38,motorway,DEE0B,5332,both,yes,11.97444,51.27518,permanent counter,,,,26005,26204,28149,28300,26637,28661,3,3,3,3,5,1,6,5,2
+DE-B3809,A9,motorway,DEE0B,678,both,yes,12.18839,51.35629,permanent counter,77451,78127,79200,69424,,66597,,,,1,1,0,1,4,1,2,1,2
+DE-B3904,A9,motorway,DEE0B,1988,both,yes,12.17845,51.33428,permanent counter,66039,66216,67656,58620,,59118,,66100,66419,4,2,3,3,8,5,5,4,5
+DE-B3905,A9,motorway,DEE0B,3619,both,yes,12.12394,51.28185,permanent counter,63698,63262,,55742,54264,57205,60150,64021,64312,8,3,7,8,7,6,6,5,4
+DE-B3805,B100,federal road,DEE0B,3072,both,yes,12.08913,51.52226,permanent counter,25527,25617,27334,24884,26188,28906,28374,27129,26666,5,4,4,4,2,6,0,2,0
+DE-B3846,B181,federal road,DEE0B,1296,both,yes,12.0241,51.35881,permanent counter,14270,14323,14378,11627,10373,12058,11631,12619,12316,5,6,0,0,1,3,0,0,3
+DE-B3828,B6,federal road,DEE0B,884,both,yes,12.0484,51.44185,permanent counter,10531,10217,10290,8960,9064,6178,6361,,,1,0,1,0,1,0,0,0,0
+DE-B3831,B80,federal road,DEE0B,3082,both,yes,11.78306,51.47873,permanent counter,12279,12055,11559,,12738,11911,12665,12380,12292,1,0,0,1,3,1,2,3,2
+DE-B3857,B91,federal road,DEE0B,966,both,yes,11.98074,51.38473,permanent counter,18274,17732,18013,16688,18330,17605,17363,17307,17772,4,2,2,0,0,3,1,4,1
+DE-B3858,B91,federal road,DEE0B,900,both,yes,11.99036,51.34164,permanent counter,12942,12462,14687,13924,13686,13407,14105,13778,13444,1,0,2,5,3,4,1,5,3
+DE-B3832,A14,motorway,DEE0C,4261,both,yes,11.6775,51.72705,permanent counter,34837,36312,39484,33719,,,,,,0,2,0,2,3,1,5,1,4
+DE-B3914,A14,motorway,DEE0C,6829,both,yes,11.66398,51.99476,permanent counter,38006,38956,41452,35856,37187,39924,39503,38855,39616,6,5,8,7,4,9,9,5,9
+DE-B3915,A14,motorway,DEE0C,6341,both,yes,11.64334,52.02665,permanent counter,43039,44827,47347,41942,42753,45711,45428,44407,45140,9,4,6,0,7,8,7,7,5
+DE-B3860,A36,motorway,DEE0C,1795,both,yes,11.48149,51.78113,permanent counter,12629,,,,,,,,,0,1,0,0,0,0,0,0,2
+DE-B3824,B6,federal road,DEE0C,5506,both,yes,11.79711,51.79766,permanent counter,8256,7879,7936,7114,7130,7598,7664,7355,7290,1,1,1,2,1,0,1,3,0
+DE-B3890,B107,federal road,DEE0D,7174,both,yes,12.06099,52.76044,permanent counter,3075,3558,3667,2878,3207,3474,3508,,3528,1,1,4,0,2,0,1,1,2
+DE-B3821,B188,federal road,DEE0D,3384,both,yes,11.98082,52.56652,permanent counter,11904,11560,11807,10810,10912,11092,11431,11663,11882,2,5,0,2,1,0,2,0,1
+DE-B3888,B188,federal road,DEE0D,8232,both,yes,12.11457,52.55526,permanent counter,4303,3492,3620,3495,3381,3101,4306,4120,,3,3,2,1,2,1,4,3,1
+DE-B3829,B189,federal road,DEE0D,9394,both,yes,11.77746,52.72272,permanent counter,7683,8036,8426,7883,7694,7919,8119,8668,8491,6,7,3,2,5,5,6,8,3
+DE-B3844,B189,federal road,DEE0D,7536,both,yes,11.73328,52.82448,permanent counter,7360,7660,7993,7530,7476,7783,7988,8181,8404,6,0,0,3,4,4,5,3,7
+DE-B3830,B190,federal road,DEE0D,8045,both,yes,11.68554,52.89122,permanent counter,3448,3433,4004,3718,3876,3620,3828,3523,3909,1,3,2,2,2,0,1,3,2
+DE-B3804,A9,motorway,DEE0E,3705,both,yes,12.35498,51.86106,permanent counter,57576,56429,53578,49231,48701,54402,55855,,,5,7,2,3,7,1,6,5,10
+DE-B3891,B107,federal road,DEE0E,2538,both,yes,12.42903,51.74017,permanent counter,4931,4814,4211,4615,4590,4645,4558,4789,4955,0,1,0,1,0,1,2,2,1
+DE-B3899,B107,federal road,DEE0E,7264,both,yes,12.47146,51.99174,permanent counter,1797,1902,1413,1664,1870,1827,2010,,1804,1,2,2,5,3,0,5,2,4
+DE-B3847,B187,federal road,DEE0E,7283,both,yes,12.72299,51.85957,permanent counter,8972,8648,8435,8171,8271,8353,8414,8436,,8,7,7,4,5,5,6,10,5
+DE-B3814,B2,federal road,DEE0E,2413,both,yes,12.65216,51.86014,permanent counter,16776,16593,16613,15306,15093,15083,15348,16179,16197,0,3,3,1,1,3,2,3,2
+DE-B3898,B2,federal road,DEE0E,10151,both,yes,12.70999,51.93157,permanent counter,4590,4352,4437,3972,3648,3869,3800,4247,4262,4,9,1,13,6,6,2,5,5
+DE-B1141,B199,federal road,DEF01,366,both,yes,9.43823,54.75728,permanent counter,,,,,26059,28803,,,,1,1,0,1,1,0,0,0,0
+DE-B1150,B199,federal road,DEF01,1941,both,yes,9.49201,54.80341,permanent counter,18429,18704,18527,16792,17270,17200,17567,17112,17958,2,2,8,4,5,4,5,2,5
+DE-B1113,B200,federal road,DEF01,822,both,yes,9.42641,54.76454,permanent counter,,,,,,29136,,,,0,8,1,0,0,0,1,0,1
+DE-B1194,A215,motorway,DEF02,1698,both,yes,10.07522,54.31114,permanent counter,69508,69758,69563,62328,62493,65133,70317,70702,73435,4,3,6,2,1,6,2,1,4
+DE-B1111,B503,federal road,DEF02,788,both,yes,10.12156,54.36832,permanent counter,,,,,,34216,,,,5,1,2,3,3,1,6,6,1
+DE-B1112,B503,federal road,DEF02,762,both,yes,10.12177,54.36117,permanent counter,44334,45224,45545,41474,41401,43339,,,,0,0,2,0,1,2,5,1,1
+DE-B1108,A1,motorway,DEF03,2624,both,yes,10.67023,53.89168,permanent counter,64088,,,,,,,,73419,2,9,6,2,1,1,3,3,6
+DE-B1177,A23,motorway,DEF05,734,both,yes,9.04548,54.19251,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+DE-B1269,A23,motorway,DEF05,5033,both,no,9.2984,54.07272,,,,,,,,,,,4,4,2,0,3,4,3,1,5
+DE-B1270,A23,motorway,DEF05,4879,both,yes,9.25723,54.12231,,,,,,,,,,,2,5,2,3,5,4,3,3,6
+DE-B1117,B203,federal road,DEF05,6762,both,yes,8.941,54.15516,permanent counter,8067,8371,8175,7792,,,,,,3,3,4,7,4,3,6,3,3
+DE-B1125,B203,federal road,DEF05,1232,both,yes,9.14463,54.19775,permanent counter,7519,7608,7815,7326,,,,,,0,2,1,0,0,1,0,1,0
+DE-B1120,B5,federal road,DEF05,4287,both,yes,9.17803,53.92313,permanent counter,9444,9206,9978,,,,,,,2,0,1,0,1,0,1,0,2
+DE-B1178,B5,federal road,DEF05,2536,both,yes,9.07292,54.14834,permanent counter,10241,11976,12634,9831,9450,10364,,11357,,4,5,8,2,4,5,3,2,2
+DE-B1110,A24,motorway,DEF06,4905,both,yes,10.74174,53.535,permanent counter,38088,,,,32021,33602,34620,36439,35338,7,6,4,3,3,1,5,5,3
+DE-B1140,A25,motorway,DEF06,6176,both,yes,10.28883,53.46067,permanent counter,29951,30685,30509,,25099,26138,29702,30568,28007,7,6,6,3,2,5,1,1,5
+DE-B1138,B207,federal road,DEF06,1821,both,yes,10.29835,53.4872,permanent counter,,,,,,,11945,11820,11420,3,2,1,1,1,3,3,2,4
+DE-B1184,B207,federal road,DEF06,6207,both,yes,10.537,53.54449,permanent counter,8781,8810,8564,,8440,8506,8881,7088,7650,2,3,4,2,1,10,5,5,0
+DE-B1160,B208,federal road,DEF06,8675,both,yes,10.88501,53.69333,permanent counter,2368,2397,2416,2196,2196,2251,2407,2348,2256,3,2,3,2,6,3,6,4,4
+DE-B1161,B5,federal road,DEF06,7160,both,yes,10.59164,53.37521,permanent counter,8878,9050,,,6639,7409,,,,1,3,2,2,3,3,8,4,6
+DE-B1175,B202,federal road,DEF07,5457,both,yes,8.89698,54.3399,permanent counter,6510,6380,7432,6502,6787,6710,5739,,,2,3,1,3,6,4,1,0,5
+DE-B1132,B5,federal road,DEF07,5415,both,yes,9.04418,54.43794,permanent counter,15128,14840,15072,,13096,13659,11644,11335,11222,7,10,6,7,10,6,8,3,1
+DE-B1133,B5,federal road,DEF07,6804,both,yes,8.90864,54.8884,permanent counter,6091,6140,6264,4667,4204,5565,5861,5987,,8,9,2,3,4,3,7,7,3
+DE-B1152,B5,federal road,DEF07,1401,both,yes,8.9554,54.63009,permanent counter,12020,11745,11649,10305,10884,10880,,,,3,0,1,1,3,1,1,3,0
+DE-B1188,B5,federal road,DEF07,1631,both,yes,8.95576,54.31928,permanent counter,12263,,12936,10727,10848,11367,,,,2,2,1,2,0,0,1,2,0
+DE-B1105,A1,motorway,DEF08,5223,both,yes,10.78103,54.10379,permanent counter,27719,27842,,,26367,27706,28965,29493,29330,5,7,3,5,2,2,0,2,4
+DE-B1124,A1,motorway,DEF08,1262,both,yes,10.88208,54.29984,permanent counter,20907,20869,21652,18383,19655,20682,20598,20229,21313,0,0,0,0,0,1,2,0,1
+DE-B1174,B202,federal road,DEF08,8908,both,yes,10.73002,54.2972,permanent counter,5302,5381,,,5274,5425,5523,5409,5842,8,9,7,3,3,9,8,9,10
+DE-B1131,B207,federal road,DEF08,5730,both,yes,11.12933,54.42326,permanent counter,14649,,,,,,,,,6,5,2,2,3,8,5,2,4
+DE-B1151,B432,federal road,DEF08,6890,both,yes,10.65544,54.04217,permanent counter,7011,7433,7358,,6889,6991,7306,7067,6496,1,8,3,5,6,1,4,5,6
+DE-B1192,B501,federal road,DEF08,6538,both,yes,10.86354,54.11995,permanent counter,9797,9976,9862,9189,9375,9465,,,,2,2,4,2,1,4,2,4,1
+DE-B1149,B76,federal road,DEF08,5486,both,yes,10.66345,54.10651,permanent counter,,,,,,,,14729,15508,6,6,6,16,8,2,11,5,6
+DE-B1119,A23,motorway,DEF09,2236,both,yes,9.88156,53.62634,permanent counter,63706,66033,,,,,,73958,73034,8,3,2,7,2,3,8,8,4
+DE-B1144,B4,federal road,DEF09,4063,both,yes,9.90405,53.72018,permanent counter,11593,12661,11765,10103,9429,9224,,9835,9890,8,8,8,14,8,12,10,13,13
+DE-B1156,A21,motorway,DEF0A,4337,both,yes,10.21283,54.10258,permanent counter,,,,,16274,16905,16742,16749,16951,1,2,0,0,1,3,0,1,1
+DE-B1136,B202,federal road,DEF0A,3403,both,no,10.24868,54.27982,permanent counter,14378,,,,,,,,,2,2,4,4,1,3,5,4,2
+DE-B1181,B202,federal road,DEF0A,8831,both,yes,10.34757,54.28109,permanent counter,9401,9900,9143,9039,10360,,,,,11,11,9,6,4,9,5,7,9
+DE-B1265,B202,federal road,DEF0A,3403,both,yes,10.29659,54.27714,permanent counter,14073,11935,11874,11017,11411,8362,,,,2,2,4,4,1,3,5,4,2
+DE-B1266,B202,federal road,DEF0A,8831,both,no,10.31051,54.27852,permanent counter,10048,10437,,9796,10189,7466,,,,11,11,9,6,4,9,5,7,9
+DE-B1186,B430,federal road,DEF0A,9484,both,yes,10.04711,54.06981,permanent counter,7010,7009,7250,7599,6688,6566,,,,11,10,9,16,10,9,8,7,6
+DE-B1158,B502,federal road,DEF0A,1144,both,yes,10.20483,54.33331,permanent counter,22103,21927,22154,21451,23645,,,,,3,3,1,2,1,3,2,6,1
+DE-B1135,B76,federal road,DEF0A,1272,both,yes,10.24215,54.2823,,,,,,,,,,,4,2,0,1,1,1,0,4,1
+DE-B1162,A210,motorway,DEF0B,3048,both,yes,10.02985,54.30644,permanent counter,30572,,,,,,,,,5,0,4,3,1,0,3,0,1
+DE-B1262,A210,motorway,DEF0B,2162,both,yes,9.71892,54.29393,permanent counter,22208,22151,20694,19802,,21769,,,23526,2,1,1,1,2,2,2,1,0
+DE-B1104,A215,motorway,DEF0B,6418,both,yes,10.02716,54.25023,permanent counter,36542,37054,36215,32771,31418,32931,38326,39550,40726,4,7,5,5,4,6,0,6,2
+DE-B1163,A23,motorway,DEF0B,5033,both,yes,9.33572,54.06586,permanent counter,20989,21645,21661,19242,19525,20075,,20063,20042,4,4,2,0,3,4,3,1,5
+DE-B1106,A7,motorway,DEF0B,4317,both,yes,9.95588,54.1265,,,,,,,,,,,18,20,13,8,10,12,9,7,14
+DE-B1107,A7,motorway,DEF0B,4380,both,yes,9.64169,54.39955,permanent counter,44732,46040,,,,,,,,6,3,5,6,2,1,4,2,3
+DE-B1260,A7,motorway,DEF0B,2346,both,yes,9.76332,54.29265,permanent counter,39559,39477,40124,34344,37663,41987,42595,,,5,4,2,1,1,4,3,3,2
+DE-B1261,A7,motorway,DEF0B,4141,both,yes,9.74933,54.31165,permanent counter,52609,53219,54803,46663,49152,52981,53091,,,4,6,3,1,3,2,3,3,6
+DE-B1263,A7,motorway,DEF0B,2316,both,yes,9.68843,54.35342,permanent counter,44247,45563,46533,38506,42459,45477,,,,2,2,5,2,1,3,2,1,1
+DE-B1180,B202,federal road,DEF0B,5191,both,yes,9.50653,54.30052,permanent counter,6405,6285,6635,5676,,,6155,6090,,4,2,2,0,1,5,2,2,1
+DE-B1264,B202,federal road,DEF0B,1904,both,yes,9.68178,54.2833,permanent counter,21114,19972,18189,17145,19124,,18833,,22136,1,2,2,1,2,0,0,2,1
+DE-B1176,B203,federal road,DEF0B,6464,both,yes,9.81735,54.43797,permanent counter,9439,9530,9170,,,,,,,4,7,2,6,3,5,2,1,2
+DE-B1182,B203,federal road,DEF0B,1422,both,yes,9.82303,54.48892,permanent counter,14082,14409,,13370,13766,13684,14080,14194,14913,1,3,5,2,3,0,2,3,1
+DE-B1183,B203,federal road,DEF0B,8952,both,yes,9.44505,54.22289,permanent counter,5057,5336,,,,,,,,2,4,2,1,3,2,5,4,1
+DE-B1267,B203,federal road,DEF0B,1157,both,yes,9.69619,54.33423,permanent counter,12421,11504,12700,11285,11227,11404,11439,,10652,4,2,2,1,0,2,0,0,0
+DE-B1187,B430,federal road,DEF0B,1078,both,yes,9.65233,54.07909,permanent counter,7175,7055,7622,,,7005,,,,0,0,0,0,0,0,0,0,1
+DE-B1116,B76,federal road,DEF0B,2944,both,yes,10.02072,54.39237,,,,,,,,,,,1,2,0,0,0,0,1,0,1
+DE-B1179,B76,federal road,DEF0B,110,both,yes,9.80965,54.48524,permanent counter,12752,12051,14519,12938,16056,,,,,0,0,0,0,0,0,0,0,2
+DE-B1148,B77,federal road,DEF0B,121,both,yes,9.65107,54.07856,permanent counter,6576,6379,6372,,,6125,,,,0,0,0,0,0,0,0,1,0
+DE-B1191,B77,federal road,DEF0B,6228,both,yes,9.57537,54.34896,permanent counter,8609,8753,9120,8353,8372,8734,9850,,,5,5,2,2,4,2,5,7,3
+DE-B1109,A7,motorway,DEF0C,3392,both,yes,9.34415,54.77581,permanent counter,19818,,19910,15592,16211,20194,,,,3,3,3,1,0,3,2,1,1
+DE-B1171,A7,motorway,DEF0C,2960,both,yes,9.50378,54.50569,permanent counter,41284,,44182,35872,38233,43063,,,,3,1,3,1,3,2,2,0,1
+DE-B1189,A7,motorway,DEF0C,6634,both,yes,9.47014,54.54194,permanent counter,39007,39642,41673,33310,35773,40468,41800,41979,42493,3,10,5,1,5,5,3,5,2
+DE-B1127,B199,federal road,DEF0C,5380,both,yes,9.3201,54.7778,permanent counter,12753,13302,12831,11871,10931,11637,11647,12555,12211,4,4,6,5,3,6,8,5,6
+DE-B1134,B200,federal road,DEF0C,395,both,yes,9.41433,54.82697,permanent counter,11884,12154,11869,8095,,,,,,0,0,0,0,0,0,0,1,0
+DE-B1157,B200,federal road,DEF0C,1483,both,yes,9.42871,54.75252,permanent counter,,,,,25467,27887,,,,1,0,0,0,0,2,0,0,1
+DE-B1199,B200,federal road,DEF0C,805,both,yes,9.40945,54.83676,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+DE-B1166,A21,motorway,DEF0D,1823,both,yes,10.27722,53.93628,permanent counter,,,,,31435,35307,,,,1,1,2,0,3,2,1,0,2
+DE-B1173,A7,motorway,DEF0D,456,both,yes,9.92316,53.82129,permanent counter,,,,,,,,,69737,0,0,2,1,0,2,0,0,4
+DE-B1164,B206,federal road,DEF0D,825,both,yes,10.32605,53.92483,,,,,,,,,,,2,1,3,2,0,2,1,3,2
+DE-B1165,B206,federal road,DEF0D,1096,both,yes,10.28092,53.93506,permanent counter,,,,,,,,,26128,5,4,5,3,3,3,2,7,5
+DE-B1118,B432,federal road,DEF0D,6418,both,yes,10.06842,53.70863,permanent counter,16195,16361,16097,12407,15271,,,,,8,16,10,11,9,7,8,9,9
+DE-B1154,A23,motorway,DEF0E,3858,both,yes,9.51966,53.89374,,,,,,,,,,,5,2,7,0,3,2,5,4,5
+DE-B1268,A23,motorway,DEF0E,5751,both,yes,9.37491,54.05582,permanent counter,21428,22136,22133,19676,20101,20293,,20681,20558,2,4,1,3,3,2,2,6,4
+DE-B1145,B206,federal road,DEF0E,6152,both,yes,9.55503,53.9391,permanent counter,,,9900,9633,9702,9955,10262,10215,10238,5,8,7,10,4,4,4,5,6
+DE-B1197,B206,federal road,DEF0E,1312,both,yes,9.48611,53.93291,,,,,,,,,,,4,6,5,5,4,3,3,5,8
+DE-B1195,B5,federal road,DEF0E,252,both,yes,9.47598,53.93457,,,,,,,,,,,0,0,1,1,0,0,0,0,1
+DE-B1196,B5,federal road,DEF0E,173,both,yes,9.48175,53.93342,,,,,,,,,,,2,1,0,0,0,0,0,0,0
+DE-B1146,B77,federal road,DEF0E,7092,both,yes,9.55331,53.95177,permanent counter,6055,5911,5955,5499,5986,,,,,3,3,2,4,3,8,2,6,6
+DE-B1101,A1,motorway,DEF0F,4174,both,yes,10.4288,53.79184,permanent counter,63383,,,,,,,,69788,3,8,4,2,6,3,6,4,5
+DE-B1102,A1,motorway,DEF0F,1962,both,yes,10.18046,53.56328,permanent counter,84478,,90075,78291,83295,87083,87412,87282,87538,12,8,12,8,6,9,5,7,8
+DE-B1291,A1,motorway,DEF0F,4174,both,no,10.44901,53.80211,,,,,,,,,,,3,8,4,2,6,3,6,4,5
+DE-B1170,A20,motorway,DEF0F,3646,both,yes,10.60574,53.84402,permanent counter,,,,,49343,48071,47953,47631,50462,2,1,8,1,0,2,2,0,3
+DE-B1172,A24,motorway,DEF0F,3693,both,yes,10.21717,53.55776,permanent counter,57362,54480,56151,48104,46006,51560,54082,54985,54590,3,6,5,3,2,3,1,9,6
+DE-B1185,B404,federal road,DEF0F,3058,both,yes,10.39034,53.59216,,,,,,,,,,,1,2,0,1,0,1,1,1,0
+DE-B4701,B404,federal road,DEF0F,2106,both,yes,10.35782,53.70711,permanent counter,17345,,12145,13045,15774,,,,16465,1,0,1,0,0,1,0,2,0
+DE-B1190,B75,federal road,DEF0F,2096,both,yes,10.27378,53.77665,permanent counter,12238,12583,12465,11274,11824,11138,11780,10965,11970,7,3,7,2,3,5,0,1,1
+DE-B4352,A4,motorway,DEG01,3178,both,yes,10.96948,50.89767,permanent counter,59972,59390,58775,50514,49732,52186,,,,,,2,4,3,6,5,4,1
+DE-B4337,A71,motorway,DEG01,2796,both,yes,11.00362,51.03289,permanent counter,,,,,28103,26761,28303,28360,28402,,,3,3,1,3,2,5,0
+DE-B4341,A71,motorway,DEG01,4643,both,yes,10.94566,50.90154,permanent counter,29577,29764,30337,26222,26947,27582,28650,27958,28562,,,3,5,0,2,1,2,2
+DE-B4408,B7,federal road,DEG01,2625,both,yes,11.09025,50.98357,permanent counter,22486,23159,23131,22422,22570,22876,23044,23274,23609,,,2,4,2,1,3,1,0
+DE-B4361,A4,motorway,DEG02,1111,both,yes,12.14705,50.88904,permanent counter,,,,,,,,34401,34352,,,0,0,1,0,1,0,0
+DE-B4367,A4,motorway,DEG03,1690,both,yes,11.60881,50.87968,permanent counter,,,,,52471,54710,57410,59797,61110,,,2,0,2,5,1,7,1
+DE-B4302,A4,motorway,DEG05,3873,both,yes,11.30388,50.94325,permanent counter,60338,60916,59963,49259,49380,53149,55724,56729,57037,,,5,4,4,11,4,10,6
+DE-B4415,B7,federal road,DEG05,4029,both,yes,11.27201,50.97181,permanent counter,14104,15692,,14987,14877,15022,15152,15343,,,,3,8,1,5,7,5,4
+DE-B4372,A38,motorway,DEG06,4775,both,yes,10.38485,51.39864,permanent counter,24196,24200,23578,20291,21291,22411,21893,21110,21943,,,3,3,3,5,6,3,2
+DE-B4377,A38,motorway,DEG06,7088,both,yes,10.46963,51.41203,permanent counter,,,,,20160,21209,20565,19734,20502,,,4,0,2,6,1,5,4
+DE-B4402,B247,federal road,DEG06,2569,both,yes,10.32785,51.32712,permanent counter,8508,6985,7998,7642,7970,7483,8382,8451,8449,,,0,0,0,0,1,0,0
+DE-B4442,B247,federal road,DEG06,5665,both,yes,10.3151,51.45208,permanent counter,6594,6533,3200,6040,6590,6098,6405,6164,6105,,,0,0,4,1,1,1,1
+DE-B4444,B80,federal road,DEG06,3930,both,yes,9.99302,51.3805,permanent counter,5211,5184,5085,5747,6637,4075,5494,4523,4165,,,0,2,4,0,0,0,1
+DE-B4373,A38,motorway,DEG07,8346,both,yes,10.68675,51.46143,permanent counter,,,,,21787,22583,22195,,,,,2,3,6,3,3,4,4
+DE-B4375,A38,motorway,DEG07,4965,both,yes,10.87903,51.47592,permanent counter,,,,,23494,24163,23438,22906,24235,,,1,3,0,2,1,2,9
+DE-B4376,A38,motorway,DEG07,1724,both,yes,10.74306,51.48906,permanent counter,,,,,24609,27891,27738,26826,27707,,,3,0,1,0,4,2,1
+DE-B4407,B176,federal road,DEG09,5076,both,yes,10.70217,51.0947,permanent counter,10713,10413,10740,9675,9729,9625,10388,10827,10162,,,2,2,7,7,5,4,4
+DE-B4432,B249,federal road,DEG09,5631,both,yes,10.25026,51.18287,permanent counter,2530,2661,2728,2566,2681,2591,2669,2753,2798,,,2,0,1,2,0,2,0
+DE-B4340,A71,motorway,DEG0A,7298,both,yes,11.21381,51.27082,permanent counter,14244,14880,16370,14594,15926,16121,16267,15342,14410,,,0,4,2,1,0,4,5
+DE-B4347,A71,motorway,DEG0A,2780,both,yes,11.28008,51.38693,permanent counter,,,,,14954,15555,15719,15060,14430,,,0,0,2,1,1,1,2
+DE-B4349,A71,motorway,DEG0A,6014,both,yes,11.2596,51.34261,permanent counter,,,,,14799,15059,15188,14288,,,,2,1,1,2,0,4,3
+DE-B4421,B4,federal road,DEG0A,7606,both,yes,10.80936,51.41111,permanent counter,7933,8101,7629,6810,7131,7645,7443,7596,8147,,,3,0,4,2,1,6,0
+DE-B4422,B85,federal road,DEG0A,8742,both,yes,11.07608,51.39352,permanent counter,905,958,960,870,769,806,784,782,778,,,15,11,13,18,15,16,19
+DE-B4301,A4,motorway,DEG0C,4949,both,yes,10.7257,50.90148,permanent counter,50217,50732,49747,42836,43477,44548,45617,45638,44613,,,5,9,3,4,6,9,6
+DE-B4307,A4,motorway,DEG0C,5688,both,yes,10.54056,50.92026,permanent counter,,,,,38933,40103,41467,43384,40962,,,4,5,7,11,3,9,4
+DE-B4308,A4,motorway,DEG0C,3524,both,yes,10.58112,50.91522,permanent counter,,,,,42547,43677,44912,,,,,3,4,2,1,4,5,4
+DE-B4309,A4,motorway,DEG0C,5226,both,yes,10.83333,50.87682,permanent counter,,,,,47793,49894,,,50264,,,2,3,2,6,5,3,3
+DE-B4410,B176,federal road,DEG0C,6998,both,yes,10.86683,51.07728,permanent counter,11954,10993,11712,11029,10581,10674,11296,11391,11158,,,8,4,4,7,11,5,6
+DE-B4416,B247,federal road,DEG0C,2338,both,yes,10.68733,50.99918,permanent counter,6387,6993,6979,6050,5970,5978,5915,5790,5999,,,0,0,0,3,3,2,1
+DE-B4412,B7,federal road,DEG0C,9255,both,yes,10.87718,50.94748,permanent counter,8536,8986,8925,6724,7357,6163,6637,7664,7895,,,4,3,5,3,4,4,4
+DE-B4335,A71,motorway,DEG0D,2544,both,yes,11.16238,51.12622,permanent counter,,,,,19001,18934,18904,18204,18013,,,0,2,1,2,0,1,4
+DE-B4423,B176,federal road,DEG0D,8074,both,yes,11.27823,51.19639,permanent counter,3689,3607,3625,3459,3415,3448,3386,3355,3466,,,4,2,1,1,0,2,2
+DE-B4414,B4,federal road,DEG0D,3805,both,yes,10.92909,51.09833,permanent counter,10915,12140,,,10277,10655,11006,11618,11832,,,3,1,3,4,6,6,7
+DE-B4426,B85,federal road,DEG0D,2316,both,yes,11.23762,51.19527,permanent counter,3254,3712,3021,3023,3425,3210,3221,3605,3173,,,1,3,0,0,0,0,2
+DE-B4383,A73,motorway,DEG0E,4782,both,yes,10.77277,50.51416,permanent counter,,,,,,11405,12120,11849,12374,,,1,1,0,1,0,4,2
+DE-B4384,A73,motorway,DEG0E,3864,both,yes,10.8918,50.41884,permanent counter,,,,,10657,11419,12006,11815,12438,,,2,2,1,0,5,2,0
+DE-B4354,A4,motorway,DEG0G,3075,both,yes,11.14151,50.92765,permanent counter,,,,,45426,47151,49176,49877,48563,,,3,4,5,8,7,8,7
+DE-B4355,A4,motorway,DEG0G,748,both,yes,11.19564,50.94889,permanent counter,,,,,54010,55226,57782,58554,56794,,,0,0,1,0,1,1,1
+DE-B4425,B87,federal road,DEG0G,8253,both,yes,11.53724,51.08267,permanent counter,5266,5203,5236,5073,4764,4807,5644,4667,4259,,,1,1,1,0,2,0,1
+DE-B4304,A4,motorway,DEG0J,858,both,yes,11.8394,50.87948,permanent counter,,,,,,55564,,,,,,0,1,0,0,0,0,0
+DE-B4305,A4,motorway,DEG0J,1906,both,yes,11.8571,50.8816,permanent counter,,,,,,36462,38164,,,,,1,0,3,2,1,2,1
+DE-B4357,A4,motorway,DEG0J,3987,both,yes,11.71124,50.87481,permanent counter,,,,,51736,54116,57046,58744,57614,,,1,5,1,5,5,6,5
+DE-B4358,A4,motorway,DEG0J,4733,both,yes,11.88273,50.89272,permanent counter,,,,,35724,35642,37411,38005,38705,,,3,6,6,3,2,5,5
+DE-B4366,A4,motorway,DEG0J,6607,both,yes,11.55915,50.87513,permanent counter,59176,58474,59032,50439,50785,52922,55629,56627,55525,,,5,8,5,6,5,3,2
+DE-B4320,A9,motorway,DEG0J,5505,both,yes,11.8393,50.92451,permanent counter,66482,67240,65608,55966,56886,61764,64595,64291,65075,,,12,1,7,3,10,6,6
+DE-B4321,A9,motorway,DEG0J,2386,both,yes,11.84754,50.87571,permanent counter,,,,,,49788,,,,,,2,0,0,2,3,2,3
+DE-B4322,A9,motorway,DEG0J,2744,both,yes,11.84522,50.8893,permanent counter,,,,,,62038,,,,,,3,3,4,2,8,6,5
+DE-B4324,A9,motorway,DEG0J,7472,both,yes,11.90858,50.98889,permanent counter,,,,,,,61724,62899,63494,,,5,5,7,7,8,4,5
+DE-B4325,A9,motorway,DEG0J,6818,both,yes,11.88016,50.82814,permanent counter,,,,,46368,49598,51699,50381,51086,,,6,1,0,5,3,5,4
+DE-B4471,B88,federal road,DEG0J,2157,both,yes,11.59491,50.84104,,,,,,,,,,,,,0,0,0,1,0,1,0
+DE-B4323,A9,motorway,DEG0K,1590,both,yes,11.79356,50.54965,permanent counter,43780,43926,43623,,,41066,42552,42170,42262,,,2,1,2,5,4,3,4
+DE-B4326,A9,motorway,DEG0K,6864,both,yes,11.81996,50.6667,permanent counter,,44517,43724,36335,38398,41564,42777,42520,42556,,,4,5,6,5,8,12,14
+DE-B4327,A9,motorway,DEG0K,1987,both,yes,11.80337,50.44025,permanent counter,,,,,35906,39335,40701,,40238,,,1,2,0,2,1,2,4
+DE-B4473,B2,federal road,DEG0L,744,both,yes,11.96164,50.78581,permanent counter,8373,8661,8891,8070,8153,8493,8318,8171,8427,,,0,0,1,0,0,1,0
+DE-B4476,B92,federal road,DEG0L,7389,both,yes,12.11076,50.71792,permanent counter,6606,6258,6340,5734,5164,5624,5671,5635,5680,,,6,7,5,6,5,8,7
+DE-B4472,B94,federal road,DEG0L,5510,both,yes,11.94471,50.63084,permanent counter,4431,4463,4587,4249,3956,4178,4124,4100,4168,,,0,0,0,1,1,0,1
+DE-B4303,A4,motorway,DEG0M,4799,both,yes,12.21994,50.87192,permanent counter,38887,39565,,,32272,33452,34935,35880,35712,,,1,1,4,5,3,6,4
+DE-B4474,B93,federal road,DEG0M,3798,both,yes,12.42449,50.94551,permanent counter,7681,4959,6169,6531,6419,7016,7834,7623,,,,1,0,0,3,0,3,1
+DE-B4311,A71,motorway,DEG0Q,6651,both,yes,10.47621,50.53329,permanent counter,,,,,12641,13112,13730,14076,13804,,,2,1,1,2,2,1,3
+DE-B4330,A71,motorway,DEG0Q,2648,both,yes,10.6891,50.66911,permanent counter,23942,23395,22079,19509,20418,21467,22383,22265,22591,,,1,2,0,0,0,0,0
+DE-B4331,A71,motorway,DEG0Q,2246,both,yes,10.69064,50.65078,permanent counter,25830,,27112,22343,22474,23671,25555,24845,25118,,,0,1,1,0,0,3,0
+DE-B4333,A71,motorway,DEG0Q,4328,both,yes,10.67909,50.6372,permanent counter,23704,23416,,20247,20530,21312,22515,22301,22897,,,0,0,0,3,1,3,1
+DE-B4334,A71,motorway,DEG0Q,6328,both,yes,10.44939,50.51186,permanent counter,13752,14167,13727,11738,12034,12499,13201,,,,,1,1,4,1,1,1,4
+DE-B4463,B19,federal road,DEG0Q,1118,both,yes,10.38894,50.61877,permanent counter,10099,10512,10675,9787,9925,9873,9992,9953,10152,,,2,1,1,3,1,1,0
+DE-B4306,A4,motorway,DEG0R,2679,both,yes,10.22544,51.01071,permanent counter,,,,,37771,37834,39649,40033,37836,,,1,2,3,2,2,5,2
+DE-B4363,A4,motorway,DEG0R,4200,both,yes,10.27312,51.00594,permanent counter,,,,,35434,36459,37813,38241,37753,,,3,4,4,1,7,6,5
+DE-B4364,A4,motorway,DEG0R,6386,both,yes,10.48125,50.98103,permanent counter,,,,,39444,40628,41970,42567,41139,,,9,4,1,7,7,10,4
+DE-B6880,A4,motorway,DEG0R,1384,both,yes,10.20111,51.00743,permanent counter,37598,43507,43217,36601,,,,,,,,5,2,3,1,3,1,1
+DE-B4434,B19,federal road,DEG0R,7762,both,yes,10.31884,50.93169,permanent counter,5661,5616,5629,5146,,,,5860,,,,18,7,7,12,9,10,9
+DE-B4464,B285,federal road,DEG0R,5303,both,yes,10.12274,50.67622,permanent counter,5226,5204,5076,4741,4595,4649,4717,4733,4754,,,3,0,0,3,0,2,4
+DE-B4461,B62,federal road,DEG0R,3939,both,yes,10.05394,50.83389,permanent counter,9769,9673,7484,7847,8988,9094,9445,9596,9570,,,2,3,4,2,0,1,3
+DE-B4462,B62,federal road,DEG0R,1963,both,yes,10.27355,50.79656,permanent counter,14159,13398,13541,12636,,12745,13178,13160,13205,,,5,2,2,1,3,2,3
+DE-B4433,B84,federal road,DEG0R,4318,both,yes,10.20867,50.91662,permanent counter,4252,4207,4138,3576,3266,,3850,3616,3512,,,1,1,1,4,0,2,2
+DE-B4431,B88,federal road,DEG0R,1672,both,yes,10.38265,50.96089,permanent counter,7445,7494,7097,6541,6447,6515,,,,,,4,2,3,6,5,4,8
+DE-B4465,B88,federal road,DEG0R,4092,both,yes,10.39228,50.93146,permanent counter,8432,8507,7982,7679,7695,7881,8362,8188,7934,,,4,3,2,1,6,4,7
+DE-B4345,A71,motorway,DEG0S,4328,both,no,10.65714,50.61584,permanent counter,23447,22991,22607,,,,,,,,,0,0,0,3,1,3,1
+DE-B4346,A71,motorway,DEG0S,5196,both,yes,10.63774,50.60917,permanent counter,18000,18083,18077,15534,15680,16046,16793,16690,16939,,,2,1,2,1,4,1,3
+DE-B4382,A73,motorway,DEG0S,2953,both,yes,10.64424,50.6028,permanent counter,14644,14334,14139,12027,11589,11986,12713,12881,13406,,,1,0,0,1,1,2,0
+DE-B4351,A4,motorway,DEG0T,1127,both,yes,10.94428,50.89249,permanent counter,59907,59626,59634,51010,51609,54132,,,,,,2,0,1,5,1,0,3
+DE-B4353,A4,motorway,DEG0T,449,both,yes,11.07222,50.91061,permanent counter,,,,,44498,46420,48360,48609,47999,,,0,0,0,0,1,2,0
+DE-B4300,A71,motorway,DEG0T,2854,both,yes,10.87859,50.71438,permanent counter,,,,,22574,23938,25097,25501,25723,,,0,1,2,1,3,2,0
+DE-B4332,A71,motorway,DEG0T,3897,both,yes,11.00421,50.77507,permanent counter,,,,,27774,29445,30926,31214,31822,,,5,3,5,3,2,3,5
+DE-B4342,A71,motorway,DEG0T,5526,both,yes,10.97004,50.89234,permanent counter,32122,32356,31567,27997,27948,28705,29687,29279,30233,,,2,4,3,0,2,6,6
+DE-B4343,A71,motorway,DEG0T,348,both,yes,11.01035,50.8368,permanent counter,,,,,29221,29695,30731,30913,31709,,,1,0,0,0,0,0,1
+DE-B4344,A71,motorway,DEG0T,4861,both,yes,10.90866,50.71301,permanent counter,,,,,20318,21504,22513,22858,23015,,,1,4,5,3,2,1,3
+DE-B4475,B281,federal road,DEG0U,10011,both,yes,11.49112,50.66442,permanent counter,8590,8545,9065,8381,8212,8219,7837,8266,9058,,,11,9,6,9,1,12,5
+DE-B4417,B88,federal road,DEG0U,8440,both,yes,11.23353,50.693,permanent counter,5532,4833,5616,5323,4977,4876,4967,4875,4981,,,8,15,4,7,6,7,7
+DE-B4455,B281,federal road,DEG0V,6235,both,yes,11.08665,50.47635,permanent counter,3721,3406,3373,3745,3503,3482,3580,3608,3435,,,4,2,2,2,0,1,1
+DE-B4400,B4,federal road,DEG0V,784,both,yes,11.16457,50.32581,permanent counter,9097,9392,9524,8957,8695,9248,9039,9129,8689,,,1,0,0,1,1,0,1
+DE-B4454,B89,federal road,DEG0V,8250,both,yes,10.97407,50.40984,permanent counter,2645,2772,2737,2480,2482,2650,2580,2574,1598,,,1,2,5,3,1,2,2
+DE-B4456,B89,federal road,DEG0V,2346,both,yes,11.24348,50.31094,permanent counter,4848,5124,5350,4170,4400,3759,4238,4409,4316,,,1,1,0,1,0,1,4

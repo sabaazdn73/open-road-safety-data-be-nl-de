@@ -1,0 +1,6 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,condition_mark,class_2020,class_2022,class_2026,last_inspection,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat,streets
+BR-BE-005562,,BE310,Huldenberg,,,,,,,,,,,,,,0,0,4.6432,50.79757,Leuvensebaan
+BR-BE-005563,,BE310,Overijse,A4,,,,,,,,,,,,,4,0,4.54453,50.74338,
+BR-BE-005564,,BE310,Overijse,,,,,,,,,,,,,,0,0,4.5929,50.76178,Schaatbroekstraat
+BR-BE-005565,,BE310,Halle,R0,,,,,,,,,,,,,4,0,4.2924,50.69485,Veertig Bunder
+BR-BE-005566,,BE310,,,,,,,,,,,,,,,0,0,4.48124,50.75229,

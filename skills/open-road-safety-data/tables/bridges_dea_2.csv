@@ -1,0 +1,1370 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-026633,Wesel-Datteln-Kanal,DEA1F,Friedrichsfeld,B8,waterway,1993,59.2,14.0,steel,,2.3,2023,I,1,0,7,6.65186,51.63275
+BR-DE-026634,Radweg Fort Blücher,DEA1F,Wesel,,G+R,1994,3.3,15.6,reinforced concrete,,2.5,2023,II,1,0,7,6.57739,51.63871
+BR-DE-026635,Wirtschaftsweg Meerfeld,DEA1F,Büderich,,B 58,2012,27.2,4.5,prestressed concrete,,2.0,2023,I,0,0,7,6.5631,51.62086
+BR-DE-026636,Breite Wardtley,DEA1F,Büderich,B58,,2011,8.4,11.6,reinforced concrete,,2.0,2022,I,0,0,7,6.56278,51.63169
+BR-DE-026637,Gindericher Straße,DEA1F,Büderich,,B 58,2011,28.3,12.2,prestressed concrete,restriction for heavy traffic,1.2,2022,I,0,0,7,6.56417,51.63398
+BR-DE-026638,Perricher Weg,DEA1F,Büderich,,B 58,2011,27.9,7.5,prestressed concrete,restriction for heavy traffic,2.2,2022,I,1,0,7,6.58146,51.63878
+BR-DE-026639,Stahlsweg/Überbau Nord,DEA1F,Wesel,B58,G,2006,6.3,11.8,reinforced concrete,restriction for heavy traffic,2.0,2023,I,1,0,7,6.59502,51.64454
+BR-DE-026640,Niederrhein-Brücke Wesel/linksrheinische Vorlandbrücke,DEA1F,Wesel,B58,,2009,396.1,27.5,prestressed concrete,restriction for heavy traffic,1.8,2020,I,1,0,7,6.5996,51.64498
+BR-DE-026641,Niederrhein-Brücke Wesel/Strombrücke,DEA1F,Wesel,B58,waterway,2009,376.4,27.5,steel,restriction for heavy traffic,2.0,2020,I,12,0,7,6.60485,51.64548
+BR-DE-026642,W-N-Rampe AS Wesel,DEA1F,Wesel,B58,B 58 (Ast),2011,16.7,10.4,prestressed concrete,restriction for heavy traffic,1.9,2022,I,4,0,7,6.61029,51.64589
+BR-DE-026643,Dinslakener Landstraße,DEA1F,Wesel,B8,B 58,2024,39.6,26.4,reinforced concrete,,2.0,,,3,0,7,6.63115,51.64735
+BR-DE-026644,Mommbach,DEA1F,Voerde,B8,,1963,2.2,17.1,reinforced concrete,,2.0,2025,II,19,0,7,6.70366,51.6037
+BR-DE-026645,Langeforthsbach,DEA1F,Drevenack,B58,,1981,2.2,15.2,reinforced concrete,,2.7,2023,II,1,0,7,6.78564,51.67762
+BR-DE-026646,Dellbachbrücke,DEA1F,Drevenack,B58,,1850,4.4,16.9,stone,,2.3,2023,III,0,0,7,6.80676,51.68028
+BR-DE-026647,Kolkbachbrücke,DEA1F,Schermbeck,B58,,1981,2.2,17.7,reinforced concrete,,2.0,2023,II,3,0,7,6.817,51.68055
+BR-DE-026648,Unterführung B 70,DEA1F,Wesel,A3,B 70,1962,21.2,15.0,reinforced concrete,,2.0,2025,IV,2,0,7,6.66651,51.69794
+BR-DE-026649,Isselbrücke bei Wesel,DEA1F,Wesel,A3,,1964,36.7,15.0,reinforced concrete,,2.1,2021,III,0,0,7,6.67626,51.69049
+BR-DE-026650,Alte Raesfelder Straße,DEA1F,"Obrighoven, zu Wesel",,A 3,1963,35.2,6.0,prestressed concrete,restriction for heavy traffic,2.5,2020,V,0,0,7,6.68505,51.68671
+BR-DE-026651,Apteikersteg (alt: Apothekersteg),DEA1F,Wesel,,A 3,1963,35.6,6.0,prestressed concrete,,2.2,2020,V,1,0,7,6.7007,51.68196
+BR-DE-026652,Weseler Weg,DEA1F,Wesel-Wittenberg,,A 3,1963,34.6,6.6,prestressed concrete,,2.7,2021,V,0,0,7,6.71187,51.67453
+BR-DE-026653,"(DB und) Wirtschaftsweg/(DB und) Wirtschaftsweg, FR Arnheim",DEA1F,Wesel-Drevenack,A3,WiWeg.,1959,21.8,15.0,reinforced concrete,,2.2,2025,IV,2,0,7,6.72387,51.66311
+BR-DE-026654,Schwarzensteiner Weg,DEA1F,Drevenack,,A 3,1958,31.7,6.7,prestressed concrete,restriction for heavy traffic,2.8,2021,V,1,0,7,6.73299,51.65444
+BR-DE-026655,Lippe und Wesel-Datteln-Kanal,DEA1F,Hünxe,A3,G+R,1960,342.2,30.0,prestressed concrete,,3.3,2020,IV,2,0,7,6.7399,51.64584
+BR-DE-026656,AS Hünxe (7),DEA1F,Hünxe,A3,L 463,1958,16.2,15.0,reinforced concrete,,2.2,2025,IV,8,0,7,6.74253,51.64167
+BR-DE-026657,Wilhelmstraße,DEA1F,Hünxe,,A 3,1959,49.8,2.2,prestressed concrete,,2.3,2024,V,1,0,7,6.74941,51.63159
+BR-DE-026658,Dinslakener Straße,DEA1F,Hünxe,A3,L 1,1959,20.4,15.0,prestressed concrete,,3.2,2025,IV,3,0,7,6.75679,51.62532
+BR-DE-026659,Lanter,DEA1F,Hünxe-Bruckhausen,,A 3,1959,31.6,6.2,prestressed concrete,,2.3,2020,V,10,1,7,6.76657,51.61768
+BR-DE-026660,Feldweg Hünxe,DEA1F,Hünxe-Bruckhausen,A3,Forstw.,1959,5.3,15.0,reinforced concrete,,2.4,2025,I,3,0,7,6.771,51.6142
+BR-DE-026661,Mühlenbach,DEA1F,Hünxe-Bruckhausen,A3,,1958,4.2,46.0,reinforced concrete,,2.0,2019,III,1,0,7,6.77177,51.61361
+BR-DE-026662,Bergschlagweg,DEA1F,Hünxe-Bruckhausen,,A 3,1958,31.6,8.0,prestressed concrete,,2.0,2020,V,5,0,7,6.77877,51.60771
+BR-DE-026663,Waldweg,DEA1F,Hünxe-Bruckhausen,A3,WiWeg.,1942,5.9,15.0,reinforced concrete,,2.7,2025,III,1,1,7,6.78186,51.6015
+BR-DE-026664,AS Wesel (6),DEA1F,Wesel,A3,B 58,2007,21.0,15.4,prestressed concrete,restriction for heavy traffic,2.6,2024,I,6,0,7,6.71936,51.66737
+BR-DE-026665,Feldmarkweg,DEA1F,Schermbeck,,B 58,1974,16.1,10.2,prestressed concrete,,2.2,2021,III,0,0,7,6.85466,51.68401
+BR-DE-026666,Mühlenbach,DEA1F,Schermbeck,B58,,1975,4.9,32.7,reinforced concrete,,1.1,2024,II,2,0,7,6.86065,51.6838
+BR-DE-026667,Mühlenbach im Auffahrtsarm,DEA1F,Schermbeck,B58,,1975,5.0,22.5,reinforced concrete,,1.8,2024,II,0,0,7,6.86062,51.68277
+BR-DE-026668,Unterführung der Maassenstraße,DEA1F,Schermbeck,B58,G,1974,20.4,15.5,prestressed concrete,,2.3,2021,II,2,0,7,6.86367,51.68374
+BR-DE-026669,Landwehr-Straße,DEA1F,Schermbeck,B58,G,1974,14.5,15.5,reinforced concrete,,2.2,2021,II,1,0,7,6.87522,51.68566
+BR-DE-026670,Überführung der L 607,DEA1F,Schermbeck,L607,B 58,1974,27.0,14.8,prestressed concrete,,2.1,2021,II,1,0,7,6.88617,51.69293
+BR-DE-026671,Achterhoeker Weg,DEA1F,Sonsbeck,,A 57,1978,53.2,6.0,prestressed concrete,,2.3,2019,III,1,0,7,6.3626,51.59733
+BR-DE-026672,Fuß- und Radweg,DEA1F,Sonsbeck,,A 57,1980,44.4,2.4,prestressed concrete,,2.0,2021,,1,0,7,6.37405,51.59099
+BR-DE-026673,Überführung L 480,DEA1F,Sonsbeck,L480,A 57,1979,51.8,12.8,prestressed concrete,,2.4,2021,II,1,0,7,6.38587,51.58633
+BR-DE-026674,Grunewaldweg,DEA1F,Sonsbeck,A57,G,1979,9.5,14.8,reinforced concrete,,1.8,2022,III,0,0,7,6.39594,51.5832
+BR-DE-026675,Hamber Straße (K 20),DEA1F,Sonsbeck,A57,K 20,1979,20.9,14.8,prestressed concrete,,2.1,2022,IV,0,0,7,6.40698,51.58
+BR-DE-026676,Waldweg,DEA1F,Sonsbeck-Hamb,A57,WiWeg.,1979,6.3,14.8,reinforced concrete,,1.9,2022,III,1,0,7,6.41991,51.57682
+BR-DE-026677,Metzekathweg,DEA1F,Sonsbeck-Hamb,A57,G,1979,7.9,14.8,reinforced concrete,,2.2,2022,III,0,0,7,6.43061,51.5744
+BR-DE-026678,Waldweg,DEA1F,Alpen-Bönninghardt,A57,WiWeg.,1979,7.7,14.8,reinforced concrete,,1.2,2022,III,0,0,7,6.43932,51.57243
+BR-DE-026679,Xantener Straße,DEA1F,Alpen,L491,A 57,1979,52.9,12.8,prestressed concrete,,2.9,2021,II,2,0,7,6.49647,51.56399
+BR-DE-026680,DB Moers-Xanten,DEA1F,Alpen,B58,WiWeg.,1978,15.0,12.0,reinforced concrete,,1.8,2020,II,0,0,7,6.52684,51.57696
+BR-DE-026681,Dahlackerweg,DEA1F,Alpen,B58,G,1978,7.8,12.0,reinforced concrete,,1.8,2025,II,1,0,7,6.51394,51.56888
+BR-DE-026682,Alp^sche Ley Süd,DEA1F,Alpen,B58,,1977,6.5,15.4,reinforced concrete,,1.7,2023,II,0,0,7,6.52413,51.5728
+BR-DE-026683,Beekfeldweg,DEA1F,Alpen,B58,G,1978,8.0,12.0,reinforced concrete,,1.4,2025,II,0,0,7,6.52618,51.57548
+BR-DE-026684,Alp^sche Ley Nord,DEA1F,Alpen,B58,,1977,6.8,16.9,reinforced concrete,,1.1,2023,II,9,0,7,6.52847,51.58451
+BR-DE-026685,Bendenstraße,DEA1F,Kamp-Lintfort,A57,WiWeg.,1975,7.6,14.7,reinforced concrete,,1.9,2023,V,2,0,7,6.57838,51.50342
+BR-DE-026686,Fossa Eugeniana,DEA1F,Rheinberg,B510,,1985,93.8,14.5,prestressed concrete,,2.5,2021,I,0,0,7,6.57038,51.52933
+BR-DE-026687,AS Asdonkshof (7a),DEA1F,Kamp-Lintfort,K33,A 57,1997,47.4,16.8,prestressed concrete,,2.4,2022,I,2,0,7,6.58477,51.51312
+BR-DE-026688,Talweg,DEA1F,Alpen,,A 57,1984,45.4,4.5,prestressed concrete,,2.0,2021,III,3,0,7,6.50445,51.56291
+BR-DE-026689,Leichenweg,DEA1F,Alpen,,A 57,1984,70.0,6.0,prestressed concrete,,2.1,2021,I,3,0,7,6.51272,51.56148
+BR-DE-026690,Bergweg,DEA1F,Alpen,A57,WiWeg.,1984,8.9,14.7,reinforced concrete,,2.2,2020,II,2,0,7,6.51966,51.56001
+BR-DE-026691,Lintforter Straße,DEA1F,Alpen,K23,A 57,1982,41.3,12.8,prestressed concrete,,2.2,2019,II,1,0,7,6.53012,51.55732
+BR-DE-026692,Alpsche Ley,DEA1F,Alpen,A57,,1983,5.2,33.5,reinforced concrete,,2.8,2020,II,0,0,7,6.53362,51.55628
+BR-DE-026693,Heideckhofweg,DEA1F,Millingen,A57,WiWeg.,1983,7.2,14.7,reinforced concrete,,2.0,2025,II,0,0,7,6.5427,51.55348
+BR-DE-026694,Saalhoffer Straße,DEA1F,Rheinberg-Millingen,A57,K 14,1983,15.3,14.8,reinforced concrete,,2.2,2019,II,1,0,7,6.55107,51.55075
+BR-DE-026695,Heydecker Straße,DEA1F,Rheinberg-Millingen,A57,WiWeg.,1982,15.4,14.7,reinforced concrete,,2.2,2023,III,1,0,7,6.55541,51.54898
+BR-DE-026696,Alpsrayer Straße,DEA1F,Rheinberg,,A 57,1983,44.1,14.2,prestressed concrete,,2.5,2019,II,8,0,7,6.56756,51.54161
+BR-DE-026697,Berkevoortshofstraße,DEA1F,Rheinberg,A57,WiWeg.,1983,7.9,14.8,reinforced concrete,,2.5,2025,III,2,0,7,6.57172,51.53804
+BR-DE-026698,Straße und Fossa Eugeniana,DEA1F,Rheinberg,A57,G,1984,54.8,14.5,prestressed concrete,,2.3,2020,III,0,0,7,6.57714,51.53324
+BR-DE-026699,AS Rheinberg (7),DEA1F,Rheinberg,A57,B 510,1983,18.4,17.0,reinforced concrete,,2.5,2019,II,2,0,7,6.57906,51.53154
+BR-DE-026700,Kohlenhucker Weg und Zechenbahn,DEA1F,Rheinberg,A57,G,1984,18.2,16.8,reinforced concrete,,2.0,2025,II,2,0,7,6.58159,51.52895
+BR-DE-026701,Emscherbrücke,DEA1F,Dinslaken,B8,,1944,32.0,18.1,composite steel and concrete,,1.8,2024,II,11,0,7,6.72922,51.55127
+BR-DE-026702,Rotbach,DEA1F,Dinslaken,B8,,1968,7.7,16.0,reinforced concrete,,1.9,2023,II,3,0,7,6.7255,51.56375
+BR-DE-026703,Fußwegbrücke,DEA1F,Hiesfeld,,B 8,1966,39.6,2.6,prestressed concrete,,1.8,2025,,2,0,7,6.77832,51.54985
+BR-DE-026704,AS Dinslaken-Nord (8),DEA1F,Dinslaken-Lohberg,L462,A 3,1959,34.5,18.5,prestressed concrete,,2.7,2020,V,6,0,7,6.78459,51.5882
+BR-DE-026705,Dickerstrasse,DEA1F,Dinslaken-Lohberg,,A 3,1959,40.7,12.5,prestressed concrete,,2.7,2020,V,7,0,7,6.79312,51.5803
+BR-DE-026706,"Rotbach und Weg/TBW 1, FR Arnheim",DEA1F,Dinslaken-Lohberg,A3,WiWeg.,1959,23.2,15.0,reinforced concrete,,2.1,2019,IV,5,0,7,6.79818,51.5754
+BR-DE-026707,Lingelmannstraße,DEA1F,Dinslaken,A3,G,1959,14.5,15.0,reinforced concrete,,1.8,2019,III,4,0,7,6.80065,51.57214
+BR-DE-026708,Ruschstraße,DEA1F,Dinslaken,A3,G,1959,9.4,15.0,reinforced concrete,,2.8,2025,III,2,0,7,6.80469,51.56547
+BR-DE-026709,Radwegbrücke über den Rotbach,DEA1F,Dinslaken,,,1988,10.8,3.1,reinforced concrete,,2.0,2023,,3,0,7,6.7255,51.56375
+BR-DE-026710,Lohberger Entwässerungsgraben,DEA1F,Dinslaken,B8,,2020,7.9,15.0,reinforced concrete,,2.0,2021,I,3,0,7,6.71696,51.58901
+BR-DE-026711,Emscherbrücke,DEA1F,Dinslaken,B8,Radweg,1983,37.6,15.7,reinforced concrete,,1.9,2024,II,2,0,7,6.75458,51.54583
+BR-DE-026712,Werksbahn,DEA1F,Dinslaken,B8,,1982,15.2,15.5,reinforced concrete,,1.2,2025,II,0,0,7,6.75827,51.54698
+BR-DE-026713,Bruchstraße/A 59/Bruchstraße,DEA1F,Dinslaken-Overbruch,,A 59,1993,57.4,2.8,prestressed concrete,,2.1,2019,,0,0,7,6.74546,51.54071
+BR-DE-026714,"A59/AS Dinslaken-Hiesfeld (2), Rampe 13 Ost-Süd/AS Dinslaken-Hiesfeld (2), Rampe 13 Ost-Süd",DEA1F,Dinslaken,A59,A 59,1992,40.6,9.5,prestressed concrete,,2.4,2022,III,3,0,7,6.74731,51.53897
+BR-DE-026715,"AS Dinslaken-Hiesfeld (2), Rampe 11 Nord-Ost",DEA1F,Dinslaken,B8,A 59,1992,43.1,9.5,prestressed concrete,,2.4,2022,II,3,0,7,6.74734,51.5387
+BR-DE-026716,"A59/Watereckstraße/A59, Watereckstraße, FR Dinslaken",DEA1F,Duisburg-Walsum,A59,G,1993,19.0,13.2,prestressed concrete,,2.2,2023,II,3,0,7,6.73815,51.54463
+BR-DE-026717,A59/Straßenbahn (DVG)/Straßenbahn,DEA1F,Duisburg-Walsumm,A59,,1996,11.9,16.0,prestressed concrete,,2.2,2020,II,0,0,7,6.73479,51.54532
+BR-DE-026718,Unvollendete Bahn,DEA1F,Kamp,B510,Forstw.,1952,12.3,9.7,composite steel and concrete,,2.0,2025,III,0,0,7,6.49708,51.48696
+BR-DE-026719,"Radwegbrücke ""Unvollendete Bahn""",DEA1F,Kamp,,Forstw.,1963,20.2,2.9,reinforced concrete,,2.3,2025,,0,0,7,6.49717,51.48701
+BR-DE-026720,AS Kamp-Lintfort (8),DEA1F,Kamp-Lintfort,A57,L 287,1975,30.5,10.7,prestressed concrete,,2.7,2024,IV,9,1,7,6.57586,51.49688
+BR-DE-026721,Haarbeckstraße und Zechenbahn,DEA1F,Kamp-Lintfort,A57,G,1975,24.3,11.0,prestressed concrete,,2.3,2022,IV,4,0,7,6.57597,51.49099
+BR-DE-026722,AK Kamp-Lintfort (8)(1),DEA1F,Kamp-Lintfort,A57,A 42,1976,57.2,10.8,prestressed concrete,,2.4,2023,V,4,0,7,6.57657,51.48886
+BR-DE-026723,Rayerstraße,DEA1F,Kamp-Lintfort,A57,G,1975,16.2,11.6,prestressed concrete,,2.3,2023,III,2,0,7,6.57812,51.48569
+BR-DE-026724,Anraths-Kanal,DEA1F,Lintfort,A57,,1976,2.7,14.8,reinforced concrete,,2.0,2024,I,2,0,7,6.58198,51.4804
+BR-DE-026725,Dongstraße (Genender Weg),DEA1F,"Repelen-Genend, zu Moers",,A 57,1975,55.8,6.0,prestressed concrete,,2.2,2023,V,3,0,7,6.58472,51.47681
+BR-DE-026726,Wiesfurtgraben,DEA1F,Kamp-Lintfort,A57,,1976,2.9,43.1,reinforced concrete,,1.0,2023,I,1,0,7,6.58705,51.47307
+BR-DE-026727,Merbisstraße,DEA1F,"Dong, zu Neukirchen-Vluyn",,A 57,1975,48.6,6.0,prestressed concrete,,2.4,2024,V,3,0,7,6.58902,51.46899
+BR-DE-026728,Grafschafter Straße,DEA1F,Moers-Hülsdonk,K2,A 57,1975,68.5,15.5,prestressed concrete,,2.4,2023,II,1,0,7,6.59024,51.4656
+BR-DE-026729,AS Moers-Hülsdonk (9),DEA1F,Moers,L474,A 57,1972,58.3,19.0,prestressed concrete,,2.9,2021,II,7,0,7,6.59163,51.45863
+BR-DE-026730,Heckrathstraße,DEA1F,Neukirchen,,A 57,1972,47.2,6.5,prestressed concrete,restriction for heavy traffic,2.4,2021,V,5,0,7,6.59209,51.45528
+BR-DE-026731,Kreisbahn,DEA1F,Moers,A57,,1973,6.6,15.2,reinforced concrete,,2.2,2019,I,4,0,7,6.59569,51.44861
+BR-DE-026732,Unterführung L 140,DEA1F,Moers,A57,L 140,1972,26.2,15.2,prestressed concrete,,2.3,2020,I,3,0,7,6.59734,51.44692
+BR-DE-026733,Steinbrückenstraße,DEA1F,Moers,A57,G,1973,19.1,19.5,prestressed concrete,,2.0,2020,I,3,0,7,6.60197,51.44175
+BR-DE-026734,Moerskanal,DEA1F,Moers,A57,,1974,3.2,85.2,reinforced concrete,,1.9,2024,I,1,0,7,6.6036,51.4387
+BR-DE-026735,Krefelder Straße,DEA1F,Moers,L475,A 57,1973,57.8,15.5,prestressed concrete,,2.9,2021,II,10,0,7,6.60489,51.43214
+BR-DE-026736,Illbrucksweg,DEA1F,Moers-Kapellen,,A 57,1974,48.6,6.0,reinforced concrete,,2.4,2023,V,4,0,7,6.6053,51.4265
+BR-DE-026737,Moerser Straße,DEA1F,Kapellen,A57,K 3,1973,17.2,15.2,prestressed concrete,,2.9,2020,III,4,0,7,6.60555,51.42292
+BR-DE-026738,Wilhelm-Anlahr-Straße,DEA1F,Kapellen,A57,G,1973,16.6,15.2,prestressed concrete,,2.3,2020,III,1,0,7,6.60566,51.41985
+BR-DE-026739,Lauersforter Straße,DEA1F,Kapellen,A57,G,1973,16.2,15.2,prestressed concrete,,2.3,2020,III,0,0,7,6.60495,51.41047
+BR-DE-026740,Wirtschaftsweg (Klömpkenshof),DEA1F,Kapellen,A57,WiWeg.,1973,4.0,19.5,reinforced concrete,,2.0,2023,III,5,0,7,6.604,51.40102
+BR-DE-026741,Zechenbahn und Norddeutschlandstr.,DEA1F,Kamp-Lintfort,B528,G,2004,36.8,16.2,prestressed concrete,restriction for heavy traffic,2.3,2022,II,2,0,7,6.55424,51.48161
+BR-DE-026742,Vinnbruchgraben,DEA1F,Kamp-Lintfort,B528,,2006,7.2,19.2,steel,,2.2,2023,I,0,0,7,6.56368,51.48545
+BR-DE-026743,Wirtschaftsweg Frika-Kies,DEA1F,Kamp-Lintfort,,B 528,2006,29.0,8.0,prestressed concrete,restriction for heavy traffic,2.3,2023,I,0,0,7,6.56611,51.48613
+BR-DE-026744,Anschlußarm A 42 / A 57,DEA1F,Kamp-Lintfort,A42,A 42 (Ast),2004,32.0,11.5,prestressed concrete,,2.8,2021,III,5,0,7,6.5747,51.48775
+BR-DE-026745,Römerstraße,DEA1F,Moers,K30,A 40,1969,46.5,17.0,prestressed concrete,,2.4,2022,II,18,1,7,6.66386,51.4371
+BR-DE-026746,Buschstraße,DEA1F,Moers,,A 40,1969,45.6,2.4,prestressed concrete,,2.3,2022,,8,0,7,6.65098,51.43669
+BR-DE-026747,AS Moers-Zentrum (9),DEA1F,Moers,L137,A 40,1970,62.9,19.8,prestressed concrete,,2.9,2022,II,11,0,7,6.64468,51.4364
+BR-DE-026748,Dorotheenstraße,DEA1F,Moers,,A 40,1973,50.3,14.5,prestressed concrete,,2.5,2022,II,0,0,7,6.63329,51.43571
+BR-DE-026749,"A40/Filderstraße/A40, Filderstraße, FR Venlo",DEA1F,Moers,A40,K 3,1974,22.8,20.5,prestressed concrete,,2.3,2022,IV,3,0,7,6.6203,51.43597
+BR-DE-026750,Aubruchkanal/Auf- u. Abfahrtsast FR Venlo,DEA1F,Moers,A40,,1974,3.5,53.0,reinforced concrete,,2.7,2023,III,2,0,7,6.61069,51.43626
+BR-DE-026751,AS Moers (8)/AS Moers (8) - PFB FR Venlo,DEA1F,Moers,A40,L 475,1974,31.9,11.0,prestressed concrete,,2.3,2024,V,4,0,7,6.6095,51.43626
+BR-DE-026752,AK Moers (8)(10)/AK Moers (8)(10) - PFB FR Venlo,DEA1F,Moers,A40,A 57,1974,64.8,11.0,prestressed concrete,,2.8,2022,IV,11,0,7,6.60443,51.43611
+BR-DE-026753,Moerskanal,DEA1F,Moers,A40,,1974,3.2,50.4,reinforced concrete,,2.7,2024,I,3,0,7,6.59625,51.43546
+BR-DE-026754,Steinbrückenstraße,DEA1F,"Achterberg, zu Moers",,A 40,1974,59.9,14.5,prestressed concrete,,2.4,2022,II,0,0,7,6.59129,51.43481
+BR-DE-026755,Grotfeldsweg,DEA1F,"Neukirchen, zu Neukirchen-Vluyn",,A 40,1974,48.5,10.0,prestressed concrete,,2.3,2022,II,0,0,7,6.58194,51.43306
+BR-DE-026756,"Achterrathsheidegraben/Achterrathsheidegraben, Überbau Nord, FR Venlo",DEA1F,Moers-Kapellen,A40,WiWeg.,1975,14.5,14.7,prestressed concrete,,2.2,2022,I,2,0,7,6.57815,51.43213
+BR-DE-026757,Krefelder Straße (L 398),DEA1F,"Neukirchen, zu Neukirchen-Vluyn",L398,A 40,1974,50.2,12.0,prestressed concrete,,3.0,2022,II,0,0,7,6.57454,51.43123
+BR-DE-026758,"Trixweg/Trixweg, Überbau Nord, FR Venlo",DEA1F,Neukirchen-Vluyn,A40,G,1974,7.2,18.8,reinforced concrete,,2.3,2021,I,1,0,7,6.55679,51.42902
+BR-DE-026759,AS Neukirchen-Vluyn (7),DEA1F,Neukirchen-Vluyn,L476,A 40,1974,47.9,26.0,prestressed concrete,,2.2,2023,II,5,1,7,6.54823,51.42842
+BR-DE-026760,Nieper Straße,DEA1F,Neukirchen-Vluyn,,A 40,1974,54.4,10.0,prestressed concrete,,2.4,2022,II,0,0,7,6.54232,51.428
+BR-DE-026761,Plankendickskendel,DEA1F,Neukirchen-Vluyn,A40,,1974,2.4,43.0,reinforced concrete,,1.8,2024,I,1,0,7,6.53422,51.42744
+BR-DE-026762,Sittermannstraße,DEA1F,Neukirchen-Vluyn,A40,G,1974,12.6,14.5,reinforced concrete,,2.3,2021,I,3,0,7,6.53081,51.42729
+BR-DE-026763,Terniepenweg,DEA1F,Toenisberg,,A 40,1974,53.8,6.0,prestressed concrete,,2.4,2022,V,3,0,7,6.5241,51.42713
+BR-DE-026764,Anrathskanal,DEA1F,Moers-Repelen,A42,,1976,3.8,101.9,reinforced concrete,,1.0,2020,I,7,0,7,6.57944,51.48988
+BR-DE-026765,"""verlegte"" Kamper Straße (L 399)",DEA1F,Moers-Repelen,L399,A 42,1988,44.0,21.0,prestressed concrete,,2.4,2023,I,15,0,7,6.58238,51.49094
+BR-DE-026766,Überführung L 287 mit LSW/Überführung L 287,DEA1F,Moers-Repelen,L287,A 42,1987,166.9,14.4,prestressed concrete,,2.3,2023,I,1,0,7,6.58482,51.49172
+BR-DE-026767,Windmühlenstraße,DEA1F,Moers,,A 42,1988,63.9,2.5,prestressed concrete,,2.5,2019,,4,1,7,6.59192,51.49282
+BR-DE-026768,Hoher Weg,DEA1F,Moers-Repelen,A42,L 10,1990,27.3,18.9,prestressed concrete,,2.3,2020,I,14,0,7,6.60978,51.49456
+BR-DE-026769,Moersbach-Durchstich,DEA1F,Moers-Repelen,A42,WiWeg.,1990,18.3,19.0,prestressed concrete,,1.9,2020,II,0,0,7,6.61261,51.49464
+BR-DE-026770,Verlegter Moersbach,DEA1F,Moers-Repelen,A42,,1990,5.0,67.0,reinforced concrete,,1.4,2020,II,1,0,7,6.62717,51.49428
+BR-DE-026771,AS Moers-Nord (2),DEA1F,Moers,A42,L 137,1992,27.6,21.6,prestressed concrete,,2.0,2020,III,4,0,7,6.63244,51.49385
+BR-DE-026772,"DB-Brücke, Kleve ./. Moers",DEA1F,Moers,A42,,1991,13.9,19.1,prestressed concrete,,2.2,2023,II,5,0,7,6.63383,51.49371
+BR-DE-026773,"A42/""verlegte"" Römerstraße/A42, FR Kamp-Lintfort, ""verlegte"" Römerstraße",DEA1F,Moers-Repelen,A42,G,1990,12.0,18.2,reinforced concrete,,2.3,2020,I,2,0,7,6.63477,51.4936
+BR-DE-026774,AS Moers-Kapellen (11),DEA1F,Kapellen,L398,A 57,1971,59.8,18.8,prestressed concrete,,2.9,2024,II,7,0,7,6.60385,51.39714
+BR-DE-026775,brug Kleine Sluis Hünxe,DEA1F,,,waterway,,,,,,,,,0,0,7,6.77363,51.64795
+BR-DE-026776,brug Hünxer,DEA1F,,,waterway,,,,,,,,,1,0,7,6.78603,51.64864
+BR-DE-026777,brug Bühler,DEA1F,,,waterway,,,,,,,,,0,0,7,6.80359,51.6521
+BR-DE-026778,brug Gartroper,DEA1F,,,waterway,,,,,,,,,0,0,7,6.81118,51.6559
+BR-DE-026779,brug Krudenburger Landstrassen,DEA1F,,,waterway,,,,,,,,,4,0,7,6.76011,51.64712
+BR-DE-026780,brug Bucholter,DEA1F,,,waterway,,,,,,,,,0,0,7,6.7178,51.64305
+BR-DE-026781,leidingbrug Welmer Feldweg,DEA1F,,,waterway,,,,,,,,,0,0,7,6.69106,51.63898
+BR-DE-026782,brug Welmer,DEA1F,,,waterway,,,,,,,,,0,0,7,6.68351,51.63572
+BR-DE-026783,spoorbrug Friedrichsfelder,DEA1F,,,waterway,,,,,,,,,0,0,7,6.64433,51.62997
+BR-DE-026784,brug Voerder,DEA1F,,,waterway,,,,,,,,,1,0,7,6.64188,51.62915
+BR-DE-026785,brug Spellener,DEA1F,,,waterway,,,,,,,,,2,0,7,6.62716,51.62749
+BR-DE-026786,brug Barnumer,DEA1F,,,waterway,,,,,,,,,3,0,7,6.83715,51.67015
+BR-DE-026787,brug Schermbecker,DEA1F,,,waterway,,,,,,,,,4,0,7,6.86028,51.67226
+BR-DE-026788,verkeersbrug Nr.409a,DEA1F,,,waterway,,,,,,,,,4,0,7,6.74033,51.64482
+BR-DE-026789,brug Gahlener,DEA1F,,,waterway,,,,,,,,,3,0,7,6.87607,51.66918
+BR-DE-026790,Carl-Troll-Straße (Landgrabenweg),DEA22,Bonn-Poppelsdorf,,A 565 (Ast),1962,28.4,11.5,prestressed concrete,,2.5,2021,V,10,0,7,7.08626,50.72396
+BR-DE-026791,Clemens-August-Straße,DEA22,Bonn-Poppelsdorf,K1,A 565,1963,20.6,24.5,prestressed concrete,,2.4,2022,IV,14,0,7,7.08917,50.72304
+BR-DE-026792,FW Wielsgäßchen/Wielsgäßchen,DEA22,Bonn-Poppelsdorf,,A 565,1963,79.2,3.5,prestressed concrete,,2.5,2021,V,1,0,7,7.09102,50.7228
+BR-DE-026793,Schickgasse / Agnetendorfer Straße,DEA22,Bonn-Buschdorf,A555,G,1966,10.8,19.0,reinforced concrete,,2.5,2022,III,2,0,7,7.04372,50.75613
+BR-DE-026794,Unterführung SWB (KBE),DEA22,Buschdorf,A555,,1966,20.5,19.0,prestressed concrete,,2.2,2019,V,0,0,7,7.04651,50.75481
+BR-DE-026795,Zoppoter Straße,DEA22,Bonn-Tannenbusch,A555,G,1967,9.3,19.0,reinforced concrete,,2.8,2023,III,3,0,7,7.05215,50.75231
+BR-DE-026796,Schlesienstraße,DEA22,Bonn-Buschdorf,,A 555,1977,52.5,21.0,prestressed concrete,,2.7,2022,II,0,0,7,7.05442,50.75141
+BR-DE-026797,In den Dauen,DEA22,Buschdorf,,A 555,1967,42.9,9.6,prestressed concrete,,2.5,2024,IV,5,0,7,7.06006,50.74993
+BR-DE-026798,Oppelner Strasse,DEA22,Bonn,,A 555,1967,51.3,17.5,prestressed concrete,,2.5,2024,II,11,0,7,7.06955,50.74782
+BR-DE-026799,Radgehwegbrücke Vilich-Müldorf,DEA22,Vilich-Müldorf,,B 56,2018,33.9,2.8,reinforced concrete,,2.2,2023,,16,0,7,7.14882,50.75206
+BR-DE-026800,"Mühlenbachbrücke Bonn-Pützchen/Mühlenbachbrücke Bonn-Pützchen, links",DEA22,Bonn-Pützchen,B56,,2015,4.5,10.1,reinforced concrete,,2.0,2020,I,9,0,7,7.15123,50.75215
+BR-DE-026801,Südliche Fußgängerüberführung,DEA22,Bonn-Gronau,,A 562 (Ast),1972,78.4,2.8,prestressed concrete,,2.4,2020,,17,0,7,7.1383,50.71075
+BR-DE-026802,AS BN-Rheinaue (3),DEA22,Bonn-Rheinaue,A562,A 562 (Ast),1972,118.0,7.7,prestressed concrete,,2.5,2021,III,17,0,7,7.13844,50.7109
+BR-DE-026803,Nördliche Fußgängerüberführung,DEA22,Bonn-Gronau,,A 562 (Ast),1972,92.0,2.8,prestressed concrete,,1.2,2020,,17,0,7,7.13858,50.71105
+BR-DE-026804,"Rheinbrücke Bonn-Süd/Vorlandbrücke Bonn-Süd, lrh.",DEA22,Bonn-Beuel,A562,G,1972,290.0,39.2,prestressed concrete,,3.0,2021,V,3,0,7,7.1412,50.71445
+BR-DE-026805,Rheinbrücke Bonn-Süd/Strombrücke Bonn-Süd,DEA22,Bonn-Beuel,A562,G+R,1972,480.0,39.2,steel,,3.0,2021,V,4,0,7,7.14343,50.71775
+BR-DE-026806,DB-Brücke Beuel,DEA22,Bonn-Beuel,B56,,2020,45.2,13.3,reinforced concrete,,2.2,2024,I,8,0,7,7.13223,50.75122
+BR-DE-026807,AD Bonn-Nordost (40)(1),DEA22,Geislar,A59,A 59,1971,168.0,14.2,prestressed concrete,,3.0,2021,IV,7,0,7,7.13853,50.76522
+BR-DE-026808,"AD Bonn-Nordost über Ast 4/AD Bonn-Nordost, FR Köln",DEA22,Geislar,A59,A 565 (Ast),1966,51.5,14.1,prestressed concrete,,2.1,2021,V,4,0,7,7.13859,50.76468
+BR-DE-026809,Unterführung DB AG,DEA22,Geislar,A59,,2023,33.1,13.3,reinforced concrete,,2.8,2020,IV,3,0,7,7.13809,50.76068
+BR-DE-026810,Burbankstraße,DEA22,Vilich-Müldorf,A59,G,1966,16.3,14.2,reinforced concrete,,2.0,2021,III,2,0,7,7.13916,50.75796
+BR-DE-026811,Beueler Straße,DEA22,Vilich-Müldorf,,A 59,1966,39.5,11.0,prestressed concrete,,2.6,2021,IV,3,0,7,7.1413,50.75305
+BR-DE-026812,AS BN-Vilich (41),DEA22,Vilich-Müldorf,B56,A 59,1966,49.6,15.2,prestressed concrete,,2.5,2024,V,9,0,7,7.1416,50.7521
+BR-DE-026813,"Bonn Beuel, Wirtschaftsweg",DEA22,Bonn-Beuel,A59,WiWeg.,1970,6.6,14.0,reinforced concrete,,2.3,2022,IV,5,0,7,7.14252,50.74644
+BR-DE-026814,AS BN-Pützchen (42),DEA22,Beuel,A59,L 83,1970,16.1,14.2,prestressed concrete,,2.3,2021,IV,12,0,7,7.14269,50.74562
+BR-DE-026815,Pützchens Chaussee,DEA22,Bonn-Beuel,A59,K 8,1973,18.0,16.0,prestressed concrete,,2.9,2024,III,4,0,7,7.14355,50.74251
+BR-DE-026816,Maarstraße,DEA22,Bonn-Beuel,A59,G,1969,13.2,14.2,reinforced concrete,,2.9,2024,III,4,0,7,7.14475,50.73988
+BR-DE-026817,Industriebahn Bonn-Beuel,DEA22,Bonn-Beuel,A59,,1970,8.7,14.2,reinforced concrete,,2.4,2025,III,0,0,7,7.14592,50.7383
+BR-DE-026818,Fußweg Buchenweg,DEA22,Bonn-Limperich,A59,G,1976,6.8,11.2,reinforced concrete,,2.0,2024,III,1,0,7,7.14784,50.73611
+BR-DE-026819,Im Meisengrund,DEA22,Bonn-Küdinghoven,A59,G,1977,13.2,30.2,reinforced concrete,,2.0,2024,III,2,0,7,7.15175,50.73224
+BR-DE-026820,Überführung Fußweg,DEA22,Bonn-Küdinghoven,,A 59,1978,50.1,3.0,prestressed concrete,,2.3,2021,,1,0,7,7.1554,50.72952
+BR-DE-026821,Ennerthang Vorland,DEA22,Bonn - Ramersdorf,A59,Grundstücksanbindung / Grundstückszufahrt,1977,49.9,22.5,reinforced concrete,,2.5,2022,III,6,0,7,7.15808,50.72798
+BR-DE-026822,Ankerbachtal/Ankerbachtal FR von AS Bad Godesberg nach Köln,DEA22,Ramersdorf,A59,G,1976,232.6,15.2,prestressed concrete,,2.9,2022,IV,7,0,7,7.15999,50.72705
+BR-DE-026823,"AK Bonn-Ost, Rampe 11, FR Königswinter/AK Bonn Ost, Rampe 11 oben",DEA22,Ramersdorf,A562,A 562 (Ast),1975,92.6,12.0,prestressed concrete,,2.8,2021,IV,3,1,7,7.16131,50.7255
+BR-DE-026824,bei AK Bonn-Ost,DEA22,Bonn-Ramersdorf,A562,A 562 (Ast),1975,17.6,16.0,prestressed concrete,,2.5,2020,III,1,0,7,7.16457,50.72577
+BR-DE-026825,AK Bonn-Ost (43)(5),DEA22,Ramersdorf,A59,A 562,1976,47.4,16.0,prestressed concrete,,2.4,2021,IV,3,0,7,7.16312,50.72509
+BR-DE-026826,"AK Bonn-Ost, Rampe Bonn ./. Köln/AK Bonn-Ost, Rampe Bonn ./. Köln, Überbau Ost",DEA22,Ramersdorf,A562,A 562 (Ast),1974,22.8,10.4,prestressed concrete,,2.2,2020,IV,3,0,7,7.16317,50.72505
+BR-DE-026827,Dornheckenweg,DEA22,Rammersdorf,,A 562 (Ast),1979,53.0,3.2,prestressed concrete,,2.0,2022,,4,0,7,7.16628,50.72164
+BR-DE-026828,"Lindenstraße / Oberkasseler Straße/Lindenstraße, Zufahrtsarm",DEA22,Bonn-Ramersdorf,A562,G,1977,106.9,10.0,prestressed concrete,,2.4,2020,III,3,0,7,7.15834,50.7233
+BR-DE-026829,Königswinterer Straße (L 193),DEA22,Bonn-Ramersdorf,A562,L 193,1977,144.7,19.8,prestressed concrete,,2.4,2021,III,8,0,7,7.15485,50.72283
+BR-DE-026830,Sträßchensweg,DEA22,Bonn-Gronau,,A 562,1972,136.6,4.0,reinforced concrete,,2.4,2020,,9,0,7,7.13799,50.71043
+BR-DE-026831,"Bonn-Gronau, Fußgängerpassage/Bonn Gronau, Fußgängerpassage",DEA22,Bonn-Rheinaue,A562,,1972,62.2,20.5,reinforced concrete,,2.8,2019,III,8,0,7,7.14007,50.71287
+BR-DE-026832,"AS BN-Ramersdorf (4)/AS BN-Ramersdorf (4), ÜBB Nordwest",DEA22,Bonn-Ramersdorf,A562,G,1972,27.7,19.0,prestressed concrete,,2.5,2021,III,11,0,7,7.14692,50.72151
+BR-DE-026833,"AD Bonn-Nordost, Abzweig Bonn",DEA22,Geislar,A59,A 565 (Ast),1967,44.0,14.2,composite steel and concrete,,2.9,2019,V,6,0,7,7.13735,50.76533
+BR-DE-026834,Meindorfer Str. (L 16),DEA22,Bonn-Beuel,L16,A 565,1966,57.1,19.5,prestressed concrete,,3.3,2024,V,23,0,7,7.12818,50.7647
+BR-DE-026835,Viehtrift,DEA22,Geislar,A565,,1966,2.2,32.0,reinforced concrete,,2.5,2022,IV,9,0,7,7.12572,50.76434
+BR-DE-026836,Siegstraße (Weg zum Pumpwerk)/Siegstraße (Weg zum Pumpwerk) / Siegstraße - Osts.,DEA22,Geislar,A565,G,1966,7.6,14.2,reinforced concrete,,2.0,2022,IV,7,0,7,7.12101,50.76316
+BR-DE-026837,AS Bonn-Beuel Nord (2),DEA22,Bonn-Beuel,A565,L 269,1967,23.6,18.5,prestressed concrete,,2.2,2023,V,36,0,7,7.11392,50.76116
+BR-DE-026838,Rheinbrücke Bonn-Nord/Rechtsrh. Vorlandbrücke,DEA22,Bonn,A565,G+R,1967,107.0,17.9,prestressed concrete,,2.5,2023,IV,8,0,7,7.10306,50.7584
+BR-DE-026839,Rheinbrücke Bonn-Nord/Rheinbrücke Bonn-Nord Strombrücke,DEA22,Bonn,A565,waterway,1968,520.2,35.8,steel,,3.0,2019,V,15,0,7,7.09966,50.75662
+BR-DE-026840,Rheinbrücke Bonn-Nord/Linksrheinische Vorlandbrücke Auffahrtarm,DEA22,Bonn,A565,G,1967,659.4,14.2,prestressed concrete,restriction for heavy traffic,3.5,2022,V,8,0,7,7.09306,50.75401
+BR-DE-026841,Mondorfer Straße und Rheindorfer Bach/Mondorfer Straße und Bach,DEA22,Bonn-Auerberg,A565,G,1967,21.8,10.2,prestressed concrete,,2.7,2022,II,7,0,7,7.0861,50.75218
+BR-DE-026842,"Kölnstraße/Kölnstraße, Taxi-Spur",DEA22,Bonn-Auerberg,L300,A 565,1967,49.0,15.0,prestressed concrete,,3.0,2022,II,26,0,7,7.07928,50.74936
+BR-DE-026843,AK BN-Nord (4)(7)/AK Bonn-Nord (4)(7),DEA22,Bonn-Tannenbusch,A565,A 555,1967,58.5,21.7,prestressed concrete,,2.8,2024,IV,7,0,7,7.07387,50.74622
+BR-DE-026844,"Tausendfüßler/Tausendfüßler, Abfahrt FR AD BN-Nordost",DEA22,Bonn-Endenich,A565,L 183,1959,245.3,21.1,prestressed concrete,restriction for heavy traffic,2.8,2019,V,7,0,7,7.07188,50.74075
+BR-DE-026845,"Dransdorfer Weg/Dransdorfer Weg, Überbau FR BN-Nordost",DEA22,Bonn-Endenich,A565,G,1962,210.5,10.6,composite steel and concrete,,3.5,2019,V,23,0,7,7.07278,50.738
+BR-DE-026846,Gerhard-Domagk-Straße,DEA22,Bonn-Endenich,A565,G,1959,19.8,21.1,prestressed concrete,,2.1,2022,V,9,0,7,7.07421,50.73352
+BR-DE-026847,Endenicher Allee / Wiesenweg/hier: Wiesenweg,DEA22,Bonn-Endenich,,A 565,1962,53.7,20.3,prestressed concrete,,3.0,2024,I,14,0,7,7.08148,50.72736
+BR-DE-026848,AS Bonn-Poppelsdorf (7),DEA22,Bonn - Poppelsdorf,A565,A 565 (Ast),1961,37.8,16.1,prestressed concrete,,2.3,2021,I,5,0,7,7.08265,50.72449
+BR-DE-026849,"Sebastianstraße/Bonn Endenich, Sebastianstraße (Überbau Ost)",DEA22,Bonn-Poppelsdorf,A565,G,1962,22.6,8.8,prestressed concrete,,1.9,2021,II,8,0,7,7.08156,50.72287
+BR-DE-026850,Kapellenstraße,DEA22,Bonn,,A 565,1962,32.3,9.5,prestressed concrete,,2.5,2024,V,2,0,7,7.07758,50.71994
+BR-DE-026851,Röckumstraße,DEA22,Bonn-Endenich,A565,G,1962,25.2,11.0,prestressed concrete,,2.5,2021,V,8,0,7,7.07156,50.71798
+BR-DE-026852,"""verlängerte"" Hainstraße",DEA22,Bonn-Lengsdorf,A565,Forstw.,1967,3.5,17.6,reinforced concrete,,2.4,2019,III,5,0,7,7.06814,50.71783
+BR-DE-026853,"AS BN-Lengsdorf (8)/AS Bonn-Lengsdorf (8), Überbau West",DEA22,Bonn-Lengsdorf,L261,A 565,1965,40.2,12.5,prestressed concrete,,2.7,2024,V,5,0,7,7.06746,50.71644
+BR-DE-026854,Villemombler Straße,DEA22,Bonn-Duisdorf,A565,G,1966,19.0,14.2,prestressed concrete,,2.3,2024,III,3,0,7,7.06181,50.71142
+BR-DE-026855,Auf dem Kirchbüchel,DEA22,Bonn-Lengsdorf,A565,G,1969,12.8,17.0,reinforced concrete,,2.9,2021,III,1,0,7,7.06139,50.70739
+BR-DE-026856,"AS BN-Hardtberg (9)/AS Bonn-Hardtberg (9), Überbau Süd",DEA22,Bonn-Hardtberg,A565,A 565,1968,43.0,14.6,prestressed concrete,,2.7,2024,III,10,0,7,7.06324,50.70478
+BR-DE-026857,Jenaer Straße,DEA22,Bonn-Ückesdorf,,A 565,1967,46.1,6.0,prestressed concrete,restriction for heavy traffic,2.7,2024,V,4,0,7,7.06514,50.69995
+BR-DE-026858,AS BN-Bad Godesberg (2)/Brücke Überbau FR Bad Godesberg,DEA22,Bonn,B9,A 562 (Ast),2002,51.6,19.9,reinforced concrete,,2.5,2019,III,19,0,7,7.13224,50.70574
+BR-DE-026859,"Lüfterbauwerk, A562/B9/horizontaler Lüfterschacht unter BAB-Zufahrt",DEA22,Bonn,A562,,2004,11.2,10.2,reinforced concrete,,1.7,2024,II,5,0,7,7.13103,50.70567
+BR-DE-026860,"B42, Sportplatzweg Oberkassel",DEA22,Oberkassel,,B 42,1984,57.6,6.0,prestressed concrete,,2.9,2019,IV,1,0,7,7.16944,50.71834
+BR-DE-026861,"BN-Ückesdorf, Stadtstraße/Bonn-Ückesdorf, Stadtstraße",DEA22,Ückesdorf,A565,G,1968,23.6,14.2,prestressed concrete,,2.7,2021,IV,1,0,7,7.06315,50.69669
+BR-DE-026862,Unterführung der geplanten B 56,DEA22,Ückesdorf,A565,,1968,51.2,10.5,prestressed concrete,,2.3,2021,IV,0,0,7,7.05703,50.6892
+BR-DE-026863,Witterschlicker Allee,DEA22,Röttgen,,A 565,1967,60.0,6.0,prestressed concrete,,2.9,2024,III,1,0,7,7.05708,50.68352
+BR-DE-026864,Flerzheimer Allee,DEA22,Röttgen,A565,G,1967,9.1,14.2,reinforced concrete,,2.5,2024,III,2,0,7,7.06184,50.67564
+BR-DE-026865,Rulandsweg,DEA22,Röttgen,A565,WiWeg.,1967,10.0,14.7,reinforced concrete,,2.3,2024,III,0,0,7,7.06224,50.67131
+BR-DE-026866,Waldweg Röttgen,DEA22,Röttgen,A565,WiWeg.,1969,8.9,14.2,reinforced concrete,,2.1,2024,III,3,0,7,7.0499,50.65602
+BR-DE-026867,AS Meckenheim-Nord (10),DEA22,Meckenheim,L261,A 565,1973,85.2,12.0,prestressed concrete,,3.0,2024,II,1,0,7,7.04568,50.64953
+BR-DE-026868,AS Merl (11)/AS Meckenheim-Merl (11),DEA22,Meckenheim,L158,A 565,1973,50.6,12.0,prestressed concrete,,2.5,2024,III,6,0,7,7.06087,50.63297
+BR-DE-026869,brug Bonn-Beuel (Kennedybrug),DEA22,,,waterway,,,,,,,,,19,0,7,7.11047,50.73827
+BR-DE-026870,Krupp Straße,DEA23,Worringen,A57,G,1966,13.4,14.2,reinforced concrete,,2.2,2021,III,4,0,7,6.83284,51.06152
+BR-DE-026871,Wirtschaftsweg Werthweg/Wirtschaftweg Werthweg,DEA23,Köln Worringen,B9,WiWeg.,2012,4.6,12.2,reinforced concrete,restriction for heavy traffic,2.0,2023,I,0,0,7,6.87213,51.06366
+BR-DE-026872,Industriestraße,DEA23,Roggendorf,L183,A 57 (Ast),1967,41.7,28.5,prestressed concrete,,2.5,2023,III,5,0,7,6.83923,51.04167
+BR-DE-026873,Rheinbrücke Leverkusen mit LSW incl. Vorlandbrücke/Vorlandbrücke,DEA23,Leverkusen,A1,K 11,1965,369.8,37.1,prestressed concrete,,3.0,2017,V,5,0,7,6.95516,51.03093
+BR-DE-026874,"AS Köln Niehl,Auf-/Abffahrtsast Nordost/Auf - und Abfahrtsast Nordost",DEA23,Merkenich,A1,G+R,1965,14.1,20.2,reinforced concrete,,2.4,2021,III,3,0,7,6.94176,51.02507
+BR-DE-026875,Neusser Landstraße mit LSW,DEA23,Köln-Seeberg,A1,B 9,1963,25.7,19.0,prestressed concrete,,2.4,2022,V,4,0,7,6.92237,51.01504
+BR-DE-026876,KVB und Mercatorstr./KVB,DEA23,Longerich,K8,A 1,1963,46.0,6.9,prestressed concrete,,2.3,2019,V,2,0,7,6.9112,51.00792
+BR-DE-026877,Heimersdorfer Strasse,DEA23,Köln-Heimersdorf,,A 1,1964,35.5,6.5,prestressed concrete,,2.2,2019,V,5,0,7,6.90643,51.0046
+BR-DE-026878,Volkhovener Weg,DEA23,Longerich,,A 1,1963,48.1,19.2,reinforced concrete,,2.4,2019,II,0,0,7,6.90092,51.00119
+BR-DE-026879,Lindweiler Weg,DEA23,Köln,K10,A 1,1964,63.9,12.0,prestressed concrete,,2.4,2022,V,6,0,7,6.89617,50.99894
+BR-DE-026880,"Köln Niehl, Ab-/Auffahrtspur Südwest/Ab-/Auffahrtsast Südwest",DEA23,Merkenich,A1,G+R,1965,3.4,19.4,reinforced concrete,,2.0,2021,III,0,0,7,6.94337,51.02278
+BR-DE-026881,Ab-/Auffahrtspur Südost mit LSW/Rad u..Gehweg,DEA23,Merkenich,A1,Gehweg,1965,9.6,19.1,reinforced concrete,,2.0,2021,III,0,0,7,6.94508,51.02361
+BR-DE-026882,"Ab-/Auffahrtsast Nordwest/Köln Niehl, Ab-/Auffahrtspur Nordwest",DEA23,Merkenich,A1,G+R,1965,3.4,19.4,reinforced concrete,,2.3,2021,III,1,0,7,6.94025,51.02434
+BR-DE-026883,Kölner Randkanal,DEA23,Köln-Worringen,A57,G,1966,43.1,14.2,prestressed concrete,,2.7,2022,III,4,0,7,6.83331,51.0594
+BR-DE-026884,Straberger Weg,DEA23,Köln Worringen,A57,K 18,1965,17.4,14.2,reinforced concrete,,2.4,2021,III,2,0,7,6.83421,51.05277
+BR-DE-026885,Wirtschaftsweg,DEA23,Roggendorf,,A 57,1966,61.2,6.0,prestressed concrete,,2.5,2021,V,1,0,7,6.83504,51.0468
+BR-DE-026886,Überflieger AS Worringen,DEA23,Köln-Roggendorf,A57,A 57,1969,130.0,14.2,prestressed concrete,,2.7,2021,IV,3,0,7,6.83587,51.04339
+BR-DE-026887,AS Köln Worringen,DEA23,Köln-Roggendorf,L183,A 57,1966,43.3,29.0,prestressed concrete,,2.9,2022,V,17,0,7,6.83734,51.03965
+BR-DE-026888,"Wirtschaftsweg, Quettinghofstraße",DEA23,Köln-Thenhoven,,A 57,1966,44.0,6.0,prestressed concrete,,2.3,2021,V,2,0,7,6.84289,51.03175
+BR-DE-026889,Thenhovener Str.,DEA23,Esch,A57,K 9,1966,21.9,14.3,reinforced concrete,,2.5,2021,IV,2,1,7,6.8554,51.02222
+BR-DE-026890,Weilerstr.,DEA23,Köln-Esch,A57,K 7,1966,13.4,14.3,reinforced concrete,,2.5,2021,III,4,0,7,6.86195,51.01819
+BR-DE-026891,AS Chorweiler,DEA23,Pesch,A57,G,1966,17.7,14.2,prestressed concrete,,2.5,2022,III,12,1,7,6.87693,51.0079
+BR-DE-026892,Chorweiler Zubringer mit LSW (Stallagsweg),DEA23,Pesch,A57,G,1966,18.3,18.6,prestressed concrete,,2.5,2022,III,7,0,7,6.88098,51.00479
+BR-DE-026893,K 10 Pescher Weg mit LSW,DEA23,Pesch,A57,K 10,1966,14.6,28.6,reinforced concrete,,2.5,2021,III,5,0,7,6.88711,51.00004
+BR-DE-026894,AS Köln-Niehl-Industriestaße - NEU/FR Chorweiler incl. Rad- und Gehweg,DEA23,Köln Merkenich,A1,A 1,2019,73.3,23.2,composite steel and concrete,,2.2,2024,I,7,0,7,6.94295,51.02387
+BR-DE-026895,Spoerkelhof und KVB - NEU -/Überbau FR Trier,DEA23,Merkenich,A1,,2018,39.0,29.9,composite steel and concrete,,1.3,2021,I,3,0,7,6.94894,51.02745
+BR-DE-026896,Vorland- und Strombrücke Leverkusen - NEU -/Vorlandbrücke FR Trier,DEA23,Wiesdorf,A1,,2023,377.0,29.4,prestressed concrete,,1.7,2023,I,5,0,7,6.95516,51.03093
+BR-DE-026897,Grüner Kuhweg/Grüner Kuhweg in FR Oberhausen,DEA23,Köln Flittard,A3,Forstw.,2017,8.7,21.6,reinforced concrete,,2.0,2022,I,8,0,7,7.0141,51.00351
+BR-DE-026898,Knochenbergsweg,DEA23,Leverkusen,,A 3,2016,48.0,8.8,reinforced concrete,,2.0,2022,I,9,0,7,7.01306,51.01727
+BR-DE-026899,Mutzbach,DEA23,Leverkusen Manfort,A3,,2017,6.0,44.6,reinforced concrete,,1.9,2022,I,20,0,7,7.01392,51.01336
+BR-DE-026900,Brückenbauwerk 2Ü im AK Köln-West,DEA23,Köln Junkersdorf,A1,A 1 (Ast),2015,19.3,9.6,prestressed concrete,,1.5,2020,I,11,0,7,6.84736,50.92594
+BR-DE-026901,Brückenbauwerk 4A im AK Köln-West,DEA23,Köln Junkersdorf,A1,A 4,2017,127.3,14.7,prestressed concrete,,2.7,2022,I,4,0,7,6.84294,50.92641
+BR-DE-026902,Brückenbauwerk 5A im AK Köln-West,DEA23,Köln Junkersdorf,A1,A 1 (Ast),2017,30.8,15.1,prestressed concrete,,2.0,2022,I,4,0,7,6.84339,50.92395
+BR-DE-026903,Dürener Straße mit LSW/Dürener Straße,DEA23,Köln,A4,B 264,1986,32.0,18.7,prestressed concrete,,2.3,2023,III,9,0,7,6.85969,50.92088
+BR-DE-026904,Frechener Bach,DEA23,Köln,A4,,1956,5.2,60.9,reinforced concrete,,2.3,2021,III,1,0,7,6.86218,50.9198
+BR-DE-026905,Frechener Bahn,DEA23,Köln,A4,,1957,13.9,19.3,reinforced concrete,,2.3,2022,III,12,0,7,6.86469,50.9187
+BR-DE-026906,Berrenrather Str. m. LSW u. STW/Berrenrather Straße,DEA23,Köln,A4,K 2,1986,16.5,8.5,reinforced concrete,,2.3,2023,II,16,0,7,6.90366,50.90105
+BR-DE-026907,"Köln-Bonner-Eisenbahn,(KBE) mit LSW/Köln-Bonner-Eisenbahn, (KBE)",DEA23,Klettenberg,A4,,1957,19.6,21.2,prestressed concrete,,2.0,2025,II,5,0,7,6.9086,50.89882
+BR-DE-026908,Auweiler Weg (K 7) mit LSW auf Torsionsbalken/Auweiler Weg - FR Trier,DEA23,Esch/Auweiler,A1,K 7,2007,45.3,1.4,reinforced concrete,,2.1,2021,I,2,0,7,6.85928,50.98643
+BR-DE-026909,Stöckheimer Weg mit LSW/TBW FR Trier,DEA23,Köln,A1,G,1963,7.0,19.0,reinforced concrete,,2.0,2021,III,3,0,7,6.85376,50.98204
+BR-DE-026910,AS Köln-Bocklemünd,DEA23,Köln-Bocklemünd,A1,B 59,2004,32.6,14.5,prestressed concrete,,2.2,2022,III,43,0,7,6.85109,50.97796
+BR-DE-026911,DB AG und Weg,DEA23,Bocklemünd,A1,Straße,1963,18.0,19.8,prestressed concrete,,2.5,2022,III,12,0,7,6.85034,50.97568
+BR-DE-026912,Freimersdorfer Weg,DEA23,Köln,A1,K 5,1963,13.5,40.2,reinforced concrete,,2.0,2021,III,12,0,7,6.8502,50.96935
+BR-DE-026913,Auf der Aspel/Auf der Aspel - in FR Trier,DEA23,Köln,A1,G,2009,9.1,18.2,reinforced concrete,,2.0,2021,I,0,0,7,6.85072,50.96032
+BR-DE-026914,Zaunstraße/Zaunstrasse,DEA23,Lövenich,,A 1,1963,39.4,6.5,prestressed concrete,,2.3,2019,V,2,0,7,6.85031,50.95525
+BR-DE-026915,Kölner Straße,DEA23,Weiden,,A 1,1963,39.2,8.0,prestressed concrete,,1.9,2019,V,18,0,7,6.84961,50.94788
+BR-DE-026916,Ludwig-Jahn-Straße,DEA23,Weiden,,A 1,1962,35.6,15.0,prestressed concrete,,2.2,2024,V,7,0,7,6.84952,50.94215
+BR-DE-026917,AS Lövenich/KVB-Aachener Str./Aachener Str.,DEA23,Weiden,L361,A 1,2000,34.5,3.0,composite steel and concrete,,2.5,2024,V,19,0,7,6.84935,50.93807
+BR-DE-026918,AK Köln West,DEA23,Frechen,A1,A 4,1962,57.2,26.5,composite steel and concrete,,2.4,2019,IV,13,0,7,6.84521,50.92586
+BR-DE-026919,AS Frechen Dürener Straße/Dürener Str. Aufahrt FR Trier,DEA23,Frechen,A1,B 264,1969,37.0,11.1,prestressed concrete,,2.8,2019,III,11,0,7,6.84346,50.91758
+BR-DE-026920,KVB und Weg,DEA23,Köln Marsdorf,A1,,1972,38.2,21.8,prestressed concrete,,2.5,2022,IV,5,0,7,6.84516,50.91503
+BR-DE-026921,Bachemer Straße,DEA23,Frechen,A1,K 29,1971,15.0,15.2,reinforced concrete,,2.2,2022,III,3,0,7,6.84688,50.91201
+BR-DE-026922,AK Köln-West Rampe 3,DEA23,Frechen,A1,A 1 (Ast),2001,13.1,14.4,reinforced concrete,,2.0,2024,II,3,0,7,6.84302,50.92585
+BR-DE-026923,Bachemer Landstraße/Toyota Allee,DEA23,Köln,,A 4,1984,58.5,10.2,prestressed concrete,,2.4,2019,I,8,0,7,6.86937,50.91659
+BR-DE-026924,Gleueler Straße,DEA23,Köln,K3,A 4,1985,47.5,12.6,prestressed concrete,,2.3,2022,I,6,0,7,6.88003,50.91176
+BR-DE-026925,Decksteiner Straße (alt Stotzheimer Weg),DEA23,Köln-Klettenberg,,A 4,1984,43.5,10.0,prestressed concrete,,2.5,2019,I,1,0,7,6.88555,50.90926
+BR-DE-026926,AK Köln Nord - NEU -/AK Köln Nord - Parallelspur FR Köln Trier,DEA23,Köln Pesch,A57,A 1,2021,57.9,11.2,prestressed concrete,,1.2,2020,I,24,0,7,6.89095,50.99702
+BR-DE-026927,Unterführung der Rampe 2,DEA23,Frechen,A1,A 1 (Ast),2002,13.0,62.6,reinforced concrete,,2.2,2019,II,15,0,7,6.84495,50.92534
+BR-DE-026928,Militärringstraße,DEA23,Longerich,A57,L 34,1966,33.7,25.4,prestressed concrete,,3.0,2022,V,16,0,7,6.89509,50.99385
+BR-DE-026929,Butzweiler Weg,DEA23,Longerich,K4,A 57,1969,52.7,14.5,prestressed concrete,,2.5,2021,II,21,0,7,6.90188,50.98857
+BR-DE-026930,Wirtschaftsweg,DEA23,Longerich,,A 57,1969,35.2,5.0,prestressed concrete,,2.0,2021,IV,5,0,7,6.90876,50.98273
+BR-DE-026931,Heckhofweg,DEA23,Köln Ossendorf,,A 57,1969,67.6,3.0,prestressed concrete,,2.8,2021,,3,0,7,6.91595,50.97539
+BR-DE-026932,Nördlicher Geh und Radweg AS Köln Bickendorf/Nördlicher Geh-und Radweg,DEA23,Weidenpesch,A57,G+R,1970,6.1,10.3,reinforced concrete,,2.2,2021,III,1,0,7,6.91939,50.97243
+BR-DE-026933,AS Köln Bickendorf/Ossendorf/Äussere Kanalstr.,DEA23,Weidenpesch,A57,G,1970,42.6,19.4,prestressed concrete,,2.4,2021,III,4,0,7,6.91897,50.9704
+BR-DE-026934,Südlicher Geh und Radweg AS Köln Bickendorf/Südlicher Geh-und Radweg,DEA23,Weidenpesch,A57,G+R,1970,6.1,10.3,reinforced concrete,,2.2,2021,III,3,0,7,6.92075,50.97025
+BR-DE-026935,Gehweg Ossendorfer Str.,DEA23,Neu Ehrenfeld,,A 57,1969,69.7,3.0,prestressed concrete,,2.4,2021,,2,0,7,6.92207,50.96574
+BR-DE-026936,Rad und Gehweg Heidemannstraße,DEA23,Ehrenfeld,,A 57,1971,85.0,6.0,prestressed concrete,,2.0,2021,,4,0,7,6.92442,50.96344
+BR-DE-026937,Geh-und Radweg Winkelmannstraße,DEA23,Köln-Ehrenfeld,,A 57,1971,71.7,3.1,prestressed concrete,,2.3,2021,,7,0,7,6.92676,50.96116
+BR-DE-026938,Überführung Eifelallee/Brücke Eifelallee,DEA23,Köln- Lövenich,,A 1,2011,60.3,3.0,reinforced concrete,,1.9,2024,,23,0,7,6.84921,50.93555
+BR-DE-026939,Rheinbrücke Rodenkirchen mit LSW/Rheinbrücke Rodenkirchen,DEA23,Köln-Rodenkirchen,A4,L 92,1954,567.0,52.2,steel,,2.8,2023,V,6,0,7,6.99047,50.89961
+BR-DE-026940,Westhovener Aue mit LSW/Westhovener Aue,DEA23,Köln-Poll,A4,G,1938,7.5,38.6,reinforced concrete,,2.2,2020,II,4,0,7,6.99678,50.90486
+BR-DE-026941,Mittelweg,DEA23,Köln - Lövenich,L213,A 1,2003,55.8,12.6,prestressed concrete,,2.7,2019,I,1,0,7,6.84984,50.9513
+BR-DE-026942,Johannesstr. mit LSW auf Torsionsbalken/TBW FR Trier,DEA23,Pesch,A1,L 93,2006,43.2,1.4,reinforced concrete,,1.7,2021,I,11,0,7,6.88097,50.99398
+BR-DE-026943,Unterführung Am Hufenpfädchen/TBW FR Trier,DEA23,Pesch,A1,G,2016,7.2,18.3,reinforced concrete,,1.6,2021,I,9,0,7,6.86794,50.98999
+BR-DE-026944,Jungbluthgasse,DEA23,Köln Junkersdorf,,A 1,2011,35.5,10.0,prestressed concrete,,2.0,2024,I,11,0,7,6.84857,50.9311
+BR-DE-026945,Rampe im AK Köln - West unter die A1,DEA23,Köln-Weiden,A1,A 1 (Ast),2012,16.3,67.7,reinforced concrete,,1.2,2024,I,7,0,7,6.84582,50.92669
+BR-DE-026946,Olpener Straße(B 55)mit LSW/Olpener Straße (B 55) mit LSW,DEA23,Köln - Merheim,B55,A 3,2004,48.2,20.2,prestressed concrete,,2.3,2023,II,44,0,7,7.04246,50.94143
+BR-DE-026947,Am Flachsroster Weg,DEA23,Mülheim,,A 3,2012,46.1,6.5,prestressed concrete,,2.0,2023,I,9,0,7,7.01392,50.98684
+BR-DE-026948,AS Köln Mülheim,DEA23,Mülheim,A3,A 3,2012,45.1,14.5,prestressed concrete,restriction for heavy traffic,2.0,2023,I,10,0,7,7.01653,50.98354
+BR-DE-026949,Berliner Str. mit LSW/Berliner Str. (L 188),DEA23,Köln-Mülheim,L188,A 3,2012,43.4,20.0,prestressed concrete,,2.2,2023,I,41,0,7,7.02178,50.97975
+BR-DE-026950,DB AG - Gütergleise -,DEA23,Köln-Mülheim,A3,,2012,13.7,19.1,reinforced concrete,,2.3,2023,I,4,0,7,7.02565,50.97716
+BR-DE-026951,DB AG - S-Bahn -/DB AG - S-Bahn - FR Oberhausen,DEA23,Mülheim,A3,,2012,11.6,23.7,reinforced concrete,restriction for heavy traffic,2.3,2023,I,3,0,7,7.02839,50.97398
+BR-DE-026952,"Springbornweg/Am Springborn, FR Oberhausen",DEA23,Köln-Mülheim,A3,G,2012,7.6,25.5,reinforced concrete,restriction for heavy traffic,2.0,2023,I,3,0,7,7.02714,50.97576
+BR-DE-026953,Frankfurter Straße,DEA23,Köln Ostheim,B8,A 4,2021,57.3,15.7,reinforced concrete,,1.1,2022,I,5,0,7,7.04865,50.92048
+BR-DE-026954,NEU Rather Schulstraße NEU/FR Oberhausen,DEA23,Köln Rath-Heumar,A3,G,2024,12.0,23.7,reinforced concrete,,1.5,2023,,7,0,7,7.08038,50.91902
+BR-DE-026955,"AK Köln Gremberg/AK Köln Gremberg, Parallelspur in FR Köln Deutz",DEA23,Gremberg,A4,A 4,1963,50.0,10.0,reinforced concrete,,3.0,2023,IV,10,0,7,7.02742,50.91679
+BR-DE-026956,Kiesgrube Alberty,DEA23,Gremberghoven,A559,,1967,55.0,14.2,prestressed concrete,,2.2,2021,IV,2,0,7,7.03319,50.91264
+BR-DE-026957,Gilgaustraße,DEA23,Köln-Gremberg,,A 559,1964,38.0,6.0,reinforced concrete,,2.8,2024,V,2,0,7,7.04533,50.90824
+BR-DE-026958,AS Porz Gremberghoven,DEA23,Gremberghoven,B8,A 559,1964,59.2,19.0,prestressed concrete,,2.8,2024,V,10,0,7,7.05991,50.9074
+BR-DE-026959,Maarhäuserweg,DEA23,Gremberghoven,L99,A 559,1969,46.0,14.2,prestressed concrete,,2.5,2024,II,6,0,7,7.06554,50.90687
+BR-DE-026960,Theodor-Heuss-Straße mit STW,DEA23,Köln-Porz,L358,A 59,1969,43.0,16.4,prestressed concrete,,2.3,2023,II,18,0,7,7.07704,50.90191
+BR-DE-026961,Fuß und Radweg Heumarer Straße/Heumarer Straße,DEA23,Porz-Eil,,A 59,1969,72.7,3.5,prestressed concrete,,2.5,2023,,5,0,7,7.07917,50.90076
+BR-DE-026962,Wichheimerstraße/Brücke Wichheimer Straße,DEA23,Köln- Holweide,,A 3,2007,47.9,13.5,reinforced concrete,restriction for heavy traffic,2.5,2019,I,16,0,7,7.03327,50.96146
+BR-DE-026963,Bergisch Gladbacher Str. (B 506)/Bergisch Gladbacher Straße (B 506) - FR Köln,DEA23,Köln- Dellbrück,B506,A 3,2007,45.1,11.1,reinforced concrete,restriction for heavy traffic,2.3,2019,I,37,0,7,7.03127,50.96668
+BR-DE-026964,Unterführung der KVB mit LSW/Unterführung der KVB,DEA23,Köln-Poll,A4,,1939,10.6,17.9,reinforced concrete,,2.3,2025,II,8,0,7,7.00632,50.91178
+BR-DE-026965,Gremberger Ring K 16/Gremberger Ring,DEA23,Gremberg,K16,A 4,1954,47.8,14.0,reinforced concrete,,2.9,2023,II,9,0,7,7.02248,50.91593
+BR-DE-026966,Alter Deutzer Postweg,DEA23,Köln Gremberghofen,,A 4,1995,37.0,10.1,prestressed concrete,,2.3,2019,I,9,0,7,7.04411,50.91969
+BR-DE-026967,AD Heumar,DEA23,Köln - Heumar,A4,A 3 (Ast),1954,70.2,12.0,composite steel and concrete,,2.8,2022,IV,3,0,7,7.05926,50.92217
+BR-DE-026968,"Höhenberger Ring (B 55A)/Köln, Höhenberger Ring (B 55A)",DEA23,Köln Höhenberg,K17,A 4,1968,69.0,13.6,prestressed concrete,,2.4,2022,V,15,0,7,7.02751,50.95092
+BR-DE-026969,"Reit, Rad und Gehweg/Merheimer Heide/Reit, Rad und Gehweg ,Merheimer Heide",DEA23,Köln-Merheim,,A 4,1972,59.5,6.0,prestressed concrete,,2.5,2021,,7,0,7,7.03062,50.95146
+BR-DE-026970,AK Köln Ost (BW 2H)- Überflieger/AK Köln Ost (BW 2H),DEA23,Köln-Merheim,A4,A 3,1973,296.5,11.8,prestressed concrete,,2.9,2024,IV,13,0,7,7.03657,50.95284
+BR-DE-026971,AK Köln Ost,DEA23,Köln-Merheim,A4,A 3,1973,172.0,17.8,prestressed concrete,,3.0,2022,III,13,0,7,7.03674,50.95241
+BR-DE-026972,Autobahnkreutz Köln Ost,DEA23,Köln - Merheim,A4,A 4 (Ast),1973,14.9,12.2,prestressed concrete,,2.3,2022,III,12,0,7,7.03762,50.95289
+BR-DE-026973,Autobahnkreutz Köln Ost,DEA23,Köln Merheim,A4,A 4 (Ast),1973,41.6,11.8,prestressed concrete,,2.3,2022,III,7,0,7,7.03918,50.95344
+BR-DE-026974,Faulbach u. Fußweg mit LSW und STW/Faulbach u. Fußweg - FR Aachen,DEA23,Köln-Merheim,A4,G+R,2021,33.2,1.0,reinforced concrete,,2.0,2025,III,2,0,7,7.04375,50.95309
+BR-DE-026975,Ostmerheimer Straße mit LSW/Ostmerheimer Straße FR Aachen,DEA23,Köln-Merheim,A4,G,2021,31.6,1.0,reinforced concrete,,2.2,2019,III,11,0,7,7.04986,50.95241
+BR-DE-026976,Bruchbach BW 12,DEA23,Köln-Merheim,A4,,1973,2.5,77.0,reinforced concrete,,2.4,2020,III,8,0,7,7.05203,50.95208
+BR-DE-026977,AS Köln Merheim (BW14)/AS Köln Merheim Beschleunigungsstreifen,DEA23,Köln Merheim,A4,L 286 N,1972,38.6,10.5,prestressed concrete,,2.8,2021,III,11,0,7,7.0572,50.95138
+BR-DE-026978,Unterführung Wi.-Weg (BW 17)/Unterführung Wi.-Weg BW 17,DEA23,Köln-Brück,A4,WiWeg.,1993,31.3,0.7,reinforced concrete,,2.1,2021,III,7,0,7,7.06864,50.94967
+BR-DE-026979,"Köln-Rath, Mauspfad (BW 18)/Tragkonstruktion für LSW, FR Aachen",DEA23,Köln,A4,L 73,1993,39.4,0.8,reinforced concrete,,2.3,2020,III,2,0,7,7.07908,50.94969
+BR-DE-026980,Overather Straße (BW 19),DEA23,Köln-Brück,,A 4,1973,39.0,10.3,prestressed concrete,,2.3,2021,II,4,0,7,7.08365,50.95064
+BR-DE-026981,Rinderweg (BW 21A)/Rinderweg BW 21 A,DEA23,Köln - Brück,,A 4,1974,39.7,3.5,prestressed concrete,,2.5,2021,,4,0,7,7.08986,50.95098
+BR-DE-026982,AS Berg. Gladbach-Refrath (18),DEA23,Köln-Brück,B55,A 4,1973,51.1,30.0,prestressed concrete,,2.8,2021,III,13,0,7,7.09806,50.94821
+BR-DE-026983,"Flehbachmühlenweg/Flehbachmühlenweg, Rahmenbauwerk für LSW",DEA23,Bensberg-Lustheide,A4,WiWeg.,1991,21.0,0.6,reinforced concrete,,2.0,2021,III,4,0,7,7.10721,50.94598
+BR-DE-026984,Aufahrtsast Köln/Frankfurt,DEA23,Köln-Merheim,A4,,1972,15.2,58.2,prestressed concrete,,2.7,2021,III,9,0,7,7.03841,50.94803
+BR-DE-026985,Straßenüberführung der BAB3 und BAB59 über die KVB/NEU -KVB im AD Heumar - in FR Oberhausen,DEA23,Köln Neubrück,A3,,2022,21.4,22.9,reinforced concrete,,2.2,2023,I,8,0,7,7.05792,50.92615
+BR-DE-026986,Piccoloministraße/FR Oberhausen,DEA23,Köln-Mühlheim,A3,G,2007,8.5,4.2,reinforced concrete,restriction for heavy traffic,2.5,2025,III,6,0,7,7.02982,50.97061
+BR-DE-026987,Piccoloministraße/FR Frankfurt,DEA23,Köln-Mühlheim,A3,,2007,8.5,4.0,reinforced concrete,restriction for heavy traffic,1.7,2025,I,2,0,7,7.02891,50.9684
+BR-DE-026988,Unterführung Faulbach,DEA23,Köln,A3,,1973,3.2,14.8,reinforced concrete,,2.7,2019,IV,20,0,7,7.0345,50.95825
+BR-DE-026989,Unterführung Strunderbach,DEA23,Köln,A4,,2005,4.7,3.4,reinforced concrete,,2.1,2019,IV,21,0,7,7.03453,50.95818
+BR-DE-026990,Schlagbaumsweg,DEA23,Köln-Merheim,,A 3,1973,131.0,11.2,prestressed concrete,,2.7,2020,II,12,1,7,7.03493,50.95713
+BR-DE-026991,AK Köln-Ost mit LSW/duraBAST Gelände im AK Köln-Ost,DEA23,Köln Merheim,,A 4 (Ast),1973,70.5,14.2,prestressed concrete,,2.9,2022,V,12,0,7,7.03678,50.95229
+BR-DE-026992,Mühlenweg/Mühlenweg in FR-Oberhausen,DEA23,Köln Stammheim,A3,Forstw.,2017,13.5,22.3,reinforced concrete,,1.9,2022,I,7,0,7,7.01246,50.99597
+BR-DE-026993,Dünnwalder Kommunalweg,DEA23,Köln Mülheim,L101,A 3,2016,49.8,13.4,prestressed concrete,,1.8,2022,I,8,0,7,7.01227,50.99125
+BR-DE-026994,Abfahrtsast Frankfurt Olpe/FR Olpe u. Köln Zentrum,DEA23,Köln Merheim,A4,,1973,48.2,15.2,prestressed concrete,,2.4,2021,III,9,0,7,7.03876,50.94893
+BR-DE-026995,Gehweg,DEA23,Merheim,,A 3,1973,129.0,5.0,prestressed concrete,,2.8,2020,,9,0,7,7.03844,50.94797
+BR-DE-026996,"Wilhelm Griesinger Straße mit LSW/Wilhelm Griesinger Str., Verbreiterung Ost",DEA23,Köln-Merheim,A3,G,2000,9.8,11.9,reinforced concrete,,2.2,2023,I,13,0,7,7.05128,50.93247
+BR-DE-026997,Unterführung Rösrather Str./Lärmschutzplatte FR Oberhausen,DEA23,Köln-Ostheim,A3,L 284,1983,51.7,5.8,prestressed concrete,,2.5,2024,II,14,1,7,7.05518,50.92876
+BR-DE-026998,AD Heumar BW I,DEA23,Köln,A4,A 3,1942,51.0,12.0,composite steel and concrete,restriction for heavy traffic,2.8,2019,V,7,1,7,7.06043,50.92395
+BR-DE-026999,Porzerstraße,DEA23,Heumar,,A 3,1973,49.8,10.8,composite steel and concrete,,2.9,2019,V,13,0,7,7.07329,50.91982
+BR-DE-027000,Röttgensweg,DEA23,Heumar,,A 3,1973,50.8,10.9,composite steel and concrete,,2.9,2019,V,8,0,7,7.09086,50.9186
+BR-DE-027001,Rather Mauspfad,DEA23,Königsforst,L73,A 3,1973,62.6,16.0,prestressed concrete,,2.9,2021,II,3,0,7,7.0985,50.91679
+BR-DE-027002,AS Köln-Königsforst,DEA23,Königsforst,A3,L 489,1962,44.4,23.0,prestressed concrete,,2.8,2020,V,6,0,7,7.10625,50.91452
+BR-DE-027003,DBAG/Ostseite DBAG,DEA23,Köingsforst,A3,,1967,14.9,8.6,reinforced concrete,,2.4,2019,V,1,0,7,7.10938,50.91272
+BR-DE-027004,Gieselbach,DEA23,Königsforst,A3,,1967,3.6,7.2,reinforced concrete,,2.2,2020,III,1,0,7,7.112,50.91098
+BR-DE-027005,Kurtenwaldsbach,DEA23,Königsforst,A3,,1937,3.8,14.3,reinforced concrete,,2.7,2020,V,1,0,7,7.12922,50.9048
+BR-DE-027006,Flehebach/Flehebach (BW 16),DEA23,Merheim,A4,,1974,2.3,87.5,reinforced concrete,,2.2,2023,III,2,0,7,7.05728,50.94842
+BR-DE-027007,Rennweg,DEA23,Köln-Heumar,,A 3,1984,51.5,4.5,reinforced concrete,,2.3,2021,IV,1,0,7,7.12522,50.90588
+BR-DE-027008,"Heumar, KVB (162 A)",DEA23,Köln-Heumar,A4,,1980,21.4,11.4,prestressed concrete,,3.3,2021,V,8,0,7,7.05892,50.9259
+BR-DE-027009,"Heumar, KVB (BW1)",DEA23,Köln-Heumar,A4,,1980,19.2,16.6,prestressed concrete,,2.2,2021,III,7,0,7,7.05679,50.92644
+BR-DE-027010,AD Heumar,DEA23,Köln-Heumar,A4,A 59 (Ast),1980,24.0,12.5,prestressed concrete,,2.3,2022,IV,8,1,7,7.06023,50.92305
+BR-DE-027011,Autobahndreieck Heumar/AD Heumar - in FR Oberhausen,DEA23,Heumar,A59,A 3,1981,205.5,14.5,composite steel and concrete,,2.9,2022,V,2,0,7,7.06309,50.92251
+BR-DE-027012,Autobahndreieck Heumar/AD Heumar in FR Bonn,DEA23,Heumar,A59,A 3 (Ast),1981,128.5,14.5,prestressed concrete,,2.8,2022,V,4,0,7,7.06103,50.92236
+BR-DE-027013,Aufständerung Heumar/Aufständerung Heumar BW 3C,DEA23,Heumar,A59,Straße,1982,483.0,14.5,prestressed concrete,,2.9,2020,IV,1,0,7,7.06417,50.91823
+BR-DE-027014,Hansestraße,DEA23,Köln-Porz,A59,Sonstige Straße,1980,15.8,14.8,reinforced concrete,,2.4,2022,III,6,0,7,7.06523,50.91415
+BR-DE-027015,AS Köln Rath Maarhäuser Weg mit STW,DEA23,Köln Porz,A59,L 99,1980,29.3,14.5,prestressed concrete,,2.5,2021,IV,37,0,7,7.06766,50.9081
+BR-DE-027016,AD Köln-Porz,DEA23,Porz-Eil,A59,A 59,1981,220.2,14.5,composite steel and concrete,,2.5,2022,V,8,0,7,7.07056,50.90529
+BR-DE-027017,AD Heumar,DEA23,Heumar,A3,A 3 (Ast),1937,31.3,24.0,composite steel and concrete,,2.9,2022,IV,1,0,7,7.06222,50.9229
+BR-DE-027018,AS Köln Poll Siegburger Str. mit LSW/AS Köln Poll,DEA23,Poll,A4,L 82,1994,41.0,19.2,prestressed concrete,,2.3,2024,II,11,0,7,7.00323,50.91007
+BR-DE-027019,Grünbrücke,DEA23,Rath,,A 3,2012,38.2,77.5,prestressed concrete,,1.8,2023,I,1,0,7,7.12219,50.90668
+BR-DE-027021,Reit-Rad-Gehweg,DEA23,Köln-Marienburg,A555,G+R,1938,11.2,23.0,reinforced concrete,,2.1,2021,IV,6,0,7,6.96763,50.89043
+BR-DE-027022,AK Köln - Süd/AK Köln - Süd - Ostbauwerk,DEA23,Köln-Bayenthal,A555,A 4,1936,52.6,23.5,prestressed concrete,,2.4,2020,V,12,0,7,6.96851,50.88541
+BR-DE-027023,Rodenkirchener Str. mit LSW/Rodenkirchener Str.,DEA23,Hochkirchen,A555,L 92,1967,25.2,35.1,prestressed concrete,,2.5,2022,IV,31,0,7,6.96858,50.88255
+BR-DE-027024,Behelfsbrücke im AK Köln Süd/Entflechtungsspur in FR Aachen,DEA23,Köln Raderthal,A4,A 4 (Ast),2017,15.2,6.5,steel,,3.0,2022,II,17,0,7,6.97002,50.88657
+BR-DE-027025,Hahnenstraße (alt Sürtherstraße),DEA23,Rondorf,A555,G,1967,10.0,22.8,reinforced concrete,,2.2,2021,III,9,0,7,6.96964,50.87281
+BR-DE-027026,AS Köln-Rodenkirchen (3),DEA23,Köln-Giesdorf,L186,A 555,1966,52.0,20.4,prestressed concrete,,2.9,2022,V,8,0,7,6.9694,50.86391
+BR-DE-027027,Immendorfer Straße,DEA23,Godorf,A555,K 15,1967,16.0,19.0,reinforced concrete,,2.3,2022,IV,3,0,7,6.96832,50.85212
+BR-DE-027028,Meschenicher Straße,DEA23,Godorf,A555,G,1967,10.2,23.0,reinforced concrete,,2.3,2022,III,6,0,7,6.96801,50.84882
+BR-DE-027029,AS Köln-Godorf (4),DEA23,Godorf,L150,A 555,1966,48.7,19.5,prestressed concrete,,3.0,2024,V,12,0,7,6.9679,50.84757
+BR-DE-027030,Werksstraße Rhein. Olefinwerke,DEA23,Godorf,A555,Grundstücksanbindung / Grundstückszufahrt,1967,7.7,31.4,reinforced concrete,,2.4,2022,III,6,0,7,6.9677,50.84545
+BR-DE-027031,"Rheinische Olefinwerke, Rohrtrasse",DEA23,Godorf,A555,,1967,3.4,61.0,reinforced concrete,,1.8,2023,III,4,0,7,6.96749,50.84351
+BR-DE-027032,AS Eifeltor mit LSW/AS Eifeltor - Auffahrt FR Aachen,DEA23,Köln,A4,Sonstige Straße,1997,142.1,9.5,composite steel and concrete,,3.4,2023,V,4,0,7,6.9209,50.89335
+BR-DE-027033,Kalscheurer Weg mit LSW,DEA23,Köln-Zollstock,A4,G,1956,9.0,19.6,reinforced concrete,,2.7,2024,II,7,0,7,6.92785,50.8901
+BR-DE-027034,Brühler Straße mit LSW/Unterführung B 51 Brühler Straße,DEA23,Köln - Raderthal,A4,B 51,1990,23.4,19.1,prestressed concrete,,2.3,2020,III,9,0,7,6.941,50.88554
+BR-DE-027035,Zum Forstbotanischen Garten mit LSW,DEA23,Köln-Rodenkirchen,A4,L 300,1993,15.0,18.8,prestressed concrete,,2.0,2023,II,10,0,7,6.98001,50.89068
+BR-DE-027036,Konrad Adenauer Straße mit LSW und STW/Konrad Adenauer Strasse,DEA23,Marienburg,A4,K 26,1993,23.5,18.2,prestressed concrete,,2.3,2023,IV,13,0,7,6.98477,50.89462
+BR-DE-027037,Rheinuferbahn mit LSW/Rheinuferbahn,DEA23,Köln-Rodenkirchen,A4,,1939,18.2,57.3,reinforced concrete,,2.3,2022,IV,6,0,7,6.9868,50.89645
+BR-DE-027038,AS Klettenberg Luxemburger Str. mit LSW/AS Köln Klettenberg,DEA23,Klettenberg,A4,B 265,1986,37.0,21.2,prestressed concrete,,2.5,2023,II,9,0,7,6.90943,50.89844
+BR-DE-027039,Weißdornweg,DEA23,Köln-Hochkirchen,,A 4,1989,61.7,10.0,prestressed concrete,,2.5,2019,I,10,0,7,6.96193,50.88419
+BR-DE-027040,Auf dem Schneeberg,DEA23,Köln-Rondorf,,A 4,1988,50.8,6.0,prestressed concrete,,2.4,2024,IV,3,0,7,6.9462,50.88445
+BR-DE-027041,Überführung Am Höfchen/Am Höfchen,DEA23,Köln-Rondorf,,A 4,1988,50.4,10.2,prestressed concrete,,2.3,2020,I,2,0,7,6.9529,50.88377
+BR-DE-027042,Am Eifeltor mit LSW/Am Eifeltor,DEA23,Köln,A4,G,1996,12.7,27.1,reinforced concrete,,2.3,2020,II,7,0,7,6.9251,50.89134
+BR-DE-027043,Zollstocker Weg mit LSW,DEA23,Köln - Klettenberg,A4,G,1996,8.5,9.8,reinforced concrete,,2.1,2020,II,5,0,7,6.92769,50.88939
+BR-DE-027044,"Fußweg, Am Wildzaun",DEA23,Porz Urbach,A59,G+R,1966,2.7,42.4,reinforced concrete,,2.3,2021,III,0,0,7,7.10004,50.88506
+BR-DE-027045,DB-Brücke Porz-Elsdorf,DEA23,Porz-Elsdorf,B8,,2003,26.6,15.0,prestressed concrete,,2.0,2020,I,2,0,7,7.0836,50.8678
+BR-DE-027046,Hirschgrabenstr.,DEA23,Porz-Eil,K19,A 59,1969,43.1,15.3,prestressed concrete,,2.0,2023,II,7,0,7,7.08645,50.89668
+BR-DE-027047,Wirtschaftsweg,DEA23,Porz-Eil,,A 59,1968,38.5,6.0,prestressed concrete,,2.8,2023,IV,5,0,7,7.09159,50.89162
+BR-DE-027048,AK Flughafen,DEA23,Porz-Urbach,A59,L 84,1965,36.8,24.8,prestressed concrete,,2.9,2023,III,3,0,7,7.09386,50.88561
+BR-DE-027049,Waldstraße mit LSW,DEA23,Urbach,A59,L 99,1965,14.8,15.8,reinforced concrete,,2.6,2022,III,4,0,7,7.09437,50.88163
+BR-DE-027050,Friedensstraße mit LSW,DEA23,Porz Urbach/Grengel,A59,G,1965,17.2,14.4,reinforced concrete,,2.7,2022,III,3,0,7,7.09488,50.87631
+BR-DE-027051,Hermann Loens Straße mit LSW/Hermann Loens Straße,DEA23,Porz-Urbach,A59,G,1964,11.2,14.2,reinforced concrete,,2.5,2022,III,3,0,7,7.09524,50.8726
+BR-DE-027052,Nachtigallenstraße,DEA23,Wahnheide,A59,G,1965,17.2,14.2,prestressed concrete,,2.7,2022,III,7,0,7,7.09626,50.86342
+BR-DE-027053,Nibelungenstrasse,DEA23,Porz-Lind,,A 59,1965,43.4,10.5,prestressed concrete,,2.2,2023,III,9,0,7,7.09767,50.8517
+BR-DE-027054,Am Lindener Kreutz mit LSW,DEA23,Lind,A59,G,1965,17.4,32.2,prestressed concrete,,2.5,2022,III,2,0,7,7.09736,50.84679
+BR-DE-027055,AS Porz/Lind Frankfurter Str.,DEA23,Lind,A59,B 8,1965,30.5,18.0,prestressed concrete,,2.7,2022,V,28,0,7,7.09662,50.8441
+BR-DE-027056,DBAG mit STW,DEA23,Porz-Wahn,A59,,1969,59.0,18.2,composite steel and concrete,,2.9,2023,V,9,0,7,7.0959,50.84195
+BR-DE-027057,Zündorfer Weg,DEA23,Porz-Lind,A59,G,1968,8.9,14.2,reinforced concrete,,2.4,2022,III,7,0,7,7.0952,50.83987
+BR-DE-027058,brug invaart haven Köln Niehl I,DEA23,,,waterway,,,,,,,,,0,0,7,6.96864,50.98538
+BR-DE-027059,spoorbrug Köln Süd,DEA23,,,waterway,,,,,,,,,0,0,7,6.9734,50.91723
+BR-DE-027060,brug Köln-Deutz,DEA23,,,waterway,,,,,,,,,13,0,7,6.96572,50.93642
+BR-DE-027061,brug invaart haven Köln-Mühlheim,DEA23,,,waterway,,,,,,,,,1,0,7,6.99216,50.95862
+BR-DE-027062,Zoobrücke Köln,DEA23,,,waterway,,,,,,,,,31,1,7,6.97555,50.95447
+BR-DE-027063,Severinsbrücke,DEA23,,,waterway,,,,,,,,,4,0,7,6.96752,50.93074
+BR-DE-027064,brug haven Köln-Deutz,DEA23,,,waterway,,,,,,,,,3,0,7,6.9734,50.92788
+BR-DE-027065,brug Köln-Mülheim,DEA23,,,waterway,,,,,,,,,33,0,7,6.99559,50.96424
+BR-DE-027066,Hohenzollernbrücke,DEA23,,,waterway,,,,,,,,,2,0,7,6.9655,50.94144
+BR-DE-027067,Wirtschaftsweg,DEA24,Leverkusen-Rheindorf,,A 59,1972,51.1,6.2,prestressed concrete,,2.3,2023,IV,1,0,7,6.94357,51.07009
+BR-DE-027068,AS Leverkusen Rheindorf,DEA24,Leverkusen,L293,A 59,1974,52.9,19.0,prestressed concrete,,2.2,2024,II,4,0,7,6.93971,51.05762
+BR-DE-027069,Rohrkanal im Bereich der AS Lev. Rheindorf,DEA24,Rheindorf,A59,,1973,9.7,18.8,reinforced concrete,,2.0,2020,III,5,0,7,6.93949,51.05742
+BR-DE-027070,Hitdorfer Straße,DEA24,Leverkusen-Rheindorf,A59,G,1974,46.7,14.5,prestressed concrete,,2.5,2020,IV,4,0,7,6.93743,51.05432
+BR-DE-027071,Kleinbahn mit LSW,DEA24,Rheindorf,A59,Straße,1973,14.8,14.5,prestressed concrete,,2.3,2023,III,1,0,7,6.93776,51.05165
+BR-DE-027072,"Wupper mit LSW/Wupper mit LSW, FR Düsseldorf",DEA24,Rheindorf,A59,G+R,1971,126.4,14.2,prestressed concrete,,2.0,2020,V,6,0,7,6.94859,51.04581
+BR-DE-027073,Rohrstollen,DEA24,Leverkusen-Rheindorf,A59,,1973,6.1,42.2,reinforced concrete,,1.9,2020,III,2,0,7,6.95204,51.04462
+BR-DE-027074,AK Leverkusen West (BW 36),DEA24,Leverkusen,A59,A 59,1973,137.5,11.5,prestressed concrete,,2.7,2020,IV,1,0,7,6.96028,51.03921
+BR-DE-027075,AK Leverkusen West (BW 31) mit LSW,DEA24,Leverkusen,A59,L 108,1974,709.0,11.5,prestressed concrete,,3.0,2021,V,4,0,7,6.9764,51.03913
+BR-DE-027076,AK Leverkusen West (BW 32) mit LSW,DEA24,Leverkusen,A59,A 1,1970,678.3,11.5,prestressed concrete,,2.8,2021,V,2,0,7,6.9754,51.03876
+BR-DE-027077,Radgehwegbrücke Opladen,DEA24,Leverkusen,,B 8,1978,72.0,2.9,prestressed concrete,,1.8,2024,,1,0,7,6.99779,51.05559
+BR-DE-027078,Hochstraße^B^ mit LSW/Hochstr. ^B^,DEA24,Leverkusen,A1,B 8,1965,928.0,33.1,prestressed concrete,,2.8,2022,V,2,0,7,6.99384,51.0379
+BR-DE-027079,Hochstraße^A^ mit LSW/Hochstr. ^A^ mit LSW,DEA24,Leverkusen,A1,L 108,1964,527.0,33.0,steel,,3.0,2021,V,0,0,7,6.97624,51.03872
+BR-DE-027080,Rheinbrücke Leverkusen mit LSW incl. Vorlandbrücke/Strombrücke,DEA24,Leverkusen,A1,A 59,1965,687.3,37.1,steel,,3.5,2019,V,6,0,7,6.96422,51.036
+BR-DE-027081,AS Leverkusen Opladen,DEA24,Leverkusen,A3,A 3,1980,45.5,19.0,prestressed concrete,,2.3,2022,IV,4,0,7,6.99172,51.05595
+BR-DE-027082,Mühlenweg,DEA24,Leverkusen Opladen,,A 3,1976,78.3,10.4,prestressed concrete,,2.7,2021,II,4,0,7,6.99425,51.0533
+BR-DE-027083,Europaring (B8)/Europaring (B8) - FR Düsseldorf,DEA24,Leverkusen,B8,A 3,1974,52.5,17.0,prestressed concrete,,2.5,2022,III,15,0,7,6.99762,51.05086
+BR-DE-027084,Kneippstraße,DEA24,Opladen,,A 3,1981,48.8,8.6,prestressed concrete,,2.5,2022,IV,8,0,7,6.98918,51.06076
+BR-DE-027085,Reuschenberger Straße mit LSW,DEA24,Opladen,A3,G,1983,17.1,19.0,reinforced concrete,,2.3,2025,III,4,0,7,6.98798,51.06463
+BR-DE-027086,"Wupperbrücke mit LSW/Wupperbrücke Rahmen Wl. Nord, FR Oberhausen",DEA24,Opladen,A3,Sonstige Straße,1983,76.4,18.7,prestressed concrete,,2.9,2025,IV,2,0,7,6.98774,51.0677
+BR-DE-027087,Kämper Weg mit LSW/Kämper Weg,DEA24,Opladen,A3,G,1983,5.1,18.7,reinforced concrete,,2.2,2020,III,6,0,7,6.98781,51.0694
+BR-DE-027088,Rheindorfer Straße,DEA24,Leverkusen,L291,A 3,1981,46.4,18.8,prestressed concrete,,2.5,2022,II,17,1,7,6.98795,51.0727
+BR-DE-027089,Entwässerungsleitung Kämper Weg,DEA24,Leverkusen,,,1983,3.0,8.5,reinforced concrete,,2.1,2022,IV,4,0,7,6.98782,51.06951
+BR-DE-027090,Radgehwegbrücke Rheinpark Leverkusen,DEA24,Leverkusen,,A 59,2003,88.0,3.5,steel,,2.3,2021,,1,0,7,6.96581,51.0353
+BR-DE-027091,Vorland- und Strombrücke Leverkusen - NEU -/Strombrücke FR Trier,DEA24,Wiesdorf,A1,waterway,2023,688.7,33.6,steel,,1.3,2023,I,3,0,7,6.96086,51.03412
+BR-DE-027092,"Brücken ""Europaring"" Opladen/Brücke ""Europaring"" Opladen, West",DEA24,Leverkusen-Opladen,B8,B 8,1974,42.8,19.0,prestressed concrete,,2.0,2019,III,15,0,7,7.00066,51.05506
+BR-DE-027093,Altenberger Straße,DEA24,Lützenkirchen,L219,A 1,1976,61.3,15.8,prestressed concrete,,3.0,2022,II,12,0,7,7.07165,51.06354
+BR-DE-027094,Bruchhausener Straße,DEA24,Bruchhausen,K4,A 1,1974,47.1,10.5,prestressed concrete,,2.8,2022,III,5,0,7,7.06184,51.05872
+BR-DE-027095,Von-Knoeringen-Straße,DEA24,Lützenkirchen,A1,L 58,1973,27.0,19.0,prestressed concrete,,2.3,2020,IV,1,0,7,7.05672,51.05668
+BR-DE-027096,Feldweg Bürgerbusch,DEA24,Leverkusen,,A 1,1970,65.9,6.5,reinforced concrete,,2.2,2020,IV,16,1,7,7.04168,51.0516
+BR-DE-027097,Bismarckstraße mit LSW/Bismarckstraße,DEA24,Leverkusen,A1,A 1 (Ast),1964,19.6,20.8,prestressed concrete,,2.4,2022,III,14,0,7,7.00263,51.04015
+BR-DE-027098,Alkenrather Straße,DEA24,Leverkusen,L288,A 1,1982,57.8,9.8,prestressed concrete,,2.3,2023,II,20,0,7,7.01938,51.04598
+BR-DE-027099,Kiesgrube,DEA24,Leverkusen-Alkenrath,,A 1,1983,57.8,4.5,prestressed concrete,,2.4,2023,IV,19,0,7,7.01892,51.04583
+BR-DE-027100,Robert Blum Straße,DEA24,Leverkusen,,A 3,1970,49.1,16.5,prestressed concrete,,2.2,2022,III,10,0,7,7.00316,51.047
+BR-DE-027101,Im Eisholz,DEA24,Leverkusen,A1,G,1981,12.0,7.1,reinforced concrete,,3.0,2025,III,5,0,7,7.00563,51.04449
+BR-DE-027102,AK Leverkusen/AK Leverkusen Nebenfahrbahn,DEA24,Leverkusen,A3,A 1,1961,54.3,9.4,steel,restriction for heavy traffic,2.9,2022,V,10,0,7,7.00731,51.04188
+BR-DE-027103,Dhünnbrücke mit LSW/Dhünnbrücke in FR Oberhausen,DEA24,Leverkusen,A1,G,1961,67.4,15.6,reinforced concrete,,2.7,2022,IV,18,0,7,7.00841,51.03855
+BR-DE-027104,Gustav Heinemann Straße mit LSW/Gustav Heinemann Straße,DEA24,Leverkusen-Manfort,A3,L 290,1961,31.5,18.8,composite steel and concrete,,3.0,2020,V,41,0,7,7.0099,51.03145
+BR-DE-027105,AS Leverkusen,DEA24,Leverkusen,,A 3,1958,35.0,22.0,prestressed concrete,,2.9,2019,II,42,0,7,7.0116,51.02384
+BR-DE-027106,"B57, UF Malefinkbach",DEA26,Körrenzig,B57,,1982,6.7,11.5,reinforced concrete,,2.2,2022,II,0,0,7,6.27644,51.00189
+BR-DE-027107,Überführung K 7,DEA26,Titz,K7,A 44,1973,47.2,15.0,reinforced concrete,,2.4,2022,II,2,0,7,6.39632,51.00276
+BR-DE-027108,AS Titz (9),DEA26,Titz,A44,L 226,1973,26.8,16.5,prestressed concrete,,2.2,2021,IV,8,0,7,6.40417,51.00783
+BR-DE-027109,Wirtschaftsweg,DEA26,Titz,A44,WiWeg.,1973,6.7,15.0,reinforced concrete,,2.2,2021,III,2,0,7,6.41251,51.01198
+BR-DE-027110,Gemeindestraße,DEA26,Titz,,A 44,1974,48.0,10.0,prestressed concrete,,2.4,2022,II,1,0,7,6.42302,51.01592
+BR-DE-027111,Wirtschaftsweg,DEA26,Titz,A44,WiWeg.,1973,14.2,15.0,reinforced concrete,,2.2,2021,III,1,0,7,6.43383,51.01925
+BR-DE-027112,Unterführung L 241,DEA26,Titz,A44,L 241,1974,36.9,30.0,prestressed concrete,,2.3,2021,IV,0,0,7,6.44243,51.02212
+BR-DE-027113,AS Jackerath (16),DEA26,Titz,A61,L 241,1974,16.7,58.9,reinforced concrete,,2.2,2020,III,3,0,7,6.45526,51.0402
+BR-DE-027114,Überführung der L 277 (über A44neu)/Überführung der L 277,DEA26,Jackerath,L277,A 44,2014,52.3,15.6,prestressed concrete,,2.2,2025,I,0,0,7,6.45998,51.02933
+BR-DE-027115,ÜF der Rampe AK Holz-Koblenz,DEA26,Jackerath,A44,A 44,2015,62.9,16.4,prestressed concrete,,2.0,2020,I,0,0,7,6.46927,51.03204
+BR-DE-027116,"A44, Unterführung der A61/A44, Überbau Nord, FR Aachen",DEA26,Jackerath,A44,A 61,2017,81.3,26.8,composite steel and concrete,,2.0,2022,I,1,0,7,6.47264,51.03282
+BR-DE-027117,ÜF Rampe AK Holz-Koblenz,DEA26,Jackerath,A44,A 61,2015,77.1,15.7,prestressed concrete,restriction for heavy traffic,1.0,2020,I,0,0,7,6.46939,51.03386
+BR-DE-027118,"B57, Gereonsweiler Fließ Puffendorf",DEA26,Puffendorf,B57,,1973,2.8,18.4,reinforced concrete,,2.0,2024,II,0,0,7,6.21585,50.9437
+BR-DE-027119,"B56, Hoengener Fließ",DEA26,Dürboslar,B56,,1972,2.4,28.0,steel,restriction for heavy traffic,2.2,2020,I,0,0,7,6.2685,50.90261
+BR-DE-027120,Wirtschaftsweg,DEA26,Aldenhoven,,A 44,1974,48.6,6.0,prestressed concrete,,2.2,2022,IV,2,0,7,6.31777,50.9109
+BR-DE-027121,"AS Jülich-West (7)/AS Jülich-West (7), ÜBB Nord-Ost",DEA26,Jülich,B56,A 44,1974,68.0,11.0,reinforced concrete,,2.3,2022,II,6,0,7,6.32336,50.91403
+BR-DE-027122,Kleinbahn u. L 14,DEA26,Koslar,A44,K 6,1973,24.3,16.6,prestressed concrete,,2.2,2021,IV,3,0,7,6.32859,50.91773
+BR-DE-027123,"B57, Unterführung Mühlenteich",DEA26,Linnich,B57,,1952,7.0,11.7,reinforced concrete,,2.5,2024,II,3,0,7,6.26528,50.9856
+BR-DE-027124,"B56, Brücke Maarstraße",DEA26,Dürboslar,B56,G+R,2002,10.8,15.5,reinforced concrete,,1.8,2024,I,0,0,7,6.25986,50.90809
+BR-DE-027125,"B57, Rurbrücke Linnich",DEA26,Linnich,B57,,2002,81.7,13.8,composite steel and concrete,,2.0,2019,I,2,0,7,6.27141,50.98924
+BR-DE-027126,AS Aldenhoven (6),DEA26,Aldenhoven,A44,B 56,1973,20.0,16.8,prestressed concrete,,2.3,2020,IV,8,0,7,6.27661,50.89885
+BR-DE-027127,Unterführung L 228,DEA26,Aldenhoven,A44,L 228,1973,11.1,15.2,reinforced concrete,,3.3,2025,III,0,0,7,6.28142,50.90074
+BR-DE-027128,Merzbach,DEA26,Aldenhoven,A44,,1973,8.2,77.5,reinforced concrete,,2.8,2019,III,0,0,7,6.28944,50.90202
+BR-DE-027129,Engelsdorfer Weg/Engelsdorf Aldenhoven,DEA26,Aldenhoven,A44,G,1973,13.9,15.2,reinforced concrete,,2.9,2025,III,0,0,7,6.29076,50.90211
+BR-DE-027130,"B55, Unterführung Wirtschaftsweg",DEA26,Mersch,B55,WiWeg.,1973,6.7,15.5,reinforced concrete,,2.0,2025,II,0,0,7,6.37032,50.96154
+BR-DE-027131,"B56, Fußgängertunnel Jülich",DEA26,Jülich,B56,G+R,1983,3.2,24.4,reinforced concrete,,1.8,2020,II,3,0,7,6.35591,50.91007
+BR-DE-027132,"B56, Unterführung Mühlenteich",DEA26,Jülich,B56,,1982,5.6,15.5,reinforced concrete,,2.4,2020,II,1,0,7,6.34401,50.91272
+BR-DE-027133,Mühlenteich,DEA26,Koslar,A44,,1973,5.6,55.2,reinforced concrete,,2.0,2021,III,2,0,7,6.33417,50.92324
+BR-DE-027134,Schwarzer Weg / Rurauenstraße,DEA26,Koslar,A44,G,1973,20.0,14.8,prestressed concrete,,2.3,2021,IV,2,0,7,6.33465,50.92386
+BR-DE-027135,Rur,DEA26,Jülich,A44,,1975,141.0,15.0,prestressed concrete,,2.9,2021,V,0,0,7,6.34251,50.9381
+BR-DE-027136,Unterführung L 253,DEA26,Jülich,A44,L 253,1974,21.9,15.2,prestressed concrete,,2.5,2021,IV,4,0,7,6.34353,50.9403
+BR-DE-027137,Rurtalbahn und Wirtschaftsweg,DEA26,Jülich,A44,WiWeg.,1973,16.0,15.0,prestressed concrete,,2.2,2021,III,2,0,7,6.34561,50.94443
+BR-DE-027138,Wirtschaftsweg,DEA26,Mersch,,A 44,1973,48.6,6.5,prestressed concrete,,2.4,2022,IV,3,0,7,6.35545,50.95748
+BR-DE-027139,AS Jülich-Ost (8),DEA26,Jülich,B55,A 44,1973,47.2,19.0,prestressed concrete,,2.3,2022,II,4,1,7,6.3639,50.96534
+BR-DE-027140,Wirtschaftsweg,DEA26,Mersch,,A 44,1973,48.6,6.0,prestressed concrete,,2.2,2022,IV,0,0,7,6.36794,50.96909
+BR-DE-027141,Wirtschaftsweg Müntz,DEA26,Jülich,,A 44,1973,48.6,6.0,prestressed concrete,,2.3,2022,IV,0,0,7,6.37612,50.97861
+BR-DE-027142,Malefinkbach,DEA26,Titz-Hasselsweiler,A44,Forstw.,1973,14.4,15.0,reinforced concrete,,2.2,2025,III,1,0,7,6.38013,50.98494
+BR-DE-027143,Überführung K 5,DEA26,Hasselsweiler,K5,A 44,1973,51.7,15.0,prestressed concrete,,2.8,2022,II,1,0,7,6.3828,50.9891
+BR-DE-027144,Wirtschaftsweg,DEA26,Titz,,A 44,1973,47.0,6.0,prestressed concrete,,2.5,2022,IV,2,0,7,6.38691,50.99431
+BR-DE-027145,"B55, Unterführung der L241",DEA26,Mersch,B55,L 241,1987,23.3,14.5,prestressed concrete,,2.3,2022,II,1,0,7,6.37422,50.95449
+BR-DE-027146,"B55, Überführung Wweg",DEA26,Mersch,,B 55,1987,23.6,6.0,prestressed concrete,,1.8,2022,III,1,0,7,6.37926,50.95103
+BR-DE-027147,"B55, ÜF Haubourdinstr.",DEA26,Welldorf,,B 55,1987,22.8,10.0,prestressed concrete,,1.8,2022,I,0,0,7,6.39495,50.9477
+BR-DE-027148,"B55, UF L264 und L213",DEA26,Welldorf,B55,L 213,1987,32.6,14.5,prestressed concrete,,2.2,2022,II,1,0,7,6.4185,50.94205
+BR-DE-027149,"B55, ÜF Wweg Güsten",DEA26,Güsten,,B 55,1986,19.0,6.5,prestressed concrete,,2.3,2022,II,0,0,7,6.43555,50.94878
+BR-DE-027150,"B55, ÜF Wweg bei Höllen",DEA26,Hoellen,,B 55,1986,25.0,4.5,prestressed concrete,,2.2,2022,IV,0,0,7,6.46482,50.95177
+BR-DE-027151,"B55, Überführung RWE Werkstraße",DEA26,Höllen,,B 55,1987,85.5,11.3,prestressed concrete,,2.3,2022,I,0,0,7,6.4775,50.94958
+BR-DE-027152,"B55, ÜF Wweg",DEA26,Oberembt,,B 55,1986,30.0,6.0,prestressed concrete,,2.1,2022,IV,0,0,7,6.49244,50.94752
+BR-DE-027153,"B55, Unterführung Landwehrgraben",DEA26,Welldorf,B55,,1987,4.1,18.8,reinforced concrete,,1.1,2025,I,0,0,7,6.39879,50.94639
+BR-DE-027154,"B56, Unterführung Wweg und Gleis",DEA26,Jülich,B56,WiWeg.,1990,28.0,15.5,prestressed concrete,,2.4,2019,I,1,0,7,6.36079,50.90622
+BR-DE-027155,"B56, Unterführung Wweg",DEA26,Jülich,B56,WiWeg.,1991,8.0,15.5,reinforced concrete,,2.2,2025,I,0,0,7,6.36965,50.90094
+BR-DE-027156,"B56, Rurbrücke",DEA26,Jülich,B56,Radweg,1982,156.0,15.5,prestressed concrete,,2.3,2020,II,0,0,7,6.35483,50.9106
+BR-DE-027157,Dürboslarer Straße/Dürboslarer Weg,DEA26,Niedermerz,A44,G,1972,9.1,14.7,reinforced concrete,,2.7,2025,III,3,0,7,6.26156,50.88672
+BR-DE-027158,Unterführung L 136,DEA26,Aldenhoven,A44,L 136,1973,55.4,14.5,prestressed concrete,,2.5,2019,IV,0,0,7,6.26676,50.89046
+BR-DE-027159,Wirtschaftsweg,DEA26,Aldenhoven,A44,WiWeg.,1972,30.5,11.2,reinforced concrete,,2.5,2025,III,0,0,7,6.27145,50.89505
+BR-DE-027160,Langweilerstraße,DEA26,Aldenhoven,,A 44,1987,42.8,11.9,prestressed concrete,,2.5,2023,I,2,0,7,6.24515,50.88028
+BR-DE-027161,"B56, UF Mühlenteich und Wweg",DEA26,Selgersdorf,B56,WiWeg.,1971,8.4,20.0,reinforced concrete,,2.2,2025,II,0,0,7,6.40397,50.88588
+BR-DE-027162,"B264, Unterführung Schlichbach",DEA26,Geich,B264,,1970,3.6,15.1,reinforced concrete,,2.3,2025,II,1,0,7,6.39938,50.81072
+BR-DE-027163,"B264, Unterführung Konzendorfer Bach",DEA26,Konzendorf,B264,,1954,3.6,15.4,reinforced concrete,,2.6,2025,II,3,0,7,6.41811,50.80625
+BR-DE-027164,"B56, Unterführung Mühlenteich",DEA26,Krauthausen,B56,,1965,5.2,19.5,reinforced concrete,,2.2,2022,II,0,0,7,6.43013,50.87023
+BR-DE-027165,"B56, Unterführung Bach",DEA26,Köttenich,B56,,1956,3.1,19.5,reinforced concrete,,2.8,2022,II,1,0,7,6.43819,50.859
+BR-DE-027166,"B399, DB Brücke",DEA26,Düren,B399,,2015,44.6,22.2,steel,,2.7,2020,I,18,0,7,6.48826,50.81467
+BR-DE-027167,"B399, UF Rurtalbahn bei Düren",DEA26,Düren,B399,,1960,27.6,24.4,prestressed concrete,,2.2,2024,V,31,0,7,6.48788,50.81568
+BR-DE-027168,"B56n, Unterführung Heerweg/B56n, Unterführung Heerstraße",DEA26,Düren,B56,G,2021,16.2,21.6,reinforced concrete,,1.7,2021,I,15,0,7,6.48651,50.81896
+BR-DE-027169,"Mühlengraben/Mühlengraben, Verbreiterungsteil",DEA26,Hoven,A4,,2004,5.9,16.9,reinforced concrete,,2.8,2020,III,2,0,7,6.37243,50.83535
+BR-DE-027170,"B56, KFA Graben Jülich",DEA26,Jülich,B56,,1990,21.3,14.8,prestressed concrete,,2.2,2025,I,1,0,7,6.38582,50.89449
+BR-DE-027171,"B56, UF Mühlenteich",DEA26,Jülich,B56,,1990,9.2,15.6,reinforced concrete,,2.2,2025,I,0,0,7,6.38709,50.89415
+BR-DE-027172,Rurbrücke,DEA26,Birkesdorf,A4,G+R,1986,105.2,18.5,prestressed concrete,,2.8,2022,III,2,0,7,6.44313,50.83677
+BR-DE-027173,"B264, ÜF WW Langerwehe",DEA26,Langerwehe,,B 264,1995,25.4,6.0,prestressed concrete,,2.4,2024,III,1,0,7,6.34143,50.82596
+BR-DE-027174,"B264, GRABEN LANGERWEHE",DEA26,Langerwehe,B264,,1995,4.3,13.1,reinforced concrete,,2.2,2025,I,1,0,7,6.34194,50.82589
+BR-DE-027175,"B264, FRENZER FLIES",DEA26,Langerwehe,B264,,1995,5.0,15.2,reinforced concrete,,2.2,2025,I,0,0,7,6.34833,50.82506
+BR-DE-027176,"B264, WEHEBACH LANGERWEHE",DEA26,Langerwehe,B264,,1996,14.6,13.1,reinforced concrete,,2.2,2025,I,0,0,7,6.36964,50.82231
+BR-DE-027177,"B264, BRÜCKE MÜHLENGRABEN",DEA26,Langerwehe,B264,,1995,14.0,13.1,reinforced concrete,,2.2,2025,I,0,0,7,6.37125,50.82211
+BR-DE-027178,"B264, Unterführung Mühlenweg",DEA26,Langerwehe,B264,G,1996,13.1,13.1,reinforced concrete,,2.4,2024,I,0,0,7,6.37281,50.82191
+BR-DE-027179,"B264, UF Geicher Bach",DEA26,Langerwehe,B264,,1995,5.2,16.0,reinforced concrete,,2.2,2025,I,2,1,7,6.37787,50.81651
+BR-DE-027180,"B264, Rad- und Gehwegunterführung",DEA26,Langerwehe,B264,G+R,2000,3.9,11.5,reinforced concrete,,1.8,2023,I,0,0,7,6.36639,50.8227
+BR-DE-027181,Wirtschaftsweg Frenz,DEA26,Frenz,,A 4,2001,52.0,6.0,composite steel and concrete,,2.7,2025,III,2,0,7,6.35692,50.83463
+BR-DE-027182,Wehebach,DEA26,Luchem,A4,,2004,21.0,18.0,reinforced concrete,,2.0,2020,III,2,0,7,6.36984,50.83533
+BR-DE-027183,Unterführung der Mittelstraße (ehem. L 12)/Unterführung der Mittelstraße (ehem. L12),DEA26,Luchem,A4,L 12,2004,14.8,18.1,reinforced concrete,,2.0,2020,II,3,0,7,6.37113,50.83534
+BR-DE-027184,Wirtschaftsweg,DEA26,Luchem,A4,WiWeg.,2004,7.4,18.5,reinforced concrete,,2.0,2020,II,2,0,7,6.3782,50.83539
+BR-DE-027185,Wirtschaftsweg Merken,DEA26,Merken,,A 4,2001,52.0,6.0,composite steel and concrete,,2.5,2025,III,5,0,7,6.4017,50.83549
+BR-DE-027186,Überführung K 35 (Am Gieselspfad),DEA26,Merken,K35,A 4,2002,52.0,12.8,composite steel and concrete,,2.3,2025,I,2,0,7,6.41631,50.83542
+BR-DE-027187,Schlichbach,DEA26,Hoven,A4,,2004,11.8,19.0,reinforced concrete,,2.1,2020,II,3,0,7,6.42758,50.83536
+BR-DE-027188,L 257 u. Lendersdorfer Mühlenteich/L 257 Überbau Nord (FR Aachen),DEA26,Merken/Hoven,A4,L 257,2004,102.0,17.7,prestressed concrete,,2.5,2020,III,4,0,7,6.43704,50.83566
+BR-DE-027189,Katzbach,DEA26,Hoven,A4,Forstw.,2005,10.6,18.0,reinforced concrete,restriction for heavy traffic,2.1,2022,II,1,0,7,6.4463,50.83744
+BR-DE-027190,Mühlenteich,DEA26,Hoven,A4,Forstw.,2005,6.1,18.0,reinforced concrete,restriction for heavy traffic,2.2,2022,II,1,0,7,6.44838,50.83789
+BR-DE-027191,AS Düren (6),DEA26,Düren,B56,A 4,2005,50.4,25.5,prestressed concrete,,2.4,2022,II,22,0,7,6.45304,50.83889
+BR-DE-027192,Unterführung der EVS-Bahnlinie (Euregio),DEA26,Weisweiler,A4,,2008,10.6,17.5,reinforced concrete,restriction for heavy traffic,2.1,2019,I,2,0,7,6.34028,50.8331
+BR-DE-027193,"Unterführung Frenzer Fließ/Frenzer Fließ, FR Aachen",DEA26,Weisweiler,A4,,2008,3.5,26.8,reinforced concrete,,1.0,2025,I,4,1,7,6.34315,50.8333
+BR-DE-027194,Unterführung K 34 / Langerweher Fließ/Unterführung K 34/Langerweher Fließ FR Aachen,DEA26,Weisweiler,A4,K 34,2008,13.8,14.8,reinforced concrete,,2.2,2019,I,3,0,7,6.34651,50.83362
+BR-DE-027195,AS Langerwehe (5d)/Überführung der L 12n über die A4,DEA26,Luchem,L12,A 4,2015,42.3,11.5,prestressed concrete,,2.4,2021,I,13,0,7,6.38366,50.83539
+BR-DE-027196,Überführung der K2,DEA26,Arnoldsweiler,K2,A 4,2006,55.4,11.5,prestressed concrete,restriction for heavy traffic,2.2,2023,I,1,0,7,6.49038,50.84971
+BR-DE-027197,Überführung Wirtschaftsweg,DEA26,Huchem-Stammeln,,A 4,2009,52.0,6.0,reinforced concrete,,1.2,2020,I,1,0,7,6.46852,50.84286
+BR-DE-027198,Überführung Wweg/Überführung Wirtschaftsweg,DEA26,Arnoldsweiler,,A 4,2009,55.0,6.0,reinforced concrete,,1.0,2020,I,2,1,7,6.48323,50.84746
+BR-DE-027199,"B56, UF Rurtalbahn/UF Rurtalbahn",DEA26,Düren,B56,,2021,16.6,36.1,reinforced concrete,,1.9,2021,I,5,0,7,6.48856,50.81761
+BR-DE-027200,"K2 (Arnoldsweilerweg), UF Rurtalbahn",DEA26,Düren,,,2021,14.7,16.0,reinforced concrete,,2.2,2021,I,8,0,7,6.48801,50.81867
+BR-DE-027201,"B56, UF DB Strecke/Überbau Nord",DEA26,Düren,B56,,2017,51.6,10.9,composite steel and concrete,restriction for heavy traffic,1.3,2021,I,0,0,7,6.49202,50.8179
+BR-DE-027202,"B264, UF Ellebach",DEA26,Merzenich,B264,,1993,4.4,13.5,reinforced concrete,,1.8,2022,I,3,0,7,6.53056,50.81856
+BR-DE-027203,"B264 (entlang), Radwegbrücke über den Ellebach",DEA26,Merzenich,,,2000,10.0,2.8,reinforced concrete,,2.4,2022,,3,0,7,6.53056,50.81856
+BR-DE-027204,"Bachbrücke Ellebach, mit LSW/Überbau Nord, FR Aachen",DEA26,Ellen,A4,,2011,16.6,18.2,prestressed concrete,restriction for heavy traffic,2.2,2020,I,3,0,7,6.4997,50.85163
+BR-DE-027205,AS Merzenich (7a)/Überführung der L 264,DEA26,Arnoldsweiler,L264,A 4,2009,49.2,13.2,prestressed concrete,restriction for heavy traffic,2.3,2020,I,3,0,7,6.51544,50.84769
+BR-DE-027206,Überführung Wirtschaftsweg bei Merzenich,DEA26,Merzenich,,A 4,2010,52.2,4.5,prestressed concrete,,2.8,2021,I,1,0,7,6.53007,50.84645
+BR-DE-027207,Amphibiendurchlass,DEA26,Merzenich,A4,,2013,2.3,64.7,reinforced concrete,,1.5,2024,I,2,0,7,6.52902,50.84626
+BR-DE-027208,"B56n, UF Merzenicher Str./Teilbauwerk Ost, FR A4",DEA26,Düren,B56,G,2020,21.9,10.6,prestressed concrete,,2.4,2025,I,0,0,7,6.51136,50.81612
+BR-DE-027209,"B56n,UF Bördebahn Düren-Zülpich/B56n, UF Bördebahn Düren-Zülpich",DEA26,Düren,B56,,2018,29.5,11.6,composite steel and concrete,,2.4,2023,I,4,2,7,6.52354,50.80365
+BR-DE-027210,"B399, WW UF Hohlweg",DEA26,Gey,B399,WiWeg.,2009,15.8,11.0,reinforced concrete,restriction for heavy traffic,2.0,2020,I,0,0,7,6.42529,50.74682
+BR-DE-027211,"B399, WW UF Bruchweiher",DEA26,Gey,B399,WiWeg.,2009,14.8,11.0,reinforced concrete,restriction for heavy traffic,1.9,2020,I,0,0,7,6.42672,50.75322
+BR-DE-027212,Südtangente/Mühlenteich/B 399 Südtangente Düren,DEA26,Düren,B399,,1977,6.3,18.5,reinforced concrete,,2.5,2024,II,2,0,7,6.46982,50.78644
+BR-DE-027213,"B399, Birgeler Bach",DEA26,Düren/Rölsdorf,B399,,1977,3.7,33.0,reinforced concrete,,2.1,2024,II,1,0,7,6.47037,50.78692
+BR-DE-027214,"B477, UF Mersheimer Graben",DEA26,Sievernich,B477,,1978,3.6,18.8,reinforced concrete,,2.2,2023,II,0,0,7,6.64149,50.755
+BR-DE-027215,"B56, ÜF Budepützweg",DEA26,Soller,,B 56,2019,29.7,6.0,prestressed concrete,,1.2,2024,I,0,0,7,6.55289,50.74028
+BR-DE-027216,"B56, UF Bendesgraben",DEA26,Frangenheim,B56,,2016,3.9,10.9,reinforced concrete,,2.0,2021,I,1,0,7,6.56214,50.73634
+BR-DE-027217,"B56n, UF Fußweg Soller (Wolfsgraben)",DEA26,Soller,B56,Gehweg,2017,4.6,11.2,reinforced concrete,,1.6,2022,I,1,0,7,6.56556,50.73374
+BR-DE-027218,"B56, UF Schnocksgraben",DEA26,Frangenheim,B56,,2020,3.9,11.7,reinforced concrete,,1.0,2025,I,1,0,7,6.56986,50.73039
+BR-DE-027219,"B56, ÜF WW Waldstraße/ÜF WW Waldstraße",DEA26,Soller,,B 56,2020,16.2,6.0,prestressed concrete,,1.7,2025,I,0,0,7,6.5712,50.72908
+BR-DE-027220,"B56, UF Füssenicher Bach",DEA26,Froitzheim,B56,,2015,3.9,11.5,reinforced concrete,,2.7,2020,I,0,0,7,6.58106,50.71319
+BR-DE-027221,"B56, ÜF WW Sievernicher Str.",DEA26,Düren,,B 56,2014,23.4,5.5,prestressed concrete,,2.0,2025,I,1,0,7,6.51818,50.78532
+BR-DE-027222,"B265, Radwegbrücke UF Wollersheimer Bach",DEA26,Wollersheim,,,2009,10.4,3.5,reinforced concrete,,1.0,2020,,0,0,7,6.5538,50.66674
+BR-DE-027223,"B265, ÜF Wirtschaftsweg bei Wollersheim",DEA26,Wollersheim,,B 265,1991,41.0,6.0,prestressed concrete,,2.4,2024,III,0,0,7,6.55434,50.66789
+BR-DE-027224,"B265, Überführung WWeg",DEA26,Wollersheim,,B 265,1990,26.0,6.0,prestressed concrete,,2.4,2024,III,0,0,7,6.55979,50.67402
+BR-DE-027225,"B265, Unterführung Wweg",DEA26,Wollersheim,B265,WiWeg.,1992,11.9,24.0,reinforced concrete,,1.9,2024,I,1,0,7,6.56185,50.6747
+BR-DE-027226,Wirtschaftsweg,DEA27,Titz,,A 61,1976,53.2,6.0,prestressed concrete,,2.4,2023,IV,0,0,7,6.4842,51.02383
+BR-DE-027227,Hauptwirtschaftsweg,DEA27,Kirchherten,,A 61,1977,48.4,6.0,prestressed concrete,,1.7,2025,IV,0,0,7,6.49203,51.0156
+BR-DE-027228,ÜF Rampe KO - AK Holz über Rampe KO - AC/Jackerath,DEA27,Jackerath,A44,A 44 (Ast),2015,27.5,13.1,reinforced concrete,,1.3,2020,I,3,0,7,6.4775,51.03166
+BR-DE-027229,A 44 über Tarnsportbandtrasse/A44 FR AK Jackerath,DEA27,AK Jackerath neu nach AK Holz,A44,,2016,108.5,18.1,reinforced concrete,,2.3,2021,I,0,0,7,6.49619,51.04164
+BR-DE-027230,Überführung L 48,DEA27,Pütz,L48,A 61,1977,38.3,11.0,prestressed concrete,,2.2,2025,II,1,0,7,6.50169,51.0113
+BR-DE-027231,Gemeindeverbindungsstraße 17,DEA27,Pütz,,A 61,1977,53.2,6.0,prestressed concrete,,2.3,2025,IV,0,0,7,6.51638,51.00645
+BR-DE-027232,Überführung K 36,DEA27,Bedburg-Königshofen,K36,A 61,1977,167.1,12.8,prestressed concrete,,2.5,2020,II,2,0,7,6.53118,51.00156
+BR-DE-027233,"B59, Überführung eines Wirtschaftsweges",DEA27,Stommeln,,B 59,1990,65.8,6.0,prestressed concrete,,2.3,2020,III,1,1,7,6.74069,51.01563
+BR-DE-027234,"B59, Überführung einer Gemeindestraße",DEA27,Stommeln,,B 59,1989,23.1,11.8,prestressed concrete,,2.1,2025,I,0,0,7,6.74496,51.01376
+BR-DE-027235,"B59, Unterführung Radweg und Stommelner Bach",DEA27,Stommeln,B59,G+R,1990,13.1,14.5,reinforced concrete,,2.3,2024,I,1,0,7,6.74598,51.01326
+BR-DE-027236,"B59, Überführung der K20",DEA27,Stommeln,K20,B 59,1990,46.0,12.8,reinforced concrete,,2.0,2020,I,0,0,7,6.75101,51.01047
+BR-DE-027237,"B59, Überführung der L93",DEA27,Stommeln,L93,B 59,1994,23.4,15.7,prestressed concrete,,2.9,2024,I,7,0,7,6.75445,51.00831
+BR-DE-027238,"B59, Unterführung Wweg & Graben",DEA27,Stommeln,B59,WiWeg.,1990,12.4,14.5,reinforced concrete,,2.3,2020,II,1,0,7,6.76043,51.00444
+BR-DE-027239,"B59, Unterführung eines Wirtschaftsweges",DEA27,Stommeln,B59,WiWeg.,1990,12.4,14.5,reinforced concrete,,1.9,2020,II,0,0,7,6.72571,51.0198
+BR-DE-027240,Leitungssicherung RTL DN 900,DEA27,Rommerskirchen,B59,,2009,4.8,14.3,reinforced concrete,restriction for heavy traffic,1.0,2023,I,3,0,7,6.72095,51.0205
+BR-DE-027241,Große Erft mit LSW/Große Erft,DEA27,Thorr,A61,,1986,13.2,14.8,prestressed concrete,,2.5,2022,III,0,0,7,6.64275,50.93888
+BR-DE-027242,AS Bergheim Süd,DEA27,Bergheim-Kenten,L276,A 61,1974,48.7,15.5,prestressed concrete,,3.0,2021,V,6,0,7,6.64925,50.93725
+BR-DE-027243,"B477n, Überführung eines Wirtschaftsweges",DEA27,Heppendorf,,B 477,2010,34.3,4.5,prestressed concrete,,1.8,2021,I,2,0,7,6.62949,50.90135
+BR-DE-027244,"B55, Überführung der B477",DEA27,Elsdorf,B477,B 55,1980,23.5,13.6,prestressed concrete,,2.3,2022,II,10,0,7,6.59686,50.94599
+BR-DE-027245,Finkelbach,DEA27,Bedburg-Kirdorf,A61,,1981,95.6,14.7,prestressed concrete,,2.3,2023,IV,1,0,7,6.56388,50.96934
+BR-DE-027246,"B477/Hambachbahn, ÜF Galerieweg",DEA27,Paffendorf,,B 477,1981,44.5,6.0,prestressed concrete,,2.5,2022,II,0,0,7,6.61242,50.95549
+BR-DE-027247,"B477, Unterführung der K 19",DEA27,Paffendorf,B477,K 19,1984,16.2,18.6,reinforced concrete,,1.8,2020,II,2,0,7,6.61517,50.95764
+BR-DE-027248,"B477, Unterführung der Mühlenerft/B477, Unterfürhung der Mühlenerft",DEA27,Bergheim,B477,,1984,19.5,15.5,prestressed concrete,,2.2,2022,II,0,0,7,6.61976,50.96057
+BR-DE-027249,"B477, Unterführung des Erftkanals",DEA27,Bergheim,B477,G+R,1984,29.0,15.6,prestressed concrete,,1.9,2022,II,0,0,7,6.62209,50.96202
+BR-DE-027250,"B477, Überführung der K41 (Giersbergstraße)",DEA27,Bergheim,K41,B 477,1983,23.9,13.2,prestressed concrete,,2.0,2024,I,0,0,7,6.62835,50.96553
+BR-DE-027251,"B477, Überführung der L361",DEA27,Bergheim,L361,B 477,1983,30.8,19.9,prestressed concrete,,2.3,2024,I,3,0,7,6.63151,50.9669
+BR-DE-027252,"B477, Überführung eines Rad- und Fußweges",DEA27,Bergheim,,B 477 (Ast),1984,23.0,3.0,prestressed concrete,,1.9,2020,,1,0,7,6.63041,50.96612
+BR-DE-027253,"B477, Überführung eines Wirtschaftsweges/B477, Überführung eines Wirtschftsweges",DEA27,Bergheim,,B 477,1983,22.0,4.5,prestressed concrete,,1.9,2024,III,0,0,7,6.6357,50.96867
+BR-DE-027254,"B477, Unterführung der Hambachbahn",DEA27,Niederaußem,B477,WiWeg.,1983,57.0,17.8,prestressed concrete,,2.4,2025,I,2,0,7,6.65941,50.97529
+BR-DE-027255,"B477, Unterführung Wweg (ehem. Bandstraße)",DEA27,Niederaussem,B477,WiWeg.,1983,66.1,17.8,prestressed concrete,,2.4,2025,I,0,0,7,6.66293,50.97545
+BR-DE-027256,"B477, Überführung einer Gemeindestraße",DEA27,Niederaußem,,B 477,1983,29.4,15.2,prestressed concrete,,2.4,2022,I,9,0,7,6.66435,50.9756
+BR-DE-027257,"B477, Unterführung der Hambachbahn, Bw 110 RWE Pow/B477, Unterführung der Hambachbahn",DEA27,Widdendorf,B477,,1993,109.0,13.1,prestressed concrete,,2.4,2022,II,1,0,7,6.61415,50.9203
+BR-DE-027258,"B477, Überführung eines Wirtschaftsweges",DEA27,Grouven,,B 477,1992,25.0,4.5,prestressed concrete,,1.9,2022,III,1,0,7,6.60848,50.94074
+BR-DE-027259,"B55, Überführung eines Wirtschaftsweges",DEA27,Oberembt,,B 55,1987,21.8,6.0,prestressed concrete,,2.2,2023,III,0,0,7,6.50518,50.94844
+BR-DE-027260,"B55, Überführung der K30",DEA27,Tollhausen,K30,B 55,1988,42.8,14.0,composite steel and concrete,,2.4,2024,I,2,0,7,6.51556,50.95051
+BR-DE-027261,"B55, Überführung der L277",DEA27,Niederembt,L277,B 55,1988,29.7,19.1,prestressed concrete,,2.4,2023,I,1,1,7,6.53958,50.95352
+BR-DE-027262,"B55, Unterführung der K 70",DEA27,Esch,B55,K 70,1987,38.7,14.5,prestressed concrete,,2.3,2023,I,1,0,7,6.54183,50.9535
+BR-DE-027263,"B55,Überführung eines Wirtschaftsweges/B55, Überführung eines Wirtschaftsweges",DEA27,Mersch,,B 55,1988,22.3,4.5,prestressed concrete,,1.9,2023,III,0,0,7,6.5613,50.95131
+BR-DE-027264,"B55, Unterführung der K38",DEA27,Elsdorf,B55,K 38,1987,31.0,14.5,prestressed concrete,,2.3,2023,I,1,0,7,6.5698,50.94918
+BR-DE-027265,"B55, Unterführung eines Wirtschaftsweges",DEA27,Elsdorf,B55,WiWeg.,1987,15.5,14.5,prestressed concrete,,1.8,2023,I,0,0,7,6.5732,50.9483
+BR-DE-027266,"B55, Überführung der K43",DEA27,Elsdorf,K43,B 55,1987,17.6,12.2,prestressed concrete,,2.0,2023,I,0,0,7,6.58296,50.94586
+BR-DE-027267,"B55, Unterführung Escher Fließ",DEA27,Elsdorf,B55,,1988,3.0,40.5,reinforced concrete,,1.3,2020,II,1,0,7,6.567,50.94991
+BR-DE-027268,"B55, Unterführung des Elsdorfer Fliesses",DEA27,Elsdorf,B55,,1989,3.5,29.3,reinforced concrete,restriction for heavy traffic,2.2,2025,I,0,0,7,6.57649,50.94744
+BR-DE-027269,"B477, Unterführung des Wiebaches",DEA27,Widdendorf,B477,,1994,4.2,35.6,reinforced concrete,restriction for heavy traffic,1.8,2024,II,6,0,7,6.61362,50.92486
+BR-DE-027270,AS Bedburg (17),DEA27,Bedburg,A61,L 279,1977,21.0,16.3,prestressed concrete,,2.2,2024,IV,4,0,7,6.54929,50.99368
+BR-DE-027271,Hubertusstraße mit LS-Platte und -wand/Brückenteil der LS-Platte,DEA27,Bedburg,A61,G,1982,31.0,4.2,reinforced concrete,,2.0,2024,III,0,0,7,6.55171,50.99149
+BR-DE-027272,Pützer Bach,DEA27,Bedburg,A61,,1977,3.5,94.4,reinforced concrete,,1.8,2025,III,1,0,7,6.5528,50.99021
+BR-DE-027273,Überführung K 37,DEA27,Bedburg,K37,A 61,1977,39.6,12.8,prestressed concrete,,2.4,2025,II,1,0,7,6.55582,50.98488
+BR-DE-027274,Hauptwirtschaftsweg,DEA27,Kirdorf,,A 61,1977,48.4,6.0,prestressed concrete,,2.1,2025,IV,1,0,7,6.5615,50.97314
+BR-DE-027275,Überführung L 213,DEA27,Bedburg-Kirdorf,L213,A 61,1970,57.0,13.1,prestressed concrete,,2.4,2022,II,1,0,7,6.56531,50.96751
+BR-DE-027276,Gemeindestraße,DEA27,Angelsdorf,A61,K 38,1978,34.4,14.7,prestressed concrete,,2.4,2021,III,0,0,7,6.57489,50.95925
+BR-DE-027277,Escher Fliess,DEA27,Elsdorf-Angelsdorf,A61,,1978,3.1,63.5,reinforced concrete,,2.0,2025,III,1,0,7,6.57589,50.95863
+BR-DE-027278,Elsdorfer Fließ,DEA27,Elsdorf,A61,,1977,3.0,37.4,reinforced concrete,,1.3,2025,III,2,0,7,6.58536,50.95393
+BR-DE-027279,Überführung K 41,DEA27,Elsdorf,K41,A 61,1977,48.6,12.8,reinforced concrete,,2.9,2025,II,1,0,7,6.59045,50.95215
+BR-DE-027280,Unterführung B 477,DEA27,bei Elsdorf,A61,B 477,1986,21.8,17.0,prestressed concrete,,2.1,2021,III,8,0,7,6.60389,50.94862
+BR-DE-027281,Kohlebahn,DEA27,Elsdorf,A61,,1986,14.8,15.0,reinforced concrete,,2.6,2021,II,8,2,7,6.60656,50.94796
+BR-DE-027282,Aachener Straße,DEA27,Elsdorf,K42,A 61,1985,52.1,15.4,prestressed concrete,,2.3,2021,I,2,0,7,6.61134,50.94676
+BR-DE-027283,Bergheim K 19,DEA27,Elsdorf,K19,A 61,1985,42.2,12.4,prestressed concrete,,2.1,2021,I,2,0,7,6.62805,50.94256
+BR-DE-027284,"Thorr, Rad- und Fußweg",DEA27,Bergheim-Thorr,,A 61,1986,39.8,2.5,prestressed concrete,,2.1,2023,,3,0,7,6.63429,50.941
+BR-DE-027285,Rad- und Fußweg,DEA27,Bergheim-Thorr,,A 61,1986,46.8,2.5,prestressed concrete,,1.8,2023,,2,0,7,6.64111,50.93929
+BR-DE-027286,K 34,DEA27,Ahe,K34,A 61,1986,43.0,12.3,prestressed concrete,,2.7,2023,I,8,0,7,6.66589,50.93017
+BR-DE-027287,Unterführung Kleine Erft,DEA27,Horrem,A4,,2005,11.3,18.0,reinforced concrete,,2.0,2023,I,4,0,7,6.70757,50.90065
+BR-DE-027288,Randkanal Horrem mit STW,DEA27,Kerpen,A4,,1956,6.2,37.5,reinforced concrete,,1.3,2023,III,7,0,7,6.70897,50.90119
+BR-DE-027289,Hemmersbacher Strasse mit LSW/Hemmersbacher Strasse,DEA27,Horrem,A4,G,2005,8.0,18.2,reinforced concrete,,2.8,2023,I,7,0,7,6.71192,50.90223
+BR-DE-027290,Marienhoferweg mit LSW/Marienhofer Weg - Nordseite,DEA27,Großkönigsdorf,A4,Sonstige Straße,1959,7.0,20.0,reinforced concrete,,2.2,2022,II,0,0,7,6.76888,50.92836
+BR-DE-027291,Feldweg mit LSW/Feldwegunterführung,DEA27,Großkönigsdorf,A4,Forstw.,2005,5.0,2.6,reinforced concrete,restriction for heavy traffic,2.0,2022,III,3,0,7,6.78167,50.92925
+BR-DE-027292,Bonnstraße/Bonnstaße,DEA27,Frechen,L183,A 4,1977,46.1,15.8,prestressed concrete,,2.5,2024,II,5,0,7,6.81974,50.92965
+BR-DE-027293,Dürener Straße (L 277),DEA27,Habbelrath,L277,A 4,1980,39.8,12.8,prestressed concrete,,2.5,2022,II,2,0,7,6.73958,50.9121
+BR-DE-027294,"B477, Unterführung eines Wirtschaftsweges",DEA27,Niederaussem,B477,WiWeg.,1983,12.3,18.3,reinforced concrete,,1.1,2024,I,0,0,7,6.66966,50.97822
+BR-DE-027295,"B477, Unterführung der Grubenanschlussbahn RWE",DEA27,Niederaussem,B477,,1983,10.0,18.2,reinforced concrete,,2.3,2020,I,0,0,7,6.67026,50.9791
+BR-DE-027296,"B59, Überführung eines Gemeindeweges/B 59, Überführung eines Gemeindeweges",DEA27,Pulheim,,B 59,1991,21.0,12.8,prestressed concrete,,3.0,2022,I,1,0,7,6.78008,50.9927
+BR-DE-027297,"B59, Überführung der K 25/B 59, Überführung der K 25",DEA27,Pulheim,K25,B 59,1991,21.2,12.8,prestressed concrete,,2.2,2022,I,1,0,7,6.78933,50.98913
+BR-DE-027298,"B59, Unterführung des Pulheimer Baches",DEA27,Pulheim,B59,,1991,3.9,19.0,reinforced concrete,,2.5,2021,II,2,0,7,6.79688,50.98703
+BR-DE-027299,"B59, Überführung der L183",DEA27,Pulheim,L183,B 59,1991,32.4,18.2,prestressed concrete,,2.2,2022,I,5,0,7,6.79954,50.98645
+BR-DE-027300,"B59, Brücke/Überführung der Amprion-Werksbahn",DEA27,Pulheim,,B 59,2006,23.0,6.6,composite steel and concrete,,1.8,2023,III,5,0,7,6.80246,50.98588
+BR-DE-027301,"B59, Überführung der K6",DEA27,Pulheim,K6,B 59,2006,22.3,12.2,prestressed concrete,,1.9,2023,I,2,0,7,6.81339,50.98447
+BR-DE-027302,"B59, Unterführung Kölner Randkanal/B 59, Unterführung Kölner Randkanal",DEA27,Pulheim,B59,G+R,2006,25.6,16.2,composite steel and concrete,restriction for heavy traffic,2.0,2023,I,1,0,7,6.82402,50.98328
+BR-DE-027303,"B59, Unterführung der Bahn",DEA27,Pulheim,B59,,2005,64.2,16.2,composite steel and concrete,restriction for heavy traffic,2.4,2022,I,1,0,7,6.83119,50.98238
+BR-DE-027304,Apollinarisstraße mit LSW/Apollinarisstraße,DEA27,Horrem,A4,G,2003,18.2,10.5,reinforced concrete,,1.9,2020,II,5,0,7,6.72053,50.90455
+BR-DE-027305,Habbelrather Straße,DEA27,Frechen,,A 4,2002,59.0,6.0,prestressed concrete,,2.0,2020,I,2,0,7,6.75363,50.9246
+BR-DE-027306,Heideweg,DEA27,Horrem,,A 4,2002,45.0,6.0,reinforced concrete,,1.7,2020,III,2,0,7,6.72593,50.90583
+BR-DE-027307,Große Erft mit LSW,DEA27,Kerpen-Sindorf,A61,,1986,8.6,14.5,reinforced concrete,,2.0,2021,II,0,0,7,6.67145,50.92562
+BR-DE-027308,L 163,DEA27,Sindorf,L163,A 61,1985,44.5,15.4,prestressed concrete,,2.3,2021,I,0,0,7,6.67493,50.92242
+BR-DE-027309,Wirtschaftsweg,DEA27,Sindorf,,A 61,1985,44.6,4.5,reinforced concrete,,1.9,2021,III,4,0,7,6.68102,50.91646
+BR-DE-027310,Hüttengraben mit LSW,DEA27,Kerpen-Sindorf,A61,,1985,5.3,14.8,reinforced concrete,,1.8,2021,II,6,1,7,6.68266,50.91475
+BR-DE-027311,Erft Str.,DEA27,Sindorf,L277,A 61,1986,39.0,17.1,reinforced concrete,,2.4,2022,I,11,0,7,6.68549,50.91145
+BR-DE-027312,Wirtschaftsweg,DEA27,Sindorf,,A 61,1986,44.4,4.5,reinforced concrete,,2.2,2022,III,5,0,7,6.68707,50.90897
+BR-DE-027313,Wirtschaftsweg,DEA27,Sindorf,,A 61,1986,40.0,4.5,prestressed concrete,,2.1,2022,III,3,0,7,6.68818,50.90664
+BR-DE-027314,"Wirtschaftsweg, Im Broich",DEA27,Sindorf,,A 61,1986,39.9,4.5,prestressed concrete,,2.2,2022,III,3,0,7,6.68834,50.9063
+BR-DE-027315,Rad- und Fußweg/Geh und Radweg,DEA27,Sindorf,,A 61,1986,51.8,2.5,prestressed concrete,,2.2,2022,,2,0,7,6.69178,50.89976
+BR-DE-027316,"B59, Unterführung eines Wirtschaftsweges",DEA27,Pulheim,B59,WiWeg.,2006,12.6,16.2,reinforced concrete,restriction for heavy traffic,2.5,2023,I,1,0,7,6.82678,50.98276
+BR-DE-027317,Otto-Lindemann-Straße mit LSW/Mühlenweg ( K 25 ),DEA27,Buschbell,A4,K 25,2005,14.0,18.0,reinforced concrete,restriction for heavy traffic,2.3,2022,II,2,0,7,6.78779,50.92969
+BR-DE-027318,Unterführung Erft,DEA27,Horrem,A4,Sonstige Straße,2005,44.3,18.4,prestressed concrete,restriction for heavy traffic,2.5,2023,I,4,1,7,6.705,50.89956
+BR-DE-027319,Römerstraße mit LSW/Römerstraße,DEA27,Frechen Hücheln,A4,G,2005,10.2,18.0,reinforced concrete,restriction for heavy traffic,2.2,2022,II,2,0,7,6.7963,50.92994
+BR-DE-027320,Mühlenweg K 25 mit LSW/Mühlenweg,DEA27,Frechen,A4,K 25,2005,13.0,17.9,reinforced concrete,restriction for heavy traffic,2.2,2022,II,7,0,7,6.79068,50.92985
+BR-DE-027321,Hauptstraße (L 163) mit LSW/Hauptstraße( L163),DEA27,Götzenkirchen,A4,L 163,2005,14.9,18.2,reinforced concrete,restriction for heavy traffic,2.1,2023,I,9,0,7,6.71438,50.903
+BR-DE-027322,Bonnstraße (L 183). u. Wirtschaftsweg/Wirtschaftsweg,DEA27,Hürth - Gleuel,L183,A 1,1971,49.5,6.5,prestressed concrete,,2.4,2019,IV,2,0,7,6.84206,50.90114
+BR-DE-027323,"B477, Unterführung der DB",DEA27,Kerpen-Geilrath,B477,,1983,26.4,12.8,prestressed concrete,,2.4,2022,II,2,0,7,6.6434,50.88917
+BR-DE-027324,"B264, Unterführung des Neffelbaches",DEA27,Blatzheim,B264,G+R,1999,33.3,11.5,prestressed concrete,,2.4,2023,I,0,0,7,6.62682,50.84144
+BR-DE-027325,"B264, Überführung der K 54",DEA27,Blatzheim,K54,B 264,1999,52.9,6.5,prestressed concrete,,2.0,2024,I,1,0,7,6.65236,50.84754
+BR-DE-027326,"B264, Unterführung eines Hauptwirtschaftsweges",DEA27,Blatzheim,B264,WiWeg.,2001,12.3,11.5,reinforced concrete,,2.1,2025,I,1,0,7,6.65957,50.85022
+BR-DE-027327,"B264, Unterführung Seelrather Fliess & Rad-Gehweg",DEA27,Blatzheim,B264,G+R,2000,14.3,11.5,reinforced concrete,,2.0,2023,II,0,0,7,6.62171,50.84461
+BR-DE-027328,"B477, Unterführung Buirer Fließ u. Wweg",DEA27,Blatzheim,B477,WiWeg.,2002,33.1,13.0,prestressed concrete,,2.0,2025,I,0,0,7,6.61336,50.85271
+BR-DE-027329,"B264, Unterführung einer Bandanlage",DEA27,Blatzheim,B264,,2001,3.0,30.0,reinforced concrete,,1.3,2025,I,0,0,7,6.63889,50.84148
+BR-DE-027330,"B264, Unterführung einer Werkstraße",DEA27,Blatzheim,B264,Sonstige Straße,2000,8.2,16.3,steel,,2.1,2025,I,0,0,7,6.62902,50.84084
+BR-DE-027331,"B264, Überführung Emmerichgraben",DEA27,Blatzheim,,WiWeg.,2000,12.3,6.8,reinforced concrete,,1.2,2025,,1,0,7,6.65959,50.85023
+BR-DE-027332,"B477, Unterführung Buirer Fließ / Rad-Gehweg",DEA27,Blatzheim,,,2006,3.9,3.0,steel,,2.0,2023,,0,0,7,6.61336,50.85272
+BR-DE-027333,Wirtschaftsweg Sindorf/Sü A4/Wirtschaftsweg,DEA27,Kerpen,A4,WiWeg.,2002,6.1,34.0,reinforced concrete,,2.0,2024,II,1,0,7,6.65325,50.89245
+BR-DE-027334,Überführung Wweg Wolfskaulerhof,DEA27,Buir,,A 4,2012,52.2,7.0,prestressed concrete,,2.0,2023,I,0,0,7,6.56249,50.8586
+BR-DE-027335,Überführung der L 276,DEA27,Buir,L276,A 4,2012,65.1,12.8,prestressed concrete,,2.2,2023,I,3,0,7,6.57503,50.86342
+BR-DE-027336,Überführung Lerchenweg/Lerchenweg,DEA27,Buir,,A 4,2011,57.8,3.0,prestressed concrete,,1.4,2022,,0,0,7,6.58531,50.86738
+BR-DE-027337,Überführung Manheimer Str.,DEA27,Buir,,A 4,2010,69.1,10.5,prestressed concrete,,2.3,2021,I,4,0,7,6.58945,50.86898
+BR-DE-027338,Überführung K 53 (ehem. B 477)/Überführung K 53,DEA27,Buir,K53,A 4,2012,67.5,11.0,prestressed concrete,,2.0,2023,I,4,0,7,6.60677,50.87592
+BR-DE-027339,"WWeg Überführung und LSW (""Pferdebrücke"")/WWeg Überführung ""Pferdebrücke""",DEA27,Blatzheim,,A 4,2014,52.4,4.9,prestressed concrete,,2.0,2025,I,2,0,7,6.63159,50.88857
+BR-DE-027340,"Unterführung der Hambachbahn/Überbau Nord, FR Aachen",DEA27,Blatzheim,A4,,2011,50.2,19.0,prestressed concrete,restriction for heavy traffic,3.0,2022,I,1,0,7,6.63795,50.89208
+BR-DE-027341,"AS Elsdorf (7b)/Überbau Nord, FR Aachen",DEA27,Geilrath,A4,B 477,2011,25.0,19.0,prestressed concrete,restriction for heavy traffic,2.8,2022,I,9,0,7,6.64215,50.89304
+BR-DE-027342,"Unterführung DB & K 39/Teilbauwerk Nord, FR Aachen",DEA27,Sindorf,A4,K 39,2014,52.5,16.8,composite steel and concrete,restriction for heavy traffic,2.0,2019,I,1,0,7,6.6522,50.89261
+BR-DE-027343,Rohrbrücke im Verlauf der K 53 (ehem. B 477),DEA27,Manheim,,A 4,2012,67.2,2.2,steel,,2.3,2023,,3,0,7,6.60662,50.87587
+BR-DE-027344,Durchlass Halde Dorsfeld,DEA27,Manheim,A4,,2014,2.3,43.5,reinforced concrete,,1.1,2025,I,1,0,7,6.61712,50.88011
+BR-DE-027345,Amphibiendurchlass Steinheide Nr.2,DEA27,zw. Düren und AS Kerpen,A4,,2014,2.3,42.7,reinforced concrete,restriction for heavy traffic,2.0,2025,I,0,0,7,6.6215,50.88196
+BR-DE-027346,Amphibiendurchlass Steinheide Nr.3/Amphibiendurchlass Steinheide Nr. 3,DEA27,Geilrath,A4,,2014,2.3,42.7,reinforced concrete,,2.2,2025,I,0,0,7,6.62346,50.88295
+BR-DE-027347,Amphibiendurchlass Steinheide Nr.4/Amphibiendurchlass Steinheide Nr. 4,DEA27,Geilrath,A4,,2014,2.3,42.6,reinforced concrete,,2.0,2025,I,0,0,7,6.62452,50.88354
+BR-DE-027348,Amphibiendurchlass Steinheide Nr.5/Amphibiendurchlass Steinheide Nr. 5,DEA27,Geilrath,A4,,2014,2.3,42.0,reinforced concrete,,2.0,2025,I,1,0,7,6.62556,50.88415
+BR-DE-027349,Amphibiendurchlass Steinheide Nr.6/Amphibiendurchlass Steinheide Nr. 6,DEA27,Geilrath,A4,,2014,2.3,41.6,reinforced concrete,,2.0,2025,I,1,0,7,6.62657,50.88478
+BR-DE-027350,Grünbrücke Steinheide,DEA27,Geilrath,,A 4,2014,44.3,36.0,reinforced concrete,,2.5,2025,,0,0,7,6.62842,50.88607
+BR-DE-027351,Amphibiendurchlass Steinheide Nr.7/Amphibiendurchlass Steinheide Nr. 7,DEA27,Geilrath,A4,,2014,2.3,37.1,reinforced concrete,,2.0,2025,I,1,0,7,6.63028,50.88752
+BR-DE-027352,Amphibiendurchlass Steinheide Nr.8/Amphibiendurchlass Steinheide Nr. 8,DEA27,Geilrath,A4,,2014,2.3,38.1,reinforced concrete,,2.0,2025,I,0,0,7,6.63395,50.89027
+BR-DE-027353,Amphibiendurchlass Steinheide Nr.9/Amphibiendurchlass Steinheide Nr. 9,DEA27,Geilrath,A4,,2014,2.3,39.0,reinforced concrete,,2.0,2025,I,0,0,7,6.63661,50.89159
+BR-DE-027354,"B265, Unterführung der Erft/Teilbauwerk 1",DEA27,Liblar-Frauenthal,B265,WiWeg.,1970,28.0,10.8,prestressed concrete,,2.2,2024,II,0,0,7,6.80047,50.80453
+BR-DE-027355,Wirtschaftsweg bei AS Türnich,DEA27,Kerpen,A61,WiWeg.,1973,7.8,23.5,reinforced concrete,,2.2,2021,III,2,0,7,6.7142,50.86153
+BR-DE-027356,"AS Kerpen-Türnich (21)/AS Kerpen-Türnich (21), PFB FR Venlo",DEA27,Kerpen,A61,L 496,1971,29.9,10.6,prestressed concrete,,2.8,2023,IV,0,0,7,6.71766,50.85897
+BR-DE-027357,Überführung Wirtschaftsweg,DEA27,Gymnich,,A 61,1969,41.1,5.9,prestressed concrete,,2.4,2022,IV,1,0,7,6.72995,50.85116
+BR-DE-027358,"Kleine Erft, bei Gymnich",DEA27,Gymnich,A61,,1968,17.6,14.2,reinforced concrete,,2.0,2024,III,0,0,7,6.73994,50.84768
+BR-DE-027359,Balkhausener Straße,DEA27,Gymnich,,A 61,1967,41.8,8.0,prestressed concrete,,2.3,2023,III,0,0,7,6.74672,50.84576
+BR-DE-027360,Erftstraße,DEA27,Gymnich,,A 61,1967,48.0,6.0,prestressed concrete,,2.3,2023,IV,0,0,7,6.75222,50.84338
+BR-DE-027361,Kleine Erft,DEA27,Gymnich,A61,,1967,13.5,14.2,reinforced concrete,,2.0,2024,III,0,0,7,6.75388,50.84246
+BR-DE-027362,Brüggener Straße,DEA27,Gymnich,K23,A 61,1967,41.0,9.5,reinforced concrete,,2.9,2024,II,0,0,7,6.75768,50.83982
+BR-DE-027363,AS Gymnich (22),DEA27,Gymnich,L495,A 61,1969,32.6,23.3,prestressed concrete,,2.4,2024,II,10,0,7,6.76147,50.8367
+BR-DE-027364,Mühlengraben,DEA27,Gymnich,A61,,1968,2.3,86.4,reinforced concrete,,2.3,2022,III,0,0,7,6.76415,50.83449
+BR-DE-027365,Überführung K 46,DEA27,Dirmerzheim,K46,A 61,1968,41.0,9.8,prestressed concrete,,1.1,2023,II,2,0,7,6.76852,50.8309
+BR-DE-027366,Wirtschaftsweg,DEA27,Dirmerzheim,,A 61,1967,39.0,6.0,prestressed concrete,,2.9,2023,IV,1,0,7,6.77261,50.82753
+BR-DE-027367,Rotbach,DEA27,Dirmerzheim,A61,,2008,20.0,1.0,reinforced concrete,,2.2,2022,III,1,0,7,6.7763,50.82449
+BR-DE-027368,Wirtschaftsweg,DEA27,Dirmerzheim,,A 61,1968,39.0,6.0,prestressed concrete,restriction for heavy traffic,2.6,2023,IV,1,0,7,6.77651,50.82431
+BR-DE-027369,AD Abzweig Erfttal (107)(23),DEA27,Blessem,A61,A 1,1970,137.4,14.2,prestressed concrete,,2.9,2023,IV,2,0,7,6.78602,50.81676
+BR-DE-027370,AK Kerpen,DEA27,Kerpen,A4,A 61,1986,60.5,14.8,prestressed concrete,,2.4,2022,III,8,0,7,6.69548,50.89455
+BR-DE-027371,AS Kerpen,DEA27,Kerpen,L122,A 4,1986,66.6,18.8,reinforced concrete,,2.8,2023,II,11,1,7,6.68798,50.89158
+BR-DE-027372,Altes Forsthaus (alt Zum Parrig),DEA27,Kerpen,,A 61,1986,53.8,6.0,prestressed concrete,,2.3,2022,III,1,0,7,6.69951,50.88966
+BR-DE-027373,Neffelsbach mit LSW/Neffelbach,DEA27,Kerpen-Mödrath,A61,,1986,11.4,15.0,reinforced concrete,,2.1,2022,II,1,0,7,6.70262,50.88522
+BR-DE-027374,Wirtschaftsweg,DEA27,Kerpen,,A 61,1986,76.4,6.0,prestressed concrete,,2.3,2022,III,0,0,7,6.70347,50.8838
+BR-DE-027375,Kölner Straße (L 162 ),DEA27,Kerpen,L162,A 61,1987,48.7,15.4,prestressed concrete,,2.5,2022,I,3,0,7,6.70634,50.87804
+BR-DE-027376,Broichmühlenstraße,DEA27,Kerpen,,A 61,1987,45.0,9.0,prestressed concrete,,2.2,2023,I,0,0,7,6.70803,50.87322
+BR-DE-027377,"B265, Überführung Ast der B 265",DEA27,Liblar,L163,B 265,1989,43.6,17.0,prestressed concrete,,2.5,2025,I,8,0,7,6.8063,50.80984
+BR-DE-027378,"B265, Überführung des Mühlengrabens",DEA27,Liblar,,B 265,1990,68.7,8.4,prestressed concrete,,2.2,2022,,2,0,7,6.80636,50.81192
+BR-DE-027379,"B265, Überführung einer Gemeindestraße",DEA27,Liblar,,B 265,1990,36.9,12.5,prestressed concrete,,2.8,2022,I,1,0,7,6.80691,50.81586
+BR-DE-027380,"B265, Überführung der Köttingerstraße",DEA27,Liblar,,B 265,1990,51.9,14.5,prestressed concrete,,2.2,2022,I,1,0,7,6.80877,50.818
+BR-DE-027381,"B265, Überführung der Klosengartenstraße/B 265, Überführung der Klosengartenstraße",DEA27,Liblar,,B 265,1990,46.2,13.5,prestressed concrete,,2.3,2022,I,1,0,7,6.81346,50.82058
+BR-DE-027382,"B265, Überführung der Osttangente/B 265, Überführung der Osttangente",DEA27,Liblar,K45,B 265,1991,47.9,13.2,prestressed concrete,,2.3,2022,I,0,0,7,6.81577,50.82129
+BR-DE-027383,"B265, Unterführung eines Wirtschaftsweges/B 265, Unterführung eines Wirtschaftsweges",DEA27,Liblar,B265,WiWeg.,1992,5.6,20.5,reinforced concrete,,2.3,2022,II,0,0,7,6.82399,50.82329
+BR-DE-027384,"B265, Unterführung des Binsenweiher/Teilbauwerk 1, Nord",DEA27,Liblar,B265,,1994,65.0,10.4,composite steel and concrete,,2.7,2019,II,0,0,7,6.8262,50.82382
+BR-DE-027385,Lebensachse / K 44,DEA27,Erftstadt,K44,A 1,1991,49.1,12.2,prestressed concrete,,2.5,2021,I,4,0,7,6.79888,50.79922
+BR-DE-027386,Burgstraße mit LSW,DEA27,Gleuel,A1,G,2020,36.3,1.0,reinforced concrete,,2.5,2022,III,3,0,7,6.83189,50.89686
+BR-DE-027387,Gleueler Straße mit LSW/Gleueler Straße - in FR Trier,DEA27,Bachem,A1,K 25,2019,40.4,1.0,reinforced concrete,,2.2,2022,III,2,0,7,6.82668,50.89441
+BR-DE-027388,Schallmauerweg,DEA27,Gleuel,,A 1,1972,60.0,8.3,prestressed concrete,,2.2,2019,IV,2,0,7,6.82161,50.89156
+BR-DE-027389,AS Hürth,DEA27,Hürth,A1,L 103,1971,26.8,17.0,prestressed concrete,,2.4,2022,IV,10,0,7,6.81533,50.88888
+BR-DE-027390,Wirtschaftsweg,DEA27,Gleuel,,A 1,1972,58.6,6.0,prestressed concrete,,2.2,2019,IV,3,0,7,6.81318,50.88804
+BR-DE-027391,Nord-Süd-Bahn (RWE-Power)/Nord-Süd-Bahn ( BW-Nr. RWE-Power = A 64 ),DEA27,Köln,A1,WiWeg.,1971,35.2,15.0,prestressed concrete,,2.3,2023,IV,1,0,7,6.80175,50.87688
+BR-DE-027392,Unterführung K 50,DEA27,Berrenrath,A1,K 50,1971,10.8,15.0,reinforced concrete,,2.5,2022,III,2,0,7,6.80498,50.86508
+BR-DE-027393,Tank- und Rastanlage Ville,DEA27,Berrenrath,A1,G,1970,11.5,16.5,reinforced concrete,,2.3,2022,III,3,0,7,6.80496,50.85508
+BR-DE-027394,"UF L 495 Berrenrather Str., mit StW/Unterführung L 495 Berrenrather Str.",DEA27,Köln,A1,L 495,1971,32.0,15.0,prestressed concrete,,2.7,2022,IV,1,0,7,6.80402,50.85102
+BR-DE-027395,Waldweg Kierdorf,DEA27,Kierdorf-Köttingen,A1,WiWeg.,1970,8.2,45.9,reinforced concrete,,1.8,2022,III,2,0,7,6.80268,50.84726
+BR-DE-027396,Bei Kierdorf,DEA27,Kierdorf,,A 1,1971,64.8,3.0,prestressed concrete,,2.3,2021,,1,0,7,6.79769,50.83885
+BR-DE-027397,Überführung L 163,DEA27,Köttingen,L163,A 1,1970,47.1,15.0,prestressed concrete,,3.0,2021,III,1,0,7,6.79622,50.83735
+BR-DE-027398,Wweg Auf dem Deuschen,DEA27,Roggendorf,,A 1,1970,47.0,6.0,prestressed concrete,,2.4,2021,IV,0,0,7,6.79238,50.83388
+BR-DE-027399,Wirtschaftsweg,DEA27,Dirmerzheim,A1,WiWeg.,1970,6.6,15.0,reinforced concrete,,2.3,2022,III,0,0,7,6.78582,50.82572
+BR-DE-027400,Erftbrücke,DEA27,Blessem,A1,WiWeg.,1969,32.1,15.0,prestressed concrete,,2.8,2021,IV,1,0,7,6.78514,50.82002
+BR-DE-027402,Frauenthaler Straße und Radweg/Radwegbrücke Frauenthaler Straße,DEA27,Erftstadt-Blessem,,A 1,1968,49.3,9.0,prestressed concrete,,2.8,2024,V,8,0,7,6.7905,50.81046
+BR-DE-027403,AS Erftstadt (108)/Überbau Nord (Fahrtrichtung Lechenich),DEA27,Erftstadt-Liblar,B265,A 1,2006,48.0,16.0,prestressed concrete,,2.2,2023,I,4,0,7,6.79582,50.80363
+BR-DE-027404,AS Hürth (106),DEA27,Erfstadt-Kierdorf,A1,A 1 (Ast),1986,12.0,16.3,reinforced concrete,,2.2,2023,III,1,0,7,6.80313,50.8484
+BR-DE-027405,BW im Auffahrtsarm der AS Hürth/Brücke im Auffahrtsarm,DEA27,Erftstadt/Kierdorf,A1,WiWeg.,1986,6.8,18.7,reinforced concrete,,1.6,2022,II,2,0,7,6.80199,50.84711
+BR-DE-027406,"B264n, Unterführung Wissersheimer-Fließ",DEA27,Kerpen,B264,,1998,8.9,11.5,reinforced concrete,,2.4,2022,I,0,0,7,6.6776,50.85249
+BR-DE-027407,"B264, Unterführung Hwweg",DEA27,Blatzheim,B264,WiWeg.,1998,31.3,11.5,prestressed concrete,,2.2,2023,I,0,0,7,6.6843,50.85275
+BR-DE-027408,"B264, Unterführung eines Hauptwirtschaftsweges",DEA27,Kerpen,B264,WiWeg.,1998,12.0,11.5,reinforced concrete,,2.2,2022,I,0,0,7,6.69974,50.85335
+BR-DE-027409,"B265, Unterführung eines Rad- / Gehweges",DEA27,Lechenich,B265,G+R,2001,6.2,11.5,reinforced concrete,,2.0,2025,I,0,0,7,6.78403,50.79935
+BR-DE-027410,"Rheinische Olefinwerke, Werkstraße D",DEA27,Wesseling,A555,Betriebsweg,1960,25.8,19.1,reinforced concrete,,2.3,2022,IV,6,0,7,6.96651,50.83892
+BR-DE-027411,Brühler Straße und HGK (KBE),DEA27,Wesseling,A555,L 184,1966,31.4,19.0,prestressed concrete,,2.5,2024,V,5,0,7,6.96453,50.83119
+BR-DE-027412,Mühlenweg,DEA27,Wesseling,A555,G,1966,20.0,19.1,prestressed concrete,,2.3,2023,V,7,0,7,6.96507,50.82446
+BR-DE-027413,Fußweg-ÜF Johannesstraße,DEA27,Wesseling,,A 555,1967,76.6,3.0,prestressed concrete,,2.8,2024,,1,0,7,6.96877,50.8208
+BR-DE-027414,Keldenicher Straße,DEA27,Wesseling,,A 555,1967,55.0,19.0,prestressed concrete,,2.5,2024,II,11,0,7,6.97394,50.81776
+BR-DE-027415,Kronenweg,DEA27,Wesseling,A555,G,1966,19.5,19.0,reinforced concrete,,2.0,2022,III,12,0,7,6.98101,50.8138
+BR-DE-027416,"Hunsrückstraße, Geh- und Radweg",DEA27,Wesseling,,A 555,1967,84.6,3.0,prestressed concrete,,2.7,2022,,2,0,7,6.98625,50.81084
+BR-DE-027417,AS Wesseling (5),DEA27,Wesseling,L192,A 555,1966,48.3,24.0,prestressed concrete,,3.0,2024,V,20,0,7,6.99089,50.80823
+BR-DE-027418,"B 265n, ÜF eines Geh- und Radweges",DEA27,Hürth-Hermülheim,,B 265,2019,59.3,4.0,reinforced concrete,,1.8,2024,,6,0,7,6.89081,50.87442
+BR-DE-027419,"B 265n, ÜF der K 14",DEA27,Hürth-Kalscheuren,K14,B 265,2018,30.5,11.5,reinforced concrete,,2.2,2023,I,1,0,7,6.90395,50.88043
+BR-DE-027420,"B265, Überführung eines Gemeindeweges",DEA27,Kendenich,,B 265,1950,36.0,8.5,reinforced concrete,restriction for heavy traffic,2.5,2025,V,4,0,7,6.87612,50.86438
+BR-DE-027421,Überführung L 150,DEA27,Brühl,L150,A 553,1978,40.5,15.8,prestressed concrete,,2.5,2024,III,3,0,7,6.9212,50.84704
+BR-DE-027422,Köln-Bonner-Eisenbahn (KBE),DEA27,Brühl,A553,G,1973,39.8,14.2,prestressed concrete,,2.0,2023,IV,1,0,7,6.92556,50.83757
+BR-DE-027423,"AS Brühl-Ost (4)/AS Brühl-Ost (4), FR AK Bliesheim",DEA27,Brühl,A553,L 184,1973,19.0,16.2,prestressed concrete,,2.4,2021,III,16,0,7,6.93134,50.82989
+BR-DE-027424,"Palmersdorfer Bach, unter Rampe",DEA27,Brühl,A553,,1975,4.0,37.0,reinforced concrete,,2.1,2021,III,11,0,7,6.93261,50.8293
+BR-DE-027425,Palmersdorfer Bach,DEA27,Brühl,A553,,1974,4.0,66.9,reinforced concrete,,2.4,2021,III,3,0,7,6.932,50.82874
+BR-DE-027426,"Gemeindeweg Brühl/Brühl, Gemeindeweg, FR Trier",DEA27,Brühl,A553,G,1973,9.8,14.2,reinforced concrete,,2.2,2021,III,1,0,7,6.93388,50.82307
+BR-DE-027427,DB und Husumer Weg,DEA27,Brühl,A553,G,1973,20.6,14.2,prestressed concrete,,2.3,2024,IV,0,0,7,6.92846,50.81588
+BR-DE-027428,Wirtschaftsweg,DEA27,Brühl,,A 553,1973,48.6,6.0,prestressed concrete,,2.5,2020,IV,0,0,7,6.92344,50.81385
+BR-DE-027429,"Bonnstraße/Bonnstraße, FR Bliesheim",DEA27,Brühl-Schwadorf,A553,K 1,1974,75.5,14.5,prestressed concrete,,2.5,2022,IV,4,0,7,6.91193,50.80944
+BR-DE-027430,Köln-Bonner-Eisenbahn (KBE),DEA27,Brühl,A553,,1974,21.6,14.5,prestressed concrete,,3.2,2021,II,3,0,7,6.90687,50.80624
+BR-DE-027431,An Hornsgarten,DEA27,Brühl,A553,G,1974,11.3,48.4,reinforced concrete,,2.1,2024,III,2,0,7,6.90637,50.80551
+BR-DE-027432,"AS Brühl/Bornheim (3)/AS Brühl/Bornheim (3), ÜBB West",DEA27,Brühl/Bornheim,A553,L 183,1974,30.0,18.8,prestressed concrete,,2.7,2022,IV,5,0,7,6.90535,50.80377
+BR-DE-027433,Gemeindeverbindungsstraße mit LSW/Gemeindeverbindungsstraße,DEA27,Brühl,A553,G,1973,10.9,16.5,reinforced concrete,,2.0,2021,III,1,0,7,6.90134,50.80044
+BR-DE-027434,Urfelderstraße,DEA27,Wesseling,A555,G,1967,20.6,19.0,prestressed concrete,,2.5,2022,IV,2,2,7,6.99927,50.8028
+BR-DE-027435,"B265, Überführung eines Wirtschaftsweges",DEA27,Erp,,B 265,1972,31.2,8.0,reinforced concrete,,2.2,2025,III,0,0,7,6.72661,50.76249
+BR-DE-027436,"B265, Unterführung des Mühlengraben/Unterführung Mühlengraben",DEA27,Ahrem,B265,,2002,8.7,15.7,reinforced concrete,,1.8,2024,I,6,0,7,6.76144,50.78986
+BR-DE-027437,"B265n, Unterführung des Rotbach",DEA27,Lechenich,B265,,2001,30.5,13.2,composite steel and concrete,,2.4,2025,I,0,0,7,6.77519,50.79017
+BR-DE-027438,Erft bei Bliesheim,DEA27,Bliesheim,A553,G+R,1974,31.7,14.5,reinforced concrete,,2.8,2023,IV,2,0,7,6.8308,50.77644
+BR-DE-027439,Karolingerstraße,DEA27,Bliesheim,A553,L 163,1974,11.3,18.8,reinforced concrete,,2.0,2021,III,1,0,7,6.82853,50.77422
+BR-DE-027440,Liblarer Mühlengraben,DEA27,Bliesheim,A553,WiWeg.,1974,13.4,14.5,reinforced concrete,,1.8,2021,III,0,0,7,6.83238,50.77787
+BR-DE-027441,Karolinger Straße (L 263),DEA27,Bliesheim,L263,A 1,1968,51.5,10.4,prestressed concrete,,2.2,2024,II,3,0,7,6.80562,50.78951
+BR-DE-027442,Am Kirchpfad,DEA27,Bliesheim,,A 1,1968,48.0,9.0,prestressed concrete,,2.0,2024,III,2,0,7,6.81017,50.78294
+BR-DE-027443,"AK Bliesheim, Rampe A 1, Trier - Dortmund",DEA27,Bliesheim,A1,A 1,1974,144.6,14.5,prestressed concrete,,2.8,2021,IV,4,0,7,6.82206,50.77163
+BR-DE-027444,AK Bliesheim (21B) (Hauptbauwerk)/AK Bliesheim (21B),DEA27,Bliesheim,A553,A 61,1974,59.0,25.0,prestressed concrete,,2.5,2021,IV,2,0,7,6.82486,50.77011
+BR-DE-027445,AK Bliesheim BW 21,DEA27,Bliesheim,A553,A 1 (Ast),1975,86.4,18.6,prestressed concrete,,3.0,2021,IV,3,0,7,6.82175,50.7673
+BR-DE-027446,"Berggeiststraße/Berggeiststraße, ÜBB Nord",DEA27,Brühl,A553,G,1975,25.1,14.5,prestressed concrete,,2.3,2022,V,0,0,7,6.88099,50.79758
+BR-DE-027447,AS Brühl-Süd (2),DEA27,Brühl/Phantasialand,L194,A 553,1974,64.3,19.2,prestressed concrete,,2.7,2022,I,26,0,7,6.87006,50.79632
+BR-DE-027448,Jagdweg Brühl,DEA27,Brühl,A553,WiWeg.,1974,8.0,14.5,reinforced concrete,,2.0,2021,III,3,0,7,6.86321,50.79478
+BR-DE-027449,"Fußweg/Fußweg, ÜBB Nord",DEA27,Weilerswist,A553,G+R,1974,5.0,15.0,reinforced concrete,,1.8,2021,III,1,0,7,6.85772,50.79306
+BR-DE-027450,Forstweg,DEA27,Bliesheim,,A 553,1976,48.6,6.0,prestressed concrete,,2.0,2022,IV,1,0,7,6.84966,50.78956
+BR-DE-027451,Heerstraße,DEA27,Bliesheim,,A 553,1974,48.6,6.0,prestressed concrete,,2.3,2022,IV,0,0,7,6.83459,50.77975
+BR-DE-027452,Domhüttenweg,DEA27,Wesseling,A555,WiWeg.,1967,6.1,19.0,reinforced concrete,,2.0,2022,III,1,0,7,7.00298,50.79845
+BR-DE-027453,"B477, Unterführung des Neffelbach & W-Weg",DEA28,Zülpich,B477,WiWeg.,1977,14.8,15.5,reinforced concrete,,2.0,2025,II,0,0,7,6.6462,50.70689
+BR-DE-027454,"B477, Unterführung der Rurtalbahn",DEA28,Bessenich,B477,,1977,21.0,15.5,prestressed concrete,,2.0,2022,II,0,0,7,6.64983,50.71325
+BR-DE-027455,"B477, Unterführung der Bachstraße",DEA28,Bessenich,B477,G,1977,8.0,30.6,reinforced concrete,,2.0,2025,II,0,0,7,6.65025,50.7137
+BR-DE-027456,"B477, Unterführung des Neffelbaches",DEA28,Bessenich,,,1973,8.2,16.2,reinforced concrete,restriction for heavy traffic,2.3,2025,II,1,0,7,6.65559,50.71851
+BR-DE-027457,"B265, Unterführung der K82",DEA28,Zülpich,B265,K 82,1978,15.0,17.0,reinforced concrete,,2.2,2019,II,0,0,7,6.6455,50.70133
+BR-DE-027458,"B265, Unterführung der Industriebahn/Unterführung der Industriebahn",DEA28,Zülpich,B265,WiWeg.,1978,64.0,15.5,prestressed concrete,,3.2,2022,II,0,0,7,6.65172,50.7027
+BR-DE-027459,"B265, Unterführung der Rurtalbahn",DEA28,Zülpich,B265,WiWeg.,1978,16.2,15.5,reinforced concrete,,2.2,2022,II,0,0,7,6.6554,50.70314
+BR-DE-027460,"B265, Unterführung einer Gemeindestraße",DEA28,Zülpich,B265,G,1978,10.4,19.8,reinforced concrete,,1.9,2020,II,0,0,7,6.65771,50.7034
+BR-DE-027461,"B265, Unterführung der B 56",DEA28,Rövenich,B265,B 56 N,1981,43.6,19.0,prestressed concrete,,2.4,2023,II,0,0,7,6.67749,50.71188
+BR-DE-027462,"AS Weilerswist-West (110a)/TBw Nord-West, FR Trier",DEA28,Weilerswist,A1,L 33,2011,21.4,16.0,reinforced concrete,restriction for heavy traffic,2.2,2022,I,5,0,7,6.81184,50.75222
+BR-DE-027463,"B265, Überführung eines Wirtschaftsweges",DEA28,Zülpich,,B 265,1982,27.0,6.0,prestressed concrete,,2.0,2025,III,1,0,7,6.669,50.70597
+BR-DE-027464,"B56, Überführung eines Wirtschaftsweges",DEA28,Rövenich,,B 56 N,1979,48.4,6.0,prestressed concrete,,2.2,2022,III,0,0,7,6.68229,50.70755
+BR-DE-027465,Überführung Bachstraße (früher L 33 ),DEA28,Weilerswist,,A 1,1975,48.3,9.0,prestressed concrete,,2.4,2022,IV,1,0,7,6.81755,50.75965
+BR-DE-027466,Wirtschaftsweg,DEA28,Vernich,,A 1,1975,53.3,6.0,prestressed concrete,,2.4,2022,IV,1,0,7,6.80596,50.74654
+BR-DE-027467,Wirtschaftsweg,DEA28,Niederberg,A1,WiWeg.,1975,8.0,14.7,reinforced concrete,,2.2,2022,III,1,0,7,6.79392,50.73632
+BR-DE-027468,Überführung L 181,DEA28,Lommersum,L181,A 1,1975,51.2,11.0,prestressed concrete,,2.9,2022,II,0,0,7,6.77949,50.71924
+BR-DE-027469,Unterführung Wirtschaftsweg,DEA28,Lommersum,A1,WiWeg.,1975,7.7,15.2,reinforced concrete,,2.3,2022,III,3,0,7,6.77429,50.70852
+BR-DE-027470,Überführung Wirtschaftsweg,DEA28,Lommersum,,A 1,1975,48.6,6.0,prestressed concrete,,2.3,2022,IV,2,0,7,6.77097,50.70143
+BR-DE-027471,"Überführung L 163, Bliesheimer Str.",DEA28,Weilerswist,L163,A 61,1966,46.7,12.2,prestressed concrete,,2.7,2024,V,4,0,7,6.83337,50.7669
+BR-DE-027472,Erft,DEA28,Weilerswist,A61,,1968,25.8,18.8,prestressed concrete,,2.5,2024,IV,3,0,7,6.83459,50.76656
+BR-DE-027473,Mühlenbach,DEA28,Weilerswist,A61,,1969,3.5,52.7,reinforced concrete,,2.5,2022,III,0,0,7,6.83875,50.76555
+BR-DE-027474,Unterführung Wirtschaftsweg,DEA28,Weilerswist,A61,WiWeg.,2009,27.0,0.9,reinforced concrete,,2.4,2020,III,0,0,7,6.84037,50.76514
+BR-DE-027475,Kölner Straße,DEA28,Weilerswist,A61,L 194,2009,47.8,1.0,reinforced concrete,,2.1,2023,IV,1,0,7,6.84557,50.76324
+BR-DE-027476,Maarweg,DEA28,Weilerswist,,A 61,1967,46.0,8.0,prestressed concrete,,2.3,2024,III,0,0,7,6.85255,50.75789
+BR-DE-027477,Wweg Zum Swisterhof,DEA28,Metternich,A61,WiWeg.,1967,7.4,15.0,reinforced concrete,,2.2,2022,III,1,0,7,6.85674,50.75343
+BR-DE-027478,Müggenhausener Fließ,DEA28,Weilerswist,A61,,1967,5.7,50.6,reinforced concrete,,1.8,2024,III,1,0,7,6.85992,50.75015
+BR-DE-027479,AS Weilerswist (25),DEA28,Weilerswist,A61,L 163,1967,22.3,15.0,reinforced concrete,,2.2,2023,IV,2,0,7,6.86203,50.74808
+BR-DE-027480,Ortsstraße,DEA28,Metternich,,A 61,1967,50.0,8.0,prestressed concrete,,2.3,2024,IV,1,0,7,6.87012,50.74074
+BR-DE-027481,"Überführung, Wirtschaftsweg",DEA28,Metternich,,A 61,1966,42.0,6.0,prestressed concrete,,2.3,2024,V,0,0,7,6.87878,50.73304
+BR-DE-027482,Überführung K 2,DEA28,Heimerzheim,K2,A 61,1966,41.8,6.0,prestressed concrete,,2.5,2024,V,2,0,7,6.88299,50.7293
+BR-DE-027483,Gemeindestraße,DEA28,Metternich,,A 61,1967,50.0,8.0,prestressed concrete,,2.4,2024,IV,3,0,7,6.88937,50.72362
+BR-DE-027484,"B477, Unterführung des Rotbach",DEA28,Schwerfen,B477,,1955,7.3,11.3,reinforced concrete,,2.2,2025,II,1,0,7,6.64973,50.64686
+BR-DE-027485,"B477, Unterführung des Marienbach",DEA28,Sinzenich,B477,,1955,4.6,8.9,reinforced concrete,,2.2,2025,II,0,0,7,6.64691,50.65663
+BR-DE-027486,"B477, Unterführung des Mühlenbach",DEA28,Sinzenich,B477,,1955,3.8,8.4,reinforced concrete,,2.7,2025,II,2,0,7,6.64644,50.65838
+BR-DE-027487,"B477, Unterführung des Vlattener Bach",DEA28,Floren,B477,,1966,6.0,11.2,reinforced concrete,,2.2,2025,I,1,0,7,6.64944,50.67007
+BR-DE-027488,"B266, Unterführung ^Sandberg^ mit LSW/Brücke Unterführung ^Sandberg^",DEA28,Schaven,B266,WiWeg.,2018,7.8,23.4,reinforced concrete,,1.3,2023,I,2,0,7,6.6634,50.6204
+BR-DE-027489,"B265, Unterführung eines Wirtschaftsweges",DEA28,Zülpich,B265,WiWeg.,1976,7.8,15.5,reinforced concrete,,2.0,2025,II,0,0,7,6.635,50.68531
+BR-DE-027490,"B265, Unterführung der B56",DEA28,Zülpich,B265,B 56,1977,22.5,15.5,prestressed concrete,,2.0,2025,II,3,0,7,6.6355,50.689
+BR-DE-027491,"B265, Überführung eines Wirtschaftsweges",DEA28,Zülpich,,B 265,1980,27.2,6.0,prestressed concrete,,2.2,2020,III,0,0,7,6.63639,50.69371
+BR-DE-027492,"B265, Unterführung einer Gemeindestraße",DEA28,Zülpich,B265,G,1978,18.9,15.5,prestressed concrete,,2.2,2020,II,0,0,7,6.6401,50.69849
+BR-DE-027493,"B56, Unterführung eines Fußweges",DEA28,Zülpich,B56,G+R,1977,3.5,15.5,reinforced concrete,,2.0,2025,II,0,0,7,6.62701,50.68969
+BR-DE-027494,"B56, Überführung eines Wirtschaftsweges",DEA28,Füssenich,,B 56,1976,27.1,6.0,prestressed concrete,,2.4,2025,III,0,0,7,6.61693,50.69105
+BR-DE-027495,"B56, Unterführung des Neffelbach",DEA28,Füssenich,B56,,1975,7.9,20.8,reinforced concrete,,1.9,2023,II,0,0,7,6.61048,50.69499
+BR-DE-027496,"B56, Unterführung Wirtschaftsweg u. Mühlengraben/Unterführung Wirtschaftsweg",DEA28,Füssenich,B56,WiWeg.,1975,8.3,15.5,reinforced concrete,,2.8,2023,III,0,0,7,6.61261,50.69319
+BR-DE-027497,"B56, Unterführung eines Wirtschaftsweges",DEA28,bei Zülpich-Hoven,B56,WiWeg.,1975,7.8,15.5,reinforced concrete,,2.3,2023,II,1,0,7,6.64121,50.6881
+BR-DE-027498,"B477, Unterführung des Krebsbach",DEA28,bei Mechernich,B477,,2005,2.4,25.1,reinforced concrete,,1.2,2022,I,7,0,7,6.63106,50.59885
+BR-DE-027499,"B56, Unterführung des Rotbach/B 56, Unterführung des Rotbach",DEA28,Ülpenich,B56,,1954,5.7,11.0,reinforced concrete,,2.6,2023,II,0,0,7,6.6819,50.67864
+BR-DE-027500,"B56, Unterführung Bahnlinie/B 56, Unterführung Bahnlinie",DEA28,Euenheim,B56,,1954,23.2,16.0,reinforced concrete,,2.5,2023,II,2,0,7,6.76406,50.65618
+BR-DE-027501,"B56, Unterführung Erft, Kölner Str.",DEA28,Euskirchen,B56,,2023,36.3,26.6,reinforced concrete,,1.8,2023,,8,0,7,6.80503,50.66117
+BR-DE-027502,"B56, Unterführung des Erftmühlenbach",DEA28,Kuchenheim,B56,,1912,3.9,15.4,reinforced concrete,,2.2,2020,II,10,0,7,6.82639,50.65027
+BR-DE-027503,"B56, Unterführung des Erftmühlenbach",DEA28,Kuchenheim,B56,,1972,2.5,28.0,reinforced concrete,,1.7,2020,II,10,0,7,6.82769,50.65048
+BR-DE-027504,"B56, Unterführung des Veybach",DEA28,Euskirchen,B56,,1973,8.5,16.2,reinforced concrete,,2.2,2022,II,5,0,7,6.79323,50.66682
+BR-DE-027505,"B266, Überführung eines Hauptwirtschaftsweges",DEA28,Obergartzem,,B 266,1980,25.2,6.0,prestressed concrete,,2.4,2022,III,0,0,7,6.69007,50.63664
+BR-DE-027506,"B266, Unterführung des Bleibach",DEA28,Obergarzem,B266,,1980,6.5,15.5,reinforced concrete,,2.2,2022,II,2,0,7,6.69991,50.64194
+BR-DE-027507,"B266, Unterführung eines Wirtschaftsweges",DEA28,Obergarzem,B266,WiWeg.,1980,6.8,15.5,reinforced concrete,,2.1,2022,II,1,0,7,6.70551,50.64286
+BR-DE-027508,"B56, Unterführung des Bleibach",DEA28,Dürscheven,B56,,1993,7.2,11.1,reinforced concrete,,2.0,2023,II,2,0,7,6.71344,50.67032
+BR-DE-027509,"B266, Unterführung eines Wirtschaftsweges",DEA28,Wißkirchen,B266,WiWeg.,1993,8.6,11.2,reinforced concrete,,2.0,2023,I,3,0,7,6.73361,50.6517
+BR-DE-027510,"B56, Radwegbrücke (entlang liegend)",DEA28,Ülpenich,,,2006,10.0,2.6,steel,,2.0,2023,,0,0,7,6.68187,50.67865
+BR-DE-027511,"B56, Unterführung der L162",DEA28,Lüssem,B56,L 162,1986,23.4,14.5,prestressed concrete,,1.8,2022,II,0,0,7,6.69329,50.69569
+BR-DE-027512,"B56, Unterführung des Rotbach & Wirtschaftsweg",DEA28,Lüssem,B56,WiWeg.,1980,20.2,30.0,reinforced concrete,,1.8,2022,II,0,0,7,6.6966,50.69249
+BR-DE-027513,"B 56n, Unterführung Irresheimer Str./Überbau NORD",DEA28,Frauenberg,B56,G,1980,8.1,13.2,reinforced concrete,,1.8,2022,III,0,0,7,6.72198,50.68008
+BR-DE-027514,"B56, Unterführung des Bleibach",DEA28,Frauenberg,B56,,1981,13.2,30.0,reinforced concrete,,1.9,2023,II,0,0,7,6.72614,50.67917
+BR-DE-027515,"B56, Überführung der L 61/B 56, Überführung der L 61",DEA28,Frauenberg,L61,B 56 N,1980,50.9,11.0,prestressed concrete,,2.4,2022,II,0,0,7,6.73267,50.67821
+BR-DE-027516,"B56n, Unterführung eines Wirtschaftsweges/SODA - Brücke",DEA28,Frauenberg,B56,WiWeg.,1977,9.0,38.2,reinforced concrete,,2.0,2025,II,6,0,7,6.73064,50.67845
+BR-DE-027517,Unterführung Wirtschaftsweg,DEA28,Frauenberg,A1,WiWeg.,1974,7.8,14.7,reinforced concrete,,3.0,2022,III,3,0,7,6.75939,50.68742
+BR-DE-027518,AS Euskirchen (110),DEA28,Frauenberg,L264,A 1,1974,57.0,26.8,prestressed concrete,,2.5,2022,III,4,0,7,6.75089,50.68212
+BR-DE-027519,"AS Euskirchen (110)/AS Euskirchen (110), ÜBB Nord",DEA28,Frauenberg,B56,A 1,1978,77.1,14.7,prestressed concrete,,2.5,2024,II,0,0,7,6.74195,50.6776
+BR-DE-027520,Unterführung Wirtschaftsweg,DEA28,Elsig,A1,G,1975,7.8,34.8,reinforced concrete,,2.2,2022,III,1,0,7,6.73384,50.67215
+BR-DE-027521,Unterführung Rurtalbahn,DEA28,Elsig,A1,,1975,18.0,14.8,prestressed concrete,,2.0,2023,III,3,0,7,6.72982,50.66833
+BR-DE-027522,Unterführung B 56,DEA28,Elsig,A1,B 56,1974,16.0,35.4,prestressed concrete,,2.7,2022,III,0,0,7,6.72819,50.6664
+BR-DE-027523,Überführung L 178,DEA28,Wisskirchen,L178,A 1,1974,47.0,12.0,prestressed concrete,,2.5,2022,II,3,0,7,6.72225,50.65192
+BR-DE-027524,AS Wißkirchen (111),DEA28,Wißkirchen,B266,A 1,1975,53.5,19.0,prestressed concrete,,2.5,2022,IV,17,0,7,6.72212,50.64804
+BR-DE-027525,Veybach und Weg,DEA28,Wißkirchen,A1,WiWeg.,1979,51.0,13.2,prestressed concrete,,2.5,2022,IV,0,0,7,6.72205,50.64327
+BR-DE-027526,Unterführung DB & Weg,DEA28,Euskirchen-Satzvey,A1,WiWeg.,1980,81.2,13.2,prestressed concrete,,2.3,2023,IV,2,0,7,6.72152,50.64019
+BR-DE-027527,Grubenbahn,DEA28,Satzvey,A1,WiWeg.,1979,8.1,35.9,reinforced concrete,,2.1,2019,III,1,0,7,6.71667,50.62205
+BR-DE-027528,Unterführung L 11,DEA28,Satzvey,A1,L 11,1979,22.9,13.2,prestressed concrete,,2.2,2020,IV,3,0,7,6.71622,50.6195
+BR-DE-027529,Unterführung Wirtschaftsweg,DEA28,Lessenich,A1,WiWeg.,1979,8.0,32.4,reinforced concrete,,2.2,2019,III,0,0,7,6.70754,50.60398
+BR-DE-027530,"B258, Unterführung des Schafbach",DEA28,Bronsfeld,B258,,1966,9.1,11.5,reinforced concrete,,2.4,2025,II,0,0,7,6.44595,50.52758
+BR-DE-027531,"B258, Unterführung der Olef",DEA28,Schleiden,B258,Gehweg,1973,13.3,15.4,reinforced concrete,,2.0,2025,II,6,0,7,6.47792,50.52946
+BR-DE-027532,"B258, Unterführung des Dieffenbach",DEA28,Schleiden,B258,,1974,5.5,30.4,reinforced concrete,,2.2,2025,II,6,0,7,6.4766,50.52953
+BR-DE-027533,"B 265, Unterführung des Diefenbach",DEA28,Schleiden,B265,,1974,5.5,56.7,reinforced concrete,,2.9,2025,II,5,0,7,6.47657,50.53006
+BR-DE-027534,"B265, Unterführung der Olef/B 265, Unterführung der Olef",DEA28,Olef,B265,,1988,34.2,16.7,prestressed concrete,,2.4,2025,I,1,0,7,6.49032,50.55099
+BR-DE-027535,"B265, Unterführung der Olef/B 265, Unterführung der Olef",DEA28,Schleiden,B265,,2007,32.7,14.8,composite steel and concrete,,2.0,2025,I,1,0,7,6.47577,50.52786
+BR-DE-027536,"B266, Unterführung des Mühlenbach",DEA28,Gemünd-Mauel,B266,,1950,4.2,3.4,stone,,2.4,2023,III,4,0,7,6.51778,50.56941
+BR-DE-027537,"B265, Unterführung der Urft",DEA28,Gemünd,B265,,1952,14.2,10.6,prestressed concrete,,2.0,2023,II,6,0,7,6.5021,50.57128
+BR-DE-027538,"B477, Unterführung des Bleibach",DEA28,Mechernich,B477,,1969,7.4,11.8,reinforced concrete,,2.0,2025,II,0,0,7,6.63301,50.59636
+BR-DE-027539,"B266, Unterführung eines Baches",DEA28,Denrath,B266,,1965,2.2,11.2,steel,,1.6,2020,II,0,0,7,6.5976,50.57618
+BR-DE-027540,"B266, Unterführung der K28/B 266, Unterführung der K28",DEA28,Wallenthal,B266,K 28,1983,11.3,15.9,reinforced concrete,,2.0,2025,II,1,0,7,6.58016,50.56358
+BR-DE-027541,"B266, Unterführung der Urft",DEA28,Gemünd,B266,,1989,15.6,12.0,reinforced concrete,,2.0,2025,I,2,0,7,6.50396,50.57091
+BR-DE-027542,"B266, Überführung der L206, ""Wallenthalerhöhe""",DEA28,Wallenthal,L206,B 266,1994,25.6,12.5,prestressed concrete,,2.4,2025,I,6,0,7,6.56948,50.55734
+BR-DE-027543,"B266, Unterführung der Olef/B 266, Unterführung der Olef",DEA28,Gemünd,B266,,1993,27.1,15.5,prestressed concrete,,1.9,2023,II,9,0,7,6.49984,50.57184
+BR-DE-027544,"B266, Unterführung der Urft",DEA28,Gemünd-Mauel,B266,,2001,16.3,12.7,reinforced concrete,,1.9,2025,I,1,0,7,6.5263,50.56855
+BR-DE-027545,Talbrücke Zingsheimer Wald,DEA28,Zingsheim,A1,L 206,1981,800.0,13.9,prestressed concrete,,2.9,2022,V,2,0,7,6.66519,50.51807
+BR-DE-027546,Überführung Wirtschaftsweg,DEA28,Zingsheim,,A 1,1980,53.3,6.0,prestressed concrete,,2.7,2022,IV,1,0,7,6.66348,50.51079
+BR-DE-027547,Überführung L 115 (alt: B 477),DEA28,Zingsheim,L115,A 1,1979,60.0,12.2,prestressed concrete,,2.3,2021,I,1,0,7,6.66376,50.50578
+BR-DE-027548,"B477, Unterführung Veybach und Wirtschaftsweg",DEA28,Breitenbenden,B477,WiWeg.,1979,14.1,16.6,reinforced concrete,,2.0,2022,II,0,0,7,6.67352,50.58375
+BR-DE-027549,"B477, Unterführung eines Wirtschaftsweges",DEA28,Breitenbenden,B477,WiWeg.,1979,8.6,13.6,reinforced concrete,,2.0,2022,II,0,0,7,6.67534,50.58328
+BR-DE-027550,"B477, Unterführung des Krebsbachtal",DEA28,Breitenbenden,B477,,1980,220.0,13.6,prestressed concrete,,2.0,2022,II,0,0,7,6.684,50.57947
+BR-DE-027551,Wilddurchlass,DEA28,Lessenich,A1,,1981,7.0,44.9,steel,,2.8,2022,III,1,0,7,6.70144,50.59576
+BR-DE-027552,Wweg in der AS Nettersheim,DEA28,Zingsheim,,A 1 (Ast),1983,57.0,6.0,prestressed concrete,,2.8,2024,IV,2,0,7,6.66915,50.5258
+BR-DE-027553,AS Nettersheim (113),DEA28,Zingsheim,A1,A 1,1983,48.1,13.6,prestressed concrete,,2.8,2023,IV,4,0,7,6.66963,50.52662
+BR-DE-027554,Lessenich,DEA28,Breitenbenden,,A 1,1979,57.0,6.0,prestressed concrete,,2.5,2020,IV,0,0,7,6.69292,50.58431
+BR-DE-027555,Krebsbachtalbrücke,DEA28,Breitenbenden,A1,WiWeg.,1980,471.4,13.9,prestressed concrete,,2.2,2021,V,1,0,7,6.68891,50.57849
+BR-DE-027556,AS Mechernich (112),DEA28,Breitenbenden,A1,B 477,1979,20.3,14.8,prestressed concrete,,2.7,2021,IV,1,0,7,6.68705,50.57546
+BR-DE-027557,Überführung Wirtschaftsweg,DEA28,Holzheim,,A 1,1980,75.3,6.0,prestressed concrete,,2.5,2022,IV,0,0,7,6.68353,50.56883
+BR-DE-027558,Überführung Wirtschaftsweg,DEA28,Harzheim,,A 1,1979,53.2,6.0,prestressed concrete,,2.4,2020,IV,0,0,7,6.68081,50.56126
+BR-DE-027559,Unterführung K 58,DEA28,Harzheim,A1,K 58,1979,9.5,13.2,reinforced concrete,,2.2,2021,III,2,0,7,6.67931,50.55301
+BR-DE-027560,"Harzheim, Wirtschaftsweg",DEA28,Harzheim,,A 1,1979,48.4,6.0,prestressed concrete,,2.5,2020,IV,1,0,7,6.67723,50.54215
+BR-DE-027561,"Weyer, Wirtschaftsweg",DEA28,Pesch,A1,WiWeg.,1979,8.0,30.2,reinforced concrete,,2.1,2019,III,2,0,7,6.67478,50.53585
+BR-DE-027562,"B265, Unterführung des Platissbach/B 265, Unterführung des Platissbach",DEA28,Hollerath,B265,,1976,6.8,13.0,reinforced concrete,,1.9,2025,II,0,0,7,6.42263,50.4761
+BR-DE-027563,"B265, Platißbachbrücke",DEA28,Hellenthal,B265,,2011,10.6,12.0,reinforced concrete,,2.5,2023,I,3,0,7,6.43685,50.49075
+BR-DE-027564,"B265, Unterführung des Reifferscheider Bach",DEA28,Blumenthal,B265,,1988,11.2,12.5,reinforced concrete,,2.3,2023,I,7,0,7,6.46193,50.49729
+BR-DE-027565,"B258, Unterführung der DB-Bahn",DEA28,Blankenheim-Wald,B258,,2010,14.3,13.2,prestressed concrete,,2.1,2021,I,0,0,7,6.59735,50.44416
+BR-DE-027566,"B258, Unterführung der Urft/Teilbauwerk 1, Verlängerung Nordostseite",DEA28,Wald,B258,,1920,6.9,18.5,stone,,2.4,2024,II,0,0,7,6.59886,50.44318
+BR-DE-027567,"B258, Unterführung des Mühlenbach/Teilbauwerk 1, Verlängerung Nordostseite",DEA28,Wald,B258,,1964,3.9,5.6,reinforced concrete,,2.4,2023,II,0,0,7,6.59937,50.44298
+BR-DE-027568,"B51, Unterführung eines Wirtschftsweges",DEA28,Blankenheimerdorf,B51,WiWeg.,1984,7.8,24.0,reinforced concrete,,2.2,2025,III,0,0,7,6.60923,50.43295
+BR-DE-027569,"B51, Überführung eines Wirtschaftsweges/B 51, Überführung eines Wirtschaftsweges",DEA28,Blankenheimerdorf,,B 51,1981,32.0,6.0,prestressed concrete,,2.2,2023,III,1,0,7,6.61112,50.43871
+BR-DE-027570,"B51, Unterführung der B258",DEA28,Blankenheimerdorf,B51,B 258,1981,12.4,19.0,reinforced concrete,,1.9,2023,III,4,0,7,6.61556,50.44532
+BR-DE-027571,"B51, Unterführung eines Wirtschaftsweges/B 51, Unterführung eines Wirtschaftsweges",DEA28,Blankenheimerdorf,B51,WiWeg.,1982,7.9,12.0,reinforced concrete,,2.2,2025,III,0,0,7,6.62082,50.44797
+BR-DE-027572,"B51, Überführung eines Wirtschaftsweges",DEA28,Blankenheim,,B 51,1982,47.0,6.0,prestressed concrete,,2.0,2023,IV,0,0,7,6.62799,50.4492
+BR-DE-027573,"B51, Überführung eines Wirtschaftsweges",DEA28,Blankenheim,,B 51,1982,76.1,6.0,prestressed concrete,,2.2,2023,IV,1,0,7,6.63865,50.44881
+BR-DE-027574,"B51, Überführung eines Wirtschaftsweges",DEA28,Blankenheim,,B 51,1982,80.9,6.0,prestressed concrete,,2.0,2023,IV,0,0,7,6.64725,50.44863
+BR-DE-027575,"B51, Überführung eines Wirtschaftsweges",DEA28,Blankenheim,,B 51,1982,28.7,6.0,prestressed concrete,,2.0,2023,III,0,0,7,6.65848,50.45058
+BR-DE-027576,"B258, Überführung eines Wirtschaftsweges/B 258, Überführung eines Wirtschaftsweges",DEA28,Sistig,,B 258,1988,27.3,6.0,prestressed concrete,,2.3,2025,III,0,0,7,6.51009,50.49121
+BR-DE-027577,"B258, Überführung eines Wirtschaftsweges/B 258, Überführung eines Wirtschaftsweges",DEA28,Sistig,,B 258,1989,30.7,6.0,prestressed concrete,,2.2,2025,III,0,0,7,6.51251,50.48868
+BR-DE-027578,"Geh-/Radweg über die B258, Viadukt bei Oberahreck/Geh-/Radweg über die B 258, Viadukt bei Oberahreck",DEA28,Blankenheim,,B 258,1900,74.7,5.2,reinforced concrete,,2.4,2022,,0,0,7,6.69326,50.40496
+BR-DE-027579,"B258, Unterführung des Nonnenbach/B 258, Unterführung des Nonnenbach",DEA28,Nonnenbach,B258,,1963,3.0,17.8,reinforced concrete,,2.0,2024,II,0,0,7,6.66938,50.42459
+BR-DE-027580,"B258, Unterführung der Ahr ""Oberahreck""/B 258, Unterführung der Ahr ""Oberahreck""",DEA28,Ahrhütte,B258,,1951,6.6,10.5,composite steel and concrete,,2.4,2025,III,0,0,7,6.69157,50.40539
+BR-DE-027581,"B51, Überführung der B258",DEA28,Blankenheim,B258,B 51,2020,28.4,11.6,prestressed concrete,,2.3,2025,I,2,0,7,6.66736,50.45123
+BR-DE-027582,"B51, Unterführung W-Weg ""Mühlheimerhaus""/B 51, Unterführung W-Weg ""Mühlheimerhaus""",DEA28,Blankenheim,B51,WiWeg.,1984,7.8,15.5,reinforced concrete,,2.3,2020,II,0,0,7,6.67718,50.45404
+BR-DE-027583,"Wildbrücke ""Nettersheim""/Wildbrücke Nettersheim",DEA28,Nettersheim,,A 1,2013,36.0,51.8,reinforced concrete,,2.0,2024,,1,0,7,6.68503,50.47991
+BR-DE-027584,Überführung Wirtschaftsweg,DEA28,Engelgau,,A 1,1980,48.4,6.0,prestressed concrete,,2.3,2022,IV,2,0,7,6.6694,50.49435
+BR-DE-027585,Wirtschaftsweg Ahestr.,DEA28,Engelgau,A1,WiWeg.,1979,8.1,39.3,reinforced concrete,,1.7,2021,III,1,0,7,6.67192,50.49156
+BR-DE-027586,Unterführung Wirtschaftsweg,DEA28,Engelgau,A1,WiWeg.,1979,7.9,38.4,reinforced concrete,,2.4,2019,III,2,0,7,6.67907,50.48504
+BR-DE-027587,Überführung Wirtschaftsweg,DEA28,Tondorf,,A 1,1980,48.1,6.0,prestressed concrete,,2.4,2022,IV,0,0,7,6.68638,50.47868
+BR-DE-027588,Überführung Wirtschaftsweg,DEA28,Tondorf,,A 1,1981,59.0,6.0,prestressed concrete,,2.3,2022,IV,1,0,7,6.69486,50.46907
+BR-DE-027589,AS Blankenheim (114),DEA28,Tondorf,B51,A 1,1979,43.6,19.0,prestressed concrete,,2.5,2021,III,0,0,7,6.69833,50.46439
+BR-DE-027590,"B421, Unterführung Kyllradweg",DEA28,Losheim,B421,Radweg,1958,20.0,12.5,prestressed concrete,,2.2,2022,II,0,0,7,6.39684,50.35276
+BR-DE-027591,"B265, Unterführung Kyllradweg/B 265, Unterführung Kyllradweg",DEA28,Losheim,B265,Radweg,1990,65.0,13.0,reinforced concrete,,2.0,2022,II,0,0,7,6.36427,50.36787
+BR-DE-027592,RADWEG ALUBRÜCKE BEI LOSHEIM/ALUBR. LOSHEIM,DEA28,LOSHEIM,,WiWeg.,2014,20.4,2.5,steel,,2.0,2020,,0,0,7,6.36914,50.36356
+BR-DE-027593,RADWEG-ÜFG HARTENBACH/RW-ÜFG HARTENBACH,DEA28,HERGERSBERG,,,1911,2.4,18.2,reinforced concrete,,2.3,2024,,0,0,7,6.38061,50.35577
+BR-DE-027594,RADWEG-UFG WW BEI LOSHEIM/RW-UFG LOSHEIM,DEA28,HERGERSBERG,,Radweg,1961,10.5,5.6,reinforced concrete,,2.0,2024,V,0,0,7,6.38107,50.35551
+BR-DE-027595,RADWEG-ÜFG BEI KRONENBURG/ALUBR. KRONENB,DEA28,KRONENBURG,,WiWeg.,2015,20.4,2.5,steel,,2.0,2020,,0,0,7,6.49066,50.36071
+BR-DE-027596,"B51, Unterführung der DB-Bahn",DEA28,Dahlem,B51,,1970,126.5,14.0,prestressed concrete,,2.8,2024,IV,0,0,7,6.55666,50.39824
+BR-DE-027597,"B51, Unterführung des Kylltal/Teilbauwerk 1 = westl. Überbau",DEA28,Kronenburg,B51,,1977,136.0,11.4,prestressed concrete,,2.8,2022,IV,0,0,7,6.51068,50.36055
+BR-DE-027598,"B421, Unterführung der B 51 & Kylltal",DEA28,Kronenburg,B421,B 51,1977,108.0,15.5,prestressed concrete,,2.3,2022,III,5,0,7,6.51055,50.36209
+BR-DE-027599,"B51, Auffahrt Stadtkyll über Simmel/B 51, Auffahrt Stadtkyll über Simmel",DEA28,Kronenburg,B51,,1977,14.9,9.5,reinforced concrete,,2.5,2025,II,0,0,7,6.50951,50.36407
+BR-DE-027600,"B51, Abfahrt Stadtkyll über Simmel/B 51, Abfahrt Stadtkyll über Simmel",DEA28,Kronenburg,B51,,1980,18.3,9.5,reinforced concrete,,1.8,2025,II,0,0,7,6.50954,50.36435
+BR-DE-027601,"B51, Überführung des Ortsverbindungsweges/B 51, Überführung des Ortsverbindungsweges",DEA28,Dahlem,,B 51,1980,109.4,8.5,prestressed concrete,,2.0,2023,IV,0,0,7,6.5103,50.36862
+BR-DE-027602,"B51, Unterführung Ast B 51/Überbau West",DEA28,Dahlem,B51,B 51 (Ast),1980,17.3,15.2,reinforced concrete,,2.0,2023,III,0,0,7,6.51036,50.37527
+BR-DE-027603,"B51, Unterführung einer Viehtrift/B 51, Unterführung einer Viehtrift",DEA28,Dahlem,B51,WiWeg.,1979,3.8,27.1,reinforced concrete,,2.0,2023,III,0,0,7,6.51962,50.38224
+BR-DE-027604,"B51, Überführung eines Wirtschaftsweges/B 51, Überführung eines Wirtschaftsweges",DEA28,Dahlem,,B 51,1980,43.1,7.0,prestressed concrete,,2.5,2023,IV,0,0,7,6.52502,50.38596
+BR-DE-027605,"B51, Unterführung der Ursprungsstraße/B 51, Unterführung der Ursprungsstraße",DEA28,Dahlem,B51,G,1979,32.0,18.4,prestressed concrete,,1.7,2022,IV,0,0,7,6.53427,50.39002
+BR-DE-027606,"B51, Unterführung der L 110/Unterführung der L 110",DEA28,Dahlem,B51,L 110,1979,31.0,15.5,prestressed concrete,,2.3,2022,IV,0,0,7,6.54448,50.39284
+BR-DE-027607,"ÜFG B51/RADWEG BEI STADTKYLL/ÜFG. B51/RW,STADTK",DEA28,Stadtkyll,B51,Radweg,1974,17.2,10.5,reinforced concrete,,2.1,2022,III,0,0,7,6.51069,50.35911
+BR-DE-027608,RADWEG ALUBRÜCKE BEI KERSCHENBACH/ALUBR. KERSCHENB,DEA28,STADTKYLL,,WiWeg.,2015,20.4,2.5,steel,,2.0,2020,,0,0,7,6.50303,50.36221
+BR-DE-027609,RADWEG-ÜFG KERSCHENBACH/RW-ÜFG KERSCHENBACH,DEA28,KERSCHENBACH,,,1911,5.3,46.8,reinforced concrete,,3.5,2018,,0,0,7,6.50567,50.36237
+BR-DE-027610,"B258, Unterführung des Mühlenbach/B 258, Unterführung des Mühlenbach",DEA28,Ahrhütte,B258,,1985,5.2,24.4,reinforced concrete,,1.8,2022,II,5,0,7,6.74006,50.38718
+BR-DE-027611,Weidbruchsweg,DEA29,Gerderath,,B 221,2016,22.1,10.1,reinforced concrete,,1.6,2022,I,1,0,7,6.2062,51.10209
+BR-DE-027612,Myhlerfeld,DEA29,Gerderath,,B 221,2017,23.4,10.1,reinforced concrete,,1.7,2023,I,0,0,7,6.2067,51.10428
+BR-DE-027613,Friedrich-List-Allee,DEA29,Wildenrath,B221,G,2018,26.0,12.2,composite steel and concrete,,2.3,2022,I,1,0,7,6.20269,51.11903
+BR-DE-027614,Eckartstraße,DEA29,Wildenrath,,B 221,2011,27.6,4.5,reinforced concrete,,1.8,2022,I,1,0,7,6.20149,51.1233
+BR-DE-027615,Schroersweg,DEA29,Wildenrath,,B 221,2011,24.5,4.5,reinforced concrete,,1.9,2022,I,0,0,7,6.19738,51.1269
+BR-DE-027616,Merbecker Straße,DEA29,Arsbeck,B221,L 367,2010,12.7,11.5,reinforced concrete,,1.0,2021,I,0,0,7,6.21596,51.14856
+BR-DE-027617,DB-Arsbeck,DEA29,Arsbeck,B221,,2010,14.6,15.2,prestressed concrete,restriction for heavy traffic,2.0,2021,I,1,0,7,6.21314,51.15128
+BR-DE-027618,Viehtrift Arsbeck,DEA29,Arsbeck,B221,,2009,3.6,11.5,reinforced concrete,restriction for heavy traffic,1.7,2020,I,0,0,7,6.21255,51.15538
+BR-DE-027619,Wohnstraße Arsbeck,DEA29,Arsbeck,B221,G,2009,11.8,11.5,reinforced concrete,restriction for heavy traffic,1.7,2020,I,0,0,7,6.21193,51.15786
+BR-DE-027620,Rodebach Millen/Rodebach Millen Nord,DEA29,Millen,B56,WiWeg.,2008,53.6,10.8,prestressed concrete,restriction for heavy traffic,2.0,2019,I,1,0,7,5.8769,51.03155
+BR-DE-027621,K 1 Millen,DEA29,Millen,K1,B 56,2008,29.0,12.0,prestressed concrete,restriction for heavy traffic,2.0,2019,I,2,0,7,5.88464,51.03211
+BR-DE-027622,WW Raederlinde,DEA29,Tüddern,,B 56,2008,30.5,5.0,prestressed concrete,,2.0,2021,I,0,0,7,5.89663,51.02776
+BR-DE-027623,GS Tüddern-Havert,DEA29,Tüddern,B56,G,2008,17.6,16.2,prestressed concrete,restriction for heavy traffic,1.9,2019,I,0,0,7,5.90363,51.02344
+BR-DE-027624,Tüddern,DEA29,Tüddern,L228,B 56,2008,34.3,13.4,prestressed concrete,,2.0,2019,I,1,0,7,5.91544,51.0183
+BR-DE-027625,WW Höngen,DEA29,Höngen,,B 56,2008,29.4,5.0,prestressed concrete,,1.9,2019,I,0,0,7,5.92731,51.01502
+BR-DE-027626,K 15 Selfkant,DEA29,Höngen,K15,B 56,2008,29.1,12.2,prestressed concrete,restriction for heavy traffic,2.1,2019,I,1,0,7,5.93478,51.01372
+BR-DE-027627,Kleinwehrhagen West/Kleinwehrhagen Nordwest,DEA29,Höngen,B56,L 410,2008,16.1,10.4,prestressed concrete,restriction for heavy traffic,1.9,2019,I,9,0,7,5.94676,51.01275
+BR-DE-027628,Kleinwehrhagen Ost/Kleinwehrhagen Nordost,DEA29,Höngen,B56,L 410,2008,16.1,10.4,prestressed concrete,restriction for heavy traffic,1.9,2019,I,12,0,7,5.94763,51.01273
+BR-DE-027629,WW Kleinwehrhagen,DEA29,Kleinwehrhagen,,B 56,2010,29.1,5.0,prestressed concrete,,1.3,2021,I,0,0,7,5.95804,51.01302
+BR-DE-027630,Hastenrather Bach,DEA29,Hastenrath,B56,,2011,3.9,40.9,steel,,1.1,2022,I,0,0,7,5.96436,51.01364
+BR-DE-027631,K 5 Hastenrath,DEA29,Hastenrath,B56,K 5,2009,17.1,20.5,prestressed concrete,,1.8,2020,I,0,0,7,5.9665,51.01394
+BR-DE-027632,GS Kievelberg-Buscherheide,DEA29,Kievelberg,,B 56,2009,31.2,6.0,prestressed concrete,,1.7,2020,I,0,0,7,5.98508,51.01559
+BR-DE-027633,WW Schümm,DEA29,Schümm,,B 56,2009,29.2,5.0,prestressed concrete,,1.9,2020,I,0,0,7,5.99514,51.01435
+BR-DE-027634,Offene Wurm Unterbruch,DEA29,Heinsberg-Unterbruch,B221,,1959,12.6,15.8,prestressed concrete,,2.2,2023,II,3,0,7,6.11341,51.07133
+BR-DE-027635,Graben Orsbeck,DEA29,Orsbeck,B221,,1969,10.2,2.0,reinforced concrete,,1.6,2019,III,0,0,7,6.14287,51.08177
+BR-DE-027636,Flutmulde Orsbeck,DEA29,Orsbeck,B221,,1953,15.7,9.6,reinforced concrete,,2.0,2019,II,0,0,7,6.14318,51.08214
+BR-DE-027637,Rur Orsbeck,DEA29,Orsbeck,B221,,1950,76.4,12.2,reinforced concrete,,2.5,2025,I,1,0,7,6.14484,51.08459
+BR-DE-027638,Hohlstraße,DEA29,Heinsberg-Uetterath,,A 46,1995,50.0,4.5,prestressed concrete,,1.8,2025,III,1,0,7,6.1276,51.0263
+BR-DE-027639,Uetterather Weg,DEA29,Dremmen,A46,G,1994,25.0,15.6,prestressed concrete,,2.0,2023,II,0,0,7,6.14548,51.03253
+BR-DE-027640,Jülicher Straße - L 228,DEA29,Dremmen,A46,L 228,1993,187.0,15.2,prestressed concrete,,2.4,2024,II,4,0,7,6.14834,51.03387
+BR-DE-027641,Dremmener Straße,DEA29,Dremmen,,A 46,1993,52.5,9.5,prestressed concrete,,2.2,2022,I,2,0,7,6.15657,51.03813
+BR-DE-027642,Talmühlenweg,DEA29,Dremmen,A46,WiWeg.,1993,8.4,14.8,reinforced concrete,,1.9,2022,II,2,0,7,6.15982,51.04001
+BR-DE-027643,WW-Scheifendahl,DEA29,Heinsberg,,B 221,1994,30.6,4.5,reinforced concrete,,1.6,2021,IV,0,0,7,6.1032,51.03552
+BR-DE-027644,WW-Laffeld,DEA29,Heinsberg,,B 221,1994,30.6,4.5,reinforced concrete,,1.2,2023,IV,0,0,7,6.0992,51.0407
+BR-DE-027645,GS Heinsberg-Schleiden,DEA29,Heinsberg,B221,G,1994,55.8,14.5,prestressed concrete,,2.3,2023,I,0,0,7,6.10046,51.04495
+BR-DE-027646,Linderner Straße,DEA29,Heinsberg-Schafhausen,L228,B 221,1993,29.0,11.8,reinforced concrete,,2.2,2023,I,1,0,7,6.10524,51.05307
+BR-DE-027647,WW Schafhausen,DEA29,Heinsberg,,B 221,1993,29.5,4.5,reinforced concrete,,2.0,2023,IV,1,0,7,6.10682,51.05476
+BR-DE-027648,Wanderweg-Heinsberg,DEA29,Heinsberg,B221,G+R,1994,7.2,19.6,reinforced concrete,,1.0,2023,I,0,0,7,6.10851,51.05627
+BR-DE-027649,Schafhausener Str.,DEA29,Heinsberg,B221,G,1993,25.6,14.6,prestressed concrete,,2.0,2023,I,0,0,7,6.10994,51.05741
+BR-DE-027650,DB-Heinsberg,DEA29,Heinsberg,B221,,1993,14.0,14.6,reinforced concrete,,2.2,2024,I,0,0,7,6.11406,51.06014
+BR-DE-027651,Industriestraße,DEA29,Heinsberg,B221,G,1993,76.0,14.5,prestressed concrete,,2.4,2023,I,8,0,7,6.11594,51.06126
+BR-DE-027652,Karl-Arnold-Str.,DEA29,Heinsberg,B221,L 230,1993,33.4,14.5,prestressed concrete,,2.0,2023,I,0,0,7,6.1174,51.06211
+BR-DE-027653,Kötteler Schar,DEA29,Geilenkirchen-Tripsrath,B56,,1992,5.7,19.4,reinforced concrete,,1.7,2022,II,2,0,7,6.11557,51.01518
+BR-DE-027654,WW Blauenstein,DEA29,Geilenkirchen-Tripsrath,B56,WiWeg.,1992,9.5,18.0,reinforced concrete,,1.8,2022,II,1,0,7,6.11495,51.01642
+BR-DE-027655,Sootstraße,DEA29,Dremmen,A46,G,1993,11.6,14.2,reinforced concrete,,1.9,2022,II,1,0,7,6.1638,51.04247
+BR-DE-027656,Rurtalbahn (ehem. DB Brücke),DEA29,Dremmen,A46,,1993,12.3,14.2,reinforced concrete,,2.2,2023,II,2,0,7,6.16467,51.04303
+BR-DE-027657,WW Tripsrath,DEA29,Geilenkirchen-Tripsrath,B56,WiWeg.,2019,27.9,2.8,steel,,1.8,2023,I,1,0,7,6.11933,50.99892
+BR-DE-027658,K 17 Langbroich/K 17 Langbroich Nord,DEA29,Gangelt-Langbroich,B56,K 17,2010,17.1,13.5,prestressed concrete,restriction for heavy traffic,1.8,2021,I,2,0,7,6.00839,51.01233
+BR-DE-027659,Ziegeleistraße,DEA29,Gangelt-Kreuzrath,B56,G,2014,8.3,20.6,reinforced concrete,,1.8,2019,I,0,0,7,6.02346,51.01007
+BR-DE-027660,WW Kreuzrath,DEA29,Gangelt-Birgden,,B 56,2014,30.5,5.0,prestressed concrete,,1.8,2019,I,0,0,7,6.03685,51.01137
+BR-DE-027661,Saeffeler Bach,DEA29,Gangelt-Birgden,,B 56,2015,24.0,8.6,steel,,1.0,2020,,0,0,7,6.04061,51.01299
+BR-DE-027662,GS u. Selfkantbahn,DEA29,Gangelt-Birgden,,B 56,2016,20.8,70.0,reinforced concrete,,1.2,2021,I,0,0,7,6.04166,51.01353
+BR-DE-027663,WW Schierwaldenrath,DEA29,Gangelt-Schierwaldenrath,,B 56,2014,29.9,5.0,prestressed concrete,,1.2,2019,I,0,0,7,6.05171,51.01778
+BR-DE-027664,K 3 Pütt,DEA29,Heinsberg-Pütt,K3,B 56,2014,31.7,13.8,prestressed concrete,restriction for heavy traffic,1.2,2019,I,0,0,7,6.05811,51.01926
+BR-DE-027665,GS Pütt - Waldenrath,DEA29,Heinsberg-Waldenrath,,B 56,2016,32.3,10.1,prestressed concrete,,2.0,2021,I,0,0,7,6.06807,51.02053
+BR-DE-027666,K 4 Straeten,DEA29,Heinsberg-Straeten,K4,B 56,2015,29.8,12.3,prestressed concrete,,1.0,2020,I,1,0,7,6.08418,51.02362
+BR-DE-027667,WW Donselen,DEA29,Heinsberg-Donselen,B56,WiWeg.,2015,6.6,20.6,reinforced concrete,,1.7,2020,I,1,0,7,6.10382,51.0226
+BR-DE-027668,Donselen AS Heinsberg/Donselen AS Heinsberg FR Bundesgrenze,DEA29,Heinsberg-Donselen,B56,B 221,2017,20.6,13.3,prestressed concrete,,1.0,2022,I,10,0,7,6.11175,51.02332
+BR-DE-027669,ehemalige Bahnstrecke Wassenberg,DEA29,Wassenberg,B221,Forstw.,2019,6.9,11.8,reinforced concrete,,1.0,2025,I,0,0,7,6.17041,51.08724
+BR-DE-027670,Waldweg Wassenberg,DEA29,Wassenberg,B221,Forstw.,2019,6.4,11.8,reinforced concrete,,1.0,2025,I,0,0,7,6.17284,51.08769
+BR-DE-027671,K 9 Altmyhler Straße,DEA29,Wassenberg-Myhl,K9,B 221,2018,20.1,12.9,reinforced concrete,,1.1,2024,I,1,0,7,6.18713,51.08829
+BR-DE-027672,Leichenweg,DEA29,Wassenberg-Myhl,,B 221,2018,25.4,5.0,reinforced concrete,,1.1,2023,I,0,0,7,6.19258,51.08984
+BR-DE-027673,WW Myhl,DEA29,Wassenberg-Myhl,,B 221,2018,25.4,5.0,reinforced concrete,,1.8,2023,I,0,0,7,6.19736,51.09363
+BR-DE-027674,Wassenberg-Myhl,DEA29,Wassenberg-Myhl,L19,B 221,2018,25.7,13.3,reinforced concrete,,1.7,2024,I,4,0,7,6.20143,51.09724
+BR-DE-027675,Baaler Bach Baal,DEA29,Baal,B57,,1956,4.3,55.8,reinforced concrete,,2.4,2024,II,5,0,7,6.27811,51.03292
+BR-DE-027676,Marienweg Erkelenz,DEA29,Erkelenz,B57,G,1975,10.5,15.5,reinforced concrete,,2.2,2023,II,0,0,7,6.31189,51.08999
+BR-DE-027677,Masurenweg Erkelenz,DEA29,Erkelenz,B57,L 19,1974,26.5,15.5,prestressed concrete,,2.3,2023,II,4,0,7,6.30686,51.08849
+BR-DE-027678,Fuß-u. Radweg Erkelenz,DEA29,Erkelenz,,B 57,1974,71.2,3.5,reinforced concrete,,2.0,2023,,2,0,7,6.299,51.07997
+BR-DE-027679,L über B Erkelenz,DEA29,Erkelenz,L227,B 57,1974,16.3,13.5,prestressed concrete,,2.0,2023,II,2,0,7,6.2991,51.07785
+BR-DE-027680,AS Erkelenz-Süd (8),DEA29,Erkelenz-Granterath,B57,A 46,1974,47.6,19.0,prestressed concrete,,2.7,2022,III,2,0,7,6.30075,51.06808
+BR-DE-027681,Kölner Straße (L 19),DEA29,Erkelenz,L19,A 46,1978,48.2,15.5,prestressed concrete,,2.2,2022,II,3,0,7,6.32987,51.07088
+BR-DE-027682,Jülicher Straße,DEA29,Erkelenz,,A 46,1977,49.1,12.8,prestressed concrete,,2.2,2025,II,2,0,7,6.32592,51.06898
+BR-DE-027683,Wirtschaftsweg und DB,DEA29,Erkelenz,A46,WiWeg.,1977,19.0,14.8,prestressed concrete,,2.4,2024,III,1,0,7,6.31814,51.06723
+BR-DE-027684,Tenholter Straße,DEA29,Erkelenz,A46,G,1975,12.2,14.7,reinforced concrete,,2.3,2022,III,2,0,7,6.31483,51.06702
+BR-DE-027685,Gewerbestraße Süd,DEA29,Erkelenz,,A 46,1977,49.3,12.0,prestressed concrete,restriction for heavy traffic,2.3,2022,V,4,0,7,6.30529,51.06741
+BR-DE-027686,Wirtschaftsweg,DEA29,Erkelenz,,A 46,1977,48.4,6.0,reinforced concrete,,1.3,2020,IV,0,0,7,6.29088,51.07033
+BR-DE-027687,Überführung K 29,DEA29,Erkelenz,K29,A 46,1978,47.2,10.5,prestressed concrete,,2.5,2020,V,2,0,7,6.27905,51.07108
+BR-DE-027688,"WW ""Houverather Straße""",DEA29,Hückelhoven-Houverath,,A 46,1978,53.2,6.0,prestressed concrete,,1.8,2020,IV,2,0,7,6.26206,51.06677
+BR-DE-027689,Unterführung K 8,DEA29,Hückelhoven,A46,K 8,1978,11.1,14.8,reinforced concrete,,2.2,2024,III,0,0,7,6.24618,51.06541
+BR-DE-027690,AS Hückelhoven-Ost (7),DEA29,Hückelhoven,L364,A 46,1989,44.9,16.8,prestressed concrete,,2.5,2025,I,3,0,7,6.23586,51.0673
+BR-DE-027691,Im Siel,DEA29,Hückelhoven,A46,G,1992,11.1,15.0,reinforced concrete,,1.9,2022,II,1,0,7,6.2286,51.06912
+BR-DE-027692,Millicher Bach und K 26,DEA29,Hückelhoven-Kleingladbach,A46,K 26,1996,88.4,14.0,prestressed concrete,,2.3,2022,III,0,0,7,6.22511,51.06969
+BR-DE-027693,Wweg Schaufenberg/Wirtschaftsweg Schaufenberg,DEA29,Hückelhoven,,A 46,1995,44.6,4.5,prestressed concrete,,1.9,2025,III,3,0,7,6.21784,51.06982
+BR-DE-027694,Wweg Am Friedhof,DEA29,Hückelhoven,,A 46,1994,67.2,6.0,prestressed concrete,,2.3,2023,III,1,0,7,6.20824,51.06756
+BR-DE-027695,ehem. Zechenbahn und Jacobastrasse,DEA29,Hückelhoven,A46,G,1993,153.6,15.0,prestressed concrete,,2.2,2024,II,5,0,7,6.20125,51.06351
+BR-DE-027696,AS Hückelhoven-West (6),DEA29,Hückelhoven-Millich,A46,L 117,1993,31.1,14.7,prestressed concrete,,2.2,2023,II,11,0,7,6.19336,51.06041
+BR-DE-027697,Mahrweg,DEA29,Hückelhoven-Millich,A46,G,1993,21.1,14.9,prestressed concrete,,2.0,2022,II,2,0,7,6.18876,51.05877
+BR-DE-027698,Rurbrücke,DEA29,Hückelhoven,A46,WiWeg.,1992,100.2,14.8,prestressed concrete,,2.3,2023,II,0,0,7,6.18282,51.05542
+BR-DE-027699,Kaphofstraße,DEA29,Dremmen,A46,K 22,1992,15.4,15.0,reinforced concrete,,1.8,2022,II,0,0,7,6.17996,51.05346
+BR-DE-027700,Erlenbach,DEA29,Dremmen,A46,Forstw.,1993,21.3,15.0,prestressed concrete,,1.8,2022,II,1,0,7,6.17694,51.05139
+BR-DE-027701,Rurtalstraße - K 22,DEA29,Dremmen-Bleckden,A46,K 22,1993,17.6,15.2,prestressed concrete,,1.9,2022,II,0,0,7,6.17402,51.0494
+BR-DE-027702,Wurm,DEA29,Dremmen,A46,WiWeg.,1992,27.8,14.5,prestressed concrete,,2.1,2023,II,2,0,7,6.17196,51.04799
+BR-DE-027703,AS Dremmen (5),DEA29,Dremmen,A46,K 5,1993,24.0,14.8,prestressed concrete,,2.2,2023,II,15,1,7,6.16687,51.04451
+BR-DE-027704,Wirtschaftsweg,DEA29,Erkelenz-Mennekrath,A46,WiWeg.,1976,8.2,14.7,reinforced concrete,,2.2,2022,III,0,0,7,6.3495,51.09276
+BR-DE-027705,Ortsverbindungsstraße,DEA29,Erkelenz,A46,G,1978,17.0,14.8,prestressed concrete,,2.0,2020,III,0,0,7,6.34089,51.0872
+BR-DE-027706,Ortsverbindungsstraße,DEA29,Erkelenz,A46,G,1976,16.9,16.0,reinforced concrete,,2.3,2023,III,1,0,7,6.33899,51.0851
+BR-DE-027707,AS Erkelenz-Ost (9),DEA29,Erkelenz,L354,A 46,1977,47.2,16.2,prestressed concrete,,2.4,2023,II,27,0,7,6.33717,51.08139
+BR-DE-027708,Wockerather Weg,DEA29,Erkelenz,,A 46,1975,47.0,8.5,prestressed concrete,,2.7,2022,IV,4,0,7,6.33437,51.07486
+BR-DE-027709,Nordtangente Erkelenz,DEA29,Erkelenz,A46,G,2004,20.4,16.0,prestressed concrete,,2.1,2021,III,5,0,7,6.33819,51.08382
+BR-DE-027710,Weißenhaus,DEA29,Geilenkirchen,L164,B 56,1985,26.5,18.7,prestressed concrete,,2.0,2021,I,2,0,7,6.12998,50.95217
+BR-DE-027711,WW Kiesgrube,DEA29,Geilenkirchen,,B 56,1985,29.5,4.5,prestressed concrete,,2.9,2021,I,2,0,7,6.12436,50.95179
+BR-DE-027712,DB-Hommerschen,DEA29,Geilenkirchen,B56,L 47,1985,60.7,16.0,reinforced concrete,,2.0,2022,I,3,0,7,6.11326,50.9529
+BR-DE-027713,Wurm Geilenkirchen,DEA29,Geilenkirchen,B56,G+R,1985,69.4,15.5,prestressed concrete,,2.4,2019,III,1,0,7,6.10962,50.95381
+BR-DE-027714,Wurmtalstraße,DEA29,Geilenkirchen,B56,G,1985,21.7,15.5,prestressed concrete,,1.8,2021,II,1,0,7,6.10615,50.95501
+BR-DE-027715,Natostraße,DEA29,Geilenkirchen,L42,B 56,1985,38.6,16.9,prestressed concrete,,2.2,2021,I,1,0,7,6.10113,50.95724
+BR-DE-027716,WW Müncherath,DEA29,Geilenkirchen,,B 56,1985,32.9,4.5,prestressed concrete,,1.8,2021,III,0,0,7,6.09395,50.96162
+BR-DE-027717,Nierstraß,DEA29,Nierstraß,B56,G,1985,19.5,15.5,prestressed concrete,,1.8,2020,II,1,0,7,6.08846,50.96746
+BR-DE-027718,Bergerhof,DEA29,Geilenkirchen,B56,L 47,1983,35.6,15.5,prestressed concrete,,1.9,2019,II,15,0,7,6.09004,50.9733
+BR-DE-027719,Industriestraße Geilenkirchen,DEA29,Geilenkirchen,B56,G,1983,11.6,19.0,reinforced concrete,,1.9,2019,II,3,0,7,6.0967,50.98006
+BR-DE-027720,von-Braun-Straße Geilenkirchen,DEA29,Geilenkirchen,,B 56,1983,26.4,10.0,prestressed concrete,,2.3,2019,II,0,0,7,6.10096,50.98999
+BR-DE-027721,Wauricher Weg,DEA29,Geilenkirchen,K27,B 56,1987,29.0,12.8,prestressed concrete,,2.4,2023,I,1,0,7,6.13776,50.95312
+BR-DE-027722,WW Immendorf,DEA29,Immendorf,B56,WiWeg.,1987,6.2,15.5,reinforced concrete,,1.9,2023,II,1,0,7,6.14782,50.9544
+BR-DE-027723,Von Mirbach Straße,DEA29,Immendorf,,B 56,1987,29.0,11.8,reinforced concrete,,2.0,2023,I,1,0,7,6.16454,50.95038
+BR-DE-027724,WW Immendorf-Waurichen,DEA29,Immendorf,,B 56,1987,29.0,4.5,reinforced concrete,,2.2,2023,III,0,0,7,6.16616,50.94929
+BR-DE-027725,"B57, Überführung einer Gemeindestraße",DEA29,Boschelen,,B 57,2013,29.8,12.2,prestressed concrete,restriction for heavy traffic,2.2,2024,I,0,0,7,6.15057,50.91269
+BR-DE-027726,Fuß-u. Radweg Immendorf,DEA29,Immendorf,B56,G+R,1987,4.4,19.0,reinforced concrete,,1.0,2024,I,3,0,7,6.17936,50.94814
+BR-DE-027727,B 56/B 57 Immendorf,DEA29,Immendorf,B56,B 57,2011,27.2,16.0,prestressed concrete,,2.0,2022,I,1,0,7,6.18034,50.94805
+BR-DE-027728,Gemeindestraßenbrücke Krebsöge,DEA2A,Radevormwald-Krebsöge,B229,G,1975,21.9,17.2,prestressed concrete,,2.5,2023,II,0,0,7,7.30757,51.19892
+BR-DE-027729,"Radgehwegbrücke Radevormwald ""Im Springel""",DEA2A,Radevormwald,,B 229,1985,65.7,2.8,prestressed concrete,,2.3,2022,,1,1,7,7.35144,51.20116
+BR-DE-027730,Wirtschaftswegbrücke Radevormwald-Grüne,DEA2A,Radevormwald,B229,,1980,6.2,20.5,reinforced concrete,,2.0,2022,II,4,0,7,7.39012,51.20142
+BR-DE-027731,"Radgehwegbrücke Radevormwald ""Lindenstraße""",DEA2A,Radevormwald,,B 229,1986,58.7,2.8,prestressed concrete,,1.3,2022,,2,0,7,7.35546,51.20114
+BR-DE-027732,"Stadtstraßenbrücke Radevormwald ""Wiedenhofkamp""",DEA2A,Radevormwald,,B 229,1984,37.9,10.0,reinforced concrete,,2.3,2020,I,2,0,7,7.36642,51.20048
+BR-DE-027733,"Dörpebachbrücken Bergisch-Born/Dörpebachbrücke Bergisch-Born, links",DEA2A,Remscheid-Bergisch-Born,B237,,1880,2.7,8.8,stone,,2.0,2022,III,2,0,7,7.29506,51.14798
+BR-DE-027734,Wupperviadukt Krebsöge,DEA2A,Radevormwald-Krebsöge,B229,,1977,364.0,15.5,prestressed concrete,,2.3,2019,I,1,0,7,7.30489,51.19662
+BR-DE-027735,Wupperbrücke Hückeswagen,DEA2A,Hückeswagen,B483,,1956,21.5,14.8,reinforced concrete,,2.3,2021,III,6,0,7,7.34289,51.15367
+BR-DE-027736,Radgehwegbrücke Ohl,DEA2A,Ohl-Neuenhammer,,,2011,13.8,2.8,steel,,1.9,2022,,0,0,7,7.48276,51.11427
+BR-DE-027737,Bauwerke Ibach/Ibachbrücke Ibach,DEA2A,Wipperfürth-Ibach,B237,,1976,2.2,14.1,steel,,2.3,2025,II,1,0,7,7.4592,51.11594
+BR-DE-027738,Kerspebrücke Ohl,DEA2A,Ohl-Neuenhammer,B237,,1952,8.2,12.0,reinforced concrete,,2.8,2024,III,0,0,7,7.48275,51.11427
+BR-DE-027739,Weinbachbrücken Wipperfürth/Weinbachbrücke Wipperfürth,DEA2A,Wipperfürth,B506,,1979,4.0,32.5,reinforced concrete,,2.1,2022,II,8,0,7,7.38992,51.11648
+BR-DE-027740,"Bauwerke ""Westtangente"" Wipperfürth/Radgehwegbrücke ""Westtangente"" Wipperfürth",DEA2A,Wipperfürth,B506,G,1978,181.5,15.8,prestressed concrete,,2.5,2021,II,4,0,7,7.39019,51.1179
+BR-DE-027741,Stadtwegbrücke Wipperfürth,DEA2A,Wipperfürth-Leyersmühle,B237,G,1975,7.6,11.6,reinforced concrete,,2.3,2021,II,0,0,7,7.40823,51.1233
+BR-DE-027742,Hönnigebachbrücke Wipperfürth,DEA2A,Wipperfürth,B237,,1975,12.3,12.1,reinforced concrete,,2.0,2021,II,3,0,7,7.4099,51.12236
+BR-DE-027743,Wupperbrücke Wipperfürth,DEA2A,Wipperfürth,B237,,2014,75.5,13.8,prestressed concrete,restriction for heavy traffic,1.2,2019,I,3,0,7,7.38338,51.12042
+BR-DE-027744,DB-Brücke Marienheide,DEA2A,Marienheide,B256,G,1968,12.8,15.6,reinforced concrete,,2.5,2023,II,6,0,7,7.5326,51.08233
+BR-DE-027745,Bachbrücke Kalsbach,DEA2A,Marienheide-Kalsbach,B256,,1956,2.5,17.7,reinforced concrete,,2.7,2021,III,0,0,7,7.55371,51.05864
+BR-DE-027746,DB-Brücke Kotthausen,DEA2A,Marienheide-Kotthausen,B256,,1973,49.9,19.0,prestressed concrete,,2.5,2020,II,0,0,7,7.53611,51.05217
+BR-DE-027747,Gringenbachbrücke Wasserfuhr,DEA2A,Gummersbach-Wasserfuhr,B256,,1974,3.0,20.9,reinforced concrete,,2.0,2021,II,1,0,7,7.5482,51.03252
+BR-DE-027748,Gringenbachbrücke Wasserfuhr,DEA2A,Gummersbach-Wasserfuhr,B256,,1974,3.7,24.8,reinforced concrete,,2.0,2025,II,1,0,7,7.54787,51.03642
+BR-DE-027749,Gringenbachbrücke Wasserfuhr,DEA2A,Gummersbach-Wasserfuhr,B256,,1974,3.7,31.0,reinforced concrete,,2.2,2024,II,1,0,7,7.54649,51.03849
+BR-DE-027750,Rospebachbrücke Rospe,DEA2A,Gummersbach-Rospe,B256,,1967,5.6,17.4,prestressed concrete,,2.3,2024,II,6,0,7,7.55824,51.01435
+BR-DE-027751,Radgehwegbrücke Gummersbach-Steinenbrück,DEA2A,Gummersbach-Steinenbrück,,B 256,1972,98.3,3.2,prestressed concrete,,2.4,2019,,0,0,7,7.55138,51.02687
+BR-DE-027752,Gringenbachbrücke Wasserfuhr,DEA2A,Gummersbach-Wasserfuhr,B256,,1974,3.7,17.4,reinforced concrete,,2.3,2021,II,3,0,7,7.54841,51.03063
+BR-DE-027753,Rospebachbrücke Rospe,DEA2A,Gummersbach-Rospe,B256,,2012,6.0,31.2,reinforced concrete,,2.0,2023,I,7,0,7,7.557,51.01192
+BR-DE-027754,Klosteraggerbrücke Derschlag,DEA2A,Derschlag,B55,,1983,15.0,48.0,reinforced concrete,,2.0,2021,II,13,0,7,7.62445,51.00811
+BR-DE-027755,Dörspebrücke Derschlag,DEA2A,Derschlag,B55,Gehweg,1981,115.0,15.4,prestressed concrete,,2.5,2022,II,0,0,7,7.6258,51.00746
+BR-DE-027756,Steinaggerbrücke Derschlag,DEA2A,Derschlag,B55,,1979,10.9,28.7,reinforced concrete,,2.5,2021,II,0,0,7,7.62935,51.00574
+BR-DE-027757,Wirtschaftswegbrücke Derschlag,DEA2A,Derschlag,,B 55 A,1986,72.0,6.0,reinforced concrete,,2.2,2021,III,0,0,7,7.63522,51.00841
+BR-DE-027758,Talbrücke Mummickersiefen Derschlag,DEA2A,Derschlag,B55,G,1984,167.0,14.5,prestressed concrete,,2.5,2020,I,0,0,7,7.63757,51.00378
+BR-DE-027759,Bachbrücke Wiedenest,DEA2A,Bergneustadt-Wiedenest,B55,,1973,2.2,16.4,reinforced concrete,,2.0,2024,II,2,0,7,7.68763,51.02804
+BR-DE-027760,Dörspebrücke Wiedenest,DEA2A,Bergneustadt-Wiedenest,B55,,1965,4.7,16.2,reinforced concrete,,2.2,2024,II,0,0,7,7.68592,51.02643
+BR-DE-027761,Dörspebrücke Wiedenest,DEA2A,Bergneustadt-Wiedenest,B55,,1955,5.8,14.3,reinforced concrete,,2.2,2021,II,0,0,7,7.67913,51.02246
+BR-DE-027762,Dörspebrücke Bergneustadt,DEA2A,Bergneustadt,B55,,1954,5.8,14.6,reinforced concrete,,2.3,2023,II,0,0,7,7.67246,51.02283
+BR-DE-027763,Dörspebachbrücken Pernze/Dörspebachbrücke Pernze,DEA2A,Bergneustadt-Pernze,B55,,2009,8.0,1.9,steel,,2.3,2024,II,0,0,7,7.70956,51.0412
+BR-DE-027764,"A45 / TB Beustenbach/A 45 / TB Beustenbach, FR Frankfurt",DEA2A,Piene,A45,L 173,1971,484.2,15.6,prestressed concrete,,2.3,2021,V,1,0,7,7.70014,51.06933
+BR-DE-027765,A45 / Gem. Str. (Oberrengse-Bracht),DEA2A,Meinerzhagen,A45,G,1971,7.1,55.3,steel,,2.1,2021,III,2,0,7,7.69164,51.08245
+BR-DE-027766,Brücke Belmicker Weg (Radweg neben B 55),DEA2A,Pernze,,WiWeg.,1900,4.9,13.2,reinforced concrete,,2.2,2021,,0,0,7,7.71141,51.04114
+BR-DE-027767,Stadtstraßenbrücke Forst,DEA2A,Wiehl-Forst,B56,G,1978,15.5,16.0,reinforced concrete,,2.4,2021,II,5,0,7,7.46273,50.97284
+BR-DE-027768,Bachbrücke Brächen,DEA2A,Drabenderhöhe,B56,,1991,9.0,12.8,reinforced concrete,,1.5,2021,I,0,0,7,7.45905,50.96166
+BR-DE-027769,WWeg Loope (BW 62),DEA2A,Loope,A4,WiWeg.,1975,7.2,48.8,reinforced concrete,,2.2,2021,III,0,0,7,7.3431,50.96642
+BR-DE-027770,Forstweg Loope (BW 63),DEA2A,Vilkerath,A4,Forstw.,1975,5.2,60.8,reinforced concrete,,2.7,2021,III,2,0,7,7.35114,50.96612
+BR-DE-027771,"L 153 bei Loope-Erlenhof (BW 64)/Überführung der L 153 bei Loope, BW64",DEA2A,Engelskirchen-Loope,L153,A 4,1975,61.2,10.0,prestressed concrete,,2.4,2023,II,3,0,7,7.36183,50.96648
+BR-DE-027772,Schelmerather Talbrücke,DEA2A,Loope / Unterschelmerath,A4,G,1974,165.3,15.2,prestressed concrete,,2.7,2020,V,1,0,7,7.36981,50.97031
+BR-DE-027773,"Loopetalbrücke/Loopetalbrücke, Überbau FR Köln",DEA2A,Loope,A4,G,1974,365.5,15.2,prestressed concrete,,2.7,2022,V,1,0,7,7.37369,50.97423
+BR-DE-027774,WWeg Loope (BW 67),DEA2A,Engelskirchen,A4,WiWeg.,1974,9.0,50.2,reinforced concrete,,2.2,2022,III,2,0,7,7.37775,50.97822
+BR-DE-027775,WWeg (Bw 68),DEA2A,Engelskirchen,A4,WiWeg.,1974,9.2,64.8,reinforced concrete,,2.1,2021,III,1,0,7,7.39601,50.98232
+BR-DE-027776,Fußweg Engelskirchen-Stiefelhagen,DEA2A,Loope - Engelskirchen,,A 4,1975,58.8,2.0,prestressed concrete,,2.7,2023,,2,0,7,7.40099,50.98198
+BR-DE-027777,"Werthsiefen-Talbrücke/Werthsiefen-Talbrücke, Überbau Nord",DEA2A,Engelskirchen,A4,WiWeg.,1975,439.0,15.0,prestressed concrete,,2.4,2023,V,0,0,7,7.41268,50.97947
+BR-DE-027778,Bergweg (Büscherhöfchen) (BW 70)/Bergweg (Büscherhöfchen),DEA2A,Engelskirchen/Miebach,A4,G,1974,6.8,40.2,reinforced concrete,,1.2,2024,III,3,0,7,7.41773,50.97918
+BR-DE-027779,WWeg Engelskirchen-Unterkaltenbach (BW 71)/WWeg Engelskirchen-Unterkaltenbach,DEA2A,Kaltenbach,,A 4,1970,66.9,6.0,prestressed concrete,,2.5,2019,IV,2,0,7,7.42537,50.98048
+BR-DE-027780,"Kaltenbachtalbrücke, AS Engelskirchen (23)/Kaltenbachtalbrücke, Überbau Nord",DEA2A,Engelskirchen-Hardt,A4,L 302,1971,472.0,19.2,prestressed concrete,,2.9,2020,IV,3,0,7,7.43083,50.98177
+BR-DE-027781,Kaltenbacher Straße (BW 73),DEA2A,Forst / Engelskirchen-Bellingroth,A4,K 47,1970,10.7,55.3,reinforced concrete,,2.2,2023,III,2,0,7,7.44557,50.97924
+BR-DE-027782,WWeg Kaltenbach (BW 74),DEA2A,Forst,,A 4,1970,45.0,6.0,prestressed concrete,,2.5,2019,IV,2,0,7,7.44676,50.97868
+BR-DE-027783,Forstweg (BW 75),DEA2A,Wiehl-Forst,,A 4,1971,80.0,6.0,prestressed concrete,,2.5,2019,IV,5,0,7,7.46285,50.97466
+BR-DE-027784,AS Wiehl-Bielstein (24),DEA2A,Wiehl-Bielstein,B56,A 4,1972,59.3,11.5,prestressed concrete,,2.7,2021,II,4,0,7,7.46358,50.97446
+BR-DE-027785,"Molbachtalbrücke/Molbachtalbrücke, ÜBB Nord",DEA2A,Forst/Bielstein,A4,L 302,1972,211.0,16.6,prestressed concrete,,2.5,2020,V,0,0,7,7.4697,50.97331
+BR-DE-027786,Wiehltalbrücke,DEA2A,Weiershagen,A4,L 336,1971,705.0,30.2,steel,,3.5,2021,V,8,0,7,7.48866,50.97505
+BR-DE-027787,Stadtstraßenbrücke Bomig,DEA2A,Wiehl-Bomig,,B 256,1973,25.1,10.2,prestressed concrete,,2.3,2019,II,12,0,7,7.53631,50.9761
+BR-DE-027788,Überführungsbrücke L 148 Sotterbach,DEA2A,Sotterbach,L148,B 256,1971,52.8,10.6,prestressed concrete,,2.3,2021,III,0,0,7,7.6376,50.95286
+BR-DE-027789,"Unterführungsbauwerke L 96 Volkenrath/Unterführungsbauwerk L 96 Volkenrath, links",DEA2A,Volkenrath,B256,L 96,1971,15.4,10.8,reinforced concrete,,2.7,2021,III,1,0,7,7.64034,50.95878
+BR-DE-027790,Wirtschaftswegbrücke Sotterbach,DEA2A,Sotterbach,,B 256,1971,45.5,6.0,reinforced concrete,,2.4,2021,IV,1,0,7,7.63602,50.94789
+BR-DE-027791,Wirtschaftswegbrücke Sotterbach,DEA2A,Sotterbach,B256,WiWeg.,1971,5.9,69.4,reinforced concrete,,2.3,2021,II,1,0,7,7.63721,50.94403
+BR-DE-027792,"Wirtschaftswegbrücken Sengelbusch/Wirtschaftswegbrücke Sengelbusch, links",DEA2A,Sengelbusch,B256,WiWeg.,1971,10.1,10.7,reinforced concrete,,2.7,2021,II,2,0,7,7.63242,50.93733
+BR-DE-027793,Talbrücke Biebersteiner Stausee Sengelbusch,DEA2A,Brüchermühle,B256,L 336,1971,245.0,21.6,prestressed concrete,,2.3,2020,III,1,0,7,7.62569,50.93336
+BR-DE-027794,Asbachbrücke Denklingen,DEA2A,Denklingen,B256,,1970,5.2,36.1,reinforced concrete,,1.9,2025,III,6,0,7,7.65129,50.91922
+BR-DE-027795,Brücke Asbachtalweg Denklingen,DEA2A,Denklingen,B256,G,1970,9.3,11.3,reinforced concrete,,2.2,2024,III,6,0,7,7.65191,50.91931
+BR-DE-027796,Asbachbrücke Denklingen,DEA2A,Denklingen,B256,,1968,6.0,12.6,stone,,2.3,2025,III,7,0,7,7.65533,50.91509
+BR-DE-027797,Asbachbrücke Denklingen,DEA2A,Denklingen,B256,,1963,5.4,11.5,reinforced concrete,,2.4,2025,II,2,0,7,7.65116,50.9166
+BR-DE-027798,Hermesdorfer Bachbrücke Denklingen,DEA2A,Denklingen,B256,,1964,2.7,9.7,reinforced concrete,,2.0,2025,II,1,0,7,7.65806,50.90827
+BR-DE-027799,Gemeindestraßenbrücke Volkenrath,DEA2A,Volkenrath,B256,G,1974,10.1,38.0,reinforced concrete,,2.2,2021,II,1,0,7,7.63819,50.96515
+BR-DE-027800,Talbrücke Aggertal Vollmerhausen,DEA2A,Gummmersbach-Vollmerhausen,B256,L 136,1973,560.4,21.6,prestressed concrete,,2.7,2020,II,10,0,7,7.54838,50.98684
+BR-DE-027801,Talbrücke Halstenbach Dieringhausen,DEA2A,Gummersbach-Dieringhausen,B256,L 145,1971,172.0,21.5,prestressed concrete,,2.4,2020,III,0,0,7,7.54432,50.97889
+BR-DE-027802,Abfahrtsrampe Talbrücke Aggertal Vollmerhausen,DEA2A,Vollmerhausen,B256,,1972,265.0,10.1,prestressed concrete,,2.4,2021,IV,0,0,7,7.54814,50.98554
+BR-DE-027803,Auffahrtsrampe Talbrücke Aggertal Vollmerhausen,DEA2A,Vollmerhausen,B256,,1972,294.9,10.1,prestressed concrete,,2.4,2021,IV,3,0,7,7.54751,50.98534
+BR-DE-027804,Gemeindewegbrücke Breidenbruch,DEA2A,Breidenbruch,B256,G,1973,7.4,32.8,reinforced concrete,,2.0,2021,II,1,0,7,7.54167,50.97612
+BR-DE-027805,"Wirtschaftswegbrücken Bomig/Wirtschaftswegbrücke Bomig, links",DEA2A,Wiehl-Bomig,B256,WiWeg.,1973,10.0,10.8,reinforced concrete,,2.4,2021,II,0,0,7,7.5287,50.97481
+BR-DE-027806,"Stadtstraßenbrücke Vollmerhausen/Stadtstraßenbrücke Vollmerhausen, links",DEA2A,Vollmerhausen,B256,G,1973,10.9,14.7,reinforced concrete,,2.4,2021,II,6,0,7,7.54499,50.9832
+BR-DE-027807,Brücke Überführung Sengelbusch,DEA2A,Sengelbusch,B256,,1979,69.0,17.0,prestressed concrete,,2.3,2020,III,0,0,7,7.62643,50.9294
+BR-DE-027808,Wirtschaftswegbrücke Brüchermühle,DEA2A,Brüchermühle,B256,WiWeg.,1976,8.4,53.6,reinforced concrete,,2.0,2021,II,0,0,7,7.63129,50.9249
+BR-DE-027809,Überführungsbauwerk L 95 Brüchermühle,DEA2A,Brüchermühle,L95,B 256,1979,36.3,10.8,prestressed concrete,,2.7,2021,II,1,0,7,7.63728,50.92303
+BR-DE-027810,Gemeindestraßenbrücke Bieshausen,DEA2A,Reichshof- Bieshausen,,B 256,1979,20.5,7.0,prestressed concrete,,2.7,2021,IV,0,0,7,7.64354,50.92166
+BR-DE-027811,Gemeindewegbrücke Bieshausen,DEA2A,Reichshof-Bieshausen,,B 256,1979,28.5,5.5,prestressed concrete,,2.5,2021,IV,0,0,7,7.64577,50.92177
+BR-DE-027812,Gemeindestraßenbrücke Allenbach,DEA2A,Allenbach,B55,G,1981,9.2,65.0,reinforced concrete,,2.0,2021,II,0,0,7,7.64203,50.99281
+BR-DE-027813,"Bauwerke Talbrücke Steinaggertal Allenbach/Talbrücke Steinaggertal Allenbach, links",DEA2A,Allenbach,B55,L 341,1982,469.5,14.4,prestressed concrete,,2.8,2019,III,0,0,7,7.64468,50.98996
+BR-DE-027814,Talbrücke Asbachtal Denklingen,DEA2A,Denklingen,B256,L 336,1977,230.0,15.5,prestressed concrete,,2.3,2020,IV,1,0,7,7.64851,50.92253
+BR-DE-027815,Gemeindestraßenbrücke Mennkausen,DEA2A,Volkenrath,,B 256,1975,94.0,8.8,reinforced concrete,,2.5,2021,IV,0,0,7,7.6419,50.97103
+BR-DE-027816,Brücke Anschlußstelle Pochwerk,DEA2A,Reichshof- Pochwerk,B55,B 55,1984,18.0,22.6,reinforced concrete,,2.7,2021,II,2,0,7,7.63733,50.99799
+BR-DE-027817,Wirtschaftswegbrücke Schönenbach,DEA2A,Schönenbach,B55,WiWeg.,1974,8.2,54.8,reinforced concrete,,1.8,2021,II,0,0,7,7.64571,50.98516
+BR-DE-027818,Gemeindestraßenbrücke Schönenbach,DEA2A,Schönenbach,,B 55,1975,68.0,8.8,prestressed concrete,,2.4,2021,IV,0,0,7,7.6439,50.97894
+BR-DE-027819,Rotdornstraße (BW 79),DEA2A,Hückhausen,A4,G,1972,6.7,57.0,reinforced concrete,,2.4,2021,III,3,0,7,7.50111,50.97582
+BR-DE-027820,Bergstraße (BW 80),DEA2A,Hückhausen,,A 4,1972,47.0,6.0,prestressed concrete,,2.3,2021,IV,2,0,7,7.50973,50.97543
+BR-DE-027821,"Hunstigtalbrücke/Hunstigtalbrücke, Überbau Nord",DEA2A,Dieringhausen,A4,L 321,1972,275.0,15.0,prestressed concrete,,2.4,2020,V,1,0,7,7.51522,50.97421
+BR-DE-027822,Fußweg Wiehl,DEA2A,Bomig,,A 4,1973,80.8,2.0,prestressed concrete,,2.3,2021,,3,0,7,7.52243,50.97292
+BR-DE-027823,"AS Gummersbach (25)/AS Gummersbach (25), nördlicher Teil",DEA2A,Bomig,A4,B 256,1972,69.3,19.3,prestressed concrete,,2.7,2021,IV,16,0,7,7.52611,50.97281
+BR-DE-027824,Bomiger Straße,DEA2A,Bomig,,A 4,1975,53.0,10.5,prestressed concrete,,2.5,2023,III,3,0,7,7.53434,50.97348
+BR-DE-027825,Bei Breidenbruch,DEA2A,Bomig,K52,A 4,1975,50.9,9.5,prestressed concrete,,2.8,2023,III,4,0,7,7.54538,50.97182
+BR-DE-027826,Überführung K 52,DEA2A,Marienhagen,K52,A 4,1975,50.9,9.5,prestressed concrete,,2.5,2023,III,4,0,7,7.55518,50.97102
+BR-DE-027827,K52 / Marienhagen,DEA2A,Marienhagen,K52,A 4,1976,58.1,9.5,prestressed concrete,,2.5,2023,III,2,0,7,7.56829,50.97362
+BR-DE-027828,Wirtschaftsweg (BW 133)/Wirtschaftsweg BW 133,DEA2A,Marienhagen,,A 4,1975,55.2,6.0,prestressed concrete,,2.5,2023,IV,13,0,7,7.57975,50.97441
+BR-DE-027829,Alpebachtalbrücke,DEA2A,Marienhagen,A4,L 341,1975,314.0,14.7,prestressed concrete,,2.7,2022,V,3,0,7,7.58768,50.97553
+BR-DE-027830,Wweg (BW 135)/Wirtschaftsweg BW 135,DEA2A,Reichshof-Ohlhagen,A4,G,1974,9.5,17.0,reinforced concrete,,2.1,2021,III,4,0,7,7.60176,50.97716
+BR-DE-027831,"Wweg Marienhagen (BW 136)/Marienhagen, Wirtschaftsweg (BW 136)",DEA2A,Hunsheim,,A 4,1975,47.0,6.0,prestressed concrete,,2.3,2023,IV,3,0,7,7.6117,50.97827
+BR-DE-027832,Pettseifener Straße,DEA2A,Berghausen,A4,L 133,1974,11.4,14.8,reinforced concrete,,2.5,2021,III,2,0,7,7.62656,50.98146
+BR-DE-027833,Gemeindestraße (BW 138),DEA2A,Berghausen,A4,G,1974,9.3,23.6,reinforced concrete,,2.2,2021,III,3,0,7,7.6383,50.97938
+BR-DE-027834,"AS Reichshof/Bergneustadt (26)/AS Reichshof/Bergneustadt (26), PFB",DEA2A,Reichshof - Schönenbach,A4,B 55,1974,84.2,12.7,prestressed concrete,,2.8,2023,IV,0,0,7,7.64282,50.97627
+BR-DE-027835,Schönenbacher Straße (? Verlängerung),DEA2A,Schönenbach,,A 4,1975,75.3,8.9,prestressed concrete,,2.7,2023,IV,2,0,7,7.64559,50.9734
+BR-DE-027836,Wweg Schönenbach (BW 143),DEA2A,Schönenbach,A4,WiWeg.,1974,7.8,14.8,reinforced concrete,,2.2,2021,III,1,0,7,7.64963,50.97019
+BR-DE-027837,Wiehler Straße (BW 144),DEA2A,Sinspert,A4,L 96,1974,11.6,56.1,reinforced concrete,,2.2,2021,III,1,0,7,7.66249,50.96569
+BR-DE-027838,Bachbrücke AS Volkenrath,DEA2A,Volkenrath,B256,,1988,2.2,46.7,reinforced concrete,,2.1,2023,II,0,0,7,7.63946,50.96056
+BR-DE-027839,Heischeider Straße (alte B 256),DEA2A,Sinspert,,A 4,1975,50.9,8.7,prestressed concrete,,2.3,2023,II,2,0,7,7.67235,50.96497
+BR-DE-027840,Aucheler Straße (BW 146)/Aucheler Straße,DEA2A,Sinspert,A4,L 96,1976,13.5,16.4,reinforced concrete,,2.5,2023,III,1,0,7,7.68491,50.9651
+BR-DE-027841,"Sinspert, Wirtschaftsweg (BW 147)",DEA2A,Sinspert,A4,WiWeg.,1975,6.2,38.1,reinforced concrete,,2.3,2023,III,2,0,7,7.70765,50.96593
+BR-DE-027842,bei Sinspert/bei Sinspert (BW148),DEA2A,Eckenhagen,L96,A 4,1975,57.0,10.7,prestressed concrete,,2.4,2019,II,4,0,7,7.70969,50.966
+BR-DE-027843,bei AS Reichshof-Eckenhagen (27),DEA2A,Hespert,A4,L 96,1975,21.9,33.2,prestressed concrete,,2.2,2019,IV,2,0,7,7.71719,50.96751
+BR-DE-027844,"WW ""An der Autobahn"" / A4/WW ""An der Autobahn"" / A 4",DEA2A,Reichshof,,A 4,1976,48.4,6.0,prestressed concrete,,2.5,2020,IV,1,0,7,7.72524,50.97144
+BR-DE-027845,"L351 ""Tillkhausener Str."" / A4",DEA2A,Reichshof,L351,A 4,1976,55.1,10.5,prestressed concrete,,2.7,2020,II,0,0,7,7.73149,50.97364
+BR-DE-027846,"Gem. Weg ""Halbhustener Weg"" / A4",DEA2A,Reichshof,,A 4,1976,53.2,8.5,prestressed concrete,,2.8,2020,IV,0,0,7,7.75883,50.97515
+BR-DE-027847,Brölbachbrücke Rossenbach,DEA2A,Rossenbach,B478,,1954,5.1,12.5,reinforced concrete,,2.0,2021,I,0,0,7,7.57413,50.85983
+BR-DE-027848,Bachbrücke Schönhausen,DEA2A,Schönhausen,B478,,1954,5.1,14.8,reinforced concrete,,2.3,2025,III,0,0,7,7.51443,50.85478
+BR-DE-027849,Bauwerke Boxberg Waldbröl/Bahnbrücke Boxberg Waldbröl,DEA2A,Waldbröl,B256,,2017,6.4,62.9,reinforced concrete,,1.4,2022,I,9,1,7,7.63123,50.88313
+BR-DE-027850,"Bruchermühle/Bruchermühle, FR DO",DEA2B,Burscheid,A1,G,1937,144.0,21.2,reinforced concrete,,2.5,2023,IV,4,0,7,7.15311,51.11746
+BR-DE-027851,Unterführung Feldweg,DEA2B,Großösinghausen,A1,Forstw.,1984,5.0,4.8,reinforced concrete,,2.0,2024,I,1,0,7,7.14155,51.09951
+BR-DE-027852,Witzheldener Straße,DEA2B,Remscheid,L294,A 1,1983,47.4,11.7,reinforced concrete,,2.7,2022,I,2,0,7,7.14324,51.1086
+BR-DE-027853,Hilgener Straße,DEA2B,Burscheid,K2,A 1,1978,54.5,11.2,prestressed concrete,,2.7,2022,II,1,0,7,7.14155,51.10386
+BR-DE-027854,Zufahrt zum RRB,DEA2B,Burscheid-Wermelskirchen,,,1982,3.5,8.4,reinforced concrete,,1.7,2022,IV,2,0,7,7.15466,51.11832
+BR-DE-027855,"Remscheid, Raststätte",DEA2B,Großberghausen,,A 1,1962,73.3,12.2,prestressed concrete,,2.9,2020,V,6,0,7,7.2291,51.15938
+BR-DE-027856,Talbrücke Mebusmühle,DEA2B,Wermelskirchen,A1,K 3,1975,128.3,18.5,prestressed concrete,,2.5,2021,III,5,1,7,7.22495,51.15628
+BR-DE-027857,Talbrücke Höllenbach/Talbrücke Höllenbach (FR W-Nord),DEA2B,Wermelskirchen,A1,L 409,2010,320.0,15.8,steel,,2.4,2023,V,4,0,7,7.2117,51.1527
+BR-DE-027858,Unterführung Feldweg (BW 33 Brücke Wolfhagen),DEA2B,Wermelskirchen / Wolfhagen,A1,Forstw.,1937,8.0,26.0,reinforced concrete,restriction for heavy traffic,1.7,2021,I,0,0,7,7.20549,51.15023
+BR-DE-027859,Talbrücke Einsiedelstein/Talbrücke Einsiedelstein (FR W-Nord),DEA2B,Wermelskirchen,A1,WiWeg.,2010,195.6,18.0,composite steel and concrete,,2.3,2024,I,1,0,7,7.19971,51.1437
+BR-DE-027860,AS Wermelskirchen (96),DEA2B,Wermelskirchen,L157,A 1,1938,32.0,13.5,stone,,2.0,2024,II,10,0,7,7.19076,51.13806
+BR-DE-027861,Wermelskirchen - Bähringhausen,DEA2B,Wermelskirchen,A1,Forstw.,1969,8.9,6.6,reinforced concrete,,1.8,2020,I,0,0,7,7.18425,51.12827
+BR-DE-027862,Wweg Beutelshufe,DEA2B,Beutelhufe,,A 1,1970,47.0,6.0,prestressed concrete,,2.8,2020,IV,3,0,7,7.17968,51.12588
+BR-DE-027863,Wweg Sengbach-Talsperre/W. Weg Sengbach-Talsperre,DEA2B,Wermelskirchen,A1,Forstw.,1969,5.5,6.7,reinforced concrete,,2.5,2020,III,0,0,7,7.16863,51.12285
+BR-DE-027864,"Stadtstraßenbrücke Wermelskirchen ""Viktoriastraße""",DEA2B,Wermelskirchen,,B 51,2001,32.0,10.0,reinforced concrete,,2.2,2020,I,5,0,7,7.20231,51.13475
+BR-DE-027865,Wirtschaftswegbrücke Wermelskirchen,DEA2B,Wermelskirchen,B51,WiWeg.,2002,6.1,14.5,reinforced concrete,,2.0,2023,I,2,0,7,7.19862,51.12834
+BR-DE-027866,"Bauwerke Wermelskirchen ""Waldstraße""/Brücke ""Waldstraße"" Wermelskirchen",DEA2B,Wermelskirchen,,B 51,2004,15.0,11.2,reinforced concrete,,2.4,2020,I,4,0,7,7.20672,51.13644
+BR-DE-027867,"Überführung Wermelskirchen ""Döwelsjasse""/Überführungsbrücke Wermelskirchen ""Döwelsjasse""",DEA2B,Wermelskirchen,B51,Gehweg,2001,4.6,14.0,reinforced concrete,,1.9,2023,II,6,0,7,7.20972,51.13785
+BR-DE-027868,"Bauwerke ""Vorm Eickerberg"" Wermelskirchen/Brücke ""Vorm Eickerberg"" Wermelskirchen",DEA2B,Wermelskirchen,,B 51,2003,16.7,10.5,reinforced concrete,restriction for heavy traffic,2.5,2020,I,2,0,7,7.21178,51.14065
+BR-DE-027869,"Radgehwegbrücke Wermelskirchen ""Am Rathaus""",DEA2B,Wermelskirchen,,B 51,2003,69.6,3.0,reinforced concrete,,2.4,2020,,6,0,7,7.21264,51.14181
+BR-DE-027870,Zufahrtsweg zur AM Remscheid & T/R Remscheid,DEA2B,Mebusmühle,,,1961,5.2,12.5,reinforced concrete,restriction for heavy traffic,2.7,2020,V,4,0,7,7.22671,51.15723
+BR-DE-027871,"Bauwerke Wermelskirchen ""Remscheider Straße""/Brücke Wermelskirchen ""Remscheider Straße""",DEA2B,Wermelskirchen,B51,G,2004,25.5,11.5,prestressed concrete,,2.3,2021,II,7,0,7,7.21742,51.14388
+BR-DE-027872,"Bauwerke Wermelskirchen ""Am Bahnhof""/Fußgängerbrücke Wermelskirchen ""Am Bahnhof""",DEA2B,Wermelskirchen,B51,Gehweg,2004,3.2,11.6,reinforced concrete,,2.2,2021,II,1,0,7,7.21918,51.14423
+BR-DE-027873,"Gehwegbrücken ""Am Wasserturm"" Wermelskirchen/Gehwegbrücke Wermelskirchen, längs",DEA2B,Wermelskirchen,,G+R,2005,29.2,3.0,reinforced concrete,,2.2,2022,,3,0,7,7.22761,51.14576
+BR-DE-027874,Ösinghausener Straße,DEA2B,Burscheid,A1,G,1984,9.0,10.0,reinforced concrete,,2.5,2021,I,0,0,7,7.13964,51.09587
+BR-DE-027875,Überführung Feldweg,DEA2B,Burscheid,,A 1,1976,48.4,5.0,prestressed concrete,,2.4,2022,IV,5,0,7,7.13606,51.09062
+BR-DE-027876,"Fußwegunterführung ""Kirchwegdurchlass""/Fußwegunterführung ""Kirchwegdurchlass"" Ost",DEA2B,Burscheid,A1,G+R,1969,3.2,10.2,reinforced concrete,,2.5,2020,II,2,0,7,7.13071,51.0828
+BR-DE-027877,Geilenbacher Straße,DEA2B,Burscheid,A1,K 7,1997,12.8,19.2,reinforced concrete,,2.5,2021,III,0,0,7,7.1165,51.07514
+BR-DE-027878,"Talbrücke Lambertsmühle/Lambertsmühle, FR Dortmund",DEA2B,Burscheid,A1,G,1977,129.6,20.2,prestressed concrete,,2.4,2024,IV,2,0,7,7.10452,51.0724
+BR-DE-027879,Hahnensiefen,DEA2B,Burscheid,A1,G+R,1937,3.0,77.1,reinforced concrete,,2.5,2020,I,3,0,7,7.08924,51.06992
+BR-DE-027880,Strasse nach Dürscheid,DEA2B,Dürscheid,A1,G,1975,5.3,10.3,reinforced concrete,,2.6,2022,I,6,0,7,7.08448,51.06897
+BR-DE-027881,"Köttersbachtal, Burscheid/Köttersbachtal, FR Dortmund",DEA2B,Dürscheid,A1,G,1937,140.0,18.8,stone,,2.5,2020,IV,6,0,7,7.07766,51.06649
+BR-DE-027882,Überführung Alleenradweg (ehem. DB)/Überführung Alleenradweg,DEA2B,Burscheid,,A 1,1982,67.6,7.1,steel,,2.5,2019,,1,0,7,7.13787,51.09328
+BR-DE-027883,"AS Burscheid (97)/AS Burscheid (97), Höhestraße",DEA2B,Burscheid,B51,A 1,1981,47.1,18.2,reinforced concrete,,2.0,2022,III,6,0,7,7.13165,51.08416
+BR-DE-027884,"Straße nach Löh, mit StW/Straße nach Löh",DEA2B,Burscheid,,A 1,1980,50.5,10.3,prestressed concrete,,2.7,2022,IV,0,0,7,7.12713,51.07933
+BR-DE-027885,Viehtriftbrücke Laudenberg,DEA2B,Laudenberg,B506,,1973,2.9,15.5,reinforced concrete,,2.3,2021,II,3,1,7,7.27635,51.07732
+BR-DE-027886,"Lustheide/Rahmenbauwerk für LSW/Lustheider Mühlenweg, Rahmenbauwerk für LSW",DEA2B,Bensberg-Lustheide,A4,WiWeg.,1991,24.0,0.6,reinforced concrete,,2.0,2021,III,5,0,7,7.1122,50.94629
+BR-DE-027887,"Neufeldweg/Neufeldweg, Frankenforst",DEA2B,Bergisch-Gladbach,A4,K 27,1966,13.0,14.2,reinforced concrete,,2.5,2021,III,1,0,7,7.11804,50.94744
+BR-DE-027888,AS Berg. Gladbach-Frankenforst (19)/Rahmenbauwerk für LSW,DEA2B,Bensberg,A4,L 358,1996,96.4,1.1,reinforced concrete,,2.5,2022,IV,24,0,7,7.12826,50.95009
+BR-DE-027889,Viehweg (BW28)/LSW-Balken Viehweg (BW28),DEA2B,Bensberg - Berg. Gladbach,A4,WiWeg.,1997,17.5,0.6,reinforced concrete,,2.5,2021,III,3,0,7,7.14581,50.95037
+BR-DE-027890,Brüderstraße (BW 29)/Torsionsbalken für LSW Brüderstraße,DEA2B,Bensberg,A4,WiWeg.,1997,28.8,0.8,reinforced concrete,,2.5,2021,III,2,0,7,7.15137,50.95158
+BR-DE-027891,"Forstweg (BW 30)/Forstweg, BW 30",DEA2B,Bensberg,A4,Forstw.,1966,6.2,14.2,reinforced concrete,,2.2,2021,III,3,0,7,7.15643,50.95332
+BR-DE-027892,Bachdurchlass,DEA2B,Kleineichen,A3,,1936,2.8,11.5,reinforced concrete,,2.2,2020,III,0,0,7,7.14274,50.90119
+BR-DE-027893,Unterführung L 288 (BW 31)/Unterführung L 288,DEA2B,Bensberg,A4,L 288,1966,16.3,14.2,prestressed concrete,,2.5,2021,III,6,0,7,7.16629,50.95498
+BR-DE-027894,AS Berg. Gladbach-Bensberg (20),DEA2B,Bensberg,A4,A 4 (Ast),1967,26.9,14.2,prestressed concrete,,2.7,2021,IV,19,0,7,7.17662,50.95641
+BR-DE-027895,"Forstweg A4 & L136 (BW 34)/Forstweg A4 & L136, BW 34",DEA2B,Bensberg,,A 4,1966,100.5,6.0,prestressed concrete,restriction for heavy traffic,1.7,2020,V,3,0,7,7.18499,50.957
+BR-DE-027896,Forstweg (BW 36),DEA2B,Bensberg/Berg.-Gladbach-Moitzfeld,A4,Forstw.,1967,6.3,14.2,reinforced concrete,,2.7,2021,III,4,0,7,7.19459,50.9548
+BR-DE-027897,Wirtschaftsweg (BW 37),DEA2B,Untereschbach,A4,WiWeg.,1968,7.0,48.7,reinforced concrete,,2.7,2021,III,1,0,7,7.20655,50.94995
+BR-DE-027898,Unterführung L136 (BW 38)/Unterführung L 136,DEA2B,Untereschbach,A4,L 136,1968,27.1,32.8,reinforced concrete,,3.0,2022,V,2,0,7,7.2129,50.94948
+BR-DE-027899,AS Untereschbach (21),DEA2B,Overath/Untereschbach,A4,L 284,1968,30.8,15.8,prestressed concrete,,2.2,2022,IV,13,0,7,7.21593,50.94904
+BR-DE-027900,Ausfahrtsast AS Untereschbach über Sülz,DEA2B,Untereschbach,A4,,1970,69.5,10.0,prestressed concrete,,2.4,2021,IV,3,0,7,7.21989,50.94834
+BR-DE-027901,Sülz und Anschlussarme/Sülz und Anschlussarme (BW 40),DEA2B,Untereschbach,A4,A 4 (Ast),1970,74.5,14.2,prestressed concrete,,2.5,2021,V,5,0,7,7.21921,50.94801
+BR-DE-027902,Mühlgraben (BW 48),DEA2B,Untereschbach,A4,,1969,4.8,65.4,reinforced concrete,,2.4,2021,III,2,0,7,7.22063,50.94735
+BR-DE-027903,Zöllner Straße (BW 47),DEA2B,Untereschbach,A4,G,1973,11.4,16.2,reinforced concrete,,2.9,2021,III,2,0,7,7.22103,50.94715
+BR-DE-027904,Fußweg (BW 41A),DEA2B,Untereschbach,,A 4,1975,100.2,2.0,prestressed concrete,,2.4,2021,,3,0,7,7.22599,50.94457
+BR-DE-027905,Holzbachtalbrücke,DEA2B,Overath-Untereschbach,A4,K 38,1971,423.0,31.0,prestressed concrete,,2.4,2021,V,5,0,7,7.23227,50.94294
+BR-DE-027906,Gemeindeweg (BW 42)/Gemeindeweg BW 42,DEA2B,Steinenbrück/Heiligenhaus,,A 4,1975,114.8,7.7,prestressed concrete,,2.1,2020,IV,2,0,7,7.24132,50.94365
+BR-DE-027907,Heideweg (BW 43),DEA2B,Steinbrück / Heiligenhaus,,A 4,1974,58.8,9.8,prestressed concrete,,2.0,2021,IV,2,0,7,7.24791,50.94571
+BR-DE-027908,Wirtschaftsweg (BW 50),DEA2B,Heiligenhaus / Steinebrück,A4,WiWeg.,1974,5.4,45.8,reinforced concrete,,2.3,2022,III,1,0,7,7.25598,50.94837
+BR-DE-027909,"Hohkeppeler Str.,L 84 (BW 52)/Hohkeppeler Straße, L 84",DEA2B,Overath-Heiligenhaus,L84,A 4,1975,119.0,11.7,reinforced concrete,,2.9,2022,II,2,0,7,7.27182,50.9506
+BR-DE-027910,Wirtschaftsweg (BW 53)/Wirtschaftsweg BW 53,DEA2B,Heiligenhaus,A4,WiWeg.,1975,7.6,59.5,reinforced concrete,,2.5,2022,III,0,0,7,7.28373,50.94641
+BR-DE-027911,Wirtschaftsweg (BW 54),DEA2B,Heiligenhaus,A4,Forstw.,1975,7.6,59.5,reinforced concrete,,2.3,2021,III,1,0,7,7.29394,50.94598
+BR-DE-027912,Überführung K 38 (BW 55)/Überführung K 38,DEA2B,Overath,K38,A 4,1975,91.0,11.5,prestressed concrete,,2.9,2021,II,3,0,7,7.29816,50.94604
+BR-DE-027913,AS Overath (22),DEA2B,Overath,A4,B 484,1974,24.3,19.5,prestressed concrete,,2.4,2021,IV,5,0,7,7.30371,50.94526
+BR-DE-027914,DB-AG & Agger (BW 57),DEA2B,Overath,A4,WiWeg.,1974,103.4,15.2,prestressed concrete,,2.5,2020,IV,0,0,7,7.30812,50.94532
+BR-DE-027915,Forstweg (BW 59),DEA2B,Overath,A4,Forstw.,1973,5.2,23.7,reinforced concrete,,2.3,2021,III,0,0,7,7.31124,50.94592
+BR-DE-027916,"Wweg bei Overath (BW 60)/Wweg bei Overath, BW 60",DEA2B,Vilkerath,,A 4,1975,91.3,7.0,prestressed concrete,,2.5,2023,IV,5,0,7,7.32011,50.9537
+BR-DE-027917,Schlingenbachtalbrücke,DEA2B,Vilkerath,A4,K 37,1974,226.0,15.2,prestressed concrete,,3.0,2022,V,4,0,7,7.32538,50.95953
+BR-DE-027918,Pestalozziweg,DEA2B,Stümpen,,A 3,1984,48.8,9.0,reinforced concrete,,2.5,2020,I,1,0,7,7.16468,50.89532
+BR-DE-027919,AS Rösrath mit STW/Überführung AS Rösrath,DEA2B,Rösrath,A3,A 3,1999,116.1,9.0,composite steel and concrete,,2.4,2022,IV,2,0,7,7.18357,50.88362
+BR-DE-027920,Brander Straße mit LSW/Branderstraße,DEA2B,Rösrath,A3,G,1936,7.7,14.5,reinforced concrete,,2.1,2020,IV,2,0,7,7.17257,50.89046
+BR-DE-027921,Fußweg Hasbacher Straße,DEA2B,Rösrath,,A 3,1974,71.0,2.6,prestressed concrete,,2.8,2020,,2,0,7,7.17785,50.88684
+BR-DE-027922,Gibbinghausenerbachbrücke Much,DEA2C,Much,B56,,1946,6.0,12.3,reinforced concrete,,2.1,2020,II,7,0,7,7.41085,50.90531
+BR-DE-027923,AS Troisdorf Spich mit STW/AS Troisdorf Spich mit STW FR Köln,DEA2C,Troisdorf-Spich,K29,A 59,1996,48.2,17.8,prestressed concrete,,2.2,2023,I,14,0,7,7.11103,50.81826
+BR-DE-027924,Ranzeler Str.,DEA2C,Lind/Sieglar,,A 59,1971,38.4,6.0,prestressed concrete,,2.7,2023,IV,7,0,7,7.09417,50.83107
+BR-DE-027925,Niederkasseler Str./Stockemer Str.,DEA2C,"Spich, Oberlar",L269,A 59,1971,56.3,10.0,prestressed concrete,,2.9,2023,III,5,0,7,7.09916,50.82529
+BR-DE-027926,Rheidter Str.,DEA2C,Lind-Sieglar,,A 59,1971,48.3,6.0,prestressed concrete,,2.5,2023,IV,1,0,7,7.10503,50.82151
+BR-DE-027927,Rotter Viehtrift,DEA2C,Troisdorf-Spich,,A 59,1971,46.8,2.7,prestressed concrete,,2.7,2023,,3,0,7,7.11545,50.81615
+BR-DE-027928,Spicher Straße mit LSW,DEA2C,Troisdorf,A59,G,1970,34.9,14.2,prestressed concrete,,2.5,2022,IV,13,0,7,7.12293,50.8131
+BR-DE-027929,Kleinbahn mit LSW,DEA2C,Troisdorf,A59,,1969,6.9,13.9,reinforced concrete,,2.3,2022,III,12,0,7,7.12391,50.81273
+BR-DE-027930,Im Zehntfeld,DEA2C,Spich - Sieglar,,A 59,1971,56.3,10.3,prestressed concrete,,2.0,2023,IV,5,0,7,7.12866,50.81072
+BR-DE-027931,AS Troisdorf mit STW,DEA2C,Sieglar,L332,A 59,1971,72.0,18.6,prestressed concrete,,2.8,2023,III,6,0,7,7.13459,50.80765
+BR-DE-027932,Schmelzer Weg,DEA2C,Sieglar-Menden,K29,A 59,1971,43.4,11.8,prestressed concrete,,2.9,2023,III,4,0,7,7.13952,50.80287
+BR-DE-027933,Kreuzungsbauwerk B 56 / B 507 Pohlhausen,DEA2C,Pohlhausen,B56,B 507,1973,39.2,13.6,prestressed concrete,,2.4,2018,II,1,0,7,7.29728,50.848
+BR-DE-027934,"Rothenbachbrücken Lohmar/Rothenbachbrücke Lohmar, links",DEA2C,Lohmar,B484,,1959,3.0,16.0,reinforced concrete,,3.3,2024,III,3,0,7,7.20534,50.82111
+BR-DE-027935,Naafbach,DEA2C,Kreuznaaf,B484,,1960,11.9,13.3,reinforced concrete,,2.4,2024,II,1,0,7,7.24166,50.86453
+BR-DE-027936,Aggerbrücke Wahlscheid,DEA2C,Wahlscheid,B484,,1969,94.1,10.6,prestressed concrete,,2.8,2018,II,2,0,7,7.25124,50.89182
+BR-DE-027937,Jabachbrücke Halberg,DEA2C,Halberg,B507,,1971,3.8,15.7,reinforced concrete,,2.3,2024,II,0,0,7,7.24485,50.84472
+BR-DE-027938,Jabachbrücke Halberg,DEA2C,Halberg,B507,,1971,4.1,15.8,reinforced concrete,,2.2,2024,II,1,0,7,7.24824,50.84584
+BR-DE-027939,Jabachbrücke Geber,DEA2C,Geber,,,1971,2.9,25.6,reinforced concrete,,2.4,2024,IV,1,0,7,7.27102,50.84827
+BR-DE-027940,Jabachbrücke Geber,DEA2C,Geber,B507,,1972,3.3,15.8,reinforced concrete,,2.2,2024,II,1,0,7,7.27158,50.8484
+BR-DE-027941,Wirtschaftswegbrücke Pohlhausen,DEA2C,Pohlhausen,,B 507,1973,35.3,6.0,prestressed concrete,,2.2,2018,IV,1,0,7,7.29844,50.84787
+BR-DE-027942,Wahnbachbrücke Neunkirchen,DEA2C,Neunkirchen,B507,,1936,11.6,20.4,reinforced concrete,,2.5,2024,IV,12,0,7,7.3196,50.84502
+BR-DE-027943,UF Alte Lohmarer Straße/Alte Lohmarer Straße - FR Oberhausen,DEA2C,Siegburg,A3,G,2023,10.4,18.8,reinforced concrete,,1.0,2024,I,0,0,7,7.21224,50.8156
+BR-DE-027944,NEU Rothenbach/Rothenbach - FR Oberhausen,DEA2C,Lohmar,A3,,2023,5.9,22.5,reinforced concrete,,2.0,2025,,2,0,7,7.20735,50.82094
+BR-DE-027945,Aggerbrücke Troisdorf,DEA2C,Troisdorf,B8,,1976,119.6,16.8,prestressed concrete,,2.8,2018,III,9,0,7,7.18406,50.81214
+BR-DE-027946,"DB-Bauwerke Siegburg/DB-Brücke Siegburg, links",DEA2C,Siegburg,B56,L 332,1975,54.7,13.2,prestressed concrete,,2.5,2018,II,14,0,7,7.1823,50.80365
+BR-DE-027947,"Bauwerke Kreuz Siegburg/Troisdorf/Brücke Kreuz Siegburg/Troisdorf, links",DEA2C,Siegburg,B56,B 8,1975,89.3,12.8,prestressed concrete,,2.0,2018,II,19,0,7,7.18817,50.81096
+BR-DE-027948,"DB- und Wi.-Wegbrücken Siegburg/DB- und Wi.-Wegbrücke Siegburg, links",DEA2C,Siegburg,B56,WiWeg.,1975,14.2,13.0,reinforced concrete,,2.2,2022,II,3,0,7,7.19894,50.81498
+BR-DE-027949,Kreuzungsbauwerk B 56/B 484/L 16 Siegburg,DEA2C,Siegburg,B56,B 484,1975,61.1,15.5,prestressed concrete,,2.8,2018,II,17,0,7,7.20517,50.81532
+BR-DE-027950,"Gemeindestraßenbrücke Siegburg ""Lohmarer Straße""",DEA2C,Siegburg,B56,G,1975,8.3,36.4,reinforced concrete,,2.3,2021,II,2,0,7,7.21201,50.81479
+BR-DE-027951,Waldwegüberführungsbrücke Siegburg,DEA2C,Siegburg,B56,WiWeg.,1975,14.2,15.5,reinforced concrete,,2.1,2021,II,1,0,7,7.21801,50.81319
+BR-DE-027952,Waldwegüberführungsbrücke Stallberg,DEA2C,Stallberg,B56,WiWeg.,1975,3.0,15.5,reinforced concrete,,2.3,2021,II,1,0,7,7.22736,50.81218
+BR-DE-027953,Gehwegbrücke,DEA2C,Stallberg,,B 56,1975,51.0,2.8,prestressed concrete,,2.4,2023,,10,0,7,7.23742,50.81179
+BR-DE-027954,"Bauwerke Siegburg ""Hohlweg""/Brücke Siegburg ""Hohlweg"", links",DEA2C,Siegburg,B56,G,1975,7.9,13.0,reinforced concrete,,2.0,2021,II,3,0,7,7.1834,50.80489
+BR-DE-027955,Rad und Gehweg mit LSW,DEA2C,Lohmar,A3,G+R,2001,4.6,16.0,reinforced concrete,,2.0,2024,II,1,0,7,7.2182,50.85079
+BR-DE-027956,Überflieger AS Lohmar/Nord/Überflieger AS Lohmar/Nord mit LSW,DEA2C,Lohmar,A3,A 3,2004,160.0,9.2,prestressed concrete,,2.3,2020,III,1,0,7,7.21404,50.85018
+BR-DE-027957,Viehtriftbrücke Wahlscheid,DEA2C,Wahlscheid,B484,,1979,3.4,10.7,reinforced concrete,,2.5,2020,II,1,0,7,7.24806,50.88748
+BR-DE-027958,Industriebahn in der AS Lohmar mit STW/Waldweg im Abfahrtsarm der AS Lohmar,DEA2C,Lohmar,A3,,2021,21.5,9.6,reinforced concrete,,1.0,2024,I,1,0,7,7.20347,50.82358
+BR-DE-027959,Feldwegbrücke,DEA2C,Altenrath,,A 3,1975,79.8,5.0,composite steel and concrete,,2.8,2020,V,0,0,7,7.20146,50.86754
+BR-DE-027960,Flughafenstraße,DEA2C,Altenrath,L84,A 3,1975,57.4,13.5,composite steel and concrete,,2.5,2020,V,5,0,7,7.2129,50.85864
+BR-DE-027961,Unterführung Sülz mit LSW/Sülz,DEA2C,Altenrath,A3,,1974,36.0,18.8,composite steel and concrete,,2.8,2022,I,2,0,7,7.21427,50.85692
+BR-DE-027962,Agger,DEA2C,Lohmar,A3,,1939,119.9,18.5,composite steel and concrete,,2.3,2020,I,1,0,7,7.21502,50.85229
+BR-DE-027963,Jabach,DEA2C,Lohmar,A3,,1976,3.7,14.0,reinforced concrete,,2.3,2020,III,1,0,7,7.21374,50.84975
+BR-DE-027964,Brückenstraße,DEA2C,Lohmar,K20,A 3,1976,49.0,12.5,prestressed concrete,,2.4,2021,II,6,0,7,7.20354,50.83991
+BR-DE-027965,Auelsbach,DEA2C,Lohmar,A3,,1966,3.0,2.6,reinforced concrete,,2.1,2020,III,1,0,7,7.20322,50.83926
+BR-DE-027966,Aggerstraße mit LSW,DEA2C,Lohmar,A3,G,2016,25.0,1.7,reinforced concrete,,2.1,2020,IV,4,0,7,7.20206,50.8288
+BR-DE-027967,Siefenbach,DEA2C,Lohmar,A3,,1977,2.7,11.5,reinforced concrete,,3.4,2020,III,2,0,7,7.20293,50.82611
+BR-DE-027968,Güterverkehr von Siegburg nach Lohmar,DEA2C,Lohmar,A3,,1974,8.1,7.6,reinforced concrete,,2.0,2025,III,8,0,7,7.20446,50.82416
+BR-DE-027969,AS Lohmar/Siegburg,DEA2C,Lohmar,A3,B 484,1975,65.3,22.2,prestressed concrete,,2.2,2023,III,20,0,7,7.20542,50.82309
+BR-DE-027970,Rothenbach,DEA2C,Lohmar,A3,,1936,2.8,36.3,reinforced concrete,,2.2,2022,III,2,0,7,7.20735,50.82094
+BR-DE-027971,B 56,DEA2C,Stallberg,B56,A 3,1975,76.0,15.5,prestressed concrete,,2.0,2017,III,3,0,7,7.21329,50.81454
+BR-DE-027972,Fussweg R+T Siegburg,DEA2C,Siegburg,,A 3,1971,112.4,2.4,steel,,2.0,2021,V,4,0,7,7.21911,50.80871
+BR-DE-027973,Zeithstraße mit STW und LSW/Zeithstr. mit STW und LSW,DEA2C,Siegburg,A3,G,1976,14.0,7.4,reinforced concrete,,2.5,2024,III,14,0,7,7.22307,50.80475
+BR-DE-027974,Viehtrift mit LSW/Viehtrift in FR Oberhausen,DEA2C,Siegburg,A3,G,1977,11.3,19.0,reinforced concrete,,2.3,2024,III,2,0,7,7.22646,50.80123
+BR-DE-027975,Dreisbachbrücke Ingersau,DEA2C,Ingersau,B478,,1967,2.3,19.4,reinforced concrete,,1.8,2024,II,2,0,7,7.35511,50.82159
+BR-DE-027976,Brölbachbrücke Bröleck,DEA2C,Bröleck,B478,,1926,28.8,16.2,reinforced concrete,,3.0,2024,II,4,0,7,7.41434,50.83806
+BR-DE-027977,Bachbrücke Schönenberg,DEA2C,Schönenberg,B478,,1953,2.5,12.8,reinforced concrete,,2.3,2024,II,1,0,7,7.44037,50.84069
+BR-DE-027978,Gemeindestraßenbrücke Oberheister,DEA2C,Oberheister,B56,G,1984,8.3,15.6,reinforced concrete,,2.3,2024,I,1,0,7,7.33767,50.88034
+BR-DE-027979,"Radgehwegbrücke Herrenbröl, rechts",DEA2C,Ahe,,,1995,2.5,4.2,steel,,1.3,2020,,1,0,7,7.44898,50.83816
+BR-DE-027980,Rosbachbrücke Rosbach,DEA2C,Rosbach,B256,,1965,4.2,12.2,reinforced concrete,,2.7,2023,II,4,0,7,7.60961,50.80544
+BR-DE-027981,Bachbrücke Rosbach-Poche,DEA2C,Rosbach-Poche,B256,,1969,7.6,10.0,reinforced concrete,,2.5,2024,II,3,0,7,7.60892,50.80907
+BR-DE-027982,Bachbrücke Velken,DEA2C,Velken,B478,,1983,13.4,12.3,reinforced concrete,,2.3,2024,II,4,0,7,7.50153,50.84817
+BR-DE-027983,AS Swisttal (26),DEA2C,Swisttal-Heimerzheim,A61,L 182,1968,20.8,19.2,prestressed concrete,,2.0,2023,IV,39,1,7,6.89785,50.71572
+BR-DE-027984,Überführung K 61,DEA2C,Heimerzheim,K61,A 61,1967,50.0,8.0,prestressed concrete,,2.3,2024,IV,1,0,7,6.90082,50.70956
+BR-DE-027985,Sechtemerweg,DEA2C,Wesseling,A555,WiWeg.,1967,5.7,19.0,reinforced concrete,,2.0,2022,III,1,0,7,7.00678,50.79358
+BR-DE-027986,Waldorfer Weg,DEA2C,Widdig,A555,WiWeg.,1967,8.4,19.0,reinforced concrete,,2.0,2022,III,2,0,7,7.01088,50.78832
+BR-DE-027987,Bornheimer Weg,DEA2C,Bornheim,A555,WiWeg.,1967,5.7,20.5,reinforced concrete,,2.0,2022,III,1,1,7,7.01544,50.78247
+BR-DE-027988,Burgweg,DEA2C,Bornheim,A555,WiWeg.,1967,6.2,20.5,reinforced concrete,,2.4,2022,III,1,0,7,7.01884,50.77812
+BR-DE-027989,Bornheimer Straße / Uedorfer Weg,DEA2C,Hersel,A555,G,1967,11.9,19.0,reinforced concrete,,2.9,2022,III,4,0,7,7.02148,50.77472
+BR-DE-027990,Aarweg,DEA2C,Hersel,A555,WiWeg.,1967,5.7,19.0,reinforced concrete,,2.9,2022,III,4,0,7,7.02644,50.76866
+BR-DE-027991,AS Bornheim (Rhld.) (6),DEA2C,Hersel,A555,L 118,1966,15.7,19.0,reinforced concrete,,2.4,2022,III,4,0,7,7.0311,50.76427
+BR-DE-027992,Allerstraße,DEA2C,Bonn-Buschdorf,A555,WiWeg.,1966,5.7,19.0,reinforced concrete,,2.0,2022,III,0,0,7,7.0357,50.76082
+BR-DE-027993,"B56, HARDTBACH NETTEK.",DEA2C,Medinghoven,B56,,1938,2.4,23.6,steel,,2.3,2024,I,13,0,7,7.02109,50.70625
+BR-DE-027994,"AD Sankt Augustin/AD Sankt Augustin , in FR A59",DEA2C,Sankt Augustin,A560,A 59,1970,42.4,14.2,prestressed concrete,,2.9,2023,IV,8,0,7,7.14882,50.79128
+BR-DE-027995,Wirtschaftsweg,DEA2C,Menden,A560,WiWeg.,1972,6.5,19.3,reinforced concrete,,2.2,2021,III,11,1,7,7.15418,50.7948
+BR-DE-027996,DB-AG und Weg,DEA2C,Menden,A560,G+R,1973,17.7,14.5,prestressed concrete,,2.5,2020,III,6,0,7,7.1565,50.79554
+BR-DE-027997,Mühlengraben,DEA2C,Menden,A59,,1969,8.4,46.5,reinforced concrete,,1.8,2023,III,5,0,7,7.14372,50.79749
+BR-DE-027998,Deichweg mit LSW,DEA2C,Troisdorf,A59,G+R,1969,6.4,14.2,reinforced concrete,,2.5,2022,III,6,0,7,7.14407,50.79708
+BR-DE-027999,Siegbrücke mit LSW/Siegbrücke - Ost -,DEA2C,Menden,A59,WiWeg.,1970,311.2,18.5,prestressed concrete,,2.8,2023,V,10,0,7,7.14586,50.7949
+BR-DE-028000,Auf dem Mirzengrehn (Siegaue) (alt)/Auf dem Mirzengrehn (Siegaue),DEA2C,Menden,A59,G,1971,6.9,14.5,reinforced concrete,,2.2,2025,III,10,0,7,7.15067,50.78631
+BR-DE-028001,"Johann-Quadt-Straße (L 16), Menden mit STW/Johann-Quadt-Straße",DEA2C,Meindorf,A59,L 16,1971,11.8,14.2,reinforced concrete,,2.6,2021,III,16,0,7,7.1493,50.78043
+BR-DE-028002,Überführung Wi.-Weg (BW 32A/32B/32C)/Überführung Wi.-Weg (BW 32B),DEA2C,Geislar,,A 59,1971,50.8,6.0,prestressed concrete,,2.9,2021,IV,6,0,7,7.14194,50.76875
+BR-DE-028003,"Überführung Wi.-Weg (BW 32, neu)/Überführung Wi.-Weg (Ersatz für BW 32A)",DEA2C,Geislar,,,2019,24.8,5.6,prestressed concrete,,2.3,2020,I,6,0,7,7.14194,50.76875

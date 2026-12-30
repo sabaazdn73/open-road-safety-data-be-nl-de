@@ -1,0 +1,719 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-000001,Eelwerderbrug,NL112,Eemsdelta,33,waterway,Rijkswaterstaat,1989,,,,,,0,0,6.88424,53.3114
+BR-NL-000008,Damsterdiepbrug,NL112,Eemsdelta,33,waterway,Rijkswaterstaat,2003,,,,,,1,0,6.87911,53.32247
+BR-NL-000011,Holeweg,NL112,Eemsdelta,33,,Rijkswaterstaat,1997,,,,,,4,0,6.85543,53.29998
+BR-NL-000013,Farmsumerweg,NL112,Eemsdelta,,,Rijkswaterstaat,2000,,,,,,3,0,6.88082,53.31955
+BR-NL-000017,Appingedam N360,NL112,Eemsdelta,33,,Rijkswaterstaat,2003,,,,,,0,0,6.87508,53.3271
+BR-NL-000018,Nieuwe Katmistertil,NL112,Eemsdelta,33,waterway,Rijkswaterstaat,2003,,,,,,0,0,6.86356,53.35388
+BR-NL-000019,Marsumerdiep,NL112,Eemsdelta,33,waterway,Rijkswaterstaat,1973,,,,,,0,0,6.86612,53.33712
+BR-NL-000022,Weiwerderbrug,NL112,Eemsdelta,,waterway,,,,,,,,2,0,6.94165,53.3146
+BR-NL-000023,Jukwerderbrug,NL112,Eemsdelta,,waterway,,,,,,,,4,0,6.85223,53.32156
+BR-NL-000024,Neptunusbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.89845,53.32194
+BR-NL-000025,Vlintenbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.85638,53.321
+BR-NL-000026,Nieuwedieptil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.85815,53.31937
+BR-NL-000027,De Hekel,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.84392,53.32062
+BR-NL-000028,Toptil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.64094,53.35688
+BR-NL-000029,Brug Oosterhornsluis,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.99863,53.29731
+BR-NL-000030,Brug over buitenhoofd Groevesluis Zuid,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.84593,53.30395
+BR-NL-000031,Abel Tasmanbrug Delfzijl,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.91204,53.32262
+BR-NL-000032,Solwerderbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.86819,53.32168
+BR-NL-000033,Vrouwenbrug Appingedam,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.8573,53.32094
+BR-NL-000034,Scheveklap,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.96857,53.26034
+BR-NL-000035,Zeelbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.88859,53.3242
+BR-NL-000036,Brug in de N992 Lalleweer,NL112,Eemsdelta,,waterway,,,,,,,,0,0,7.01475,53.28598
+BR-NL-000037,Stuurhuisbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.91376,53.32337
+BR-NL-000038,Molenbrug Appingedam,NL112,Eemsdelta,,waterway,,,,,,,,2,0,6.85454,53.32148
+BR-NL-000039,Brug 15 Farmsum,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.9165,53.32035
+BR-NL-000040,Nanniga's brugje,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.75987,53.3109
+BR-NL-000041,Nieuwe Til,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.63534,53.34604
+BR-NL-000042,Stadswegbrug,NL112,Eemsdelta,,waterway,,,,,,,,1,0,6.74946,53.30973
+BR-NL-000043,Woldbrug,NL112,Eemsdelta,,waterway,Rijkswaterstaat,,,,,,,0,0,6.85467,53.30622
+BR-NL-000044,Eekwerderdraai,NL112,Eemsdelta,,waterway,,,,,,,,2,0,6.79683,53.31539
+BR-NL-000045,Oosterophaalbrug,NL112,Eemsdelta,,waterway,,,,,,,3.6,5,0,6.86188,53.32013
+BR-NL-000046,Westerophaalbrug,NL112,Eemsdelta,,waterway,,,,,,,,2,0,6.85338,53.31991
+BR-NL-000047,Heemskesbrug,NL112,Eemsdelta,,waterway,,,,,,,,3,0,6.97357,53.30472
+BR-NL-000048,Noorderbrug Appingedam,NL112,Eemsdelta,,waterway,,,,,,,1.9,0,0,6.84762,53.30636
+BR-NL-000049,Tjamsweersterbrug,NL112,Eemsdelta,,waterway,,,,,,,2.2,0,0,6.83551,53.31991
+BR-NL-000050,Lalleweersterbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,7.00798,53.29295
+BR-NL-000051,Oordjuk,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.6372,53.36013
+BR-NL-000052,Smallebrug Appingedam,NL112,Eemsdelta,,waterway,,,,,,,,1,0,6.85916,53.32116
+BR-NL-000053,Eendrachtsbrug Appingedam,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.8561,53.31771
+BR-NL-000054,Roggenkampbrug,NL112,Eemsdelta,,waterway,,,,,,,,1,0,6.91632,53.32156
+BR-NL-000055,Fraamklap,NL112,Eemsdelta,,waterway,,,,,,5.0,,0,0,6.62724,53.33843
+BR-NL-000056,Zeesluizen Farmsum,NL112,Eemsdelta,,waterway,Rijkswaterstaat,,,,,,,3,1,6.93926,53.31931
+BR-NL-000057,Fietsbrug Lalleweer,NL112,Eemsdelta,,waterway,,,,,,,,0,0,7.00447,53.28207
+BR-NL-000058,Middelstumerbalkje,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.63816,53.34906
+BR-NL-000059,Havenbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.92839,53.32881
+BR-NL-000060,Wartumerklap,NL112,Eemsdelta,,waterway,,,,,,,,0,0,7.02334,53.29521
+BR-NL-000061,Breedebrug,NL112,Eemsdelta,,waterway,,,,,,,,1,0,6.85998,53.32143
+BR-NL-000062,Garrelweersterbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.77019,53.31154
+BR-NL-000063,Wirdumerklap,NL112,Eemsdelta,,waterway,,,,,,2.4,,0,0,6.78716,53.31406
+BR-NL-000064,Brug Middelstum (Ewsumertil),NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.64364,53.35018
+BR-NL-000065,Brug over benedenhoofd Termunterzijldiep,NL112,Eemsdelta,,waterway,,,,,,,,0,0,7.03677,53.30164
+BR-NL-000066,T. A. Musschengabrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.62895,53.33979
+BR-NL-000067,Valreepbrug,NL112,Eemsdelta,,waterway,,,,,,,,1,1,6.91479,53.32516
+BR-NL-000068,Brug over buitenhoofd Zeesluis Farmsum,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.94051,53.32059
+BR-NL-000069,Brug Termunterzijl,NL112,Eemsdelta,,waterway,,,,,,30.0,,2,0,7.03548,53.30048
+BR-NL-000070,Hilgedagbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.85026,53.32129
+BR-NL-000071,Brug Westereemdermaar,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.73125,53.33
+BR-NL-000072,Boerdamsterdraai,NL112,Eemsdelta,,waterway,,,,,,,2.6,0,0,6.63596,53.33908
+BR-NL-000073,Brug Leermens,NL112,Eemsdelta,,waterway,,,,,,5.4,,0,0,6.7949,53.34658
+BR-NL-000074,Fietsbrug Middelstum,NL112,Eemsdelta,,waterway,,,20.0,,,,,0,0,6.64343,53.35166
+BR-NL-000075,Juistertil,NL112,Eemsdelta,,waterway,,,,,,,,1,0,6.73539,53.33031
+BR-NL-000076,Oosterwijtwerdertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.80855,53.33639
+BR-NL-000077,Westerwijtwerderdraai,NL112,Eemsdelta,,waterway,,,8.0,4.5,,,,0,0,6.64595,53.33315
+BR-NL-000078,Voet- fietsbrug over Deelstersluis,NL112,,,waterway,,,,,,,,0,0,6.60635,53.33705
+BR-NL-000079,Spoorbrug Jukwerd,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.8497,53.32681
+BR-NL-000080,Maarhuistertil Godlinze,NL112,,,waterway,,,,,,,,0,0,6.82851,53.3613
+BR-NL-000081,Brug Lutje Wieg,NL112,,,waterway,,,,,,,,0,0,6.82465,53.35318
+BR-NL-000082,Dijkhuizertil,NL112,,,waterway,,,,,,,,0,0,6.80929,53.34356
+BR-NL-000083,Groote Heektbrug,NL112,Eemsdelta,,waterway,,,,,,,,2,0,6.85352,53.3217
+BR-NL-000084,Bolwerkbrug,NL112,Eemsdelta,,waterway,,,,,,,,6,0,6.85283,53.32229
+BR-NL-000085,Paasweidebrug,NL112,Eemsdelta,,waterway,,,,,,,,4,0,6.85218,53.32292
+BR-NL-000086,Spoordokbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.85214,53.3255
+BR-NL-000087,Holwierdertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.86943,53.35837
+BR-NL-000088,Oldenkloostertil,NL112,,,waterway,,,,,,,,0,0,6.85094,53.36414
+BR-NL-000089,Leermenstertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.79967,53.34362
+BR-NL-000090,Roggemadraai,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.78896,53.35351
+BR-NL-000091,Katmistertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.86181,53.3534
+BR-NL-000092,Wijmersbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.76939,53.31272
+BR-NL-000093,Volhandstertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.72535,53.33863
+BR-NL-000094,Storkstertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.72983,53.33782
+BR-NL-000095,Spoorbrug Loppersum,NL112,,,waterway,,,,,,,,0,0,6.72982,53.33492
+BR-NL-000096,Fietsbrug Westeremdermaar,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.73114,53.33011
+BR-NL-000097,Brouwerstil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.74007,53.33038
+BR-NL-000098,Kalkbranderstil,NL112,Eemsdelta,,waterway,,,,,,30.0,,1,0,6.7421,53.32974
+BR-NL-000099,Pelmolenklap,NL112,Eemsdelta,,waterway,,,,,,,,1,0,6.74532,53.32864
+BR-NL-000100,Kerkenbrugje,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.76517,53.31738
+BR-NL-000101,Lopstertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.76974,53.3119
+BR-NL-000102,Losdorpstertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.83494,53.37541
+BR-NL-000103,Godlinzertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.83173,53.3723
+BR-NL-000104,Nieuwe Godlinzertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.83175,53.37222
+BR-NL-000105,Oosterwijtwerdermaarbrug in de N360,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.81498,53.32213
+BR-NL-000106,Onder-Spoorbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.81167,53.32977
+BR-NL-000107,Hoogholtje bij Vos,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.80823,53.33655
+BR-NL-000108,Verlaatbrug,NL112,,,waterway,,,,,,,,0,0,6.8182,53.31847
+BR-NL-000109,Spoorbrug Eelwerd,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.88186,53.32825
+BR-NL-000110,Uitwierdermaarbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.88198,53.32802
+BR-NL-000111,Brug KBR0462,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.88205,53.32774
+BR-NL-000112,Tolhektil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.88358,53.32362
+BR-NL-000113,Spoorbrug De Palen,NL112,,,waterway,,,,,,,,0,0,6.65376,53.31944
+BR-NL-000114,Westerwijtwerdermaarbrug,NL112,,,waterway,,,,,,,,1,0,6.65745,53.31295
+BR-NL-000115,Douwtil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.65974,53.30855
+BR-NL-000116,Paardentil,NL112,,,waterway,,,,,,,,0,0,6.67507,53.30641
+BR-NL-000117,Docterstil,NL112,,,waterway,,,,,,,,0,0,6.68281,53.30316
+BR-NL-000118,Palenbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.65148,53.32348
+BR-NL-000119,Kleinetil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.64515,53.33444
+BR-NL-000120,Tolbrug Marsum,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.86438,53.33723
+BR-NL-000121,Marsumerbrug,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.87512,53.33691
+BR-NL-000122,Brug KBR0665,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.63032,53.33863
+BR-NL-000123,Brug KBR1034,NL112,,,waterway,,,,,,,,0,0,6.86075,53.33758
+BR-NL-000124,Schatsborgerbrugje,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.78024,53.36147
+BR-NL-008001,Nieuwe Marsumertil,NL112,Eemsdelta,,waterway,,,,,,,,0,0,6.86644,53.33711
+BR-NL-000125,Veendammerpoort,NL114,Veendam,33,,Rijkswaterstaat,2014,,,,,,2,0,6.89717,53.09854
+BR-NL-000126,Scheemderzwaag,NL114,,7,,Rijkswaterstaat,1990,,,,,,0,0,6.94474,53.18655
+BR-NL-000127,Brug onder Rijksweg A7,NL114,Oldambt,7,waterway,Rijkswaterstaat,1967,,,,,,1,0,7.07891,53.14711
+BR-NL-000128,Brug in de N33 Wildervank,NL114,Veendam,33,waterway,Rijkswaterstaat,1961,,,,,,1,0,6.85277,53.05078
+BR-NL-000129,Westerwoldsche Aa,NL114,Oldambt,7,waterway,Rijkswaterstaat,1992,,,fewer lanes open,,,1,0,7.19709,53.17804
+BR-NL-000130,Serg. der 1e kl. Henry Hoving,NL114,Oldambt,7,,Rijkswaterstaat,1990,,,,,,0,0,7.01616,53.16499
+BR-NL-000131,Hamdijk,NL114,Oldambt,7,,Rijkswaterstaat,1968,,,,,,1,0,7.20385,53.17693
+BR-NL-000132,Beertstertunnel,NL114,Oldambt,,,Rijkswaterstaat,2010,,,,,,1,0,7.05361,53.15581
+BR-NL-000133,Spoorviaduct Wildervank,NL114,Veendam,33,,Rijkswaterstaat,2014,,,,,,1,0,6.84886,53.04958
+BR-NL-000135,Ommelanderwijk,NL114,Veendam,33,,Rijkswaterstaat,2014,,,,,,0,0,6.89356,53.09547
+BR-NL-000136,Brug in de A7 Scheemderzwaag,NL114,Oldambt,7,waterway,Rijkswaterstaat,1990,,,,,,0,0,6.95095,53.18801
+BR-NL-000138,Loopbrug PvGroningen,NL114,Oldambt,7,,Rijkswaterstaat,2000,,,,,,1,0,7.21828,53.17835
+BR-NL-000139,Brug in de N33 Veendam,NL114,Veendam,33,waterway,Rijkswaterstaat,1960,,,,,,0,0,6.89168,53.09313
+BR-NL-000142,Dalweg 12,NL114,Veendam,33,,Rijkswaterstaat,2002,,,,,,0,0,6.88192,53.07728
+BR-NL-000143,Viaduct S18,NL114,Oldambt,7,,Rijkswaterstaat,1990,,,,,,0,0,6.97603,53.18532
+BR-NL-000144,Pastorieweg,NL114,,7,,Rijkswaterstaat,1990,,,,,,2,0,6.96075,53.18858
+BR-NL-000145,Oosterstraat,NL114,Oldambt,7,,Rijkswaterstaat,1990,,,,,,0,0,6.98204,53.18209
+BR-NL-000148,Pieter Smitbrug,NL114,Oldambt,7,waterway,municipality,2021,,,,,,0,0,7.0434,53.15849
+BR-NL-000149,Beertstertunnel,NL114,Oldambt,,,Rijkswaterstaat,2010,,,,,,1,0,7.0555,53.15514
+BR-NL-000150,Heiligerlee,NL114,Oldambt,7,,Rijkswaterstaat,1990,,,,,,4,0,7.0014,53.16915
+BR-NL-000151,Vriescheloosterbrug,NL114,Westerwolde,,waterway,,,,,,,,1,0,7.14852,53.07594
+BR-NL-000152,Tildraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.93701,53.0367
+BR-NL-000153,Booneschanskerbrug,NL114,Oldambt,,waterway,,,36.6,5.0,,,,0,0,7.18617,53.15984
+BR-NL-000154,1e Mondsebrug,NL114,Stadskanaal,,waterway,,,,,,,,11,0,6.98945,52.95075
+BR-NL-000155,Kerkbrug Wildervank,NL114,Veendam,,waterway,,,,,,,,0,0,6.86049,53.07497
+BR-NL-000156,Wijnbrug,NL114,Veendam,,waterway,,,,,,,2.5,0,0,6.86769,53.08674
+BR-NL-000157,Scheemderbrug,NL114,Oldambt,,waterway,,,,,,,,0,0,6.96247,53.17772
+BR-NL-000158,Phoenixbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.8853,53.09734
+BR-NL-000159,Bonnerbrug,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.9017,53.01947
+BR-NL-000160,Tichelwaarksdraai,NL114,Oldambt,,waterway,,,,,,,,0,0,6.95146,53.18565
+BR-NL-000161,Leidijksbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.1832,53.09641
+BR-NL-000162,Blijhamsterbrug,NL114,Pekela,,waterway,,,,,,,,2,0,7.02588,53.11238
+BR-NL-000163,Lindenberghstil,NL114,Oldambt,,waterway,,,,,,,,0,0,6.97569,53.24142
+BR-NL-000164,Zuiderdraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.92593,53.02947
+BR-NL-000165,Wischluibrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.10938,52.90991
+BR-NL-000166,Scheemder hoogholtje brug,NL114,Oldambt,,waterway,,,,,,,,0,0,6.96453,53.17543
+BR-NL-000167,Kerkwijktil,NL114,Oldambt,,waterway,,,,,,,,0,0,6.94807,53.20893
+BR-NL-000168,Rhederbrug,NL114,Westerwolde,,waterway,,,,,,,,1,0,7.16891,53.08862
+BR-NL-000169,Giekbadde,NL114,Pekela,,waterway,,,,,,,,1,0,6.96314,53.07449
+BR-NL-000170,Molenwijkster draaibrug,NL114,Veendam,,waterway,,,,,,,,1,0,6.87297,53.09546
+BR-NL-000171,Bronsveendraai,NL114,Pekela,,waterway,,,,,,,,2,0,7.02496,53.11178
+BR-NL-000172,Kielbadde (bij Sluis Nr. 3),NL114,Pekela,,waterway,,,,,,,,0,0,6.94246,53.05287
+BR-NL-000173,Britanniaklap,NL114,Pekela,,waterway,,,,,,,,0,0,7.01634,53.10537
+BR-NL-000174,Kloosterbrug Winschoten,NL114,Oldambt,,waterway,,,,,,,,1,0,7.02355,53.1616
+BR-NL-000175,Bakkersdraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.9675,53.0777
+BR-NL-000176,Bosbrug Agodorp,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.08182,52.86966
+BR-NL-000177,Dekbadde,NL114,Pekela,,waterway,,,,,,,,0,0,6.9689,53.07867
+BR-NL-000178,Zwaagsterklap,NL114,Oldambt,,waterway,,,,,,,,0,0,6.95185,53.18192
+BR-NL-000179,Wollinghuizerbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.16313,52.98804
+BR-NL-000180,Roelagebrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.10024,52.88983
+BR-NL-000181,Wedderklap,NL114,Pekela,,waterway,,,,,,,,1,0,7.00909,53.10286
+BR-NL-000182,Viaduct Barnflair,NL114,Westerwolde,,waterway,,,,,,,4.2,0,0,7.08169,52.85011
+BR-NL-000183,Schooldraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.93302,53.03352
+BR-NL-000184,Sellingerbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.1637,52.94439
+BR-NL-000185,Hazepadbrug,NL114,Veendam,,waterway,,,,,,,,1,0,6.87958,53.10398
+BR-NL-000186,Freebrug,NL114,Pekela,,waterway,,,,,,,,1,0,7.02306,53.11025
+BR-NL-000187,Langebrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.10754,53.10838
+BR-NL-000188,Nieuwolder hoogholtje,NL114,Oldambt,,waterway,,,,,,,,0,0,6.97546,53.2477
+BR-NL-000189,Drouwenermondsebrug,NL114,Stadskanaal,,waterway,,,,,,,,4,0,6.94692,52.99052
+BR-NL-000190,Brug over benedenhoofd Verlaat 4 Musselkanaal,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.97869,52.96003
+BR-NL-000191,Unionbrug,NL114,Pekela,,waterway,,,,,,,,0,0,7.02039,53.10826
+BR-NL-000192,Rensel spoorbrug Winschoten,NL114,Oldambt,,waterway,,,,,,,,0,0,7.07239,53.14506
+BR-NL-000193,Bostil,NL114,Oldambt,,waterway,,,,22.5,,,,0,0,6.96829,53.23958
+BR-NL-000194,Nooitgedacht,NL114,Veendam,,waterway,,,,,,,,0,0,6.86258,53.07841
+BR-NL-000195,Haansklap,NL114,Pekela,,waterway,,,,,,,,0,0,7.00522,53.10076
+BR-NL-000196,Burgemeester Beinsdorpbrug,NL114,Westerwolde,,waterway,,,,,,,,1,0,7.08101,52.86232
+BR-NL-000197,Samenwerkingsdraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.94457,53.05912
+BR-NL-000198,Draaivonder Nr. 8,NL114,Stadskanaal,,waterway,,,,,,,,0,0,7.0271,52.92075
+BR-NL-000199,Stationsbrug Wildervank,NL114,Veendam,,waterway,,,,,,,,4,0,6.86671,53.08512
+BR-NL-000200,Dalwegbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.85727,53.06965
+BR-NL-000201,Draaivonder Nr. 12,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.08154,52.8542
+BR-NL-000202,Veendijksbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.12482,53.05727
+BR-NL-000203,Brug Nr. 11,NL114,Westerwolde,,waterway,,,,,,,,3,0,7.05768,52.87374
+BR-NL-000204,Roefbadde,NL114,Pekela,,waterway,,,,,,,,0,0,6.95121,53.06767
+BR-NL-000205,Scheepjoagersbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.84786,53.05406
+BR-NL-000206,Jurjen Terborchbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.07633,52.86932
+BR-NL-000207,Zuiderschoolbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.85512,53.06604
+BR-NL-000208,IJzeren Klap Musselkanaal,NL114,Stadskanaal,,waterway,,,,,,,,3,1,7.01798,52.9262
+BR-NL-000209,Brug Munnekemoer,NL114,Westerwolde,,waterway,,,,,,,4.2,0,0,7.08177,52.84987
+BR-NL-000210,Plantsoenbrug Wildervank,NL114,Veendam,,waterway,,,,,,,,2,0,6.86584,53.0837
+BR-NL-000211,Waarstil,NL114,Oldambt,,waterway,,,,,,,,0,0,6.95402,53.22523
+BR-NL-000212,Zuidveldbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.14465,52.92738
+BR-NL-000213,Eexterbrug,NL114,Oldambt,,waterway,,,,,,,,8,0,6.97134,53.17389
+BR-NL-000214,Brug Tweekarspelenweg 1 Blijham,NL114,,,waterway,,,,,,,,0,0,7.11626,53.12974
+BR-NL-000215,Brug Nieuweschans,NL114,Oldambt,,waterway,,,,,,,,0,0,7.20305,53.1834
+BR-NL-000216,Ter Walslagebrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.12865,52.92132
+BR-NL-000217,Eurobrug,NL114,Stadskanaal,,waterway,,,,,,,,5,0,6.95207,52.98723
+BR-NL-000218,Wilhelminabrug Veendam,NL114,Veendam,,waterway,,,,,,,,2,0,6.88516,53.10123
+BR-NL-000219,Wymeersterbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.18061,53.12673
+BR-NL-000220,Brug De Bult,NL114,,,waterway,,,,,,,,0,0,7.1327,53.15206
+BR-NL-000221,Nulwegbrug,NL114,Westerwolde,,waterway,,,,,,,,1,0,7.04869,52.88928
+BR-NL-000222,Middenverlaatbrug,NL114,Veendam,,waterway,,,,,,,,2,0,6.87237,53.0945
+BR-NL-000223,Veelerveensterbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.13413,53.04365
+BR-NL-000224,Molenbrug Veendam,NL114,Veendam,,waterway,,,,,,,,1,0,6.88202,53.10321
+BR-NL-000225,Buinerbrug,NL114,Stadskanaal,,waterway,,,,,,,,3,0,6.96405,52.97959
+BR-NL-000226,Van Weringsklap,NL114,Pekela,,waterway,,,,,,,,0,0,7.0136,53.10439
+BR-NL-000227,Brug de Hoop,NL114,Veendam,,waterway,,,,,,1.5,,0,0,6.87525,53.09909
+BR-NL-000228,Brug Musselkanaal (Aldiklap),NL114,Stadskanaal,,waterway,,,,,,,,3,0,7.0149,52.92884
+BR-NL-000229,Spoorbrug Veendam,NL114,Veendam,,waterway,,,,,,,,1,0,6.88346,53.10232
+BR-NL-000230,K. J. Wilkensbrug,NL114,Veendam,,waterway,,,,,,1.5,,0,0,6.876,53.10033
+BR-NL-000231,Hamrikkerklap,NL114,Oldambt,,waterway,,,,,,,,0,0,6.97701,53.2451
+BR-NL-000232,Vlagtwedderbrug,NL114,Westerwolde,,waterway,,,,,,,,3,1,7.139,53.0242
+BR-NL-000233,Geert Veenhuizenbrug,NL114,Veendam,,waterway,,,,,,,,1,0,6.88873,53.10267
+BR-NL-000234,Verlaatjesdraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.98102,53.08748
+BR-NL-000235,Synagogebrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.07324,52.87252
+BR-NL-000236,Gasselterbrug,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.9313,53.00055
+BR-NL-000237,Brug over benedenhoofd Verlaat 6 Jipsingboermussel,NL114,Westerwolde,,waterway,,,,,,,,2,0,7.04716,52.91648
+BR-NL-000238,Draaivonder Nr. 4,NL114,Stadskanaal,,waterway,,,,,,,,1,0,6.97129,52.9676
+BR-NL-000239,Brug Oudeschans,NL114,,,waterway,,,,,,,,0,0,7.1255,53.14313
+BR-NL-000240,D. W. M. brug,NL114,Veendam,,waterway,,,,,,,,1,0,6.87446,53.09784
+BR-NL-000241,Lubbermansdraai,NL114,Pekela,,waterway,,,,,,,,0,0,7.00787,53.10232
+BR-NL-000242,Zuidkantklap,NL114,Pekela,,waterway,,,,,,,,0,0,6.96517,53.07594
+BR-NL-000243,Ericabrug,NL114,Pekela,,waterway,,,,,,,,2,0,7.00049,53.10044
+BR-NL-000244,Brug Ter Apel,NL114,Westerwolde,,waterway,,,,,,,,2,0,7.04917,52.87399
+BR-NL-000245,Renselbrug,NL114,Oldambt,,waterway,,,,,,,,0,0,7.06395,53.1445
+BR-NL-000246,Brug over benedenhoofd Verlaat 3 Stadskanaal,NL114,Stadskanaal,,waterway,,,,,,,,2,0,6.95771,52.9837
+BR-NL-000247,2e Mondsebrug,NL114,Stadskanaal,,waterway,,,,,,,,0,0,7.00564,52.93679
+BR-NL-000248,Hanekampsdraai,NL114,Pekela,,waterway,,,,,,,,1,0,6.99741,53.09968
+BR-NL-000249,Fietsbrug Ter Apel,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.06168,52.87371
+BR-NL-000250,Tolhekbrug,NL114,Veendam,,waterway,,,,,,,,1,0,6.84982,53.05736
+BR-NL-000251,Ulsderbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.14274,53.15673
+BR-NL-000252,Ter Apelerbrug,NL114,Westerwolde,,waterway,,,,,,,3.75,0,0,7.09939,52.87663
+BR-NL-000253,Veendiepbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.16095,53.08426
+BR-NL-000254,Vetstukkermond brug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.04836,52.89907
+BR-NL-000255,Brug 't Waar,NL114,,,waterway,,,,,,,,0,0,6.95659,53.22867
+BR-NL-000256,Willemsbrug Veendam,NL114,Veendam,,waterway,,,,,,1.5,,0,0,6.87387,53.09687
+BR-NL-000257,Boerenklabbe,NL114,Veendam,,waterway,,,,,,,,0,0,6.8566,53.06852
+BR-NL-000258,Remisebrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.85173,53.06044
+BR-NL-000259,Noorderdiepbrug,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.90695,53.01873
+BR-NL-000260,Lethebrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.18458,53.11307
+BR-NL-000261,Evertsbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.87129,53.09267
+BR-NL-000262,Keersluisbrug Scheemda,NL114,Oldambt,,waterway,,,,,,,,0,0,6.95992,53.17463
+BR-NL-000263,Brug over benedenhoofd Verlaat 1 Stadskanaal,NL114,Stadskanaal,,waterway,,,,,,2.4,,0,0,6.89279,53.0252
+BR-NL-000264,Jipsinghuizerbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.16632,52.97174
+BR-NL-000265,Brug over benedenhoofd Verlaat 2 Stadskanaal,NL114,Stadskanaal,,waterway,,,,,,,,1,0,6.92002,53.00778
+BR-NL-000266,Brug in de N362 Nieuwolda,NL114,Oldambt,,waterway,,,,,,,,4,1,6.96466,53.23537
+BR-NL-000267,Fietsbrug Nieuweschans,NL114,Oldambt,,waterway,,,,,,,,0,0,7.19883,53.18008
+BR-NL-000268,Voetgangersbrug Veendiep,NL114,,,waterway,,,,,,,,0,0,7.12389,53.10335
+BR-NL-000269,Draaivonder Nr. 5,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.9964,52.94472
+BR-NL-000270,Stationsbrug Musselkanaal,NL114,Stadskanaal,,waterway,,,,,,,,1,0,7.01218,52.93117
+BR-NL-000271,Hommestil,NL114,Oldambt,,waterway,,,,,,,,0,0,6.97161,53.2407
+BR-NL-000272,Eendrachtsklap,NL114,Pekela,,waterway,,,,,,,,0,0,6.94194,53.05135
+BR-NL-000273,Voetgangersbrug over benedenhoofd Verlaat 5 Musselkanaal,NL114,Stadskanaal,,waterway,,,,,,,,0,0,7.00461,52.93756
+BR-NL-000274,Munnekemoer-Oost,NL114,Westerwolde,,waterway,,,,,,,4.2,1,0,7.08209,52.85126
+BR-NL-000275,De Eendracht,NL114,Veendam,,waterway,,,,,,,,1,0,6.8689,53.08875
+BR-NL-000276,Industriebrug Winschoten,NL114,Oldambt,,waterway,,,,,,,,1,0,7.04597,53.14084
+BR-NL-000277,Trekwegklap,NL114,Oldambt,,waterway,,,,,,,,1,0,6.9678,53.17679
+BR-NL-000278,Koenemansbrug,NL114,Pekela,,waterway,,,,,,,,1,0,6.9891,53.09352
+BR-NL-000279,Spoorbrug Nieuweschans,NL114,Oldambt,,waterway,,,,,,,,0,0,7.20299,53.1855
+BR-NL-000280,Sarabrug,NL114,Veendam,,waterway,,,,,,,,1,0,6.87876,53.10335
+BR-NL-000281,Werkhuisbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.85841,53.07164
+BR-NL-000282,Graaf Adolfbrug,NL114,Oldambt,,waterway,,,,,,,,2,0,6.99691,53.1648
+BR-NL-000283,Draaivonder Nr. 1,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.94036,52.99474
+BR-NL-000284,Ommelanderklap,NL114,Pekela,,waterway,,,,,,,,0,0,6.95878,53.07186
+BR-NL-000285,Albionbrug,NL114,Pekela,,waterway,,,,,,3.5,,1,0,6.99417,53.09792
+BR-NL-000286,Electronicabrug,NL114,Stadskanaal,,waterway,,,,,,,,2,0,6.97366,52.97181
+BR-NL-000287,Zandbergbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.04799,52.91483
+BR-NL-000288,Doorsneedraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.94664,53.06417
+BR-NL-000289,Fietsbrug Winschoten,NL114,Oldambt,,waterway,,,,,,,,0,0,7.07499,53.14044
+BR-NL-000290,Meihuizenbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.87041,53.09127
+BR-NL-000291,Boegbadde (bij Sluis Nr. 1),NL114,Pekela,,waterway,,,,,,,,0,0,6.97751,53.08489
+BR-NL-000292,Geletil,NL114,Oldambt,,waterway,,,,,,,,0,0,6.95311,53.22647
+BR-NL-000293,Nijveenbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.86391,53.08052
+BR-NL-000294,Eigenkracht,NL114,Veendam,,waterway,,,,,,,,0,0,6.8593,53.07301
+BR-NL-000295,Veendiepsbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.14104,53.09777
+BR-NL-000296,Noabersbadde,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.1275,53.05343
+BR-NL-000297,Spoorbrug Bareveld (STAR) line,NL114,Veendam,,waterway,,,,,,,,0,0,6.84969,53.05265
+BR-NL-000298,Camphuisbrug,NL114,Pekela,,waterway,,,,,,,,1,0,6.98474,53.09013
+BR-NL-000299,Roerbadde (bij Sluis Nr. 2),NL114,Pekela,,waterway,,,,,,,,0,0,6.96033,53.07272
+BR-NL-000300,Heerendraai,NL114,Pekela,,waterway,,,,,,,,0,0,6.97856,53.0857
+BR-NL-000301,Brug over bovenhoofd Verlaat 6 Ter Apelkanaal,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.0473,52.91609
+BR-NL-000302,Gerewegbrug,NL114,Oldambt,,waterway,,,,,,,,5,1,6.9647,53.23549
+BR-NL-000303,Bourtangersluisbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.15738,53.00769
+BR-NL-000304,Stationsbrug Stadskanaal,NL114,Stadskanaal,,waterway,,,,,,,,2,0,6.93669,52.99709
+BR-NL-000305,Pekelderbrug,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.90502,53.01759
+BR-NL-000306,Brug in de N366 Zandberg,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.03644,52.9191
+BR-NL-000307,Boerveensemondbrug Stadskanaal,NL114,Stadskanaal,,waterway,,,,,,,3.1,0,0,6.91087,53.01362
+BR-NL-000308,Brug in de N366 Nieuwe Pekela,NL114,Pekela,,waterway,,,,,,,,2,0,6.97383,53.08224
+BR-NL-000309,Brug De Vrijheid,NL114,Veendam,,waterway,,,,,,,,0,0,6.88616,53.10042
+BR-NL-000310,Roswinkelerbrug,NL114,Westerwolde,,waterway,,,,,,,,1,0,7.06586,52.8737
+BR-NL-000311,Brug over buitenhoofd Nieuw Statenzijl,NL114,Oldambt,,waterway,,,,,,,,0,0,7.20814,53.23158
+BR-NL-000312,Koloniedraai,NL114,Pekela,,waterway,,,,,,,,1,0,6.92884,53.03115
+BR-NL-000313,Onstwedderklap,NL114,Pekela,,waterway,,,,,,,,4,0,6.97082,53.08007
+BR-NL-000314,Brug Gietermond,NL114,Stadskanaal,,waterway,,,,,,,,0,0,6.87897,53.03394
+BR-NL-000315,Voetgangersbrug Bourtange,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.17839,53.00872
+BR-NL-000316,Julianabrug Veendam,NL114,Veendam,,waterway,,,,,,,,8,0,6.87681,53.10171
+BR-NL-000317,Fiets-/voetgangersbrug Scheemda,NL114,Oldambt,,waterway,,,,,,,,0,0,6.99417,53.16502
+BR-NL-000318,Winschoterhoogebrug,NL114,Oldambt,,waterway,,,,,,,,1,0,7.04991,53.12894
+BR-NL-000319,Verlenge Veelerscheiding,NL114,Westerwolde,,waterway,,,,,,,,1,1,7.13184,53.06446
+BR-NL-000320,Bareveldbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.84565,53.051
+BR-NL-000321,Irenebrug Wildervank,NL114,Veendam,,waterway,,,,,,,,0,0,6.85344,53.06324
+BR-NL-000322,Klapbrug parallel aan Scheepsjoagersbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.8479,53.0542
+BR-NL-000323,Hoogholtje Trekweg Scheemda,NL114,Oldambt,,waterway,,,19.5,1.7,,,,0,0,6.96572,53.1759
+BR-NL-000324,Koediepstil,NL114,Oldambt,,waterway,,,,,,,,0,0,6.99414,53.19648
+BR-NL-000325,Kloostertil,NL114,Oldambt,,waterway,,,,,,,,0,0,7.01304,53.19734
+BR-NL-000326,Eendrachtstil,NL114,Oldambt,,waterway,,,,,,,,1,0,7.02357,53.19889
+BR-NL-000327,Brug Blauwe Passage,NL114,Oldambt,,waterway,,,,,,,,0,0,7.03133,53.19862
+BR-NL-000328,Brug Zadellibel,NL114,Oldambt,,waterway,,,,,,,,0,0,7.06683,53.15363
+BR-NL-000329,Paardenbijterbrug,NL114,Oldambt,,waterway,,,,,,,,0,0,7.05961,53.16344
+BR-NL-000330,Brug Wedde,NL114,Westerwolde,,waterway,,,,,,,,1,0,7.06975,53.06835
+BR-NL-000331,Wedderbergenbrug,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.07622,53.08832
+BR-NL-000332,Brug KBR-W-00022,NL114,,,waterway,,,,,,,,0,0,7.08378,53.09001
+BR-NL-000333,Brug KBR-E-00121,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.06698,53.07728
+BR-NL-000334,Brug Lutjeloo,NL114,Westerwolde,,waterway,,,,,,,,0,0,7.09664,53.09261
+BR-NL-000335,Brug Glazenmaker,NL114,Oldambt,,waterway,,,,,,,,0,0,7.07552,53.18084
+BR-NL-000336,Brug Oeverlibel,NL114,Oldambt,,waterway,,,,,,,,0,0,7.08804,53.17068
+BR-NL-000337,Brug Glanslibel,NL114,Oldambt,,waterway,,,,,,,,0,0,7.08034,53.16242
+BR-NL-000338,Fietsbrug Scheepjoagersbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.84793,53.05416
+BR-NL-000339,Pieter Smitbrug Blauwestad,NL114,Oldambt,,waterway,,,,,,,,0,0,7.04318,53.16188
+BR-NL-000340,Havenbrug Oude Pekela,NL114,Pekela,,waterway,,,,,,,,0,0,7.02729,53.11388
+BR-NL-000341,Brug Borgercompagnie,NL114,Veendam,,waterway,,,,,,,,0,0,6.83382,53.08277
+BR-NL-000342,Brug Kielsterachterweg,NL114,Veendam,,waterway,,,,,,,,1,0,6.81158,53.08112
+BR-NL-000343,Fietsbrug Nieuwolda,NL114,Oldambt,,waterway,,,,,,,,0,0,6.9779,53.24236
+BR-NL-000344,Brug Oude Geut,NL114,Oldambt,,waterway,,,,,,,,0,0,6.98379,53.22118
+BR-NL-000345,Poststraatbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.86264,53.0788
+BR-NL-000346,Torenbrug,NL114,Veendam,,waterway,,,,,,,,0,0,6.86122,53.07912
+BR-NL-000347,Brug Spoordok,NL114,Stadskanaal,,waterway,,,,,,,,0,0,7.01524,52.92628
+BR-NL-000348,Brug Havenkade,NL114,Stadskanaal,,waterway,,,,,,,2.6,2,0,7.01647,52.92546
+BR-NL-008002,Beertsterbrug,NL114,Oldambt,,waterway,,,,,,,,1,0,7.05412,53.15499
+BR-NL-008003,Houten fietsbrug onder de A7,NL114,Oldambt,7,waterway,,,79.1,2.2,,,,1,0,7.19733,53.17799
+BR-NL-000349,Euvelgunnerweg,NL115,Groningen,7,,Rijkswaterstaat,2024,,,,,,7,0,6.60252,53.2146
+BR-NL-000350,Viaduct afrit N7 over toerit,NL115,Groningen,,,Rijkswaterstaat,2024,,,,,,2,0,6.59027,53.21172
+BR-NL-000352,Europaweg,NL115,Groningen,7,,Rijkswaterstaat,2024,,,,,,11,0,6.58865,53.21143
+BR-NL-000354,Engelbert,NL115,Groningen,7,,Rijkswaterstaat,2009,,,,,,2,0,6.63038,53.20571
+BR-NL-000355,Driebond,NL115,Groningen,7; 46,,Rijkswaterstaat,2009,,,,,,0,0,6.61838,53.21718
+BR-NL-000357,Viaduct militair Nieuman,NL115,Westerkwartier,7,,Rijkswaterstaat,1971,,,,,,2,0,6.37851,53.18495
+BR-NL-000358,Hoge Euvelgunnerbrug,NL115,Groningen,7,waterway,Rijkswaterstaat,2024,,,,,,0,0,6.59905,53.21393
+BR-NL-000359,Lage Euvelgunnerbrug,NL115,Groningen,7,waterway,,,,,,,,0,0,6.5996,53.21421
+BR-NL-000362,Boerakkerweg,NL115,Westerkwartier,,,Rijkswaterstaat,1974,,,,,,0,0,6.33349,53.17105
+BR-NL-000363,Koningsdiep,NL115,Groningen,7,,Rijkswaterstaat,1980,,,,,,1,0,6.49338,53.20372
+BR-NL-000365,Klingeweg,NL115,Midden-Groningen,33,,Rijkswaterstaat,1978,,,,,,0,0,6.89352,53.18281
+BR-NL-000366,Noorderweg,NL115,Westerkwartier,,,Rijkswaterstaat,1974,,,,,,3,0,6.27047,53.15387
+BR-NL-000367,Kerkstraat,NL115,Midden-Groningen,7,,Rijkswaterstaat,1990,,,,,,1,0,6.86188,53.16862
+BR-NL-000368,Zuidbroek oost,NL115,Midden-Groningen,33; 7,waterway,Rijkswaterstaat,1964,,,,,,4,1,6.89492,53.16416
+BR-NL-000370,Munnikeslootbrug,NL115,Westerkwartier,7,waterway,Rijkswaterstaat,1981,,,,,3.0,3,0,6.44806,53.19696
+BR-NL-000371,Winkelhoek (Knijpslaan),NL115,Midden-Groningen,7,,Rijkswaterstaat,1968,,,,,,1,0,6.75585,53.17009
+BR-NL-000372,Oudeweg Siddeburen,NL115,Midden-Groningen,33,,Rijkswaterstaat,1976,,,,,,4,0,6.87615,53.24904
+BR-NL-000373,Lettelberterdiepbrug,NL115,,7,waterway,Rijkswaterstaat,1957,,,,,,0,0,6.41553,53.19436
+BR-NL-000374,Spoorviaduct Zuidbroek,NL115,Midden-Groningen,33,,,2014,,,,,,0,0,6.89537,53.16107
+BR-NL-000375,RW7-RW33,NL115,Midden-Groningen,7; 33,,Rijkswaterstaat,1990,,,,,,3,0,6.89399,53.17061
+BR-NL-000376,Roderwolderdijk,NL115,Groningen,7,,Rijkswaterstaat,1981,,,,,,2,0,6.49035,53.20385
+BR-NL-000377,Engelberterweg,NL115,Midden-Groningen,7,,Rijkswaterstaat,1969,,,,,,1,0,6.66508,53.19996
+BR-NL-000378,Jagerswijk,NL115,Midden-Groningen,,,Rijkswaterstaat,1988,,,,,,0,0,6.80916,53.16771
+BR-NL-000379,Hoofdweg,NL115,,33,,Rijkswaterstaat,1976,,,,,,0,0,6.86281,53.27961
+BR-NL-000380,Langewijk,NL115,Midden-Groningen,7,,Rijkswaterstaat,1988,,,,,,2,0,6.78935,53.16855
+BR-NL-000381,Postdijk,NL115,Westerkwartier,7,,Rijkswaterstaat,1972,,,,,,1,0,6.21749,53.13902
+BR-NL-000383,Westpoort,NL115,Groningen,7,,Rijkswaterstaat,2009,,,,,,3,0,6.47386,53.2024
+BR-NL-000384,Groote Tjariet,NL115,Het Hogeland,33,,Rijkswaterstaat,1970,,,,,,1,0,6.86449,53.43082
+BR-NL-000386,Emmalaan,NL115,Groningen,28,,Rijkswaterstaat,1965,,,,,,1,0,6.5921,53.16633
+BR-NL-000387,Oldebertweg,NL115,Westerkwartier,7,,Rijkswaterstaat,1972,,,,,,0,0,6.35308,53.17562
+BR-NL-000390,Laskwerderweg,NL115,,33,,Rijkswaterstaat,1997,,,,,,1,0,6.85044,53.28998
+BR-NL-000391,Scharmerweg,NL115,Midden-Groningen,7,,Rijkswaterstaat,1969,,,,,,0,0,6.71127,53.18936
+BR-NL-000392,Duurkenakker,NL115,Midden-Groningen,33,,Rijkswaterstaat,2014,,,,,,1,0,6.89937,53.13468
+BR-NL-000394,Oude Ae,NL115,Midden-Groningen,7; 33,,Rijkswaterstaat,2014,,,,,,0,0,6.89739,53.17099
+BR-NL-000395,Woldjerspoor,NL115,Midden-Groningen,33,,Rijkswaterstaat,1975,,,,,,1,0,6.87662,53.24465
+BR-NL-000397,Hoofdstraat,NL115,Westerkwartier,7,,Rijkswaterstaat,1972,,,,,,0,0,6.42447,53.19479
+BR-NL-000398,Pastorieweg,NL115,Midden-Groningen,33,,Rijkswaterstaat,1975,,,,,,0,0,6.88667,53.2046
+BR-NL-000399,Brug in de N33 Tjuchem,NL115,Midden-Groningen,33,waterway,Rijkswaterstaat,1976,,,,,,0,0,6.86901,53.27558
+BR-NL-000400,Lietsweg,NL115,Westerkwartier,7,,Rijkswaterstaat,1979,,,,,,0,0,6.3,53.16412
+BR-NL-000401,Galgeweg,NL115,Midden-Groningen,,,Rijkswaterstaat,2014,,,,,,1,0,6.89384,53.17259
+BR-NL-000403,Van Iddekingebrug,NL115,Groningen,28,waterway,Rijkswaterstaat,2024,,,,,,7,0,6.56288,53.19734
+BR-NL-000404,Viaduct K. Verschuurlaan west,NL115,Groningen,28,,Rijkswaterstaat,2024,,,,,,14,0,6.56421,53.1928
+BR-NL-000405,Julianabrug Groningen,NL115,Groningen,7,waterway,Rijkswaterstaat,2024,,,,,,6,0,6.56357,53.20292
+BR-NL-000406,Viaduct Vrijheidsplein noord,NL115,Groningen,,,Rijkswaterstaat,2024,,,,1.5,,6,0,6.55357,53.20081
+BR-NL-000408,Viaduct Paterswoldseweg noord,NL115,Groningen,7,,Rijkswaterstaat,2024,,,,,,6,1,6.5594,53.20216
+BR-NL-000409,Viaduct over Peizerwerg zuid,NL115,Groningen,7,,Rijkswaterstaat,2024,,,,,,3,0,6.51581,53.19855
+BR-NL-000412,Viaduct over Laan Corpus zuid,NL115,Groningen,7,,Rijkswaterstaat,2024,,,,,,14,0,6.54643,53.19848
+BR-NL-000414,Viaduct over Brailleweg west,NL115,Groningen,28,,Rijkswaterstaat,2024,,,,,,3,0,6.565,53.20046
+BR-NL-000422,Langmanbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.59984,53.21385
+BR-NL-000424,Scheemderstraat,NL115,Midden-Groningen,33,,Rijkswaterstaat,1975,,,,,,2,1,6.89407,53.19218
+BR-NL-000425,Laan Corpus den Hoorn,NL115,Groningen,,,Rijkswaterstaat,2024,,,,,,10,0,6.54808,53.19875
+BR-NL-000426,Rengerslaan,NL115,Midden-Groningen,7,,Rijkswaterstaat,1968,,,,,,4,0,6.73188,53.17851
+BR-NL-000429,Korporaal Kevin Roggeveld,NL115,Groningen,7,,Rijkswaterstaat,1981,,,,,,2,0,6.51047,53.20008
+BR-NL-000433,Haantil,NL115,,,waterway,,,,,,,,0,0,6.56794,53.35798
+BR-NL-000434,Ellerhuizerklap,NL115,Het Hogeland,,waterway,,,,,,,,5,0,6.60181,53.27777
+BR-NL-000435,Brug over benedenhoofd Dorkwerdersluis,NL115,Groningen,,waterway,,,,,,,,0,0,6.50908,53.2564
+BR-NL-000436,Spoorbrug Het Reitdiep,NL115,Groningen,,waterway,,,,,,,,2,0,6.54228,53.22098
+BR-NL-000437,Bemertil (Gemeentehuisbrug),NL115,Het Hogeland,,waterway,,,,,,,,1,0,6.60096,53.30104
+BR-NL-000438,Oude Ellerhuizerklap,NL115,Het Hogeland,,waterway,,,,,,,,6,0,6.60178,53.27791
+BR-NL-000439,Emmabrug Groningen,NL115,Groningen,,waterway,,,,,,,,5,0,6.56187,53.2125
+BR-NL-000440,Nieuwe Hoornstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.43612,53.35517
+BR-NL-000441,Beijumerbrug (in Beneluxweg),NL115,Groningen,,waterway,,,,,,,,3,0,6.57888,53.24802
+BR-NL-000442,Rengersbrug Foxhol,NL115,Midden-Groningen,,waterway,,,,,,,,4,1,6.72835,53.17131
+BR-NL-000443,Oliemuldersbrug,NL115,Groningen,,waterway,,,,,,2.0,,4,0,6.58084,53.23171
+BR-NL-000444,Gerrit Krolbrug (Korrebrug),NL115,Groningen,,waterway,Rijkswaterstaat,,,,closed to road traffic,35.0,,8,1,6.57825,53.23609
+BR-NL-000445,Brug in de Dannemeerweg Schildwolde,NL115,,,waterway,,,,,,,,0,0,6.76748,53.25163
+BR-NL-000446,Eibersburen,NL115,Westerkwartier,,waterway,Rijkswaterstaat,,,,,,,0,0,6.24833,53.24193
+BR-NL-000447,Spoorbrug Haren,NL115,,,waterway,,,,,,,,0,0,6.6576,53.18094
+BR-NL-000448,Zaagmuldersbrug,NL115,Groningen,,waterway,,,,,,,,2,1,6.57553,53.22932
+BR-NL-000449,Brug Winsum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.52614,53.33292
+BR-NL-000450,Jeneverbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51754,53.33194
+BR-NL-000451,H. D. Louwesvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.30899,53.34326
+BR-NL-000452,Maarhuistertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.48949,53.34155
+BR-NL-000453,Nijveensterbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.57687,53.17712
+BR-NL-000454,Menkeweersterholtje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.58328,53.33887
+BR-NL-000455,Waarhuistil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.46857,53.31932
+BR-NL-000456,Oosterbrug Groningen,NL115,Groningen,,waterway,,,,,,,,11,0,6.57369,53.21378
+BR-NL-000457,Kinderverlatenbrug,NL115,Groningen,,waterway,,,,,,,,3,0,6.48992,53.21438
+BR-NL-000458,Middelstedraai,NL115,Het Hogeland,,waterway,,,,,,5.0,,0,0,6.59076,53.33554
+BR-NL-000459,Ten Posterbrug,NL115,Groningen,,waterway,,,,,,,,1,0,6.73063,53.29678
+BR-NL-000460,Oude Hoornstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.43555,53.35531
+BR-NL-000461,Spoorbrug Bedum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.60067,53.30853
+BR-NL-000462,Sebalderbuursterklap,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.31684,53.22115
+BR-NL-000463,Brug Slochterdiep,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.7469,53.23342
+BR-NL-000464,Nije Klap,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.59809,53.29357
+BR-NL-000465,Fanerbrug,NL115,Westerkwartier,,waterway,,,,,,,,11,0,6.39245,53.23796
+BR-NL-000466,Brug over benedenhoofd sluis Lammerburen (Electrabrug),NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.35627,53.31464
+BR-NL-000467,Noordzeebrug,NL115,Groningen,,waterway,Rijkswaterstaat,,,,,,,0,0,6.56785,53.2393
+BR-NL-000468,Brug benedenhoofd Oostersluis,NL115,Groningen,,waterway,Rijkswaterstaat,,,,,,,4,0,6.59174,53.22767
+BR-NL-000469,Duinkerkenbrug,NL115,Groningen,,waterway,,,,,,,,10,0,6.622,53.19667
+BR-NL-000470,Brug in de N355 Visvliet,NL115,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.25517,53.2689
+BR-NL-000471,Meerenvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.4849,53.34433
+BR-NL-000472,Meenthebrug Schildwolde,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.77999,53.25849
+BR-NL-000473,Hoendiepsbrug,NL115,Groningen,,waterway,,,,,,,,11,0,6.54667,53.21398
+BR-NL-000474,Brillerijtil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.48305,53.29339
+BR-NL-000475,Plataanbrug,NL115,Groningen,,waterway,,,,,,,,2,0,6.52995,53.23466
+BR-NL-000476,Pietstil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.58508,53.33618
+BR-NL-000477,Obergumerlooptil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.49515,53.33301
+BR-NL-000478,Brug Garnwerd,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.49467,53.30521
+BR-NL-000479,Spoorbrug Groningen,NL115,Groningen,,waterway,,,,,,,,0,0,6.55931,53.21058
+BR-NL-000480,Abtenvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.42642,53.36014
+BR-NL-000481,Boterdiepbrug,NL115,Groningen,,waterway,,,,,,,,3,0,6.57345,53.24266
+BR-NL-000482,Garmerwolderklap,NL115,Groningen,,waterway,,,,,,,,1,0,6.655,53.2435
+BR-NL-000483,Steentil,NL115,Westerkwartier,,waterway,,,,,,,,2,0,6.48296,53.26187
+BR-NL-000484,Brug in de Slochtermeenteweg Schildwolde,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.7569,53.24306
+BR-NL-000485,Zandeweer,NL115,Het Hogeland,,waterway,,,,,,,,2,0,6.67629,53.39916
+BR-NL-000486,Zandemerklap,NL115,Westerkwartier,,waterway,,,,,,,,8,1,6.3145,53.23527
+BR-NL-000487,Brug Onderdendam,NL115,,,waterway,,,,,,,,0,0,6.57719,53.34657
+BR-NL-000488,Scheeftil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.35997,53.25423
+BR-NL-000489,Nijenkloostertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.41914,53.36703
+BR-NL-000490,Fietsbrug Haren Polderpad,NL115,,,waterway,,,,,,,,0,0,6.65762,53.18035
+BR-NL-000491,Spoorbrug Zuidbroek,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.89349,53.16086
+BR-NL-000492,Brug over benedenhoofd Jan B. Bronssluis,NL115,Groningen,,waterway,,,,,,,,0,0,6.6459,53.23662
+BR-NL-000493,Kuzemerbalk,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.31752,53.21361
+BR-NL-000494,Spoorbrug Hoogkerk,NL115,Groningen,,waterway,,,,,,,,0,0,6.48955,53.21297
+BR-NL-000495,Sluisbrug Groningen,NL115,Groningen,,waterway,,,,,,,,10,0,6.55799,53.21323
+BR-NL-000496,Zernikebrug Noord,NL115,Groningen,,waterway,,,,,,,,0,0,6.52396,53.24319
+BR-NL-000497,Molentil,NL115,Het Hogeland,,waterway,,,,,,5.0,,0,0,6.59118,53.33509
+BR-NL-000498,Borgbrug,NL115,Groningen,,waterway,Rijkswaterstaat,,,,,,,4,0,6.63477,53.23232
+BR-NL-000499,Plattenburgbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.60084,53.26971
+BR-NL-000500,Wolddiepbrug,NL115,Westerkwartier,,waterway,,,,,,45.0,,0,0,6.31394,53.24839
+BR-NL-000501,Brug in de N355 Nieuwklap,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.48036,53.24499
+BR-NL-000502,Westerbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.46412,53.3514
+BR-NL-000503,Pleiadenbrug,NL115,Groningen,,waterway,,,,,,,,18,0,6.53536,53.22732
+BR-NL-000504,Fiets-/voetgangersbrug Heidenschap,NL115,Groningen,,waterway,,,,,,,,0,0,6.68415,53.23536
+BR-NL-000505,Brug De Boog,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51465,53.33247
+BR-NL-000506,Hunsingobrug,NL115,Het Hogeland,,waterway,,,,,,,,2,0,6.29987,53.33976
+BR-NL-000507,Brug in de N361 Winsum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51131,53.33218
+BR-NL-000508,Brug Pieterzijl,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.26802,53.2815
+BR-NL-000509,Herman Colleniusbrug,NL115,Groningen,,waterway,,,,,,,,7,0,6.54849,53.21913
+BR-NL-000510,Reitdiepbrug,NL115,Het Hogeland,,waterway,,,,,,,,1,0,6.29715,53.33722
+BR-NL-000511,Brug over de Robbengatsluis,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.19667,53.40844
+BR-NL-000512,Achtervalgevonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.39684,53.36352
+BR-NL-000513,Spoorbrug Oxwerd,NL115,,,waterway,,,,,,,,0,0,6.35568,53.25559
+BR-NL-000514,Schouwerzijlsterbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.44964,53.33162
+BR-NL-000515,Fietsbrug Wetsinge,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.5037,53.29211
+BR-NL-000516,Meedenerbrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.89788,53.13463
+BR-NL-000517,Bieuwketil,NL115,,,waterway,,,,,,,,0,0,6.56923,53.37309
+BR-NL-000518,Waterhuizerbrug,NL115,Midden-Groningen,,waterway,,,,,,,,2,0,6.64939,53.18531
+BR-NL-000519,Driebondsbrug,NL115,Groningen,,waterway,Rijkswaterstaat,,,,,,,2,0,6.61199,53.22611
+BR-NL-000520,Gabrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.3789,53.25296
+BR-NL-000521,Hoogkerksterbrug,NL115,Groningen,,waterway,,,,,,,,4,0,6.5006,53.21589
+BR-NL-000522,Brug Roodehaan (Brug in de N983),NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.42533,53.32738
+BR-NL-000523,Meerwegbrug,NL115,Groningen,,waterway,,,,,,,,3,0,6.58962,53.16764
+BR-NL-000524,Ulrumertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.33683,53.35413
+BR-NL-000525,Winneweerbrug,NL115,Groningen,,waterway,,,,,,,,1,0,6.73857,53.30496
+BR-NL-000526,Brildraai,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.38889,53.2423
+BR-NL-000527,Gideonbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.60955,53.20282
+BR-NL-000528,Grijsslootvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.40072,53.37062
+BR-NL-000529,Fietsbrug Winsum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51142,53.3322
+BR-NL-000530,Gelebrug,NL115,Het Hogeland,,waterway,,,,,,,,1,0,6.59663,53.30029
+BR-NL-000531,Ter Laansterklap,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.60222,53.30454
+BR-NL-000532,Jan Altinkbrug,NL115,Groningen,,waterway,,,,,,,2.5,0,0,6.51303,53.21482
+BR-NL-000533,Leitil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.46823,53.35007
+BR-NL-000534,Doodstil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.67413,53.39106
+BR-NL-000535,Boltbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.69944,53.27351
+BR-NL-000536,Knijpsbrug,NL115,Midden-Groningen,,waterway,,,,,,,,4,0,6.75548,53.16814
+BR-NL-000537,IJzeren Klap,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.7118,53.23518
+BR-NL-000538,Trompbrug,NL115,Groningen,,waterway,,,,,,,,4,0,6.57588,53.21494
+BR-NL-000539,Van Hallbrug Groningen,NL115,Groningen,,waterway,,,,,,,,0,0,6.55927,53.2107
+BR-NL-000540,Appelhofbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.32822,53.28384
+BR-NL-000541,Parkbrug,NL115,Groningen,,waterway,,,,,,,2.0,13,0,6.5615,53.20746
+BR-NL-000542,Zuidema's klap,NL115,Het Hogeland,,waterway,,,,,,35.0,,0,0,6.32064,53.34866
+BR-NL-000543,Brug Dorkwerd,NL115,Westerkwartier,,waterway,Rijkswaterstaat,,,,,,,0,0,6.50186,53.25874
+BR-NL-000544,Weeshuistil,NL115,,,waterway,,,,,,,,0,0,6.48401,53.27037
+BR-NL-000545,Schaphalsterzijl brug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.4633,53.3288
+BR-NL-000546,Brug bovenhoofd Oostersluis,NL115,Groningen,,waterway,Rijkswaterstaat,,,,,,,17,0,6.59389,53.22591
+BR-NL-000547,H. N. Werkmanbrug,NL115,Groningen,,waterway,,,,,,4.0,3.7,6,0,6.56581,53.21189
+BR-NL-000548,Poffertdraai,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.46146,53.20765
+BR-NL-000549,Vierverlatenbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.48755,53.21192
+BR-NL-000550,Museumbrug Groningen,NL115,Groningen,,waterway,,,,,,,,0,0,6.5593,53.21486
+BR-NL-000551,Zuidhorn,NL115,Westerkwartier,,waterway,Rijkswaterstaat,,,,,,,1,0,6.39973,53.25522
+BR-NL-000552,Oostwolderdraai,NL115,Westerkwartier,,waterway,,,,,,,2.4,1,0,6.43482,53.21062
+BR-NL-000553,Fledderbossertil,NL115,Groningen,,waterway,,,,,,,,0,0,6.66106,53.24735
+BR-NL-000554,Herebrug,NL115,Groningen,,waterway,,,,,,,,21,0,6.57022,53.21256
+BR-NL-000555,Kantstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.63589,53.36602
+BR-NL-000556,Spoorbrug Walfridus,NL115,Groningen,,waterway,,,,,,,,1,0,6.55691,53.24255
+BR-NL-000557,Westerbroeksterbrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.6779,53.17914
+BR-NL-000558,Frouketil,NL115,Westerkwartier,,waterway,,,,,,3.5,,0,0,6.47871,53.30692
+BR-NL-000559,Groevebrug,NL115,Midden-Groningen,,waterway,,,,,,45.0,,0,0,6.83804,53.29036
+BR-NL-000560,Lammerbuursterbrug,NL115,Westerkwartier,,waterway,,,,,,,,1,0,6.35668,53.31342
+BR-NL-000561,Zwedenbrug,NL115,Midden-Groningen,,waterway,,,,,,,,2,0,6.74302,53.16859
+BR-NL-000562,Eelderbrug,NL115,Groningen,,waterway,,,,,,,,7,0,6.55864,53.21278
+BR-NL-000563,Scholtenstil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.42987,53.35751
+BR-NL-000564,Nieuwe Meerenvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.47543,53.34743
+BR-NL-000565,Plantsoenbrug Groningen,NL115,Groningen,,waterway,,,,,,,,21,1,6.55589,53.21917
+BR-NL-000566,Enumatil,NL115,Westerkwartier,,waterway,,,,,,,,1,0,6.4094,53.21607
+BR-NL-000567,Niezijlstertil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.34299,53.26696
+BR-NL-000568,Eendrachtsbrug Groningen,NL115,Groningen,,waterway,,,,,,,,15,1,6.55589,53.21404
+BR-NL-000569,Brug over binnenhoofd Friesche Sluis Zoutkamp,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.29373,53.33486
+BR-NL-000570,Nije draai,NL115,Het Hogeland,,waterway,,,,,,,,2,0,6.59262,53.26055
+BR-NL-000571,Busbaanbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.58426,53.23359
+BR-NL-000572,Zuidbroeksterbrug,NL115,Midden-Groningen,,waterway,,,,,,,,1,0,6.8629,53.16211
+BR-NL-000573,Zijlvesterbrug,NL115,Het Hogeland,,waterway,,,,,,,,1,0,6.58821,53.33567
+BR-NL-000574,Westerbrug Groningen,NL115,Groningen,,waterway,,,,,,,,1,0,6.47071,53.20833
+BR-NL-000575,CSM-brug,NL115,Groningen,,waterway,,,,,,,,2,0,6.49728,53.2151
+BR-NL-000576,Zuiderhornertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.57172,53.36966
+BR-NL-000577,Abel Tasmanbrug Groningen,NL115,Groningen,,waterway,,,,,,,,12,0,6.55192,53.21442
+BR-NL-000578,Brug Wierumerschouw,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.50674,53.26998
+BR-NL-000579,Van Ketwich Verschuurbrug,NL115,Groningen,,waterway,,,,,,,,18,0,6.56296,53.19275
+BR-NL-000580,Hellenstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.39004,53.35256
+BR-NL-000581,Dijkstil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.3954,53.36001
+BR-NL-000582,Spoorbrug Winsum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51968,53.33294
+BR-NL-000583,Klinkenborgertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.63283,53.37043
+BR-NL-000584,Warfhuisterlooptil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.43078,53.34032
+BR-NL-000585,Antwerpenbrug,NL115,Groningen,,waterway,,,,,,,,4,0,6.6005,53.20187
+BR-NL-000586,Brug over bovenhoofd Slochtersluis,NL115,Groningen,,waterway,,,,,,40.0,,0,0,6.65051,53.2362
+BR-NL-000587,Brug Lauwerzijl in de N388,NL115,Westerkwartier,,waterway,,,,,,,,3,0,6.29528,53.30912
+BR-NL-000588,Brug Gaarkeukensluis,NL115,Westerkwartier,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,5.4,,1,0,6.31309,53.24908
+BR-NL-000589,Spoorbrug Warffum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.56076,53.38614
+BR-NL-000590,ACM brug,NL115,Groningen,,waterway,,,,,,,,4,0,6.54133,53.22146
+BR-NL-000591,A-brug,NL115,Groningen,,waterway,,,,,,,,16,0,6.55935,53.21663
+BR-NL-000592,Bloemhofbrug,NL115,Midden-Groningen,,waterway,Rijkswaterstaat,,,,,,,2,0,6.75719,53.27719
+BR-NL-000593,Niezijlsterdiepbrug in de N355,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.34333,53.26602
+BR-NL-000594,Verhildersumerbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.39683,53.36333
+BR-NL-000595,Platvoetbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.50811,53.25832
+BR-NL-000596,Welgelegenvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.39658,53.36156
+BR-NL-000597,Mensingeweersterbalkje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.46631,53.35102
+BR-NL-000598,Ankerbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.713,53.28446
+BR-NL-000599,Schaaphokbrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.7388,53.23485
+BR-NL-000600,Grote Leenstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.36915,53.35154
+BR-NL-000601,Muderdraai,NL115,Groningen,,waterway,,,,,,,,0,0,6.74435,53.31088
+BR-NL-000602,Oosterhavenbrug,NL115,Groningen,,waterway,,,,,,,2.4,3,0,6.5801,53.21707
+BR-NL-000603,Kommerzijlbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.32388,53.2874
+BR-NL-000604,Berlagebrug Groningen,NL115,Groningen,,waterway,,,,,,,2.5,0,0,6.59047,53.22008
+BR-NL-000605,Tichelwerkbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.48037,53.22994
+BR-NL-000606,Sint Jansbrug Groningen,NL115,Groningen,,waterway,,,,,,,,10,0,6.57185,53.21992
+BR-NL-000607,Poelebrug,NL115,Groningen,,waterway,,,,,,,,8,0,6.57278,53.21847
+BR-NL-000608,Steentilbrug,NL115,Groningen,,waterway,,,,,,,,21,0,6.57411,53.21693
+BR-NL-000609,Maagdenbrug,NL115,Groningen,,waterway,,,,,,,,12,0,6.56831,53.22204
+BR-NL-000610,Bomerstil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.33944,53.26686
+BR-NL-000611,Hoogewegbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.52521,53.2376
+BR-NL-000612,Vrouwentil,NL115,,,waterway,,,,,,,,0,0,6.73382,53.40004
+BR-NL-000613,Paaptil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.72294,53.39571
+BR-NL-000614,Zandeweersterbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.68852,53.39114
+BR-NL-000615,Oldenzijlsterbalkje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.70262,53.39783
+BR-NL-000616,Haversterbrugje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.59175,53.33282
+BR-NL-000617,Zandeweersterbalkje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.68511,53.38993
+BR-NL-000618,Blauwbrugje,NL115,Groningen,,waterway,,,,,,,,2,0,6.5298,53.2349
+BR-NL-000619,Sontbrug,NL115,Groningen,,waterway,,,,,,,,1,0,6.59714,53.21963
+BR-NL-000620,Dalinga's brug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.8817,53.27978
+BR-NL-000621,Zaanbrug Groningen,NL115,Groningen,,waterway,,,,,,,,0,0,6.55936,53.21031
+BR-NL-000622,Griffebrug,NL115,Groningen,,waterway,,,,,,,,6,0,6.5791,53.2148
+BR-NL-000623,Wethouder J. Vriestil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.48859,53.36693
+BR-NL-000624,Bontjermertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.46532,53.3556
+BR-NL-000625,Schildjer Tilbat brug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.79534,53.26303
+BR-NL-000626,Hoge wegbrug Zuidhorn,NL115,,,waterway,Rijkswaterstaat,,,,,,,0,0,6.41616,53.2577
+BR-NL-000627,Boumabrug,NL115,Groningen,,waterway,,,40.0,,,30.0,,0,0,6.58826,53.20619
+BR-NL-000628,Suikerbrug (fietsbrug),NL115,Groningen,,waterway,,,76.0,,,,,0,0,6.53612,53.21154
+BR-NL-000629,Suikerbrug (voetgangersbrug),NL115,Groningen,,waterway,,,60.0,,,,,0,0,6.53623,53.21156
+BR-NL-000630,Niezijlsterhoogholtje,NL115,Westerkwartier,,waterway,,,26.0,,,,,0,0,6.34067,53.26873
+BR-NL-000631,Oude Stamspoorbrug,NL115,Groningen,,waterway,,,47.0,,,,,0,0,6.59369,53.20358
+BR-NL-000632,Mensingerweerbrug,NL115,Het Hogeland,,waterway,,,35.0,,,,,0,0,6.45955,53.35159
+BR-NL-000633,Spoorbrug Zuidhorn,NL115,Westerkwartier,,waterway,,,,,,5.4,,0,0,6.39105,53.25312
+BR-NL-000634,Aduard,NL115,Westerkwartier,,waterway,Rijkswaterstaat,,,,,,,0,0,6.4692,53.26049
+BR-NL-000635,Leinebrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.72265,53.13183
+BR-NL-000636,Halfstuuverbrug,NL115,Midden-Groningen,,waterway,,,,,,,,1,0,6.77139,53.12336
+BR-NL-000637,Bontebrug Groningen,NL115,Groningen,,waterway,,,,,,,,4,0,6.57777,53.21515
+BR-NL-000638,Van Julsinghabrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.58154,53.21226
+BR-NL-000639,Melkwegbrug,NL115,Het Hogeland,,waterway,,,,,,,,2,0,6.60017,53.30995
+BR-NL-000640,Visserbrug,NL115,Groningen,,waterway,,,,,,,,10,0,6.55776,53.21874
+BR-NL-000641,Tijdelijke Visserbrug,NL115,Groningen,,waterway,,,,3.0,,,,9,0,6.55806,53.21853
+BR-NL-000642,Torensmabrug,NL115,Westerkwartier,,waterway,,,,,,3.5,,0,0,6.47942,53.30702
+BR-NL-000643,Zernikebrug Zuid,NL115,Groningen,,waterway,,,,,,,,0,0,6.52407,53.24305
+BR-NL-000644,Steendammerbrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.84285,53.27369
+BR-NL-000645,Brug in Koopmanslaan,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.87787,53.27835
+BR-NL-000646,Zwijntil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.52432,53.36604
+BR-NL-000647,Dojestil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.52422,53.36907
+BR-NL-000648,Spoorbrug Rasquert,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.52298,53.36983
+BR-NL-000649,Snikbrug,NL115,Het Hogeland,,waterway,,,,,,,,5,0,6.67632,53.40421
+BR-NL-000650,Broekstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.42636,53.39321
+BR-NL-000651,Hogetil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.3192,53.189
+BR-NL-000652,Uitkijktorenbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.30421,53.17588
+BR-NL-000653,Balktil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.26454,53.1593
+BR-NL-000654,Balktilsterstuw,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.26206,53.15755
+BR-NL-000655,Oudetil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.66566,53.39909
+BR-NL-000656,Spoorbrug Vierverlaten,NL115,Groningen,,waterway,,,,,,,,0,0,6.48943,53.21297
+BR-NL-000657,Spoorbrug Kostverloren,NL115,Groningen,,waterway,,,,,,,,7,0,6.54262,53.21309
+BR-NL-000658,Kostverlorenbrug,NL115,Groningen,,waterway,,,,,,,,5,0,6.54211,53.2128
+BR-NL-000659,Spoorbrug Juursemakluft,NL115,,,waterway,,,,,,,,0,0,6.33794,53.25568
+BR-NL-000660,Luittil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.42329,53.38098
+BR-NL-000661,Nieuwe Aagtstil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.44854,53.36025
+BR-NL-000662,Oude Aagtstil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.44789,53.36058
+BR-NL-000663,Groote-Greedentil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.44913,53.35865
+BR-NL-000664,Brug Eenrumervonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.45627,53.36457
+BR-NL-000665,Wehestervonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.4228,53.36095
+BR-NL-000666,Kleitil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.67535,53.39709
+BR-NL-000667,Helwerdertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.62,53.38939
+BR-NL-000668,Nieuwe Helwerdertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.61994,53.38935
+BR-NL-000669,Hoerediepbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.34051,53.26562
+BR-NL-000670,Schansbrugje,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.3401,53.26587
+BR-NL-000671,Bietenbrug Groningen,NL115,Groningen,,waterway,,,,,,,,0,0,6.53272,53.21161
+BR-NL-000672,Proostertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.34284,53.33921
+BR-NL-000673,Olweemvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.34866,53.34214
+BR-NL-000674,Vlakkerietstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.35634,53.34329
+BR-NL-000675,Peppelvonder,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.36626,53.34982
+BR-NL-000676,Kleine Leenstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.36884,53.35154
+BR-NL-000677,Bafloërbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51142,53.36448
+BR-NL-000678,Baffelder Hoogholtje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51338,53.36468
+BR-NL-000679,Spoorbrug Baflo,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51952,53.36514
+BR-NL-000680,Hammelandstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.52458,53.36552
+BR-NL-000681,Rasquerder Nieuwetil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.5525,53.359
+BR-NL-000682,Brug Pamazijl,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.34375,53.28536
+BR-NL-000683,Pamabrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.3372,53.2861
+BR-NL-000684,Lettelberterdraai,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.41612,53.19176
+BR-NL-000685,Klaas Doornbosbrug,NL115,,,waterway,,,,,,,,0,0,6.41479,53.19733
+BR-NL-000686,Molbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.41337,53.2017
+BR-NL-000687,Krijnenbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.41056,53.21303
+BR-NL-000688,Hunsingobrug Baflo,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.51599,53.36464
+BR-NL-000689,Ernstheemstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.47262,53.36192
+BR-NL-000690,Sluusdraai,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.76545,53.1313
+BR-NL-000691,Koatjesdraai,NL115,,,waterway,,,,,,,,0,0,6.77348,53.1205
+BR-NL-000692,Schooldraai Kiel-Windeweer,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.77619,53.11684
+BR-NL-000693,Middelsteklap,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.77882,53.11328
+BR-NL-000694,Gereformeerdedraai,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.7817,53.10937
+BR-NL-000695,Potsdraai,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.78438,53.10576
+BR-NL-000696,Burgemeester Blinkbrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.78548,53.10428
+BR-NL-000697,Lameinsdraai,NL115,,,waterway,,,,,,,,0,0,6.78745,53.10164
+BR-NL-000698,Oldenzielsdraai,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.78999,53.09818
+BR-NL-000699,Snikdraai,NL115,,,waterway,,,,,,,,0,0,6.79276,53.09446
+BR-NL-000700,Siene Praaisdraai,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.79558,53.09064
+BR-NL-000701,Bovensteklap,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.79682,53.08896
+BR-NL-000702,Wakerbadde,NL115,Midden-Groningen,,waterway,,,,,,10.0,,0,0,6.75946,53.1395
+BR-NL-000703,Hundtsdraai,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.75806,53.14133
+BR-NL-000704,Abelstokstertil,NL115,Het Hogeland,,waterway,,,,,,,,1,0,6.44931,53.35124
+BR-NL-000705,Eilandenbrug Zuid,NL115,Groningen,,waterway,,,,,,,,0,0,6.52333,53.24281
+BR-NL-000706,Eilandenbrug Noord,NL115,Groningen,,waterway,,,,,,,,0,0,6.52319,53.24298
+BR-NL-000707,Wolfsbargerklap,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.74466,53.1301
+BR-NL-000708,Toekomstklap,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.75885,53.12902
+BR-NL-000709,Sluusklap,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.7659,53.13045
+BR-NL-000710,Bakkerombrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.32482,53.19226
+BR-NL-000711,Boerakkertil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.32728,53.19316
+BR-NL-000712,Vierde brug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.34995,53.20182
+BR-NL-000713,Auwemadraai,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.38955,53.21368
+BR-NL-000714,Tweede brug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.40311,53.21371
+BR-NL-000715,Eerste brug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.40761,53.21434
+BR-NL-000716,Nieuwe Maarhuistertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.49416,53.33822
+BR-NL-000717,Ebbingebrug,NL115,Groningen,,waterway,,,,,,,,20,0,6.56532,53.222
+BR-NL-000718,Boteringebrug,NL115,Groningen,,waterway,,,,,,,,21,0,6.56277,53.22133
+BR-NL-000719,Kijk in 't Jatbrug,NL115,Groningen,,waterway,,,,,,,,11,0,6.56086,53.22078
+BR-NL-000720,Saaksumerbrug,NL115,Westerkwartier,,waterway,,,,,,,,1,0,6.42182,53.31171
+BR-NL-000721,Saaksumerbat,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.41829,53.31179
+BR-NL-000722,Ezingertil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.44161,53.30866
+BR-NL-000723,Mentaheerdbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.45554,53.30403
+BR-NL-000724,Feerwerdertil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.46563,53.30576
+BR-NL-000725,Pieterbuursterbalkje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.4558,53.39886
+BR-NL-000726,Laarzenpadbrugje,NL115,,,waterway,,,,,,,,0,0,6.45042,53.38886
+BR-NL-000727,Steentil Eenrum,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.44511,53.38588
+BR-NL-000728,Vettehornstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.43394,53.3768
+BR-NL-000729,Spoorbrug Grijpskerk,NL115,Westerkwartier,,waterway,,,,,,,,2,0,6.3127,53.25577
+BR-NL-000730,Kattenbrug Groningen,NL115,Groningen,,waterway,,,,,,,,19,0,6.57351,53.21758
+BR-NL-000731,Brug Hooilandseweg,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.75559,53.23147
+BR-NL-000732,Brug Slochterdiep Groenedijk,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.79334,53.22325
+BR-NL-000733,Woudbloembrug,NL115,Midden-Groningen,,waterway,,,,,,,,1,0,6.73866,53.2178
+BR-NL-000734,Baattil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.38748,53.37818
+BR-NL-000735,Kruisstedeklap,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.60594,53.39881
+BR-NL-000736,Tjuchemsbrugje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.59697,53.38437
+BR-NL-000737,Brug Zilvermeeuw,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.58199,53.34132
+BR-NL-000738,Douwenstertil,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.39209,53.35053
+BR-NL-000739,Wehesterbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.41083,53.34652
+BR-NL-000740,Robert Kennedybrug,NL115,Het Hogeland,,waterway,,,,,,,,2,0,6.42564,53.3408
+BR-NL-000741,Oosterdijkshornerbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.71086,53.28349
+BR-NL-000742,Hoogholtje,NL115,Groningen,,waterway,,,,,,,,0,0,6.71134,53.2833
+BR-NL-000743,Dijkhornerklap,NL115,Groningen,,waterway,,,,,,,,0,0,6.70554,53.28657
+BR-NL-000744,Maljehornstertil,NL115,Groningen,,waterway,,,,,,,,0,0,6.68981,53.29742
+BR-NL-000745,Brug KBR0136,NL115,Groningen,,waterway,,,,,,,,0,0,6.7011,53.28916
+BR-NL-000746,Spoorbrug De Poffert,NL115,,,waterway,,,,,,,,0,0,6.46975,53.22046
+BR-NL-000747,Fietsbrug Wetsingerzijl,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.50542,53.2957
+BR-NL-000748,Wetsingerzijlbrug,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.5057,53.29565
+BR-NL-000749,Nieuwbrug,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.47385,53.23023
+BR-NL-000750,Grijpskerstertil,NL115,Westerkwartier,,waterway,,,,,,,,0,0,6.32599,53.25074
+BR-NL-000751,Domiestilje,NL115,Het Hogeland,,waterway,,,,,,,,0,0,6.3303,53.35695
+BR-NL-000752,Blinkbrug,NL115,Het Hogeland,,waterway,,,,,,,,5,0,6.67624,53.40577
+BR-NL-000753,Brug-Langszij,NL115,Groningen,,waterway,,,,,,,,8,0,6.61102,53.22875
+BR-NL-000754,Oosterhogebrug,NL115,Groningen,,waterway,,,,,,,,4,0,6.59796,53.22579
+BR-NL-000755,Waardbrug,NL115,Groningen,,waterway,,,,,,,,4,0,6.61974,53.23064
+BR-NL-000756,Ruischerbrug,NL115,Groningen,,waterway,,,,,,,,0,0,6.63388,53.23364
+BR-NL-000757,Brug Tersluis,NL115,Groningen,,waterway,,,,,,,,0,0,6.66162,53.23299
+BR-NL-000758,Brug KBR0366,NL115,Groningen,,waterway,,,,,,,,2,0,6.60942,53.22842
+BR-NL-000759,Koningswegbrug,NL115,Groningen,,waterway,,,,,,,,3,0,6.60972,53.22849
+BR-NL-000760,Lewenborgviaduct,NL115,Groningen,,waterway,,,,,,,,8,0,6.61043,53.22863
+BR-NL-008004,Fietsbrug oostzijde Gerrit Krolbrug,NL115,Groningen,,waterway,,,,,,35.0,,7,0,6.57849,53.23601
+BR-NL-008005,Noordbroeksterbrug,NL115,Midden-Groningen,,waterway,,,,,,,,0,0,6.80877,53.16703
+BR-NL-008006,Slochterbrug,NL115,Midden-Groningen,,waterway,,,,,,,,1,0,6.78926,53.16803
+BR-NL-008007,Fietsbrug westzijde Gerrit Krolbrug,NL115,Groningen,,waterway,,,,,,35.0,,7,0,6.57807,53.23615
+BR-NL-008108,Mienscheerbrug,NL115,,,waterway,municipality,1972,,,,,,0,0,6.41549,53.19464
+BR-NL-008109,Muntingbrug,NL115,Groningen,28,waterway,,,,,,,,5,0,6.56343,53.20316

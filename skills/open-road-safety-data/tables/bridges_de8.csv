@@ -1,0 +1,800 @@
+bridge_id,name,nuts3,municipality,road,crosses,year_built,length_m,width_m,material,restriction,condition_mark,last_inspection,load_index,injury_crashes_100m,fatal_crashes_100m,crash_years,lon,lat
+BR-DE-019757,"B 103, UF Schmarler Bach/Brücke",DE803,Rostock,B103,,1960,3.5,32.0,reinforced concrete,,3.4,2019,III,1,0,6,12.06369,54.12981
+BR-DE-019758,"B 103, UF B 105, Schutower Kreuz/Rifa Südstadt (West)",DE803,Rostock,B103,B 105,2001,93.9,13.2,prestressed concrete,,2.4,2018,II,21,0,6,12.06483,54.10508
+BR-DE-019759,"B 103, UF Geh-/Radweg an der Warnowallee/Lütten-Klein Geh- und Radwegunterführung",DE803,"Rostock, Lütten-Klein",B103,G+R,2003,5.0,10.9,reinforced concrete,,1.9,2025,II,8,0,6,12.06126,54.13782
+BR-DE-019760,"B 103, ÜF B 105 u. K 10 (Warnowallee)/Brücke, Nordfahrbahn",DE803,"Rostock, Lütten-Klein",B105,B 103,2003,49.4,14.9,prestressed concrete,,2.4,2019,II,8,0,6,12.06296,54.13798
+BR-DE-019761,"A 19, AS Krummendorf/Bauwerk Nord",DE803,Krummendorf,,A 19,2002,56.2,11.9,prestressed concrete,,2.4,2020,I,1,0,6,12.11878,54.13797
+BR-DE-019762,"B 103, Kn. Evershagen,ÜF Stadtstraße/Brücke",DE803,Rostock,,B 103,2018,54.0,16.5,reinforced concrete,,2.5,2023,,1,0,6,12.06583,54.11691
+BR-DE-019763,"B 103, Kn. Evershagen, Radweg-Unterf. West/Radwegunterführung West",DE803,Rostock,B103,Radweg,2020,5.7,17.5,reinforced concrete,,2.4,2025,I,1,0,6,12.06576,54.11722
+BR-DE-019764,"A 19,UF Geh- und Radwegbrücke/Brücke",DE803,Krummendorf,A19,G+R,2003,6.6,25.7,reinforced concrete,,2.8,2020,II,4,0,6,12.11708,54.13926
+BR-DE-019765,"A 19, AS Rostock-Ost/Brücke Nordwest",DE803,Bentwisch,B105,A 19,1999,64.6,16.5,composite steel and concrete,,2.4,2023,II,0,0,6,12.18305,54.11012
+BR-DE-019766,"A 19, AS Rostock-Ost/Brücke Südost",DE803,Bentwisch,B105,A 19,2000,64.6,14.7,composite steel and concrete,,2.8,2023,II,2,0,6,12.18936,54.10712
+BR-DE-019767,"A 19, UF DB-AG + Gemeindestraße/Brücke, Rifa Berlin",DE803,Rostock,A19,G,2006,59.5,16.2,prestressed concrete,restriction for heavy traffic,2.8,2024,I,3,0,6,12.19396,54.10468
+BR-DE-019768,"A19-Ast, UF Radweg/Brücke",DE803,Rostock,A19,Radweg,1999,3.4,11.4,reinforced concrete,,1.5,2023,II,7,0,6,12.19068,54.10834
+BR-DE-019769,"A19-Ast, UF Radweg/Brücke",DE803,Rostock,A19,Radweg,1999,3.4,12.7,reinforced concrete,,1.6,2023,II,8,0,6,12.19036,54.10806
+BR-DE-019770,"A19-Ast, UF Radweg/Brücke",DE803,Rostock,A19,Radweg,1999,3.4,12.4,reinforced concrete,,1.2,2023,II,0,0,6,12.18654,54.10587
+BR-DE-019771,"A19-Ast, UF Radweg/Brücke",DE803,Rostock,A19,Radweg,1999,3.4,16.3,reinforced concrete,,1.1,2023,II,0,0,6,12.18605,54.10568
+BR-DE-019772,"B 103, ÜF AS Barnstorfer Ring/Brücke",DE803,Rostock,B103,B 103,2003,44.5,11.0,prestressed concrete,,2.4,2019,II,1,1,6,12.06729,54.08556
+BR-DE-019773,"B 103, ÜF Bonhoeffer Straße/Brücke",DE803,Rostock,,B 103,2003,46.6,11.0,prestressed concrete,,2.3,2019,,0,0,6,12.06557,54.09512
+BR-DE-019774,"B 103, ÜF Rad- und Gehweg/Rad- u. Gehwegbrücke",DE803,Rostock,,B 103,2003,49.6,3.0,prestressed concrete,,2.2,2019,,2,0,6,12.06783,54.08748
+BR-DE-019775,"A 19, AS Rostock-Süd/Rifa Berlin",DE803,Pastow,A19,B 110,1997,50.0,15.9,prestressed concrete,,2.3,2020,III,2,0,6,12.19618,54.08084
+BR-DE-019776,"B 104, Paulsdammbrücke/Brücke",DE804,Schwerin,B104,,1970,66.0,13.1,prestressed concrete,,2.9,2021,II,1,0,6,11.45066,53.67827
+BR-DE-019777,"B 106, UF Geh- und Radweg/Brücke",DE804,Schwerin,B106,G+R,1997,4.6,32.0,reinforced concrete,,2.2,2020,II,0,0,6,11.36059,53.63327
+BR-DE-019778,"B 104, ÜF L03/Brücke",DE804,Schwerin,L1003,B 104,2006,30.0,12.2,steel,restriction for heavy traffic,2.4,2023,I,3,0,6,11.35834,53.664
+BR-DE-019779,"B 104, UF Koppelgraben/Brücke",DE804,Schwerin,B104,,2007,64.0,11.5,prestressed concrete,restriction for heavy traffic,2.5,2024,I,0,0,6,11.36659,53.66566
+BR-DE-019780,"B 104, UF Wirtschaftsweg/Brücke",DE804,Schwerin,B104,WiWeg.,2006,9.2,11.5,reinforced concrete,restriction for heavy traffic,2.2,2023,I,0,0,6,11.38695,53.67735
+BR-DE-019781,"B 104, UF Wirtschaftsweg/Brücke, RiFa Lankow",DE804,Schwerin,B104,WiWeg.,2006,9.2,10.4,reinforced concrete,,2.2,2023,I,0,0,6,11.35099,53.65516
+BR-DE-019782,"B 106, UF Herrengraben/Brücke, RiFa Lankow",DE804,Schwerin,B106,,1982,11.2,16.5,prestressed concrete,,2.3,2024,II,1,0,6,11.38954,53.60463
+BR-DE-019783,"B 106, UF Gleis DB AG/Brücke, RiFa Dreesch (1. BA)",DE804,Schwerin,B106,G,1996,31.1,12.4,prestressed concrete,,2.4,2019,II,2,0,6,11.38448,53.60793
+BR-DE-019784,"B 106, UF Rogahner Straße/Brücke, RiFa Lankow (Nordseite)",DE804,Schwerin,B106,G,1992,96.0,12.3,prestressed concrete,,3.0,2024,III,8,0,6,11.38229,53.60899
+BR-DE-019785,"B 106, UBW Sieben-Seen-Center/UBW (Block 18-21), Block 21 mit Pumpenraum",DE804,Schwerin,,B 106,1998,21.5,11.5,reinforced concrete,,2.7,2021,,6,0,6,11.39364,53.60127
+BR-DE-019786,"B 106, UF L 042/Brücke, RiFa Lankow, Schweinekurve",DE804,Schwerin,B106,L 1042,1994,59.0,12.5,prestressed concrete,,2.8,2023,III,2,0,6,11.36217,53.6257
+BR-DE-019787,"B 106, UF L 042/Brücke, RiFa Görries, Schweinekurve",DE804,Schwerin,B106,L 1042,1994,59.0,12.4,prestressed concrete,,2.8,2023,III,2,0,6,11.36217,53.6257
+BR-DE-019788,"B 106, UF Herrengraben/Brücke, RiFa Großer Dreesch",DE804,Schwerin,B106,,1995,11.4,12.4,reinforced concrete,,2.3,2024,II,1,0,6,11.38954,53.60463
+BR-DE-019789,"B 106, UF Rogahner Straße/Brücke, RiFa Dreesch (Süd)",DE804,Schwerin,B106,G,1992,100.6,11.9,prestressed concrete,,3.0,2024,III,8,0,6,11.38229,53.60899
+BR-DE-019790,"B 104, ÜF Geh- und Radweg/Radwegbrücke",DE804,Schwerin,,B 104,2006,28.2,3.1,composite steel and concrete,,2.2,2023,,0,0,6,11.35584,53.66132
+BR-DE-019791,"B 106, ÜF GFK-Brücke/Geh- und Radwegbrücke",DE804,Schwerin,,B 106,2003,45.0,2.5,other,,2.4,2019,,0,0,6,11.3514,53.64011
+BR-DE-019792,"B 321, UF Panzerweg (Nord)/Brücke, RiFa Lankow",DE804,Schwerin,B321,WiWeg.,1992,12.8,12.3,reinforced concrete,,2.8,2020,II,0,0,6,11.42213,53.59507
+BR-DE-019793,"B 321, Brücke Waldfriedhof/Brücke, RiFa Lankow (Überbau II)",DE804,Schwerin,B321,G,1992,12.2,15.2,reinforced concrete,,2.4,2020,II,1,0,6,11.41527,53.59387
+BR-DE-019794,"B 321, UF Störkanal/Brücke, Südseite",DE804,Raben Steinfeld,B321,B 321 (Ast),1999,68.4,11.0,prestressed concrete,,2.3,2023,III,1,0,6,11.49239,53.59564
+BR-DE-019795,"B 321, UF Störkanal/Brücke, Nordseite",DE804,Raben Steinfeld,B321,B 321 (Ast),2001,68.4,13.5,prestressed concrete,,2.3,2023,III,1,0,6,11.49239,53.59564
+BR-DE-019796,"B 321, ÜF Consrader Weg/Brücke",DE804,Schwerin,,B 321,2021,22.7,8.8,reinforced concrete,,1.4,2021,I,0,0,6,11.48086,53.59804
+BR-DE-019797,"B 321, UF Panzerweg (Süd)/Brücke, RiFa Dreesch",DE804,Schwerin,B321,WiWeg.,1991,12.8,11.6,reinforced concrete,,2.5,2020,II,0,0,6,11.42213,53.59507
+BR-DE-019798,"B 321, Brücke Waldfriedhof/Brücke, RiFa Dreesch (Überbau I)",DE804,Schwerin,B321,G,1991,12.2,11.1,reinforced concrete,,2.0,2020,II,1,0,6,11.41527,53.59387
+BR-DE-019799,"B 106, UBW Krebsförden/UBW (Block 10-15), Block 11 mit Pumpenraum",DE804,Schwerin,B321,B 106,1997,19.9,67.2,reinforced concrete,,2.5,2020,II,8,0,6,11.40486,53.59274
+BR-DE-019800,"B 194, Meyenkrebsbrücke/Brücke",DE80J,Demmin,B194,,1955,57.2,12.7,steel,,2.5,2021,II,0,0,6,13.02709,53.91678
+BR-DE-019801,"B 110, UF Promenade/Brücke",DE80J,Demmin,B110,Gehweg,1830,6.3,13.8,reinforced concrete,,2.4,2020,II,3,0,6,13.0389,53.90674
+BR-DE-019802,"B 110, Kahldenbrücke/Festes Brückenbauteil (Südwestseite)",DE80J,Demmin,B110,,2000,15.5,13.3,steel,,2.5,2022,II,4,0,6,13.02849,53.90719
+BR-DE-019803,"B 194, UF DB AG/",DE80J,Waldberg,B194,,2006,13.1,13.2,reinforced concrete,restriction for heavy traffic,2.7,2023,I,0,0,6,13.04823,53.92617
+BR-DE-019804,"B 194, UF Tollense/Brücke",DE80J,Demmin,B194,,1996,30.0,13.5,reinforced concrete,,2.0,2022,II,2,0,6,13.04208,53.89945
+BR-DE-019805,"A 20, ÜF Gemeindestraße nach Bartow/Brücke",DE80J,Bartow,,A 20,2004,38.2,10.0,prestressed concrete,,2.0,2021,I,1,0,6,13.32458,53.82289
+BR-DE-019806,"A 20, ÜF Gemeindestraße nach Bartow/Brücke",DE80J,Bartow,,A 20,2004,41.6,4.5,prestressed concrete,restriction for heavy traffic,1.7,2021,IV,2,0,6,13.32288,53.81458
+BR-DE-019807,"B 104, UF Ostpeene/Brücke",DE80J,Malchin,B104,,1997,15.8,19.0,reinforced concrete,,2.0,2020,II,2,0,6,12.76858,53.74079
+BR-DE-019808,"B 104, UF Dahmer Kanal/Brücke",DE80J,Malchin,B104,,1994,20.0,14.8,prestressed concrete,,2.4,2024,II,0,0,6,12.74459,53.74792
+BR-DE-019809,"A 20, AS Anklam/Brücke",DE80J,Klempenow,B199,A 20,2004,42.8,11.5,prestressed concrete,,2.8,2021,II,0,0,6,13.3229,53.79378
+BR-DE-019810,"A 20, UF GM-Straße Klempenow-Breest/Rifa Lübeck",DE80J,Klempenow,A20,G,2004,13.0,14.4,reinforced concrete,,2.2,2021,I,0,0,6,13.32455,53.78892
+BR-DE-019811,"A 20, Talbrücke Großer Landgraben/Rifa Lübeck",DE80J,Klempenow,A20,,2006,530.0,14.4,prestressed concrete,,2.5,2021,I,0,0,6,13.32575,53.78582
+BR-DE-019812,"A 20, ÜF K 40 MSE/Brücke",DE80J,Bittersberg,K40,A 20,2004,39.4,10.0,prestressed concrete,,2.3,2021,I,0,0,6,13.33071,53.76917
+BR-DE-019813,"A 20, ÜF Gemeindetraße Wodargscher Forst/Brücke",DE80J,Wodarg,,A 20,2004,41.6,6.0,prestressed concrete,restriction for heavy traffic,2.5,2021,IV,0,0,6,13.33397,53.74829
+BR-DE-019814,"A 20, AS Altentreptow/Brücke",DE80J,Werder,L273,A 20,2005,41.5,11.5,prestressed concrete,,2.3,2021,I,1,0,6,13.32949,53.70978
+BR-DE-019815,"A 20, ÜF K 40 MSE/Brücke",DE80J,Grischow,K40,A 20,2004,39.3,10.0,prestressed concrete,,2.3,2021,I,1,0,6,13.32558,53.69617
+BR-DE-019816,"A 20, UF Amphibiendurchlass/Brücke",DE80J,Wodarg,A20,,2005,2.8,31.1,reinforced concrete,,1.2,2021,II,1,0,6,13.33447,53.73432
+BR-DE-019817,B 194; UF Kleine Peene/Brücke,DE80J,Kittendorf,B194,,2006,4.0,17.8,reinforced concrete,restriction for heavy traffic,1.3,2023,I,1,0,6,12.90236,53.62109
+BR-DE-019818,"A 20, UF GM-Straße Grischow-Grischow Unterstriet/RF Lübeck",DE80J,Grischow,A20,G,2005,6.2,14.4,reinforced concrete,restriction for heavy traffic,2.2,2021,II,0,0,6,13.32948,53.68364
+BR-DE-019819,"A 20, UF Tuchmachergraben/RF Lübeck",DE80J,Grischow,A20,Forstw.,2005,30.7,14.4,prestressed concrete,,2.2,2021,II,0,0,6,13.33049,53.68224
+BR-DE-019820,"A 20, AS Neubrandenburg-Nord/Brücke",DE80J,Brunn,L28,A 20,2002,44.8,11.5,prestressed concrete,,2.2,2019,I,0,0,6,13.35531,53.6618
+BR-DE-019821,"A 20, ÜF K 73 MSE/Brücke",DE80J,Rossow,K73,A 20,2001,41.5,10.0,prestressed concrete,,2.4,2019,I,0,0,6,13.36638,53.65199
+BR-DE-019822,"A 20, ÜF K 119 MSE/Brücke",DE80J,Rossow,K119,A 20,2001,41.6,10.0,prestressed concrete,,2.3,2019,I,0,0,6,13.3695,53.63779
+BR-DE-019823,"A 20, UF Bahnstrecke und Gemeindestraße/RiFa Lübeck",DE80J,Glocksin,A20,G,2002,25.4,14.1,prestressed concrete,,2.2,2019,II,2,0,6,13.36985,53.61425
+BR-DE-019824,"A 20, Talbrücke über einen Graben/Rifa Stettin (Westseite)",DE80J,Glocksin,A20,,2002,62.7,14.0,prestressed concrete,,2.5,2019,II,1,0,6,13.37118,53.6107
+BR-DE-019825,"A 20, UF eines Graben/Brücke, Rifa Lübeck",DE80J,Neuenkirchen,A20,,2002,63.5,14.0,prestressed concrete,,2.7,2019,II,0,0,6,13.37374,53.60587
+BR-DE-019826,"A 20, ÜF K 74 MSE/Brücke",DE80J,Neuenkirchen,K74,A 20,2001,43.9,10.0,prestressed concrete,,2.2,2019,I,2,0,6,13.37554,53.60358
+BR-DE-019827,"A 20, Talbrücke Kleiner Landgraben/Rifa Lübeck",DE80J,Brunn,A20,,2005,309.6,13.7,prestressed concrete,,2.4,2021,I,1,0,6,13.33395,53.67815
+BR-DE-019828,"A 20, UF GM-Str. Brunn-Ganzkow/Rifa Lübeck",DE80J,Ganzkow,A20,G,2005,21.2,14.4,prestressed concrete,restriction for heavy traffic,2.4,2021,II,0,0,6,13.34226,53.67122
+BR-DE-019829,"B 197, UF Landgraben/Brücke",DE80J,Kavelpaß,B197,,2005,16.5,13.0,prestressed concrete,restriction for heavy traffic,1.3,2022,I,0,0,6,13.57004,53.69655
+BR-DE-019830,"A 19, ÜF Gemeindestraße/Brücke",DE80J,Alt Schwerin,,A 19,1978,53.2,9.5,prestressed concrete,,2.9,2023,III,2,0,6,12.36286,53.51258
+BR-DE-019831,"A 19, UF Gemeindestraße/Brücke",DE80J,Drewitz,A19,WiWeg.,1978,11.2,32.2,reinforced concrete,,2.9,2023,II,1,0,6,12.34223,53.58445
+BR-DE-019832,"B 192, UF Graben/Brücke",DE80J,Alt Schwerin,B192,,1992,2.5,12.4,steel,,1.3,2020,II,0,0,6,12.36407,53.50688
+BR-DE-019833,"B 192, UF Müritz-Elde-Wasserstraße/",DE80J,Eldenburg,B192,,1997,25.2,15.1,prestressed concrete,,2.0,2020,II,0,0,6,12.63397,53.50641
+BR-DE-019834,"B 192, UF DB AG - Südzug/",DE80J,Waren,B192,,1973,55.8,12.5,prestressed concrete,,2.9,2024,I,4,0,6,12.69431,53.51458
+BR-DE-019835,"B 192, UF Bäke unter Moorbrücke/",DE80J,Waren,B192,,2006,3.6,21.0,steel,,1.7,2022,I,6,0,6,12.6878,53.51556
+BR-DE-019836,"B 108, UF DB AG/Brücke",DE80J,Waren,B108,,2012,88.0,11.5,steel,restriction for heavy traffic,2.4,2024,I,0,0,6,12.674,53.52669
+BR-DE-019837,"B 194, UF Graben/Brücke",DE80J,Varchentin,B194,,2001,2.9,20.0,steel,,1.4,2024,II,0,0,6,12.86256,53.5665
+BR-DE-019838,"B 192, UF Krummenfurtbach/Brücke",DE80J,Penzlin,B192,,1969,11.0,11.6,prestressed concrete,,1.8,2023,II,0,0,6,13.02972,53.51483
+BR-DE-019839,"B 192, UF Boitinbach/",DE80J,Penzlin,B192,,2002,140.0,11.5,prestressed concrete,,1.4,2019,II,0,0,6,13.07222,53.5043
+BR-DE-019840,"B 192, UF Krummenfurtbach/Brücke",DE80J,Marihn,B192,,2006,7.5,19.8,reinforced concrete,restriction for heavy traffic,1.5,2023,I,0,0,6,13.00696,53.51982
+BR-DE-019841,"B 192, UF Krummenfurtbach/Brücke",DE80J,Penzlin,B192,,1984,10.0,14.8,prestressed concrete,,1.3,2023,II,1,0,6,13.04628,53.50971
+BR-DE-019842,"B 104, UF Malliner Wasser/Brücke",DE80J,Weitin,B104,,1992,8.0,45.3,reinforced concrete,,1.2,2024,II,0,0,6,13.18649,53.57157
+BR-DE-019843,"B 104, UF DB AG/",DE80J,Weitin,B104,,1992,12.9,13.2,reinforced concrete,,2.0,2021,II,0,0,6,13.18526,53.57203
+BR-DE-019844,"B 104, UF Oberbach/Brücke",DE80J,Neubrandenburg,B104,,1972,7.5,25.8,prestressed concrete,,2.8,2020,II,13,0,6,13.25284,53.55694
+BR-DE-019845,"B 104, UF Ölmühlenbach/Brücke Überbau Süd",DE80J,Neubrandenburg,B104,,1997,5.2,13.9,reinforced concrete,,1.9,2023,II,2,0,6,13.23906,53.5576
+BR-DE-019846,"B 104, UF Stadtstraße/nördlicher Überbau (RF Nbg.)",DE80J,Neubrandenburg,B104,Straße,2012,21.5,12.7,prestressed concrete,restriction for heavy traffic,2.0,2023,I,12,0,6,13.29151,53.55717
+BR-DE-019847,"B 104, UF Lindebach/",DE80J,Neubrandenburg,B104,,2012,6.4,25.2,reinforced concrete,restriction for heavy traffic,2.0,2023,I,6,0,6,13.25415,53.55589
+BR-DE-019848,"B 104 - UF DB AG, Gemeindestraßen/RiFB Güstrow",DE80J,Neubrandenburg,B104,G,2014,82.8,13.5,prestressed concrete,,2.3,2021,I,2,0,6,13.28024,53.55775
+BR-DE-019849,"B 104, UF Moorstrecke und Lindebach/UF Lindebach",DE80J,Neubrandenburg,B104,,2016,5.8,20.0,reinforced concrete,,1.3,2021,I,5,0,6,13.26074,53.55338
+BR-DE-019850,"B 96n, UF 2. Steepenweg/",DE80J,Neubrandenburg,B96,G,2018,9.4,11.6,reinforced concrete,,1.8,2024,I,0,0,6,13.2703,53.5372
+BR-DE-019851,"B 96n, UF Bergstraße/",DE80J,Neubrandenburg,B96,G,2018,15.7,11.6,reinforced concrete,,1.8,2024,I,3,0,6,13.27348,53.54188
+BR-DE-019852,"B 96n, UF Weg am Hang/",DE80J,Neubrandenburg,B96,G,2018,16.0,11.6,composite steel and concrete,,2.0,2024,I,0,0,6,13.27561,53.54997
+BR-DE-019853,"B 96n, UF Linde und Radweg/",DE80J,Neubrandenburg,B96,Radweg,2018,17.7,11.6,reinforced concrete,,1.8,2024,I,0,0,6,13.27885,53.5542
+BR-DE-019854,"B 96n, UF DB AG und 2 Gemeindestraßen/",DE80J,Neubrandenburg,B96,G,2017,37.8,11.6,composite steel and concrete,,1.3,2024,I,1,0,6,13.28154,53.55551
+BR-DE-019855,B 104 - UF Lindebach/Brücke stadtauswärts,DE80J,Neubrandenburg,B104,,2019,5.9,19.1,reinforced concrete,,1.5,2024,I,7,0,6,13.26205,53.55298
+BR-DE-019856,"B 197, UF Graben/Brücke",DE80J,Sponholz,B197,,1973,10.0,13.0,prestressed concrete,,1.2,2022,II,1,0,6,13.37499,53.56628
+BR-DE-019857,"A 20, Datzequerung/RiFa Lübeck",DE80J,Glienke,A20,G,2000,91.7,14.2,prestressed concrete,,2.2,2023,III,0,0,6,13.40216,53.59001
+BR-DE-019858,"A 20, Datzequerung, BW 02/RiFa Lübeck",DE80J,Glienke,A20,G,2000,61.7,14.2,prestressed concrete,,2.4,2023,III,0,0,6,13.40752,53.58839
+BR-DE-019859,"A 20, ÜF Gemeindestraße nach Friedland/Brücke",DE80J,Warlin,,A 20,2002,44.7,6.0,prestressed concrete,,2.4,2019,IV,1,0,6,13.416,53.58444
+BR-DE-019860,"A 20, AS Neubrandenburg-Ost (B197)/Überbau Nord",DE80J,Warlin,B197,A 20,2001,42.6,20.5,prestressed concrete,,2.4,2019,II,2,0,6,13.41912,53.58266
+BR-DE-019861,"A 20, ÜF Gemeindestraße von Glienke nach Rühlow/Brücke",DE80J,Glienke,,A 20,2001,41.6,4.5,prestressed concrete,,2.0,2019,IV,0,0,6,13.43144,53.57813
+BR-DE-019862,"A 20, UF Wildwechsel Nr.: 3/Rifa Lübeck",DE80J,Liepen,A20,,2002,26.7,14.0,prestressed concrete,,2.2,2019,III,1,0,6,13.44977,53.57438
+BR-DE-019863,"A 20, ÜF GVS von Liepen nach Rühlow/Überführung einer GVS",DE80J,Liepen,,A 20,2002,43.2,10.0,prestressed concrete,,2.3,2019,I,0,0,6,13.46179,53.57025
+BR-DE-019864,"B 197, UF Graben/Brücke",DE80J,Warlin,B197,,2000,3.0,17.1,steel,,1.4,2022,II,0,0,6,13.39672,53.57327
+BR-DE-019865,"A 20, ÜF Gemeindestraße von Liepen nach Kublank/Überführung Gemeindestraße",DE80J,Kublank,,A 20,2001,40.2,4.5,prestressed concrete,,2.3,2019,IV,0,0,6,13.49021,53.56354
+BR-DE-019866,"A 20, WiWechsel Nr. 5/Brücke",DE80J,Kublank,,A 20,2002,33.0,50.0,reinforced concrete,,1.2,2019,,1,0,6,13.49683,53.56282
+BR-DE-019867,"A 20, ÜF GVS von Friedrichshof nach Kublank/Überführung einer GVS",DE80J,Kublank,,A 20,2002,42.6,10.0,prestressed concrete,,2.5,2019,I,2,0,6,13.5154,53.55941
+BR-DE-019868,"A 20, ÜF GVS von Golm zur K 107 MSE/Überführung einer GVS",DE80J,Golm,,A 20,2002,40.6,10.0,prestressed concrete,,2.3,2019,I,2,0,6,13.54481,53.55348
+BR-DE-019869,"A 20, UF Wildwechsel Nr.: 6/RiFa Stettin - Lübeck",DE80J,Golm,A20,,2002,26.7,14.4,prestressed concrete,,2.4,2019,III,1,0,6,13.55592,53.55099
+BR-DE-019870,"A 20, AS Friedland/Brücke",DE80J,Groß Miltzow,L281,A 20,2002,48.0,11.5,prestressed concrete,,2.4,2019,I,1,0,6,13.56763,53.54827
+BR-DE-019871,"A 20, ÜF Zufahrt T&R ""Brohmer Berge""/Brücke",DE80J,Lindow,A20,A 20,2002,45.5,11.5,prestressed concrete,,2.2,2019,III,0,0,6,13.59888,53.55025
+BR-DE-019872,"A 20, ÜF K 110 MSE/Brücke",DE80J,Lindow,K110,A 20,2008,42.4,10.0,prestressed concrete,,2.5,2019,I,0,0,6,13.60591,53.5516
+BR-DE-019873,"A 20, UF Gemeindestraße/Rifa Lübeck",DE80J,Voigtsdorf,A20,G,2002,6.5,14.2,reinforced concrete,,1.8,2019,II,1,0,6,13.63787,53.55398
+BR-DE-019874,"A 20, ÜF GM-Straße von Vogtsdorf-Klein Daberkow/Brücke",DE80J,Klein Daberkow,,A 20,2002,43.4,4.5,prestressed concrete,,1.9,2019,IV,0,0,6,13.65478,53.5528
+BR-DE-019875,"A 20, Moorbrücke Schönhausen/Rifa Lübeck",DE80J,Klein Daberkow,A20,WiWeg.,2002,111.7,14.4,prestressed concrete,,2.7,2019,II,0,0,6,13.65882,53.55228
+BR-DE-019876,"A 20, AS Strasburg (L282)/Brücke",DE80J,Schönhausen,L282,A 20,2001,50.5,12.2,prestressed concrete,,2.4,2019,I,1,1,6,13.7055,53.5446
+BR-DE-019877,"A 20, ÜF K 108 MSE/Brücke",DE80J,Klein Daberkow,K108,A 20,2002,44.3,10.0,prestressed concrete,,2.5,2019,I,0,0,6,13.68354,53.54779
+BR-DE-019878,"A 19, AS Malchow/RF-Berlin",DE80J,Malchow,A19,B 192,2000,46.8,16.0,prestressed concrete,,2.7,2023,III,1,0,6,12.38249,53.49518
+BR-DE-019879,"A 19, UF der L 206/Rifa Berlin",DE80J,Kogel,A19,L 206,2002,18.8,15.2,reinforced concrete,,2.7,2024,II,1,0,6,12.43072,53.41892
+BR-DE-019880,"A 19, UF Gemeindesstraße/Brücke",DE80J,Lenz,A19,G,1978,15.5,34.0,reinforced concrete,,3.1,2024,II,0,0,6,12.38043,53.46995
+BR-DE-019881,"A 19, Brücke Petersdorfer See/Richtungsfahrbahn Berlin",DE80J,Petersdorf,A19,waterway,2018,264.0,15.8,composite steel and concrete,,2.2,2023,I,0,0,6,12.38247,53.46211
+BR-DE-019882,"A 19, AS Waren/Brücke",DE80J,Petersdorf,B192,A 19,2016,49.0,13.3,prestressed concrete,,2.4,2023,I,0,0,6,12.38559,53.45681
+BR-DE-019883,"A 19, ÜF Gemeindestraße von Satow nach Grüssow/Brücke",DE80J,Grüssow,,A 19,1978,51.2,6.5,prestressed concrete,,2.7,2024,IV,0,0,6,12.41295,53.43645
+BR-DE-019884,"B 193, UF DB AG/",DE80J,Adamsdorf,B193,,2010,23.5,13.3,prestressed concrete,,2.0,2021,I,1,0,6,13.04185,53.41093
+BR-DE-019885,"B 96,UF Graben/Radwegbrücke 2/Überbau Holz Achse 10-40",DE80J,Weisdin,,,2011,31.8,2.5,reinforced concrete,,1.8,2022,,0,0,6,13.10345,53.3988
+BR-DE-019886,"B 96, UF Nonnenbach/Brücke",DE80J,Usadel,B96,,1978,2.0,61.7,steel,,2.0,2020,II,0,0,6,13.18663,53.45182
+BR-DE-019887,"A 19, UF Elde und K11 MSE/Brücke, Rifa Rostock",DE80J,Zepkow,A19,K 11,1978,17.2,14.3,prestressed concrete,,3.5,2024,V,2,0,6,12.47629,53.30719
+BR-DE-019888,"A 19, ÜF Gemeindestraße v. Finken nach Bütow/Brücke",DE80J,Bütow,,A 19,1978,51.2,6.5,prestressed concrete,,2.9,2024,IV,1,0,6,12.47331,53.34681
+BR-DE-019889,"A 19, AS Röbel/Brücke",DE80J,Leizen,B198,A 19,2013,44.0,13.4,prestressed concrete,restriction for heavy traffic,2.4,2024,I,0,0,6,12.4678,53.36758
+BR-DE-019890,"B 198, UF Müritzarm/Brücke",DE80J,Vipperow,B198,,1958,13.4,11.2,reinforced concrete,,2.4,2020,II,0,0,6,12.69456,53.32429
+BR-DE-019891,"B 198, UF Radweg/Brücke",DE80J,Vietzen,B198,Radweg,1981,19.2,10.5,prestressed concrete,,2.7,2020,II,0,0,6,12.72517,53.31761
+BR-DE-019892,"B 198, UF Müritz-Havel-Wasserstraße/Brücke",DE80J,Vietzen,B198,,2009,31.0,13.2,prestressed concrete,,2.0,2020,I,1,0,6,12.71381,53.31805
+BR-DE-019893,"B 96, UF Floßgraben/",DE80J,Neustrelitz,B96,,1996,8.7,11.5,reinforced concrete,,2.6,2024,II,0,0,6,13.10303,53.30858
+BR-DE-019894,"B 96, UF DB AG/",DE80J,Weisdin,B96,,1995,57.2,14.8,prestressed concrete,,2.4,2024,II,3,0,6,13.09076,53.38673
+BR-DE-019895,"B 96, UF B 198/Brücke",DE80J,Neustrelitz,B96,B 198,2002,27.0,11.5,prestressed concrete,,2.2,2019,II,4,0,6,13.10213,53.34559
+BR-DE-019896,"B 96, UF MST 16 (Fürstenberger Straße)/Brücke",DE80J,Neustrelitz,B96,K 16,2004,21.0,11.5,prestressed concrete,,1.5,2021,II,1,0,6,13.10952,53.33031
+BR-DE-019897,"B 198, UF DB AG/Brücke",DE80J,Klein Trebbow,B198,Forstw.,2006,42.4,13.2,prestressed concrete,,1.7,2022,I,1,0,6,13.09152,53.30086
+BR-DE-019898,"B 96, UF Stendlitz/Brücke",DE80J,Neustrelitz,B96,,2004,2.3,21.6,steel,,1.2,2021,II,0,0,6,13.10887,53.32853
+BR-DE-019899,"B 96, UF Gräben/Brücke",DE80J,Neustrelitz,B96,,2004,8.0,27.5,reinforced concrete,restriction for heavy traffic,1.3,2021,I,0,0,6,13.10581,53.32566
+BR-DE-019900,"B 96, UF Bahnstrecke/",DE80J,Neustrelitz,B96,,1990,15.2,13.6,prestressed concrete,,2.0,2022,II,0,0,6,13.09139,53.36524
+BR-DE-019901,"B 96, UF DB AG/",DE80J,Neustrelitz,B96,,1993,181.5,16.2,prestressed concrete,,1.9,2022,II,0,0,6,13.08649,53.37155
+BR-DE-019902,"B 96, UF B 96 (Knoten Nord)/Brücke",DE80J,Neustrelitz,B96,B 96,1994,36.5,16.8,prestressed concrete,,2.0,2022,II,2,0,6,13.07933,53.37449
+BR-DE-019903,"B 96,UF Graben/Radwegbrücke 1/Radwegbrücke",DE80J,Weisdin,,,2011,39.7,2.5,reinforced concrete,,2.3,2022,,1,0,6,13.09858,53.39312
+BR-DE-019904,"B 198, UF Graben (Radwegbrücke)/Brücke",DE80J,Carpin,,,2009,13.8,2.8,reinforced concrete,,2.0,2021,,0,0,6,13.21178,53.36384
+BR-DE-019905,"A 19, ÜF K12 MSE/Brücke",DE80J,Below,K12,A 19,1978,53.2,9.5,prestressed concrete,,3.3,2024,III,1,0,6,12.45481,53.27088
+BR-DE-019906,"B 198, UF Alte-Müritz-Havel-Wasserstraße/Brücke",DE80J,Mirow,B198,,2003,28.7,12.2,prestressed concrete,,1.5,2020,II,0,0,6,12.80792,53.2719
+BR-DE-019907,"B 122, UF Mühlenbach/Brücke",DE80J,Canow,B122,,2000,36.0,10.5,prestressed concrete,,1.5,2023,II,0,0,6,12.90236,53.1993
+BR-DE-019908,"B 122, Holzbrücke/Brücke",DE80J,Canow,,,2000,25.2,4.5,steel,,1.9,2023,,0,0,6,12.90234,53.1993
+BR-DE-019909,"B 105, UF Wallbach/Brücke",DE80K,Gelbensande,B105,,1992,5.5,15.4,steel,,2.2,2022,II,0,0,6,12.32448,54.20665
+BR-DE-019910,"B 105, UF Althöfer Bach/Brücke",DE80K,Bad Doberan,B105,,1999,2.8,14.0,reinforced concrete,,1.9,2022,II,3,0,6,11.90979,54.10402
+BR-DE-019911,"B 105, UF Stegebach/Brücke",DE80K,Bargeshagen,B105,,2008,7.2,13.2,reinforced concrete,,2.2,2019,I,1,0,6,11.94683,54.1059
+BR-DE-019912,"B 105, UF Peezer Bach/Brücke",DE80K,Mönchhagen,B105,,1992,5.1,18.8,steel,,2.3,2022,II,5,0,6,12.22642,54.14654
+BR-DE-019913,"B 105, ÜF Gemeindestraße (ehem. K 42)/Brücke",DE80K,Bentwisch,,B 105,2000,56.0,16.0,composite steel and concrete,,2.9,2023,,0,0,6,12.1938,54.112
+BR-DE-019914,"B 105, ÜF Wirtschaftsweg/Brücke",DE80K,Bentwisch,,B 105,2000,30.0,6.0,composite steel and concrete,,2.5,2023,,1,0,6,12.2061,54.12607
+BR-DE-019915,"B 105, ÜF Radweg/Radwegbrücke",DE80K,Bentwisch,,B 105,2000,30.0,2.7,composite steel and concrete,restriction for heavy traffic,2.8,2023,,0,0,6,12.19706,54.11701
+BR-DE-019916,"B 105, UF Hellbach/Brücke",DE80K,Jörnstorf,B105,,1995,4.3,12.8,reinforced concrete,,1.9,2018,II,1,0,6,11.71214,54.04534
+BR-DE-019917,"B 105, UF Panzower Bach/Brücke",DE80K,Neubukow,B105,,1952,5.7,9.7,reinforced concrete,,2.8,2023,II,6,0,6,11.66889,54.02981
+BR-DE-019918,"B 105, UF Stadtgraben/Brücke",DE80K,Kröpelin,B105,,1995,8.8,13.2,reinforced concrete,,2.2,2025,II,0,0,6,11.8029,54.07572
+BR-DE-019919,"B 105, ÜF Wirtschaftsweg/Brücke",DE80K,Kröpelin,,B 105,1995,30.5,10.5,prestressed concrete,,2.5,2019,,0,0,6,11.79807,54.07724
+BR-DE-019920,"B 105, UF L 11/Brücke",DE80K,Kröpelin,B105,L 11,1995,16.3,18.8,prestressed concrete,,2.3,2019,II,4,0,6,11.78804,54.07687
+BR-DE-019921,"B 105, ÜF Gemeindestraße/Brücke",DE80K,Kröpelin,,B 105,1995,53.0,9.5,prestressed concrete,,2.4,2019,,4,0,6,11.78808,54.07681
+BR-DE-019922,"A 20, ÜF der L131/Brücke",DE80K,Groß Bölkow,L131,A 20,2000,42.8,10.5,prestressed concrete,,2.2,2023,I,0,0,6,11.99528,54.00036
+BR-DE-019923,"A 20, AS Bad Doberan/Brücke",DE80K,Ziesendorf,L13,A 20,2000,41.7,12.2,prestressed concrete,,2.3,2023,I,1,0,6,12.02441,54.00713
+BR-DE-019924,"A 20, AS Rostock-West (B103n)/Rifa A20 (West)",DE80K,Buchholz Heide,A20,A 20,2000,40.9,10.6,prestressed concrete,,2.3,2022,III,1,0,6,12.05976,54.01773
+BR-DE-019925,"A20, ÜF L 132/Brücke",DE80K,Niendorf - Buchholz,L132,A 20,2000,42.4,13.2,prestressed concrete,,2.7,2023,I,2,0,6,12.07128,54.01922
+BR-DE-019926,"A 20, AS Rostock-Südstadt/Brücke im Zuge der Gemeindestraße Pölchow-Niendorf",DE80K,Ziesendorf,L132,A 20,2000,41.8,13.2,prestressed concrete,,2.7,2023,I,2,0,6,12.09604,54.02057
+BR-DE-019927,"A 20, ÜF Gemeindestraße nach Papendorf/Brücke i. Z. des Gemeindestraße von Pölchow - Papend",DE80K,Pölchow,,A 20,2000,57.0,4.5,prestressed concrete,,2.3,2023,IV,1,0,6,12.1141,54.02137
+BR-DE-019928,"A 20, Talbrücke über die Warnow/Überbau Nord RIFA Lübeck",DE80K,Papendorf,A20,G,2000,929.6,13.8,prestressed concrete,,2.4,2023,III,3,0,6,12.13273,54.02058
+BR-DE-019929,"A 20, ÜF der Gemeindestraße von Damm nach Niex/Brücke",DE80K,Niex,,A 20,2000,40.0,10.0,prestressed concrete,,2.4,2023,I,1,0,6,12.15537,54.01918
+BR-DE-019930,"B 103, WiW-Brücke bei Buchholz -Heide/Brücke",DE80K,Kritzmow,,B 103,2000,53.2,4.5,prestressed concrete,,2.4,2023,,0,0,6,12.05867,54.02709
+BR-DE-019931,"B 103, ÜF Wirtschaftsweg/Brücke",DE80K,Stäbelow,,B 103,2000,53.2,6.0,prestressed concrete,,2.2,2023,,1,0,6,12.04313,54.03947
+BR-DE-019932,"B 103, AS Kritzmow UF L10/Überbau West, Rifa zur A20",DE80K,Kritzmow,B103,L 10,2000,40.0,14.8,reinforced concrete,,2.8,2023,II,0,0,6,12.0341,54.04456
+BR-DE-019933,"A 20, Talbrücke Waidbach/Rifa Lübeck",DE80K,Groß Bölkow / Ziesendorf,A20,G,2005,71.0,15.0,prestressed concrete,,2.3,2022,III,2,0,6,12.00774,54.00226
+BR-DE-019934,"B 103, ÜF K41/Brücke",DE80K,Kritzmow,K41,B 103,2001,50.7,11.8,prestressed concrete,,2.3,2019,,3,0,6,12.04803,54.06511
+BR-DE-019935,"B 103, UF K12, DB-AG, Radweg/RiFa BAB 20 (West)",DE80K,Rostock,B103,K 12,2002,49.1,14.2,prestressed concrete,,2.4,2019,II,0,0,6,12.05346,54.07606
+BR-DE-019936,"B 103, ÜF Gemeindestraße bei Groß Schwaß/Brücke",DE80K,Rostock,,B 103,2003,42.5,9.0,prestressed concrete,,2.2,2019,,0,0,6,12.0575,54.08006
+BR-DE-019937,"A 20, UF Graben bei Pölchow/Brücke Rifa Lübeck",DE80K,Pölchow / Niendorf,A20,,2000,2.9,28.0,reinforced concrete,,1.5,2023,II,0,0,6,12.10911,54.02117
+BR-DE-019938,"A 20,ÜF Wildbrücke ""Fahrenholzer Holz""/Grünbrücke ""Fahrenholzer Holz""",DE80K,Fahrenholz,,A 20,2000,34.7,35.3,prestressed concrete,,2.7,2022,,1,0,6,12.05296,54.0164
+BR-DE-019939,"A 19, UF Bach Kösterbeck/Brücke",DE80K,Kösterbeck,A19,,1971,8.0,62.4,reinforced concrete,,3.0,2023,II,0,0,6,12.19689,54.0572
+BR-DE-019940,"A 20, UF GM-Straße/GVS Hohen Schwarfs-Kavelsdorf ""BAB Nord RiFa Lübec",DE80K,Hohen Schwarfs,A20,G,2000,14.3,15.2,reinforced concrete,,2.4,2023,II,0,0,6,12.19313,54.02743
+BR-DE-019941,"A 20, UF GM-Straße/GVS Hohen Schwarfs-Kavelsdorf ""BAB Süd Verteiler""",DE80K,Hohen Schwarfs,A20,G,2000,14.3,11.2,reinforced concrete,,2.3,2023,II,0,0,6,12.10094,54.02079
+BR-DE-019942,"A 19, AK Rostock (A20/A19)/Überbau - Fädelspur Nord",DE80K,Kavelstorf,A20,A 19,1999,63.9,11.0,prestressed concrete,,2.4,2022,III,0,0,6,12.20028,54.02814
+BR-DE-019943,"A 19, AK Rostock (A20/A19)/Überbau - Hauptfahrspur Nord",DE80K,Kavelstorf,A20,A 19,1999,62.0,14.7,prestressed concrete,,2.4,2022,III,0,0,6,12.19907,54.04539
+BR-DE-019944,"A 19, AS Kessin/Rifa Berlin",DE80K,Kessin,A19,L 39,2001,30.5,15.7,prestressed concrete,,2.3,2024,III,0,0,6,12.19906,54.04852
+BR-DE-019945,"A 20, UF DB AG/Überbau Nord, Richtungsfahrbahn Lübeck",DE80K,Kavelstorf,A20,G,1999,22.6,15.0,prestressed concrete,,2.5,2022,III,0,0,6,12.17555,54.02264
+BR-DE-019946,"A 20, UF DB AG/Überbau Nord, Richtungsfahrbahn Lübeck",DE80K,Kavelstorf,A20,,1999,16.0,15.0,prestressed concrete,,2.3,2022,II,0,0,6,12.18341,54.0253
+BR-DE-019947,"A 20, AS Dummerstorf/Brücke im Zuge der L 39 über die A 20",DE80K,Dummerstorf,L39,A 20,1999,42.0,11.5,prestressed concrete,,2.4,2022,I,3,0,6,12.23211,54.02598
+BR-DE-019948,"A 20, ÜF der L191/Brücke",DE80K,Dummerstorf,L191,A 20,2002,44.0,12.2,prestressed concrete,,2.0,2019,I,0,0,6,12.23692,54.02595
+BR-DE-019949,"A 20, ÜF WiWeg von Schlage nach Petschow/Brücke",DE80K,Petschow,,A 20,2002,44.0,6.0,prestressed concrete,,2.3,2019,IV,1,0,6,12.28242,54.02615
+BR-DE-019950,"A 20, ÜF L 191 (Petschow - Gubkow)/Brücke",DE80K,Petschow,L191,A 20,2002,40.6,10.5,prestressed concrete,,2.0,2019,I,0,0,6,12.30041,54.03118
+BR-DE-019951,"A 20, ÜF Gemeindestraße nach Lieblingshof/Brücke",DE80K,Lieblingshof,,A 20,2002,41.0,4.5,prestressed concrete,,2.2,2019,IV,0,0,6,12.324,54.03972
+BR-DE-019952,"A 20, ÜF Gemeindestraße nach Waldeck/Brücke",DE80K,Dummerstorf,,A 20,2002,44.8,4.5,prestressed concrete,,2.4,2019,IV,0,0,6,12.22499,54.02625
+BR-DE-019953,"A19, UF Gleise DB-AG/Brücke, Rifa Berlin",DE80K,Kavelstorf,A19,,2011,43.0,15.2,steel,restriction for heavy traffic,2.4,2021,I,0,0,6,12.20239,54.00261
+BR-DE-019954,"A19, ÜF K19 LRO/Brücke",DE80K,Prisannewitz,K19,A 19,1973,53.2,9.5,prestressed concrete,,3.8,2023,III,1,0,6,12.20127,53.99901
+BR-DE-019955,"A 20, Amphibiendurchlass/Brücke, Rifa Lübeck",DE80K,Kavelstorf,A20,,2001,2.3,24.5,reinforced concrete,,1.5,2023,II,1,0,6,12.19166,54.02724
+BR-DE-019956,"A 20, Wilddurchlass Glöönmoor/Brücke, Rifa Lübeck",DE80K,Petschow,A20,,2002,36.2,14.5,prestressed concrete,,2.7,2019,II,0,0,6,12.27797,54.02583
+BR-DE-019957,"A 19, AS Kavelstorf Behelfsbrücke/AS Kavelstorf Behelfsbrücke",DE80K,Kavelstorf,L191,A 19,2023,37.0,8.0,steel,,2.7,2023,,0,0,6,12.20315,54.00908
+BR-DE-019958,"B 110, UF Recknitz/Brücke",DE80K,Tessin,B110,,1997,19.0,12.8,prestressed concrete,restriction for heavy traffic,2.3,2020,II,0,0,6,12.47286,54.02537
+BR-DE-019959,"A 20, ÜF L191/Brücke",DE80K,Niekrenz,L191,A 20,2002,42.4,10.5,prestressed concrete,,2.3,2019,I,1,0,6,12.34495,54.04004
+BR-DE-019960,"A 20, ÜF GM-Straße bei Vietow/Brücke",DE80K,Vietow,,A 20,2002,42.8,10.5,prestressed concrete,,1.9,2019,I,0,0,6,12.38425,54.03602
+BR-DE-019961,"A 20, AS Sanitz/Brücke",DE80K,Horst,A20,A 20,2002,43.4,11.5,prestressed concrete,,2.0,2019,III,0,0,6,12.40744,54.03153
+BR-DE-019962,"B 110, UF Wildwechsel/Brücke",DE80K,Horst,B110,,2002,16.0,11.5,reinforced concrete,,2.0,2019,II,1,0,6,12.40747,54.04088
+BR-DE-019963,"B 110, Zubringer AS Sanitz A 20/Brücke",DE80K,Horst,B110,WiWeg.,2002,7.8,11.5,reinforced concrete,,2.0,2019,II,0,0,6,12.40948,54.03929
+BR-DE-019964,"A 20, UF Brücke über die Holzseerinne/Rifa Lübeck",DE80K,Lieblingshof,A20,,2002,13.7,13.7,reinforced concrete,,2.3,2019,II,0,0,6,12.33276,54.0402
+BR-DE-019965,"A 20, ÜF Gemeindestraße/Überführung Wirtschaftsweg Weitendorf - B 110",DE80K,Sanitz,,A 20,2003,42.0,4.5,prestressed concrete,,2.9,2020,IV,1,0,6,12.41748,54.02747
+BR-DE-019966,"A 20, ÜF Kreisstraße K 22/Überführung der Kreisstraße K 22 Cammin - Tessin",DE80K,Tessin,K22,A 20,2003,43.0,10.6,prestressed concrete,,2.4,2020,I,0,0,6,12.43554,54.018
+BR-DE-019967,"A 20, Talbrücke Recknitz/Rifa Lübeck",DE80K,Tessin,A20,,2004,701.7,14.2,prestressed concrete,,2.4,2020,III,1,0,6,12.45184,54.01234
+BR-DE-019968,"A 20, ÜF L18/Brücke",DE80K,Tessin,L18,A 20,2003,46.0,12.3,prestressed concrete,,2.2,2020,I,0,0,6,12.46862,54.01028
+BR-DE-019969,"A 20, Wilddurchlass Vogelsang/BW 5 Nord",DE80K,Sanitz,A20,G,2003,45.4,14.4,prestressed concrete,,2.2,2020,III,0,0,6,12.47482,54.0103
+BR-DE-019970,"A 20, UF Gemeindestraße/Brücke über eine Gemeindeverbindungsstraße, Süd",DE80K,Vilz,A20,G,2003,27.1,14.4,prestressed concrete,,2.5,2020,III,0,0,6,12.49009,54.01059
+BR-DE-019971,"A 20, Wildbrücke Vietow/Brücke",DE80K,Vietow,,A 20,2002,35.4,40.0,reinforced concrete,restriction for heavy traffic,2.0,2019,,0,0,6,12.39135,54.03483
+BR-DE-019972,"A 20, Wildunterführung Pagelshorst/Nord, Rifa Lübeck",DE80K,Kowalz,A20,G,2003,45.4,14.2,prestressed concrete,,2.4,2020,III,1,0,6,12.52088,54.00786
+BR-DE-019973,"A 20, ÜF der Landesstraße L 232/Überführung der L 232 Woltow - Kowalz",DE80K,Tessin,L232,A 20,2003,45.7,10.6,prestressed concrete,,2.4,2020,I,0,0,6,12.52809,54.00801
+BR-DE-019974,"A 20, AS Tessin/Brücke",DE80K,Kowalz,B110,A 20,2003,46.0,13.3,prestressed concrete,,2.3,2020,II,5,1,6,12.5403,54.00985
+BR-DE-019975,"A 20, ÜF Gemeindestraße/Brücke",DE80K,Kowalz,,A 20,2003,40.0,10.1,prestressed concrete,,2.2,2020,I,0,0,6,12.56044,54.01891
+BR-DE-019976,"A 20, UF Gemeindestraße und WiWechsel/Überbau Nord, Richtungsfahrbahn Lübeck",DE80K,Kowalz,A20,G,2003,8.8,14.3,reinforced concrete,,2.2,2020,II,1,0,6,12.56362,54.02062
+BR-DE-019977,"A 20, ÜF GM-Verbindungsstraße/Brücke",DE80K,Nustrow,,A 20,2003,46.0,10.1,prestressed concrete,,2.5,2020,I,0,0,6,12.59486,54.0286
+BR-DE-019978,"A 20, UF Graben, Gemeindestraße u. WW/Rifa Lübeck",DE80K,Alt Stassow,A20,G,2003,14.0,19.7,reinforced concrete,,2.2,2020,II,0,0,6,12.60671,54.03729
+BR-DE-019979,"A 20, ÜF der Verbindungsstraße/Brücke",DE80K,Grammow,K24,A 20,2003,41.0,10.0,prestressed concrete,,2.3,2020,I,1,0,6,12.62512,54.05186
+BR-DE-019980,"A 20, ÜF Zufahrt Tank- u. Rastanlage Lindholz/Brücke",DE80K,Grammow,A20,A 20,2003,43.3,11.5,prestressed concrete,,2.4,2020,III,5,1,6,12.5403,54.00985
+BR-DE-019981,"A 20, UF Gemeindestraße u. Graben/RiFa Lübeck",DE80K,Gnemern,A20,G,2000,36.0,15.0,prestressed concrete,,2.3,2023,II,0,0,6,11.80424,53.92466
+BR-DE-019982,"A 20, UF Bach/Brücke",DE80K,Gnemern,A20,,2000,6.5,48.1,steel,,2.0,2023,II,0,0,6,11.80784,53.92669
+BR-DE-019983,"A 20, ÜF der Gemeindestraße nach Klein Gnemern/Brücke",DE80K,Gnemern,,A 20,2000,41.5,6.0,prestressed concrete,restriction for heavy traffic,1.9,2023,IV,2,0,6,11.81369,53.93007
+BR-DE-019984,"A 20, ÜF der Kreisstraße K 40/Brücke",DE80K,Gnemern,K40,A 20,2000,44.9,10.0,prestressed concrete,,2.4,2023,I,0,0,6,11.83176,53.94057
+BR-DE-019985,"A 20, Talbrücke Mühlenbach/Rifa Lübeck",DE80K,Jürgenshagen,A20,G,2000,235.0,14.7,prestressed concrete,,2.4,2023,III,1,0,6,11.90654,53.97216
+BR-DE-019986,"A 20, UF Bach/Brücke",DE80K,Berendshagen,A20,,2000,7.8,62.0,steel,,1.9,2023,II,0,0,6,11.83613,53.94311
+BR-DE-019987,"A 20, UF Gemeindestraße Berendshagen - Dolglas/Brücke RiFa Lübeck",DE80K,Warnkenhagen,A20,G,2000,7.6,15.3,reinforced concrete,,2.2,2023,II,1,0,6,11.83726,53.94378
+BR-DE-019988,"A 20,ÜF Gemeindestraße v. Gnemern nach Klein Gnemer/Überführung der Gemeindestraße W10(VKE 2816-11)",DE80K,Radegast,,A 20,2000,41.5,6.0,prestressed concrete,,2.4,2023,IV,0,0,6,11.86298,53.95736
+BR-DE-019989,"A 20, AS Kröpelin/Brücke",DE80K,Jürgenshagen,L11,A 20,2000,45.6,12.2,prestressed concrete,,2.5,2023,I,4,0,6,11.88066,53.96375
+BR-DE-019990,"A 20, UF Klingbach/Rifa Lübeck",DE80K,Jürgenshagen,A20,,2000,11.0,16.0,reinforced concrete,,2.4,2023,II,1,0,6,11.8836,53.96461
+BR-DE-019991,"A 20, UF Gemeindestraße Jürgenshagen - Satow/RiFa Lübeck",DE80K,Satow,A20,G,2000,7.7,15.2,reinforced concrete,,2.4,2023,II,2,0,6,11.90418,53.97102
+BR-DE-019992,"A 20, ÜF Gemeindestraße Heiligenhagen - Bölkow/Brücke",DE80K,Hohen Luckow,,A 20,2000,53.2,6.5,prestressed concrete,,1.9,2023,IV,0,0,6,11.95104,53.99645
+BR-DE-019993,"A 20, UF Tessenitz/",DE80K,Jürgenshagen,A20,,2000,3.3,64.5,steel,,2.2,2023,II,0,0,6,11.91494,53.97754
+BR-DE-019994,"B 103, UF DB-AG/Brücke",DE80K,Kronskamp,B103,,1967,35.6,11.1,prestressed concrete,,2.9,2021,II,0,0,6,12.31317,53.93407
+BR-DE-019995,"A 19, ÜF der L 13 u. Geh- u. Radweg/Brücke",DE80K,Weitendorf,L13,A 19,1970,53.2,10.5,prestressed concrete,,3.3,2024,III,0,0,6,12.2431,53.90772
+BR-DE-019996,"B 103, UF Anschlussgleis/Brücke",DE80K,Kronskamp,B103,,1979,32.0,11.1,prestressed concrete,,2.3,2021,II,0,0,6,12.31116,53.9254
+BR-DE-019997,"A 19, UF Gemeindestraße/Brücke - Rifa Wittstock / D.",DE80K,Striesdorf,A19,G,2009,8.4,15.8,reinforced concrete,restriction for heavy traffic,2.5,2020,I,0,0,6,12.21967,53.93393
+BR-DE-019998,"A 19, UF Zarnowbach/Brücke",DE80K,Prisannewitz,A19,,2004,9.2,62.4,steel,,2.1,2022,I,1,0,6,12.19682,53.97741
+BR-DE-019999,"A 19, ÜF Gemeindestraße Wiendorf-Sabel/Brücke",DE80K,Sabel,,A 19,2010,44.0,5.5,prestressed concrete,,2.4,2021,I,0,0,6,12.20308,53.94705
+BR-DE-020000,"A 19, UF der K 13/Rifa Wittstock / D.",DE80K,Sabel,A19,K 13,2009,15.0,15.2,reinforced concrete,restriction for heavy traffic,2.8,2020,I,1,0,6,12.21101,53.94001
+BR-DE-020001,"B 108, UF Recknitz (EN in Planung)/Brücke",DE80K,Laage,B108,,1968,11.8,11.1,prestressed concrete,,3.0,2022,II,2,0,6,12.33986,53.92958
+BR-DE-020002,B 108; UF Pludderbach/Brücke,DE80K,Laage,B108,,2017,11.0,13.3,reinforced concrete,,1.5,2022,I,0,0,6,12.35948,53.91477
+BR-DE-020003,B 110; UF Warbel/Brücke,DE80K,Gnoien,B110,,2013,11.0,11.5,reinforced concrete,restriction for heavy traffic,1.5,2018,I,0,0,6,12.71331,53.96647
+BR-DE-020004,"A 19, UF Viehdurchtrieb/Rifa Berlin",DE80K,Zehlendorf,A19,G,1978,7.0,13.9,prestressed concrete,,2.9,2024,IV,1,0,6,12.26289,53.85809
+BR-DE-020005,"A 19, UF GM-Straße und Gleis der DB/Rifa Berlin",DE80K,Glasewitz,A19,G,2007,18.4,15.2,prestressed concrete,restriction for heavy traffic,2.5,2023,I,0,0,6,12.2996,53.81827
+BR-DE-020006,"A 19, ÜF K29 LRO/Brücke",DE80K,Spoitgendorf,K29,A 19,2008,44.5,12.2,prestressed concrete,,2.3,2019,I,1,0,6,12.2833,53.84362
+BR-DE-020007,"A 19, ÜF VB-Straße B103 nach Zehlendorf/Brücke",DE80K,Zehlendorf,,A 19,2010,44.0,10.0,prestressed concrete,restriction for heavy traffic,2.5,2021,I,0,0,6,12.25913,53.86874
+BR-DE-020008,"A 19, AS Glasewitz, ÜF der L 14/Überführung der A19 im Zuge der L14",DE80K,Glasewitz,L14,A 19,2017,48.0,13.3,prestressed concrete,,2.4,2022,I,0,0,6,12.29978,53.8281
+BR-DE-020009,"A 19, AS Laage/Brücke",DE80K,Kritzkow,B103,A 19,2023,45.5,13.8,steel,,1.4,2023,I,3,0,6,12.2577,53.88863
+BR-DE-020010,"A 19, UF Augraben/Brücke, Rifa Wittstock",DE80K,Spoitgendorf,A19,,1975,2.6,22.0,reinforced concrete,,2.9,2024,II,0,0,6,12.26734,53.8532
+BR-DE-020011,"B103, UF Nebel (EN in Planung)/Brücke",DE80K,Güstrow,B103,,1954,14.4,10.8,reinforced concrete,,3.0,2018,I,1,0,6,12.21814,53.78831
+BR-DE-020012,"B 104, UF Stadtgraben/Brücke",DE80K,Güstrow,B104,,1969,7.2,21.6,reinforced concrete,,3.0,2018,III,17,0,6,12.17275,53.79678
+BR-DE-020013,"A 19, AS Güstrow/Brücke",DE80K,Vietgest,B104,A 19,1972,62.5,12.1,steel,,3.0,2023,III,1,0,6,12.32121,53.77304
+BR-DE-020014,"B 103,UF Nebel/Brücke",DE80K,Klueß,B103,,1956,10.2,12.5,reinforced concrete,,2.8,2018,II,1,0,6,12.23951,53.78091
+BR-DE-020015,"B 104, Liebnitzbrücke/Brücke, RiFa Schwerin",DE80K,Güstrow,B104,B 104,2003,149.5,10.5,composite steel and concrete,,2.3,2020,II,3,0,6,12.18283,53.79653
+BR-DE-020016,"A19, UF Gleise DB-AG/Brücke, Rifa Berlin",DE80K,Nienhagen,A19,,2006,17.4,14.6,prestressed concrete,,2.4,2023,I,1,0,6,12.32531,53.76326
+BR-DE-020017,"A 19, ÜF Brücke i. Z. der GM-straße 19 bei Gremmelin/Brücke",DE80K,Gremmelin,,A 19,2006,46.6,6.0,prestressed concrete,,2.3,2023,I,1,0,6,12.3118,53.78445
+BR-DE-020018,"A 19, UF Lößnitz/Brücke",DE80K,Reinshagen,A19,,2008,10.0,44.6,reinforced concrete,restriction for heavy traffic,1.8,2019,I,1,0,6,12.31651,53.77952
+BR-DE-020019,"A19, UF der K24 (GÜ)/Brücke",DE80K,Nienhagen,A19,K 24,2012,13.1,42.8,reinforced concrete,restriction for heavy traffic,1.8,2023,I,1,0,6,12.32531,53.76326
+BR-DE-020020,"B 104, UF Grenzgraben/Brücke",DE80K,Vietgest,B104,,1969,4.2,19.1,reinforced concrete,,2.8,2023,II,0,0,6,12.37225,53.76048
+BR-DE-020021,"A19, ÜF Gemeindestraße nach Schwiggerow/Brücke",DE80K,Bansow,,A 19,1975,53.2,6.5,prestressed concrete,,2.8,2023,IV,0,0,6,12.35704,53.72141
+BR-DE-020022,"B 108, UF DB AG/Brücke",DE80K,Teterow,B108,,2006,15.6,12.8,prestressed concrete,,1.7,2023,I,1,0,6,12.56966,53.76617
+BR-DE-020023,"B 104, UF Mühlbach/Brücke",DE80K,Teterow,B104,,1997,5.9,12.0,reinforced concrete,,2.3,2020,II,2,0,6,12.57058,53.7724
+BR-DE-020024,"A 19, AS Krakow (L11)/Brücke",DE80K,Kuchelmiß,L11,A 19,1976,50.0,10.5,composite steel and concrete,restriction for heavy traffic,3.5,2023,V,1,0,6,12.36979,53.68252
+BR-DE-020025,"A 19, UF Gemeindestraße & Nebel/Brücke",DE80K,Linstow,A19,G,1978,11.2,37.9,reinforced concrete,,3.0,2023,V,0,0,6,12.37258,53.60886
+BR-DE-020026,"A 19, ÜF L204 (AS Linstow)/Brücke",DE80K,Linstow,L204,A 19,2011,50.5,12.4,prestressed concrete,,2.2,2023,I,2,0,6,12.37554,53.61661
+BR-DE-020027,"A19, ÜF Gemeindestraße nach Zietlitz/Brücke",DE80K,Groß Bäbelin,,A 19,1978,51.2,9.5,prestressed concrete,,2.9,2023,III,0,0,6,12.37166,53.6395
+BR-DE-020028,"A19, ÜF Gemeindestraße nach Wilsen/Brücke",DE80K,Serrahn,,A 19,1978,53.2,6.5,prestressed concrete,,2.8,2023,IV,0,0,6,12.36377,53.66987
+BR-DE-020029,"B 96,UF der DB AG/Brücke",DE80L,Sassnitz,B96,,1959,19.5,13.0,reinforced concrete,,2.7,2020,III,1,0,6,13.63082,54.51196
+BR-DE-020030,"B 96, UF DB AG/Brücke",DE80L,Sagard,B96,,2009,60.5,13.2,composite steel and concrete,restriction for heavy traffic,2.0,2020,I,0,0,6,13.56073,54.52112
+BR-DE-020031,"B 196, UF DB AG u. Radweg, BW 1/Brücke",DE80L,Bergen,B196,G+R,2018,32.3,19.8,prestressed concrete,,2.3,2023,I,0,0,6,13.39641,54.40177
+BR-DE-020032,"B 96, UF eines Verkehrskreisels, BW 02/Brücke",DE80L,Bergen,B96,B 96 (Ast),2018,79.8,11.6,prestressed concrete,,2.7,2023,I,1,0,6,13.39293,54.40091
+BR-DE-020033,"B 96, Fischdurchlaß am Jasmunder Bodden/Brücke",DE80L,Lietzow,B96,,1963,3.8,11.6,reinforced concrete,,2.9,2022,II,2,0,6,13.50208,54.47993
+BR-DE-020034,"B 96, Schleuse am Jasmunder Bodden/Brücke",DE80L,Lietzow,B96,,1963,3.8,11.8,reinforced concrete,,2.9,2022,II,2,0,6,13.50308,54.48007
+BR-DE-020035,"B 105, UF Uhlenbäk/Brücke",DE80L,Karnin,B105,,1964,8.7,13.0,reinforced concrete,,2.2,2020,II,0,0,6,12.79758,54.30259
+BR-DE-020036,"B 105, UF Zipker Bach/Brücke",DE80L,Saatel,B105,,2002,3.5,14.7,reinforced concrete,,1.8,2019,II,0,0,6,12.77868,54.30041
+BR-DE-020037,B 96 ÜF B 96/L 296/Brücke,DE80L,Altefähr,B96,B 96,2004,34.2,11.5,reinforced concrete,,2.3,2024,II,0,0,6,13.14483,54.3286
+BR-DE-020038,"B 96, 2.Strelasundquerung/Vorlandbrücke Stralsund, Plattenbalken BW 1.1",DE80L,Stralsund,B96,G,2007,327.5,15.0,prestressed concrete,,2.5,2024,I,1,0,6,13.10338,54.30266
+BR-DE-020039,"B 96, 2.Strelasundquerung/Vorlandbrücke Stralsund, Hohlkasten BW 1.2",DE80L,Stralsund,B96,L 296,2007,317.0,15.0,steel,,2.4,2024,I,5,0,6,13.10502,54.30537
+BR-DE-020040,"B 96, 2.Strelasundquerung/Ziegelgraben BW 2",DE80L,Stralsund,B96,,2007,583.3,15.0,steel,,2.4,2024,I,2,1,6,13.11035,54.30792
+BR-DE-020041,"B 96, 2.Strelasundquerung/Vorlandbrücke Dänholm BW 3",DE80L,Stralsund,B96,,2007,532.3,15.0,prestressed concrete,,2.3,2024,I,1,0,6,13.11708,54.31101
+BR-DE-020042,"B 96, 2.Strelasundquerung/Vorlandbrücke Strelasund BW 4",DE80L,Stralsund,B96,,2007,532.2,15.0,prestressed concrete,,2.0,2018,I,0,0,6,13.1231,54.31424
+BR-DE-020043,"B 96, 2.Strelasundquerung/Strelasundbrücke BW 5",DE80L,Stralsund,B96,,2007,539.0,15.0,prestressed concrete,,2.3,2018,I,1,0,6,13.12918,54.31748
+BR-DE-020044,"B 96, UF Radweg/Brücke",DE80L,Altefähr,B96,Radweg,2007,5.0,15.0,reinforced concrete,restriction for heavy traffic,1.4,2024,I,0,0,6,13.13782,54.32213
+BR-DE-020045,"B 96, ÜF Gemeindestraße/Brücke",DE80L,Scharpitz,,B 96,2012,32.1,10.1,reinforced concrete,,2.0,2023,,2,0,6,13.15732,54.34216
+BR-DE-020046,"B 96, UF Greifswalder Chaussee/Richtungsfahrbahn AS Feldstraße (Nord)",DE80L,Stralsund,B96,L 222,2001,53.1,14.0,composite steel and concrete,,2.3,2018,II,11,0,6,13.09313,54.29926
+BR-DE-020047,"B 105,OU HST,ÜF Gemeindestraße nach Langendorf/Brücke",DE80L,Langendorf,,B 105,2008,25.0,10.0,prestressed concrete,,1.8,2019,,1,0,6,13.00691,54.30057
+BR-DE-020048,"B 96, ÜF Gemeindestraße, UF B96 und DB AG/Brücke",DE80L,Rambin,,B 96,2013,99.9,6.0,prestressed concrete,,2.4,2018,,0,0,6,13.19624,54.35224
+BR-DE-020049,"B96, UF Graben L 4/Brücke",DE80L,Rambin,B96,,2015,5.4,22.0,reinforced concrete,,1.8,2020,I,0,0,6,13.21145,54.35369
+BR-DE-020050,"B96, ÜF Gemeindestr., UF B96, L296, DB AG, Radweg/Brücke",DE80L,Drammendorf,,B 96,2013,70.6,6.0,prestressed concrete,,2.4,2018,,3,0,6,13.22124,54.3543
+BR-DE-020051,"B96,ÜF Verbindungsweg, UF B96, L296, DB AG, Radweg/Brücke",DE80L,Samtens,,B 96,2013,70.3,6.0,prestressed concrete,,2.4,2018,,3,1,6,13.25669,54.35428
+BR-DE-020052,"B 96, ÜF K 12/Brücke",DE80L,Samtens,K12,B 96,2015,28.9,11.8,reinforced concrete,,1.9,2020,,0,0,6,13.28892,54.34945
+BR-DE-020053,"B96, UF des Graben Z 6/1/Brücke",DE80L,Samtens,B96,,2015,5.4,27.2,reinforced concrete,,2.5,2020,I,0,0,6,13.29196,54.34924
+BR-DE-020054,"B 96, ÜF der L 30/Brücke",DE80L,Samtens,L30,B 96,2015,34.6,12.3,reinforced concrete,,2.3,2020,I,0,0,6,13.29862,54.35041
+BR-DE-020055,"B96, UF DB, L296, WW, Radweg/Brücke",DE80L,Samtens,B96,L 296,2014,59.8,16.4,prestressed concrete,restriction for heavy traffic,2.5,2018,I,0,0,6,13.31094,54.36257
+BR-DE-020056,"B 96, UF Viehdrift u. Graben 38/34/Brücke",DE80L,Samtens,B96,,2015,13.7,16.4,reinforced concrete,,1.5,2020,I,0,0,6,13.30532,54.35544
+BR-DE-020057,"B96, UF Feuchtgebiet Samtens Ost (Kammmolchbrücke)/Brücke",DE80L,Samtens,B96,,2013,16.2,26.4,reinforced concrete,restriction for heavy traffic,1.3,2019,I,0,0,6,13.31114,54.36004
+BR-DE-020058,"B 96,UF Talniederung Sehrowbach (BW 6)/Brücke",DE80L,Stönkvitz,B96,,2018,115.0,16.4,prestressed concrete,,2.8,2023,I,0,0,6,13.33229,54.37274
+BR-DE-020059,"B 96/L 296, ÜF der K 11, BW3/Brücke",DE80L,Teschenhagen,K11,B 96,2018,52.7,12.4,prestressed concrete,,2.4,2023,,0,0,6,13.36828,54.38961
+BR-DE-020060,"B96, Wildbrücke Burkvitzer Wald/Wildbrücke",DE80L,Samtens,,B 96,2019,55.6,32.0,timber,,1.9,2024,,0,0,6,13.34645,54.38002
+BR-DE-020061,"B 196, UF Karower Bach/Brücke",DE80L,Dalkvitz,B196,,1999,10.8,13.2,reinforced concrete,,2.8,2022,II,0,0,6,13.52072,54.3943
+BR-DE-020062,"B 196, Radwegunterführung/Unterführungsbauwerk",DE80L,Sellin,B196,G+R,2018,4.8,10.5,reinforced concrete,,2.3,2023,I,0,0,6,13.69112,54.37244
+BR-DE-020063,"B 105, UF Recknitz/Brücke",DE80L,Ribnitz,B105,,1995,33.4,12.6,prestressed concrete,,2.5,2018,II,8,0,6,12.46723,54.24741
+BR-DE-020064,"B 105, UF Haubach/Brücke",DE80L,Altheide,B105,,1992,3.7,14.8,steel,,1.5,2018,II,0,0,6,12.34837,54.21598
+BR-DE-020065,"B 105, OU Ribnitz BW 1, UF DB , HST - HRO/Brücke",DE80L,Ribnitz,B105,,2004,19.5,11.5,prestressed concrete,,2.0,2021,II,0,0,6,12.40289,54.23341
+BR-DE-020066,"B 105, OU Ribnitz BW 2, ÜF Wirtschaftsweg/Brücke",DE80L,Ribnitz - Damgarten,,B 105,2003,25.3,4.5,composite steel and concrete,,2.0,2020,,2,0,6,12.41548,54.23018
+BR-DE-020067,"B 105, OU Ribnitz, UF Klosterbach/Brücke",DE80L,Ribnitz,B105,,2004,156.0,11.5,composite steel and concrete,,2.8,2021,II,0,0,6,12.42015,54.22954
+BR-DE-020068,"B 105, OU Ribnitz BW 4, ÜF Wirtschaftsweg/Brücke",DE80L,Ribnitz - Damgarten,,B 105,2003,26.3,4.5,composite steel and concrete,,1.4,2020,,0,0,6,12.42923,54.22904
+BR-DE-020069,"B 105,OU Ribnitz,UF WIWE,Graben 30/1/Brücke",DE80L,Ribnitz - Damgarten,B105,G+R,2003,23.6,11.5,prestressed concrete,,2.0,2020,II,0,0,6,12.44706,54.2311
+BR-DE-020070,"B 105, UF Graben 43/010/Brücke",DE80L,Ribnitz - Damgarten,B105,,2003,19.5,11.5,prestressed concrete,,2.3,2020,II,0,0,6,12.4545,54.23536
+BR-DE-020071,"B 105,OU Ribnitz,UF L 181 u. DB AG/Brücke",DE80L,Ribnitz-Damgarten,B105,L 181,2004,196.0,11.5,prestressed concrete,,2.0,2021,II,3,0,6,12.45905,54.24268
+BR-DE-020072,"B 105, UF Saaler Bach/Brücke",DE80L,Wiepkenhagen,B105,,1964,9.8,12.0,prestressed concrete,,2.4,2018,II,0,0,6,12.61022,54.28098
+BR-DE-020073,"B 105, UF Templer Bach/Brücke",DE80L,Tempel,B105,,2006,2.2,24.6,steel,restriction for heavy traffic,1.8,2023,I,0,0,6,12.51806,54.26081
+BR-DE-020074,"B 105, UF der Barthe/Brücke",DE80L,Redebas,B105,,1958,9.0,11.6,reinforced concrete,,2.9,2023,III,0,0,6,12.73423,54.29571
+BR-DE-020075,"B 105, UF Langenhanshäger Bach/Brücke",DE80L,Löbnitz,B105,,2012,9.5,12.5,reinforced concrete,restriction for heavy traffic,2.3,2023,I,0,0,6,12.72559,54.29546
+BR-DE-020076,"B 105, Geh-/Radwegbrücke über Barthe/Holzbrücke",DE80L,Redebas,,,1994,14.0,2.5,timber,,3.0,2021,,0,0,6,12.73423,54.29571
+BR-DE-020077,"B 105, UF der DB AG/Brücke",DE80L,Kummerow,B105,,2009,62.5,13.8,prestressed concrete,restriction for heavy traffic,2.3,2020,I,0,0,6,12.87346,54.29671
+BR-DE-020078,"B 96, Wiesenmoorbrücke/Überbau 1 (Nordwest)",DE80L,Stralsund,B96,,2000,106.8,14.5,prestressed concrete,,2.7,2023,II,0,0,6,13.07856,54.29229
+BR-DE-020079,"B 96, UF der Feldstraße/Überbau Nord, FR Rostock",DE80L,Stralsund,B96,L 213,1999,27.2,14.6,prestressed concrete,,2.4,2022,II,3,0,6,13.08192,54.29536
+BR-DE-020080,"B 96, UF DB AG/Überbau Nord Rifa Greifswald, A 10 bis A 60",DE80L,Stralsund,B96,G+R,2002,227.2,14.2,prestressed concrete,,2.5,2019,II,1,0,6,13.08742,54.2989
+BR-DE-020081,"B96, UF Ast B96 (Verbindungsrampe)/Brücke",DE80L,Teschenhagen,B96,B 96 (Ast),2002,20.1,32.2,reinforced concrete,,1.7,2020,II,0,0,6,13.1221,54.25248
+BR-DE-020082,"B96, UF L222/Brücke",DE80L,Teschenhagen,B96,L 222,2002,22.6,34.8,reinforced concrete,,1.9,2020,II,1,0,6,13.11822,54.25326
+BR-DE-020083,"B96, UF der DB-AG/Brücke, Rifa A20",DE80L,Teschenhagen,B96,,2003,27.0,14.9,composite steel and concrete,,2.3,2020,II,1,0,6,13.11712,54.25346
+BR-DE-020084,"B96, ÜF Wirtschaftsweg/Brücke",DE80L,Zitterpenningshagen,,B 96,2002,40.4,4.5,prestressed concrete,,2.2,2020,,0,0,6,13.0938,54.26236
+BR-DE-020085,"B96, UF Voigdehäger Niederung/Brücke, Rifa A20",DE80L,Voigdehagen,B96,,2003,101.2,14.4,prestressed concrete,,2.0,2020,II,0,0,6,13.09055,54.26446
+BR-DE-020086,"B96, UF Gemeindestraße/Brücke",DE80L,Voigdehagen,B96,G,2002,17.7,31.4,reinforced concrete,,2.0,2020,II,0,0,6,13.08762,54.26584
+BR-DE-020087,"B96, UF DB-AG/Brücke, Rifa A20",DE80L,Voigdehagen,B96,,2003,25.8,14.5,prestressed concrete,,2.4,2020,II,0,0,6,13.0836,54.26811
+BR-DE-020088,"B96, UF Gemeindestraße (Koppelstraße)/Brücke / Rifa A 20",DE80L,Stralsund,B96,G,2003,29.5,13.8,prestressed concrete,,2.4,2020,II,0,0,6,13.07378,54.28382
+BR-DE-020089,"B 96, Brücke am Umspannwerk/Überbau 1 / RIFA Greifswald (West)",DE80L,Stralsund,B96,B 96 (Ast),2003,35.0,13.8,reinforced concrete,,2.9,2020,II,1,0,6,13.07367,54.28592
+BR-DE-020090,"B 105,ÜF der B 194/Brücke",DE80L,Stralsund,B194,B 105,2002,38.0,16.2,prestressed concrete,,2.7,2021,II,3,0,6,13.05134,54.29473
+BR-DE-020091,"B 105, ÜF Stadtstraße (ehem. B 194)/Brücke",DE80L,Stralsund,,B 105,2003,39.0,11.8,prestressed concrete,,2.4,2021,,0,0,6,13.05551,54.29337
+BR-DE-020092,"B 105, UF Graben 3/Überbau 1, FR Bergen - Rostock",DE80L,Stralsund,B105,G+R,2003,17.0,10.4,reinforced concrete,,2.2,2020,II,1,0,6,13.06514,54.28808
+BR-DE-020093,"B96, ÜF B96/Brücke",DE80L,Brandshagen,B96,B 96,2004,44.5,11.5,prestressed concrete,,2.0,2020,II,0,0,6,13.14748,54.23877
+BR-DE-020094,"B96, ÜF der K17/Brücke",DE80L,Brandshagen,K17,B 96,2004,34.0,10.0,reinforced concrete,,1.9,2020,,1,0,6,13.15324,54.23254
+BR-DE-020095,"B96, ÜF der K18/Brücke",DE80L,Ahrendsee,K18,B 96,2004,34.0,10.0,reinforced concrete,,2.3,2020,,0,0,6,13.15197,54.21763
+BR-DE-020096,"B 96, ÜF Gemeindestraße/Brücke",DE80L,Ahrendsee,,B 96,2004,34.0,6.0,reinforced concrete,,1.9,2020,,0,0,6,13.1528,54.20576
+BR-DE-020097,"B 194, UF Barthegraben/Brücke",DE80L,Abtshagen,B194,,2012,4.6,19.0,reinforced concrete,,2.3,2023,I,0,0,6,13.01086,54.20164
+BR-DE-020098,"B105, UF Lüssower Senke - OU Stralsund/Straßenbrücke",DE80L,Stralsund,B105,WiWeg.,2009,146.0,11.5,prestressed concrete,restriction for heavy traffic,2.2,2020,I,0,0,6,13.04597,54.29587
+BR-DE-020099,"B 105, ÜF Gemeindestr.""Am Feldrain""/Brücke",DE80L,Stralsund,,B 105,2007,23.0,7.8,prestressed concrete,,2.4,2018,,0,0,6,13.02536,54.29879
+BR-DE-020100,"B 105,OU HST, Durchlass Lüssower Senke/Durchlassbauwerk Graben 3/2",DE80L,Stralsund,B105,,2009,3.2,5.0,reinforced concrete,,2.0,2014,,0,0,6,13.04622,54.29582
+BR-DE-020101,"B 105, UF Reinberger Bäk/Brücke",DE80L,Reinberg,B105,,2010,7.0,14.0,reinforced concrete,restriction for heavy traffic,1.4,2021,I,0,0,6,13.24692,54.212
+BR-DE-020102,"B 105, UF Mühlbach/Brücke",DE80L,Groß Miltzow,B105,,2011,6.8,11.6,reinforced concrete,,1.4,2022,I,0,0,6,13.19811,54.23181
+BR-DE-020103,"B 194, UF Kronhorster Trebel/Brücke",DE80L,Schönenwalde,B194,,2002,3.1,10.5,reinforced concrete,,2.5,2020,II,2,0,6,13.03334,54.15183
+BR-DE-020104,"B96, ÜF der K 19/Brücke",DE80L,Bremerhagen,K19,B 96,2004,34.0,10.0,reinforced concrete,,2.3,2020,,0,0,6,13.16223,54.14264
+BR-DE-020105,"B 96, ÜF Gemeindestraße/Brücke",DE80L,Willerswalde,,B 96,2003,34.0,6.0,reinforced concrete,,1.9,2020,,0,0,6,13.15987,54.136
+BR-DE-020106,"B 96, UF des Ryckgraben/Brücke, Rifa A20",DE80L,Wüst Eldena,B96,,2004,13.2,10.4,reinforced concrete,,1.8,2020,II,0,0,6,13.15456,54.11882
+BR-DE-020107,"B96, ÜF Gemeindestraße Heidenholz-Wüst Eldena/Brücke",DE80L,Willerswalde,,B 96,2004,34.0,6.0,reinforced concrete,,1.9,2020,,0,0,6,13.14973,54.11236
+BR-DE-020108,"B96, ÜF der K 20/Brücke",DE80L,Neuendorf,K20,B 96,2004,34.0,10.0,reinforced concrete,,2.3,2020,,0,0,6,13.14015,54.1
+BR-DE-020109,"B 96, UF Mühlbach/Richtungsfahrbahn A 20",DE80L,Ahrendsee,B96,G,2004,16.2,10.9,reinforced concrete,,1.5,2020,II,0,0,6,13.15821,54.19904
+BR-DE-020110,"B 96, ÜF der K 16/Brücke",DE80L,Altenhagen,K16,B 96,2004,34.0,10.0,reinforced concrete,,2.2,2020,,0,0,6,13.16569,54.1851
+BR-DE-020111,"B 194, UF Kronhorster Trebel/Brücke",DE80L,Grimmen,B194,,1999,7.2,12.0,reinforced concrete,,1.5,2022,II,0,0,6,13.04318,54.12592
+BR-DE-020112,"B 96, AS Miltzow - ÜF der L30/Brücke",DE80L,Wilmshagen,L30,B 96,2004,42.1,12.2,composite steel and concrete,,2.3,2020,II,1,0,6,13.17623,54.16758
+BR-DE-020113,"B96, ÜF Gemeindestraße/Brücke",DE80L,Wilmshagen,,B 96,2004,34.0,6.0,reinforced concrete,,2.2,2020,,0,0,6,13.17458,54.16006
+BR-DE-020114,"B96, Holz-Wildbrücke/Brücke",DE80L,Wilmshagen,,B 96,2004,27.6,49.9,timber,,2.8,2022,,0,0,6,13.16808,54.15149
+BR-DE-020115,"A 20, UF Graben u. Schaftrieb/Überbau Nord, Richtungsfahrbahn Lübeck",DE80L,Grammow,A20,WiWeg.,2003,13.0,14.4,reinforced concrete,,2.2,2020,II,0,0,6,12.64511,54.05597
+BR-DE-020116,"A 20, AS Bad Sülze/Überführung der Landesstraße L23 über die BAB A20",DE80L,Böhlendorf,L23,A 20,2003,41.8,12.2,prestressed concrete,,2.3,2021,I,1,0,6,12.67142,54.05966
+BR-DE-020117,"A 20, ÜF Gemeindestraße nach Lindholz/Brücke",DE80L,Nütschow,,A 20,2003,43.7,6.1,prestressed concrete,,2.3,2021,IV,0,0,6,12.68814,54.0643
+BR-DE-020118,"A 20, ÜF K9 VR/Brücke",DE80L,Langsdorf,K9,A 20,2003,43.1,10.6,prestressed concrete,,1.7,2021,I,1,0,6,12.71608,54.0694
+BR-DE-020119,"A 20, Talbrücke ü. d. Trebel/Rifa Lübeck (Rifa Nord)",DE80L,Tribsees,A20,Sonstige Straße,2005,530.0,14.0,prestressed concrete,,2.5,2023,I,1,0,6,12.74272,54.07789
+BR-DE-020120,"A 20, AS Tribsees (L 192 - L 19)/BAB A20 - VKE 2824 - BW 14",DE80L,Tribsees,L19,A 20,2005,42.0,11.5,prestressed concrete,restriction for heavy traffic,2.0,2021,I,0,0,6,12.75025,54.07966
+BR-DE-020121,"A 20, ÜF der Gemeindestraße nach Demmin/Brücke",DE80L,Tribsees,,A 20,2005,67.0,10.0,prestressed concrete,,2.5,2021,I,0,0,6,12.77032,54.08228
+BR-DE-020122,"A 20, UF Zechgraben, WW, Fuß-Radweg/Rifa Lübeck",DE80L,Tribsees,A20,G+R,2005,11.0,14.4,reinforced concrete,restriction for heavy traffic,2.0,2021,II,1,0,6,12.78784,54.0846
+BR-DE-020123,"A 20, ÜF der L 19/Brücke",DE80L,Tribsees,L19,A 20,2005,106.5,11.5,prestressed concrete,,2.2,2021,I,2,1,6,12.79595,54.0854
+BR-DE-020124,A 20 Trebelalbrücke West/BW 2 RiFa Lübeck (Nord),DE80L,Tribsees,A20,,2022,542.5,14.4,prestressed concrete,,2.2,2023,I,0,0,6,12.73526,54.07558
+BR-DE-020125,BW 3- Talbrücke Ost/RiFa Stettin (Süd),DE80L,Tribsees,A20,,2022,75.1,13.8,prestressed concrete,,2.7,2023,I,1,0,6,12.74314,54.07799
+BR-DE-020126,"A 20, AS Grimmen-West, ÜF d. L 19/Überführung der Landesstraße L 19",DE80L,Leyerhof,L19,A 20,1999,58.7,12.2,prestressed concrete,,2.4,2021,I,1,0,6,12.98095,54.08834
+BR-DE-020127,"A 20, ÜF der GM-Straße nach Stremlow/Brücke",DE80L,Stremlow,,A 20,2005,38.0,10.0,prestressed concrete,,2.3,2021,I,1,0,6,12.84366,54.08146
+BR-DE-020128,"A 20, UF Wehrgraben/Brücke/Rifa Lübeck",DE80L,Tribsees,A20,,2005,16.6,14.2,reinforced concrete,,2.2,2021,II,0,0,6,12.85405,54.07982
+BR-DE-020129,"A 20, ÜF K14 VR/Brücke",DE80L,Wendisch Baggendorf,K14,A 20,2005,38.0,10.0,prestressed concrete,restriction for heavy traffic,2.2,2021,I,1,0,6,12.90875,54.07365
+BR-DE-020130,"A 20, ÜF der L 19/Brücke",DE80L,Wendisch Baggendorf,L19,A 20,2005,39.7,12.2,prestressed concrete,,2.4,2021,I,1,0,6,12.92634,54.07591
+BR-DE-020131,"A 20, ÜF GM-Straße Bassin - Leyerhof/Brücke",DE80L,Wendisch Baggendorf,,A 20,2005,37.8,10.0,prestressed concrete,,2.4,2021,I,1,0,6,12.96336,54.08827
+BR-DE-020132,"B 194, UF Poggendorfer Trebel/Brücke",DE80L,Poggendorf,B194,,2002,4.6,24.2,steel,,2.2,2020,II,0,0,6,13.11225,54.07411
+BR-DE-020133,"A 20, UF Gemeindestraße/Rifa Lübeck",DE80L,Dönnie,A20,G,2002,14.0,18.0,reinforced concrete,,1.9,2024,II,0,0,6,13.03425,54.08061
+BR-DE-020134,"A 20, UF DB-Strecke u. Gemeindestraße/Rifa Lübeck",DE80L,Vietlipp,A20,G,2002,24.1,14.1,prestressed concrete,,2.3,2024,III,0,0,6,13.04184,54.08214
+BR-DE-020135,"A 20, Durchlaß - Graben 29/Brücke",DE80L,Klevenow,A20,,2002,4.0,50.0,reinforced concrete,,2.0,2024,II,0,0,6,13.0648,54.08858
+BR-DE-020136,"A 20, UF der Poggendorfer Trebel/Teilbauwerk 1 = Bauwerk Nord",DE80L,Klevenow,A20,,2003,16.0,14.1,prestressed concrete,,2.5,2024,II,0,0,6,13.07699,54.0904
+BR-DE-020137,"A 20, AS Grimmen Ost/Brücke",DE80L,Klevenow-Barkow,B194,A 20,2001,58.1,13.2,prestressed concrete,,2.4,2024,II,2,0,6,13.08681,54.09105
+BR-DE-020138,"A 20, AS Stralsund/Richtungsfahrbahn BAB A 20",DE80L,Wüsteney,A20,A 20,2004,45.4,11.4,prestressed concrete,,2.3,2024,III,0,0,6,13.12746,54.08632
+BR-DE-020139,"A 20, ÜF Gemeindestraße von Klevenow nach Kaschow/Brücke",DE80L,Klevenow,,A 20,2004,40.5,6.0,prestressed concrete,,2.3,2021,IV,0,0,6,13.10111,54.09078
+BR-DE-020140,"A 20, UF Wildwechsel/Brücke Rifa Lübeck",DE80L,Barkow,A20,,2004,16.4,14.4,reinforced concrete,,2.3,2021,II,2,0,6,13.11224,54.08957
+BR-DE-020141,"A 20, ÜF Gemeindestraße Neuendorf-Wüsteney/Brücke",DE80L,Wüsteney,,A 20,2004,41.0,10.0,prestressed concrete,,2.3,2021,I,0,0,6,13.1451,54.08107
+BR-DE-020142,"A 20, ÜF der OVS Klein Bisdorf-Behnken/Brücke",DE80L,Behnkenhagen,,A 20,2004,41.0,10.0,prestressed concrete,,2.3,2021,I,0,0,6,13.12746,54.08632
+BR-DE-020143,"A 20, UF Graben/Brücke, Rifa Lübeck",DE80L,Klein Bisdorf,A20,,2004,16.6,14.4,reinforced concrete,,1.5,2021,II,3,0,6,13.20335,54.0738
+BR-DE-020144,"A 20, AS Greifswald/Brücke",DE80L,Griebenow,L26,A 20,2004,53.1,12.2,prestressed concrete,,2.3,2021,I,0,0,6,13.20977,54.0721
+BR-DE-020145,"A 20, ÜF GM-Str. Groß Bisdorf-Griebenow/Brücke",DE80L,Bisdorf,,A 20,2005,40.9,6.0,prestressed concrete,,2.3,2022,IV,0,0,6,13.22113,54.06798
+BR-DE-020146,"A 20, UF Graben/Rifa Lübeck",DE80L,Alt Pansow,A20,,2005,16.0,14.4,reinforced concrete,,2.3,2022,II,0,0,6,13.23553,54.06082
+BR-DE-020147,"B 105, UF Dassower Mühlenbach/Brücke",DE80M,Dassow,B105,,1937,3.0,20.8,composite steel and concrete,,2.3,2023,II,4,0,6,10.97717,53.91332
+BR-DE-020148,"B 105, UF Stepenitz/Brücke",DE80M,Dassow,B105,,2005,47.0,12.5,prestressed concrete,restriction for heavy traffic,2.2,2023,II,0,0,6,10.96745,53.90652
+BR-DE-020149,"A 20, AS Neukloster, ÜF L 101/Brücke",DE80M,Neukloster,L101,A 20,1999,56.0,15.0,prestressed concrete,,2.5,2022,I,1,0,6,11.717,53.9015
+BR-DE-020150,"A 20, ÜF der K39 Glasin - Babst/Brücke",DE80M,Glasin,K39,A 20,2002,47.9,11.8,prestressed concrete,,1.9,2023,I,1,0,6,11.73961,53.90654
+BR-DE-020151,"A 20, ÜF Gemeindestraße Strameuß-Glasin/Brücke",DE80M,Glasin,,A 20,2000,41.5,6.0,prestressed concrete,,2.8,2023,IV,0,0,6,11.74597,53.90772
+BR-DE-020152,"A 20, ÜF GM-Straße von Warnkenhagen n. Gr. Tessin/Brücke",DE80M,Warnkenhagen,,A 20,2000,41.5,10.0,prestressed concrete,,1.8,2023,I,1,0,6,11.77366,53.91291
+BR-DE-020153,"A 20, Talbrücke Warnkenhagen/Rifa Lübeck",DE80M,Warnkenhagen bei Neukloster,A20,G,2001,191.3,15.0,prestressed concrete,,2.4,2024,III,1,0,6,11.77822,53.91404
+BR-DE-020154,"A 20, UF Gemeindestraße Warnkenhagen-Ulrikenhof/RiFa Lübeck",DE80M,Warnkenhagen,A20,G,2000,6.1,15.0,reinforced concrete,,2.4,2023,II,0,0,6,11.79475,53.91984
+BR-DE-020155,"A 20, Wildbrücke Schattin/Brücke",DE80M,Schattin,,A 20,2004,34.5,50.0,prestressed concrete,,2.5,2021,,0,0,6,10.77278,53.80416
+BR-DE-020156,"A 20, ÜF eines Forstweges nach Duvennest/Brücke",DE80M,Lüdersdorf,,A 20,2004,46.0,6.6,prestressed concrete,,2.7,2021,IV,0,0,6,10.78094,53.81124
+BR-DE-020157,"A 20, UF Duvennester Forstgraben/Rifa Lübeck",DE80M,Duvennest,A20,,2004,13.0,15.0,reinforced concrete,restriction for heavy traffic,2.8,2021,II,0,0,6,10.78375,53.8133
+BR-DE-020158,"A 20, ÜF GM-Straße nach Duvennest/Brücke",DE80M,Duvennest,,A 20,2004,51.0,11.8,prestressed concrete,,2.5,2021,I,1,0,6,10.78918,53.81547
+BR-DE-020159,"A 20, UF Schattiner Graben/Rifa Lübeck",DE80M,Schattin,A20,,2004,13.0,16.8,reinforced concrete,restriction for heavy traffic,2.8,2021,II,0,0,6,10.81822,53.81177
+BR-DE-020160,B 104 / ÜF WiWeg Feldstraße/Brücke,DE80M,Schönberg,,B 104,1999,22.5,4.5,prestressed concrete,,2.3,2022,,0,0,6,10.92374,53.86435
+BR-DE-020161,"B 104, ÜF L 01/Brücke Dassower Straße",DE80M,Schönberg,L1001,B 104,1998,27.7,11.8,prestressed concrete,,2.5,2021,II,1,0,6,10.93525,53.86084
+BR-DE-020162,"B 104, ÜF WiWeg Kleingartenzufahrt/Brücke",DE80M,Schönberg,,B 104,1999,21.5,4.5,prestressed concrete,,1.9,2022,,0,0,6,10.93823,53.85676
+BR-DE-020163,"B 104, Maurinebrücke/Brücke",DE80M,Schönberg,B104,WiWeg.,2000,179.8,13.2,composite steel and concrete,,2.0,2023,II,0,0,6,10.94271,53.85333
+BR-DE-020164,"B 104, ÜF Bünsdorfer Straße/Brücke",DE80M,Schönberg,,B 104,1999,27.9,9.5,prestressed concrete,,2.4,2022,,0,0,6,10.95164,53.85034
+BR-DE-020165,"B 104, UF Gleisanlage/Brücke",DE80M,Schönberg,B104,WiWeg.,1999,45.1,11.5,prestressed concrete,,2.4,2023,II,0,0,6,10.95913,53.84577
+BR-DE-020166,"B 104, UF Liebeck/Brücke",DE80M,Schönberg,B104,,1999,18.9,11.5,reinforced concrete,,2.3,2022,II,0,0,6,10.95878,53.84069
+BR-DE-020167,"B 104, UF Retelsdorfer Graben/Brücke",DE80M,Schönberg,B104,,1999,18.9,11.5,reinforced concrete,,2.4,2022,II,0,0,6,10.95469,53.83614
+BR-DE-020168,"B 104, UF L 011/Brücke",DE80M,Schönberg,B104,L 1011,1999,19.9,11.5,prestressed concrete,,2.3,2022,II,0,0,6,10.9574,53.84779
+BR-DE-020169,"A 20, AS Lüdersdorf/Brücke",DE80M,Lüdersdorf,L1002,A 20,2004,48.2,12.2,prestressed concrete,,2.5,2021,II,1,0,6,10.83397,53.81017
+BR-DE-020170,"A 20, ÜF VB-Weg Lockwisch- Neuleben/Brücke",DE80M,Neuleben,,A 20,2004,45.4,6.0,prestressed concrete,restriction for heavy traffic,2.5,2021,IV,1,0,6,10.84753,53.81159
+BR-DE-020171,"A 20, UF Rupensdorfer Bach/Rifa Lübeck",DE80M,Lüdersdorf,A20,,2004,3.4,20.3,reinforced concrete,,1.8,2021,II,2,0,6,10.87141,53.81479
+BR-DE-020172,"A 20, ÜF VB-Weg Petersberg-Bechelsdorf/Brücke",DE80M,Petersberg,,A 20,2004,46.4,6.0,prestressed concrete,,2.3,2021,IV,3,0,6,10.88423,53.81554
+BR-DE-020173,"A 20, UF Niendorfer Bach/Rifa Lübeck",DE80M,Niendorf,A20,,2004,3.4,33.5,reinforced concrete,,1.8,2021,II,0,0,6,10.89794,53.81656
+BR-DE-020174,"A 20, UF der L01/Rifa Lübeck",DE80M,Niendorf,A20,L 1001,2004,21.0,15.0,reinforced concrete,,2.8,2021,III,1,0,6,10.90009,53.81694
+BR-DE-020175,"A 20, Wildunterführung/Rifa Lübeck",DE80M,Groß Siemz,A20,,2004,11.9,15.2,reinforced concrete,,2.8,2021,II,1,0,6,10.91256,53.82001
+BR-DE-020176,"A 20, ÜF der K8 NWM/Brücke",DE80M,Schönberg,K8,A 20,2004,66.0,10.0,prestressed concrete,,3.0,2021,I,0,0,6,10.92404,53.82129
+BR-DE-020177,"A 20, Talbrücke ü. d. Maurine/Rifa Lübeck (Nord)",DE80M,Groß Siemz,A20,G,2004,196.3,14.8,prestressed concrete,,2.3,2021,III,1,0,6,10.93161,53.82086
+BR-DE-020178,"A 20,UF Gemeindestraße und WW/Rifa Lübeck",DE80M,Sabow,A20,G,2004,12.6,15.0,reinforced concrete,restriction for heavy traffic,2.2,2021,II,1,0,6,10.93887,53.82035
+BR-DE-020179,"A 20, UF Graben Wohlbäk/Rifa Lübeck",DE80M,Schönberg,A20,,2004,6.6,19.8,reinforced concrete,restriction for heavy traffic,2.4,2021,II,0,0,6,10.9522,53.82146
+BR-DE-020180,"A 20, ÜF Gemeindestraße nach Torisdorf/Wirtschaftsweg über die BAB 20",DE80M,Roduchelstorf,,A 20,2004,53.2,6.0,prestressed concrete,,2.5,2021,IV,1,0,6,10.96129,53.82439
+BR-DE-020181,"A 20, AS Schönberg/Überführung der B 104",DE80M,Schönberg,B104,A 20,1998,49.6,13.2,prestressed concrete,,2.5,2021,II,6,0,6,10.96608,53.82599
+BR-DE-020182,"A 20, ÜF GM-Straße Roduchelstorf - Zehmen/Brücke",DE80M,Schönberg,,A 20,1998,47.0,9.5,prestressed concrete,,2.5,2021,I,0,0,6,10.98018,53.8288
+BR-DE-020183,"B 104, UF Gelände/Brücke / Tiefgegründete Bodenplatte",DE80M,Schönberg,B104,,2000,304.6,18.4,reinforced concrete,,2.4,2023,II,0,0,6,10.94016,53.85491
+BR-DE-020184,"A 20, Grabendurchlass/Brücke",DE80M,Roduchelstorf,A20,,2000,7.0,37.0,reinforced concrete,,2.2,2023,II,0,0,6,10.99825,53.82945
+BR-DE-020185,"A 20, Grabendurchlass/Nordbauwerk",DE80M,Roduchelstorf,A20,,2000,8.5,15.2,reinforced concrete,,2.2,2023,II,0,0,6,11.00453,53.82981
+BR-DE-020186,"A 20, ÜF GM-Straße Zehmen-Lübsee/Brücke",DE80M,Lübsee,,A 20,1998,43.0,9.5,prestressed concrete,,2.4,2021,I,1,0,6,11.02574,53.83113
+BR-DE-020187,"A 20, ÜF Kreisstraße K 15 u. Geh-u. Radweg/Brücke",DE80M,Zehmen,K15,A 20,2000,51.6,11.8,prestressed concrete,,2.3,2023,I,1,0,6,11.03703,53.83091
+BR-DE-020188,"A 20, Talbrücke Zehmen/Talbrücke Zehmen Nordbauwerk",DE80M,Zehmen,A20,,1998,141.4,14.8,prestressed concrete,,2.9,2021,III,0,0,6,11.04532,53.83027
+BR-DE-020189,"A 20, Talbrücke Radegast/Rifa Lübeck",DE80M,Törber,A20,,1998,451.0,15.0,prestressed concrete,,2.5,2021,III,0,0,6,11.06975,53.82566
+BR-DE-020190,"A 20, UF Bach/Brücke",DE80M,Jeese,A20,,2000,7.0,35.3,reinforced concrete,,2.0,2023,II,2,0,6,11.09309,53.81959
+BR-DE-020191,"A 20, UF Gemeindestraße/Nordbauwerk",DE80M,Jeese,A20,G,2000,6.3,15.2,reinforced concrete,,2.0,2023,II,1,0,6,11.09426,53.81935
+BR-DE-020192,"A 20, UF Bach/Brücke",DE80M,Jeese,A20,,2000,13.6,15.2,reinforced concrete,,2.4,2023,II,0,0,6,11.11468,53.81862
+BR-DE-020193,"A 20, ÜF Kreisstraße K17 NWM, Geh-u. Radweg/Brücke",DE80M,Jeese,K17,A 20,1998,47.5,11.8,prestressed concrete,,2.5,2021,I,1,0,6,11.12206,53.81938
+BR-DE-020194,"A 20, UF Gemeindestraße/RiFa Lübeck - Brücke über den Weg Jeese-Questin",DE80M,Jeese,A20,G,2000,12.8,15.0,reinforced concrete,,2.4,2023,II,1,0,6,11.13241,53.81968
+BR-DE-020195,"A 20, UF Graben/RiFa Lübeck - Brücke über den Pieverstorfer Graben",DE80M,Pieverstorf,A20,,2000,9.5,15.0,reinforced concrete,,1.9,2023,II,2,0,6,11.14073,53.82007
+BR-DE-020196,"A 20, UF Bach/Rifa Lübeck",DE80M,Pieverstorf,A20,,2000,18.4,15.0,prestressed concrete,,2.0,2023,II,1,0,6,11.14886,53.82089
+BR-DE-020197,"A 20, ÜF der L 02/Brücke",DE80M,Sievershagen,L2,A 20,1998,50.0,12.8,prestressed concrete,,2.5,2021,I,0,0,6,11.16478,53.82427
+BR-DE-020198,"A 20, Talbrücke ü. d. Stepenitz/Brücke Rifa Lübeck (Nord)",DE80M,Wotenitz,A20,,1998,87.6,15.0,prestressed concrete,,2.5,2021,III,2,0,6,11.18242,53.8267
+BR-DE-020199,"A 20, ÜF Gemeindestraße von Wotenitz n. Kastahn/Brücke",DE80M,Kastahn,,A 20,1998,53.2,6.0,prestressed concrete,,2.4,2021,IV,4,0,6,11.18565,53.82706
+BR-DE-020200,"A 20, AS Grevesmühlen/Brücke",DE80M,Upahl,L1003,A 20,1996,48.0,16.8,prestressed concrete,,2.8,2019,I,4,0,6,11.20953,53.83125
+BR-DE-020201,"A 20, ÜF Gemeindestraße nach Boienhagen/Brücke",DE80M,Groß Pravtshagen,,A 20,1996,45.3,6.0,prestressed concrete,,2.3,2019,IV,1,0,6,11.23761,53.82818
+BR-DE-020202,"A 20, ÜF Kreisstraße K 20/Brücke",DE80M,Plüschow,K20,A 20,1996,58.7,10.0,prestressed concrete,,2.8,2019,I,1,0,6,11.26901,53.828
+BR-DE-020203,"A 20, ÜF GM-Straße nach Friedrichshagen/Brücke",DE80M,Plüschow,,A 20,1996,58.0,11.8,prestressed concrete,,2.8,2019,I,1,0,6,11.27617,53.82824
+BR-DE-020204,"A 20, Talbrücke Poischower Mühlenbach/Brücke Rifa Lübeck (Nord)",DE80M,Plüschow,A20,G,1996,313.0,14.7,prestressed concrete,,2.8,2019,III,2,0,6,11.28146,53.82813
+BR-DE-020205,"A 20, ÜF GM-Straße von Quaal nach Groß Krankow/Brücke",DE80M,Groß Krankow,,A 20,1996,59.3,6.0,prestressed concrete,,2.0,2019,IV,1,0,6,11.31558,53.8219
+BR-DE-020206,"B 106, UF Wallensteingraben/Brücke",DE80M,Steffin,B106,,1961,5.5,11.8,reinforced concrete,,2.7,2024,II,2,0,6,11.45029,53.86941
+BR-DE-020207,"B 106, UF Wallensteingraben/Gewölbebrücke",DE80M,Dorf Mecklenburg,B106,,1951,9.5,11.0,reinforced concrete,,2.4,2022,II,1,0,6,11.45805,53.83993
+BR-DE-020208,"A 20, AS Bobitz/Brücke",DE80M,Groß Krankow,A20,A 20,1995,51.0,11.6,prestressed concrete,,2.4,2024,III,4,0,6,11.33739,53.82077
+BR-DE-020209,"A 20, ÜF der L 012/Brücke",DE80M,Groß Krankow,L12,A 20,1995,51.3,11.8,prestressed concrete,,2.5,2024,I,0,0,6,11.34371,53.82176
+BR-DE-020210,"A 20, ÜF Gemeindestraße nach Beidendorf/Brücke",DE80M,Grevesmühlen,,A 20,1996,64.5,6.0,prestressed concrete,,2.3,2019,IV,0,0,6,11.36434,53.83091
+BR-DE-020211,"A 20, Wilddurchlass/Brücke",DE80M,Wismar-Martensdorf,A20,,1995,6.9,37.2,reinforced concrete,,2.5,2024,II,1,0,6,11.40688,53.86422
+BR-DE-020212,"A 20, ÜF Gemeindestraße nach Martensdorf/Brücke",DE80M,Wismar-Martensdorf,,A 20,1995,53.2,6.0,prestressed concrete,,2.4,2024,IV,2,0,6,11.42132,53.86466
+BR-DE-020213,"A 20, AS Wismar-Mitte (B208)/Brücke",DE80M,Metelsdorf,B208,A 20,1993,57.0,15.0,prestressed concrete,,3.0,2022,II,3,0,6,11.4405,53.86246
+BR-DE-020214,"A 20,ÜF Rad- u. Fußgängerbrücke n. Metelsdorf/Brücke",DE80M,Metelsdorf,,A 20,1996,57.8,3.5,prestressed concrete,restriction for heavy traffic,2.2,2025,,3,0,6,11.44116,53.86232
+BR-DE-020215,"A 20, Talbrücke Wallensteingraben/Rifa Lübeck",DE80M,Metelsdorf,A20,,1996,257.6,15.0,prestressed concrete,,2.5,2019,III,0,0,6,11.44584,53.86124
+BR-DE-020216,"A 20, ÜF der B 106/Brücke",DE80M,Steffin,B106,A 20,1995,66.8,14.8,prestressed concrete,,2.5,2024,II,0,0,6,11.45216,53.8596
+BR-DE-020217,"A 20, ÜF GM-Straße von Karow nach Rosenthal/Brücke",DE80M,Karow,,A 20,1996,58.0,10.0,prestressed concrete,,2.0,2019,I,1,0,6,11.46006,53.85756
+BR-DE-020218,"A 20, Talbrücke Rosenthal/Rifa Lübeck",DE80M,Rosenthal,A20,G,1996,216.2,15.0,prestressed concrete,,2.8,2019,III,1,0,6,11.46882,53.85621
+BR-DE-020219,"A 20, ÜF GM-Straße nach Triwalk/Brücke",DE80M,Triwalk,,A 20,1997,49.5,10.0,prestressed concrete,,2.4,2019,I,1,0,6,11.48565,53.85679
+BR-DE-020220,B 106; ÜF Woltersdorfer Weg/Brücke,DE80M,Wismar,,B 106,1998,69.0,9.8,prestressed concrete,,2.4,2021,,0,0,6,11.41103,53.89039
+BR-DE-020221,"B 106, ÜF Tschaikowskistraße/Brücke",DE80M,Wismar,B106,B 106 (Ast),1998,54.0,11.8,prestressed concrete,,2.3,2021,II,1,0,6,11.41784,53.88556
+BR-DE-020222,"B 106, UF Köppernitz/Brücke",DE80M,Wismar,B106,,1998,3.9,39.9,reinforced concrete,,1.4,2021,II,1,0,6,11.42264,53.87952
+BR-DE-020223,"B 106, ÜF L 012/Brücke",DE80M,Wismar,L1012,B 106,1998,27.3,19.3,prestressed concrete,,2.7,2021,II,8,0,6,11.42302,53.87706
+BR-DE-020224,"A 20, Wildbrücke Köchelsdorf/Brücke",DE80M,Köchelsdorf,,A 20,1996,36.2,39.5,prestressed concrete,restriction for heavy traffic,2.5,2019,,0,0,6,11.36678,53.83318
+BR-DE-020225,"A 20, ÜF K21 NWM/Brücke",DE80M,Beidendorf,K21,A 20,1995,48.5,11.8,prestressed concrete,,2.4,2024,I,0,0,6,11.36851,53.83528
+BR-DE-020226,"A 20, UF Gemeindestraße Tressow - Lutterstorf/Brücke",DE80M,Lutterstorf,A20,G,2001,6.2,37.2,reinforced concrete,,1.8,2020,II,0,0,6,11.373,53.84477
+BR-DE-020227,"A 20, UF Wildwechsel bei Barnekow/Brücke",DE80M,Barnekow,A20,,2001,8.2,45.5,steel,,2.1,2020,II,1,0,6,11.37391,53.84674
+BR-DE-020228,"A20, ÜF Gemeindestraße von Luttersdorf n. Barnekow/Brücke",DE80M,Barnekow,,A 20,1996,50.1,6.0,prestressed concrete,,2.3,2019,IV,0,0,6,11.37538,53.84911
+BR-DE-020229,"A 20, Wild-ÜF Barnekow/Brücke",DE80M,Barnekow,,A 20,1997,36.8,39.5,prestressed concrete,restriction for heavy traffic,2.4,2020,,2,0,6,11.38306,53.85626
+BR-DE-020230,"A20, ÜF Gemeindestraße von Klüssendorf n. Barnekow/Brücke",DE80M,Barnekow,,A 20,1996,63.6,6.0,prestressed concrete,,2.3,2019,IV,1,0,6,11.38604,53.85801
+BR-DE-020231,"A 20, Talbrücke Barnekow/Rifa Lübeck (Nord)",DE80M,Barnekow,A20,G,1996,106.2,14.7,prestressed concrete,,2.8,2019,III,1,0,6,11.39413,53.8615
+BR-DE-020232,"A 14,ÜF Gemeindestraße von Greese nach Kritzow/Brücke",DE80M,Wismar,,A 14,1997,40.0,6.0,prestressed concrete,,2.3,2020,IV,0,0,6,11.53025,53.8825
+BR-DE-020233,"A 14, ÜF der B 105/Brücke",DE80M,Wismar,B105,A 14,1997,49.7,14.0,prestressed concrete,,2.4,2020,II,0,0,6,11.52649,53.8915
+BR-DE-020234,"A 20, ÜF der L 103/Brücke",DE80M,Kritzow,L103,A 20,1999,51.8,10.5,prestressed concrete,,2.4,2022,I,0,0,6,11.54351,53.88002
+BR-DE-020235,"A 20, ÜF der K 31/Brücke",DE80M,Zweihausen,K31,A 20,1999,73.0,11.8,prestressed concrete,,2.4,2022,I,0,0,6,11.55716,53.88121
+BR-DE-020236,"A 20, ÜF der Gemeindestraße Krassow/Brücke",DE80M,Krassow,,A 20,2000,50.0,11.8,prestressed concrete,,3.0,2023,I,0,0,6,11.57996,53.88062
+BR-DE-020237,"A 20, UF Gemeindestraße Sellin/Rifa Lübeck",DE80M,Sellin,A20,G,2000,8.0,15.0,reinforced concrete,,2.7,2023,II,1,0,6,11.60588,53.87439
+BR-DE-020238,"A 20, UF der GM-Straße Zurow-Ravensruh/RIFA Lübeck",DE80M,Zurow,A20,G,2000,13.2,18.4,reinforced concrete,,2.9,2023,II,0,0,6,11.61948,53.87127
+BR-DE-020239,"A 20, AS Zurow/RIFA Lübeck",DE80M,Sellin,A20,A 20 (Ast),2000,17.4,16.0,reinforced concrete,,2.8,2023,II,0,0,6,11.6227,53.87088
+BR-DE-020240,"A 20, UF-Bauwerk Stahlbeton-Rahmendurch/Brücke",DE80M,Zurow,A20,,2000,2.8,43.5,reinforced concrete,,1.4,2023,II,3,0,6,11.63076,53.8706
+BR-DE-020241,"A 20, ÜF Gemeindestraße nach Rügkamp/Brücke",DE80M,Zurow,,A 20,2000,45.0,6.0,prestressed concrete,,2.5,2023,IV,0,0,6,11.64827,53.87299
+BR-DE-020242,"A 14, AK Wismar (A14/A20)/Rifa Schwerin",DE80M,Wismar,A14,A 20,2000,64.0,14.8,prestressed concrete,,2.3,2023,II,1,0,6,11.53519,53.87832
+BR-DE-020243,"A 14, ÜF L103/Brücke",DE80M,Greese,L103,A 14,2005,50.5,10.5,prestressed concrete,,2.5,2022,I,0,0,6,11.53892,53.87637
+BR-DE-020244,"A 14, AS Jesendorf ÜF L101/Brücke",DE80M,Jesendorf,L101,A 14,2005,49.0,12.2,prestressed concrete,restriction for heavy traffic,2.4,2022,I,1,0,6,11.60728,53.80585
+BR-DE-020245,"A 14, ÜF Gemeindestraße Jesendorf - Nepersdorf/Brücke",DE80M,Jesendorf,,A 14,2005,43.0,4.5,prestressed concrete,,2.2,2022,I,0,0,6,11.60175,53.81077
+BR-DE-020246,"A 14, UF Gemeindestraße Tarzow-Nepersdorf/Bauwerk 4",DE80M,Neperstorf,A14,WiWeg.,2005,7.6,34.0,reinforced concrete,,2.3,2022,I,0,0,6,11.59052,53.81679
+BR-DE-020247,"A 14, ÜF Gemeindestraße nach Nepersdorf/Bauwerk 05",DE80M,Schimm,,A 14,2006,45.5,4.5,prestressed concrete,,2.4,2023,I,0,0,6,11.58407,53.82602
+BR-DE-020248,"A 14, ÜF Gemeindestraße von Jesendorf n. Fahren/BW 06",DE80M,Fahren,,A 14,2005,43.0,4.5,prestressed concrete,,2.2,2022,I,2,0,6,11.58936,53.83712
+BR-DE-020249,"A 14, ÜF Gemeindestraße Fahren-Fahren Ausbau/Brücke",DE80M,Fahren,,A 14,2005,43.0,4.5,prestressed concrete,,2.0,2022,I,2,0,6,11.59448,53.85089
+BR-DE-020250,"A 14, ÜF Gemeindestraße Kahlenberg-Krassow/BW 09",DE80M,Kahlenberg,,A 14,2011,43.0,4.5,prestressed concrete,,2.4,2022,I,0,0,6,11.57572,53.86395
+BR-DE-020251,"A 14, ÜF Gemeindestraße Zurow-Kahlen/Brücke",DE80M,Kahlenberg,,A 14,2005,53.2,6.0,prestressed concrete,,2.0,2022,I,0,0,6,11.58932,53.8579
+BR-DE-020252,"A 14, ÜF Gemeindestraße Levetzow-Krassow/Bauwerk 10",DE80M,Krassow,,A 14,2006,44.5,5.0,prestressed concrete,,1.4,2023,I,0,0,6,11.55273,53.86897
+BR-DE-020253,"A 14, UF Abflussgraben Tarzower See/Teilbauwerk Rifa AD Schwerin",DE80M,Tarzow,A14,WiWeg.,2005,65.0,14.2,prestressed concrete,,2.4,2023,I,0,0,6,11.59372,53.81487
+BR-DE-020254,"A 14, UF Gewässer u. Amphibiendurchlass/Bauwerk Süd",DE80M,Tarzow,A14,,2006,11.1,18.0,reinforced concrete,,2.3,2023,I,0,0,6,11.561,53.86614
+BR-DE-020255,"A 14, UF Gewässer u. Amphibiendurchlass unter WW/Bauwerk 9.2",DE80M,Lübow,,,2006,11.8,4.5,reinforced concrete,,1.2,2023,I,0,0,6,11.561,53.86614
+BR-DE-020256,"A 14, UF Gewässer u. Amphibiendurchlaß/Brücke (Rifa BAB A 24)",DE80M,Lübow,A14,,2006,8.3,14.1,reinforced concrete,restriction for heavy traffic,2.0,2023,I,1,0,6,11.54463,53.87383
+BR-DE-020257,"A 14, UF Gewässer u. Amphibiendurchlaß unter WW/Bauwerk 10.2",DE80M,Lübow,,,2006,9.2,4.5,reinforced concrete,,2.0,2023,I,1,0,6,11.54462,53.87383
+BR-DE-020258,"A 20, Talbrücke Triwalk/Rifa Lübeck",DE80M,Triwalk,A20,L 102,1996,390.4,15.0,prestressed concrete,,2.5,2024,III,1,1,6,11.50561,53.86327
+BR-DE-020259,"A 20, Talbrücke Greese/Rifa Lübeck",DE80M,Greese,A20,,1995,166.2,15.0,prestressed concrete,,3.0,2024,III,0,0,6,11.51857,53.87038
+BR-DE-020260,"A 20, ÜF Gemeindestraße nach Greese/Brücke",DE80M,Greese,,A 20,1996,55.0,6.0,prestressed concrete,,2.3,2019,IV,0,0,6,11.52354,53.87331
+BR-DE-020261,"A 20, Wildunterführung/Brücke",DE80M,Greese,A20,,1996,6.6,40.0,reinforced concrete,,2.0,2023,II,1,0,6,11.52614,53.87474
+BR-DE-020262,"B 192, UF Mühlenbach/Brücke",DE80M,Warin,B192,,1995,7.2,9.0,steel,,3.2,2025,III,1,0,6,11.70233,53.79967
+BR-DE-020263,"A 20, Talbrücke Nevern/Rifa Lübeck (Nord)",DE80M,Nevern,A20,G,1999,190.0,14.7,prestressed concrete,,2.7,2022,III,1,0,6,11.66584,53.87954
+BR-DE-020264,"A 20, ÜF der GM-Straße Nevern/Brücke",DE80M,Nevern,,A 20,2000,51.0,11.2,prestressed concrete,,2.3,2023,I,2,0,6,11.66902,53.88107
+BR-DE-020265,"A 20, ÜF der Kreisstraße K 38/Brücke",DE80M,Neukloster,K38,A 20,2000,56.4,11.8,prestressed concrete,,2.4,2023,I,2,0,6,11.68495,53.88893
+BR-DE-020266,"A 20, Wilddurchlaß/Brücke",DE80M,Neuhof,A20,,2000,2.8,54.0,reinforced concrete,restriction for heavy traffic,2.0,2023,II,0,0,6,11.69168,53.89193
+BR-DE-020267,"A 20, Wilddurchlaß/Brücke",DE80M,Neuhof,A20,,2000,2.8,55.5,reinforced concrete,,2.0,2023,II,0,0,6,11.69292,53.89246
+BR-DE-020268,"A 20, Wilddurchlaß/Brücke",DE80M,Neuhof,A20,,2000,3.0,27.5,reinforced concrete,restriction for heavy traffic,1.9,2023,II,1,0,6,11.69606,53.8938
+BR-DE-020269,"A 20, UF Hopfenbach/Rifa Lübeck",DE80M,Neuhof,A20,,2000,17.5,15.0,reinforced concrete,restriction for heavy traffic,2.0,2023,II,1,0,6,11.69954,53.89525
+BR-DE-020270,"A 20, Wildbrücke Pinnowhof/Brücke",DE80M,Neukloster,,A 20,2000,34.5,43.5,reinforced concrete,,2.5,2022,,0,0,6,11.7034,53.8968
+BR-DE-020271,"B 104, UF Bürgermeistergraben/Brücke",DE80M,Rehna,B104,,1994,14.6,1.0,reinforced concrete,,2.8,2023,I,0,0,6,11.0443,53.78224
+BR-DE-020272,"B 208, UF Radegast/Brücke",DE80M,Gadebusch,B208,,1994,9.2,13.0,reinforced concrete,,2.4,2024,II,2,0,6,11.11174,53.70518
+BR-DE-020273,"B 208, UF Stepenitz/Brücke",DE80M,Mühlen Eichsen,B208,,1995,10.5,15.0,reinforced concrete,,2.4,2019,II,0,0,6,11.25162,53.7592
+BR-DE-020274,"A14, UF Mühlenbach/RIFA Dresden",DE80M,Ventschow,A14,L 31,2010,501.0,14.4,prestressed concrete,restriction for heavy traffic,2.4,2021,I,0,0,6,11.59932,53.77587
+BR-DE-020275,"A 14,UF VB-Weg Jesendorf-Neuhof/Brücke",DE80M,Jesendorf,A14,G,2009,7.1,34.0,reinforced concrete,,2.5,2020,I,0,0,6,11.60802,53.79236
+BR-DE-020276,"A 14, ÜF Wildwechsel und Fahrweg/Wildwechselüberführung mit Fahrweg über die A14",DE80M,Ventschow,,A 14,2009,32.2,37.0,reinforced concrete,restriction for heavy traffic,2.0,2020,,0,0,6,11.60496,53.78833
+BR-DE-020277,"B 104, Radegasttalbrücke/Brücke",DE80M,Gadebusch,B104,,1993,216.0,14.5,prestressed concrete,,3.0,2022,II,1,0,6,11.1183,53.69184
+BR-DE-020278,"B 104, ÜF Wakenstädter Weg/Brücke",DE80M,Gadebusch,,B 104,1992,56.0,11.2,prestressed concrete,,2.4,2021,,0,0,6,11.11186,53.6931
+BR-DE-020279,"B 104, ÜF L 041/Brücke",DE80M,Gadebusch,L1041,B 104,1993,22.4,14.8,prestressed concrete,,2.5,2022,II,1,0,6,11.0978,53.69577
+BR-DE-020280,"B 104, ÜF L 041/Brücke",DE80M,Gadebusch,L1041,B 104,1992,23.0,11.2,prestressed concrete,,2.4,2021,II,0,0,6,11.1009,53.69435
+BR-DE-020281,"B 104, UF Aubach/Brücke",DE80M,Kirch Stück,B104,WiWeg.,2005,64.0,15.0,prestressed concrete,restriction for heavy traffic,2.3,2023,I,1,0,6,11.39644,53.67962
+BR-DE-020282,"B 105, UF Schöpfwerksgraben/Brücke",DE80N,Mesekenhagen,B105,,2010,12.7,11.6,reinforced concrete,,1.3,2021,I,0,0,6,13.3096,54.15686
+BR-DE-020283,"B 105, OU Greifswald, UF der K 5/Brücke",DE80N,Neuenkirchen,B105,K 5,2002,29.5,15.0,prestressed concrete,,2.2,2019,II,3,0,6,13.35588,54.12084
+BR-DE-020284,"B 105, UF des Ryck/Brücke",DE80N,Wackerow,B105,,1997,44.0,13.0,prestressed concrete,,1.5,2020,II,2,0,6,13.34128,54.09935
+BR-DE-020285,"B 105, OU HGW, UF Immenh. Graben, Grei 2/Brücke",DE80N,Dreizehnhausen,B105,,2001,6.1,16.0,reinforced concrete,,1.0,2018,II,0,0,6,13.34419,54.11467
+BR-DE-020286,"B 105, OU HGW, UF DB AG, HGW - HST/Brücke",DE80N,Wackerow,B105,WiWeg.,2002,43.5,15.0,composite steel and concrete,,2.2,2019,II,1,0,6,13.3409,54.1114
+BR-DE-020287,"B 105, OU HGW, UF K4/Brücke",DE80N,Wackerow,B105,K 4,2001,20.0,11.6,prestressed concrete,,1.7,2018,II,4,0,6,13.33842,54.10881
+BR-DE-020288,"A 20, ÜF L 261, Dersekow-Görmin/Brücke",DE80N,Klein Zastrow,L261,A 20,2005,40.6,12.2,prestressed concrete,restriction for heavy traffic,2.3,2022,I,0,0,6,13.28495,54.01842
+BR-DE-020289,"A 20, ÜF GM-Str. Alt Pansow-Johannisthal/Brücke",DE80N,Alt Pansow,,A 20,2005,42.8,6.0,prestressed concrete,,2.2,2022,IV,2,1,6,13.24508,54.0554
+BR-DE-020290,"A 20, ÜF der K 8 VG/Brücke",DE80N,Dersekow,K8,A 20,2005,40.8,10.5,prestressed concrete,,2.4,2022,I,1,0,6,13.25783,54.04741
+BR-DE-020291,"A 20, UF Schwinge/Brücke, Rifa Lübeck",DE80N,Dersekow,A20,,2005,51.0,14.4,prestressed concrete,restriction for heavy traffic,2.5,2022,II,0,0,6,13.27523,54.03167
+BR-DE-020292,"B 109, UF DB AG/Brücke",DE80N,Diedrichshagen,B109,,2007,30.6,13.2,composite steel and concrete,,2.4,2019,I,0,0,6,13.46566,54.0561
+BR-DE-020293,"B 109, OU HGW, UF Graben 25, Grei 12/Brücke",DE80N,Greifswald,B109,,2004,5.8,16.8,reinforced concrete,,1.0,2021,II,1,0,6,13.38521,54.06063
+BR-DE-020294,"B 109, OU HGW, ÜF Wirtschaftsweg, Grei 13/Brücke",DE80N,Greifswald,,B 109,2004,38.2,5.0,prestressed concrete,,1.7,2021,V,0,0,6,13.40156,54.06126
+BR-DE-020295,"B 109, OU HGW, UF Graben 25/2/002,Grei14/",DE80N,Greifswald,B109,,2004,5.8,11.5,reinforced concrete,,1.2,2021,II,0,0,6,13.40282,54.06137
+BR-DE-020296,"B 109, OU HGW, UF DB AG, Grei 15/Brücke",DE80N,Greifswald,B109,WiWeg.,2004,44.0,11.5,composite steel and concrete,,2.4,2021,I,0,0,6,13.41652,54.06403
+BR-DE-020297,"B 105, ÜF B 109 (Grei 7)/",DE80N,Greifswald,B109,B 105,1998,47.6,15.2,prestressed concrete,,2.3,2021,II,0,0,6,13.34386,54.0898
+BR-DE-020298,"B 109, OU HGW, ÜF Gemeindestraße/Brücke",DE80N,Greifswald,,B 109,1998,40.4,6.8,prestressed concrete,,1.9,2021,,1,0,6,13.3425,54.07606
+BR-DE-020299,"B 109, OU HGW, ÜF L 261, Grei 9/",DE80N,Hinrichshagen,L261,B 109,2000,43.1,12.2,prestressed concrete,restriction for heavy traffic,2.3,2021,II,3,0,6,13.34543,54.07168
+BR-DE-020300,"B 109,OU HGW, ÜF L 35/Brücke",DE80N,Greifswald,L35,B 109,1999,43.0,17.2,prestressed concrete,restriction for heavy traffic,1.9,2021,II,2,0,6,13.37846,54.06077
+BR-DE-020301,"B 109, OU HGW, ÜF Wirtschaftsweg/Brücke",DE80N,Greifswald,,B 109,1999,39.4,4.5,prestressed concrete,,1.9,2021,,0,0,6,13.36053,54.06829
+BR-DE-020302,"B 105, OU HGW, UF Graben/",DE80N,Greifswald,B105,,2000,4.0,16.0,reinforced concrete,,1.2,2018,II,2,0,6,13.34415,54.09298
+BR-DE-020303,"B 109, UF Hanshäger Bach/Brücke",DE80N,Hanshagen,B109,,1974,10.5,13.0,prestressed concrete,,1.3,2023,II,0,0,6,13.52642,54.03949
+BR-DE-020304,"B 111, Peenebrücke Wolgast/Überbau 1",DE80N,Wolgast,B111,,1997,55.2,19.2,steel,,2.7,2019,II,2,0,6,13.78664,54.05488
+BR-DE-020305,"B 111, UF DB AG/",DE80N,Mahlzow,B111,,2000,7.3,42.7,reinforced concrete,,1.9,2023,II,3,0,6,13.79178,54.05715
+BR-DE-020306,"B 111, Schloßgrabenbrücke/Brücke",DE80N,Wolgast,B111,,2000,21.0,20.8,reinforced concrete,,1.7,2018,II,8,0,6,13.78098,54.05398
+BR-DE-020307,"B 194, UF Schöpfwerksgraben/Brücke",DE80N,Rustow,B194,,1972,7.2,11.5,reinforced concrete,,1.4,2018,II,0,0,6,13.1062,53.96607
+BR-DE-020308,"B 194, UF Graben/BW 1, Brücke im Zuge der B 194 bei Loitz",DE80N,Loitz,B194,,2010,10.8,11.5,reinforced concrete,restriction for heavy traffic,1.2,2021,I,0,0,6,13.11158,53.96934
+BR-DE-020309,"B 194, UF Ibitzbach/BW 2, Brücke im Zuge der B 194, bei Loitz",DE80N,Loitz,B194,,2010,13.4,11.5,reinforced concrete,restriction for heavy traffic,2.0,2021,I,0,0,6,13.13018,53.98558
+BR-DE-020310,"B 194, UF Graben/BW 3, Brücke bei Loitz",DE80N,Loitz,B194,,2010,9.8,11.5,reinforced concrete,restriction for heavy traffic,2.0,2021,I,0,0,6,13.13234,53.98652
+BR-DE-020311,"B 194, UF Schöpfwerksgraben (Radwegbrücke)/Radwegbrücke",DE80N,Rustow,,,2024,12.0,2.5,steel,,1.1,2024,,0,0,6,13.10604,53.96604
+BR-DE-020312,"B 194, UF Voßbach/Radwegbrücke",DE80N,Rustow,,,2024,8.0,2.5,steel,,2.0,2024,,0,0,6,13.09865,53.96408
+BR-DE-020313,"B 110, ÜF Gemeindestraße/",DE80N,Jarmen,,B 110,1999,24.0,10.0,prestressed concrete,,1.7,2022,II,0,0,6,13.32558,53.91771
+BR-DE-020314,"B 110, UF Kuckucksgraben/",DE80N,Tutow,B110,,2016,8.5,12.8,reinforced concrete,,1.3,2022,I,0,0,6,13.2425,53.90602
+BR-DE-020315,B 110 - Brücke über den Graben K 94/,DE80N,Zemmin,B110,,2021,9.1,13.4,reinforced concrete,,1.0,2021,,0,0,6,13.25749,53.91834
+BR-DE-020316,"B 110, UF Völschowbach/Brücke",DE80N,Groß Toitin,B110,,1937,3.6,21.2,reinforced concrete,,3.0,2021,III,0,0,6,13.37984,53.90472
+BR-DE-020317,"B 111, UF der Swinow/Brücke",DE80N,Upatel,B111,,2003,9.5,13.0,reinforced concrete,,1.9,2020,II,3,1,6,13.45752,53.94085
+BR-DE-020318,"A 20, AS Gützkow/Brücke",DE80N,Gützkow,A20,A 20,2002,42.2,11.5,prestressed concrete,,2.5,2019,III,1,0,6,13.36787,53.94851
+BR-DE-020319,"A 20, ÜF GM-Straße Neuendorf/Brücke",DE80N,Neuendorf,,A 20,2002,40.0,7.5,prestressed concrete,,2.2,2019,I,1,0,6,13.36082,53.94131
+BR-DE-020320,"A 20, ÜF GM-Straße Klein Toitin/Brücke",DE80N,Klein Toitin,,A 20,2002,40.0,7.5,prestressed concrete,,2.4,2019,I,1,0,6,13.34983,53.90486
+BR-DE-020321,"A 20, ÜF Gemeindestraße nach Göslow/Brücke",DE80N,Alt Negentin,,A 20,2005,40.5,6.0,prestressed concrete,restriction for heavy traffic,2.4,2022,IV,0,0,6,13.32554,53.99482
+BR-DE-020322,"A 20, ÜF Gemeindestraße nach Schmoldow/Brücke",DE80N,Alt Negentin,,A 20,2005,41.5,6.0,prestressed concrete,,2.4,2022,IV,0,0,6,13.35269,53.98083
+BR-DE-020323,"A 20, UF Graben/Brücke, Rifa Lübeck",DE80N,Bandelin,A20,,2005,7.7,14.1,reinforced concrete,restriction for heavy traffic,2.0,2022,II,0,0,6,13.35526,53.97872
+BR-DE-020324,"A 20, ÜF K6 VG nach Kuntzow/Brücke",DE80N,Bandelin,,A 20,2005,38.7,10.0,prestressed concrete,,2.3,2022,I,0,0,6,13.36663,53.96321
+BR-DE-020325,"A 20, UF Graben/Brücke, Rifa Lübeck",DE80N,Gützkow,A20,,2005,11.0,17.0,reinforced concrete,restriction for heavy traffic,2.0,2022,II,0,0,6,13.36804,53.959
+BR-DE-020326,"B 111, Entlastungsstrecke, UF Graben/",DE80N,Gützkow,B111,,2005,12.0,11.5,reinforced concrete,,1.7,2022,II,0,0,6,13.40679,53.94228
+BR-DE-020327,"B 111, Entlastungsstrecke, UF Graben L71/",DE80N,Gützkow,B111,,2005,30.0,11.5,reinforced concrete,,2.4,2022,II,0,0,6,13.41269,53.94254
+BR-DE-020328,"B 111, Entlastungsstrecke, UF Swinow/",DE80N,Gützkow,B111,,2005,40.5,12.4,composite steel and concrete,,1.4,2022,II,0,0,6,13.44281,53.93602
+BR-DE-020329,"B 110, UF Wildwechsel/",DE80N,Jarmen,B110,,1996,2.2,23.9,reinforced concrete,,1.4,2019,II,0,0,6,13.35945,53.91264
+BR-DE-020330,"A 20, Talbrücke über die Peene/Vorlandbrücke Nordost; Achsen 10-150",DE80N,Jarmen,A20,L 35,2000,543.5,11.4,prestressed concrete,,2.7,2024,III,0,0,6,13.34911,53.92927
+BR-DE-020331,"A 20, Talbrücke über die Peene/Strombrücke Ost; Achsen 150-210",DE80N,Jarmen,A20,,2000,318.7,11.4,composite steel and concrete,,2.5,2024,III,0,0,6,13.34973,53.9254
+BR-DE-020332,"A 20, Talbrücke über die Peene/Vorlandbrücke Südost; Achsen 210-270",DE80N,Jarmen,A20,Gehweg,2000,249.4,11.4,prestressed concrete,,2.5,2024,III,0,0,6,13.35056,53.92289
+BR-DE-020333,"A 20, AS Jarmen/Brücke",DE80N,Jarmen,B110,A 20,2001,42.3,13.1,prestressed concrete,,2.4,2019,II,0,0,6,13.35337,53.91273
+BR-DE-020334,"B 111, UF der VG 35/",DE80N,Neppermin,B111,K 35,1931,7.6,7.5,reinforced concrete,,3.0,2018,I,1,0,6,14.04322,53.94051
+BR-DE-020335,"B 111, UF der Großen Beek/",DE80N,Pudagla,B111,,1999,11.0,12.2,reinforced concrete,,2.0,2021,II,0,0,6,14.07121,53.97008
+BR-DE-020336,"A 20, ÜF K106 VG/Brücke",DE80N,Pritzenow,K106,A 20,2004,38.2,10.0,prestressed concrete,,2.3,2021,I,0,0,6,13.328,53.83793
+BR-DE-020337,"A20, entlang Gemeindestraße + Graben L109/Brücke",DE80N,Völschow,,,2004,3.0,7.8,steel,,1.9,2021,IV,0,0,6,13.32689,53.83363
+BR-DE-020338,"A20, UF Graben L109/Brücke",DE80N,Völschow,A20,,2004,6.2,35.8,steel,restriction for heavy traffic,2.3,2021,II,0,0,6,13.32689,53.83363
+BR-DE-020339,"A 20, UF Gemeindestraße + Graben/Brücke, Rifa Lübeck",DE80N,Klein Toitin,A20,G,2002,16.1,14.2,reinforced concrete,,2.8,2025,II,1,1,6,13.34261,53.89743
+BR-DE-020340,"A 20, ÜF Gemeindestraße von Völschow n. Kadow/Brücke",DE80N,Völschow,,A 20,2004,42.6,6.0,prestressed concrete,,2.5,2022,IV,1,0,6,13.34572,53.88192
+BR-DE-020341,"A20, UF Graben L74/Brücke",DE80N,Völschow,A20,,2004,6.2,36.7,steel,,2.1,2022,II,0,0,6,13.34755,53.87548
+BR-DE-020342,"A20, ÜF K107 VG/Brücke",DE80N,Völschow,K107,A 20,2004,38.2,10.0,prestressed concrete,restriction for heavy traffic,2.5,2022,I,1,0,6,13.34667,53.87178
+BR-DE-020343,"A 20, ÜF WiWeg nach Jagetzow/Brücke",DE80N,Jagetzow,,A 20,2004,41.4,6.0,prestressed concrete,restriction for heavy traffic,2.8,2021,IV,0,0,6,13.3395,53.86177
+BR-DE-020344,"A 20, Zufahrt zur TR-Anlage ""Demminer Land""/Brücke",DE80N,Jagetzow,A20,A 20,2004,39.6,11.0,prestressed concrete,,2.3,2021,III,2,0,6,13.33724,53.85855
+BR-DE-020345,"A 20, UF Graben L110 (77)/Brücke, RiFa Lübeck",DE80N,Völschow,A20,,2004,6.6,14.0,reinforced concrete,restriction for heavy traffic,2.0,2021,II,0,0,6,13.33341,53.85198
+BR-DE-020346,"B 110, UF Peene-Süd-Kanal/Brücke",DE80N,Dersewitz,B110,,1981,21.0,11.5,prestressed concrete,,2.5,2021,II,0,0,6,13.51259,53.87168
+BR-DE-020347,"B 110, UF Stegenbach/Brücke",DE80N,Görke,B110,,2001,11.9,13.2,reinforced concrete,,1.3,2018,II,1,1,6,13.63502,53.85208
+BR-DE-020348,"B 109, ÜF Kreisstraße VG 58/Brücke",DE80N,Anklam,K58,B 109,2001,33.2,11.8,reinforced concrete,,2.0,2018,II,0,0,6,13.66272,53.84615
+BR-DE-020349,"B 109, OU Anklam, ÜF B 110/Brücke",DE80N,Anklam,B110,B 109,2002,30.0,16.5,composite steel and concrete,,2.5,2018,II,1,0,6,13.66101,53.85276
+BR-DE-020350,"B 199, UF des Peene-Süd-Kanals/Brücke",DE80N,Albinshof,B199,,2010,15.0,10.5,reinforced concrete,restriction for heavy traffic,1.1,2021,I,1,0,6,13.5213,53.82449
+BR-DE-020351,"B 199, UF des Stegenbach/Brücke",DE80N,Görke,B199,,2018,7.7,20.2,reinforced concrete,,1.2,2023,I,0,0,6,13.63652,53.8511
+BR-DE-020352,"B 110, UF Graben/Brücke",DE80N,Johanneshof,B110,,1966,3.3,11.2,reinforced concrete,restriction for heavy traffic,1.9,2023,II,3,0,6,13.80951,53.87254
+BR-DE-020353,"B 109, UF Mühlengraben/Brücke",DE80N,Ziethen,B109,,1994,3.0,21.2,steel,,1.1,2020,II,1,0,6,13.6787,53.88618
+BR-DE-020354,"B 109, UF DB AG/Anschlußbauwerk Süd",DE80N,Anklam,B109,,1988,25.2,10.3,prestressed concrete,,2.0,2023,II,1,0,6,13.68741,53.86747
+BR-DE-020355,"B 110, Peenebrücke Zecherin/Überbau I - Fachwerk",DE80N,Zecherin,B110,,1999,59.4,10.0,steel,,3.0,2022,II,1,0,6,13.82734,53.86571
+BR-DE-020356,"B 109, Peenebrücke Anklam/Dammbauwerk Süd",DE80N,Anklam,B109,G,1992,140.0,13.0,prestressed concrete,,2.3,2023,III,1,0,6,13.6853,53.85876
+BR-DE-020357,"B 110, Redoute Anklam, UF der B 109/Brücke",DE80N,Anklam / Ziethen,B110,B 109,2009,32.8,11.5,reinforced concrete,restriction for heavy traffic,1.3,2020,I,2,0,6,13.69221,53.88305
+BR-DE-020358,"B 109, OU Anklam, UF Gemeindestraße/Brücke",DE80N,Anklam,B109,G,2011,7.2,11.6,reinforced concrete,,1.1,2023,I,0,0,6,13.67933,53.85557
+BR-DE-020359,"B 109, UF Ausfahrrampe (OU Anklam)/Brücke über die Ausfahrrampe",DE80N,Anklam,B109,B 109,2013,10.8,10.5,reinforced concrete,,2.0,2018,I,0,0,6,13.68186,53.85644
+BR-DE-020360,"B 110, Redoute Anklam, UF Radweg/",DE80N,Anklam / Ziethen,B110,G+R,2009,8.6,11.5,reinforced concrete,restriction for heavy traffic,1.0,2020,I,2,0,6,13.69696,53.88366
+BR-DE-020361,"B 109, OU Anklam - südl. Stadtanschluß/Brücke",DE80N,Anklam,B109,B 109,1999,33.2,12.0,reinforced concrete,,2.4,2021,II,0,0,6,13.71715,53.8346
+BR-DE-020362,"B 109, OU Anklam, ÜF Gellendiner Weg/",DE80N,Gellendin,,B 109,1998,26.5,10.0,prestressed concrete,,1.5,2021,II,0,0,6,13.70266,53.83402
+BR-DE-020363,"B 109, OU Anklam, UF Graben/",DE80N,Anklam,B109,,1998,7.5,20.5,reinforced concrete,,1.2,2021,II,1,0,6,13.6985,53.83409
+BR-DE-020364,"B 109, ÜF B 197/",DE80N,Anklam,B197,B 109,1999,33.2,16.2,reinforced concrete,,2.2,2021,II,1,0,6,13.68197,53.83669
+BR-DE-020365,"B 110, Grenzübergang Polen, UF Torfkanal/Brücke",DE80N,Garz,B110,,2006,13.0,8.6,reinforced concrete,,1.3,2023,I,0,0,6,14.21319,53.8911
+BR-DE-020366,"B 197, UF Peene-Süd-Kanal/Brücke",DE80N,Sarnow,B197,,2010,15.0,13.2,reinforced concrete,,1.1,2021,I,1,0,6,13.62183,53.75102
+BR-DE-020367,"B 109, UF des Mühlgraben/Brücke",DE80N,Rathebur,B109,,1968,10.5,11.6,prestressed concrete,,2.3,2023,II,0,0,6,13.78265,53.74568
+BR-DE-020368,"B 109, UF Bach/",DE80N,Finkenbrück,B109,,1999,5.3,13.6,reinforced concrete,,1.3,2023,II,0,0,6,13.86408,53.70005
+BR-DE-020369,"B 109, UF Zarow/Brücke",DE80N,Ferdinandshof,B109,,2002,22.1,13.2,prestressed concrete,,1.3,2019,II,0,0,6,13.8856,53.67535
+BR-DE-020370,B 109 - Radwegbrücke/Radwegbrücke über den Schöpfwerksgraben L 19/4,DE80N,Ferdinandshof,,,2023,8.8,3.0,reinforced concrete,,1.0,2023,,0,0,6,13.88253,53.68377
+BR-DE-020371,"A 20, ÜF K65 VG/Brücke",DE80N,Schwarzensee,K65,A 20,2001,43.9,11.8,prestressed concrete,,2.3,2019,I,0,0,6,13.74527,53.53169
+BR-DE-020372,"A 20, ÜF L32/Brücke",DE80N,Strasburg,L32,A 20,2001,43.7,12.2,prestressed concrete,,2.3,2019,I,1,0,6,13.76186,53.52811
+BR-DE-020373,"Brücke im Zuge der A 20 über den Mühlgraben/Überbau 1, linke Richtungsfahrbahn",DE80N,Wismar (bei Strasburg),A20,,2001,22.0,14.0,prestressed concrete,,2.3,2019,II,0,0,6,13.8235,53.51978
+BR-DE-020374,"B 104, UF Mühlbach/Brücke",DE80N,Strasburg,B104,,2004,6.1,12.8,reinforced concrete,,2.1,2024,I,0,0,6,13.75356,53.50417
+BR-DE-020375,"B 104,UF DB AG/",DE80N,Pasewalk,B104,,2007,43.0,11.5,prestressed concrete,restriction for heavy traffic,2.3,2024,I,0,0,6,13.97727,53.50626
+BR-DE-020376,"A 20, ÜF GM-Str. von Wilsickow nach Groß Luckow/Brücke",DE80N,Groß-Luckow,,A 20,2001,45.7,10.0,prestressed concrete,,2.5,2025,I,1,0,6,13.84361,53.5173
+BR-DE-020377,Wildbrücke Blumenhagen über die A 20/Wildbrücke Blumenhagen,DE80N,Blumenhagen,,A 20,2002,35.0,50.0,reinforced concrete,restriction for heavy traffic,2.1,2025,,0,0,6,13.85225,53.51514
+BR-DE-020378,"A 20, ÜF der K 69 (VG)von Wilsickow n. Blumenhagen/Brücke",DE80N,Wilsickow,K69,A 20,2002,44.5,10.0,prestressed concrete,,2.4,2019,I,0,0,6,13.87033,53.51126
+BR-DE-020379,"Brücke im Zuge der A 20 über die Beeke/Überbau 1, linke Richtungsfahrbahn",DE80N,Stolzenburg,A20,,2002,9.3,16.0,reinforced concrete,,1.3,2025,II,0,0,6,13.88282,53.50836
+BR-DE-020380,"A 20, ÜF Gemeindestraße von B 104 nach Stolzenburg/Brücke",DE80N,Stolzenburg,,A 20,2002,42.8,4.5,prestressed concrete,,1.4,2019,IV,1,0,6,13.89345,53.505
+BR-DE-020381,"B 104,UF Uecker/Brücke",DE80N,Pasewalk,B104,,2007,65.0,11.5,prestressed concrete,restriction for heavy traffic,2.4,2024,I,0,0,6,13.97875,53.50475
+BR-DE-020382,"Talbrücke im Zuge der A 20 über die Uecker/Überbau 1, linke Richtungsfahrbahn",DE80N,Rollwitz,A20,WiWeg.,2001,1182.5,14.9,prestressed concrete,,2.5,2023,II,0,0,6,13.93924,53.48072
+BR-DE-020383,"Brücke im Zuge der B 104 über die A 20, AS PW Nord/Brücke",DE80N,Papendorf,B104,A 20,2001,60.8,13.2,prestressed concrete,,2.8,2023,II,0,0,6,13.92364,53.48864
+BR-DE-020384,"A 20, ÜF der K 93 (VG)von Brietzig zur B 104/Brücke",DE80N,Papendorf,K93,A 20,2000,44.0,10.0,prestressed concrete,,2.8,2023,I,0,0,6,13.91627,53.4934
+BR-DE-020385,"A 20, ÜF Gemeindestraße nach Papendorf/Brücke",DE80N,Papendorf,,A 20,2000,44.1,4.5,prestressed concrete,,2.8,2023,IV,0,0,6,13.92786,53.48636
+BR-DE-020386,"Brücke im Zuge der B 109 über die A 20, AS PW Süd/Brücke",DE80N,Rollwitz,B109,A 20,2001,42.4,12.0,prestressed concrete,,2.8,2023,II,0,0,6,13.96406,53.46391
+BR-DE-020387,"A 20, ÜF einer Gemeindestraße nach Rollwitz/Brücke",DE80N,Rollwitz,,A 20,2000,44.8,4.5,prestressed concrete,,2.8,2023,IV,0,0,6,13.95903,53.46939
+BR-DE-020388,"A 20, ÜF Gemeindestraße von Rollwitz nach Damerow/Brücke",DE80N,Rollwitz,,A 20,2002,82.6,10.0,composite steel and concrete,,2.8,2023,I,0,0,6,13.97414,53.45427
+BR-DE-020389,Brücke im Zuge der L 322 über die A 20/Brücke,DE80N,Damerow,L322,A 20,2001,40.8,10.5,prestressed concrete,,2.8,2023,I,0,0,6,13.9917,53.44044
+BR-DE-020390,"Brücke im Zuge der A 20 über den Seegraben/Überbau 1, linke Richtungsfahrbahn",DE80N,Rollwitz,A20,,2001,21.1,14.9,prestressed concrete,,2.7,2023,II,0,0,6,13.96625,53.46145
+BR-DE-020391,"B 104, UF Randow/Brücke",DE80N,Löcknitz,B104,,1999,10.7,14.4,reinforced concrete,,1.1,2022,II,1,0,6,14.20262,53.45496
+BR-DE-020392,"A11, ÜF Gemeindestraße nach Penkun/Brücke",DE80N,Blockshof,,A 11,2001,46.2,10.0,prestressed concrete,,2.2,2024,I,0,0,6,14.25019,53.31191
+BR-DE-020393,"A 11, ÜF Gemeindestraße von Penkun nach Friedefeld/Brücke",DE80N,Friedefeld,,A 11,2002,41.0,6.0,composite steel and concrete,,1.4,2024,IV,0,0,6,14.19948,53.30365
+BR-DE-020394,"A 11, ÜF Gemeindestraße nach Sommersdorf/BAB A 11 - BW 41 Ü2 Sommersdorf",DE80N,Sommersdorf,,A 11,2004,41.0,6.0,composite steel and concrete,,1.9,2024,IV,2,0,6,14.18222,53.30134
+BR-DE-020395,"A 11, UF K85 VG/RF Berlin",DE80N,Penkun,A11,K 85 V,2003,19.2,14.8,reinforced concrete,,1.9,2024,II,0,0,6,14.22668,53.30738
+BR-DE-020396,"A 11, AS Penkun (B 113)/Rifa Berlin",DE80N,Penkun,A11,B 113,2004,21.0,15.5,reinforced concrete,,2.0,2024,II,1,0,6,14.27009,53.31564
+BR-DE-020397,"A 11, ÜF Gemeindestraße nach Neu Radekow/",DE80N,Pomellen,,A 11,2000,41.8,6.0,composite steel and concrete,,1.9,2024,IV,0,0,6,14.37986,53.33157
+BR-DE-020398,"A 11, ÜF der K84 VG/",DE80N,Nadrensee,K84,A 11,2002,45.0,10.8,prestressed concrete,,1.8,2024,I,0,0,6,14.35334,53.32799
+BR-DE-020399,"A 11, ÜF Gemeindestraße nach Pomellen/",DE80N,Pomellen,,A 11,2002,42.0,6.0,composite steel and concrete,,2.2,2024,IV,1,0,6,14.38702,53.3327
+BR-DE-020400,"A 11, ÜF Gemeindestraße nach Radewitz/Brücke",DE80N,Radewitz,,A 11,2004,41.0,6.0,composite steel and concrete,,1.2,2024,I,1,0,6,14.16035,53.29803
+BR-DE-020401,"A 11, UF Gemeindestraße/Brücke",DE80N,Radewitz,A11,G,2001,5.8,47.1,reinforced concrete,,2.0,2024,II,0,0,6,14.14794,53.29615
+BR-DE-020402,"A14,ÜF K 1 - PCH/Brücke",DE80O,Cambs,K1,A 14,2009,43.3,10.0,prestressed concrete,,2.2,2020,I,0,0,6,11.51673,53.70194
+BR-DE-020403,"A 14, ÜF der L 101/Brücke",DE80O,Liessow,L101,A 14,2008,57.5,12.2,prestressed concrete,restriction for heavy traffic,2.3,2025,I,1,0,6,11.55977,53.72941
+BR-DE-020404,"A14, UF WiWeg/Brücke Rifa Schwerin",DE80O,Liessow,A14,WiWeg.,2009,339.0,14.4,prestressed concrete,,2.2,2020,I,0,0,6,11.5473,53.72477
+BR-DE-020405,"A 14, UF Wildwechsel/Brücke",DE80O,Liessow,A14,,2009,7.6,34.0,reinforced concrete,restriction for heavy traffic,2.0,2020,I,0,0,6,11.57272,53.73534
+BR-DE-020406,"A 14, UF Wildwechsel/Brücke",DE80O,Rubow,A14,,2009,7.6,34.0,reinforced concrete,,2.5,2020,I,0,0,6,11.58508,53.76056
+BR-DE-020407,"A 14,ÜF Gemeindestraße Rautenhof-L101/Brücke",DE80O,Rautenhof,,A 14,2009,57.1,5.5,prestressed concrete,,1.3,2020,I,0,0,6,11.53974,53.72268
+BR-DE-020408,"A 14, VB-Weg Buchholz-Tessin/Brücke",DE80O,Buchholz,,A 14,2009,43.0,5.5,prestressed concrete,,1.8,2020,I,1,1,6,11.57875,53.7388
+BR-DE-020409,"A 14, UF Wildwechsel/Wildwechselunterführung unter der A14; Rifa SN",DE80O,Rubow,A14,,2009,7.6,14.4,reinforced concrete,restriction for heavy traffic,1.8,2020,I,0,0,6,11.58409,53.75062
+BR-DE-020410,"A 14, ÜF Wildwechsel/Wildwechselüberführung über die A14",DE80O,Ahrensboek,,A 14,2009,32.2,33.0,reinforced concrete,,2.0,2020,,1,0,6,11.52844,53.71668
+BR-DE-020411,"B 104, UF Grenzgraben/Gewölbebrücke",DE80O,Sternberg,B104,,1900,2.2,11.5,reinforced concrete,,3.0,2023,II,1,0,6,11.77653,53.714
+BR-DE-020412,"B 192, UF Mühlenbach/Brücke",DE80O,Brüel,B192,,1956,5.6,14.6,reinforced concrete,,2.3,2023,III,1,0,6,11.71368,53.7363
+BR-DE-020413,"B 104, UF Viehtrieb/Brücke",DE80O,Brüel,B104,,1996,6.7,12.8,reinforced concrete,,2.8,2019,II,0,0,6,11.70577,53.72715
+BR-DE-020414,"B 104, ÜF Golchener Weg/Brücke",DE80O,Brüel,,B 104,1996,24.2,10.0,prestressed concrete,,2.3,2019,,0,0,6,11.70819,53.7244
+BR-DE-020415,"B 104, UF Weg zum Roten See und Gelände/Brücke",DE80O,Brüel,B104,G,1996,62.4,12.8,prestressed concrete,,2.4,2019,II,0,0,6,11.72064,53.72385
+BR-DE-020416,"B 104, UF Vorfluter/Brücke",DE80O,Brüel,B104,,1995,5.8,14.0,reinforced concrete,,2.2,2021,II,3,0,6,11.73496,53.72552
+BR-DE-020417,"B 104, UF Vietlingsbach/Gewölbebrücke",DE80O,Sternberg,B104,,1961,5.7,19.1,reinforced concrete,,2.5,2023,II,0,0,6,11.83271,53.71122
+BR-DE-020418,"B 104, UF Mildenitz/Gewölbebrücke",DE80O,Witzin,B104,,1952,10.4,8.1,stone,,2.9,2019,III,0,0,6,11.89275,53.71595
+BR-DE-020419,"B 104, UF Mildenitzkanal/Brücke",DE80O,Pastin,B104,,1999,7.3,17.2,reinforced concrete,,2.5,2022,II,1,0,6,11.8806,53.7136
+BR-DE-020420,"A14, UF Gemeindestraße/Brücke, Rifa Schwerin",DE80O,Zittow / Leezen,A14,G,1999,9.2,16.5,reinforced concrete,,2.5,2022,II,0,0,6,11.5087,53.68045
+BR-DE-020421,"A 14, UF Gehweg + LSW/Brücke",DE80O,Raben-Steinfeld,A14,Gehweg,1999,5.0,33.5,reinforced concrete,,2.5,2022,II,0,0,6,11.50904,53.59968
+BR-DE-020422,"A14, ÜF K105 LUP/Brücke",DE80O,Raben-Steinfeld,K105,A 14,1998,42.4,11.8,prestressed concrete,,2.4,2021,I,0,0,6,11.51586,53.61641
+BR-DE-020423,"A14, ÜF Gemeindestraße von Görslow n. Godern/Brücke",DE80O,Görslow,,A 14,1998,43.0,4.5,prestressed concrete,,2.4,2021,IV,0,0,6,11.51796,53.63191
+BR-DE-020424,"A14, ÜF K104 LUP/Brücke",DE80O,Leezen,K104,A 14,1998,44.0,11.8,prestressed concrete,,2.4,2021,I,0,0,6,11.51426,53.66099
+BR-DE-020425,"A 14, AS Schwerin Nord/Brücke, Rifa Dresden",DE80O,Cambs,A14,B 104,1998,40.2,14.5,reinforced concrete,,2.5,2021,II,0,0,6,11.50791,53.68941
+BR-DE-020426,"A14, ÜF K103 LUP/Brücke",DE80O,Leezen,K103,A 14,1999,44.0,11.8,prestressed concrete,,2.4,2022,I,0,0,6,11.5136,53.66956
+BR-DE-020427,"A 14, Talbrücke Zittow/Rifa AD Schwerin",DE80O,Zittow,A14,,1999,92.0,15.2,prestressed concrete,,2.4,2022,II,0,0,6,11.51081,53.67549
+BR-DE-020428,"A14, UF Geh- und Radweg/Brücke",DE80O,Raben-Steinfeld,A14,G+R,1999,6.3,32.4,reinforced concrete,,2.4,2022,II,0,0,6,11.51413,53.60851
+BR-DE-020429,"A 14, Wildbrücke Görslow/Brücke, UF A14",DE80O,Görslow,,A 14,1999,30.8,51.5,reinforced concrete,,2.3,2022,,2,0,6,11.51587,53.61986
+BR-DE-020430,"B 192, UF Mildenitz/Brücke",DE80O,Borkow,B192,,2011,16.6,10.8,reinforced concrete,,2.0,2023,I,1,0,6,11.95068,53.66375
+BR-DE-020431,"B 192, UF Bresenitz/Brücke",DE80O,Neu Woserin,B192,,1948,3.9,13.2,reinforced concrete,,2.2,2020,II,0,0,6,12.00222,53.65485
+BR-DE-020432,"A 24, UF der Boize/RiFa Hamburg",DE80O,Valluhn,A24,,1982,6.5,15.2,prestressed concrete,,2.5,2024,IV,1,0,6,10.82864,53.51493
+BR-DE-020433,"A24, UF der Schaale/Brücke, Rifa Hamburg",DE80O,Schaale,A24,,1995,10.0,15.0,reinforced concrete,,2.5,2024,II,0,0,6,10.94129,53.51209
+BR-DE-020434,"A24, UF der Schilde/Brücke Rifa Hamburg",DE80O,Dodow,A24,,1939,9.2,14.2,stone,,2.7,2024,II,1,0,6,10.99786,53.50742
+BR-DE-020435,"A 24, AS Zarrentin/Brücke",DE80O,Zarrentin,B195,A 24,1980,55.2,9.5,prestressed concrete,,3.0,2019,III,5,0,6,10.89401,53.51128
+BR-DE-020436,"A 24, ÜF LWL-K6/Brücke",DE80O,Kölzin,K6,A 24,2008,46.8,11.8,prestressed concrete,restriction for heavy traffic,1.5,2025,I,1,0,6,10.95026,53.51164
+BR-DE-020437,"A 24, ÜF Teil-AS Valluhn-Gallin/Brücke",DE80O,Valluhn,,A 24,2013,47.0,13.3,prestressed concrete,,2.4,2024,I,1,0,6,10.83907,53.51309
+BR-DE-020438,"A24, ÜF K11 LUP/Brücke",DE80O,Dodow,K11,A 24,1981,53.5,7.5,prestressed concrete,restriction for heavy traffic,2.9,2024,IV,3,1,6,11.00502,53.50661
+BR-DE-020439,"A24, UF der Motel/Rifa Hamburg",DE80O,Ziggelmark,A24,,1939,9.2,14.2,stone,,2.8,2024,II,0,0,6,11.04889,53.50144
+BR-DE-020440,"A24, ÜF Gemeindestraße von Lehsen nach Ziggelmark/Brücke",DE80O,Lehsen,,A 24,1982,53.5,7.5,prestressed concrete,restriction for heavy traffic,3.5,2024,IV,1,0,6,11.04336,53.50208
+BR-DE-020441,"A14, UF Gemeindestraße/Brücke RiFa Wismar",DE80O,Raben Steinfeld,A14,WiWeg.,1984,9.5,15.2,prestressed concrete,,2.3,2020,II,0,0,6,11.49789,53.57641
+BR-DE-020442,"A 14, ÜF K 30/Brücke",DE80O,Hasenhäge,K30,A 14,1984,39.2,7.5,prestressed concrete,,2.9,2022,IV,0,0,6,11.4668,53.52041
+BR-DE-020443,"A 14, UF Störwasserstraße/RIFA Wismar",DE80O,Consrade,A14,,1984,78.1,11.9,prestressed concrete,,3.0,2025,III,1,0,6,11.49115,53.56986
+BR-DE-020444,"B 321, UF DB-AG/Brücke, RiFa Hagenow",DE80O,Pampow,B321,WiWeg.,2003,56.0,11.8,prestressed concrete,,2.5,2020,II,0,0,6,11.37313,53.56822
+BR-DE-020445,"A14, ÜF K12/Brücke im Zuge der K12 über die BAB A14",DE80O,Plate,K12,A 14,2008,44.5,12.2,prestressed concrete,,2.3,2019,I,2,0,6,11.48334,53.5623
+BR-DE-020446,"A 14, ÜF WiWeg von Holthusen nach Plate/Brücke",DE80O,Plate,,A 14,1984,39.2,7.5,prestressed concrete,,2.9,2022,IV,0,0,6,11.4787,53.55769
+BR-DE-020447,"B 321, ÜF LUP 114/Brücke",DE80O,Crivitz,K114,B 321,2006,28.5,10.5,prestressed concrete,,2.2,2023,,1,0,6,11.6468,53.58511
+BR-DE-020448,"B 321, ÜF L 09/Brücke",DE80O,Crivitz,L1009,B 321,2006,28.5,12.2,prestressed concrete,restriction for heavy traffic,2.7,2023,,4,0,6,11.65047,53.58587
+BR-DE-020449,"B 321, UF Amtsgraben/Brücke",DE80O,Crivitz,B321,WiWeg.,2005,151.4,11.5,prestressed concrete,restriction for heavy traffic,2.2,2022,I,0,0,6,11.65831,53.58513
+BR-DE-020450,"A 14, AS Schwerin-Ost/Brücke, RIFA Dresden",DE80O,Raben-Steinfeld,A14,B 321,1984,18.2,15.8,prestressed concrete,,3.0,2020,IV,0,0,6,11.50668,53.59246
+BR-DE-020451,"B 321, UF Wirtschaftsweg/Brücke",DE80O,Crivitz,B321,WiWeg.,2005,11.5,11.5,reinforced concrete,restriction for heavy traffic,2.2,2022,I,0,0,6,11.66367,53.58183
+BR-DE-020452,"B 321, UF WiWeg Kieswerkzufahrt/Brücke",DE80O,Pinnow,B321,WiWeg.,2012,9.8,11.6,reinforced concrete,,2.0,2023,I,0,0,6,11.55768,53.59031
+BR-DE-020453,"B 392, UF Obere Warnow/Brücke",DE80O,Zölkow,B392,,1973,8.7,10.5,reinforced concrete,,2.7,2019,III,0,0,6,11.8191,53.56202
+BR-DE-020454,"B 321, ÜF LUP 110/Brücke",DE80O,Crivitz,K110,B 321,2006,28.5,10.5,prestressed concrete,restriction for heavy traffic,1.9,2023,,0,0,6,11.66588,53.57983
+BR-DE-020455,"B 321, UF B 392/Brücke",DE80O,Crivitz,B321,B 392,2005,34.4,11.5,reinforced concrete,,2.4,2022,I,0,0,6,11.6685,53.57602
+BR-DE-020456,"B 321, UF Teufelsbach/Brücke",DE80O,Neu Ruthenbeck,B321,,2011,7.1,13.5,reinforced concrete,restriction for heavy traffic,2.0,2022,I,2,0,6,11.73797,53.53598
+BR-DE-020457,"B 192, UF Verbindungsgraben/Brücke",DE80O,Wendisch Waren,B192,,2001,12.0,13.2,reinforced concrete,,2.3,2019,II,0,0,6,12.12049,53.57657
+BR-DE-020458,"B 192, UF Draisinenbahn/Brücke",DE80O,Goldberg,B192,,1976,19.2,13.9,prestressed concrete,,3.0,2019,II,1,0,6,12.10051,53.5845
+BR-DE-020459,"B 192, UF Mildenitz/Brücke",DE80O,Goldberg,B192,,1997,7.4,9.5,reinforced concrete,,2.4,2020,II,2,0,6,12.08925,53.59191
+BR-DE-020460,"B 192, UF Gleisanlage der PB RIN/Brücke",DE80O,Karow,B192,,2007,12.0,13.8,reinforced concrete,,2.4,2024,I,0,0,6,12.27622,53.53006
+BR-DE-020461,"B 192, UF Gleisanlagen der PB RIN/Brücke",DE80O,Karow,B192,WiWeg.,2011,17.5,13.4,composite steel and concrete,restriction for heavy traffic,2.0,2022,I,0,0,6,12.2529,53.53942
+BR-DE-020462,"B 192, UF Mildenitz/Brücke",DE80O,Karow,B192,,2007,8.1,13.2,reinforced concrete,,2.5,2024,I,0,0,6,12.23081,53.54734
+BR-DE-020463,"B 192, UF Bach/Brücke",DE80O,Neu Poserin,B192,,2007,9.2,13.2,reinforced concrete,,2.3,2024,I,0,0,6,12.19413,53.55693
+BR-DE-020464,"A24, UF DB-AG/RiFa Hamburg",DE80O,Wittenburg,A24,,1982,19.4,14.2,reinforced concrete,,3.2,2023,II,0,0,6,11.1113,53.4968
+BR-DE-020465,"A24, UF L05/Brücke, Rifa Hamburg",DE80O,Wittenburg,A24,L 1005,1982,11.5,14.8,prestressed concrete,,2.5,2024,IV,1,0,6,11.0728,53.49884
+BR-DE-020466,"A24, UF L04, AS Wittenburg/Brücke, Rifa Hamburg",DE80O,Wittenburg,A24,L 1004,1982,15.2,15.8,prestressed concrete,,2.9,2024,IV,3,0,6,11.09492,53.49785
+BR-DE-020467,"B 321, UF Mühlenbach/Brücke",DE80O,Toddin,B321,,1950,2.5,11.8,reinforced concrete,,3.0,2019,III,0,0,6,11.13322,53.41707
+BR-DE-020468,"A24, ÜF K26/Brücke",DE80O,Bobzin,K26,A 24,1981,51.2,9.5,prestressed concrete,,2.5,2024,III,0,0,6,11.13597,53.49449
+BR-DE-020469,"B 321, UF Sude/Brücke",DE80O,Viez,B321,,1994,10.1,13.2,reinforced concrete,,2.7,2020,II,0,0,6,11.2298,53.46408
+BR-DE-020470,"A24, UF Gleis der DB/Brücke Rifa Hamburg",DE80O,Neu Zachun,A24,,1982,15.2,14.6,prestressed concrete,,3.0,2024,IV,0,0,6,11.29631,53.47767
+BR-DE-020471,"A 24, ÜF B321, AS Hagenow/Brücke",DE80O,Bandenitz,B321,A 24,1982,55.2,10.5,prestressed concrete,,2.5,2019,III,3,0,6,11.27147,53.48593
+BR-DE-020472,"A24, UF der Sude/Rifa Hamburg",DE80O,Bandenitz,A24,,1981,11.5,14.8,prestressed concrete,,2.5,2024,IV,1,0,6,11.25916,53.48768
+BR-DE-020473,"A24, ÜF K62 LUP/Brücke",DE80O,Bakendorf,K62,A 24,1981,53.2,9.5,prestressed concrete,,2.4,2024,III,0,0,6,11.23708,53.48776
+BR-DE-020474,"A24, ÜF GM-Str. von Kirch Jesar nach Neu Zachun/Brücke",DE80O,Neu Zachun,,A 24,1981,51.5,7.5,prestressed concrete,,2.8,2024,IV,1,0,6,11.31848,53.47062
+BR-DE-020475,"B 321, UF Schmaar/Brücke",DE80O,Hagenow,B321,,1967,7.2,8.9,reinforced concrete,,1.9,2024,III,2,0,6,11.18412,53.4297
+BR-DE-020476,"A14, ÜF K12/Brücke",DE80O,Goldenstädt,K12,A 14,1984,39.2,8.5,prestressed concrete,,3.0,2020,III,1,0,6,11.49242,53.46866
+BR-DE-020477,"A24, ÜF Gemeindestraße von Kirch Jesar nach Kraak/Brücke",DE80O,Kraak,,A 24,1981,53.2,7.5,prestressed concrete,,2.9,2024,III,0,0,6,11.36666,53.44841
+BR-DE-020478,"A24, UF Gleise DB-AG + Gemeindestraße/Brücke, Rifa Hamburg",DE80O,Lüblow,A24,WiWeg.,1982,24.2,14.8,prestressed concrete,,3.0,2019,III,0,0,6,11.4518,53.43068
+BR-DE-020479,"A24, UF Kanal Kraaker Mühlenbach/Richtungsfahrbahn Hamburg",DE80O,Kraak,A24,,2002,7.2,15.2,reinforced concrete,,2.4,2025,II,0,0,6,11.37439,53.4438
+BR-DE-020480,"A24, AS Wöbbelin (ÜF L072)/Brücke",DE80O,Dreenkrögen,L72,A 24,2016,52.1,13.3,prestressed concrete,,1.5,2021,I,1,0,6,11.49311,53.43056
+BR-DE-020481,"A24, ÜF K22 LUP/Brücke",DE80O,Kraak,K22,A 24,1982,53.5,7.5,prestressed concrete,restriction for heavy traffic,2.8,2024,IV,2,0,6,11.39402,53.43578
+BR-DE-020482,"A 14, ÜF WiWeg von Lübesse nach Mirow/Brücke",DE80O,Lübesse,,A 14,1984,41.2,7.5,prestressed concrete,,2.9,2022,IV,1,0,6,11.47774,53.4947
+BR-DE-020483,"A24, UF Banzkower Kanal/Brücke, Rifa Hamburg",DE80O,Tuckhude,A24,,1982,9.5,14.8,prestressed concrete,,2.7,2022,IV,0,0,6,11.54193,53.41748
+BR-DE-020484,"A24, UF Torfmoorgraben/RIFA Hamburg",DE80O,Hohewisch,A24,,1982,7.5,15.7,prestressed concrete,,2.5,2022,IV,0,0,6,11.54052,53.4178
+BR-DE-020485,"Brücke i. Z. d. BAB A14 ü. d. BAB A24/Brücke, Verteiler Fahrbahn West (TBW1)",DE80O,Dreenkrögen,A14,A 24,2015,72.0,11.6,prestressed concrete,,2.4,2020,I,2,0,6,11.5209,53.42352
+BR-DE-020486,"A14, UF Neuer Kanal / Fahrweg/Brücke, Rifa Magdeburg",DE80O,Ludwigslust,A14,,2015,34.0,11.5,prestressed concrete,,1.4,2020,I,0,0,6,11.53176,53.40313
+BR-DE-020487,"A14, ÜF Gemeindestraße nach Friedrichsmoor/BW 7.15",DE80O,Dreenkrögen,,A 14,2014,41.4,8.1,prestressed concrete,,1.5,2025,I,0,0,6,11.51544,53.43042
+BR-DE-020488,"A 14, ÜF der L 92/Brücke",DE80O,Fahrbinde,L92,A 14,1984,39.2,8.5,prestressed concrete,,3.3,2020,IV,0,0,6,11.50322,53.44651
+BR-DE-020489,"A24, ÜF K36/Brücke",DE80O,Tuckhude,K36,A 24,1981,51.5,7.5,prestressed concrete,restriction for heavy traffic,3.4,2025,IV,1,0,6,11.54945,53.4156
+BR-DE-020490,"A24, ÜF K37/Brücke",DE80O,Hohewisch,K37,A 24,1981,51.2,7.5,prestressed concrete,,2.7,2025,IV,1,0,6,11.57422,53.40316
+BR-DE-020491,"B 191, UF Müritz-Elde-Wasserstraße/Brücke",DE80O,Parchim,B191,,2001,62.9,14.8,composite steel and concrete,,2.5,2019,II,0,0,6,11.83178,53.41764
+BR-DE-020492,"B 191, UF Schalentiner Mühlenbach/Brücke",DE80O,Rom,B191,,2012,13.7,13.2,reinforced concrete,restriction for heavy traffic,2.0,2023,I,0,0,6,11.93283,53.44774
+BR-DE-020493,"B 191, UF Müritz-Elde-Wasserstraße/Brücke",DE80O,Lübz,B191,G,2000,70.5,14.8,composite steel and concrete,,2.4,2023,II,0,0,6,12.03418,53.46598
+BR-DE-020494,"B 191, UF Aalbach/Radwegbrücke",DE80O,Broock,,,1999,10.6,2.5,timber,,2.4,2024,,0,0,6,12.12542,53.46492
+BR-DE-020495,"B 103, UF Müritz-Elde-Wasserstraße/Brücke",DE80O,Plau,B103,G,1976,62.9,15.2,prestressed concrete,restriction for heavy traffic,2.9,2021,II,0,0,6,12.26826,53.457
+BR-DE-020496,"B 191, UF Müritz-Elde-Wasserstraße/Brücke",DE80O,Plau am See,B191,,2017,87.0,11.6,reinforced concrete,,1.8,2023,I,0,0,6,12.2376,53.45927
+BR-DE-020497,"B 191, UF Gleisanlage der PB RIN und Weg/Brücke",DE80O,Plau am See,B191,WiWeg.,2018,21.2,11.6,prestressed concrete,,2.3,2023,I,0,0,6,12.25716,53.46931
+BR-DE-020498,"B 198, UF Mühlenbach/Brücke",DE80O,Dresenow,B198,,1890,3.4,23.0,stone,,3.0,2024,II,1,0,6,12.28237,53.40164
+BR-DE-020499,"B 5, UF Brückengraben/Brücke",DE80O,Horst,B5,,1896,7.0,11.6,reinforced concrete,,2.2,2024,II,1,0,6,10.61293,53.37609
+BR-DE-020500,"B 5, UF Mühlenbach/Brücke",DE80O,Horst,B5,,1960,7.0,11.2,reinforced concrete,,2.9,2019,II,2,0,6,10.62462,53.37556
+BR-DE-020501,"B 5, UF Schaale/Brücke",DE80O,Zahrensdorf,B5,,1995,13.4,13.2,reinforced concrete,,2.3,2024,II,0,0,6,10.81076,53.39377
+BR-DE-020502,"B 195, UF Sude/Brücke",DE80O,Bandekow,B195,,1998,62.5,11.8,prestressed concrete,,1.7,2022,II,0,0,6,10.79745,53.33908
+BR-DE-020503,"B 195, UF B 5/Brücke",DE80O,Boizenburg,B195,B 5,1993,20.3,12.8,prestressed concrete,,2.3,2023,II,2,0,6,10.75219,53.38847
+BR-DE-020504,"B 5, Boizetalbrücke/Brücke",DE80O,Boizenburg,B5,,1994,186.0,14.8,prestressed concrete,,2.3,2024,II,0,0,6,10.74185,53.38895
+BR-DE-020505,"B 5, UF Gleis DB und LUP 3/Brücke",DE80O,Boizenburg,B5,K 3,1994,59.7,14.8,prestressed concrete,,2.8,2024,II,0,0,6,10.73535,53.38911
+BR-DE-020506,"B 5, ÜF WiWeg Schwanheider Straße/Brücke",DE80O,Boizenburg,,B 5,1993,21.9,4.5,reinforced concrete,,2.8,2023,,3,0,6,10.71216,53.38772
+BR-DE-020507,"B 5, ÜF WiWeg nach Toitenwinkel/Brücke",DE80O,Boizenburg,,B 5,1993,19.1,4.5,reinforced concrete,,2.5,2022,,0,0,6,10.70358,53.38296
+BR-DE-020508,"B 195, UF Gammgraben/Brücke",DE80O,Boizenburg,B195,,1995,9.0,10.8,reinforced concrete,,2.7,2024,II,1,0,6,10.75653,53.37114
+BR-DE-020509,"B 5, UF DB AG/Brücke",DE80O,Goldenitz,B5,,1997,16.5,12.0,prestressed concrete,,2.4,2020,II,0,0,6,11.12065,53.36943
+BR-DE-020510,"B 5, UF Schwechower Bach/Brücke",DE80O,Pritzier,B5,,2008,6.0,13.2,reinforced concrete,restriction for heavy traffic,1.9,2020,I,1,0,6,11.06414,53.38779
+BR-DE-020511,"B 5, UF Forster Sude/Brücke",DE80O,Redefin,B5,,2008,14.3,13.2,reinforced concrete,restriction for heavy traffic,2.7,2019,I,0,0,6,11.19568,53.34987
+BR-DE-020512,"B 5, UF Vicken-Sude/Brücke",DE80O,Redefin,B5,,2008,9.9,13.2,reinforced concrete,,2.7,2019,I,0,0,6,11.19808,53.3493
+BR-DE-020513,"B 5, UF Kleine Sude/Brücke",DE80O,Neuenrode,B5,,2013,13.0,13.3,reinforced concrete,,2.0,2019,I,1,0,6,11.16896,53.35313
+BR-DE-020514,"B 5, UF Lake/Brücke",DE80O,Redefin,B5,,2020,9.3,13.3,reinforced concrete,,2.2,2020,I,0,0,6,11.20854,53.34799
+BR-DE-020515,"B 5, UF Ludwigsluster Kanal/Brücke",DE80O,Kummer,B5,,1930,10.7,9.2,stone,,2.0,2019,III,0,0,6,11.4374,53.31973
+BR-DE-020516,"B 5, UF Rögnitz/Brücke",DE80O,Kummer,B5,,2023,11.4,11.6,reinforced concrete,,2.2,2023,,1,0,6,11.43545,53.32019
+BR-DE-020517,"B 5, UF Rögnitz/Radwegbrücke",DE80O,Kummer,,,2008,12.0,3.1,reinforced concrete,,2.3,2019,,1,0,6,11.43545,53.32019
+BR-DE-020518,"B 5, UF Ludwigsluster Kanal/Radwegbrücke",DE80O,Kummer,,,2008,12.0,3.1,reinforced concrete,,2.2,2019,,0,0,6,11.4374,53.31973
+BR-DE-020519,"A 24, AS Neustadt-Glewe/Rifa Hamburg",DE80O,Neustadt-Glewe,A24,B 191,1981,13.5,15.8,prestressed concrete,,2.8,2025,IV,3,0,6,11.61874,53.38185
+BR-DE-020520,"A24, ÜF L081/Brücke",DE80O,Blievenstorf,L81,A 24,1981,53.2,9.5,prestressed concrete,,2.5,2025,III,1,0,6,11.65692,53.36973
+BR-DE-020521,"A24, UF Müritz-Elde-Wasserstraße/Brücke, Rifa Hamburg",DE80O,Neuhof,A24,,2011,54.1,17.7,steel,restriction for heavy traffic,2.5,2021,I,0,0,6,11.59367,53.39438
+BR-DE-020522,"B 191, UF Brenzer Kanal/Brücke",DE80O,Neu Brenz,B191,,2001,9.0,16.0,reinforced concrete,,2.7,2024,II,7,0,6,11.63554,53.38164
+BR-DE-020523,"A 24, Brenzer Kanal/Rifa Hamburg",DE80O,Neustadt/Glewe,A24,,2003,9.3,15.0,reinforced concrete,,2.2,2020,II,0,0,6,11.63744,53.37387
+BR-DE-020524,"A 24, ÜF Gleise DB-AG/Brücke, Rifa Hamburg",DE80O,Neuhof,A24,,2019,11.8,15.8,reinforced concrete,,1.4,2025,I,0,0,6,11.61494,53.3842
+BR-DE-020525,"A14, UF DB-AG (Strecke B-HH)/Brücke, RiFa Magdeburg",DE80O,Ludwigslust,A14,,2014,81.2,14.4,prestressed concrete,restriction for heavy traffic,2.4,2019,I,0,0,6,11.52748,53.30462
+BR-DE-020526,"A14, UF DB-AG (Strecke LWL-PCH)/Brücke, Rifa Magdeburg",DE80O,Ludwigslust,A14,,2013,26.0,14.5,prestressed concrete,restriction for heavy traffic,2.4,2024,I,1,0,6,11.52228,53.33915
+BR-DE-020527,"A14, AS-Ludwigslust (ÜF L073)/Brücke",DE80O,Ludwigslust,L73,A 14,2013,52.0,13.3,prestressed concrete,,2.3,2024,I,1,0,6,11.52731,53.30024
+BR-DE-020528,"A14, ÜF K38 bei Groß Laasch/Brücke",DE80O,Ludwigslust,K38,A 14,2013,45.5,12.3,prestressed concrete,,2.2,2024,I,0,0,6,11.51552,53.3587
+BR-DE-020529,"A14, ÜF L071/Brücke",DE80O,Wöbbelin,L71,A 14,2013,44.5,12.3,prestressed concrete,restriction for heavy traffic,2.4,2024,I,0,0,6,11.53209,53.39437
+BR-DE-020530,"A14, Überführung Graben/Brücke, Rifa Magdeburg",DE80O,Ludwigslust,A14,,2014,15.0,14.3,reinforced concrete,,1.8,2020,I,0,0,6,11.52169,53.37772
+BR-DE-020531,"A14, Unterführung Ludwigsluster Kanal / Fahrweg/Brücke, Rifa Magdeburg",DE80O,Ludwigslust,A14,,2014,28.8,11.5,prestressed concrete,,2.2,2020,I,0,0,6,11.52904,53.38784
+BR-DE-020532,"A24, ÜF K37/Brücke",DE80O,Neuhof,K37,A 24,1981,51.5,7.5,prestressed concrete,,2.5,2025,IV,0,0,6,11.60185,53.3914
+BR-DE-020533,"A14, ÜF Wildwechsel/Brücke",DE80O,Ludwigslust,,A 14,2014,35.3,53.0,reinforced concrete,restriction for heavy traffic,2.4,2020,,1,0,6,11.51769,53.37019
+BR-DE-020534,"A24, ÜF L83, AS Parchim/Brücke",DE80O,Groß Godems,L83,A 24,1981,55.2,9.5,prestressed concrete,,2.8,2025,III,0,0,6,11.80031,53.34922
+BR-DE-020535,"A24, ÜF K58 LUP/Brücke",DE80O,Stolpe,K58,A 24,2017,45.4,10.1,prestressed concrete,,1.7,2022,I,0,0,6,11.74882,53.36322
+BR-DE-020536,"A24, ÜF Gemeindestraße/Brücke",DE80O,Blievenstorf,,A 24,1981,53.4,7.5,prestressed concrete,,2.5,2025,IV,0,0,6,11.68384,53.36851
+BR-DE-020537,"A24, ÜF Gemeindestraße/Brücke",DE80O,Groß Godems,,A 24,1981,53.2,7.5,prestressed concrete,,2.4,2025,III,0,0,6,11.77296,53.35393
+BR-DE-020538,"A24, ÜF L 08/Brücke",DE80O,Marnitz,L1008,A 24,1981,53.2,9.5,prestressed concrete,,2.4,2025,III,1,0,6,11.90386,53.31259
+BR-DE-020539,"A24, UF K 123/Brücke, RIFA Hamburg",DE80O,Poltnitz,A24,K 123,1982,11.5,14.8,prestressed concrete,,2.4,2025,IV,0,0,6,11.85106,53.33743
+BR-DE-020540,"B 321, UF Roten Bach/Brücke",DE80O,Slate,B321,,1910,2.4,11.1,stone,,2.2,2024,III,0,0,6,11.8518,53.39771
+BR-DE-020541,"A24, ÜF Gemeindestraße/Brücke",DE80O,Marnitz,,A 24,1981,51.5,7.5,prestressed concrete,,2.5,2025,IV,1,0,6,11.91691,53.30607
+BR-DE-020542,"B 191, UF Gleis/Brücke",DE80O,Malliß,B191,,1940,6.0,15.4,reinforced concrete,,2.8,2022,III,0,0,6,11.3184,53.21268
+BR-DE-020543,"A14, UF Meynbach/Brücke, Rifa Magdeburg",DE80O,Beckentin,A14,,2016,22.7,14.6,prestressed concrete,,2.3,2022,I,0,0,6,11.59901,53.22487
+BR-DE-020544,"A 14, ÜF Gemeindestraße nach Dadow/Brücke",DE80O,Beckentin,,A 14,2017,41.0,5.5,composite steel and concrete,,2.0,2022,I,1,0,6,11.58624,53.22813
+BR-DE-020545,"A14, ÜF L08/Brücke",DE80O,Beckentin,L8,A 14,2016,45.4,10.6,prestressed concrete,,1.9,2021,I,1,0,6,11.55761,53.24368
+BR-DE-020546,"A14, ÜF K49/Brücke",DE80O,Beckentin,K49,A 14,2016,53.2,12.3,prestressed concrete,,2.0,2021,I,2,1,6,11.54041,53.25546
+BR-DE-020547,"A14, Eldetalbrücke/Brücke RiFa Magdeburg",DE80O,Grabow,A14,WiWeg.,2017,506.5,14.3,steel,,2.5,2022,I,0,0,6,11.53728,53.25854
+BR-DE-020548,"A 14, ÜF Verbindungsweg nach Neu Fresenbrügge/Überführung Verbindungsweg über die BAB A14",DE80O,Fresenbrügge,,A 14,2015,47.2,6.0,prestressed concrete,,1.9,2021,I,0,0,6,11.53338,53.26328
+BR-DE-020549,"A14, ÜF K39 mit Radweg/Brücke",DE80O,Grabow,K39,A 14,2016,44.7,12.3,prestressed concrete,,2.0,2021,I,2,0,6,11.52711,53.27797
+BR-DE-020550,"A14, ÜF Wildbrücke Beckentin/Brücke",DE80O,Beckentin,,A 14,2017,44.0,40.0,reinforced concrete,restriction for heavy traffic,1.8,2022,,1,0,6,11.56488,53.23931
+BR-DE-020551,"A24, UF Gemeindestraße/RiFa Hamburg",DE80O,Mentin,A24,G,1982,9.5,15.2,prestressed concrete,,2.5,2025,IV,0,0,6,11.955,53.29754
+BR-DE-020552,"B 191 km 51,749-52,719 über Wl. Elbe 3TB bei Dömit/B191 km 52,452-52,630 ü. Wl. Elbe Strombrücke (B)",DE80O,Dömitz,B191,waterway,1992,178.0,15.4,steel,,2.4,2024,II,0,0,6,11.22864,53.14331
+BR-DE-020553,"B 195, UF Dove Elde/Torbrücke",DE80O,Dömitz,B195,,1934,26.8,8.2,steel,,2.7,2021,III,0,0,6,11.24942,53.14254
+BR-DE-020554,"B 195, UF Dove Elde, Steinschleuse/Brücke",DE80O,Dömitz,B195,,1910,5.6,9.4,stone,,3.2,2020,II,0,0,6,11.24717,53.14389
+BR-DE-020555,"B 191, Brückendenkmal Elbebrücke/",DE80O,Dömitz,,,1992,6.0,9.0,composite steel and concrete,,2.3,2021,,1,0,6,11.23542,53.15174

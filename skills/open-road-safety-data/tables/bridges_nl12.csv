@@ -1,0 +1,826 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-000761,Brug afrit A7-N31 Oosterwolde,NL126,Smallingerland,7,,Rijkswaterstaat,1973,,,,,,6,0,6.1313,53.10309
+BR-NL-000763,Melchior,NL126,Heerenveen,,,Rijkswaterstaat,1998,,,,,,3,0,5.9397,52.95715
+BR-NL-000766,t Sud,NL126,Smallingerland,,,Rijkswaterstaat,1977,,,,,,0,0,6.0996,53.09368
+BR-NL-000768,Houdmare,NL126,Smallingerland,31; 7,,Rijkswaterstaat,1973,,,,,,3,1,6.13468,53.10497
+BR-NL-000769,Brug in de A7 Terwispel,NL126,Opsterland,,waterway,Rijkswaterstaat,1975,,,,,,4,0,6.03079,53.0408
+BR-NL-000771,De Ring,NL126,Smallingerland,7,,municipality,2008,,,,,,0,0,6.12229,53.10048
+BR-NL-000773,Fietsbrug Aengwirden,NL126,Heerenveen,7,,Rijkswaterstaat,2001,,,,,,1,0,5.95199,52.98415
+BR-NL-000774,Luxwoude,NL126,Opsterland,7,,Rijkswaterstaat,1975,,,,,,1,0,5.988,52.9943
+BR-NL-000775,Aengwirden,NL126,Heerenveen,7,,Rijkswaterstaat,1975,,,,,,1,0,5.95212,52.98418
+BR-NL-000776,De Folgeren,NL126,Smallingerland,31,,Rijkswaterstaat,1996,,,,,,0,0,6.09809,53.12848
+BR-NL-000777,Skoaterbrêge (Brug in de A32),NL126,Heerenveen,32,waterway,Rijkswaterstaat,1998,,,,,,0,0,5.96311,52.92803
+BR-NL-000780,Galama,NL126,Heerenveen,32,,Rijkswaterstaat,1990,,,,,3.3,0,0,5.84408,53.05138
+BR-NL-000781,Spoorviadukt,NL126,Heerenveen,7,,Rijkswaterstaat,1940,,,,,,2,0,5.90454,52.97037
+BR-NL-000782,Nijegeasterhoeke,NL126,Smallingerland,31,,Rijkswaterstaat,1970,,,,,,0,0,6.0229,53.14554
+BR-NL-000783,De Skieding,NL126,Smallingerland,7,,Rijkswaterstaat,1978,,,,,,0,0,6.18491,53.12929
+BR-NL-000784,Franckena,NL126,Weststellingwerf,32,,Rijkswaterstaat,1984,,,,,,0,0,6.02401,52.88477
+BR-NL-000785,Brug in de A32 Wolvega,NL126,Weststellingwerf,32,waterway,Rijkswaterstaat,1987,,,,,,0,0,6.02753,52.86291
+BR-NL-000786,It Mar,NL126,Heerenveen,32,,Rijkswaterstaat,1998,,,,,,0,0,5.93526,52.96337
+BR-NL-000788,Atalantastraat,NL126,Heerenveen,,,Rijkswaterstaat,1998,,,,,,1,0,5.93756,52.96065
+BR-NL-000789,De Ooievaar,NL126,Weststellingwerf,32,,Rijkswaterstaat,1987,,,,,,1,0,6.00017,52.90856
+BR-NL-000790,Brug in de A32 Heabrêge,NL126,Heerenveen,,waterway,Rijkswaterstaat,1990,,,,,,2,0,5.8725,53.00541
+BR-NL-000791,Wytharst,NL126,Smallingerland,7,,Rijkswaterstaat,1978,,,,,,1,0,6.15713,53.1168
+BR-NL-000794,Leppa Akwadukt,NL126,Heerenveen,,,Rijkswaterstaat,1995,,,,,,2,1,5.84104,53.0568
+BR-NL-000795,Oude Drait,NL126,Smallingerland,7,,Rijkswaterstaat,1978,,,,,,0,0,6.07804,53.08666
+BR-NL-000796,Brug 1 in de A7 over Nieuwe Heerenveense Kanaal Heerenveen,NL126,Heerenveen,7,waterway,Rijkswaterstaat,1974,,,,,,6,0,5.89351,52.96764
+BR-NL-000798,Ureterp-Vallaat,NL126,Smallingerland,31,,Rijkswaterstaat,1973,,,,,,0,0,6.131,53.10836
+BR-NL-000803,Brug A7 ri Gr - N31 ri Lwarden,NL126,Opsterland,7,,Rijkswaterstaat,2004,,,,,,1,0,6.1372,53.10519
+BR-NL-000804,Heeresloot,NL126,Heerenveen,,waterway,Rijkswaterstaat,1998,,,,,,2,0,5.90582,52.97093
+BR-NL-000805,Suderein,NL126,Smallingerland,7,,Rijkswaterstaat,1978,,,,,,2,0,6.08613,53.08982
+BR-NL-000806,Katryp,NL126,Heerenveen,32; 7,,Rijkswaterstaat,1998,,,,,,1,0,5.92328,52.97742
+BR-NL-000808,Skoattersk?ns,NL126,Heerenveen,32,,Rijkswaterstaat,1998,,,,,,3,0,5.96166,52.93066
+BR-NL-000810,Hegebrege,NL126,Smallingerland,31; 7,,Rijkswaterstaat,1973,,,,,,2,0,6.13971,53.10668
+BR-NL-000812,Brug N31 O'wolde A7 ri Gron,NL126,Smallingerland,31,,Rijkswaterstaat,1973,,,,,,0,0,6.13312,53.10362
+BR-NL-000813,Sythuzen,NL126,Heerenveen,32,,Rijkswaterstaat,1990,,,,,,2,0,5.85426,53.03072
+BR-NL-000814,Soldaat der 1e klasse Raviv va,NL126,Weststellingwerf,32,,Rijkswaterstaat,1984,,,,,,0,0,6.0247,52.88243
+BR-NL-000816,Anjewier,NL126,Heerenveen,32; 7,,Rijkswaterstaat,1998,,,,,,3,0,5.91616,52.97507
+BR-NL-000817,Brongergea,NL126,Heerenveen,32,,Rijkswaterstaat,1998,,,,,,0,0,5.94172,52.95257
+BR-NL-000818,Haenebosch,NL126,Weststellingwerf,32,,Rijkswaterstaat,1987,,,,,,0,0,6.04584,52.8472
+BR-NL-000819,Brug N31 Oosterw ri A7 Gr,NL126,Smallingerland,31,,Rijkswaterstaat,2004,,,,,,3,0,6.1382,53.10578
+BR-NL-000820,Nijtap,NL126,Smallingerland,,,Rijkswaterstaat,1997,,,,,,1,0,6.08591,53.13541
+BR-NL-000822,Swartfeanbrug,NL126,Smallingerland,31,waterway,Rijkswaterstaat,1997,,,,,,1,0,6.05876,53.14173
+BR-NL-000823,Koaibosk,NL126,Opsterland,7,,Rijkswaterstaat,1975,,,,,,1,0,6.01058,53.0216
+BR-NL-000827,Faunapassage Koningsdiep,NL126,,,,Rijkswaterstaat,2015,,,,,,1,0,6.03483,53.04393
+BR-NL-000828,It Konvint,NL126,Heerenveen,,,Rijkswaterstaat,1998,,,,,,1,0,5.96004,52.92992
+BR-NL-000829,Oer de Stringen,NL126,Heerenveen,32,,Rijkswaterstaat,1990,,,,,,1,0,5.84567,53.04803
+BR-NL-000832,De Sweach,NL126,Opsterland,7,,Rijkswaterstaat,1975,,,,,,0,0,6.0536,53.06342
+BR-NL-000834,Hooivaartbrug,NL126,Heerenveen,,waterway,Rijkswaterstaat,1955,,,,,,2,0,5.8732,53.00561
+BR-NL-000837,Voormeer,NL126,Heerenveen,32,,Rijkswaterstaat,1998,,,,,,2,0,5.93342,52.96511
+BR-NL-000838,Bovendraai Appelscha,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.3892,52.947
+BR-NL-000839,Brug over bovenhoofd Sluis II Nijeberkoop,NL126,Heerenveen,,waterway,,,,,,,,0,0,6.15111,52.97234
+BR-NL-000840,Jansmadraai,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.24806,53.00368
+BR-NL-000841,Brug Olderkoop,NL126,Heerenveen,,waterway,,,,,,,,0,0,6.1127,52.95028
+BR-NL-000842,Lochtenrek,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.25721,52.99483
+BR-NL-000843,Oldelamerbrug,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.89806,52.85812
+BR-NL-000844,Koartsweachsterbrêge,NL126,Opsterland,,waterway,,,,,,,,0,0,6.07351,52.99874
+BR-NL-000845,Jousterbrug,NL126,De Fryske Marren,,waterway,,,,,,,,2,0,5.8981,52.9624
+BR-NL-000846,Riemsdraai,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.35778,52.95392
+BR-NL-000847,Oldetrijnsterbrug,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.9254,52.84765
+BR-NL-000848,Kontermansbrug Wolvega,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.069,52.88558
+BR-NL-000849,Balkbrug Makkinga,NL126,Ooststellingwerf,,waterway,,,,,,,,1,0,6.23038,52.99565
+BR-NL-000850,Brug over benedenhoofd Verlaat 6 Fochteloo,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.32466,52.9731
+BR-NL-000851,Fiets-/voetgangersbrug Oosterwolde,NL126,Ooststellingwerf,,waterway,,,,,,,,1,0,6.2893,52.99153
+BR-NL-000852,Deelspoorbrug,NL126,,,waterway,,,,,,,,0,0,5.85807,53.01722
+BR-NL-000853,Draai Hemrik,NL126,Opsterland,,waterway,,,,,,,,0,0,6.14453,53.02838
+BR-NL-000854,Weidlanbrêge (Leppedijkbrug),NL126,Heerenveen,,waterway,,,,,,,,0,0,5.83872,53.0512
+BR-NL-000855,Bruinsmadraai,NL126,Opsterland,,waterway,,,,,,,,0,0,6.18068,53.03766
+BR-NL-000856,Brug in parallelweg N381 Oosterwolde,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.25913,52.99481
+BR-NL-000857,Brug over benedenhoofd Verlaat 3 Hemrik,NL126,Opsterland,,waterway,,,,,,,,0,0,6.13342,53.02682
+BR-NL-000858,Bleekersbrêge,NL126,Opsterland,,waterway,,,,,,,,0,0,6.06829,53.00098
+BR-NL-000859,Trambrug Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,4,1,5.91875,52.96154
+BR-NL-000860,De Driesprong,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.85007,52.86084
+BR-NL-000861,Nanningabrug,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.27613,52.9925
+BR-NL-000862,Schooldraai Appelscha,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.37977,52.94754
+BR-NL-000863,Nutsdraai,NL126,Opsterland,,waterway,,,,,,,,0,0,6.06594,53.00198
+BR-NL-000864,Spaltenbrug,NL126,Opsterland,,waterway,,,,,,,,0,0,6.05084,53.019
+BR-NL-000865,Prikkedambrug,NL126,Heerenveen,,waterway,,,,,,,,0,0,6.1815,52.98232
+BR-NL-000866,Spoorbrug Wolvega,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.02625,52.86237
+BR-NL-000867,Trambrug (Brug Wijnjeterp),NL126,,,waterway,,,,,,,,0,0,6.17499,53.03527
+BR-NL-000868,Poolsbrug,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.94212,53.02446
+BR-NL-000869,Hoofdbrug (Doelhofbrug),NL126,Heerenveen,,waterway,,,,,,4.0,2.7,0,0,5.89345,53.04783
+BR-NL-000870,Smidsdraai,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.3529,52.95575
+BR-NL-000871,Boppedraai,NL126,Opsterland,,waterway,,,,,,,,0,0,6.07939,52.99695
+BR-NL-000872,Overtoombrêge,NL126,Opsterland,,waterway,,,,,,,,0,0,6.0533,53.00733
+BR-NL-000873,Fietsbrug Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.90909,52.95647
+BR-NL-000874,Stationsbrug Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.91733,52.96257
+BR-NL-000875,Fietsbrug Oosterwolde,NL126,Ooststellingwerf,,waterway,,,,,,,,2,1,6.29566,52.9907
+BR-NL-000876,Ir. G. L. Waltherbrug,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.23032,53.02115
+BR-NL-000877,Herenwalsterbrug,NL126,Heerenveen,,waterway,,,,,,,,2,0,5.92088,52.95977
+BR-NL-000878,Skansbrechje,NL126,Opsterland,,waterway,,,,,,,,0,0,6.06318,53.00318
+BR-NL-000879,Brug in G. W. Smitweg Donkerbroek,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.23438,53.01738
+BR-NL-000880,Terbandsterbrug,NL126,Heerenveen,,waterway,,,,,,20.0,,0,0,5.911,52.96713
+BR-NL-000881,Venekoterbrug,NL126,Ooststellingwerf,,waterway,,,,,,,,1,0,6.30304,52.9866
+BR-NL-000882,Brug Ids Willemsma,NL126,Smallingerland,,waterway,,,,,,,,0,0,6.05645,53.13498
+BR-NL-000883,Fietsbrug in de Spinhuisstege,NL126,Heerenveen,,waterway,,,,,,4.0,,0,0,5.89482,53.04818
+BR-NL-000884,Brug in de Westelijke Struktuurweg Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.91541,52.95813
+BR-NL-000885,Brug over bovenhoofd Sluis I Nieuwehorne,NL126,Heerenveen,,waterway,,,,,,,,0,0,6.08567,52.93703
+BR-NL-000886,Spoorbrug Heerenveen (Heeresloot),NL126,Heerenveen,,waterway,,,,,,,,0,0,5.91756,52.95874
+BR-NL-000887,Voetgangersbrug Opeinde,NL126,Smallingerland,,waterway,,,,,,,,0,0,6.05608,53.13277
+BR-NL-000888,Gurbe's Brêge,NL126,Opsterland,,waterway,,,,,,,,0,0,6.06119,53.00401
+BR-NL-000889,Nijelamerbrug,NL126,Weststellingwerf,,waterway,,,,,,,,1,0,5.96384,52.8894
+BR-NL-000890,Voetgangersbrug Langelille,NL126,,,waterway,,,,,,,,0,0,5.82901,52.83254
+BR-NL-000891,Brug Om den Noort,NL126,Weststellingwerf,,waterway,,,,,,3.0,,0,0,5.99071,52.88398
+BR-NL-000892,Rottumerbrug,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.9143,52.94294
+BR-NL-000893,Pôlebrêge,NL126,Opsterland,,waterway,,,,,,,,0,0,6.11093,53.01741
+BR-NL-000894,Oude Schouw brug,NL126,Heerenveen,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,0,0,5.80665,53.06558
+BR-NL-000895,Kontermansbrug,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.06897,52.88563
+BR-NL-000896,Finkebuurtsdraai,NL126,Opsterland,,waterway,,,,,,,,0,0,6.07042,53.00007
+BR-NL-000897,Brug over bovenhoofd Stokersverlaat VII,NL126,Ooststellingwerf,,waterway,,,,,,,,1,0,6.34547,52.95999
+BR-NL-000898,Brug Nesserzijl,NL126,Heerenveen,,waterway,,,,,,30.0,,0,0,5.85109,53.05346
+BR-NL-000899,Ravenswoud brug,NL126,Ooststellingwerf,,waterway,,,,,,,,2,0,6.36613,52.95083
+BR-NL-000900,Warrebrêge,NL126,Opsterland,,waterway,,,,,,,,0,0,5.94758,53.04178
+BR-NL-000901,Brug Klein Groningen,NL126,Opsterland,,waterway,,,,,,,,0,0,6.20296,53.04492
+BR-NL-000902,Driewegsluisbrug,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.93936,52.83694
+BR-NL-000903,Blessebrug,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.02238,52.85856
+BR-NL-000904,Brug in de Beetsterdyk Aldeboarn,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.89899,53.04754
+BR-NL-000905,Hoofdbrug Oosterwolde,NL126,Ooststellingwerf,,waterway,,,,,,,,1,0,6.29182,52.9912
+BR-NL-000906,Spoorbrug Heerenveen (Kuinder of Tjonger),NL126,,,waterway,,,,,,,,0,0,5.95455,52.92608
+BR-NL-000907,Fietsbrug in Lytse Stege,NL126,Heerenveen,,waterway,,,,,,4.0,2.7,0,0,5.89217,53.04766
+BR-NL-000908,Eppingadraai,NL126,Opsterland,,waterway,,,,,,,,0,0,6.09488,53.01168
+BR-NL-000909,Meineslootbrug,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.8274,53.05088
+BR-NL-000910,Reitsmadraai,NL126,Opsterland,,waterway,,,,,,,,0,0,6.10306,53.01412
+BR-NL-000911,Blessebrug in de oostelijke parallelweg,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.02243,52.85863
+BR-NL-000912,Brug Mildam,NL126,Heerenveen,,waterway,,,,,,,,0,0,6.00079,52.93398
+BR-NL-000913,Brug in de Peelrug Petersburg,NL126,Ooststellingwerf,,waterway,,,,,,,3.7,1,0,6.22036,53.0322
+BR-NL-000914,Brug over bovenhoofd Bovenstverlaat Nr. VIII,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.3628,52.95206
+BR-NL-000915,Blessebrug in de westelijke parallelweg,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.02224,52.85836
+BR-NL-000916,Gerk Numanbrug,NL126,Opsterland,,waterway,,,,,,,,0,0,6.064,53.0028
+BR-NL-000917,Brug over bovenhoofd Nanningaverlaat,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.27932,52.99262
+BR-NL-000918,Hooidamsbrug,NL126,Smallingerland,,waterway,,,,,,40.0,,0,0,5.94972,53.10482
+BR-NL-000919,Rolbrêge (brug in de Swynswei),NL126,Opsterland,,waterway,,,,,,,,1,0,5.99912,53.04913
+BR-NL-000920,Boornebrug,NL126,Heerenveen,,waterway,,,,,,30.0,,0,0,5.85107,53.0525
+BR-NL-000921,Brug in de Hegewei Opeinde,NL126,Smallingerland,,waterway,,,,,,,,0,0,6.05566,53.13041
+BR-NL-000922,Sparjeburd brug,NL126,Opsterland,,waterway,,,,,,,,2,0,6.15958,53.03057
+BR-NL-000923,Spoorbrug Akkrum,NL126,Heerenveen,,waterway,,,,,,,4.4,0,0,5.84155,53.0508
+BR-NL-000924,Mr H. P. Linthorst Homansluis (brug over sluis),NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.93246,52.83594
+BR-NL-000925,Brug over bovenhoofd Damsluis,NL126,Ooststellingwerf,,waterway,,,,,,,3.9,1,0,6.40422,52.9453
+BR-NL-000926,Sasbrug Wolvega,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.9776,52.84659
+BR-NL-000927,Voetgangersbrug over benedenhoofd Verlaat 4 Wijnjeterp,NL126,Opsterland,,waterway,,,,,,,,1,0,6.16109,53.03077
+BR-NL-000928,Nije Kompanjonsbrêge,NL126,Opsterland,,waterway,,,,,,,,0,0,6.08226,52.99566
+BR-NL-000929,Pontonbrug Goëngahuizen,NL126,Smallingerland,,waterway,,,,,,,,0,0,5.90675,53.0916
+BR-NL-000930,Turfbrêge (brug in N381),NL126,Opsterland,,waterway,,,,,,,,0,0,6.192,53.04206
+BR-NL-000931,Koopmans Welvaartdraai Donkerbroek,NL126,Ooststellingwerf,,waterway,,,,,,,,0,0,6.2364,53.01525
+BR-NL-000932,Polsleatsbrêge,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.83619,53.0474
+BR-NL-000933,Pater van Ulden Draai,NL126,Opsterland,,waterway,,,,,,,,1,0,6.06493,53.00239
+BR-NL-000934,Brug in de Himdyk,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.83861,53.04952
+BR-NL-000935,Smellebrêge,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.834,53.05046
+BR-NL-000936,Brug naar Kanaeldyk 15,NL126,,,waterway,,,,,,,,0,0,5.98758,53.0808
+BR-NL-000937,Brug in de Krúswei,NL126,Smallingerland,,waterway,,,,,,,,0,0,5.98122,53.08371
+BR-NL-000938,Brug naar Kanaeldyk 16,NL126,Smallingerland,,waterway,,,,,,,,0,0,5.97136,53.0882
+BR-NL-000939,Brug naar Kanaeldyk 6,NL126,Smallingerland,,waterway,,,,,,,,0,0,5.961,53.09291
+BR-NL-000940,Brug in de Drachtster Heawei,NL126,Smallingerland,,waterway,,,,,,,,0,0,5.95187,53.09707
+BR-NL-000941,Brug in de Slûswei,NL126,Smallingerland,,waterway,,,,,,,,0,0,5.94785,53.09889
+BR-NL-000942,Brug naar Kanaelwei Súd 10 (brug naar kanaal weg zuid 10) (Brug 140),NL126,Opsterland,,waterway,,,,7.0,,,,0,0,5.98023,53.06001
+BR-NL-000943,Brug in de Domela Nieuwenhuisweg (Brug 13),NL126,Opsterland,,waterway,,,,6.8,,,,2,0,5.99663,53.0688
+BR-NL-000944,Voetgangersbrug Kanaelwei Noard (Brug 142),NL126,Opsterland,,waterway,,,,7.0,,,,0,0,5.99395,53.07789
+BR-NL-000945,Brug in De Ripen (Skipsleat) (Brug 138),NL126,Opsterland,,waterway,,,,7.0,,,,0,0,5.97589,53.05667
+BR-NL-000946,Fietsbrug naast Domela Nieuwenhuisweg (Brug 14),NL126,Opsterland,,waterway,,,,5.6,,,,2,0,5.99647,53.06873
+BR-NL-000947,Brug in de Geawei (Brug 141),NL126,Opsterland,,waterway,,,,7.0,,,,0,0,6.0008,53.07109
+BR-NL-000948,"Brug heechhout, Linde",NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.93648,52.836
+BR-NL-000949,"Brug Heechhout, Jonkers- of Helomavaart",NL126,Weststellingwerf,,waterway,,,,,,,,0,0,5.93626,52.83684
+BR-NL-008008,Brug in parallelweg over de Heeresloot Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,2,0,5.90636,52.97057
+BR-NL-008009,Schoterbrug Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,0,0,5.96207,52.92796
+BR-NL-008010,Brug Wolvega,NL126,Weststellingwerf,,waterway,,,,,,,,0,0,6.02802,52.86303
+BR-NL-008011,Brug in parallelweg A7 over Nieuwe Heerenveense Kanaal Heerenveen,NL126,Heerenveen,,waterway,,,,,,,,6,0,5.89374,52.96738
+BR-NL-000951,Sergeant der 1e klasse Dave St,NL127,Waadhoeke,31,,Rijkswaterstaat,1981,,,,,,1,0,5.54147,53.20066
+BR-NL-000952,KW233,NL127,Leeuwarden,31,,Rijkswaterstaat,2015,,,,,,1,0,5.7948,53.15916
+BR-NL-000954,Brug in de A31 Franeker,NL127,Waadhoeke,31,waterway,Rijkswaterstaat,1981,,,,,,0,0,5.5534,53.20143
+BR-NL-000957,Middelsébrêge (brug in de N31),NL127,Leeuwarden,,waterway,Rijkswaterstaat,2015,,,,,,0,0,5.76348,53.16909
+BR-NL-000958,De Him,NL127,Leeuwarden,31,,Rijkswaterstaat,2015,,,,,3.1,0,0,5.8159,53.16356
+BR-NL-000959,Sergeant der 1e klasse Martijn,NL127,Waadhoeke,,,Rijkswaterstaat,1973,,,,,,0,0,5.71852,53.20703
+BR-NL-000960,Rypsterdijk,NL127,Waadhoeke,31,,Rijkswaterstaat,1978,,,,,,0,0,5.6531,53.20148
+BR-NL-000961,Lyts-Jongema,NL127,Leeuwarden,32,,Rijkswaterstaat,1992,,,,,,1,0,5.82349,53.09078
+BR-NL-000962,Fonejachtbrug,NL127,Tytsjerksteradiel,31,waterway,Rijkswaterstaat,2006,,,,,,1,0,5.93269,53.16422
+BR-NL-000963,Brug in Wâldwei,NL127,Leeuwarden,31,waterway,Rijkswaterstaat,2015,,,,,,0,0,5.80772,53.16174
+BR-NL-000964,Almenumerweg,NL127,Harlingen,31,,Rijkswaterstaat,2018,,,,,,0,0,5.43433,53.1722
+BR-NL-000965,Bumafiadukt,NL127,Leeuwarden,31,,Rijkswaterstaat,2015,,,,,,1,0,5.79777,53.15974
+BR-NL-000966,Menaldumervaartsbrug (noord),NL127,Waadhoeke,31,waterway,Rijkswaterstaat,1969,,,,,,0,0,5.69289,53.20571
+BR-NL-000969,Brug in de N31 Harlingen,NL127,Harlingen,31,waterway,Rijkswaterstaat,2009,,,,,,0,0,5.4189,53.1597
+BR-NL-000970,Langdeel,NL127,Leeuwarden,,,Rijkswaterstaat,2006,,,,,,0,0,5.85172,53.17075
+BR-NL-000971,KW125,NL127,Leeuwarden,31; 32,,Rijkswaterstaat,2015,,,,,,1,0,5.79376,53.15845
+BR-NL-000973,Hôflânsbrêge,NL127,Leeuwarden,32,waterway,Rijkswaterstaat,1992,,9.1,,,,0,0,5.82195,53.09413
+BR-NL-000977,Waldpoarte,NL127,Tytsjerksteradiel,31,,Rijkswaterstaat,1970,,,,,,0,0,5.95244,53.16065
+BR-NL-000979,Bruinsmafiadukt,NL127,Leeuwarden,31; 32,,Rijkswaterstaat,2015,,,,,,1,1,5.78618,53.15848
+BR-NL-000980,Akwadukt Mid-Fryslan,NL127,Heerenveen,,,Rijkswaterstaat,1987,,,,,,1,0,5.8291,53.0792
+BR-NL-000981,Newtonfiaduct,NL127,Leeuwarden,31,,Rijkswaterstaat,2014,,,,,,0,0,5.74703,53.1863
+BR-NL-000982,Fiadukt de Skimer,NL127,Leeuwarden,31,,Rijkswaterstaat,2014,,,,,,1,0,5.74645,53.19075
+BR-NL-000983,KW231,NL127,Leeuwarden,31; 32,,Rijkswaterstaat,2015,,,,,,1,0,5.79483,53.15853
+BR-NL-000984,KW111,NL127,Leeuwarden,31,,Rijkswaterstaat,2015,,,,,,0,0,5.78858,53.1581
+BR-NL-000985,KW122,NL127,Leeuwarden,,,Rijkswaterstaat,2015,,,,,,1,0,5.78967,53.15835
+BR-NL-000986,Verdiepte weg nabij Harlingen,NL127,Harlingen,,,Rijkswaterstaat,2018,,,,,,0,0,5.44438,53.17714
+BR-NL-000987,KW123,NL127,Leeuwarden,,,Rijkswaterstaat,2015,,,,,,0,0,5.78942,53.15792
+BR-NL-000988,Richard Hageman Akwadukt,NL127,Leeuwarden,,,Rijkswaterstaat,2014,,,,,,2,0,5.74566,53.19638
+BR-NL-000989,Koningsbrug,NL127,Harlingen,,waterway,Rijkswaterstaat,1953,,,,,,0,0,5.44371,53.17749
+BR-NL-000990,KW124,NL127,Leeuwarden,31; 32,,Rijkswaterstaat,2015,,,,,,1,0,5.79162,53.15853
+BR-NL-000992,Hemriksein,NL127,Leeuwarden,,,Rijkswaterstaat,1970,,,,,,0,0,5.82994,53.16697
+BR-NL-000995,KW113,NL127,Leeuwarden,32,,Rijkswaterstaat,2015,,,,,,1,0,5.78816,53.15895
+BR-NL-000996,Viaduct in de Grensweg,NL127,Harlingen,31,,Rijkswaterstaat,2018,,,,,,4,0,5.43776,53.17376
+BR-NL-000997,KW234,NL127,Leeuwarden,31; 32,,Rijkswaterstaat,2015,,,,,,1,0,5.79478,53.15945
+BR-NL-000998,Sylsterbrêge,NL127,Leeuwarden,31,,Rijkswaterstaat,2014,,,,,,0,0,5.74516,53.20073
+BR-NL-001001,V. in de spoorlijn Lwd-Har,NL127,Harlingen,31,,Rijkswaterstaat,2018,,,,,,2,0,5.43132,53.17063
+BR-NL-001003,Poptafiadukt,NL127,Leeuwarden,31,,Rijkswaterstaat,2014,,,,,,1,0,5.74177,53.20499
+BR-NL-001004,Newtonfiaduct,NL127,Leeuwarden,31,,Rijkswaterstaat,2014,,,,,,0,0,5.74694,53.18705
+BR-NL-001005,KW232,NL127,Leeuwarden,32,,Rijkswaterstaat,2015,,,,,,1,0,5.79481,53.15894
+BR-NL-001007,KW112,NL127,Leeuwarden,31,,Rijkswaterstaat,2015,,,,,,0,0,5.78848,53.15831
+BR-NL-001008,Viaduct in de Kimswerderweg,NL127,Harlingen,31,,Rijkswaterstaat,2018,,,,,,1,0,5.42759,53.16776
+BR-NL-001010,Ir. H. Zandvoortfiadukt,NL127,Leeuwarden,32,,Rijkswaterstaat,1992,,,,,,0,0,5.81319,53.11177
+BR-NL-001011,KW121,NL127,Leeuwarden,31; 32,,Rijkswaterstaat,2015,,,,,,1,0,5.79075,53.15898
+BR-NL-001013,Slachtetille,NL127,,31,,,2008,,,,,,0,0,5.51045,53.19661
+BR-NL-001015,Spoorbrug HRMK,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.77394,53.18525
+BR-NL-001016,Brug bij Augsbuert,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.16362,53.26624
+BR-NL-001017,Dijkhuizertille,NL127,Achtkarspelen,,waterway,,,,,,,,0,0,6.18835,53.24715
+BR-NL-001018,Brug Boxumerdam,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.76469,53.18298
+BR-NL-001019,Tolhuusheechhout,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.64719,53.13672
+BR-NL-001020,Oosterlittens Hooghout,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.64686,53.13806
+BR-NL-001021,Dellebrug (Dellebrêge),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.11561,53.2981
+BR-NL-001022,Altenabrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.99257,53.32522
+BR-NL-001023,Fietsbrug in de parallelweg van de N359 Hoptille,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.68471,53.16247
+BR-NL-001024,Kimswerderbrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42768,53.15863
+BR-NL-001025,Graaldabrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83278,53.09531
+BR-NL-001026,Hogebrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.85128,53.21693
+BR-NL-001027,Kollumerbrug (Tolhuisbrug),NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.15794,53.27023
+BR-NL-001028,Keuningsbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.08536,53.29445
+BR-NL-001029,Panwurksbrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.67204,53.15463
+BR-NL-001030,Brug westelijk van Ried,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.58381,53.22287
+BR-NL-001031,Brug in de Wouddijk,NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.03624,53.32044
+BR-NL-001032,Pylkwiersterbrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83582,53.1833
+BR-NL-001033,Klaaibrêge,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.66175,53.21811
+BR-NL-001034,Fietsbrug Camminghaburen,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.85725,53.20547
+BR-NL-001035,Voetgangersbrug De Boech Hallum,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.78569,53.30089
+BR-NL-001036,Spoorbrug Kukherne,NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.02062,53.24416
+BR-NL-001037,Spoorbrug over Harlingen-Bolsward Harlingen,NL127,Harlingen,,waterway,,,,,,,,3,0,5.4222,53.17032
+BR-NL-001038,Brug in de Spannumerdijk Winsum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.62993,53.14857
+BR-NL-001039,1e Kanaalsbrug,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.80275,53.19939
+BR-NL-001040,Miedtille,NL127,Waadhoeke,,waterway,,,,,,1.5,,0,0,5.70173,53.20334
+BR-NL-001041,Weidumerhout,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.76343,53.14901
+BR-NL-001042,Steenhuisbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.87964,53.29498
+BR-NL-001043,Fietsbrug Ritsumasyl,NL127,Waadhoeke,,waterway,,,,,,4.0,,0,0,5.74116,53.19605
+BR-NL-001044,Plattebrug Kollum,NL127,Noardeast-Fryslân,,waterway,,,,,,,,2,0,6.14162,53.27204
+BR-NL-001045,Skûlenboarch,NL127,Tytsjerksteradiel,,waterway,Rijkswaterstaat,,1.0,,weight limit for heavy traffic,30.0,,0,0,6.06871,53.2007
+BR-NL-001046,Raadhuisbrug Harlingen,NL127,Harlingen,,waterway,,,,,,,,1,0,5.41852,53.17572
+BR-NL-001047,Vrouwenpoortsbrug,NL127,Leeuwarden,,waterway,,,,,,,1.95,10,0,5.78838,53.20253
+BR-NL-001048,Skreiersbrêge (Schreiersbrug),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.02236,53.32566
+BR-NL-001049,Fietsbrug Berlikum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.64008,53.24244
+BR-NL-001050,Kootstertille,NL127,Achtkarspelen,,waterway,Rijkswaterstaat,,,,,30.0,,0,0,6.09713,53.20737
+BR-NL-001051,Brêge Eastermar (Brug Oostermeer),NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,6.056,53.17246
+BR-NL-001052,Brug in de Lauwersseewei (N358) Kollumerverlaat,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.12798,53.27356
+BR-NL-001053,Kolkhuisbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.88365,53.29641
+BR-NL-001054,Hoptille,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.68233,53.16875
+BR-NL-001055,Fietsbrug Lauwersseewei Aldwald,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.12722,53.27364
+BR-NL-001056,Laatste Stuiverbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.17126,53.26142
+BR-NL-001057,Brug Blitsaerd,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.82892,53.21805
+BR-NL-001058,Grote brug Wergea,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84411,53.15188
+BR-NL-001059,Biensmabrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.82459,53.09443
+BR-NL-001060,Noorderbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,4,0,5.79691,53.20629
+BR-NL-001061,Stationsbrug Franeker,NL127,Waadhoeke,,waterway,,,,17.0,,,,3,0,5.54863,53.18434
+BR-NL-001062,Brug in de N359 Hoptille,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.68462,53.16251
+BR-NL-001063,Brêge Baard,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.6676,53.14292
+BR-NL-001064,Prins Hendrikbrug Harlingen,NL127,Harlingen,,waterway,,,,,,,,4,0,5.41405,53.17563
+BR-NL-001065,Brug in de weg Menaldum - Berlikum Paulustille,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.65551,53.22842
+BR-NL-001066,Brug Marssum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.71804,53.20448
+BR-NL-001067,Spoorbrug in de lijn Harlingen - Leeuwarden,NL127,,,waterway,,,,,,,,0,0,5.68605,53.18382
+BR-NL-001068,Singelbrug,NL127,Harlingen,,waterway,,,,,,21.0,,0,0,5.42443,53.1743
+BR-NL-001069,Slauerhoffbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,2.4,0,0,5.76584,53.19864
+BR-NL-001070,Spoorbrug in de lijn Groningen - Leeuwarden (over Lauwers),NL127,,,waterway,,,,,,,,0,0,6.22102,53.25614
+BR-NL-001071,Weakenserbrug,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.63919,53.14264
+BR-NL-001072,Gerkeskloosterbrug (Gerben Allesverlaat),NL127,Achtkarspelen,,waterway,,,,,,,,1,0,6.19433,53.23806
+BR-NL-001073,Brug Kiesterzijl,NL127,Waadhoeke,,waterway,,,,,,,3.2,0,0,5.5048,53.17971
+BR-NL-001074,Brug in de N31 Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.76504,53.18567
+BR-NL-001075,Pottenbakkersbrug (Pottebakkersbrêge),NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.03309,53.27543
+BR-NL-001076,Dinzerbrug,NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.04642,53.31417
+BR-NL-001077,Spoorbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.85761,53.20383
+BR-NL-001078,Voetgangersbrug Gerkesklooster,NL127,Achtkarspelen,,waterway,,,,,,,,0,0,6.20751,53.24242
+BR-NL-001079,Rogsleatbrêge / Rogslootbrug,NL127,Leeuwarden,,waterway,,,,,,,3.4,0,0,5.90221,53.15016
+BR-NL-001080,Iebrêge (Eebrug),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.9878,53.32614
+BR-NL-001081,Spoorbrug Grou,NL127,Heerenveen,,waterway,,,,,,,,0,0,5.82801,53.07885
+BR-NL-001082,Willem Lorebrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.15644,53.28432
+BR-NL-001083,Brug Gerkesklooster,NL127,Achtkarspelen,,waterway,,,,,,,,0,0,6.20386,53.24065
+BR-NL-001084,Blauwverlaat,NL127,Achtkarspelen,,waterway,Rijkswaterstaat,,,,,,,0,0,6.17321,53.228
+BR-NL-001085,Broektille,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.65441,53.14159
+BR-NL-001086,Brug in de N355 Zwartetille,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,6.03212,53.22379
+BR-NL-001087,Brug in de Walddyk Te Lune (Brêge yn de Wâlddyk Ter Lune),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.13041,53.29992
+BR-NL-001088,Fietsbrug in de Trekweg Deinum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.72184,53.19484
+BR-NL-001089,Spoorbrug in de lijn Franeker - Leeuwarden,NL127,,,waterway,,,,,,,,0,0,5.59624,53.1736
+BR-NL-001090,Brug in parallelweg N384 Welsrijp,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.61145,53.162
+BR-NL-001091,Brug De Westereen (Brêge de Westerein),NL127,Dantumadiel,,waterway,,,,,,,,1,0,6.02737,53.26067
+BR-NL-001092,Woudpoortbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,5.99994,53.32372
+BR-NL-001093,Mountsjetille,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.61425,53.15641
+BR-NL-001094,Wartenbrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.89776,53.14986
+BR-NL-001095,Welsrijpertille,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.60584,53.16449
+BR-NL-001096,Brug Kukherne (Brêge Kûkherne),NL127,Achtkarspelen,,waterway,,,,,,,,0,0,6.02009,53.2409
+BR-NL-001097,Swimmersheech brug (Swimmersheechbrêge),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.05674,53.29131
+BR-NL-001098,Trambrug Harlingen,NL127,Harlingen,,waterway,,,,,,,,3,0,5.42214,53.1705
+BR-NL-001099,Harinxmakanaalspoorbrug (Spoorbrug HRM),NL127,Leeuwarden,,waterway,,,,,,5.0,3.85,0,0,5.76006,53.19169
+BR-NL-001100,Frisiabrug (Frisiabrêge),NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.52568,53.18022
+BR-NL-001101,Kalkhusbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.07936,53.28707
+BR-NL-001102,Leeuwenbrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42005,53.17572
+BR-NL-001103,Van Harinxmabruggen,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.79683,53.18328
+BR-NL-001104,Sylsterryd brêge (Zijlsterrydbrug),NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.1425,53.30166
+BR-NL-001105,Weakensertille,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.63166,53.13309
+BR-NL-001106,Burgumerdaam,NL127,Tytsjerksteradiel,,waterway,Rijkswaterstaat,,,,,,,0,0,5.98887,53.18533
+BR-NL-001107,Brug Husternoard,NL127,Noardeast-Fryslân,,waterway,,,,,,,,6,0,6.10859,53.27652
+BR-NL-001108,Kerkpoortsbrug,NL127,Harlingen,,waterway,,,,,,,,3,0,5.42248,53.17115
+BR-NL-001109,Brug in Warnserbuorren Menaldum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.66819,53.2153
+BR-NL-001110,Brug in de Gernierswei,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.63458,53.24073
+BR-NL-001111,Fietsbrug Rustenburg,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.86192,53.19382
+BR-NL-001112,Triemserbrêge (Bunte Hun),NL127,Noardeast-Fryslân,,waterway,,,,,,,,2,0,6.0887,53.28253
+BR-NL-001113,Franekerpoortsbrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42358,53.17681
+BR-NL-001114,Brug in Hofsleane Berlikum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.64224,53.24112
+BR-NL-001115,Balklandbrug,NL127,Harlingen,,waterway,,,,,,,,1,0,5.42204,53.16983
+BR-NL-001116,Verlaatsbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,2.1,3,0,5.7877,53.19798
+BR-NL-001117,Eebrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,7,0,5.80274,53.21292
+BR-NL-001118,Driezumer Tolhek,NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.0682,53.29938
+BR-NL-001119,Voetgangersbrug 1 Menaldum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.66369,53.21745
+BR-NL-001120,Brug in de rondweg Franeker,NL127,Waadhoeke,,waterway,,,,,,,2.9,0,0,5.54788,53.19326
+BR-NL-001121,Brug in Iedyk Bartlehiem,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.83632,53.27889
+BR-NL-001122,Voetgangersbrug 2 Menaldum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.66513,53.21695
+BR-NL-001123,Kimswerderfietsbrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.4278,53.15866
+BR-NL-001124,Brug Ried,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.59065,53.22491
+BR-NL-001125,Brug over buitenhoofd 1 Tsjerk Hiddessluizen,NL127,Harlingen,,waterway,,,,,,,,2,0,5.41953,53.17897
+BR-NL-001126,Tutsebrêge,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.83709,53.11622
+BR-NL-001127,Brug Groene Ster Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.85517,53.2103
+BR-NL-001128,Langebrug Westergeast (Lange Brêge Westergeast),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.07373,53.29243
+BR-NL-001129,Gerkesbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.2433,53.26586
+BR-NL-001130,Hege Brêge (Klaarkampsterbrêge),NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.93512,53.31567
+BR-NL-001131,Brug in de Skrinserdijk Oosterlittens,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.64922,53.1346
+BR-NL-001132,Blokhuispoortbrug,NL127,Leeuwarden,,waterway,,,,,,,,14,0,5.79965,53.19925
+BR-NL-001133,Salverderbrêge,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.55433,53.18565
+BR-NL-001134,Engwierumerbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.13943,53.31632
+BR-NL-001135,Stroobos,NL127,Achtkarspelen,,waterway,Rijkswaterstaat,,,,,,,2,0,6.21259,53.23713
+BR-NL-001136,Welsrijperhooghout brug,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.60188,53.1688
+BR-NL-001137,Brug in parallelweg Zwartetille,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,6.03225,53.2235
+BR-NL-001138,Voetgangersbrug Twa Brêgen Hallum,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.78004,53.30427
+BR-NL-001139,Brug in de N359 Winsum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.63522,53.14524
+BR-NL-001140,Sasbrug Harlingen,NL127,Harlingen,,waterway,,,,,,,,1,0,5.41152,53.1754
+BR-NL-001141,Oosterbrug Harlingen,NL127,Harlingen,,waterway,,,,,,21.0,,0,0,5.42438,53.17396
+BR-NL-001142,Fietsbrug in de Zandweg Menaldum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.6549,53.22386
+BR-NL-001143,Brug in de Koekoeksleane Berlikum,NL127,Waadhoeke,,waterway,,,,,,,1.9,0,0,5.64769,53.23745
+BR-NL-001144,Brug Dronrijp,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.64102,53.19003
+BR-NL-001145,Brug in Lekkumerweg,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81474,53.21742
+BR-NL-001146,Kaatsveldbrug,NL127,Waadhoeke,,waterway,,,,7.0,,,,4,0,5.54886,53.18641
+BR-NL-001147,Fietsbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.85123,53.2168
+BR-NL-001148,Fietsbrug Franeker,NL127,Waadhoeke,,waterway,,,,,,,,4,0,5.5484,53.1867
+BR-NL-001149,Spoorbrug Groningen - Leeuwarden (over Strobosser trekvaart),NL127,,,waterway,,,,,,,,0,0,6.17805,53.2563
+BR-NL-001150,Brug Munnekezijl,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.27427,53.30203
+BR-NL-001151,Ir. D. F Woudabrêge (Ir. D. F. Woudabrug),NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.1022,53.32259
+BR-NL-001152,Greunsbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83596,53.19293
+BR-NL-001153,Brug in de Miedweg,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.56315,53.21718
+BR-NL-001154,Brug in de Rijkswei Oost Laatste Stuiver,NL127,Achtkarspelen,,waterway,,,,,,,,0,0,6.17141,53.26134
+BR-NL-001155,Tweede Kanaalsbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,3,0,5.81695,53.20034
+BR-NL-001156,Greunsspoorbrug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83026,53.20055
+BR-NL-001157,Brug in de weg Dongjum-Ried,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.55283,53.20893
+BR-NL-001158,Hessebrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.15844,53.28045
+BR-NL-001159,Brug in de N384 Welsrijp,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.61126,53.16213
+BR-NL-001160,Fietsbrug in Bloemketerp Franeker,NL127,Waadhoeke,,waterway,,,,,,,,1,0,5.54684,53.19058
+BR-NL-001161,Weidumerbrug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.76343,53.1489
+BR-NL-001162,Hermesbrug,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.77451,53.19787
+BR-NL-001163,Brug Aldtsjerk,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.88691,53.26639
+BR-NL-001164,Tegeltjesbrug,NL127,,,waterway,,,,,,,,0,0,5.85696,53.24053
+BR-NL-001165,Wirdumerpoortsbrug,NL127,Leeuwarden,,waterway,,,,,,,,12,0,5.79672,53.19834
+BR-NL-001166,Industriebrug Harlingen,NL127,Harlingen,,waterway,,,,,,,,0,0,5.43626,53.17449
+BR-NL-001167,Brug Poelhûzen,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.77469,53.27767
+BR-NL-001168,Heechhout Bonkefeart,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.80905,53.21743
+BR-NL-001169,Greydanusbrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84885,53.17137
+BR-NL-001170,Brug over buitenhoofd Willem Loresluis,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.15911,53.31684
+BR-NL-001171,Oxena Brids draaibrug,NL127,Leeuwarden,,waterway,,,,,,30.0,,0,0,5.83516,53.17973
+BR-NL-001172,Havenbrug Harlingen,NL127,Harlingen,,waterway,,,,,,,,2,0,5.41342,53.17498
+BR-NL-001173,Franekereindsbrug,NL127,Harlingen,,waterway,,,,,,21.0,,0,0,5.42398,53.17417
+BR-NL-001174,Gallebrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84178,53.1029
+BR-NL-001175,De Zijl,NL127,Noardeast-Fryslân,,waterway,,,,,,,,3,0,5.99807,53.32502
+BR-NL-001176,Sylsbrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.7967,53.08371
+BR-NL-001177,Tweede brug in Wergea,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84725,53.15076
+BR-NL-001178,Brêge yn de N361 Ryptsjerk (Brug in de N361 Rijperkerk),NL127,Tytsjerksteradiel,,waterway,,,10.0,,,,,1,0,5.90856,53.22246
+BR-NL-001179,Oud Tolhuis,NL127,Leeuwarden,,waterway,,,8.0,,,,,0,0,5.82674,53.21737
+BR-NL-001180,Oasterstadsgracht brug,NL127,Waadhoeke,,waterway,,,,7.0,,,,5,0,5.54839,53.1853
+BR-NL-001181,Hegedyksterbrêge (Hegedyksterbrug),NL127,Noardeast-Fryslân,,waterway,,,,,,,,2,0,6.01295,53.32568
+BR-NL-001182,Rechte Grou spoorbrug,NL127,Leeuwarden,,waterway,,,,7.1,,,,0,0,5.82029,53.09392
+BR-NL-001183,Palmabrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83534,53.1508
+BR-NL-001184,Fietsbrug Mantgum,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.72564,53.13113
+BR-NL-001185,Voetgangersbrug De Grêft,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.72413,53.13067
+BR-NL-001186,Brug Hegedyk,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.73003,53.12961
+BR-NL-001187,Fietsbrug langs Hegedyk,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.73021,53.12961
+BR-NL-001188,Brug in Koudeweg,NL127,,,waterway,,,,,,,,0,0,5.63671,53.26045
+BR-NL-001189,Oosterbrug Wier,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.63021,53.25115
+BR-NL-001190,Brug De Vogel,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.667,53.2598
+BR-NL-001191,Brug in de Hamerenweg,NL127,,,waterway,,,,,,,,1,0,5.70092,53.26008
+BR-NL-001192,Brug in de Langluisterweg,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.67963,53.25981
+BR-NL-001193,Fietbrug Langluisterweg,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.67974,53.25982
+BR-NL-001194,Fietspad spoordyk,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.72166,53.28316
+BR-NL-001195,Brug naar woonhuis,NL127,,,waterway,,,,,,,,0,0,5.70615,53.26052
+BR-NL-001196,Landbouwbrug Stiens,NL127,,,waterway,,,,,,,,0,0,5.70916,53.26074
+BR-NL-001197,Alde Leie brug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.7277,53.289
+BR-NL-001198,Fietsbrug het Laaisterpadsy,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.72177,53.28975
+BR-NL-001199,Fietsbrug Feinsum (oude spoorbrug),NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.75705,53.27979
+BR-NL-001200,Brug Hege Hearewei,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.75003,53.28022
+BR-NL-001201,Brug in Langedyk,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.73558,53.28801
+BR-NL-001202,Liezebrug in de N357,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.76385,53.27996
+BR-NL-001203,Liezebrug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.76401,53.27989
+BR-NL-001204,Elfstedenbrug Bartlehiem,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.83863,53.27495
+BR-NL-001205,Wittebrêge Dokkum,NL127,Noardeast-Fryslân,,waterway,,,,,,,,2,0,5.99488,53.32489
+BR-NL-001206,Bontebrug Dokkum,NL127,Noardeast-Fryslân,,waterway,,,,,,,,2,0,5.9959,53.32488
+BR-NL-001207,Kettingbrug Dokkum,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.00259,53.32555
+BR-NL-001208,Verkeersbrug Bartlehiem,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,5.84035,53.27477
+BR-NL-001209,Brug in de Aldemiedwei,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.86428,53.27316
+BR-NL-001210,Brug in de N361,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.88061,53.26966
+BR-NL-001211,Brug in de Van Sminiaweg,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.88761,53.26794
+BR-NL-001212,Fietsbrug De Swetse,NL127,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.7561,53.12026
+BR-NL-001213,Brug Saturnusweg,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84868,53.20297
+BR-NL-001214,Stationsbrug Oost,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.8428,53.20244
+BR-NL-001215,Stationsbrug West,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84218,53.20237
+BR-NL-001216,Brug A Vondelingweg,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.836,53.20286
+BR-NL-001217,Brug bij Schilkampen,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.82583,53.20299
+BR-NL-001218,Sake Woudstrabrug,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.88397,53.2646
+BR-NL-001219,Moarks Pôlle,NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.87093,53.25516
+BR-NL-001220,Brug in de N393,NL127,Leeuwarden,,waterway,,,,,,,,2,0,5.72084,53.27934
+BR-NL-001221,Brug Vrouwbuurtstermolen,NL127,Waadhoeke,,waterway,,,,,,,,1,0,5.72101,53.28048
+BR-NL-001222,Brug in de N383,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.66089,53.25935
+BR-NL-001223,Landbouwbrug Kooiweg,NL127,,,waterway,,,,,,,,0,0,5.87657,53.23229
+BR-NL-001224,Brug RWZI Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.8284,53.19441
+BR-NL-001225,Langdeelbrug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.82358,53.19539
+BR-NL-001226,Fiets-/voetgangersbrug Oude Lune,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.82169,53.19529
+BR-NL-001227,Brug Froskepôlle,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.84362,53.1905
+BR-NL-001228,Van Hulstbrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42144,53.16712
+BR-NL-001229,Brug over kleine sluis Harlingen,NL127,Harlingen,,waterway,,,,,,,,2,0,5.41876,53.17183
+BR-NL-001230,Zakkendragerspijp,NL127,Harlingen,,waterway,,,,,,,,1,0,5.42136,53.17454
+BR-NL-001231,Babingabrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42822,53.17671
+BR-NL-001232,Riedbrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.4282,53.1748
+BR-NL-001233,Midlumerpypke,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42822,53.17926
+BR-NL-001234,Spoorbrug Franeker,NL127,Waadhoeke,,waterway,,,,5.5,,,,0,0,5.52127,53.17472
+BR-NL-001235,Eerste brug in Wergea,NL127,Leeuwarden,,waterway,,,,,,3.0,3.0,0,0,5.84475,53.15017
+BR-NL-001236,Fietsbrug naar Wyns,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83172,53.24666
+BR-NL-001237,Fietsbrug Aldlansdyk,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.82722,53.24853
+BR-NL-001238,Oerset brug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.78336,53.25631
+BR-NL-001239,Vlietsterbrug,NL127,Leeuwarden,,waterway,,,,,,,,6,0,5.8034,53.20295
+BR-NL-001240,Oosterbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,5,0,5.80277,53.20066
+BR-NL-001241,Brug in de Roede,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.52205,53.17566
+BR-NL-001242,Brug in de N384 Franeker,NL127,Waadhoeke,,waterway,,,,,,,,1,0,5.5245,53.17743
+BR-NL-001243,Sint Jozefbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.79883,53.20664
+BR-NL-001244,Verversbrug,NL127,Leeuwarden,,waterway,,,,,,,,10,0,5.80063,53.20637
+BR-NL-001245,Hoeksterpoortbrug (oost),NL127,Leeuwarden,,waterway,,,,,,,,16,0,5.80194,53.20671
+BR-NL-001246,Cambuursterbrug,NL127,Leeuwarden,,waterway,,,,,,,4.2,3,0,5.80297,53.20569
+BR-NL-001247,Brug in de Wiske Achlum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.49362,53.14326
+BR-NL-001248,Payesyl (brug in de Slachtedyk),NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.49741,53.14687
+BR-NL-001249,Landbouwbrug Achlum,NL127,,,waterway,,,,,,,,0,0,5.50556,53.15674
+BR-NL-001250,Fietsbrug Hitzum,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.51336,53.16584
+BR-NL-001251,Brug in Achlumerweg,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.51364,53.16616
+BR-NL-001252,Hoflânsbrêge (Hoflansbrug) Grou,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.83128,53.09952
+BR-NL-001253,Hoeksterpoortbrug (west),NL127,Leeuwarden,,waterway,,,,,,,4.2,13,0,5.80102,53.20604
+BR-NL-001254,Prins Hendrikbrug Leeuwarden,NL127,Leeuwarden,,waterway,,,,,,,,3,0,5.79226,53.19846
+BR-NL-001255,Halvemaanspoortbrug,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.00295,53.32581
+BR-NL-001256,Dongeradyksbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.01012,53.33057
+BR-NL-001257,Brug De Reiger,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.01235,53.33088
+BR-NL-001258,Ryslânbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.01761,53.33179
+BR-NL-001259,Brug De Zwaan,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.02031,53.33244
+BR-NL-001260,Fûgellânsbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,1,0,6.02416,53.3327
+BR-NL-001261,Loulânsbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.02631,53.33242
+BR-NL-001262,Brug Leechlân,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.8748,53.13762
+BR-NL-001263,Saatsenbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.13776,53.35717
+BR-NL-001264,Heeghout Wetterskip,NL127,,,waterway,,,,,,,,0,0,6.12069,53.35742
+BR-NL-001265,De Wite Brêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.11566,53.35601
+BR-NL-001266,Grutte Tille,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.07977,53.35365
+BR-NL-001267,Kowebrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.07691,53.35384
+BR-NL-001268,Fietsbrug naast Kowebrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.07707,53.35385
+BR-NL-001269,Nije Sylsbrêge,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.14904,53.36066
+BR-NL-001270,Fietsbrug NAM,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.1546,53.37063
+BR-NL-001271,Brug camping Esonstad,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.15818,53.37335
+BR-NL-001272,Brug parkeerterrein Esonstad,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.16136,53.37468
+BR-NL-001273,Brug Heeghout Esonstad,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.16215,53.37736
+BR-NL-001274,Landbouwbrug (bij de Swette),NL127,,,waterway,,,,,,,,0,0,5.76032,53.1163
+BR-NL-001275,De Poart (Landbouwbrug),NL127,,,waterway,,,,3.5,,,,0,0,5.77832,53.11407
+BR-NL-001276,Brug in de Overijsselsestraatweg,NL127,Leeuwarden,,waterway,,,,5.0,,,,0,0,5.78123,53.1134
+BR-NL-001277,Brug in It Pypke,NL127,Leeuwarden,,waterway,,,,5.0,,,,0,0,5.78439,53.11557
+BR-NL-001278,Brug in de N354 Reduzum,NL127,,,waterway,,,,11.0,,,,0,0,5.80432,53.11002
+BR-NL-001279,Abbemawier (Landbouwbrug),NL127,,,waterway,,,,3.5,,,,0,0,5.81353,53.09968
+BR-NL-001280,Piet Paulusmabrug,NL127,Harlingen,,waterway,,,,,,,,0,0,5.421,53.16287
+BR-NL-001281,Stringbrêge,NL127,Leeuwarden,,waterway,,,,6.0,,3.0,3.0,0,0,5.84499,53.14958
+BR-NL-001282,Sipke Casteleinbrêge,NL127,Leeuwarden,,waterway,,,,8.0,,,,0,0,5.84875,53.21736
+BR-NL-001283,Brug Harlingerstraatweg,NL127,Harlingen,,waterway,,,,,,,,0,0,5.42839,53.18118
+BR-NL-001284,Wite Brêge Wirdum,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.80575,53.15029
+BR-NL-001285,Voetgangersbrug Dwingertille,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81171,53.15176
+BR-NL-001286,Nije Klampsterbrêge,NL127,Leeuwarden,,waterway,,,,,,,,1,0,5.80672,53.16834
+BR-NL-001287,Landbouwbrug Ny Oase,NL127,,,waterway,,,,,,,,0,0,5.82201,53.1378
+BR-NL-001288,Landbouwbrug It Loo,NL127,,,waterway,,,,,,,,0,0,5.81409,53.15461
+BR-NL-001289,Klampsterbrug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.80638,53.16642
+BR-NL-001290,Himpenserdijkbrug,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.80918,53.18319
+BR-NL-001291,Fietsbrug in de Jacob Algerasingel,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.80618,53.1497
+BR-NL-001292,Fietsbrug in de Hounsdyk,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81011,53.17813
+BR-NL-001293,Fietsbrug in het Aaisikerspaad,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81369,53.17224
+BR-NL-001294,Fietsbrug Hekkemiede,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81886,53.14421
+BR-NL-001295,Brug in Tearnserdyk,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81069,53.17941
+BR-NL-001296,Brug in Jonkersleane,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81005,53.18117
+BR-NL-001297,Brug in fietspad Wetterkrite,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81008,53.18171
+BR-NL-001298,Fietsbrug De Hem,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.81039,53.16024
+BR-NL-001299,Aegumerbrêge,NL127,Leeuwarden,,waterway,,,,,,,,0,0,5.82838,53.13368
+BR-NL-001300,Brug Oosterverlaat,NL127,Noardeast-Fryslân,,waterway,,,,4.0,,,,0,0,6.0072,53.32897
+BR-NL-001301,Heechhout 't War,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.48842,53.14858
+BR-NL-001302,Brug in Hitzumerweg,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.48615,53.14879
+BR-NL-001303,Alde Loop,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.48493,53.14917
+BR-NL-001304,Brug tegenover dorpsstraat 14 (heechhout),NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.48258,53.14981
+BR-NL-001305,Schapetille,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.48112,53.15004
+BR-NL-001306,Abes Heringazijl,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.47695,53.15058
+BR-NL-001307,Brug naar Ludingaweg 11,NL127,Harlingen,,waterway,,,,,,,,0,0,5.4666,53.15613
+BR-NL-001308,Atjetille,NL127,Harlingen,,waterway,,,,,,,,0,0,5.46178,53.15903
+BR-NL-001309,Landbouwbrug naar Ludingaweg 37,NL127,,,waterway,,,,,,,,0,0,5.45586,53.1695
+BR-NL-001310,Spoorbrug over Achlumer Feart Harlingen,NL127,Harlingen,,waterway,,,,,,,,0,0,5.45552,53.17174
+BR-NL-001311,Brug bij Rioolzuivering,NL127,Harlingen,,waterway,,,,,,,,0,0,5.45581,53.17251
+BR-NL-001312,Brug in Ludingaweg Koningsbuurt,NL127,Harlingen,,waterway,,,,,,,,0,0,5.45574,53.17308
+BR-NL-001313,Brug Kalkovens,NL127,Harlingen,,waterway,,,,,,,,2,1,5.45452,53.17314
+BR-NL-001314,Brug over sluis Ezumazijl,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.14865,53.3589
+BR-NL-001315,Beweegbare brug Esonstad,NL127,Noardeast-Fryslân,,waterway,,,,,,,,0,0,6.16283,53.37785
+BR-NL-001316,Brêge oer De Mear,NL127,,,waterway,,,,,,,,0,0,5.94722,53.24271
+BR-NL-001317,Fytsbrêge Klyndobbe,NL127,,,waterway,,,,,,,,0,0,5.97656,53.2515
+BR-NL-001318,Lânboubrêge Klyndobbe,NL127,,,waterway,,,,,,,,0,0,5.98042,53.25421
+BR-NL-001319,Brêge Ryptsjerk (Brug Rijperkerk),NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.91747,53.22264
+BR-NL-001320,Brêge oer Klaasslúske (Brug over benedenhoofd Het Klaassluisje),NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.92938,53.2225
+BR-NL-001321,Dûkerbrêge yn de Ottemawei Hurdegaryp (Duikerbrug in de Ottemaweg Hardegarijp),NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.94095,53.23108
+BR-NL-001322,Brêge oer Wâlsterslús (Brug over bovenhoofd Walstersluis),NL127,Tytsjerksteradiel,,waterway,,,,,,,,0,0,5.95384,53.23219
+BR-NL-001323,Brêge yn de Bûtefjild (Brug in de Bûtefjild),NL127,Dantumadiel,,waterway,,,,,,,,0,0,5.9719,53.2469
+BR-NL-001324,Brêge yn de Schwartzenbergloane (Brug in de Schwartzenbergloane),NL127,Dantumadiel,,waterway,,,,,,,,0,0,5.99304,53.26014
+BR-NL-001325,Brêge yn de Haadwei (Brug in de Haadwei),NL127,Dantumadiel,,waterway,,,,,,,,1,0,6.00912,53.26175
+BR-NL-001326,Brêge yn de N356 De Falom (Brug in de N356 De Falom),NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.01322,53.26197
+BR-NL-001327,Fytsbrêge Rinewâl (Fietsbrug Rinewâl),NL127,Dantumadiel,,waterway,,,,,,,,0,0,6.01966,53.2629
+BR-NL-008012,Zuidelijke parallelweg Menaldumervaartsbrug,NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.6934,53.20549
+BR-NL-008013,Menaldumervaartsbrug (noordelijke parallelweg),NL127,Waadhoeke,,waterway,,,,,,,,0,0,5.6923,53.206
+BR-NL-001328,Brug in de A7 Kornwerderzand,NL128,Súdwest-Fryslân,,waterway,Rijkswaterstaat,1973,,,,,,0,0,5.33511,53.07374
+BR-NL-001330,Kapitein Boers Viaduct,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1974,,,,,,0,0,5.34229,53.07486
+BR-NL-001331,Lorentzsluizen,NL128,Súdwest-Fryslân,7,waterway,Rijkswaterstaat,1973,,,,,,0,0,5.33496,53.07417
+BR-NL-001332,Breezanddijk,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1969,,,,,,0,0,5.20799,53.02075
+BR-NL-001333,Lorentz Sluizen,NL128,,,,Rijkswaterstaat,1973,,,,,,0,0,5.32801,53.07298
+BR-NL-001334,Fietsbrug (O) Kornwerderzand,NL128,,,,Rijkswaterstaat,1973,,,,,,0,0,5.33047,53.07357
+BR-NL-001335,Fietsbrug (W) Kornwerderzand,NL128,,,,Rijkswaterstaat,1973,,,,,,0,0,5.32792,53.07317
+BR-NL-001336,Lorentz Sluizen,NL128,,,,Rijkswaterstaat,1973,,,,,,0,0,5.33055,53.07338
+BR-NL-001337,Voetbrug Kornwerderzand,NL128,,7,,Rijkswaterstaat,1977,,,,,,0,0,5.32932,53.07325
+BR-NL-001338,Viadukt Prinses Margriettunnel,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1974,,,,,,1,0,5.7057,52.9984
+BR-NL-001339,Brug in de A7 Uitwellingerga,NL128,De Fryske Marren,7,waterway,Rijkswaterstaat,1975,,,,,,1,1,5.71345,52.99297
+BR-NL-001340,Prinses Margriettunnel,NL128,Súdwest-Fryslân,,,Rijkswaterstaat,1974,,,,,,1,0,5.70489,52.99898
+BR-NL-001342,Brug N7 in afrit 21a Woudvaart,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2011,,,,,,0,0,5.66328,53.02237
+BR-NL-001343,Kievitshorne,NL128,Súdwest-Fryslân,,,Rijkswaterstaat,1973,,,,,,1,0,5.44327,53.08883
+BR-NL-001344,Nijland,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1972,,,,,,2,0,5.57445,53.04691
+BR-NL-001346,Suderinghe,NL128,Súdwest-Fryslân,31,,Rijkswaterstaat,2009,,,,,,0,0,5.39007,53.10648
+BR-NL-001347,Brette Hoanne,NL128,De Fryske Marren,6,,Rijkswaterstaat,1973,,,,,,0,0,5.74567,52.87383
+BR-NL-001348,De Piip,NL128,De Fryske Marren,7; 6,,Rijkswaterstaat,2019,,,,,,0,0,5.79959,52.94734
+BR-NL-001349,Pasveer,NL128,De Fryske Marren,6,,Rijkswaterstaat,1969,,,,,,0,0,5.72248,52.84727
+BR-NL-001350,Scharsterrijn,NL128,De Fryske Marren,6,waterway,Rijkswaterstaat,1968,,,,,,1,0,5.79055,52.93949
+BR-NL-001351,Brug in de A7 Boornzwaag,NL128,De Fryske Marren,,waterway,Rijkswaterstaat,1974,,,,,,0,0,5.7559,52.97381
+BR-NL-001352,Marnezijl,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1967,,,,,,0,0,5.50882,53.05953
+BR-NL-001353,Zuidwesthoekweg,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2008,,,,,,1,1,5.63938,53.02609
+BR-NL-001354,Krûsrak,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2011,,,,,,0,0,5.66258,53.022
+BR-NL-001356,ViaHollandiastraat,NL128,De Fryske Marren,7,,Rijkswaterstaat,2019,,,,,,0,0,5.79014,52.95284
+BR-NL-001358,Westermar,NL128,De Fryske Marren,6,,Rijkswaterstaat,2019,,,,,,0,0,5.81863,52.95738
+BR-NL-001359,De Stuiversche Kan,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1972,,,,,,1,0,5.61273,53.04075
+BR-NL-001361,Korporaal Aldert Poortema,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2011,,,,,,0,0,5.65574,53.02221
+BR-NL-001362,Tjeukemeerbrug,NL128,De Fryske Marren,,waterway,Rijkswaterstaat,1969,,,,,,0,0,5.75518,52.88422
+BR-NL-001363,Brug in de A7 Sneek,NL128,Súdwest-Fryslân,7,waterway,Rijkswaterstaat,1977,,,,,,0,0,5.68642,53.01348
+BR-NL-001364,,NL128,Súdwest-Fryslân,,,municipality,2006,,,,,,0,0,5.53591,53.05635
+BR-NL-001365,Brug in de A7 Boornzwaag over de Wielen,NL128,De Fryske Marren,7,waterway,Rijkswaterstaat,1975,,,,,,0,0,5.73701,52.98304
+BR-NL-001366,De Geau,NL128,Súdwest-Fryslân,,,Rijkswaterstaat,2008,,,,,,1,1,5.64004,53.02582
+BR-NL-001367,De Jorke,NL128,Súdwest-Fryslân,31; 7,,Rijkswaterstaat,1974,,,,,,0,0,5.39229,53.09702
+BR-NL-001369,Spoorbrug Prorail,NL128,Súdwest-Fryslân,7,,,2008,,,,,,0,0,5.63899,53.02622
+BR-NL-001370,Ulensprong,NL128,De Fryske Marren,6,,Rijkswaterstaat,1972,,,,,,1,0,5.77453,52.91452
+BR-NL-001371,Herne,NL128,Súdwest-Fryslân,,,Rijkswaterstaat,1972,,,,,,1,0,5.38428,53.10171
+BR-NL-001372,Duvelsrak,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2011,,,,,,1,0,5.64798,53.02282
+BR-NL-001373,Wylde Hoarne,NL128,De Fryske Marren,6,,Rijkswaterstaat,,,,,,,0,0,5.82497,52.95888
+BR-NL-001374,De Utgangen,NL128,De Fryske Marren,7,,Rijkswaterstaat,1975,,,,,,0,0,5.72763,52.9867
+BR-NL-001375,Bloemkamp,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1965,,,,,,1,0,5.53598,53.0558
+BR-NL-001376,De Dolten,NL128,De Fryske Marren,7,,Rijkswaterstaat,1974,,,,,,1,0,5.87067,52.96396
+BR-NL-001377,Halsbân,NL128,Súdwest-Fryslân,31,,Rijkswaterstaat,2009,,,,,,0,0,5.40576,53.12086
+BR-NL-001378,Brug od vaart St. Nicolaasga,NL128,De Fryske Marren,,,Rijkswaterstaat,1967,,,,,,0,0,5.77508,52.91653
+BR-NL-001379,Okke Hel,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1973,,,,,,0,0,5.42006,53.09334
+BR-NL-001382,Waldfinne,NL128,De Fryske Marren,7,,Rijkswaterstaat,1976,,,,,,0,0,5.76963,52.96266
+BR-NL-001383,Alde-Himdyk,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2008,,,,,,0,0,5.63864,53.02632
+BR-NL-001385,De Koaiker,NL128,De Fryske Marren,,,Rijkswaterstaat,2019,,,,,,2,0,5.79932,52.94452
+BR-NL-001386,Heideskar,NL128,De Fryske Marren,6,,Rijkswaterstaat,1970,,,,,,1,1,5.77873,52.92518
+BR-NL-001387,Burgermeester Rasterhofflaan,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2010,,,,,,2,0,5.67795,53.02139
+BR-NL-001388,Marneslenk,NL128,Súdwest-Fryslân,31,,Rijkswaterstaat,2009,,,,,,1,0,5.41315,53.14608
+BR-NL-001391,Haskerpoarte,NL128,De Fryske Marren,7,,Rijkswaterstaat,1974,,,,,,0,0,5.84352,52.95868
+BR-NL-001392,De Hemmen,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2007,,,,,,0,0,5.62218,53.03328
+BR-NL-001393,Viaduct over de Haulstersingel,NL128,De Fryske Marren,7,,Rijkswaterstaat,2019,,,,,,0,0,5.80738,52.94908
+BR-NL-001394,Brug in de N7 Sneek,NL128,Súdwest-Fryslân,7,waterway,Rijkswaterstaat,1970,,,,,,2,0,5.67111,53.02174
+BR-NL-001395,De Fiver,NL128,De Fryske Marren,7; 6,,Rijkswaterstaat,2019,,,,,,0,0,5.80365,52.94718
+BR-NL-001396,Haskersloot,NL128,De Fryske Marren,7,,Rijkswaterstaat,1974,,,,,,1,0,5.87863,52.96524
+BR-NL-001397,,NL128,De Fryske Marren,,,municipality,,,,,,,1,0,5.75811,52.97346
+BR-NL-001399,Kruiswaterbruggen - Noord,NL128,Súdwest-Fryslân,7,waterway,Rijkswaterstaat,1973,,,,,,1,0,5.51954,53.05826
+BR-NL-001401,Langherahof,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,1973,,,,,,1,0,5.47952,53.07593
+BR-NL-001402,Brug in de Iendrachtswei IJlst,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.6344,53.00531
+BR-NL-001403,Brug over benedenhoofd Oude Schoterzijl,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.81907,52.81772
+BR-NL-001404,Hemmensbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.42663,53.05511
+BR-NL-001405,Tjerkwerderbrug,NL128,Súdwest-Fryslân,,waterway,,,,6.9,,,,0,0,5.50108,53.04246
+BR-NL-001406,Beginebrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.44508,52.9786
+BR-NL-001407,Brug in de Muzekamp,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.7343,52.98015
+BR-NL-001408,Geeuwbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.6219,53.01068
+BR-NL-001409,Nije Sânsleatbrêge (Zandslootbrug),NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.78162,53.04375
+BR-NL-001410,Follegeabrêge,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.73737,52.88695
+BR-NL-001411,Spoorbrug Nijezijl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.60662,53.01004
+BR-NL-001412,Skarsterbrêge (Scharsterbrug),NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.7807,52.94573
+BR-NL-001413,Brug Oer de Graft,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.61566,52.96882
+BR-NL-001414,Voetgangersbrug De Draai,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.5993,53.01631
+BR-NL-001415,Brug Wolsumerketting,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.54792,53.04066
+BR-NL-001416,Vallaatsbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4038,53.05474
+BR-NL-001417,Zijlroedebrug,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.70004,52.8469
+BR-NL-001418,Flevobrug Lemmer,NL128,De Fryske Marren,,waterway,,,,,,,,1,0,5.70716,52.84537
+BR-NL-001419,Kettingbrug Workum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,1,5.43898,52.97593
+BR-NL-001420,Brug Exmorsterzijl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.46135,53.06326
+BR-NL-001421,Sint Jansbrug Bolsward,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.52554,53.06642
+BR-NL-001422,Harinxmabrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.66361,53.03086
+BR-NL-001423,Brug Abbegeasterketting,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.56586,53.0247
+BR-NL-001424,Brug Burgwerderpijp,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.54706,53.08842
+BR-NL-001425,Brêge yn de N354 Jutryp,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.65196,53.00097
+BR-NL-001426,Brug over sluis Makkum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40248,53.0546
+BR-NL-001427,Brug Wommels,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.58604,53.10845
+BR-NL-001428,Brug 't Wiiddraai Nijezijl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.6074,53.00889
+BR-NL-001429,Allingawiersterbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.44935,53.0513
+BR-NL-001430,Kromme Zijl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.56668,53.1
+BR-NL-001431,Nijhuizumerbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.46975,52.98378
+BR-NL-001432,Koebrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.36191,52.88311
+BR-NL-001433,Blauwpoortsbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,1,5.51719,53.06226
+BR-NL-001434,Warnserbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40383,52.88499
+BR-NL-001435,Brug Osingahuizen (De Skou),NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.6241,52.97773
+BR-NL-001436,Hellingbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.63045,52.94337
+BR-NL-001437,Truitjezijlbrug (Blokjesbrug),NL128,De Fryske Marren,,waterway,,,,,,,,2,0,5.71081,52.844
+BR-NL-001438,Lemmerbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,8,0,5.65909,53.02909
+BR-NL-001439,Spoorbrug Klifrak,NL128,,,waterway,,,,,,,,0,0,5.46523,52.9788
+BR-NL-001440,Brug Heerenzijl,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.78164,53.02838
+BR-NL-001441,Brug over buitenhoofd Zeesluis Workum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,1,5.43439,52.97227
+BR-NL-001442,Brug Spannenburg,NL128,De Fryske Marren,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,50.0,,1,0,5.69998,52.91058
+BR-NL-001443,Brug Nieuweschoot,NL128,Heerenveen,,waterway,,,,,,,,0,0,5.91982,52.93226
+BR-NL-001444,Brug over buitenhoofd Oude Zeesluis,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.35854,52.88612
+BR-NL-001445,Sudhoeksterhout brug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.58147,53.10499
+BR-NL-001446,Pier-Christiaanbrug,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.82308,52.8733
+BR-NL-001447,Noarderbrêge (Noorderbrug) Workum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.45179,52.98247
+BR-NL-001448,Dieperdehembrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.52956,53.07222
+BR-NL-001449,Rengersbrug Lemmer,NL128,,,waterway,,,,,,,,0,0,5.67482,52.86509
+BR-NL-001450,Stapert Hout,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.5843,53.10618
+BR-NL-001451,Jaansleatbrêge,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.70893,52.9671
+BR-NL-001452,Suderseeweibrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40985,53.05508
+BR-NL-001453,Brêge Noarder Alde Wei (Brug Noorder Oudeweg),NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.757,52.9745
+BR-NL-001454,Brug over benedenhoofd Friese sluis Lemmer,NL128,Noordoostpolder,,waterway,,,,,,,,1,0,5.71392,52.83774
+BR-NL-001455,Oppenhuizerbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,4.5,,3,0,5.66688,53.03265
+BR-NL-001456,Sudergoabrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.46012,52.98115
+BR-NL-001457,Nieuwe Langebrug,NL128,De Fryske Marren,,waterway,,,,,,,,3,0,5.64827,52.89525
+BR-NL-001458,Stobberaksbrug,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.71453,52.99356
+BR-NL-001459,Spyktille,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.6282,53.12353
+BR-NL-001460,Warntille,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.59523,53.11852
+BR-NL-001461,Van Panhuysbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.49614,53.04004
+BR-NL-001462,Voetgangersbrug Bolsward,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.52542,53.0682
+BR-NL-001463,Brug over binnenhoofd Johan Frisosluis,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.36348,52.87886
+BR-NL-001464,Parregaasterbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.47879,53.01867
+BR-NL-001465,Brug over benedenhoofd Prinses Margrietsluis,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.67713,52.85266
+BR-NL-001466,Woudvaartbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.66228,53.0288
+BR-NL-001467,Brug Kakeshoek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.44276,53.05396
+BR-NL-001468,Gijsbert Japicxbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,3,0,5.52004,53.06352
+BR-NL-001469,Brug over binnenhoofd Riensluis,NL128,De Fryske Marren,,waterway,,,,,,,,1,0,5.71527,52.84334
+BR-NL-001470,Eemswouderbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.50575,53.04913
+BR-NL-001471,Slingerakbrug,NL128,,,waterway,,,,,,,,0,0,5.69725,52.97753
+BR-NL-001472,Brug Grauwe Kat,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.48591,53.11382
+BR-NL-001473,Wite brêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.69406,53.0183
+BR-NL-001474,Fietsbrug in de Sudergoweg,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.62566,53.00878
+BR-NL-001475,Brug in rondweg Suderseewei,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40778,52.93827
+BR-NL-001476,Tjallemabrug Edisonstraat,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.6935,53.02035
+BR-NL-001477,Brug Rien,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.65828,53.09554
+BR-NL-001478,Brug Tirns,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.62682,53.05894
+BR-NL-001479,Brug Langweer,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.72149,52.96038
+BR-NL-001480,Voetgangersbrug Kimswerd,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.43799,53.14203
+BR-NL-001481,Brug in Harlingerweg Kimswerd,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.43769,53.14132
+BR-NL-001482,Ruijtenschildtbrug,NL128,De Fryske Marren,,waterway,,,,,,,,1,1,5.84439,52.90232
+BR-NL-001483,De Brakkepijp,NL128,Súdwest-Fryslân,,waterway,,,18.0,,,,,0,0,5.4596,53.13303
+BR-NL-001484,De Tille,NL128,Súdwest-Fryslân,,waterway,,,17.0,,,,,0,0,5.47058,53.12843
+BR-NL-001485,Landbouwbrug De Homen,NL128,,,waterway,,,30.0,,,,,0,0,5.47877,53.12026
+BR-NL-001486,Hanzumatille,NL128,Súdwest-Fryslân,,waterway,,,27.0,,,,,0,0,5.5043,53.107
+BR-NL-001487,Pankoekster Mole brug in Hemerterlaan,NL128,,,waterway,,,27.0,,,,,0,0,5.51312,53.10271
+BR-NL-001488,Brug Noordwest Hemert,NL128,Súdwest-Fryslân,,waterway,,,16.0,,,,,0,0,5.5212,53.09908
+BR-NL-001489,Brug Zuidoost Hemert,NL128,Súdwest-Fryslân,,waterway,,,23.0,,,,,0,0,5.52299,53.09797
+BR-NL-001490,Brug in de N359 Westergoawei Hichtum,NL128,Súdwest-Fryslân,,waterway,,,30.0,,,,,0,0,5.5267,53.08767
+BR-NL-001491,Brug in de Schwarzenbergweg Hichtum,NL128,Súdwest-Fryslân,,waterway,,,12.0,,,,,0,0,5.52468,53.081
+BR-NL-001492,Lange Brêge,NL128,Súdwest-Fryslân,,waterway,,,33.0,,,,,0,0,5.52976,53.0743
+BR-NL-001493,Raadhuisbrug Balk,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.58295,52.89905
+BR-NL-001494,Ossebrêge,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.58069,52.89798
+BR-NL-001495,Teernstrabrug,NL128,De Fryske Marren,,waterway,,,,5.4,,,,1,0,5.57841,52.89687
+BR-NL-001496,Brug in de N359 Balk,NL128,De Fryske Marren,,waterway,,,,11.0,,,2.4,1,0,5.57415,52.89423
+BR-NL-001497,Starnumanbrug,NL128,De Fryske Marren,,waterway,,,,,,,,3,0,5.56164,52.88597
+BR-NL-001498,Kippenbrug Oudemirdum,NL128,De Fryske Marren,,waterway,,,17.0,4.0,,,,0,0,5.54476,52.87503
+BR-NL-001499,Sminkewei,NL128,De Fryske Marren,,waterway,,,20.0,6.0,,,,0,0,5.54046,52.87312
+BR-NL-001500,Voetgangersbrug naar paardencentrum (prive),NL128,De Fryske Marren,,waterway,,,12.0,3.5,,,,0,0,5.5389,52.87249
+BR-NL-001501,Skoubrêge,NL128,De Fryske Marren,,waterway,,,28.0,2.5,,,,0,0,5.52422,52.86665
+BR-NL-001502,Fietsbrug Spookhoekstervaart (zesde brug),NL128,De Fryske Marren,,waterway,,,16.0,4.0,,,,0,0,5.51386,52.87285
+BR-NL-001503,Wite brêge Rijs,NL128,De Fryske Marren,,waterway,,,16.0,7.0,,,,0,0,5.51378,52.87291
+BR-NL-001504,Brug in de N359 Rijs,NL128,,,waterway,,,21.0,12.0,,,,0,0,5.50157,52.87987
+BR-NL-001505,Woudbrug,NL128,Súdwest-Fryslân,,waterway,,,7.0,20.0,,,,0,0,5.49058,52.89165
+BR-NL-001506,Woudbrug Kolderwolde,NL128,Súdwest-Fryslân,,waterway,,,24.0,2.5,,,,0,0,5.49052,52.89169
+BR-NL-001507,Kleine Koebrug,NL128,Súdwest-Fryslân,,waterway,,,42.0,3.0,,,,0,0,5.36049,52.88524
+BR-NL-001508,Dillebrêge Easterwierrum,NL128,Súdwest-Fryslân,,waterway,,,10.0,10.0,,,,0,0,5.73912,53.10682
+BR-NL-001509,Langlânsbrêge in de N384,NL128,Súdwest-Fryslân,,waterway,,,30.0,9.0,,,,0,0,5.7151,53.0935
+BR-NL-001510,Langlânsbrêge,NL128,Súdwest-Fryslân,,waterway,,,30.0,4.0,,,,0,0,5.71498,53.09345
+BR-NL-001511,Landbouwbrug Boazum,NL128,Súdwest-Fryslân,,waterway,,,15.0,3.5,,,,0,0,5.70924,53.08974
+BR-NL-001512,Fietsbrug Dearsum,NL128,Súdwest-Fryslân,,waterway,,,21.0,2.0,,,,0,0,5.70875,53.08902
+BR-NL-001513,De Hege Syl,NL128,Súdwest-Fryslân,,waterway,,,17.0,9.0,,,,1,0,5.67955,53.05853
+BR-NL-001514,Loënga (in Oerdyk),NL128,Súdwest-Fryslân,,waterway,,,30.0,2.5,,,,0,0,5.67649,53.05064
+BR-NL-001515,Fietsbrug in de Swettepaad Loënga,NL128,Súdwest-Fryslân,,waterway,,,24.0,2.0,,,,0,0,5.67735,53.04848
+BR-NL-001516,Pasfearbrêge,NL128,Súdwest-Fryslân,,waterway,,,18.0,,,,,0,0,5.67896,53.04838
+BR-NL-001517,Nije Griendysterbrêge,NL128,Súdwest-Fryslân,,waterway,,,25.0,10.0,,,,0,0,5.6902,53.04257
+BR-NL-001518,Fietsbrug over Sneeker Oudvaart,NL128,Súdwest-Fryslân,,waterway,,,26.0,4.0,,,,0,0,5.69009,53.04249
+BR-NL-001519,Fietsbrug naar Hoofden Sneek,NL128,Súdwest-Fryslân,,waterway,,,35.0,3.5,,,,0,0,5.68657,53.03766
+BR-NL-001520,Dompbrêge,NL128,Súdwest-Fryslân,,waterway,,,13.0,13.0,,,,0,0,5.68125,53.03504
+BR-NL-001521,Nije Wellebrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.64934,52.94361
+BR-NL-001522,Brug Arum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.47174,53.12716
+BR-NL-001523,Brug in de Fjildwei Akmaryp,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.78814,53.00707
+BR-NL-001524,Draaibrug De Syl Heeg,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.60627,52.96879
+BR-NL-001525,Brug Broeresloot,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.68793,53.01435
+BR-NL-001526,Brug in Polderwei,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.60335,52.97195
+BR-NL-001527,Weisleatbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.60111,52.96907
+BR-NL-001528,Fokke van Ommenbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.60147,52.96947
+BR-NL-001529,Burebrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.44014,52.97345
+BR-NL-001530,Burevaartbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.44523,52.97032
+BR-NL-001531,Brug in Heidenskipsterdyk (Workum),NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.46039,52.97598
+BR-NL-001532,Stationsbrug Workum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.45522,52.97268
+BR-NL-001533,Spoorbrug over Yndyk Hindeloopen,NL128,,,waterway,,,,,,,,0,0,5.41506,52.93338
+BR-NL-001534,Brug over buitenhoofd Zeesluis Hindeloopen,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40258,52.94378
+BR-NL-001535,Skoele brêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40207,52.94303
+BR-NL-001536,Indijkbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4017,52.94189
+BR-NL-001537,Kruisslootbrug,NL128,,,waterway,,,,,,,,0,0,5.43021,52.91136
+BR-NL-001538,Brêge It Ges,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.69877,53.01018
+BR-NL-001539,Brug Bakhuizen,NL128,,,waterway,,,,,,,,0,0,5.44028,52.87539
+BR-NL-001540,Brug in de N359 Koudumerzijl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.45712,52.92595
+BR-NL-001541,Brug in Kramerswei,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.44287,52.91679
+BR-NL-001542,Draaibrug 1 Oppenhuizen,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.69661,53.0158
+BR-NL-001543,Draaibrug 2 Oppenhuizen,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.69574,53.01693
+BR-NL-001544,Fietsbrug Jongebuorren,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.77539,53.03307
+BR-NL-001545,Thabortille,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.63645,53.0476
+BR-NL-001546,Kromwâlsbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.66918,53.11077
+BR-NL-001547,Swaenwert,NL128,,,waterway,,,,,,,,0,0,5.67047,53.10508
+BR-NL-001548,Sânleanstersyl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.63144,53.07634
+BR-NL-001549,Boazumersyl,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.69275,53.08024
+BR-NL-001550,Landbouwbrug Bakker,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.69405,53.08585
+BR-NL-001551,Suderdyksbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.69452,53.08689
+BR-NL-001552,Spoorbrug Boazum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.68992,53.08838
+BR-NL-001553,Voetgangersbrug Boazum,NL128,,,waterway,,,,,,,,0,0,5.68746,53.09156
+BR-NL-001554,Brug Steneker,NL128,,,waterway,,,,,,,,0,0,5.68031,53.0955
+BR-NL-001555,Brug Maurits (Swarte Mole),NL128,,,waterway,,,,,,,,0,0,5.67142,53.10423
+BR-NL-001556,Brug Ballingbuer,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.76878,53.00234
+BR-NL-001557,It Noard,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.77709,52.98903
+BR-NL-001558,Feyta Schaer Brêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.5428,52.9635
+BR-NL-001559,Sint Jozefbrug Bolsward,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.5164,53.06255
+BR-NL-001560,Brug boer Bos,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.50592,53.07096
+BR-NL-001561,Klaverbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.49883,53.07525
+BR-NL-001562,Witmarsumervaartbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.50964,53.06726
+BR-NL-001563,Boalserterhimbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.51259,53.06483
+BR-NL-001564,Landbouwbrug Schettens,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.48552,53.08372
+BR-NL-001565,Brug Van Osingaweg,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.49219,53.07762
+BR-NL-001566,Voetgangersbrug Witmarsum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.46701,53.1015
+BR-NL-001567,Duikerbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.46645,53.10074
+BR-NL-001568,Brug in de Molenweg,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.47138,53.09718
+BR-NL-001569,Brug Schettens,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.48291,53.08394
+BR-NL-001570,Fiets-/voetgangersbrug Wytmarsumer Feart,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.51296,53.06411
+BR-NL-001571,Brug in de Gysbert Japiksweg,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.46679,53.10483
+BR-NL-001572,De Fabryksbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4674,53.10247
+BR-NL-001573,Brug Skutelbank,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4669,53.12415
+BR-NL-001574,Pophornsterbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.64282,53.043
+BR-NL-001575,Hospitalerbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.65567,53.03503
+BR-NL-001576,Spoorbrug Sneek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.65608,53.03475
+BR-NL-001577,Fiets-/voetgangersbrug Sneek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,3,0,5.65909,53.03425
+BR-NL-001578,Fietsbrug Sneek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.64904,53.04049
+BR-NL-001579,Monniksbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.65154,53.03754
+BR-NL-001580,Fietsbrug Tjongerpad,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.88007,52.89009
+BR-NL-001581,Landbouwbrug over de Horsa,NL128,,,waterway,,,,,,,,0,0,5.44207,52.96339
+BR-NL-001582,Spoorbrug over de Horsa,NL128,,,waterway,,,,,,,,0,0,5.4425,52.96125
+BR-NL-001583,Kolmeersbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.44842,52.95686
+BR-NL-001584,Brug in Aldedyk,NL128,,,waterway,,,,,,,,1,0,5.45107,52.95205
+BR-NL-001585,Dijkshorne brug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.45107,52.95069
+BR-NL-001586,Brug in Wiske,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.43722,52.9455
+BR-NL-001587,Brug in Heidenskipsterdyk,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4573,52.92637
+BR-NL-001588,De Kuinre,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4518,52.93158
+BR-NL-001589,Brug in rondweg Sloten,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.64496,52.89634
+BR-NL-001590,Weashúsbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40316,52.94339
+BR-NL-001591,Meanskerbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.40406,52.94315
+BR-NL-001592,Brug in de Suderseewei,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.40858,52.94201
+BR-NL-001593,Brug in Madenlaan,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.41779,52.94375
+BR-NL-001594,Brug bolwerk Noord,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.64512,52.89573
+BR-NL-001595,Plattebrug Sloten,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.64536,52.89492
+BR-NL-001596,Voetgangersbrug Brouwersteeg Sloten,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.6457,52.8942
+BR-NL-001597,Brug bolwerk Zuid,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.64606,52.89354
+BR-NL-001598,Spoorbrug over Nije Feart en Easterfeart Hindeloopen,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.41947,52.94355
+BR-NL-001599,Brug in Groote Wiske II,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.43088,52.94608
+BR-NL-001600,Brug in Groote Wiske I,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.4257,52.94558
+BR-NL-001601,Brug Noorderkeersluis,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.43675,52.94539
+BR-NL-001602,Brug in Westergoleane,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.62468,53.01062
+BR-NL-001603,Brug in Camminghaweg,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.47717,53.12945
+BR-NL-001604,Voetgangersbrug Kaatsplein Arum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.47763,53.12964
+BR-NL-001605,Brug in de A7 Bolsward,NL128,Súdwest-Fryslân,7,waterway,,,,,,,,2,0,5.50386,53.06087
+BR-NL-001606,Brug Makkumervaart Bolsward,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.50358,53.06071
+BR-NL-001607,Wonderbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,9,0,5.65854,53.02968
+BR-NL-001608,Koningsbrug Sneek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.65688,53.0313
+BR-NL-001609,Noorderpoortsbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,7,0,5.65713,53.03396
+BR-NL-001610,Oosterpoortsbrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,8,0,5.6656,53.03391
+BR-NL-001611,Brug Oenemawei Terkaple,NL128,De Fryske Marren,,waterway,,,,,,20.0,,0,0,5.78932,53.01372
+BR-NL-001612,Koninginnebrug Sneek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.66102,53.03403
+BR-NL-001613,Laatste Stuiver,NL128,Súdwest-Fryslân,,waterway,,,,,,,,3,0,5.66404,53.0346
+BR-NL-001614,Zwettebrug,NL128,Súdwest-Fryslân,,waterway,,,,,,,,2,0,5.666,53.03667
+BR-NL-001615,Molenbrug Sneek,NL128,Súdwest-Fryslân,,waterway,,,,,,,,3,0,5.66782,53.03935
+BR-NL-001616,Fietsbrug IJsbaan,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.67024,53.04153
+BR-NL-001617,Brug in rondweg Noord,NL128,Súdwest-Fryslân,,waterway,,,,,,,,1,0,5.67634,53.04677
+BR-NL-001618,Schaarslijpersbrug,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.54142,52.86888
+BR-NL-001619,Kampbrug,NL128,De Fryske Marren,,waterway,,,,,,,,1,0,5.54214,52.86648
+BR-NL-001620,Spoorbrug Koudum-Molkwerum,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.41092,52.90321
+BR-NL-001621,Brug in de Stationswei,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.42555,52.90988
+BR-NL-001622,Haeiraksbrêge,NL128,,,waterway,,,,,,,,0,0,5.75238,53.06727
+BR-NL-001623,Tolhúspleats,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.74379,53.07743
+BR-NL-001624,Brug Aldfeartsdyk (Auto),NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.70018,53.05321
+BR-NL-001625,Brug Aldfeartsdyk,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.70032,53.0533
+BR-NL-001626,Lanbouwbrug Noord,NL128,,,waterway,,,,,,,,0,0,5.51644,52.87089
+BR-NL-001627,Lanbouwbrug Zuid,NL128,,,waterway,,,,,,,,0,0,5.51227,52.86712
+BR-NL-001628,Brug in de Spearsterdyk,NL128,Súdwest-Fryslân,,waterway,,,,7.4,,,,0,0,5.71043,53.06414
+BR-NL-001629,Brug in de Grienedyk,NL128,Súdwest-Fryslân,,waterway,,,,11.0,,,,0,0,5.76305,53.05656
+BR-NL-001630,Brug in de Harstawei,NL128,,,waterway,,,,,,,,0,0,5.74224,53.08482
+BR-NL-001631,Brug in de N354 Raerd,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.74003,53.10214
+BR-NL-001632,Brug in Oude Rijksweg,NL128,Súdwest-Fryslân,,waterway,,,,5.2,,,,0,0,5.50658,53.06256
+BR-NL-001633,Brug in Meerswal,NL128,Súdwest-Fryslân,,waterway,,,,5.8,,,,0,0,5.45033,53.06497
+BR-NL-001634,Brug in Sjuwedyk,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.72174,53.00133
+BR-NL-001635,Naganobrêge,NL128,,,waterway,,,,,,,,0,0,5.71913,53.07499
+BR-NL-001636,Landbouwbrug Gauw,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.7116,53.0596
+BR-NL-001637,Landbouwbrug Sint Nyk,NL128,,,waterway,,,,,,,,0,0,5.76621,52.91767
+BR-NL-001638,Brug in Tsjûkemarwei N927,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.77139,52.91487
+BR-NL-008014,Lemmerweg,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2011,,,,,,0,0,5.65508,53.02223
+BR-NL-008015,Lemmerweg,NL128,Súdwest-Fryslân,7,,Rijkswaterstaat,2011,,,,,,0,0,5.65479,53.02224
+BR-NL-008016,Uitwellingerga brug,NL128,Súdwest-Fryslân,,waterway,Rijkswaterstaat,,,,"fewer lanes open, speed limit",,,0,0,5.70611,52.9995
+BR-NL-008017,Brug Fammens Rakken,NL128,De Fryske Marren,,waterway,,,,,,,,0,0,5.73765,52.98365
+BR-NL-008018,Westpolderbrêge,NL128,Súdwest-Fryslân,,waterway,,,,,,,,0,0,5.68577,53.01308

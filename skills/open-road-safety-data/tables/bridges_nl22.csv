@@ -1,0 +1,406 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,restriction,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat
+BR-NL-002078,Katerveer I,NL221,Zwolle,,waterway,Rijkswaterstaat,,,,,,,0,0,6.0577,52.49701
+BR-NL-002338,,NL221,Amersfoort,,,Rijkswaterstaat,,,,,,,2,0,5.43934,52.19583
+BR-NL-002339,,NL221,Nijkerk,,,Rijkswaterstaat,,,,,,,2,0,5.43976,52.19582
+BR-NL-002341,,NL221,Amersfoort,28,,,,,,,,,0,0,5.43889,52.19557
+BR-NL-002343,,NL221,Nijkerk,28,,,,,,,,,1,0,5.44366,52.21062
+BR-NL-002344,Sergeant-major Mark Leijsen,NL221,Oldebroek,28,,Rijkswaterstaat,2024,,,,,,0,0,6.00405,52.47627
+BR-NL-002345,Hoenderloseweg - Noord,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,1,0,5.92392,52.18091
+BR-NL-002346,Baron van Nagellstraat - Zuid,NL221,Barneveld,1,,Rijkswaterstaat,1969,,,,,,3,0,5.59737,52.16879
+BR-NL-002349,Duringlaan - Zuid,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,0,0,5.93248,52.17965
+BR-NL-002351,Spoorw. viadukt Harderwijk,NL221,Harderwijk,28,,Rijkswaterstaat,1979,,,,,,0,0,5.61089,52.33085
+BR-NL-002353,Wolfhezerbrug,NL221,Ede,12,,Rijkswaterstaat,2016,,,,,,1,0,5.80146,52.02265
+BR-NL-002356,Artersteeg,NL221,Putten,28,,Rijkswaterstaat,1966,,,,,,1,0,5.52396,52.25897
+BR-NL-002358,Molencaten - Oost,NL221,Hattem,50,,Rijkswaterstaat,1976,,,,,,0,0,6.03067,52.48132
+BR-NL-002362,Maanderbroek,NL221,Ede,,,Rijkswaterstaat,2002,,,,,,1,0,5.61358,52.02513
+BR-NL-002364,Hulshorst,NL221,Harderwijk,28,,Rijkswaterstaat,1960,,,,,,3,0,5.70397,52.34318
+BR-NL-002365,Spoorviaduct Oost,NL221,Ede,30,,Rijkswaterstaat,2002,,,,,,1,0,5.61719,52.03794
+BR-NL-002366,Stoutenburgerweg,NL221,Barneveld,1,,Rijkswaterstaat,1965,,,,,,0,0,5.52264,52.1627
+BR-NL-002367,,NL221,Harderwijk,28,,municipality,2014,,,,5.0,,0,0,5.59462,52.33156
+BR-NL-002368,Spoorw. viadukt Nunspeet Oost,NL221,Nunspeet,,,Rijkswaterstaat,1960,,,,,,0,0,5.82515,52.37932
+BR-NL-002370,Dronkelaarsweg,NL221,Barneveld,30,,Rijkswaterstaat,1972,,,,,,0,0,5.56352,52.15021
+BR-NL-002372,Garderbroekerweg,NL221,Barneveld,1,,Rijkswaterstaat,1969,,,,,,0,0,5.63697,52.17291
+BR-NL-002373,Kouwenhoven,NL221,Ede,30,,Rijkswaterstaat,1967,,,,,,6,1,5.5962,52.08756
+BR-NL-002374,Caitwick,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,0,0,5.81063,52.20398
+BR-NL-002375,Spoorlijnviaduct Noord,NL221,Apeldoorn,,,Rijkswaterstaat,1969,,,,,,1,0,6.00413,52.14802
+BR-NL-002376,De Grift - Oost,NL221,Epe,50,,Rijkswaterstaat,1975,,,,,,0,0,6.00711,52.31094
+BR-NL-002377,Petrea,NL221,Heerde,50,,Rijkswaterstaat,1975,,,,,,0,0,6.01746,52.42549
+BR-NL-002378,Wilpsedijk Noord,NL221,Voorst,1,,Rijkswaterstaat,1970,,,,,,1,0,6.1456,52.22541
+BR-NL-002379,Elsbos,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,1,0,6.02794,52.17388
+BR-NL-002380,Spoorlijn Amersfoort/Apeldoorn,NL221,Apeldoorn,,,Rijkswaterstaat,1969,,,,,,0,0,5.82876,52.19994
+BR-NL-002381,Veenendaal-oost,NL221,Ede,12,,Rijkswaterstaat,2009,,,,,,1,0,5.58174,52.03721
+BR-NL-002382,Ramenberg,NL221,Apeldoorn,50,,Rijkswaterstaat,1986,,,,,,0,0,5.95407,52.10176
+BR-NL-002386,Varenna West,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,0,0,5.95612,52.12296
+BR-NL-002387,Spoorviadukt - Oost,NL221,Hattem,50,,Rijkswaterstaat,1976,,,,,,0,0,6.03355,52.47876
+BR-NL-002388,Brandsweg,NL221,Nunspeet,28,,Rijkswaterstaat,1960,,,,50.0,,0,0,5.75295,52.35786
+BR-NL-002389,Kernhem,NL221,Ede,30,,Rijkswaterstaat,2002,,,,,,2,0,5.619,52.04535
+BR-NL-002390,Stroe,NL221,Barneveld,1,,Rijkswaterstaat,1965,,,,,,1,0,5.70159,52.19174
+BR-NL-002391,Europaweg - Noord,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,1,0,5.91522,52.18213
+BR-NL-002392,Statenpad,NL221,Ede,12,,Rijkswaterstaat,2009,,,,,,0,0,5.63148,52.01852
+BR-NL-002394,Reeenberg,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,1,0,5.98156,52.13562
+BR-NL-002396,Hattemerbroek,NL221,Hattem,28,,Rijkswaterstaat,1986,,,,,,2,0,6.02145,52.48808
+BR-NL-002397,Ossenberg,NL221,Heerde,50,,Rijkswaterstaat,1976,,,,,,0,0,6.01516,52.4061
+BR-NL-002399,Bovenbuurtweg,NL221,Ede,12,,Rijkswaterstaat,2009,,,,,,0,0,5.65943,52.0138
+BR-NL-002400,Oranjelaan,NL221,Harderwijk,28,,Rijkswaterstaat,1963,,,,,,4,0,5.61891,52.33004
+BR-NL-002403,Middelwetering,NL221,Hattem,,,Rijkswaterstaat,1976,,,,,,1,0,6.02099,52.4849
+BR-NL-002404,Arkervaart - Noord,NL221,Nijkerk,,waterway,Rijkswaterstaat,1965,,,weight limit for heavy traffic,3.0,,1,0,5.4713,52.24086
+BR-NL-002406,De Kade,NL221,Ede,12,,Rijkswaterstaat,2001,,,,,,3,0,5.61059,52.02617
+BR-NL-002409,Watergoorsesteeg,NL221,Nijkerk,28,,Rijkswaterstaat,1963,,,,,,2,0,5.46242,52.23552
+BR-NL-002410,Hattemerveld,NL221,Hattem,50,,Rijkswaterstaat,1975,,,,,,0,0,6.02386,52.44501
+BR-NL-002412,Beekhuizen,NL221,Harderwijk,28,,Rijkswaterstaat,1961,,,,,,1,0,5.68413,52.34228
+BR-NL-002414,Vemde,NL221,Epe,50,,Rijkswaterstaat,1976,,,,,,0,0,6.026,52.362
+BR-NL-002415,Broekland,NL221,Apeldoorn,50,,Rijkswaterstaat,1975,,,,,,0,0,6.00192,52.26657
+BR-NL-002416,Het Woud,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,0,0,6.02329,52.16415
+BR-NL-002418,Zuppeld,NL221,Heerde,50,,Rijkswaterstaat,1975,,,,,,0,0,6.0158,52.38734
+BR-NL-002420,Nulde,NL221,Putten,28,,Rijkswaterstaat,1966,,,,,,3,0,5.53532,52.26683
+BR-NL-002422,Spoorviaduct,NL221,Ede,12,,Rijkswaterstaat,2016,,,,,,1,0,5.71431,52.02001
+BR-NL-002425,Bovenheigraaf,NL221,Oldebroek,28,,Rijkswaterstaat,1959,,,,,,2,0,5.98009,52.45748
+BR-NL-002427,Teuge Oost,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,1,1,6.01736,52.22801
+BR-NL-002429,Wezep,NL221,Oldebroek,28,,Rijkswaterstaat,1959,,,,,,1,0,5.98804,52.4673
+BR-NL-002430,Esvelderbeek,NL221,Barneveld,30,,Rijkswaterstaat,,,,,,,1,1,5.56507,52.15776
+BR-NL-002432,,NL221,Elburg,,,Rijkswaterstaat,,,,,,,0,0,5.88508,52.40642
+BR-NL-002433,Dorpenweg - West,NL221,Heerde,50,,Rijkswaterstaat,1974,,,,,,0,0,6.02268,52.37308
+BR-NL-002434,Spoorviaduct,NL221,Barneveld,30,,Rijkswaterstaat,,,,,,,1,0,5.56598,52.16235
+BR-NL-002435,Hattemerbroek,NL221,Hattem,28,,Rijkswaterstaat,1986,,,,,,0,0,6.02381,52.48634
+BR-NL-002437,Vennepad,NL221,Nunspeet,28,,Rijkswaterstaat,1960,,,,,,2,0,5.79512,52.3636
+BR-NL-002441,Oostersedijk,NL221,Hattem,28; 50,,Rijkswaterstaat,1964,,,,,,0,0,6.03151,52.49034
+BR-NL-002442,De Poortwachter,NL221,Ede,12,,province,2003,,,,,,4,1,5.65094,52.01454
+BR-NL-002443,De stegen,NL221,Ede,30,,Rijkswaterstaat,,,,,,,0,0,5.60837,52.06691
+BR-NL-002444,De Ganzenebbe,NL221,Epe,50,,Rijkswaterstaat,1975,,,,,,1,0,6.00958,52.29136
+BR-NL-002445,Zuuk,NL221,Epe,50,,Rijkswaterstaat,1976,,,,,,2,0,6.00968,52.33421
+BR-NL-002447,Oosterhuizen,NL221,Apeldoorn,,,Rijkswaterstaat,,,,,,,0,0,6.01728,52.15736
+BR-NL-002448,Kootwijk,NL221,Apeldoorn,,,Rijkswaterstaat,1969,,,,,,0,0,5.77867,52.19868
+BR-NL-002449,Nunspeet,NL221,Nunspeet,28,,Rijkswaterstaat,1962,,,,,,1,0,5.78583,52.36203
+BR-NL-002450,Maanderbuurtweg,NL221,Ede,12,,Rijkswaterstaat,2009,,,,,,3,0,5.59399,52.03314
+BR-NL-002452,Beemte,NL221,Apeldoorn,50,,Rijkswaterstaat,1975,,,,,,0,0,6.00322,52.2562
+BR-NL-002454,Spoorlijnviaduct,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,0,0,6.01896,52.19903
+BR-NL-002455,Schalterberg,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,1,0,5.97012,52.13007
+BR-NL-002456,Het Vossenbroek,NL221,Epe,50,,Rijkswaterstaat,1976,,,,,,0,0,6.00785,52.32988
+BR-NL-002457,Viaduct Berenkamp - Oost,NL221,Nijkerk,28,,Rijkswaterstaat,1994,,,,,,5,0,5.48034,52.24398
+BR-NL-002458,Harselaar Noord,NL221,Barneveld,1; 30,,Rijkswaterstaat,1969,,,,,,1,0,5.566,52.16761
+BR-NL-002461,Flevoweg Oost,NL221,Harderwijk,28,,Rijkswaterstaat,1980,,,,,,10,0,5.64506,52.33734
+BR-NL-002462,Harderwijk,NL221,Harderwijk,28,,Rijkswaterstaat,1961,,,,,,1,0,5.6382,52.33394
+BR-NL-002464,De Dellen - Viaduct,NL221,Heerde,50,,Rijkswaterstaat,1975,,,,,,0,0,6.01576,52.41269
+BR-NL-002465,Tolnegenweg - Noord,NL221,Barneveld,1,,Rijkswaterstaat,1965,,,,,,0,0,5.68854,52.1895
+BR-NL-002467,Barnewinkel Noord,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,1,0,6.02135,52.20734
+BR-NL-002468,De Fliert,NL221,Ede,30,,Rijkswaterstaat,1967,,,,,,1,0,5.6014,52.07577
+BR-NL-002470,Barneveldsebeek,NL221,Barneveld,30,,Rijkswaterstaat,,,,,,,0,0,5.56182,52.13446
+BR-NL-002471,Bennekomseweg Noord,NL221,Ede,12,,Rijkswaterstaat,2016,,,,,,4,0,5.67298,52.01264
+BR-NL-002473,Zuidbroek,NL221,Apeldoorn,50,,Rijkswaterstaat,1982,,,,,,3,0,6.00617,52.25027
+BR-NL-002474,Assel,NL221,Apeldoorn,1,,Rijkswaterstaat,1969,,,,,,0,0,5.84432,52.19089
+BR-NL-002476,Klarenweg,NL221,Nunspeet,28,,Rijkswaterstaat,1960,,,,,,0,0,5.73614,52.35236
+BR-NL-002477,Hoog Burel,NL221,Apeldoorn,1,,Rijkswaterstaat,2023,,,,30.0,,0,0,5.88667,52.18541
+BR-NL-002479,Woudhuis,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,0,0,6.02282,52.21286
+BR-NL-002482,Schuttersweg West,NL221,Ede,30,,Rijkswaterstaat,2002,,,,,,1,0,5.61536,52.03408
+BR-NL-002487,,NL221,Elburg,28,,Rijkswaterstaat,2016,,,,,,2,0,5.88993,52.41018
+BR-NL-002490,De Baron,NL221,Hattem,28,,,2011,,,,,,1,0,6.02823,52.48894
+BR-NL-002491,Horst,NL221,Ermelo,28,,Rijkswaterstaat,1966,,,,,,7,1,5.56318,52.31214
+BR-NL-002493,Kootwijk,NL221,Apeldoorn,,,Rijkswaterstaat,1969,,,,,,2,0,5.7784,52.19951
+BR-NL-002495,Wolweg - Zuid,NL221,Barneveld,1,,Rijkswaterstaat,1965,,,,,,0,0,5.69487,52.19083
+BR-NL-002496,Eperweg,NL221,Nunspeet,28,,Rijkswaterstaat,1960,,,,,,1,0,5.82197,52.37505
+BR-NL-002499,Kaapberg,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,0,0,5.96077,52.12576
+BR-NL-002502,Keizersveld,NL221,Hattem,50,,Rijkswaterstaat,1975,,,,,,2,0,6.03639,52.46424
+BR-NL-002503,De Horst,NL221,Epe,50,,Rijkswaterstaat,1975,,,,,,0,0,6.01605,52.34633
+BR-NL-002505,Immenberg,NL221,Apeldoorn,50,,Rijkswaterstaat,1969,,,,,,4,1,5.99135,52.14075
+BR-NL-002507,Anklaar,NL221,Apeldoorn,50,,Rijkswaterstaat,1976,,,,,,0,0,6.01379,52.23511
+BR-NL-002510,Bunschoterweg,NL221,Nijkerk,28,,Rijkswaterstaat,1963,,,,,,1,0,5.45292,52.22179
+BR-NL-002512,Middeldijk,NL221,Oldebroek,28; 50,,Rijkswaterstaat,1965,,,,,,1,0,6.01602,52.48245
+BR-NL-002514,De Schobbert,NL221,Epe,50,,Rijkswaterstaat,1974,,,,,,0,0,6.00738,52.30941
+BR-NL-002515,De Maten Noord,NL221,Apeldoorn,1; 50,,Rijkswaterstaat,1970,,,,,,1,0,6.02264,52.18785
+BR-NL-002516,Brug Heringenstr_Gr. Wetering,NL221,Apeldoorn,1,,Rijkswaterstaat,1970,,,,,,4,0,6.05437,52.19986
+BR-NL-002518,Oude Beekbergerweg - Zuid,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,0,0,5.96989,52.17295
+BR-NL-002520,Landbouwbrug,NL221,Apeldoorn,,,municipality,2025,,,,,,3,0,6.0549,52.19942
+BR-NL-002521,Viaduct in de verb. weg A1-A50,NL221,Apeldoorn,1; 50,,Rijkswaterstaat,2017,,,,,,1,0,6.02112,52.1906
+BR-NL-002523,Apeldoorns kanaal - Zuid,NL221,Apeldoorn,,,Rijkswaterstaat,2017,,,,,,2,0,5.9917,52.18022
+BR-NL-002524,Wilp Zuid,NL221,Voorst,,,Rijkswaterstaat,1970,,,,,,1,0,6.12533,52.21769
+BR-NL-002525,Kaijersdijk - Zuid,NL221,Apeldoorn,1,,Rijkswaterstaat,1969,,,,,,3,0,5.98245,52.17654
+BR-NL-002527,Bussloo Zuid,NL221,Voorst,1,,Rijkswaterstaat,1970,,,,,,3,1,6.1164,52.21604
+BR-NL-002528,Zr. Meyboomlaan - Noord,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,0,0,5.95095,52.17454
+BR-NL-002534,Viaduct Zutphensestraat Noord,NL221,Apeldoorn,,,Rijkswaterstaat,1970,,,,,,0,0,6.04766,52.19798
+BR-NL-002539,Arnhemseweg - Zuid,NL221,Apeldoorn,1,,Rijkswaterstaat,1968,,,,,,2,0,5.96195,52.17265
+BR-NL-002540,,NL221,Apeldoorn,,,Rijkswaterstaat,,,,,,,0,0,6.02595,52.18575
+BR-NL-002541,De Sluiner,NL221,Voorst,1,,Rijkswaterstaat,1970,,,,,,0,0,6.08505,52.20669
+BR-NL-002546,Arkervaartbrug,NL221,Nijkerk,,waterway,,,,,,,,0,0,5.47655,52.23173
+BR-NL-002547,Brug over buitenhoofd Arkersluis,NL221,Nijkerk,,waterway,,,,,,,,1,0,5.4658,52.25523
+BR-NL-002548,Vissersbrug Harderwijk,NL221,Harderwijk,,waterway,,,,,,,,0,0,5.62347,52.35216
+BR-NL-002549,Hanzeboog spoorbrug,NL221,,,waterway,,,,,,,,0,0,6.06177,52.48978
+BR-NL-002550,Flevobrug Harderwijk,NL221,Harderwijk,,waterway,,,,6.0,,,,0,0,5.62254,52.35552
+BR-NL-002551,Lelybrug Harderwijk,NL221,Harderwijk,,waterway,,,,6.0,,,,0,0,5.62371,52.35546
+BR-NL-002552,Waterfrontbrug,NL221,Harderwijk,,waterway,,,,8.0,,,,1,0,5.62119,52.35342
+BR-NL-002553,Vischpoortbrug Harderwijk,NL221,Harderwijk,,waterway,,,,6.5,,,,0,0,5.61798,52.35198
+BR-NL-002554,Dolfinariumbrug,NL221,Harderwijk,,waterway,,,,,,,,1,0,5.6208,52.35342
+BR-NL-002555,Brandarisbrug Harderwijk,NL221,Harderwijk,,waterway,,,,,,,,0,0,5.62103,52.35849
+BR-NL-002556,Bradaal,NL224,Culemborg,2,,Rijkswaterstaat,2010,,,,,,3,0,5.1648,51.92868
+BR-NL-002557,,NL224,Culemborg,2,,Rijkswaterstaat,,,,,,,1,0,5.16678,51.92814
+BR-NL-002558,,NL224,Culemborg,,,Rijkswaterstaat,2010,,,,,,1,0,5.15799,51.93585
+BR-NL-002559,Molenkamp,NL224,West Betuwe,2,,Rijkswaterstaat,2010,,,,,,1,0,5.20878,51.87843
+BR-NL-002560,,NL224,Vijfheerenlanden,2,,Rijkswaterstaat,,,,,,,0,0,5.15424,51.93761
+BR-NL-002561,,NL224,Culemborg,,,Rijkswaterstaat,2010,,,,,,3,0,5.16483,51.92778
+BR-NL-002562,,NL224,West Betuwe,,,water authority,2010,,,,,,0,0,5.17761,51.9135
+BR-NL-002563,Hoge Veld,NL224,West Betuwe,2,,Rijkswaterstaat,2010,,,,,,0,0,5.19019,51.89921
+BR-NL-002564,,NL224,Culemborg,,,Rijkswaterstaat,2010,,,,,,1,0,5.1569,51.93536
+BR-NL-002565,Brug in de A2 Beesd,NL224,West Betuwe,,waterway,Rijkswaterstaat,2010,,,,,,0,0,5.20036,51.88832
+BR-NL-002566,,NL224,Culemborg,2,,Rijkswaterstaat,2010,,,,,,3,0,5.16562,51.92787
+BR-NL-002567,,NL224,Culemborg,,,Rijkswaterstaat,2010,,,,,,1,0,5.16689,51.92815
+BR-NL-002568,Spoorstraat Biezenburg Zuid,NL224,Neder-Betuwe,15,,Rijkswaterstaat,1979,,,,,,0,0,5.45924,51.90462
+BR-NL-002569,Brug over de Linge Zuid,NL224,Buren,15,,Rijkswaterstaat,1959,,,,,,1,0,5.35381,51.87794
+BR-NL-002570,Stenen kamer,NL224,Tiel,,,Rijkswaterstaat,2002,,,,,,0,0,5.3997,51.89828
+BR-NL-002571,Echteld,NL224,Neder-Betuwe,15,,Rijkswaterstaat,1959,,,,,,0,0,5.4872,51.91332
+BR-NL-002572,,NL224,Neder-Betuwe,,,,,,,,,,1,0,5.5713,51.92075
+BR-NL-002573,Toerit over spoorlijn,NL224,Tiel,15,,Rijkswaterstaat,2002,,,,,,3,0,5.33734,51.86976
+BR-NL-002574,Brug Tiel,NL224,Tiel,,waterway,Rijkswaterstaat,1961,,,,,,0,0,5.45316,51.90317
+BR-NL-002575,KW 61B,NL224,West Betuwe,15,,Rijkswaterstaat,2003,,,,,,1,0,5.31091,51.8615
+BR-NL-002576,De Daver,NL224,Tiel,15,,Rijkswaterstaat,2003,,,,,,1,0,5.3928,51.8964
+BR-NL-002577,Spoorlijn Leerdam-Tiel West,NL224,Tiel,15,,Rijkswaterstaat,1958,,,,,,3,0,5.33792,51.86973
+BR-NL-002579,Spoorviaduct Tiel-Elst Noord,NL224,,,,,,,,,,,0,0,5.53637,51.92074
+BR-NL-002580,Spoorwegviadukt,NL224,,15,,Rijkswaterstaat,1968,,,,,,0,0,5.26269,51.85856
+BR-NL-002581,De Potting,NL224,Neder-Betuwe,15,,Rijkswaterstaat,2000,,,,,,1,0,5.54969,51.91935
+BR-NL-002582,Goudrenet,NL224,,15,,Rijkswaterstaat,1965,,,,,,0,0,5.61446,51.92312
+BR-NL-002583,Viaduct,NL224,Tiel,,,province,,,,,,,0,0,5.43099,51.9021
+BR-NL-002584,Kerkstraat,NL224,Neder-Betuwe,15,,,2002,,,,,,0,0,5.6716,51.91867
+BR-NL-002586,Viaduct Dodewaardsestraat,NL224,Neder-Betuwe,15,,Rijkswaterstaat,2001,,,,,,0,0,5.64657,51.92053
+BR-NL-002587,Laageinde,NL224,Tiel,15,,Rijkswaterstaat,2003,,,,,,0,0,5.36332,51.88282
+BR-NL-002588,Ascot,NL224,West Betuwe,15,,Rijkswaterstaat,1967,,,,,,1,0,5.28156,51.85882
+BR-NL-002589,Industrieweg,NL224,Tiel,15,,Rijkswaterstaat,1975,,,,,,0,0,5.43235,51.90101
+BR-NL-002590,Grote Brugse Grintweg Noord,NL224,Tiel,15,,Rijkswaterstaat,1959,,,,,,1,0,5.44358,51.9016
+BR-NL-002591,Viaduct Cuneraweg,NL224,Neder-Betuwe,15,,Rijkswaterstaat,2002,,,,,,2,1,5.57171,51.91981
+BR-NL-002592,Wachtm. 1e klas Jeroen Severs,NL224,Tiel,15,,Rijkswaterstaat,1959,,,,,,2,0,5.38304,51.89184
+BR-NL-002594,Cuneraweg Parallel,NL224,Neder-Betuwe,15,,Rijkswaterstaat,2002,,,,,,2,1,5.572,51.91982
+BR-NL-002595,,NL224,Neder-Betuwe,,,,,,,,,,1,0,5.5717,51.92079
+BR-NL-002596,Campseweg,NL224,Neder-Betuwe,15,,Rijkswaterstaat,1965,,,,,,0,0,5.59879,51.92184
+BR-NL-002597,De Vaalt,NL224,Neder-Betuwe,15,,Rijkswaterstaat,1960,,,,,,0,0,5.49091,51.91492
+BR-NL-002598,Rivierenlandlaan,NL224,Tiel,15,,Rijkswaterstaat,2002,,,,,,0,0,5.41822,51.90047
+BR-NL-002603,Brug,NL224,Buren,,,,,,,,,,1,0,5.38222,51.89237
+BR-NL-002604,Wadenoijen,NL224,Tiel,15,,Rijkswaterstaat,1967,,,,,,0,0,5.34246,51.87207
+BR-NL-002605,Heemstraweg,NL224,Zaltbommel,2,,Rijkswaterstaat,1996,,,,,,0,0,5.25816,51.7938
+BR-NL-002606,Martinus Nijhoffbrug,NL224,Zaltbommel,,waterway,Rijkswaterstaat,1991,,30.0,,,,2,0,5.25984,51.81947
+BR-NL-002608,Van Heemstraweg oost,NL224,Zaltbommel,,,Rijkswaterstaat,1960,,,,,,2,0,5.25897,51.8073
+BR-NL-002609,Drielseweg,NL224,Maasdriel,,,Rijkswaterstaat,1969,,,,,,0,0,5.28422,51.75702
+BR-NL-002610,Spoorviaduct,NL224,,2,,Rijkswaterstaat,1969,,,,,,0,0,5.27094,51.76638
+BR-NL-002611,Vogelbek,NL224,Maasdriel,2,,Rijkswaterstaat,2009,,,,,,0,0,5.26561,51.7688
+BR-NL-002613,Vlonder,NL224,Maasdriel,,,Rijkswaterstaat,2010,,,,,,1,0,5.25965,51.77337
+BR-NL-002614,Viaductweg,NL224,Zaltbommel,2,,Rijkswaterstaat,1996,,,,,,0,0,5.25787,51.78858
+BR-NL-002616,Vlonder,NL224,Zaltbommel,,,Rijkswaterstaat,2010,,,,,,1,0,5.26072,51.77385
+BR-NL-002618,Vlonder,NL224,Zaltbommel,,,Rijkswaterstaat,2010,,,,,,2,0,5.25763,51.78222
+BR-NL-002619,Brug Empel,NL224,,,waterway,Rijkswaterstaat,2010,,,,,,0,0,5.30359,51.73948
+BR-NL-002622,Vlonder,NL224,Zaltbommel,,,Rijkswaterstaat,2010,,,,,,2,0,5.25869,51.78179
+BR-NL-002623,Zeiving,NL224,West Betuwe,15,,Rijkswaterstaat,2003,,,,,,0,0,5.08926,51.84116
+BR-NL-002624,Wever,NL224,West Betuwe,15,,Rijkswaterstaat,1964,,,,,,0,0,5.0505,51.83962
+BR-NL-002625,Deil Noord par. baan,NL224,West Betuwe,15; 2,,Rijkswaterstaat,1989,,,,,,1,1,5.22833,51.85709
+BR-NL-002626,Steenweg oost,NL224,West Betuwe,2,,Rijkswaterstaat,1991,,,,,,4,0,5.25439,51.82985
+BR-NL-002630,Bouwtensteinseweg,NL224,West Betuwe,15,,Rijkswaterstaat,1969,,,,,,0,0,5.19616,51.84922
+BR-NL-002631,Onderdoorgang A15,NL224,West Betuwe,15,,Rijkswaterstaat,2010,,,,,,0,0,5.22516,51.85633
+BR-NL-002632,De Eeuwerden,NL224,West Betuwe,2; 15,,Rijkswaterstaat,2010,,,,,,0,0,5.22999,51.85512
+BR-NL-002633,Slimweistraat,NL224,West Betuwe,2,,Rijkswaterstaat,1991,,,,,,3,0,5.24964,51.83511
+BR-NL-002634,De Mert,NL224,West Betuwe,15,,Rijkswaterstaat,1964,,,,,,0,0,5.13161,51.84767
+BR-NL-002636,Betuwespoor,NL224,West Betuwe,2,,,,,,,,,1,0,5.2247,51.85835
+BR-NL-002637,Betuwespoor,NL224,West Betuwe,15,,,,,,,,,0,0,5.22939,51.85931
+BR-NL-002638,Betuwespoor,NL224,West Betuwe,2,,,,,,,,,3,0,5.22683,51.85886
+BR-NL-002639,Rooyensteinsebrug,NL224,Buren,,waterway,Rijkswaterstaat,,,,,,,0,0,5.42621,51.92339
+BR-NL-002640,Brug Hedel - Prinses Irene Brigadebrug,NL224,'s-Hertogenbosch,,waterway,Rijkswaterstaat,,,,,,,0,0,5.26854,51.73972
+BR-NL-002641,Brug Sint Andries,NL224,Maasdriel,,waterway,,,,,,,,0,0,5.35721,51.79832
+BR-NL-002642,Bruggen over het Amsterdam-Rijnkanaal bij keerschuif en Marijkesluis,NL224,Buren,,waterway,Rijkswaterstaat,,,,"closed to motor traffic, renovation",,,0,0,5.35539,51.95429
+BR-NL-002643,Spoorbrug Hedel,NL224,,,waterway,,,,,,,,0,0,5.27424,51.74018
+BR-NL-002644,Prins Willem-Alexanderbrug Beneden-Leeuwen,NL224,West Maas en Waal,,waterway,,,,,,,,0,0,5.4976,51.88904
+BR-NL-002645,Spoorbrug Dr. Ir. W. Hupkes,NL224,Zaltbommel,,waterway,,,,,,,,0,0,5.26143,51.81848
+BR-NL-002647,Spoorbrug Geldermalsen,NL224,West Betuwe,,waterway,,,,,,,3.3,0,0,5.26921,51.8879
+BR-NL-002648,Ravenswaaysebrug,NL224,Buren,,waterway,Rijkswaterstaat,,,,,,,0,0,5.37664,51.94675
+BR-NL-002649,Spoorbrug Culemborg,NL224,Culemborg,,waterway,,,,,,,,0,0,5.21343,51.96065
+BR-NL-002650,Brug in de N833 Geldermalsen,NL224,West Betuwe,,waterway,,,,,,,,1,0,5.28886,51.88531
+BR-NL-002651,Heersdijkbrug,NL224,West Betuwe,,waterway,,,,,,,,0,0,5.15687,51.87936
+BR-NL-002652,Blauwe-Huisbrug,NL224,West Betuwe,,waterway,,,,,,,,0,0,5.18512,51.88104
+BR-NL-002653,Zuiderlingesluisbrug,NL224,West Betuwe,,waterway,,,,5.2,,,,0,0,5.11807,51.8778
+BR-NL-002654,Noorderlingesluisbrug,NL224,West Betuwe,,waterway,,,,5.2,,10.0,,0,0,5.11863,51.87827
+BR-NL-008026,Brug over benedenhoofd Prinses Marijkesluis,NL224,Buren,,waterway,,,,,,,,0,0,5.35598,51.95482
+BR-NL-008027,Spoorbrug Betuwelijn over Prins Bernhardsluis,NL224,Tiel,,waterway,,,,,,,,0,0,5.45297,51.90348
+BR-NL-008028,Brug Grote Brugse Grindweg,NL224,Tiel,,waterway,Rijkswaterstaat,,,,,,,0,0,5.45288,51.90364
+BR-NL-008029,Spoorbrug Tiel,NL224,Tiel,,waterway,,,,,,,,0,0,5.45325,51.90305
+BR-NL-008030,Brug over de oostelijke sluis Tiel,NL224,Tiel,,waterway,,,,,,,,0,0,5.45366,51.90306
+BR-NL-002656,Smallestraat,NL225,Montferland,18,,Rijkswaterstaat,1973,,,,,,0,0,6.16176,51.92891
+BR-NL-002657,Kilderseweg,NL225,Doetinchem,18,,Rijkswaterstaat,1983,,,,,,0,0,6.22,51.94482
+BR-NL-002658,Rozenpas,NL225,Doetinchem,18,,Rijkswaterstaat,1973,,,,,,1,0,6.24004,51.94427
+BR-NL-002662,Bielheimerbeek West,NL225,Doetinchem,18,,Rijkswaterstaat,1980,,,,,,2,1,6.36403,51.94619
+BR-NL-002663,De Kiefte,NL225,Berkelland,18,,Rijkswaterstaat,2018,,,,,,0,0,6.63232,52.0862
+BR-NL-002664,Brug over de Boven Slinge,NL225,Oost Gelre,,,Rijkswaterstaat,1950,,,,,,0,0,6.62518,52.04931
+BR-NL-002665,Bievink,NL225,Oude IJsselstreek,18,,Rijkswaterstaat,1981,,,,,,0,0,6.43858,51.94665
+BR-NL-002666,Lievelderveld,NL225,Oost Gelre,18,,Rijkswaterstaat,1968,,,,,,0,0,6.58301,51.99932
+BR-NL-002667,Knienenbult,NL225,Oude IJsselstreek,18,,Rijkswaterstaat,1981,,,,,,1,0,6.39558,51.9452
+BR-NL-002669,Wrange,NL225,Doetinchem,18,,Rijkswaterstaat,1978,,,,,,0,0,6.33335,51.94961
+BR-NL-002671,Vinkennest,NL225,Berkelland,18,,Rijkswaterstaat,2018,,,,,,0,0,6.62054,52.09792
+BR-NL-002673,Leugemors,NL225,Berkelland,18,,Rijkswaterstaat,2018,,,,,,0,0,6.63452,52.11834
+BR-NL-002674,Loerbeekseweg,NL225,Doetinchem,18,,Rijkswaterstaat,1973,,,,,,0,0,6.20246,51.9436
+BR-NL-002675,Terborgseweg,NL225,Doetinchem,18,,Rijkswaterstaat,1973,,,,,,0,0,6.30907,51.94542
+BR-NL-002676,Walterbosch,NL225,Oost Gelre,18,,Rijkswaterstaat,2018,,,fewer lanes open,,,0,0,6.62501,52.03449
+BR-NL-002677,Molderskamp,NL225,Oude IJsselstreek,18,,Rijkswaterstaat,1981,,,,,,0,0,6.41075,51.94467
+BR-NL-002678,Vlinderbrug N18,NL225,Oost Gelre,18,,,,,,,,,0,0,6.57497,51.99712
+BR-NL-002679,Beekseweg,NL225,Montferland,18,,Rijkswaterstaat,1973,,,,,,0,0,6.16773,51.93229
+BR-NL-002680,Olden Eibergen,NL225,Berkelland,18,,Rijkswaterstaat,2018,,,,,,0,0,6.62038,52.10654
+BR-NL-002681,Brug over de Berkel,NL225,Berkelland,,,Rijkswaterstaat,1992,,,,,,0,0,6.65212,52.10533
+BR-NL-002682,Pakopseweg,NL225,Montferland,18,,Rijkswaterstaat,1973,,,,,,0,0,6.15384,51.92441
+BR-NL-002684,Riekenbarg & Grolsche Linie,NL225,Oost Gelre,18,,Rijkswaterstaat,2018,,,,,,0,0,6.63207,52.06347
+BR-NL-002685,Europaweg Oost,NL225,Doetinchem,18,,Rijkswaterstaat,1973,,,,,,0,0,6.27365,51.94349
+BR-NL-002686,Spoorviaduct,NL225,Oost Gelre,18,,Rijkswaterstaat,1959,,,,,,1,0,6.60455,52.00911
+BR-NL-002687,Den Goedenhof,NL225,Doetinchem,18,,Rijkswaterstaat,1973,,,,,,0,0,6.28094,51.94374
+BR-NL-002688,Brug in de A18 Doetinchem,NL225,Doetinchem,18,waterway,Rijkswaterstaat,1973,,,,,,0,0,6.29365,51.94415
+BR-NL-002691,Hiddinkbrug Zuid,NL225,Oude IJsselstreek,18,,Rijkswaterstaat,1964,,,,,,0,0,6.4704,51.9531
+BR-NL-002692,Beilheimerbeek Parallel,NL225,Doetinchem,,,Rijkswaterstaat,1980,,,,,,2,1,6.36484,51.94639
+BR-NL-002695,Gaanderhei,NL225,Doetinchem,18,,Rijkswaterstaat,1981,,,,,,0,0,6.37142,51.94468
+BR-NL-002696,Stroombroek,NL225,Doetinchem,18,,Rijkswaterstaat,1973,,,,,,0,0,6.26281,51.94321
+BR-NL-002697,Viaduct Zandberg,NL225,Oost Gelre,18,,Rijkswaterstaat,2008,,,,,,0,0,6.62661,52.03508
+BR-NL-002701,Stokkert,NL225,Berkelland,,,Rijkswaterstaat,2018,,,,,,0,0,6.62303,52.11086
+BR-NL-002702,Antinkbrug,NL225,Oost Gelre,18,,Rijkswaterstaat,2018,,,,,,0,0,6.62575,52.04926
+BR-NL-002705,Oude IJsselbrug Zutphen,NL225,Zutphen,,waterway,,,,,,,3.1,0,0,6.18853,52.14339
+BR-NL-002706,Cortenoeverbrug,NL225,Brummen,,waterway,Rijkswaterstaat,,,,,,,1,0,6.18598,52.11813
+BR-NL-002707,Ophaalbrug Hoog-Keppel,NL225,Bronckhorst,,waterway,,,,,,,,0,0,6.19417,51.99832
+BR-NL-002708,Exelsebrug,NL225,Lochem,,waterway,,,,,,,2.7,0,0,6.39487,52.16669
+BR-NL-002709,Oude IJsselbrug Doetinchem,NL225,Doetinchem,,waterway,,,,,,,,2,0,6.28582,51.96425
+BR-NL-002710,Lochemsebrug,NL225,Lochem,,waterway,,,,,,,,0,0,6.42199,52.16538
+BR-NL-002711,Melkvonder,NL225,Oude IJsselstreek,,waterway,,,,,,,,0,0,6.37596,51.90211
+BR-NL-002712,Fietsbrug 3 Ulft,NL225,Oude IJsselstreek,,waterway,,,,,,,,0,0,6.38528,51.89415
+BR-NL-002713,Ophaalbrug Laag-Keppel,NL225,Bronckhorst,,waterway,,,,,,,,0,0,6.2233,51.99307
+BR-NL-002714,Oversluisbrug,NL225,Oude IJsselstreek,,waterway,,,,,,,,2,0,6.38656,51.89031
+BR-NL-002715,Moggezompsebrug,NL225,Lochem,,waterway,Rijkswaterstaat,,,,closed to road traffic,20.0,,0,0,6.46239,52.17535
+BR-NL-002716,Europabrug Doetinchem,NL225,Doetinchem,,waterway,,,,,,,,0,0,6.2841,51.96521
+BR-NL-002717,Brug in de N317 Ulft,NL225,Oude IJsselstreek,,waterway,,,,,,,,0,0,6.36701,51.90569
+BR-NL-002718,Brug in de N317 Doetinchem,NL225,Doetinchem,,waterway,,,,,,,,0,0,6.3142,51.93615
+BR-NL-002719,Energiebrug,NL225,Doetinchem,,waterway,,,,,,,,1,0,6.27166,51.96758
+BR-NL-002720,IJsselspoorbrug Zutphen,NL225,Zutphen,,waterway,,,,,,,3.1,0,0,6.18841,52.14346
+BR-NL-002721,Ehzerbrug,NL225,Lochem,,waterway,,,,,,,,0,0,6.32718,52.16618
+BR-NL-002722,Eefdesebrug,NL225,Lochem,,waterway,,,,,,,,1,0,6.21618,52.15858
+BR-NL-002723,Oude IJsselspoorbrug Doetinchem,NL225,Doetinchem,,waterway,,,,,,,,1,0,6.28715,51.95865
+BR-NL-002724,Wijnbergsebrug,NL225,Doetinchem,,waterway,,,,,,,,0,0,6.28692,51.95153
+BR-NL-002725,Sluisbrug Eefde,NL225,Lochem,,waterway,,,,,,,,1,0,6.23395,52.16021
+BR-NL-002726,Spoorbrug Eefde,NL225,Zutphen,,waterway,,,,,,,2.5,0,0,6.2131,52.15915
+BR-NL-002727,Dochterensebrug,NL225,Lochem,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,20.0,,0,0,6.34862,52.16639
+BR-NL-002728,Saap Roelofsbrug,NL225,Doetinchem,,waterway,,,,,,,,1,0,6.2873,51.95874
+BR-NL-002729,Almensebrug,NL225,Lochem,,waterway,,,,,,,,1,0,6.29343,52.16584
+BR-NL-002730,Terborgbrug,NL225,Oude IJsselstreek,,waterway,,,,,,,,0,0,6.34884,51.91697
+BR-NL-002731,Polbrug Zutphen,NL225,Zutphen,,waterway,,,,,,,,0,0,6.20305,52.16138
+BR-NL-002732,Oversluisbrug zuid Ulft,NL225,Oude IJsselstreek,,waterway,,,,,,,,1,0,6.38662,51.89017
+BR-NL-002733,Fietsbrug 1 Ulft,NL225,Oude IJsselstreek,,waterway,,,,,,,,0,0,6.3821,51.89748
+BR-NL-002734,Fietsbrug 2 Ulft,NL225,Oude IJsselstreek,,waterway,,,,,,,,0,0,6.38486,51.89595
+BR-NL-002735,Nettelhorsterbrug,NL225,Lochem,,waterway,,,,51.0,,,,0,0,6.42988,52.16564
+BR-NL-002736,,NL226,Arnhem,,,Rijkswaterstaat,,,,,,,1,0,5.98042,51.98109
+BR-NL-002738,Staddijk Oost,NL226,Nijmegen,73,,Rijkswaterstaat,1978,,,,,,0,0,5.77622,51.81922
+BR-NL-002739,KW4ab,NL226,Beuningen,50,,Rijkswaterstaat,1973,,,,,,1,0,5.731,51.87429
+BR-NL-002740,,NL226,Arnhem,12,,Rijkswaterstaat,,,,,,,1,0,5.87182,52.02619
+BR-NL-002741,Knooppunt Grijsoord,NL226,Arnhem,12; 50,,Rijkswaterstaat,1971,,,,,,2,1,5.81903,52.02517
+BR-NL-002745,Koningsbrug,NL226,Arnhem,12,,Rijkswaterstaat,1987,,,,,,1,0,5.82814,52.02652
+BR-NL-002746,Walrick,NL226,Nijmegen,73,,Rijkswaterstaat,1983,,,,,,0,0,5.80098,51.79558
+BR-NL-002747,,NL226,Arnhem,12; 50,,Rijkswaterstaat,,,,,,,0,0,5.91999,52.01646
+BR-NL-002748,Dijkstraat KW8a,NL226,Overbetuwe,50,,Rijkswaterstaat,2011,,,,,,3,0,5.74787,51.89638
+BR-NL-002749,IJsselbrug Arnhem,NL226,Westervoort,,waterway,Rijkswaterstaat,1990,,,,,,0,0,5.98917,51.97521
+BR-NL-002750,Grietse Poort,NL226,Zevenaar,12,,Rijkswaterstaat,1959,,,,,,7,0,6.08283,51.94212
+BR-NL-002752,Brug Heteren,NL226,Overbetuwe,,waterway,Rijkswaterstaat,1968,,,,,,0,0,5.76744,51.96349
+BR-NL-002753,De Muskushouw,NL226,Overbetuwe,50,,Rijkswaterstaat,1971,,,,,,1,0,5.7692,51.93085
+BR-NL-002755,Schelmseweg,NL226,Arnhem,12,,Rijkswaterstaat,2012,,,,,,1,0,5.94223,52.01037
+BR-NL-002756,Beekseweg,NL226,Zevenaar,12,,Rijkswaterstaat,1962,,,,,,1,0,6.15264,51.90822
+BR-NL-002757,Betuwespoorlijn KW 93B,NL226,Overbetuwe,15; 50,,Rijkswaterstaat,,,,,,,2,0,5.76968,51.91032
+BR-NL-002758,Oost. Brug o/d Oude Wetering,NL226,Beuningen,50; 73,,Rijkswaterstaat,1973,,,,,,1,0,5.70444,51.85202
+BR-NL-002759,Schoenakker,NL226,Beuningen,73,,Rijkswaterstaat,1975,,,,,,1,1,5.74738,51.85118
+BR-NL-002760,IJsselbrug- Oost,NL226,Rheden,12,,Rijkswaterstaat,1961,,,fewer lanes open,,,0,0,5.98852,51.97539
+BR-NL-002761,Beekdal Oost,NL226,Renkum,,,Rijkswaterstaat,1969,,,,,,0,0,5.76352,51.98125
+BR-NL-002762,Tacitusbrug,NL226,Beuningen,,waterway,Rijkswaterstaat,2012,,,,,,0,0,5.73678,51.88327
+BR-NL-002763,Sol. der 1e k. Jeffrey Broere,NL226,Arnhem,,,Rijkswaterstaat,1986,,,,,,0,0,5.92199,52.01784
+BR-NL-002764,Griftdijk,NL226,Overbetuwe,15,,Rijkswaterstaat,1969,,,,,,3,0,5.83681,51.89399
+BR-NL-002765,Spoorwegviaduct,NL226,Overbetuwe,325,,,,,,,,,2,1,5.87008,51.90046
+BR-NL-002766,Dorpstraat Oost,NL226,Heumen,,,Rijkswaterstaat,1983,,,,,2.2,0,0,5.83726,51.76436
+BR-NL-002767,Spoorwegviadukt West,NL226,Wijchen,50,,Rijkswaterstaat,1973,,,,,,1,0,5.67654,51.80606
+BR-NL-002768,De Eldense Zeeg,NL226,Overbetuwe,50,,Rijkswaterstaat,2013,,,,,,2,1,5.76777,51.93486
+BR-NL-002770,Zuidelijke viaduct spoorlijn,NL226,Overbetuwe,,,Rijkswaterstaat,1976,,,,,,1,1,5.85692,51.89504
+BR-NL-002773,Brug naar Steunp Lindenholt,NL226,Nijmegen,,,Rijkswaterstaat,,,,,,,0,0,5.77971,51.82201
+BR-NL-002774,Ficarystraat,NL226,Beuningen,50,,Rijkswaterstaat,1973,,,,,,1,0,5.70037,51.84832
+BR-NL-002776,KW10 G,NL226,Overbetuwe,,,Rijkswaterstaat,1974,,,,,,0,0,5.76926,51.90976
+BR-NL-002777,KW10E,NL226,Overbetuwe,,,Rijkswaterstaat,2011,,,,,,0,0,5.76504,51.90931
+BR-NL-002778,Eikenhorst,NL226,Nijmegen,73,,Rijkswaterstaat,1985,,,,,,0,0,5.79585,51.79868
+BR-NL-002779,Brug over de Dierensche Hank,NL226,Rheden,,,,,,,,,,0,0,6.11708,52.02467
+BR-NL-002780,KW2ab,NL226,Beuningen,50; 73,,Rijkswaterstaat,1973,,,,,,1,0,5.71134,51.85818
+BR-NL-002781,Koningsheide,NL226,Arnhem,50,,Rijkswaterstaat,1986,,,,,,4,0,5.9312,52.03841
+BR-NL-002782,Spoorwegviaduct West,NL226,Overbetuwe,50,,Rijkswaterstaat,1970,,,,,,2,0,5.77215,51.91717
+BR-NL-002785,Knooppunt Neerbosch Noord,NL226,Nijmegen,73; state road 783,,Rijkswaterstaat,1980,,,,,,1,0,5.77982,51.84214
+BR-NL-002786,Wageningsestraat Noord,NL226,Overbetuwe,15,,Rijkswaterstaat,2002,,,,,,0,0,5.72395,51.91584
+BR-NL-002787,Wolfhezerweg,NL226,Renkum,50,,Rijkswaterstaat,1969,,,,,,2,0,5.79762,51.99887
+BR-NL-002788,Ravenstraat,NL226,Zevenaar,12,,Rijkswaterstaat,1973,,,,,,0,0,6.13155,51.91853
+BR-NL-002789,Knooppunt Bankhoef Noord,NL226,Wijchen,50,,Rijkswaterstaat,1973,,,,,,1,0,5.67941,51.81486
+BR-NL-002790,Tielsestraat KW9b,NL226,Overbetuwe,15; 50,,Rijkswaterstaat,1974,,,,,,1,0,5.75822,51.90119
+BR-NL-002791,Larenstein,NL226,Arnhem,12,,Rijkswaterstaat,2012,,,,,,4,0,5.96062,51.98828
+BR-NL-002794,,NL226,Arnhem,12; 50,,Rijkswaterstaat,,,,,,,1,0,5.92284,52.01597
+BR-NL-002796,KW1,NL226,Beuningen,73,,Rijkswaterstaat,1975,,,,,,1,0,5.72681,51.85481
+BR-NL-002797,Knooppunt Lindenholt Oost,NL226,Nijmegen,73,,Rijkswaterstaat,1978,,,,,,1,0,5.77416,51.82347
+BR-NL-002798,Stadsbosch II BC 06,NL226,Arnhem,12,,Rijkswaterstaat,1985,,,,,,2,0,5.92555,52.01611
+BR-NL-002799,,NL226,Arnhem,12,,Rijkswaterstaat,,,,,,,0,0,5.89244,52.0207
+BR-NL-002801,De Beemd West,NL226,Overbetuwe,50,,Rijkswaterstaat,1969,,,,,,0,0,5.76425,51.95313
+BR-NL-002802,Nieuwe Wetering Oost,NL226,Beuningen,50,,Rijkswaterstaat,1973,,,,,,0,0,5.69345,51.84177
+BR-NL-002803,Ressenerbroek,NL226,Overbetuwe,,,Rijkswaterstaat,2011,,,,,,1,0,5.76872,51.93132
+BR-NL-002805,Betuwespoorlijn KW 93C,NL226,Overbetuwe,15,,Rijkswaterstaat,,,,,,,0,0,5.77145,51.90936
+BR-NL-002806,Kapitein Ber Kamevaar,NL226,Arnhem,,,Rijkswaterstaat,1986,,,,,,0,0,5.92216,52.01748
+BR-NL-002807,Viaduct,NL226,Heumen,73,,Rijkswaterstaat,1985,,,,,,1,0,5.83699,51.7701
+BR-NL-002808,Amsterdamseweg,NL226,Arnhem,50,,Rijkswaterstaat,1971,,,,,,1,0,5.81596,52.01567
+BR-NL-002809,KW3,NL226,Beuningen,50,,Rijkswaterstaat,1983,,,,,,0,0,5.72082,51.86578
+BR-NL-002810,Viaduct,NL226,Overbetuwe,50,,province,,,,,,,0,0,5.76546,51.9453
+BR-NL-002811,Elshout - Oost,NL226,Overbetuwe,15,,Rijkswaterstaat,1969,,,weight limit for heavy traffic,,,1,0,5.77942,51.90339
+BR-NL-002814,KW10,NL226,Overbetuwe,15; 50,,Rijkswaterstaat,1974,,,,,,2,1,5.76785,51.90816
+BR-NL-002815,,NL226,Arnhem,,,Rijkswaterstaat,,,,,,,0,0,5.94902,52.00378
+BR-NL-002816,Noordelijke viaduct Ressen,NL226,Lingewaard,,,Rijkswaterstaat,1976,,,,,,2,0,5.86724,51.897
+BR-NL-002817,Fietstunneltje Ressen,NL226,Overbetuwe,15,,Rijkswaterstaat,2013,,,,,2.2,1,0,5.87362,51.89792
+BR-NL-002818,KW2e,NL226,Beuningen,50,,Rijkswaterstaat,2011,,,,,,0,0,5.71516,51.85653
+BR-NL-002819,De Plak,NL226,Lingewaard,15,,municipality,1977,,,,,,1,0,5.89194,51.9005
+BR-NL-002820,Looistraat,NL226,Heumen,73,,Rijkswaterstaat,1983,,,,,,0,0,5.83232,51.78099
+BR-NL-002821,Boshuizen,NL226,Arnhem,50,,Rijkswaterstaat,1985,,,,,,0,0,5.92813,52.03266
+BR-NL-002823,Broekstraat West,NL226,Wijchen,50,,Rijkswaterstaat,1973,,,,,,0,0,5.6866,51.83497
+BR-NL-002824,Waterberg II BC 04,NL226,Arnhem,,,Rijkswaterstaat,1988,,,,,,2,0,5.91908,52.01628
+BR-NL-002826,,NL226,Overbetuwe,,,Rijkswaterstaat,,,,,,,4,0,5.72473,51.91903
+BR-NL-002827,KW2c,NL226,Beuningen,73; 50,,Rijkswaterstaat,2011,,,,,,1,0,5.70848,51.85913
+BR-NL-002828,KW2d,NL226,Beuningen,50; 73,,Rijkswaterstaat,2011,,,,,,1,0,5.70939,51.85659
+BR-NL-002830,,NL226,Zevenaar,,,Rijkswaterstaat,,,,,,,3,0,6.11242,51.9278
+BR-NL-002831,Noordberg,NL226,Renkum,50,,Rijkswaterstaat,1970,,,,,,0,0,5.76332,51.97512
+BR-NL-002832,Knooppunt Velperbroek - Noordwest,NL226,Arnhem,12,,Rijkswaterstaat,,,,weight limit for heavy traffic,,,4,1,5.97678,51.98259
+BR-NL-002834,Wilhelminalaan,NL226,Beuningen,73,,Rijkswaterstaat,1977,,,,,,0,0,5.75784,51.84835
+BR-NL-002836,Sergeant Arie van Vlaanderen,NL226,Arnhem,,,Rijkswaterstaat,1986,,,,,,5,0,5.92439,52.01738
+BR-NL-002837,Spoorviaduct,NL226,Arnhem,50,,,,,,,,,0,0,5.80577,52.00312
+BR-NL-002840,Hemenseweg,NL226,Wijchen,50,,Rijkswaterstaat,1973,,,,,,0,0,5.68279,51.82673
+BR-NL-002842,Betuwespoorlijn KW 93A,NL226,Overbetuwe,50,,Rijkswaterstaat,,,,,,,1,0,5.7682,51.911
+BR-NL-002844,Delhijzen West,NL226,Arnhem,,,Rijkswaterstaat,1985,,,,,,3,0,5.92443,52.02376
+BR-NL-002845,,NL226,Arnhem,12,,Rijkswaterstaat,,,,,,,1,0,5.92562,52.01556
+BR-NL-002851,Sergeant-Majoor Jos Leunissen,NL226,Duiven,12,,Rijkswaterstaat,1989,,,,,,3,0,6.02393,51.96064
+BR-NL-002855,Viaduct,NL226,Lingewaard,15; 325,,,,,,,,,1,0,5.86298,51.89169
+BR-NL-002856,Bronbeek viaduct,NL226,Arnhem,12,,Rijkswaterstaat,2012,,,,,,0,0,5.95359,51.99455
+BR-NL-002857,Verlengde Kerkstraat,NL226,Overbetuwe,15,,,2003,,,,,,1,0,5.74139,51.91632
+BR-NL-002859,Noordelijke viaduct spoorlijn,NL226,Overbetuwe,325,,Rijkswaterstaat,1994,,,,,,1,1,5.85681,51.89547
+BR-NL-002860,Broekstraat,NL226,Nijmegen,73,,Rijkswaterstaat,1977,,,,,,0,0,5.77622,51.83872
+BR-NL-002861,Galgenberg II BC 08,NL226,Arnhem,12,,Rijkswaterstaat,1986,,,,,,0,0,5.92254,52.01661
+BR-NL-002864,Knooppunt Ouddijk,NL226,Zevenaar,,,Rijkswaterstaat,1973,,,,,,0,0,6.14093,51.91403
+BR-NL-002867,,NL226,Arnhem,,,Rijkswaterstaat,,,,,,,0,0,5.95458,51.99322
+BR-NL-002868,Spoorwegviaduct Oost,NL226,Nijmegen,73,,Rijkswaterstaat,1978,,,,,,1,1,5.77549,51.82072
+BR-NL-002869,Zuidelijke viaduct Ressen,NL226,Lingewaard,325,,Rijkswaterstaat,1976,,,,,,2,0,5.86682,51.89647
+BR-NL-002874,KW 10F,NL226,Overbetuwe,50; 15,,Rijkswaterstaat,2011,,,,,,1,0,5.77099,51.90703
+BR-NL-002876,Maasbrug Heumen - Oost,NL226,Heumen,,waterway,Rijkswaterstaat,1979,,,,,,0,0,5.83814,51.75962
+BR-NL-002877,Maasbrug Ravenstein Zuid,NL226,Wijchen,,waterway,Rijkswaterstaat,1972,,,weight limit for heavy traffic,,,0,0,5.66466,51.79534
+BR-NL-002882,John S. Thompsonbrug over sluis Grave,NL226,Heumen,,waterway,,,,,,,,0,0,5.73789,51.76965
+BR-NL-002883,Nelson Mandelabrug Arnhem,NL226,Arnhem,,waterway,,,,,,,,0,0,5.90034,51.97943
+BR-NL-002884,Brug sluis Heumen (Maas-Waalkanaal),NL226,Heumen,,waterway,,,,,,,,0,0,5.85178,51.77023
+BR-NL-002885,Brug over buitenhoofd sluis Doesburg,NL226,Doesburg,,waterway,,,,,,,,0,0,6.13105,52.00737
+BR-NL-002886,Spoorbrug Nijmegen (Maas-Waalkanaal),NL226,Nijmegen,,waterway,,,,,,,,1,0,5.80839,51.82562
+BR-NL-002887,Neerbossche brug,NL226,Nijmegen,,waterway,,,,,,,,0,0,5.80936,51.8375
+BR-NL-002888,Dukenburgsebrug,NL226,Nijmegen,,waterway,,,,,,,,1,0,5.8116,51.8176
+BR-NL-002889,Brug over buitenhoofd Oostsluis Weurt,NL226,Nijmegen,,waterway,,,,,,,,1,0,5.8236,51.85463
+BR-NL-002890,Middachterbrug,NL226,Rheden,,waterway,,,,,,,,1,0,6.064,52.0159
+BR-NL-002891,Waalbrug Nijmegen,NL226,Nijmegen,,waterway,Rijkswaterstaat,,,,,,,0,0,5.87101,51.85162
+BR-NL-002893,Maldense brug,NL226,Heumen,,waterway,,,,,,,,1,0,5.84063,51.78458
+BR-NL-002894,John D. Frostbrug,NL226,Arnhem,,waterway,,,,,,,,0,0,5.91158,51.9749
+BR-NL-002895,Alexander Ver Huellbrug,NL226,Doesburg,,waterway,,,,,,,,1,0,6.12963,52.01933
+BR-NL-002896,Brug Grave (J. Thompsonbrug),NL226,Heumen,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,0,0,5.73614,51.76906
+BR-NL-002897,Spoorbrug Oosterbeek,NL226,Arnhem,,waterway,,,,,,,,0,0,5.85433,51.96988
+BR-NL-002898,Brug in de N338 Doesburg,NL226,Doesburg,,waterway,,,,,,,,0,0,6.1495,52.00245
+BR-NL-002899,Graafsebrug,NL226,Nijmegen,,waterway,,,,,,,,1,0,5.80824,51.82606
+BR-NL-002900,Westervoortsebruggen - autobrug,NL226,Arnhem,,waterway,Rijkswaterstaat,,,,weight limit for heavy traffic,,,0,0,5.9593,51.96946
+BR-NL-002901,Andrej Sacharovbrug,NL226,Lingewaard,,waterway,,,,,,,,4,0,5.93736,51.95825
+BR-NL-002902,Spoorbrug Nijmegen (Waal),NL226,Nijmegen,,waterway,,,,,,,,0,0,5.85662,51.85219
+BR-NL-002903,Hatertse brug,NL226,Nijmegen,,waterway,,,,,,,,5,0,5.81614,51.80625
+BR-NL-002904,De Oversteek (Waal) Nijmegen,NL226,Nijmegen,,waterway,,,,,,,,0,0,5.84113,51.85814
+BR-NL-002905,Brug sluis Heumen (over sluis),NL226,Heumen,,waterway,,,,,,,,0,0,5.85094,51.77011
+BR-NL-002906,Brug over buitenhoofd Westsluis Weurt,NL226,Nijmegen,,waterway,,,,,,,,7,0,5.8226,51.85494
+BR-NL-002907,Brug Pannerdensch Kanaal,NL226,,,waterway,,,,,,,,0,0,5.98729,51.91312
+BR-NL-007352,Spoorbrug Ravenstein,NL226,,,waterway,,,,,,,,0,0,5.65416,51.8012
+BR-NL-008031,Spoorbrug Westervoort,NL226,Arnhem,,waterway,,,,,,,,0,0,5.95946,51.96947
+BR-NL-008032,Knooppunt Velperbroek - Zuidwest,NL226,Arnhem,12,,Rijkswaterstaat,,,,weight limit for heavy traffic,,,4,1,5.9766,51.9826

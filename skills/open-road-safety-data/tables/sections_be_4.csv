@@ -1,0 +1,1513 @@
+section_id,road,road_kind,nuts3,municipality,length_m,directions,max_speed,lanes,no_overlap,volume_2019,lon,lat,method_of_last_volume,vehicles_per_day_2017,vehicles_per_day_2018,vehicles_per_day_2019,vehicles_per_day_2020,vehicles_per_day_2021,vehicles_per_day_2022,vehicles_per_day_2023,vehicles_per_day_2024,vehicles_per_day_2025,injury_crashes_2017,injury_crashes_2018,injury_crashes_2019,injury_crashes_2020,injury_crashes_2021,injury_crashes_2022,injury_crashes_2023,injury_crashes_2024,injury_crashes_2025
+BE-M1579-2021,N415,regional road,BE235,Zwalm,160,both,70,2,yes,8694,3.73315,50.88539,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2680-2021,N415,regional road,BE235,Zwalm,108,both,50,2,yes,9789,3.73426,50.88029,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2928-2021,N415,regional road,BE235,Zwalm,198,both,30,2,yes,9901,3.73349,50.87896,,,,,,,,,,,2,0,0,0,0,0,0,1,0
+BE-M3902-2021,N415,regional road,BE235,Zwalm,752,both,50,2,yes,14966,3.71868,50.90873,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4537-2021,N415,regional road,BE235,Zwalm,802,both,70,2,yes,8882,3.73552,50.88941,,,,,,,,,,,1,0,0,1,1,0,0,1,0
+BE-M5355-2021,N415,regional road,BE235,Zwalm,1261,both,70,2,yes,17039,3.72783,50.89743,,,,,,,,,,,0,0,1,0,2,0,1,0,1
+BE-M7486-2021,N415,regional road,BE235,Zwalm,176,both,70,2,yes,9752,3.73507,50.88162,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8558-2021,N415,regional road,BE235,Zwalm,622,both,50,2,yes,19727,3.71913,50.90242,,,,,,,,,,,0,0,0,0,0,1,1,0,2
+BE-M1628-2021,N42,regional road,BE235,Lierde,131,both,70,3,yes,12426,3.87209,50.80587,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2685-2021,N42,regional road,BE235,Lierde,1512,both,90,2,yes,11259,3.87082,50.81327,,,,,,,,,,,1,2,2,1,1,1,2,3,0
+BE-M7529-2021,N42,regional road,BE235,Lierde,108,both,70,2,yes,12425,3.87226,50.80494,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M3605-2021,N435,regional road,BE235,Zwalm,161,both,50,2,yes,8877,3.6864,50.88611,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4051-2021,N435,regional road,BE235,Zwalm,70,both,50,2,yes,11648,3.6862,50.88558,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4844-2021,N435,regional road,BE235,Zwalm,79,both,50,2,yes,11498,3.68568,50.88506,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6099-2021,N435,regional road,BE235,Kruisem,396,both,50,2,yes,8993,3.65272,50.90484,,,,,,,,,,,0,0,1,1,1,1,1,0,0
+BE-M1175-2021,N441,regional road,BE235,Oudenaarde,582,both,50,1,yes,10717,3.63293,50.8688,,,,,,,,,,,0,1,3,0,0,2,0,0,0
+BE-M1696-2021,N441,regional road,BE235,Oudenaarde,76,both,50,1,yes,10129,3.6341,50.86277,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M2934-2021,N441,regional road,BE235,Oudenaarde,156,both,50,1,yes,10892,3.62308,50.87008,,,,,,,,,,,2,0,0,0,0,0,0,0,0
+BE-M4331-2021,N441,regional road,BE235,Oudenaarde,433,both,50,1,yes,10000,3.63487,50.86496,,,,,,,,,,,1,1,2,1,0,2,1,1,1
+BE-M4413-2021,N441,regional road,BE235,Oudenaarde,565,both,50,2,yes,10868,3.62749,50.87037,,,,,,,,,,,0,0,1,1,0,0,1,0,0
+BE-M6431-2021,N441,regional road,BE235,Oudenaarde,119,both,50,1,yes,10148,3.63538,50.86223,,,,,,,,,,,1,0,0,0,0,0,0,0,1
+BE-M1106-2021,N459,regional road,BE235,Kruisem,104,both,70,1,yes,9678,3.51803,50.90704,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M123-2021,N459,regional road,BE235,Kruisem,750,both,30,2,yes,8619,3.52354,50.906,,,,,,,,,,,0,0,0,0,0,1,1,0,0
+BE-M1583-2021,N459,regional road,BE235,Wortegem-Petegem,1720,both,70,2,yes,11824,3.56265,50.86925,,,,,,,,,,,4,1,2,1,1,0,2,1,2
+BE-M1938-2021,N459,regional road,BE235,Oudenaarde,278,both,70,2,yes,9722,3.5892,50.85597,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M2-2021,N459,regional road,BE235,Oudenaarde,42,both,50,1,yes,9196,3.59553,50.85145,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M427-2021,N459,regional road,BE235,Kruisem,604,both,70,2,yes,12684,3.49446,50.91538,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M6028-2021,N459,regional road,BE235,Oudenaarde,286,both,70,2,yes,12535,3.55469,50.87653,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6039-2021,N459,regional road,BE235,Oudenaarde,360,both,70,2,yes,10301,3.58576,50.85778,,,,,,,,,,,0,1,1,1,0,0,0,1,0
+BE-M6838-2021,N459,regional road,BE235,Kruisem,1260,both,70,2,yes,12278,3.53535,50.89481,,,,,,,,,,,1,0,1,0,0,0,3,0,1
+BE-M7292-2021,N459,regional road,BE235,Oudenaarde,1122,both,70,2,yes,10685,3.57744,50.86063,,,,,,,,,,,1,0,0,0,0,0,1,0,2
+BE-M7724-2021,N459,regional road,BE235,Kruisem,1726,both,70,2,yes,11952,3.54602,50.8828,,,,,,,,,,,2,0,1,1,1,0,0,5,4
+BE-M7735-2021,N459,regional road,BE235,Kruisem,74,both,70,2,yes,18258,3.49167,50.91704,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M845-2021,N459,regional road,BE235,Kruisem,1527,both,70,2,yes,10138,3.50678,50.90865,,,,,,,,,,,1,3,1,0,0,2,0,1,2
+BE-M8536-2021,N459,regional road,BE235,Kruisem,173,both,70,1,yes,12381,3.49788,50.91368,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8656-2021,N459,regional road,BE235,Kruisem,202,both,70,3,yes,17802,3.49032,50.91792,,,,,,,,,,,0,0,0,1,1,0,0,0,1
+BE-M1292-2021,N46,regional road,BE235,Oudenaarde,160,both,50,2,yes,10675,3.63212,50.85728,,,,,,,,,,,1,0,0,1,0,0,0,0,1
+BE-M155-2021,N46,regional road,BE235,Zwalm,689,both,50,2,yes,14496,3.75514,50.88805,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M1636-2021,N46,regional road,BE235,Zwalm,311,both,70,2,yes,8974,3.68378,50.88411,,,,,,,,,,,0,2,0,0,0,1,0,0,0
+BE-M1723-2021,N46,regional road,BE235,Oudenaarde,146,both,50,2,yes,9376,3.63699,50.86228,,,,,,,,,,,0,0,0,0,0,1,0,0,1
+BE-M1900-2021,N46,regional road,BE235,Oudenaarde,1009,both,70,2,yes,8307,3.65488,50.86937,,,,,,,,,,,1,0,1,0,4,0,0,0,0
+BE-M2157-2021,N46,regional road,BE235,Oudenaarde,22,both,50,2,yes,10691,3.63277,50.85808,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2182-2021,N46,regional road,BE235,Zwalm,626,both,70,2,yes,10727,3.69884,50.88685,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M3259-2021,N46,regional road,BE235,Oudenaarde,718,both,50,2,yes,8307,3.64454,50.86527,,,,,,,,,,,3,0,2,0,0,0,1,0,2
+BE-M3398-2021,N46,regional road,BE235,Zwalm,439,both,70,2,yes,10727,3.69445,50.88601,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3854-2021,N46,regional road,BE235,Oudenaarde,537,both,50,1,yes,8253,3.6192,50.84537,,,,,,,,,,,1,1,3,0,0,0,1,1,1
+BE-M3981-2021,N46,regional road,BE235,Oudenaarde,466,both,50,2,yes,8424,3.61763,50.84206,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M4383-2021,N46,regional road,BE235,Zwalm,244,both,70,2,yes,22354,3.73675,50.89361,,,,,,,,,,,0,0,1,0,0,0,0,1,0
+BE-M5035-2021,N46,regional road,BE235,Oudenaarde,303,both,70,1,yes,8676,3.6803,50.8827,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M5104-2021,N46,regional road,BE235,Oudenaarde,77,both,50,2,yes,9285,3.63841,50.86285,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M5272-2021,N46,regional road,BE235,Oudenaarde,101,both,50,1,yes,9612,3.61594,50.83973,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5751-2021,N46,regional road,BE235,Zwalm,247,both,50,2,yes,9026,3.70762,50.89023,,,,,,,,,,,2,0,0,0,0,0,0,0,0
+BE-M5815-2021,N46,regional road,BE235,Zwalm,420,both,30,2,yes,10596,3.7032,50.88806,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5936-2021,N46,regional road,BE235,Oudenaarde,642,both,70,1,yes,8462,3.67531,50.87995,,,,,,,,,,,3,0,1,0,1,0,0,0,0
+BE-M8245-2021,N46,regional road,BE235,Zwalm,942,both,70,2,yes,14770,3.74457,50.89129,,,,,,,,,,,1,0,0,1,1,0,0,1,0
+BE-M8670-2021,N46,regional road,BE235,Oudenaarde,122,both,50,2,yes,10373,3.63134,50.85654,,,,,,,,,,,0,0,0,1,0,0,1,1,1
+BE-M8849-2021,N46,regional road,BE235,Zwalm,348,both,70,2,yes,21779,3.7352,50.89415,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M980-2021,N46,regional road,BE235,Oudenaarde,450,both,50,2,yes,11160,3.63439,50.86032,,,,,,,,,,,1,1,4,1,0,0,0,0,2
+BE-M3131-2021,N48,regional road,BE235,Ronse,1156,both,50,,yes,11756,3.63053,50.75275,,,,,,,,,,,2,0,0,1,0,1,0,0,0
+BE-M4021-2021,N48,regional road,BE235,Ronse,635,both,50,,yes,13717,3.60788,50.7507,,,,,,,,,,,2,1,0,1,1,3,2,1,2
+BE-M4039-2021,N48,regional road,BE235,Ronse,596,both,50,,yes,13529,3.61736,50.75185,,,,,,,,,,,0,0,1,0,0,1,0,0,0
+BE-M4410-2021,N48,regional road,BE235,Brakel,1187,both,70,1,yes,8994,3.72491,50.78623,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M5411-2021,N48,regional road,BE235,Brakel,508,both,70,2,yes,12092,3.75187,50.79532,,,,,,,,,,,0,1,2,0,1,0,0,0,0
+BE-M5448-2021,N48,regional road,BE235,Brakel,424,both,50,2,yes,12081,3.757,50.79737,,,,,,,,,,,1,0,0,0,1,0,0,0,0
+BE-M7064-2021,N48,regional road,BE235,Ronse,246,both,50,,yes,12452,3.62285,50.75222,,,,,,,,,,,0,0,2,0,1,0,0,0,0
+BE-M7555-2021,N48,regional road,BE235,Brakel,1133,both,70,1,yes,9847,3.71358,50.77872,,,,,,,,,,,0,0,0,2,1,1,0,0,0
+BE-M766-2021,N48,regional road,BE235,Brakel,1286,both,70,1,yes,8724,3.74052,50.79154,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M9149-2021,N48,regional road,BE235,Ronse,251,both,50,,yes,11597,3.63839,50.75333,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M3123-2021,N494,regional road,BE235,Kruisem,73,both,30,2,yes,14036,3.52857,50.90485,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3607-2021,N494,regional road,BE235,Kruisem,750,both,50,2,yes,14756,3.52938,50.90234,,,,,,,,,,,0,0,0,1,0,1,1,0,1
+BE-M3632-2021,N494,regional road,BE235,Kruisem,102,both,30,2,yes,11800,3.52876,50.90563,,,,,,,,,,,1,1,0,0,0,0,0,1,0
+BE-M5743-2021,N57,regional road,BE235,Ronse,206,both,50,,yes,12295,3.60572,50.74703,,,,,,,,,,,0,1,0,0,0,1,0,3,0
+BE-M1149-2021,N60,regional road,BE235,Oudenaarde,606,both,90,2,yes,24461,3.59489,50.85919,,,,,,,,,,,0,1,0,1,0,1,0,0,0
+BE-M1223-2021,N60,regional road,BE235,Oudenaarde,95,both,90,3,yes,15868,3.60049,50.80982,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M1278-2021,N60,regional road,BE235,Maarkedal,674,both,90,2,yes,14702,3.58975,50.78097,,,,,,,,,,,1,1,0,2,0,0,0,1,0
+BE-M1743-2021,N60,regional road,BE235,Oudenaarde,243,both,70,2,yes,21669,3.6037,50.82421,,,,,,,,,,,2,0,1,1,1,0,1,0,0
+BE-M1769-2021,N60,regional road,BE235,Maarkedal,1459,both,90,2,yes,15873,3.60361,50.81683,,,,,,,,,,,1,0,2,2,0,1,2,2,2
+BE-M2029-2021,N60,regional road,BE235,Oudenaarde,1052,both,120,2,yes,24312,3.60868,50.87132,,,,,,,,,,,1,0,0,0,0,0,0,1,0
+BE-M2039-2021,N60,regional road,BE235,Oudenaarde,342,both,70,1,yes,22005,3.60278,50.8315,,,,,,,,,,,0,0,1,0,0,0,0,1,0
+BE-M2743-2021,N60,regional road,BE235,Oudenaarde,1007,both,90,2,yes,29599,3.61592,50.88465,,,,,,,,,,,1,0,0,0,1,2,0,1,1
+BE-M3514-2021,N60,regional road,BE235,Oudenaarde,87,both,70,2,yes,21338,3.60372,50.82556,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M3559-2021,N60,regional road,BE235,Oudenaarde,1167,both,120,2,yes,27670,3.59154,50.85039,,,,,,,,,,,0,0,0,0,0,1,0,1,0
+BE-M3919-2021,N60,regional road,BE235,Maarkedal,416,both,90,2,yes,14787,3.58942,50.77427,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M4040-2021,N60,regional road,BE235,Maarkedal,813,both,90,2,yes,14791,3.5907,50.79276,,,,,,,,,,,0,0,0,0,1,0,1,0,0
+BE-M412-2021,N60,regional road,BE235,Maarkedal,643,both,90,2,yes,14657,3.58991,50.78592,,,,,,,,,,,0,1,2,1,0,0,0,2,0
+BE-M4166-2021,N60,regional road,BE235,Kruisem,1131,both,90,2,yes,29225,3.61611,50.90469,,,,,,,,,,,0,0,0,0,1,1,0,1,1
+BE-M4316-2021,N60,regional road,BE235,Oudenaarde,933,both,90,2,yes,24022,3.60117,50.86458,,,,,,,,,,,5,2,2,0,3,1,1,1,0
+BE-M4765-2021,N60,regional road,BE235,Maarkedal,116,both,90,2,yes,14787,3.58964,50.77662,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4876-2021,N60,regional road,BE235,Oudenaarde,749,both,70,2,yes,28016,3.59793,50.83765,,,,,,,,,,,4,1,1,0,0,0,0,0,0
+BE-M4882-2021,N60,regional road,BE235,Oudenaarde,413,both,90,2,yes,22638,3.61411,50.87721,,,,,,,,,,,2,0,0,0,0,0,0,0,0
+BE-M5101-2021,N60,regional road,BE235,Oudenaarde,461,both,90,2,yes,23585,3.59569,50.84123,,,,,,,,,,,0,1,3,0,1,1,1,0,0
+BE-M5372-2021,N60,regional road,BE235,Maarkedal,1528,both,90,2,yes,15868,3.59489,50.80351,,,,,,,,,,,0,0,0,1,0,2,1,2,3
+BE-M5721-2021,N60,regional road,BE235,Oudenaarde,458,both,90,2,yes,18874,3.59149,50.85392,,,,,,,,,,,1,1,0,1,0,1,0,1,0
+BE-M5788-2021,N60,regional road,BE235,Kruisem,762,both,90,2,yes,32078,3.62554,50.92739,,,,,,,,,,,2,0,0,0,0,0,0,0,1
+BE-M5791-2021,N60,regional road,BE235,Oudenaarde,82,both,70,2,yes,29599,3.61576,50.87982,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6591-2021,N60,regional road,BE235,Oudenaarde,1164,both,90,2,yes,29983,3.61581,50.89444,,,,,,,,,,,0,1,3,0,0,1,0,0,3
+BE-M8516-2021,N60,regional road,BE235,Oudenaarde,399,both,70,2,yes,21989,3.60375,50.82785,,,,,,,,,,,0,0,0,0,2,2,2,1,0
+BE-M866-2021,N60,regional road,BE235,Kruisem,1007,both,90,2,yes,28317,3.61704,50.91438,,,,,,,,,,,1,2,1,0,0,3,0,1,1
+BE-M8876-2021,N60,regional road,BE235,Maarkedal,170,both,70,1,yes,16319,3.59117,50.79642,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M918-2021,N60,regional road,BE235,Kruisem,792,both,90,2,yes,28441,3.61885,50.92129,,,,,,,,,,,1,0,0,0,1,4,2,1,0
+BE-M1314-2021,N8,regional road,BE235,Oudenaarde,239,both,70,2,yes,9267,3.5882,50.82642,,,,,,,,,,,0,0,0,1,0,0,1,0,0
+BE-M1384-2021,N8,regional road,BE235,Oudenaarde,61,both,70,2,yes,8452,3.64619,50.83079,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M1510-2021,N8,regional road,BE235,Oudenaarde,122,both,70,2,yes,8943,3.5655,50.81431,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M1668-2021,N8,regional road,BE235,Lierde,97,both,50,1,yes,9767,3.82274,50.81482,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1684-2021,N8,regional road,BE235,Oudenaarde,288,both,70,2,yes,10250,3.61775,50.83765,,,,,,,,,,,0,3,2,0,0,0,0,0,0
+BE-M1915-2021,N8,regional road,BE235,Lierde,110,both,50,1,yes,10371,3.82437,50.81507,,,,,,,,,,,0,1,0,0,0,1,0,0,0
+BE-M193-2021,N8,regional road,BE235,Oudenaarde,802,both,70,2,yes,9861,3.59802,50.83139,,,,,,,,,,,3,2,0,1,0,1,2,0,1
+BE-M2100-2021,N8,regional road,BE235,Oudenaarde,60,both,70,1,yes,11978,3.60259,50.83311,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M2509-2021,N8,regional road,BE235,Oudenaarde,707,both,70,2,yes,9003,3.57098,50.81689,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M2637-2021,N8,regional road,BE235,Brakel,1134,both,50,2,yes,10090,3.754,50.80198,,,,,,,,,,,3,3,0,1,3,3,2,1,2
+BE-M2640-2021,N8,regional road,BE235,Brakel,537,both,50,2,yes,9856,3.74597,50.80579,,,,,,,,,,,0,0,0,0,0,0,0,1,1
+BE-M286-2021,N8,regional road,BE235,Oudenaarde,471,both,70,2,yes,10529,3.66068,50.83121,,,,,,,,,,,0,0,0,0,0,0,0,2,0
+BE-M289-2021,N8,regional road,BE235,Oudenaarde,375,both,70,2,yes,10203,3.62111,50.83538,,,,,,,,,,,0,1,0,0,1,0,0,0,0
+BE-M3283-2021,N8,regional road,BE235,Kluisbergen,602,both,70,1,yes,10869,3.51259,50.79361,,,,,,,,,,,0,0,1,0,0,0,0,1,1
+BE-M3477-2021,N8,regional road,BE235,Oudenaarde,1468,both,70,2,yes,9148,3.55706,50.81096,,,,,,,,,,,1,0,1,0,0,2,1,0,0
+BE-M3487-2021,N8,regional road,BE235,Oudenaarde,539,both,70,2,yes,9402,3.65155,50.8309,,,,,,,,,,,0,0,1,1,1,0,0,0,2
+BE-M3730-2021,N8,regional road,BE235,Brakel,1755,both,70,2,yes,9889,3.78562,50.80849,,,,,,,,,,,0,3,3,3,2,5,1,2,1
+BE-M4540-2021,N8,regional road,BE235,Brakel,447,both,50,2,yes,10055,3.73938,50.80708,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M4611-2021,N8,regional road,BE235,Oudenaarde,434,both,70,2,yes,8636,3.6327,50.82926,,,,,,,,,,,1,3,1,1,0,0,2,0,1
+BE-M5200-2021,N8,regional road,BE235,Oudenaarde,219,both,70,2,yes,10508,3.65593,50.83135,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M5266-2021,N8,regional road,BE235,Oudenaarde,309,both,50,1,yes,14060,3.60453,50.83353,,,,,,,,,,,0,0,1,1,0,1,1,1,0
+BE-M5328-2021,N8,regional road,BE235,Oudenaarde,528,both,70,2,yes,10825,3.67854,50.83033,,,,,,,,,,,0,0,0,0,1,1,1,0,3
+BE-M534-2021,N8,regional road,BE235,Oudenaarde,312,both,70,2,yes,9736,3.59152,50.82805,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5387-2021,N8,regional road,BE235,Oudenaarde,120,both,50,1,yes,13647,3.60681,50.83434,,,,,,,,,,,0,0,1,0,1,0,1,0,0
+BE-M5462-2021,N8,regional road,BE235,Oudenaarde,143,both,70,2,yes,9074,3.62871,50.83033,,,,,,,,,,,0,2,3,1,0,0,0,0,0
+BE-M5476-2021,N8,regional road,BE235,Oudenaarde,712,both,70,2,yes,10422,3.66968,50.8313,,,,,,,,,,,1,0,0,1,2,2,0,2,1
+BE-M5723-2021,N8,regional road,BE235,Oudenaarde,567,both,70,2,yes,8777,3.61276,50.83663,,,,,,,,,,,2,1,1,0,0,1,0,0,0
+BE-M5830-2021,N8,regional road,BE235,Oudenaarde,559,both,70,2,yes,9334,3.62645,50.83295,,,,,,,,,,,0,2,0,2,0,0,0,0,0
+BE-M6016-2021,N8,regional road,BE235,Kluisbergen,579,both,70,2,yes,9436,3.52311,50.79624,,,,,,,,,,,0,0,0,0,0,1,0,1,0
+BE-M6168-2021,N8,regional road,BE235,Kluisbergen,609,both,70,2,yes,9436,3.52961,50.79882,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6536-2021,N8,regional road,BE235,Brakel,541,both,50,2,yes,10178,3.73652,50.81089,,,,,,,,,,,0,1,0,2,0,1,0,1,1
+BE-M6707-2021,N8,regional road,BE235,Lierde,1493,both,70,2,yes,10654,3.83712,50.81713,,,,,,,,,,,2,4,1,2,0,3,0,2,0
+BE-M7193-2021,N8,regional road,BE235,Lierde,1546,both,70,2,yes,11148,3.85851,50.81938,,,,,,,,,,,1,3,3,4,3,2,0,1,0
+BE-M7275-2021,N8,regional road,BE235,Kluisbergen,153,both,120,2,yes,11267,3.50754,50.79231,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M737-2021,N8,regional road,BE235,Lierde,149,both,50,1,yes,10871,3.82602,50.81527,,,,,,,,,,,0,0,0,0,1,0,0,1,0
+BE-M7518-2021,N8,regional road,BE235,Lierde,1817,both,70,2,yes,9936,3.80987,50.81302,,,,,,,,,,,1,3,1,2,2,3,1,0,2
+BE-M7624-2021,N8,regional road,BE235,Oudenaarde,646,both,70,2,yes,8534,3.64065,50.8291,,,,,,,,,,,0,2,0,1,0,0,0,0,0
+BE-M7645-2021,N8,regional road,BE235,Oudenaarde,191,both,70,2,yes,10347,3.67594,50.83102,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7760-2021,N8,regional road,BE235,Oudenaarde,115,both,70,2,yes,8978,3.56668,50.81484,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M8273-2021,N8,regional road,BE235,Oudenaarde,1103,both,70,2,yes,8916,3.58138,50.82293,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M8633-2021,N8,regional road,BE235,Kluisbergen,1221,both,70,2,yes,9229,3.54068,50.80386,,,,,,,,,,,0,0,0,0,0,1,2,1,0
+BE-M8694-2021,N8,regional road,BE235,Oudenaarde,185,both,70,2,yes,8458,3.64514,50.83035,,,,,,,,,,,0,2,0,1,0,0,0,0,1
+BE-M8860-2021,N8,regional road,BE235,Oudenaarde,68,both,50,2,yes,10378,3.60857,50.83503,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M9042-2021,N8,regional road,BE235,Kluisbergen,146,both,70,,yes,10383,3.51873,50.79469,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M9084-2021,N8,regional road,BE235,Lierde,19,both,50,2,yes,10265,3.8274,50.81549,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M971-2021,N8,regional road,BE235,Kluisbergen,283,both,70,1,yes,13382,3.50573,50.79295,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-V1495001505,A11,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,769,one,120,2,yes,,4.1902,51.23825,"observed, calculated by the source",19141,20092,19960,15043,17524,19671,19995,18695,18634,0,0,0,1,1,0,0,0,0
+BE-V1498001504,A11,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,748,one,120,2,yes,,4.19008,51.239,"observed, calculated by the source",18122,18861,19211,14676,17245,17899,18552,17414,17072,0,0,0,0,0,0,0,0,0
+BE-V1504001793,A11,motorway,BE236,Sint-Gillis-Waas,8279,one,120,2,yes,,4.13605,51.23306,"observed, calculated by the source",20423,21321,21728,17111,19663,20750,20901,20039,19976,0,1,3,0,0,6,2,1,1
+BE-V1505003554,A11,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,3005,one,120,2,yes,,4.21647,51.24106,"observed, calculated by the source",26012,27002,26779,20601,23419,26159,26478,25187,25137,2,1,1,0,0,1,2,5,0
+BE-V1790001798,A11,motorway,BE236,Stekene,379,one,120,2,yes,,4.05936,51.2266,"observed, calculated by the source",14387,15115,15080,12306,14106,16041,16003,14862,15208,0,0,0,0,0,1,0,0,0
+BE-V1793001800,A11,motorway,BE236,Stekene,393,one,120,2,yes,,4.06467,51.22829,"observed, calculated by the source",13419,14307,14799,11754,13761,14673,14535,13736,13798,0,1,0,0,1,0,0,0,0
+BE-V1798001495,A11,motorway,BE236,Sint-Gillis-Waas,8703,one,120,2,yes,,4.13911,51.2326,"observed, calculated by the source",21241,22153,22028,17414,19795,22155,22164,21204,21290,3,6,3,0,0,1,0,1,3
+BE-V1800006714,A11,motorway,BE236,Stekene,9078,one,120,2,yes,,3.97633,51.20903,"observed, calculated by the source",16120,17288,17937,14450,16808,17290,17656,17078,17185,5,2,2,0,0,0,1,3,0
+BE-V3403003406,A11,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,811,one,120,2,yes,,4.27089,51.24092,"observed, calculated by the source",22104,22278,22223,18229,17978,20680,21102,19487,19442,0,0,0,0,0,0,1,1,0
+BE-V3555003403,A11,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,1506,one,120,2,yes,,4.25619,51.24181,"observed, calculated by the source",26542,26892,26973,21037,21803,24316,24660,23492,23329,3,0,0,0,0,1,0,0,0
+BE-V3558001498,A11,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,3401,one,120,2,yes,,4.21687,51.24184,"observed, calculated by the source",24639,25577,25884,20231,23022,24332,24604,23457,23219,0,1,0,0,0,4,2,2,3
+BE-V6713001790,A11,motorway,BE236,Stekene,8861,one,120,2,yes,,3.97628,51.2082,"observed, calculated by the source",17306,18530,18532,15014,17221,18716,19104,18280,18737,3,1,5,0,0,2,3,1,0
+BE-V1172000889,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,622,one,120,3,yes,,4.28885,51.18369,"observed, calculated by the source",43854,42952,43780,34214,37275,39795,41838,45182,43459,2,1,1,1,0,0,2,1,1
+BE-V1173000890,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,541,one,120,3,yes,,4.2895,51.18488,"observed, calculated by the source",50593,50183,49616,37033,40605,45776,47321,48797,48506,2,1,0,0,0,0,0,1,0
+BE-V2232002238,A14,motorway,BE236,Lokeren,342,one,120,3,yes,,4.02545,51.09036,"observed, calculated by the source",46454,45547,44321,32827,36519,41546,42678,44044,44583,1,1,1,1,0,0,0,0,2
+BE-V2238002272,A14,motorway,BE236,Lokeren,7399,one,120,3,no,,4.02277,51.08879,"observed, calculated by the source",51673,55085,,,,,52074,54066,54368,11,11,10,6,7,13,17,15,14
+BE-V2272001174,A14,motorway,BE236,Lokeren,7399,one,120,3,yes,,4.00356,51.07911,"observed, calculated by the source",55255,56189,53858,40771,44971,51015,52300,54380,54664,11,11,10,6,7,13,17,15,14
+BE-V3360001173,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,2078,one,120,3,yes,,4.30917,51.19526,"observed, calculated by the source",53868,53643,51966,33720,40307,46999,49954,51947,51591,3,1,1,1,1,2,2,0,0
+BE-V3591003597,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,853,one,120,3,yes,,4.24267,51.16464,"observed, calculated by the source",50080,50167,48747,42022,39500,44736,46297,47977,47533,0,0,0,2,1,0,1,1,0
+BE-V3592003594,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,829,one,120,3,yes,,4.24275,51.1637,"observed, calculated by the source",44173,43851,43919,38710,37106,39728,41840,44781,43424,0,1,1,0,0,1,2,2,4
+BE-V3594001172,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,3197,one,120,3,yes,,4.2641,51.17424,"observed, calculated by the source",46546,45819,46622,37938,39947,42581,44811,48099,46270,5,6,7,1,9,6,3,1,7
+BE-V3597004480,A14,motorway,BE236,Temse,4454,one,120,3,yes,,4.21625,51.15443,"observed, calculated by the source",53077,53420,52245,41068,42925,48648,50146,51922,51767,4,3,4,2,2,4,2,3,2
+BE-V4480004504,A14,motorway,BE236,Sint-Niklaas,3768,one,120,3,yes,,4.15629,51.13852,"observed, calculated by the source",38911,39044,37848,27344,29132,35386,36241,37704,37816,3,0,3,1,0,3,1,0,1
+BE-V4507003592,A14,motorway,BE236,Temse,4424,one,120,3,yes,,4.21643,51.15362,"observed, calculated by the source",47991,47927,48084,38725,40756,43823,45877,48801,47617,6,7,3,7,7,6,7,7,5
+BE-V5265004507,A14,motorway,BE236,Sint-Niklaas,3807,one,120,3,yes,,4.15623,51.13769,"observed, calculated by the source",36495,36089,35721,26316,28166,32284,33709,35858,35326,3,2,1,4,6,1,4,2,5
+BE-V889003355,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,2086,one,120,3,yes,,4.30898,51.19407,"observed, calculated by the source",46214,45446,46405,32586,39078,42299,44367,47894,45056,6,2,2,4,6,6,3,2,3
+BE-V890003591,A14,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,3281,one,120,3,yes,,4.2637,51.17498,"observed, calculated by the source",53832,53642,52937,41872,43244,48770,50414,52262,51856,3,3,2,0,1,6,4,4,1
+BE-M1434-2021,N16,regional road,BE236,Temse,89,both,90,2,yes,35762,4.17476,51.13788,,,,,,,,,,,1,1,1,0,0,0,0,0,0
+BE-M1470-2021,N16,regional road,BE236,Sint-Niklaas,588,both,90,3,yes,43399,4.16434,51.14641,,,,,,,,,,,4,0,0,1,2,2,4,1,4
+BE-M1511-2021,N16,regional road,BE236,Temse,728,both,90,2,yes,34791,4.21467,51.13331,,,,,,,,,,,1,2,1,0,0,1,0,0,1
+BE-M1529-2021,N16,regional road,BE236,Sint-Niklaas,66,both,70,3,yes,38052,4.16106,51.14996,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M1680-2021,N16,regional road,BE236,Sint-Niklaas,215,both,120,2,yes,27882,4.15174,51.15826,,,,,,,,,,,1,1,0,2,3,3,1,3,1
+BE-M1720-2021,N16,regional road,BE236,Sint-Niklaas,116,both,120,4,yes,38998,4.1604,51.15057,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M2184-2021,N16,regional road,BE236,Temse,486,both,120,2,yes,34948,4.19337,51.13445,,,,,,,,,,,3,2,1,0,0,2,8,0,1
+BE-M2342-2021,N16,regional road,BE236,Sint-Niklaas,134,both,90,3,yes,41183,4.1619,51.14913,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M3476-2021,N16,regional road,BE236,Temse,317,both,70,2,yes,28938,4.22052,51.12973,,,,,,,,,,,0,0,4,1,1,1,0,0,1
+BE-M3862-2021,N16,regional road,BE236,Temse,1083,both,90,2,yes,34948,4.20441,51.13421,,,,,,,,,,,9,7,5,0,3,1,5,8,4
+BE-M5300-2021,N16,regional road,BE236,Bornem,458,both,70,2,yes,,4.21926,51.12063,,,,,,,,,,,0,1,1,0,0,0,2,1,0
+BE-M5365-2021,N16,regional road,BE236,Sint-Niklaas,78,both,120,4,yes,41104,4.15969,51.15124,,,,,,,,,,,0,0,0,0,0,0,1,1,0
+BE-M639-2021,N16,regional road,BE236,Sint-Niklaas,126,both,120,2,yes,25369,4.1497,51.15942,,,,,,,,,,,0,0,0,0,0,0,0,1,4
+BE-M6839-2021,N16,regional road,BE236,Temse,1114,both,90,2,yes,40413,4.18335,51.13598,,,,,,,,,,,10,7,4,4,5,3,4,2,1
+BE-M6917-2021,N16,regional road,BE236,Sint-Niklaas,153,both,90,3,yes,38004,4.16968,51.14062,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6940-2021,N16,regional road,BE236,Sint-Niklaas,265,both,90,2,yes,24858,4.1717,51.13919,,,,,,,,,,,0,1,0,1,0,0,0,0,1
+BE-M792-2021,N16,regional road,BE236,Sint-Niklaas,544,both,70,2,yes,21576,4.15447,51.15589,,,,,,,,,,,1,0,0,1,1,4,6,0,3
+BE-M8494-2021,N16,regional road,BE236,Sint-Niklaas,311,both,120,3,yes,44491,4.1579,51.15283,,,,,,,,,,,1,0,1,1,0,0,0,1,0
+BE-M8631-2021,N16,regional road,BE236,Sint-Niklaas,474,both,120,2,yes,21548,4.14523,51.1617,,,,,,,,,,,0,0,3,4,7,7,9,7,5
+BE-M97-2021,N16,regional road,BE236,Sint-Niklaas,382,both,90,2,yes,27284,4.16766,51.14268,,,,,,,,,,,1,1,1,1,4,1,0,0,0
+BE-V6130006299,N16,motorway,BE236,Bornem,1083,one,50,2,yes,,4.21838,51.12071,"observed, calculated by the source",18302,15277,17063,13977,16174,17463,18475,17958,18731,0,0,1,0,0,0,0,0,0
+BE-M1496-2021,N403,regional road,BE236,Sint-Gillis-Waas,1088,both,50,2,yes,19718,4.07887,51.20195,,,,,,,,,,,3,6,0,0,0,2,0,4,3
+BE-M1718-2021,N403,regional road,BE236,Stekene,446,both,70,2,yes,20613,4.06226,51.22691,,,,,,,,,,,2,0,0,2,0,1,0,0,0
+BE-M2338-2021,N403,regional road,BE236,Sint-Gillis-Waas,1106,both,50,2,yes,18721,4.10405,51.19014,,,,,,,,,,,4,2,2,0,0,1,3,0,2
+BE-M3065-2021,N403,regional road,BE236,Sint-Gillis-Waas,203,both,30,2,yes,19718,4.09467,51.1943,,,,,,,,,,,0,1,0,0,1,0,1,1,2
+BE-M3306-2021,N403,regional road,BE236,Sint-Niklaas,198,both,50,2,yes,21736,4.12371,51.17355,,,,,,,,,,,2,1,1,1,1,1,3,3,3
+BE-M4101-2021,N403,regional road,BE236,Stekene,266,both,70,2,yes,21335,4.06344,51.22457,,,,,,,,,,,0,1,0,0,0,1,0,0,0
+BE-M4113-2021,N403,regional road,BE236,Stekene,1462,both,70,2,yes,11106,4.06196,51.24126,,,,,,,,,,,2,1,1,0,0,1,1,2,0
+BE-M4241-2021,N403,regional road,BE236,Sint-Niklaas,101,both,50,1,yes,20913,4.12978,51.16959,,,,,,,,,,,3,1,1,0,2,3,0,3,0
+BE-M4583-2021,N403,regional road,BE236,Sint-Gillis-Waas,102,both,50,2,yes,23194,4.09742,51.19341,,,,,,,,,,,0,0,3,1,2,1,1,0,2
+BE-M4774-2021,N403,regional road,BE236,Sint-Gillis-Waas,1198,both,70,2,yes,18721,4.11019,51.18088,,,,,,,,,,,4,5,4,4,1,4,4,2,4
+BE-M5259-2021,N403,regional road,BE236,Sint-Niklaas,234,both,50,2,yes,20398,4.12108,51.17444,,,,,,,,,,,1,0,0,1,1,0,1,0,1
+BE-M6011-2021,N403,regional road,BE236,Sint-Gillis-Waas,52,both,50,2,yes,20320,4.09639,51.19374,,,,,,,,,,,1,0,0,0,1,0,0,0,1
+BE-M6639-2021,N403,regional road,BE236,Sint-Niklaas,245,both,50,1,yes,27178,4.13158,51.16841,,,,,,,,,,,0,3,6,3,3,2,4,4,3
+BE-M7344-2021,N403,regional road,BE236,Stekene,1560,both,50,2,yes,16458,4.0719,51.21213,,,,,,,,,,,7,8,8,7,6,3,7,5,6
+BE-M7923-2021,N403,regional road,BE236,Stekene,100,both,70,1,yes,20695,4.06162,51.22895,,,,,,,,,,,0,0,0,0,0,0,0,1,1
+BE-M7936-2021,N403,regional road,BE236,Sint-Niklaas,444,both,50,2,yes,20120,4.12699,51.17139,,,,,,,,,,,3,3,3,3,5,6,8,2,5
+BE-M7951-2021,N403,regional road,BE236,Stekene,566,both,50,2,yes,15920,4.05954,51.2323,,,,,,,,,,,3,8,1,2,0,2,2,5,2
+BE-M7974-2021,N403,regional road,BE236,Sint-Gillis-Waas,731,both,50,2,yes,19719,4.08857,51.19666,,,,,,,,,,,1,4,1,2,0,3,2,0,0
+BE-M8037-2021,N403,regional road,BE236,Stekene,321,both,70,2,yes,21270,4.06487,51.22218,,,,,,,,,,,1,0,3,1,0,0,5,0,2
+BE-M8465-2021,N403,regional road,BE236,Stekene,364,both,70,2,yes,19206,4.06779,51.2196,,,,,,,,,,,0,3,1,2,0,4,4,3,4
+BE-M8600-2021,N403,regional road,BE236,Sint-Niklaas,601,both,50,2,yes,19675,4.11577,51.17544,,,,,,,,,,,2,0,2,1,2,5,4,5,5
+BE-M8996-2021,N403,regional road,BE236,Stekene,132,both,70,1,yes,22692,4.06078,51.22983,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M3084-2021,N407,regional road,BE236,Lokeren,532,both,50,1,yes,16108,3.95927,51.08654,,,,,,,,,,,2,2,0,2,0,1,0,0,3
+BE-M4859-2021,N407,regional road,BE236,Lokeren,1478,both,70,2,yes,14065,3.96699,51.09336,,,,,,,,,,,1,5,1,0,5,3,4,3,2
+BE-M6840-2021,N407,regional road,BE236,Lokeren,302,both,50,2,yes,14080,3.95332,51.08392,,,,,,,,,,,0,1,0,1,1,2,1,0,0
+BE-M7055-2021,N407,regional road,BE236,Lokeren,859,both,70,2,yes,11655,3.94828,51.08041,,,,,,,,,,,0,1,2,1,2,0,0,0,1
+BE-M796-2021,N407,regional road,BE236,Lokeren,102,both,50,2,yes,14080,3.95618,51.08502,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1015-2021,N41,regional road,BE236,Temse,327,both,70,2,yes,23129,4.1433,51.11567,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M1746-2021,N41,regional road,BE236,Temse,1700,both,70,2,yes,31158,4.145,51.125,,,,,,,,,,,8,1,5,1,3,0,2,1,1
+BE-M1813-2021,N41,regional road,BE236,Sint-Niklaas,239,both,70,1,yes,20221,4.14398,51.13589,,,,,,,,,,,0,2,1,1,5,1,1,1,2
+BE-M4826-2021,N41,regional road,BE236,Sint-Niklaas,1742,both,70,1,yes,13158,4.10976,51.15613,,,,,,,,,,,3,2,2,2,0,1,5,2,2
+BE-M5489-2021,N41,regional road,BE236,Sint-Niklaas,1024,both,70,1,yes,11703,4.12339,51.14857,,,,,,,,,,,0,0,0,0,0,1,0,0,2
+BE-M6432-2021,N41,regional road,BE236,Sint-Niklaas,1153,both,90,1,yes,14684,4.13786,51.14135,,,,,,,,,,,0,1,1,0,1,0,1,2,0
+BE-M7142-2021,N41,regional road,BE236,Sint-Niklaas,217,both,120,2,yes,13831,4.13086,51.14489,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M7742-2021,N41,regional road,BE236,Sint-Niklaas,302,both,70,1,yes,27455,4.145,51.13337,,,,,,,,,,,1,0,0,0,0,0,2,2,0
+BE-M8149-2021,N41,regional road,BE236,Temse,220,both,70,2,yes,24332,4.1429,51.11294,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M8387-2021,N41,regional road,BE236,Temse,1264,both,70,2,yes,33481,4.14356,51.10665,,,,,,,,,,,2,3,4,4,1,4,3,2,2
+BE-M1877-2021,N419,regional road,BE236,Temse,1162,both,70,2,yes,8977,4.27401,51.13178,,,,,,,,,,,4,1,2,0,1,2,0,1,1
+BE-M2869-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1547,both,50,2,yes,10278,4.30086,51.15572,,,,,,,,,,,5,2,4,3,3,4,4,3,2
+BE-M3386-2021,N419,regional road,BE236,Temse,1692,both,70,2,yes,9986,4.25584,51.12982,,,,,,,,,,,5,3,2,0,7,5,6,2,5
+BE-M3467-2021,N419,regional road,BE236,Temse,239,both,50,2,yes,14944,4.22794,51.12891,,,,,,,,,,,2,0,1,1,0,0,0,0,1
+BE-M4070-2021,N419,regional road,BE236,Temse,50,both,50,1,yes,13924,4.22088,51.12892,,,,,,,,,,,0,0,2,1,1,0,0,0,0
+BE-M4102-2021,N419,regional road,BE236,Temse,242,both,50,1,yes,12354,4.21892,51.12858,,,,,,,,,,,3,1,1,1,1,2,1,1,1
+BE-M4491-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,163,both,50,1,yes,9622,4.29849,51.14798,,,,,,,,,,,0,1,0,0,0,0,0,1,0
+BE-M5515-2021,N419,regional road,BE236,Temse,973,both,50,2,yes,12829,4.23701,51.12869,,,,,,,,,,,1,4,4,2,1,2,3,5,2
+BE-M5618-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,623,both,50,1,yes,16610,4.31402,51.17305,,,,,,,,,,,3,1,0,0,0,2,1,2,0
+BE-M6077-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,43,both,50,1,yes,16903,4.31564,51.17598,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M7838-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1089,both,50,2,yes,11628,4.30966,51.16617,,,,,,,,,,,6,14,5,5,2,3,9,3,6
+BE-M806-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1405,both,70,2,yes,16845,4.31877,51.1823,,,,,,,,,,,1,4,3,2,1,3,0,1,3
+BE-M9153-2021,N419,regional road,BE236,Temse,202,both,50,2,yes,10184,4.26838,51.13008,,,,,,,,,,,0,0,0,0,0,1,0,3,0
+BE-M916-2021,N419,regional road,BE236,Temse,320,both,50,1,yes,21525,4.22391,51.12901,,,,,,,,,,,1,2,2,0,0,1,0,0,0
+BE-M99-2021,N419,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,555,both,30,1,yes,8842,4.29752,51.14547,,,,,,,,,,,3,2,2,0,2,6,1,1,0
+BE-M5121-2021,N446,regional road,BE236,Waasmunster,303,both,70,2,yes,14912,4.07624,51.13451,,,,,,,,,,,0,0,1,0,0,0,0,2,1
+BE-M2893-2021,N450,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,44,both,50,2,yes,13330,4.27353,51.22962,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5415-2021,N450,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,126,both,50,1,yes,17558,4.27046,51.24133,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M6809-2021,N450,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,331,both,50,2,yes,10075,4.2787,51.22093,,,,,,,,,,,3,1,1,0,1,0,1,2,2
+BE-M7633-2021,N450,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,616,both,50,2,yes,14128,4.2756,51.22715,,,,,,,,,,,1,0,3,2,4,2,3,1,2
+BE-M7895-2021,N450,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,302,both,50,2,yes,14385,4.27863,51.22392,,,,,,,,,,,1,0,0,0,1,2,2,1,4
+BE-M8164-2021,N450,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1001,both,70,1,yes,16949,4.26972,51.23634,,,,,,,,,,,0,4,3,1,1,1,3,0,0
+BE-M1068-2021,N451,regional road,BE236,Sint-Niklaas,1269,both,70,2,yes,10940,4.18844,51.20177,,,,,,,,,,,1,0,1,0,0,3,0,0,0
+BE-M1601-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,204,both,50,2,yes,9339,4.18809,51.26041,,,,,,,,,,,1,0,0,1,0,0,0,0,0
+BE-M2106-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,153,both,50,1,yes,23859,4.19017,51.23872,,,,,,,,,,,0,0,0,1,1,1,2,0,1
+BE-M3039-2021,N451,regional road,BE236,Sint-Niklaas,686,both,70,2,yes,11035,4.16874,51.18991,,,,,,,,,,,0,1,0,0,1,1,0,0,0
+BE-M3304-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,462,both,50,2,yes,11680,4.1962,51.2161,,,,,,,,,,,0,0,0,1,2,0,0,0,1
+BE-M3346-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,279,both,70,2,yes,8815,4.18131,51.28502,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3358-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1069,both,70,2,yes,20494,4.19045,51.2311,,,,,,,,,,,0,0,1,1,0,1,2,1,5
+BE-M3811-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,461,both,50,2,yes,12784,4.1886,51.25718,,,,,,,,,,,0,0,0,0,1,1,0,2,0
+BE-M4481-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1370,both,70,2,yes,8315,4.18421,51.27475,,,,,,,,,,,1,1,1,1,0,0,0,1,0
+BE-M5711-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,473,both,70,2,yes,16840,4.18974,51.24803,,,,,,,,,,,0,0,0,0,0,0,2,2,2
+BE-M6004-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,920,both,70,2,yes,8563,4.18686,51.2653,,,,,,,,,,,0,1,1,2,0,2,1,2,1
+BE-M6031-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,632,both,70,2,yes,15131,4.18955,51.25287,,,,,,,,,,,2,0,1,1,0,0,0,0,0
+BE-M6128-2021,N451,regional road,BE236,Sint-Niklaas,287,both,50,1,yes,12664,4.15181,51.17484,,,,,,,,,,,4,1,2,2,2,0,3,4,2
+BE-M6424-2021,N451,regional road,BE236,Sint-Niklaas,574,both,50,2,yes,12026,4.15428,51.17828,,,,,,,,,,,1,0,2,2,2,1,0,3,1
+BE-M7024-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,512,both,50,2,yes,17948,4.19258,51.22432,,,,,,,,,,,2,2,1,1,1,0,0,0,2
+BE-M7145-2021,N451,regional road,BE236,Sint-Niklaas,352,both,30,1,yes,10945,4.17506,51.19333,,,,,,,,,,,0,0,0,1,0,1,0,1,1
+BE-M7431-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,223,both,50,1,yes,28137,4.1902,51.23682,,,,,,,,,,,3,1,0,0,0,0,0,3,1
+BE-M8125-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,267,both,70,2,yes,24279,4.18988,51.2448,,,,,,,,,,,0,0,1,0,1,0,0,2,0
+BE-M8143-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,653,both,50,2,yes,23973,4.19002,51.24132,,,,,,,,,,,2,1,0,0,2,3,0,0,0
+BE-M8153-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,319,both,70,2,yes,8305,4.18198,51.28274,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8547-2021,N451,regional road,BE236,Sint-Niklaas,157,both,30,1,yes,10981,4.17275,51.19224,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M8782-2021,N451,regional road,BE236,Sint-Niklaas,1052,both,70,2,yes,11087,4.16109,51.18419,,,,,,,,,,,1,2,0,1,4,1,0,0,1
+BE-M8869-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,325,both,50,2,yes,13187,4.19416,51.22068,,,,,,,,,,,0,1,3,2,0,3,0,0,1
+BE-M9107-2021,N451,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1013,both,70,2,yes,11124,4.19378,51.20972,,,,,,,,,,,0,3,0,0,1,0,1,0,2
+BE-M1052-2021,N47,regional road,BE236,Lokeren,146,both,70,2,yes,25873,4.02004,51.08969,,,,,,,,,,,0,0,0,0,0,0,1,0,1
+BE-M1616-2021,N47,regional road,BE236,Lokeren,162,both,70,2,yes,27527,4.02168,51.08883,,,,,,,,,,,1,0,1,0,0,2,0,0,2
+BE-M1624-2021,N47,regional road,BE236,Lokeren,1226,both,70,2,yes,13902,3.97116,51.10427,,,,,,,,,,,2,3,0,0,0,7,7,5,1
+BE-M1734-2021,N47,regional road,BE236,Lokeren,733,both,70,2,yes,13334,4.00147,51.09771,,,,,,,,,,,3,1,2,1,1,4,4,3,0
+BE-M4096-2021,N47,regional road,BE236,Lokeren,182,both,70,4,yes,9094,3.97376,51.0971,,,,,,,,,,,1,0,0,3,1,0,1,1,0
+BE-M4173-2021,N47,regional road,BE236,Lokeren,319,both,70,2,yes,30112,4.00983,51.09576,,,,,,,,,,,2,5,7,5,5,7,13,10,14
+BE-M6494-2021,N47,regional road,BE236,Lokeren,207,both,70,2,yes,35498,4.0189,51.09044,,,,,,,,,,,1,1,4,0,1,4,2,2,0
+BE-M7503-2021,N47,regional road,BE236,Lokeren,124,both,120,2,yes,31442,4.0178,51.0912,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M7513-2021,N47,regional road,BE236,Lokeren,767,both,70,1,yes,10710,3.99132,51.09564,,,,,,,,,,,1,0,0,0,2,1,5,2,3
+BE-M7610-2021,N47,regional road,BE236,Lokeren,141,both,50,2,yes,29846,4.00748,51.09685,,,,,,,,,,,2,1,1,2,1,1,3,5,1
+BE-M8134-2021,N47,regional road,BE236,Lokeren,97,both,70,1,yes,8702,3.98559,51.09415,,,,,,,,,,,1,1,1,2,0,3,0,1,0
+BE-M8559-2021,N47,regional road,BE236,Lokeren,989,both,70,2,yes,8616,3.98004,51.09371,,,,,,,,,,,0,0,0,0,2,0,0,0,0
+BE-M8566-2021,N47,regional road,BE236,Lokeren,283,both,120,2,yes,30721,4.01634,51.09219,,,,,,,,,,,2,1,0,0,2,4,1,2,1
+BE-M9008-2021,N47,regional road,BE236,Lokeren,264,both,70,2,yes,30112,4.013,51.09415,,,,,,,,,,,0,1,4,2,3,1,1,1,10
+BE-M3085-2021,N473,regional road,BE236,Lokeren,74,both,50,1,yes,16788,4.00664,51.09739,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4801-2021,N473,regional road,BE236,Lokeren,777,both,50,2,yes,15124,4.00451,51.10533,,,,,,,,,,,2,6,2,5,5,2,9,6,4
+BE-M7051-2021,N473,regional road,BE236,Lokeren,558,both,50,2,yes,10075,4.01383,51.11305,,,,,,,,,,,0,0,0,0,0,0,0,2,0
+BE-M7654-2021,N473,regional road,BE236,Lokeren,743,both,70,2,yes,16748,4.00466,51.10084,,,,,,,,,,,2,5,2,2,6,2,3,1,3
+BE-M8356-2021,N473,regional road,BE236,Lokeren,398,both,50,2,yes,10831,4.01065,51.10892,,,,,,,,,,,0,0,1,1,0,1,0,0,1
+BE-M1354-2021,N485,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,521,both,70,1,yes,8574,4.23595,51.17505,,,,,,,,,,,0,0,1,0,0,1,0,2,0
+BE-M1629-2021,N485,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,529,both,50,2,yes,10034,4.23842,51.20091,,,,,,,,,,,1,0,4,2,1,3,3,0,0
+BE-M2963-2021,N485,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,366,both,50,1,yes,8761,4.23408,51.17801,,,,,,,,,,,0,1,0,0,1,0,1,0,0
+BE-M6987-2021,N485,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,672,both,70,1,yes,8310,4.2385,51.17002,,,,,,,,,,,0,0,1,0,0,0,0,1,0
+BE-M7135-2021,N485,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,385,both,50,2,yes,11478,4.24083,51.20406,,,,,,,,,,,0,3,0,1,0,1,1,1,0
+BE-M8066-2021,N485,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,478,both,30,1,yes,10443,4.23473,51.18022,,,,,,,,,,,2,2,0,0,1,0,0,0,0
+BE-M1181-2021,N70,regional road,BE236,Sint-Niklaas,198,both,50,1,yes,18796,4.14111,51.15238,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M127-2021,N70,regional road,BE236,Lokeren,413,both,70,1,yes,19903,3.96585,51.11028,,,,,,,,,,,1,2,1,0,2,2,2,2,1
+BE-M1530-2021,N70,regional road,BE236,Lokeren,1432,both,70,3,yes,14156,4.0032,51.11438,,,,,,,,,,,1,0,2,0,0,3,2,4,1
+BE-M1652-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,434,both,50,2,yes,30002,4.24683,51.20843,,,,,,,,,,,2,5,4,0,1,1,2,1,2
+BE-M1690-2021,N70,regional road,BE236,Sint-Niklaas,814,both,70,4,yes,10798,4.18766,51.17489,,,,,,,,,,,2,4,3,1,0,1,3,4,7
+BE-M1724-2021,N70,regional road,BE236,Lokeren,156,both,70,1,yes,14393,3.96194,51.11132,,,,,,,,,,,0,1,1,1,1,1,0,1,0
+BE-M1816-2021,N70,regional road,BE236,Lokeren,610,both,70,1,yes,10376,4.01547,51.11712,,,,,,,,,,,0,2,2,1,0,0,3,0,1
+BE-M1840-2021,N70,regional road,BE236,Lokeren,323,both,50,1,yes,17244,3.99057,51.11308,,,,,,,,,,,0,0,0,1,0,1,0,1,0
+BE-M2002-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,320,both,50,2,yes,25633,4.24258,51.20639,,,,,,,,,,,1,1,0,0,0,0,0,1,1
+BE-M2073-2021,N70,regional road,BE236,Sint-Niklaas,524,both,70,3,yes,15147,4.17108,51.16487,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M2280-2021,N70,regional road,BE236,Sint-Niklaas,107,both,50,1,yes,16762,4.15416,51.15574,,,,,,,,,,,0,0,0,0,0,1,0,1,1
+BE-M2367-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,239,both,50,2,yes,48258,4.27959,51.2197,,,,,,,,,,,3,2,1,0,3,1,0,1,1
+BE-M2370-2021,N70,regional road,BE236,Sint-Niklaas,467,both,50,3,yes,22196,4.157,51.15686,,,,,,,,,,,1,1,4,2,0,1,1,3,2
+BE-M2709-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1326,both,70,1,yes,11745,4.22658,51.1988,,,,,,,,,,,0,1,1,0,0,3,3,1,1
+BE-M2748-2021,N70,regional road,BE236,Sint-Niklaas,240,both,50,4,yes,21730,4.16392,51.1605,,,,,,,,,,,1,1,2,3,0,4,1,5,3
+BE-M2786-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,447,both,50,1,yes,31219,4.25454,51.21228,,,,,,,,,,,6,8,8,5,3,3,3,4,4
+BE-M2850-2021,N70,regional road,BE236,Sint-Niklaas,204,both,50,1,yes,22647,4.14892,51.1541,,,,,,,,,,,0,0,1,1,0,0,2,1,0
+BE-M293-2021,N70,regional road,BE236,Sint-Niklaas,173,both,70,4,yes,21863,4.16604,51.16182,,,,,,,,,,,2,0,2,2,1,3,4,1,1
+BE-M2998-2021,N70,regional road,BE236,Sint-Niklaas,620,both,70,1,yes,15222,4.12833,51.14962,,,,,,,,,,,0,1,3,1,0,2,0,3,4
+BE-M3077-2021,N70,regional road,BE236,Lokeren,1282,both,70,1,yes,12601,3.95352,51.11451,,,,,,,,,,,3,0,2,0,1,5,4,4,1
+BE-M3245-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,853,both,50,2,yes,16940,4.29985,51.22067,,,,,,,,,,,2,3,2,1,0,3,1,3,1
+BE-M3297-2021,N70,regional road,BE236,Lokeren,216,both,50,1,yes,19228,3.98449,51.1115,,,,,,,,,,,0,1,2,0,0,1,1,2,0
+BE-M337-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,492,both,50,1,yes,17105,4.28993,51.22044,,,,,,,,,,,2,2,2,0,0,1,1,2,1
+BE-M3440-2021,N70,regional road,BE236,Lokeren,132,both,50,1,yes,18456,3.98655,51.11233,,,,,,,,,,,1,1,1,1,0,0,2,0,2
+BE-M3628-2021,N70,regional road,BE236,Sint-Niklaas,113,both,70,,yes,12850,4.19286,51.1781,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M369-2021,N70,regional road,BE236,Sint-Niklaas,167,both,70,2,yes,13387,4.16766,51.1628,,,,,,,,,,,0,1,1,1,1,0,1,0,1
+BE-M3815-2021,N70,regional road,BE236,Sint-Niklaas,193,both,70,1,yes,15814,4.12056,51.14786,,,,,,,,,,,2,1,2,0,1,0,1,0,4
+BE-M3860-2021,N70,regional road,BE236,Sint-Niklaas,664,both,70,1,yes,17752,4.07358,51.14013,,,,,,,,,,,1,0,1,0,0,2,1,0,2
+BE-M393-2021,N70,regional road,BE236,Sint-Niklaas,50,both,50,1,yes,19042,4.15338,51.15545,,,,,,,,,,,0,0,0,0,0,1,0,0,2
+BE-M3956-2021,N70,regional road,BE236,Sint-Niklaas,51,both,120,2,yes,11004,4.19179,51.17747,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M4305-2021,N70,regional road,BE236,Sint-Niklaas,558,both,70,1,yes,12729,4.19508,51.18039,,,,,,,,,,,1,1,3,1,3,1,0,1,0
+BE-M4797-2021,N70,regional road,BE236,Sint-Niklaas,102,both,70,1,yes,22490,4.07827,51.14199,,,,,,,,,,,0,0,0,0,0,0,0,3,1
+BE-M4928-2021,N70,regional road,BE236,Lokeren,151,both,70,1,yes,16265,3.96984,51.10968,,,,,,,,,,,1,0,0,0,1,1,0,0,0
+BE-M5492-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,593,both,50,1,yes,25385,4.23735,51.20391,,,,,,,,,,,3,1,0,0,1,1,2,2,0
+BE-M5493-2021,N70,regional road,BE236,Sint-Niklaas,84,both,70,1,yes,16630,4.08348,51.14286,,,,,,,,,,,0,0,0,0,0,0,0,1,1
+BE-M5595-2021,N70,regional road,BE236,Sint-Niklaas,42,both,70,1,yes,22501,4.07938,51.14235,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M5691-2021,N70,regional road,BE236,Sint-Niklaas,272,both,50,3,yes,22937,4.16107,51.15886,,,,,,,,,,,3,3,1,5,3,1,0,0,2
+BE-M5814-2021,N70,regional road,BE236,Sint-Niklaas,1315,both,70,1,yes,11436,4.2024,51.18759,,,,,,,,,,,0,1,1,0,0,0,3,0,5
+BE-M6568-2021,N70,regional road,BE236,Sint-Niklaas,916,both,70,4,yes,15056,4.17841,51.1693,,,,,,,,,,,1,1,3,0,2,6,4,2,3
+BE-M6593-2021,N70,regional road,BE236,Sint-Niklaas,171,both,70,1,yes,15000,4.12313,51.14844,,,,,,,,,,,1,1,0,1,0,1,0,1,1
+BE-M6915-2021,N70,regional road,BE236,Sint-Niklaas,234,both,50,1,yes,22634,4.15172,51.15489,,,,,,,,,,,0,1,0,2,0,1,4,3,1
+BE-M7004-2021,N70,regional road,BE236,Sint-Niklaas,496,both,70,1,yes,19189,4.09233,51.14302,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M7007-2021,N70,regional road,BE236,Sint-Niklaas,342,both,50,1,yes,18758,4.14489,51.15319,,,,,,,,,,,0,1,0,0,0,0,1,3,3
+BE-M7085-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,817,both,70,1,yes,11436,4.21365,51.19341,,,,,,,,,,,2,2,1,0,1,1,2,0,0
+BE-M7354-2021,N70,regional road,BE236,Sint-Niklaas,226,both,70,1,yes,15829,4.08139,51.14274,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7966-2021,N70,regional road,BE236,Sint-Niklaas,470,both,70,1,yes,16667,4.08706,51.14281,,,,,,,,,,,1,0,0,0,0,1,1,0,1
+BE-M8026-2021,N70,regional road,BE236,Lokeren,967,both,70,3,yes,8459,3.93797,51.11306,,,,,,,,,,,1,1,1,1,0,0,0,0,1
+BE-M8064-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,315,both,50,1,yes,28231,4.25044,51.21034,,,,,,,,,,,2,7,4,0,1,0,2,1,3
+BE-M819-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,451,both,50,2,yes,17105,4.28397,51.22005,,,,,,,,,,,4,1,1,2,2,1,1,0,0
+BE-M8236-2021,N70,regional road,BE236,Sint-Niklaas,1632,both,70,1,yes,15810,4.10698,51.14522,,,,,,,,,,,0,0,1,0,1,1,1,2,0
+BE-M8268-2021,N70,regional road,BE236,Lokeren,510,both,70,3,yes,8459,3.92757,51.11128,,,,,,,,,,,0,0,1,1,0,0,0,0,1
+BE-M8599-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,854,both,50,1,yes,31426,4.26304,51.21495,,,,,,,,,,,2,2,0,1,1,2,3,5,6
+BE-M891-2021,N70,regional road,BE236,Sint-Niklaas,404,both,50,1,yes,19782,4.13615,51.15133,,,,,,,,,,,2,1,1,1,1,0,1,2,0
+BE-M8913-2021,N70,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,767,both,50,1,yes,49303,4.2731,51.21829,,,,,,,,,,,0,4,5,0,5,3,0,6,6
+BE-M9039-2021,N70,regional road,BE236,Lokeren,919,both,70,1,yes,16938,3.97707,51.10979,,,,,,,,,,,4,5,5,1,2,3,2,4,4
+BE-M1908-2021,R2,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,315,both,100,2,yes,22807,4.26013,51.25125,,,,,,,,,,,1,0,0,0,1,0,0,0,0
+BE-M5972-2021,R2,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1955,both,50,1,yes,13218,4.2489,51.24403,,,,,,,,,,,0,2,0,0,0,0,0,0,1
+BE-M823-2021,R2,regional road,BE236,Beveren-Kruibeke-Zwijndrecht,1487,both,50,3,yes,24321,4.29013,51.287,,,,,,,,,,,1,1,2,0,0,0,0,1,0
+BE-V1510001516,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,436,one,100,2,yes,,4.26062,51.25229,"observed, calculated by the source",12000,12364,13150,10641,11136,12489,12817,10164,2262,0,0,0,0,0,0,0,0,0
+BE-V1513004412,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,2218,one,100,2,yes,,4.27236,51.26379,"observed, calculated by the source",15663,16267,16695,13352,14391,15213,15576,16448,17992,7,3,5,3,1,2,4,2,1
+BE-V1516003560,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,814,one,120,3,yes,,4.25436,51.2481,"observed, calculated by the source",14355,14895,16174,13749,14128,15215,15698,12132,9533,0,0,1,0,1,0,1,0,0
+BE-V2228004411,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,2646,one,120,2,yes,,4.29291,51.29145,"observed, calculated by the source",13553,14546,14907,12530,13661,14689,14571,13701,12820,0,0,2,0,0,1,1,6,1
+BE-V357001511,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,652,one,100,3,yes,,4.25621,51.24828,"observed, calculated by the source",15984,16419,17798,14630,15618,16319,17269,16626,17138,1,0,1,0,0,0,0,1,0
+BE-V4172001510,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,2549,one,100,2,yes,,4.27254,51.26568,"observed, calculated by the source",14306,14835,15539,12732,13504,14693,14821,,,2,1,1,1,0,1,2,2,0
+BE-V4411004172,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,1127,one,100,2,yes,,4.28256,51.27837,"observed, calculated by the source",9503,10275,10658,8222,8903,9572,10414,7344,5511,0,1,0,0,0,0,0,0,2
+BE-V4412004169,R2,motorway,BE236,Beveren-Kruibeke-Zwijndrecht,1574,one,100,2,yes,,4.28263,51.2768,"observed, calculated by the source",10117,11340,11240,8085,8976,10100,10807,10956,11539,1,1,3,1,0,0,0,0,2
+BE-M1245-2021,R42,regional road,BE236,Sint-Niklaas,108,both,50,1,yes,14034,4.13856,51.16957,,,,,,,,,,,0,0,0,0,0,1,2,1,1
+BE-M2636-2021,R42,regional road,BE236,Sint-Niklaas,435,both,50,2,yes,9960,4.1303,51.1667,,,,,,,,,,,6,1,0,0,0,1,4,0,1
+BE-M3038-2021,R42,regional road,BE236,Sint-Niklaas,105,both,50,1,yes,15790,4.14975,51.1732,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M3101-2021,R42,regional road,BE236,Sint-Niklaas,211,both,50,2,yes,17119,4.15275,51.17397,,,,,,,,,,,0,0,0,0,2,2,0,0,1
+BE-M3130-2021,R42,regional road,BE236,Sint-Niklaas,772,both,120,2,yes,11484,4.16379,51.1678,,,,,,,,,,,5,2,2,0,1,1,1,2,4
+BE-M3460-2021,R42,regional road,BE236,Sint-Niklaas,205,both,50,1,yes,15421,4.14088,51.17031,,,,,,,,,,,4,1,2,2,2,0,1,1,3
+BE-M3678-2021,R42,regional road,BE236,Sint-Niklaas,286,both,30,2,yes,13822,4.13668,51.16895,,,,,,,,,,,1,0,0,5,1,2,2,3,4
+BE-M4357-2021,R42,regional road,BE236,Sint-Niklaas,296,both,50,2,yes,11295,4.16724,51.16497,,,,,,,,,,,0,0,1,1,0,1,0,2,3
+BE-M5293-2021,R42,regional road,BE236,Sint-Niklaas,149,both,30,2,yes,13822,4.13409,51.16806,,,,,,,,,,,5,3,6,2,1,2,0,0,0
+BE-M5617-2021,R42,regional road,BE236,Sint-Niklaas,78,both,50,2,yes,15937,4.15096,51.17351,,,,,,,,,,,3,2,0,0,0,1,0,0,0
+BE-M627-2021,R42,regional road,BE236,Sint-Niklaas,626,both,50,2,yes,15421,4.14603,51.17198,,,,,,,,,,,0,1,0,1,0,0,0,0,0
+BE-M7108-2021,R42,regional road,BE236,Sint-Niklaas,527,both,70,2,yes,16810,4.15764,51.17221,,,,,,,,,,,1,0,4,2,3,2,3,4,2
+BE-M8934-2021,R42,regional road,BE236,Sint-Niklaas,792,both,50,2,yes,10003,4.12266,51.16379,,,,,,,,,,,0,1,0,0,1,3,1,2,2
+BE-M9135-2021,R42,regional road,BE236,Sint-Niklaas,189,both,50,1,yes,10003,4.11638,51.16153,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-V12653001796,A1,motorway,BE241,Vilvoorde,6722,one,120,3,yes,,4.48176,50.94378,"observed, calculated by the source",56611,56717,57839,42142,47586,52400,52408,51442,51346,7,6,2,4,3,2,1,3,10
+BE-V1303001846,A1,motorway,BE241,Machelen,376,one,120,3,yes,,4.45511,50.91079,"observed, calculated by the source",47087,47857,48455,36433,40396,44657,44659,43600,42960,0,0,0,0,0,0,0,0,0
+BE-V1502001795,A1,motorway,BE241,Zemst,1649,one,120,3,yes,,4.47884,50.98577,"observed, calculated by the source",54934,55562,55582,41722,47470,53429,54984,54678,54909,0,1,0,0,1,1,0,1,0
+BE-V1795001805,A1,motorway,BE241,Zemst,959,one,120,3,yes,,4.48836,50.97525,"observed, calculated by the source",47820,48201,49226,36886,39068,45441,46588,46596,46230,1,1,0,0,0,0,1,0,0
+BE-V1796001802,A1,motorway,BE241,Zemst,970,one,120,3,yes,,4.48989,50.97599,"observed, calculated by the source",50887,51332,52395,37467,41961,47438,47305,46445,46345,0,0,1,0,0,0,0,0,0
+BE-V1802000760,A1,motorway,BE241,Zemst,2146,one,120,3,yes,,4.47928,50.98714,"observed, calculated by the source",57926,58818,60275,43470,49862,55648,55758,54679,54684,0,1,0,0,3,0,3,2,1
+BE-V1805006199,A1,motorway,BE241,Vilvoorde,6605,one,120,3,yes,,4.46937,50.93056,"observed, calculated by the source",53367,53375,54180,39465,44734,49854,50896,50810,50364,5,7,3,2,2,2,2,4,4
+BE-V1846012653,A1,motorway,BE241,Machelen,379,one,120,3,yes,,4.45752,50.91314,"observed, calculated by the source",50349,50957,51828,39289,43432,47607,47658,46635,46301,0,0,1,0,0,0,1,0,1
+BE-V2220005069,A1,motorway,BE241,Machelen,1160,one,90,4,yes,,4.44759,50.90761,"observed, calculated by the source",61603,62990,63975,48747,54605,61663,61963,59491,56940,5,1,1,1,3,6,3,5,4
+BE-V5073001303,A1,motorway,BE241,Machelen,1234,one,120,3,yes,,4.44731,50.90616,"observed, calculated by the source",54582,60483,61449,47597,56129,60532,59520,56676,55452,1,2,1,1,2,1,5,2,1
+BE-V6199002220,A1,motorway,BE241,Machelen,886,one,90,3,yes,,4.45684,50.91472,"observed, calculated by the source",43575,43730,44282,32860,35935,40936,41485,41025,39246,0,0,1,0,1,1,0,2,0
+BE-V1092002419,A10,motorway,BE241,Asse,5422,one,120,3,yes,,4.24062,50.8824,"observed, calculated by the source",64872,65022,66114,52190,60323,64397,64856,65822,66959,6,5,7,4,10,4,7,6,6
+BE-V1099001092,A10,motorway,BE241,Dilbeek,771,one,120,3,yes,,4.25424,50.88084,"observed, calculated by the source",59169,60638,62014,48904,57649,61238,61549,62437,63304,2,4,3,2,1,2,4,6,3
+BE-V2326004483,A10,motorway,BE241,Affligem,5973,one,120,3,yes,,4.08939,50.90275,"observed, calculated by the source",58897,58641,59775,46972,53517,56891,57406,58051,59317,1,3,4,3,5,14,3,12,9
+BE-V2329002331,A10,motorway,BE241,Affligem,585,one,120,3,yes,,4.11768,50.89251,"observed, calculated by the source",52233,52316,52903,42210,48381,51872,52137,53053,53687,0,1,0,0,0,0,0,0,1
+BE-V2331002424,A10,motorway,BE241,Affligem,3425,one,120,3,yes,,4.13228,50.88867,"observed, calculated by the source",59849,59951,60929,49554,55920,60416,60381,61670,62615,1,3,1,3,3,5,2,6,6
+BE-V2419002421,A10,motorway,BE241,Ternat,303,one,120,3,yes,,4.17048,50.8824,"observed, calculated by the source",57097,56552,57456,46633,51738,55683,56312,56513,57958,1,2,0,0,1,0,0,0,0
+BE-V2421002911,A10,motorway,BE241,Affligem,3421,one,120,3,yes,,4.13247,50.88944,"observed, calculated by the source",62504,61639,62730,50595,56756,60373,61741,61480,62984,3,4,8,4,6,1,6,5,4
+BE-V2426000894,A10,motorway,BE241,Dilbeek,5546,one,120,3,yes,,4.24027,50.88168,"observed, calculated by the source",62824,62876,63354,51528,58587,61702,63468,64348,65619,4,7,7,6,11,2,9,8,5
+BE-V2911002326,A10,motorway,BE241,Affligem,667,one,120,3,yes,,4.11772,50.89331,"observed, calculated by the source",54208,53922,55161,42896,49204,52130,53007,53269,54639,1,1,1,1,0,3,1,0,0
+BE-V3820005081,A10,motorway,BE241,Dilbeek,240,one,120,4,yes,,4.2832,50.87314,"observed, calculated by the source",30250,29272,29065,22388,27259,29334,29914,28274,29111,0,3,0,0,0,0,0,0,2
+BE-V4862002329,A10,motorway,BE241,Affligem,6053,one,120,3,yes,,4.08904,50.90199,"observed, calculated by the source",56764,57080,57971,46413,53010,56768,56907,57676,58455,15,9,13,3,5,4,3,3,1
+BE-V5080005466,A10,motorway,BE241,Dilbeek,338,one,70,5,yes,,4.28253,50.87246,"observed, calculated by the source",29936,28595,28792,21332,26252,27065,28378,28854,29051,0,1,0,0,1,1,0,0,0
+BE-V5083001099,A10,motorway,BE241,Dilbeek,688,one,120,4,yes,,4.26254,50.87944,"observed, calculated by the source",64644,65154,66466,52186,61207,65056,65405,66441,67538,3,3,5,1,3,3,7,8,1
+BE-V893005078,A10,motorway,BE241,Dilbeek,429,one,120,5,yes,,4.26462,50.87825,"observed, calculated by the source",61720,62714,62940,50870,58569,61595,63243,64424,65572,0,0,0,0,0,0,0,1,0
+BE-V894000893,A10,motorway,BE241,Dilbeek,566,one,100,4,yes,,4.25376,50.88013,"observed, calculated by the source",57243,59504,59470,48075,55856,58764,60157,61846,62893,0,0,0,0,1,0,1,1,1
+BE-V3391003444,A12,motorway,BE241,Meise,321,one,120,3,yes,,4.32454,50.94419,"observed, calculated by the source",23849,24299,23818,18977,21470,23896,25213,26652,27428,0,0,1,0,1,0,0,0,0
+BE-V3394003447,A12,motorway,BE241,Meise,210,one,120,3,yes,,4.31741,50.94892,"observed, calculated by the source",24279,24646,24428,19536,20889,23432,24541,23003,23984,0,0,0,1,0,0,0,0,0
+BE-V3444003761,A12,motorway,BE241,Meise,2799,one,120,3,yes,,4.31592,50.96226,"observed, calculated by the source",27411,27889,27416,21896,24801,27734,28987,30563,31319,1,2,2,1,0,1,2,3,5
+BE-V3447003448,A12,motorway,BE241,Meise,2368,one,120,3,yes,,4.32891,50.9392,"observed, calculated by the source",30472,30984,31039,25475,28161,30400,32780,31236,,2,1,5,1,5,2,4,3,2
+BE-V3448003531,A12,motorway,BE241,Meise,1536,one,120,3,yes,,4.33836,50.92268,"observed, calculated by the source",34075,34609,34779,28658,32283,32097,32710,31908,32965,2,2,5,0,3,4,1,4,2
+BE-V3532003391,A12,motorway,BE241,Meise,3052,one,120,3,yes,,4.33507,50.93017,"observed, calculated by the source",34013,34380,34233,27976,31664,34045,35902,37144,38420,1,3,3,2,2,1,6,2,4
+BE-V3570005784,A12,motorway,BE241,Grimbergen,261,one,120,4,yes,,4.34439,50.90579,"observed, calculated by the source",22454,23845,24505,20572,22462,23178,24309,22344,23734,0,0,0,0,0,0,1,0,0
+BE-V4918000388,A12,motorway,BE241,Londerzeel,2759,one,120,4,yes,,4.31593,51.00588,"observed, calculated by the source",27549,28003,27687,22207,24696,27293,28220,27400,28658,0,1,5,2,3,4,2,5,1
+BE-V5787000393,A12,motorway,BE241,Grimbergen,348,one,120,5,yes,,4.34539,50.90745,"observed, calculated by the source",26261,27359,27393,23070,26448,28144,28180,26370,26316,1,0,0,0,0,0,0,0,1
+BE-V8965003394,A12,motorway,BE241,Meise,5304,one,120,3,yes,,4.3151,50.97623,"observed, calculated by the source",28094,28407,28235,22614,24380,27485,28711,27349,28239,2,8,3,1,3,6,8,7,1
+BE-V8967004916,A12,motorway,BE241,Londerzeel,1470,one,120,3,yes,,4.31752,51.01428,"observed, calculated by the source",23331,24003,23482,18685,21251,22398,25092,25793,24748,1,2,1,1,0,2,0,1,0
+BE-V2494004881,A201,motorway,BE241,Machelen,1315,one,90,2,yes,,4.44972,50.88495,"observed, calculated by the source",16712,17954,16656,10716,11150,12409,13521,13699,15269,2,2,1,0,0,1,0,0,3
+BE-V5794002295,A201,motorway,BE241,Machelen,606,one,90,2,yes,,4.4451,50.88393,"observed, calculated by the source",14645,15098,14604,10128,10577,11561,11579,11581,11015,0,0,1,0,0,0,0,0,0
+BE-V2438002443,A3,motorway,BE241,Zaventem,817,one,90,3,yes,,4.51033,50.86898,"observed, calculated by the source",60279,60760,61044,45455,50398,54534,56671,58751,57602,0,2,0,0,2,0,0,0,0
+BE-V2439002442,A3,motorway,BE241,Zaventem,671,one,120,4,yes,,4.51048,50.86978,"observed, calculated by the source",57984,58443,58115,45430,48798,51344,52990,52756,53747,3,1,0,0,2,0,2,0,1
+BE-V2442003856,A3,motorway,BE241,Zaventem,1975,one,120,4,yes,,4.49163,50.86972,"observed, calculated by the source",69587,68715,68393,54232,58308,60570,63024,62495,63948,11,12,7,3,8,12,13,6,3
+BE-V2960002964,A3,motorway,BE241,Zaventem,247,one,120,3,yes,,4.44494,50.86412,"observed, calculated by the source",48439,41993,43598,35529,36304,41131,44125,43117,44309,0,0,0,0,0,0,1,0,0
+BE-V2961000630,A3,motorway,BE241,Kraainem,1496,one,120,3,yes,,4.45235,50.86504,"observed, calculated by the source",49841,44548,44796,35277,37660,42199,45359,42384,45954,7,2,3,5,1,2,3,4,1
+BE-V2964005811,A3,motorway,BE241,Zaventem,829,one,120,4,yes,,4.4347,50.86109,"observed, calculated by the source",51923,45459,47092,37787,39531,45170,48287,47164,48357,1,0,0,1,0,0,0,0,3
+BE-V3857002438,A3,motorway,BE241,Zaventem,1821,one,90,4,yes,,4.49084,50.86892,"observed, calculated by the source",74023,73670,73867,56318,62092,66125,69117,71187,69918,4,4,3,3,1,2,6,9,2
+BE-V5113002960,A3,motorway,BE241,Kraainem,1008,one,120,3,yes,,4.45175,50.86575,"observed, calculated by the source",52912,46919,48359,38496,41621,46746,49503,48149,49197,3,3,0,0,3,2,4,6,1
+BE-V630005110,A3,motorway,BE241,Zaventem,271,one,90,4,yes,,4.4618,50.86715,"observed, calculated by the source",53581,49899,50541,39286,43962,46966,50206,46785,50811,1,1,1,1,0,1,2,0,0
+BE-V6509002961,A3,motorway,BE241,Zaventem,554,one,120,4,yes,,4.4362,50.86068,"observed, calculated by the source",54227,50289,52190,40559,43561,51014,55543,52804,56780,0,0,0,1,1,0,0,0,1
+BE-V2299003388,A4,motorway,BE241,Overijse,4704,one,120,3,yes,,4.5004,50.7739,"observed, calculated by the source",50717,49946,50100,38675,40771,48015,48861,43602,44383,2,5,0,1,3,2,1,2,0
+BE-V2497002299,A4,motorway,BE241,Overijse,857,one,120,3,yes,,4.48315,50.79168,"observed, calculated by the source",48936,48338,48138,37256,35113,45733,46799,40251,44456,0,0,0,0,0,0,0,0,0
+BE-V2498002296,A4,motorway,BE241,Overijse,714,one,120,3,yes,,4.48238,50.793,"observed, calculated by the source",46628,46383,45788,36262,41788,44247,43556,39321,36687,0,0,0,0,0,1,1,0,0
+BE-V3388003767,A4,motorway,BE241,Overijse,581,one,120,3,yes,,4.52612,50.75396,"observed, calculated by the source",44868,43509,43561,33632,38220,41423,40392,35895,35459,0,3,0,0,0,1,0,0,1
+BE-V3389004919,A4,motorway,BE241,Hoeilaart,2459,one,120,4,yes,,4.50969,50.76253,"observed, calculated by the source",46548,46584,45748,38231,40659,43804,42844,39185,36168,2,2,2,1,0,0,0,0,2
+BE-V3767000287,A4,motorway,BE241,Overijse,1511,one,120,3,yes,,4.5386,50.74782,"observed, calculated by the source",48840,47677,47598,37079,42144,45439,44578,40428,40342,3,0,1,0,0,0,1,0,0
+BE-V4919002498,A4,motorway,BE241,Overijse,2525,one,120,3,yes,,4.49789,50.78151,"observed, calculated by the source",48904,48915,48141,38859,42928,46464,45569,41738,38420,3,3,5,2,0,1,1,4,3
+BE-V2564003258,A8,motorway,BE241,Halle,557,one,120,2,yes,,4.18315,50.71049,"observed, calculated by the source",17206,16867,18227,14034,15621,16403,16706,16393,17025,0,0,0,0,0,0,0,0,0
+BE-V3255005427,A8,motorway,BE241,Halle,2117,one,120,2,yes,,4.19144,50.71886,"observed, calculated by the source",19720,19579,19923,15688,17718,18286,19118,18867,18541,0,0,0,0,2,1,0,1,0
+BE-V3874002841,A8,motorway,BE241,Halle,1437,one,90,1,yes,,4.21435,50.72542,"observed, calculated by the source",20170,19304,19286,16462,18095,19073,19190,18716,18795,0,2,0,0,1,1,2,2,0
+BE-V5427003874,A8,motorway,BE241,Halle,364,one,120,2,yes,,4.20812,50.72508,"observed, calculated by the source",17134,17445,17472,13712,15507,16211,16651,16291,16260,1,0,0,0,0,0,1,0,1
+BE-V8831003877,A8,motorway,BE241,Halle,770,one,120,2,yes,,4.21422,50.72614,"observed, calculated by the source",20475,18926,19477,15420,17214,17982,18196,17735,18668,0,1,0,1,0,0,0,0,0
+BE-M1021-2021,N1,regional road,BE241,Zemst,251,both,70,2,yes,15803,4.45716,50.97684,,,,,,,,,,,0,5,0,0,0,2,0,0,0
+BE-M110-2021,N1,regional road,BE241,Vilvoorde,183,both,30,1,yes,17364,4.4321,50.9357,,,,,,,,,,,0,0,0,0,1,2,0,0,0
+BE-M1308-2021,N1,regional road,BE241,Zemst,71,both,50,2,yes,19581,4.45491,50.96226,,,,,,,,,,,0,0,1,1,1,0,0,0,0
+BE-M1361-2021,N1,regional road,BE241,Zemst,226,both,50,2,yes,18356,4.45572,50.96058,,,,,,,,,,,3,0,0,0,0,1,1,3,0
+BE-M141-2021,N1,regional road,BE241,Vilvoorde,204,both,50,2,yes,22580,4.42213,50.91579,,,,,,,,,,,0,0,1,0,0,1,0,1,0
+BE-M1662-2021,N1,regional road,BE241,Vilvoorde,111,both,30,2,yes,19966,4.42586,50.92673,,,,,,,,,,,0,0,0,1,2,0,1,0,2
+BE-M1703-2021,N1,regional road,BE241,Vilvoorde,121,both,50,1,yes,20245,4.4313,50.93458,,,,,,,,,,,0,0,0,2,1,0,1,1,0
+BE-M1855-2021,N1,regional road,BE241,Zemst,67,both,50,2,yes,18342,4.45474,50.96173,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M2047-2021,N1,regional road,BE241,Vilvoorde,463,both,70,1,yes,19400,4.44747,50.94864,,,,,,,,,,,1,0,0,1,1,0,0,2,0
+BE-M220-2021,N1,regional road,BE241,Vilvoorde,448,both,50,1,yes,21499,4.42911,50.93172,,,,,,,,,,,3,0,2,1,1,7,3,1,3
+BE-M2376-2021,N1,regional road,BE241,Zemst,661,both,50,1,yes,13842,4.47398,50.98864,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2451-2021,N1,regional road,BE241,Vilvoorde,88,both,50,1,yes,20382,4.43076,50.93388,,,,,,,,,,,0,0,0,1,1,1,0,0,0
+BE-M2572-2021,N1,regional road,BE241,Vilvoorde,155,both,50,2,yes,21653,4.42541,50.91907,,,,,,,,,,,1,3,1,0,1,3,0,2,1
+BE-M2766-2021,N1,regional road,BE241,Vilvoorde,207,both,70,1,yes,14558,4.4402,50.94316,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2923-2021,N1,regional road,BE241,Vilvoorde,133,both,50,2,yes,17164,4.42602,50.92565,,,,,,,,,,,0,2,0,1,0,0,1,2,1
+BE-M3286-2021,N1,regional road,BE241,Vilvoorde,135,both,50,2,yes,21588,4.42647,50.92014,,,,,,,,,,,0,1,1,0,0,2,0,1,1
+BE-M3411-2021,N1,regional road,BE241,Zemst,156,both,50,3,yes,15234,4.46398,50.98465,,,,,,,,,,,1,0,4,0,1,1,1,0,3
+BE-M357-2021,N1,regional road,BE241,Vilvoorde,131,both,30,1,yes,19981,4.42572,50.92764,,,,,,,,,,,2,0,1,4,2,0,1,0,1
+BE-M3834-2021,N1,regional road,BE241,Vilvoorde,226,both,50,2,yes,23018,4.41565,50.90929,,,,,,,,,,,0,0,0,1,0,1,0,0,0
+BE-M3933-2021,N1,regional road,BE241,Vilvoorde,269,both,50,2,yes,22620,4.42389,50.91755,,,,,,,,,,,1,0,0,1,3,1,2,1,2
+BE-M4293-2021,N1,regional road,BE241,Vilvoorde,185,both,70,1,yes,20738,4.4449,50.94639,,,,,,,,,,,0,0,0,0,0,1,0,0,1
+BE-M4381-2021,N1,regional road,BE241,Vilvoorde,389,both,50,1,yes,15984,4.43392,50.938,,,,,,,,,,,1,1,0,0,3,3,2,1,0
+BE-M4401-2021,N1,regional road,BE241,Zemst,1347,both,70,2,yes,15822,4.45484,50.97001,,,,,,,,,,,1,0,2,2,0,1,2,1,1
+BE-M4423-2021,N1,regional road,BE241,Zemst,740,both,70,3,yes,17934,4.4521,50.95375,,,,,,,,,,,1,0,1,0,1,0,0,0,1
+BE-M4446-2021,N1,regional road,BE241,Vilvoorde,406,both,70,1,yes,15519,4.4372,50.94131,,,,,,,,,,,0,4,1,0,0,2,0,1,3
+BE-M4461-2021,N1,regional road,BE241,Zemst,492,both,50,2,yes,14351,4.46791,50.98574,,,,,,,,,,,4,6,3,1,0,1,3,1,3
+BE-M5456-2021,N1,regional road,BE241,Zemst,514,both,50,2,yes,15313,4.46162,50.98219,,,,,,,,,,,1,1,2,0,0,0,0,0,2
+BE-M558-2021,N1,regional road,BE241,Vilvoorde,247,both,70,1,yes,14558,4.44262,50.94473,,,,,,,,,,,0,1,0,0,0,1,0,2,1
+BE-M5607-2021,N1,regional road,BE241,Vilvoorde,219,both,50,2,yes,17448,4.42728,50.9216,,,,,,,,,,,0,1,0,0,0,3,0,1,0
+BE-M5779-2021,N1,regional road,BE241,Zemst,210,both,50,2,yes,18784,4.45568,50.9635,,,,,,,,,,,2,0,0,0,0,0,0,0,1
+BE-M5825-2021,N1,regional road,BE241,Zemst,71,both,50,1,yes,18041,4.47466,50.99218,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5871-2021,N1,regional road,BE241,Vilvoorde,219,both,30,1,yes,21426,4.42701,50.92897,,,,,,,,,,,4,2,2,2,2,1,2,3,2
+BE-M5981-2021,N1,regional road,BE241,Vilvoorde,237,both,50,2,yes,17164,4.42668,50.9237,,,,,,,,,,,3,1,4,2,2,2,0,3,6
+BE-M6225-2021,N1,regional road,BE241,Zemst,449,both,70,3,yes,17934,4.45599,50.95846,,,,,,,,,,,0,1,2,0,2,0,0,0,0
+BE-M6623-2021,N1,regional road,BE241,Zemst,249,both,70,2,yes,15576,4.45912,50.97911,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8629-2021,N1,regional road,BE241,Vilvoorde,153,both,50,1,yes,15950,4.43506,50.93992,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M9013-2021,N1,regional road,BE241,Vilvoorde,695,both,50,2,yes,21494,4.41917,50.91283,,,,,,,,,,,0,3,0,0,0,2,0,0,4
+BE-M1056-2021,N2,regional road,BE241,Zaventem,451,both,70,3,yes,14853,4.46593,50.87118,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1312-2021,N2,regional road,BE241,Zaventem,231,both,70,3,yes,13053,4.48388,50.87316,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2405-2021,N2,regional road,BE241,Zaventem,87,both,70,3,yes,17774,4.49903,50.87638,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M2525-2021,N2,regional road,BE241,Zaventem,250,both,70,3,yes,19307,4.50052,50.87669,,,,,,,,,,,2,2,1,0,0,1,0,0,2
+BE-M3050-2021,N2,regional road,BE241,Zaventem,112,both,70,1,yes,14979,4.46271,50.87046,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M3412-2021,N2,regional road,BE241,Zaventem,443,both,70,3,yes,12526,4.47949,50.87228,,,,,,,,,,,1,0,0,0,0,2,0,0,0
+BE-M3774-2021,N2,regional road,BE241,Zaventem,117,both,50,2,yes,8666,4.43455,50.86408,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3977-2021,N2,regional road,BE241,Zaventem,221,both,50,2,yes,12608,4.45128,50.86798,,,,,,,,,,,0,0,1,2,1,1,0,1,0
+BE-M4185-2021,N2,regional road,BE241,Zaventem,334,both,50,2,yes,12230,4.4473,50.86712,,,,,,,,,,,2,1,3,0,0,0,0,0,1
+BE-M4427-2021,N2,regional road,BE241,Zaventem,269,both,50,2,yes,10718,4.43933,50.86528,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M4545-2021,N2,regional road,BE241,Zaventem,326,both,70,3,yes,15613,4.48772,50.87398,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4590-2021,N2,regional road,BE241,Zaventem,444,both,70,2,yes,18492,4.47226,50.87207,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M4644-2021,N2,regional road,BE241,Zaventem,324,both,50,2,yes,9942,4.44288,50.86614,,,,,,,,,,,0,0,0,0,0,0,6,0,0
+BE-M5257-2021,N2,regional road,BE241,Zaventem,110,both,50,2,yes,13450,4.43172,50.86337,,,,,,,,,,,0,1,1,0,0,0,0,0,0
+BE-M5454-2021,N2,regional road,BE241,Zaventem,55,both,70,3,yes,14853,4.46915,50.87196,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M6025-2021,N2,regional road,BE241,Zaventem,347,both,50,1,yes,18904,4.50414,50.87743,,,,,,,,,,,0,2,0,2,0,0,0,0,1
+BE-M620-2021,N2,regional road,BE241,Zaventem,364,both,70,3,yes,15706,4.46008,50.86989,,,,,,,,,,,0,0,0,0,1,0,0,0,2
+BE-M6459-2021,N2,regional road,BE241,Zaventem,307,both,70,3,yes,15706,4.45542,50.86888,,,,,,,,,,,0,2,2,2,0,1,0,0,0
+BE-M6565-2021,N2,regional road,BE241,Zaventem,121,both,50,2,yes,10680,4.43304,50.8637,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M7030-2021,N2,regional road,BE241,Zaventem,87,both,50,2,yes,13780,4.43041,50.86305,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M8004-2021,N2,regional road,BE241,Zaventem,584,both,70,1,yes,17785,4.4942,50.87532,,,,,,,,,,,2,0,1,0,0,0,0,0,0
+BE-M8639-2021,N2,regional road,BE241,Zaventem,988,both,50,2,yes,18340,4.51388,50.87993,,,,,,,,,,,3,5,1,4,1,1,1,0,0
+BE-M966-2021,N2,regional road,BE241,Zaventem,164,both,50,2,yes,8666,4.43644,50.86456,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M1371-2021,N202,regional road,BE241,Grimbergen,277,both,50,1,yes,8918,4.35913,50.90202,,,,,,,,,,,2,1,2,2,1,0,1,2,1
+BE-M20-2021,N202,regional road,BE241,Grimbergen,43,both,50,1,yes,18021,4.36756,50.91403,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M2190-2021,N202,regional road,BE241,Grimbergen,89,both,70,1,yes,17613,4.36828,50.91562,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2345-2021,N202,regional road,BE241,Grimbergen,99,both,50,1,yes,11089,4.36664,50.92809,,,,,,,,,,,0,0,0,0,0,0,1,1,0
+BE-M2562-2021,N202,regional road,BE241,Grimbergen,182,both,50,1,yes,10177,4.36199,50.90349,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M4482-2021,N202,regional road,BE241,Grimbergen,156,both,70,1,yes,18855,4.36805,50.91648,,,,,,,,,,,0,2,0,0,0,0,1,0,1
+BE-M4575-2021,N202,regional road,BE241,Grimbergen,297,both,50,2,yes,12279,4.36588,50.93013,,,,,,,,,,,0,0,0,0,0,1,3,1,1
+BE-M4652-2021,N202,regional road,BE241,Grimbergen,106,both,70,4,yes,15320,4.36565,50.92018,,,,,,,,,,,1,0,0,0,0,0,1,1,0
+BE-M4865-2021,N202,regional road,BE241,Grimbergen,804,both,50,2,yes,11018,4.36534,50.9246,,,,,,,,,,,2,1,2,0,1,2,0,3,2
+BE-M5165-2021,N202,regional road,BE241,Grimbergen,103,both,50,3,yes,12120,4.36366,50.93586,,,,,,,,,,,0,0,1,1,0,1,2,0,1
+BE-M5850-2021,N202,regional road,BE241,Grimbergen,88,both,50,2,yes,9045,4.36621,50.91113,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M6070-2021,N202,regional road,BE241,Grimbergen,119,both,50,1,yes,16576,4.36802,50.91475,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M610-2021,N202,regional road,BE241,Vilvoorde,545,both,50,1,yes,10418,4.36391,50.90598,,,,,,,,,,,1,0,5,0,0,1,1,1,1
+BE-M6444-2021,N202,regional road,BE241,Grimbergen,20,both,50,1,yes,10553,4.36511,50.90842,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M6556-2021,N202,regional road,BE241,Grimbergen,161,both,70,2,yes,15320,4.36607,50.91912,,,,,,,,,,,0,0,0,0,1,2,0,1,2
+BE-M694-2021,N202,regional road,BE241,Grimbergen,90,both,50,2,yes,9165,4.36647,50.91188,,,,,,,,,,,0,0,0,0,1,0,1,0,0
+BE-M7124-2021,N202,regional road,BE241,Grimbergen,209,both,50,1,yes,11707,4.36561,50.90947,,,,,,,,,,,0,1,1,0,0,1,0,1,0
+BE-M7520-2021,N202,regional road,BE241,Grimbergen,141,both,70,2,yes,13519,4.36523,50.92104,,,,,,,,,,,1,0,0,1,1,1,2,4,3
+BE-M8065-2021,N202,regional road,BE241,Grimbergen,158,both,50,2,yes,12262,4.36476,50.93212,,,,,,,,,,,0,1,0,0,0,0,0,0,1
+BE-M8783-2021,N202,regional road,BE241,Grimbergen,136,both,70,1,yes,12233,4.36699,50.91776,,,,,,,,,,,0,0,2,0,1,0,1,3,1
+BE-M8905-2021,N202,regional road,BE241,Grimbergen,186,both,50,1,yes,10791,4.367,50.91311,,,,,,,,,,,2,1,0,0,0,1,0,0,1
+BE-M8951-2021,N202,regional road,BE241,Grimbergen,338,both,50,2,yes,12120,4.36405,50.93397,,,,,,,,,,,1,2,1,0,0,1,0,2,1
+BE-M653-2021,N203,regional road,BE241,Halle,366,both,30,1,yes,11182,4.24758,50.73206,,,,,,,,,,,0,1,1,0,0,1,1,0,0
+BE-M3485-2021,N207,regional road,BE241,Liedekerke,184,both,50,2,yes,9996,4.08748,50.86896,,,,,,,,,,,0,1,0,1,2,0,0,1,1
+BE-M3882-2021,N207,regional road,BE241,Liedekerke,196,both,30,2,yes,12245,4.09482,50.88144,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8049-2021,N207,regional road,BE241,Liedekerke,73,both,30,1,yes,13682,4.09499,50.88296,,,,,,,,,,,0,1,1,0,0,0,0,0,0
+BE-M8855-2021,N207,regional road,BE241,Liedekerke,377,both,50,2,yes,11705,4.09671,50.87957,,,,,,,,,,,1,1,1,0,0,1,0,0,3
+BE-M9080-2021,N207,regional road,BE241,Liedekerke,379,both,50,2,yes,10930,4.09742,50.87684,,,,,,,,,,,0,0,1,2,1,1,1,0,0
+BE-M1023-2021,N208,regional road,BE241,Liedekerke,740,both,70,2,yes,16214,4.10185,50.88347,,,,,,,,,,,1,2,1,0,0,0,0,1,5
+BE-M1326-2021,N208,regional road,BE241,Affligem,187,both,70,2,yes,16997,4.11671,50.89175,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3209-2021,N208,regional road,BE241,Affligem,264,both,70,1,yes,11916,4.11524,50.88842,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6557-2021,N208,regional road,BE241,Ternat,1016,both,70,2,yes,15864,4.11148,50.88448,,,,,,,,,,,1,0,1,0,0,0,0,2,2
+BE-M6598-2021,N208,regional road,BE241,Affligem,115,both,70,1,yes,8896,4.11758,50.89294,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7271-2021,N208,regional road,BE241,Liedekerke,481,both,70,2,yes,11136,4.09234,50.88526,,,,,,,,,,,0,0,1,0,2,0,0,0,1
+BE-M6574-2021,N209,regional road,BE241,Vilvoorde,122,both,50,1,yes,13038,4.39049,50.91167,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8436-2021,N209,regional road,BE241,Vilvoorde,152,both,50,1,yes,13272,4.39076,50.91031,,,,,,,,,,,0,0,1,0,1,0,1,0,0
+BE-M1585-2021,N21,regional road,BE241,Kampenhout,128,both,70,1,yes,15987,4.56418,50.94325,,,,,,,,,,,1,0,0,0,0,1,0,0,0
+BE-M1732-2021,N21,regional road,BE241,Machelen,767,both,70,1,yes,19222,4.43874,50.90002,,,,,,,,,,,3,1,3,0,1,1,2,4,2
+BE-M1808-2021,N21,regional road,BE241,Kampenhout,35,both,50,1,yes,15938,4.55819,50.94095,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2481-2021,N21,regional road,BE241,Steenokkerzeel,1072,both,70,2,yes,19802,4.50987,50.92219,,,,,,,,,,,1,0,2,2,2,3,1,0,1
+BE-M2746-2021,N21,regional road,BE241,Steenokkerzeel,100,both,120,2,yes,19802,4.50302,50.91947,,,,,,,,,,,0,0,0,0,1,0,0,1,1
+BE-M2946-2021,N21,regional road,BE241,Kampenhout,1743,both,70,2,yes,15757,4.54718,50.93666,,,,,,,,,,,4,2,2,5,1,4,1,1,1
+BE-M305-2021,N21,regional road,BE241,Machelen,1224,both,70,4,yes,19786,4.44891,50.90681,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M3149-2021,N21,regional road,BE241,Machelen,125,both,50,5,yes,16968,4.43405,50.89711,,,,,,,,,,,1,1,2,3,2,1,0,0,0
+BE-M3202-2021,N21,regional road,BE241,Kampenhout,1489,both,70,2,yes,20783,4.52447,50.92786,,,,,,,,,,,3,2,2,4,3,3,9,1,1
+BE-M3796-2021,N21,regional road,BE241,Steenokkerzeel,263,both,70,2,yes,27884,4.46675,50.90912,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3870-2021,N21,regional road,BE241,Kampenhout,250,both,70,1,yes,14809,4.59174,50.95388,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M4053-2021,N21,regional road,BE241,Kampenhout,238,both,70,1,yes,20864,4.5354,50.93207,,,,,,,,,,,0,1,1,0,0,0,0,1,0
+BE-M4492-2021,N21,regional road,BE241,Kampenhout,555,both,70,1,yes,14809,4.58669,50.952,,,,,,,,,,,1,1,0,0,0,1,0,0,0
+BE-M4636-2021,N21,regional road,BE241,Steenokkerzeel,59,both,120,2,yes,27828,4.46306,50.90963,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5148-2021,N21,regional road,BE241,Kampenhout,1445,both,70,2,yes,14237,4.57368,50.94696,,,,,,,,,,,2,3,4,2,3,4,2,6,1
+BE-M5392-2021,N21,regional road,BE241,Steenokkerzeel,178,both,120,2,yes,20340,4.45996,50.91008,,,,,,,,,,,0,0,0,0,0,1,0,3,0
+BE-M6479-2021,N21,regional road,BE241,Steenokkerzeel,90,both,120,2,yes,20408,4.46153,50.90986,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M661-2021,N21,regional road,BE241,Machelen,38,both,120,2,yes,19282,4.44369,50.90443,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6909-2021,N21,regional road,BE241,Kampenhout,20,both,70,1,yes,9275,4.59234,50.95658,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7251-2021,N21,regional road,BE241,Steenokkerzeel,2010,both,70,2,yes,27368,4.49032,50.91454,,,,,,,,,,,3,6,5,3,7,2,3,5,6
+BE-M7331-2021,N21,regional road,BE241,Steenokkerzeel,791,both,70,4,yes,27845,4.4741,50.90914,,,,,,,,,,,1,0,0,0,1,1,2,1,1
+BE-M7508-2021,N21,regional road,BE241,Machelen,16,both,120,2,yes,20300,4.45807,50.91021,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7653-2021,N21,regional road,BE241,Kampenhout,457,both,70,1,yes,15816,4.59469,50.95758,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7959-2021,N21,regional road,BE241,Machelen,188,both,70,1,yes,19260,4.44209,50.90348,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M8083-2021,N21,regional road,BE241,Kampenhout,151,both,70,1,yes,14753,4.5833,50.95065,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8220-2021,N21,regional road,BE241,Machelen,59,both,50,2,yes,16250,4.4351,50.89758,,,,,,,,,,,0,0,2,0,2,0,3,0,1
+BE-M8941-2021,N21,regional road,BE241,Machelen,205,both,50,2,yes,17523,4.43253,50.89597,,,,,,,,,,,2,1,1,1,5,0,1,2,1
+BE-M8960-2021,N21,regional road,BE241,Kampenhout,450,both,70,2,yes,15951,4.56123,50.94211,,,,,,,,,,,0,0,0,0,0,0,0,1,1
+BE-M1114-2021,N211,regional road,BE241,Vilvoorde,229,both,50,2,yes,14438,4.43344,50.92592,,,,,,,,,,,0,0,0,1,0,0,0,2,0
+BE-M1145-2021,N211,regional road,BE241,Opwijk,140,both,50,2,yes,14780,4.22177,50.96356,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M1294-2021,N211,regional road,BE241,Meise,1766,both,70,2,yes,21759,4.28796,50.95182,,,,,,,,,,,1,1,1,0,0,2,1,1,4
+BE-M1683-2021,N211,regional road,BE241,Opwijk,210,both,50,2,yes,14163,4.2239,50.96317,,,,,,,,,,,0,0,1,0,0,1,0,0,0
+BE-M1955-2021,N211,regional road,BE241,Vilvoorde,305,both,30,1,yes,11816,4.43106,50.92502,,,,,,,,,,,1,2,1,2,0,0,2,4,2
+BE-M2115-2021,N211,regional road,BE241,Machelen,422,both,70,2,yes,23533,4.44612,50.91993,,,,,,,,,,,0,2,0,0,0,1,1,0,4
+BE-M2286-2021,N211,regional road,BE241,Opwijk,2161,both,70,2,yes,12594,4.18732,50.95596,,,,,,,,,,,0,3,3,1,0,0,2,1,1
+BE-M2293-2021,N211,regional road,BE241,Vilvoorde,214,both,30,1,yes,12241,4.42786,50.92581,,,,,,,,,,,0,1,0,1,0,2,0,0,0
+BE-M2339-2021,N211,regional road,BE241,Grimbergen,212,both,70,1,yes,11904,4.40159,50.92525,,,,,,,,,,,0,1,0,2,0,0,0,0,0
+BE-M2340-2021,N211,regional road,BE241,Merchtem,300,both,70,2,yes,23266,4.27048,50.95106,,,,,,,,,,,0,0,0,2,2,1,1,0,0
+BE-M2598-2021,N211,regional road,BE241,Grimbergen,900,both,70,2,yes,15449,4.39192,50.92653,,,,,,,,,,,2,2,6,2,0,0,0,1,1
+BE-M2695-2021,N211,regional road,BE241,Opwijk,144,both,50,2,yes,11184,4.20194,50.96053,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2846-2021,N211,regional road,BE241,Grimbergen,17,both,50,2,yes,16683,4.37193,50.93434,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M3051-2021,N211,regional road,BE241,Opwijk,645,both,50,1,yes,15791,4.21634,50.96301,,,,,,,,,,,0,0,1,1,0,0,2,0,2
+BE-M3115-2021,N211,regional road,BE241,Meise,55,both,70,2,yes,23944,4.31593,50.9483,,,,,,,,,,,0,0,0,0,0,2,1,0,3
+BE-M3193-2021,N211,regional road,BE241,Vilvoorde,153,both,50,2,yes,27692,4.41774,50.92463,,,,,,,,,,,0,0,0,0,0,2,0,4,2
+BE-M3280-2021,N211,regional road,BE241,Meise,599,both,70,2,yes,17734,4.3408,50.94121,,,,,,,,,,,0,0,3,0,1,1,4,2,1
+BE-M3495-2021,N211,regional road,BE241,Meise,120,both,70,2,yes,23901,4.32398,50.94539,,,,,,,,,,,1,0,0,0,0,0,0,1,0
+BE-M4186-2021,N211,regional road,BE241,Machelen,428,both,70,2,yes,23568,4.45701,50.91311,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M4223-2021,N211,regional road,BE241,Vilvoorde,273,both,50,1,yes,22817,4.41416,50.92287,,,,,,,,,,,0,0,0,0,0,3,2,2,0
+BE-M428-2021,N211,regional road,BE241,Meise,578,both,70,4,yes,25393,4.31962,50.94682,,,,,,,,,,,1,0,2,3,1,2,0,3,1
+BE-M4360-2021,N211,regional road,BE241,Grimbergen,206,both,50,2,yes,18806,4.36457,50.93607,,,,,,,,,,,0,1,0,0,0,1,1,2,2
+BE-M447-2021,N211,regional road,BE241,Meise,151,both,70,2,yes,22595,4.32563,50.94482,,,,,,,,,,,0,1,1,0,0,0,0,0,1
+BE-M4515-2021,N211,regional road,BE241,Merchtem,146,both,70,2,yes,22502,4.27354,50.95105,,,,,,,,,,,0,0,0,0,0,1,0,1,0
+BE-M4567-2021,N211,regional road,BE241,Merchtem,282,both,50,2,yes,22323,4.23519,50.95958,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4568-2021,N211,regional road,BE241,Merchtem,105,both,50,2,yes,19061,4.23187,50.95854,,,,,,,,,,,0,0,1,0,0,1,1,0,0
+BE-M4684-2021,N211,regional road,BE241,Opwijk,715,both,50,2,yes,12278,4.16749,50.95284,,,,,,,,,,,1,0,1,0,0,0,0,0,1
+BE-M4694-2021,N211,regional road,BE241,Vilvoorde,33,both,70,1,yes,16619,4.4442,50.92167,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4792-2021,N211,regional road,BE241,Machelen,162,both,70,2,yes,24574,4.44857,50.91791,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5031-2021,N211,regional road,BE241,Meise,429,both,30,1,yes,20945,4.30389,50.95162,,,,,,,,,,,0,0,0,0,0,3,0,0,2
+BE-M5352-2021,N211,regional road,BE241,Grimbergen,219,both,70,2,yes,15449,4.3844,50.92892,,,,,,,,,,,0,0,0,1,1,0,1,0,1
+BE-M5401-2021,N211,regional road,BE241,Merchtem,92,both,50,2,yes,22323,4.23666,50.96074,,,,,,,,,,,0,2,0,0,0,0,3,0,0
+BE-M5529-2021,N211,regional road,BE241,Merchtem,510,both,30,1,yes,20194,4.22725,50.96066,,,,,,,,,,,2,2,0,0,0,1,0,1,2
+BE-M554-2021,N211,regional road,BE241,Grimbergen,327,both,50,2,yes,16576,4.36932,50.93504,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M5643-2021,N211,regional road,BE241,Grimbergen,1367,both,70,2,yes,19281,4.35322,50.93854,,,,,,,,,,,4,4,3,1,5,3,3,4,2
+BE-M5886-2021,N211,regional road,BE241,Grimbergen,73,both,70,1,yes,15360,4.39951,50.9255,,,,,,,,,,,2,0,0,0,0,0,0,2,0
+BE-M6093-2021,N211,regional road,BE241,Machelen,614,both,70,2,yes,22907,4.45198,50.91599,,,,,,,,,,,1,0,0,0,0,0,6,2,2
+BE-M6117-2021,N211,regional road,BE241,Grimbergen,55,both,50,2,yes,16699,4.36689,50.93557,,,,,,,,,,,0,1,0,0,0,0,0,2,0
+BE-M6170-2021,N211,regional road,BE241,Meise,105,both,30,2,yes,20945,4.30709,50.95102,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M632-2021,N211,regional road,BE241,Merchtem,103,both,30,2,yes,20004,4.23048,50.95881,,,,,,,,,,,0,0,0,2,1,0,0,1,0
+BE-M6378-2021,N211,regional road,BE241,Meise,642,both,70,2,yes,21408,4.33162,50.9432,,,,,,,,,,,1,0,1,2,0,0,0,2,3
+BE-M6385-2021,N211,regional road,BE241,Merchtem,45,both,50,2,yes,22466,4.23292,50.95951,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M6560-2021,N211,regional road,BE241,Steenokkerzeel,188,both,70,2,yes,26241,4.46041,50.91126,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6983-2021,N211,regional road,BE241,Vilvoorde,21,both,30,1,yes,14616,4.43274,50.92487,,,,,,,,,,,0,1,0,0,0,0,2,0,0
+BE-M7015-2021,N211,regional road,BE241,Merchtem,2445,both,70,2,yes,23298,4.25347,50.95594,,,,,,,,,,,1,4,3,3,2,2,0,1,4
+BE-M7066-2021,N211,regional road,BE241,Vilvoorde,548,both,70,1,yes,10007,4.40628,50.92425,,,,,,,,,,,0,0,0,0,2,0,1,2,1
+BE-M7258-2021,N211,regional road,BE241,Vilvoorde,432,both,50,1,yes,16089,4.43634,50.92538,,,,,,,,,,,0,2,3,1,1,2,0,0,3
+BE-M7464-2021,N211,regional road,BE241,Grimbergen,941,both,50,2,yes,17713,4.37624,50.93148,,,,,,,,,,,2,0,6,2,1,0,2,3,2
+BE-M7515-2021,N211,regional road,BE241,Opwijk,640,both,50,2,yes,15791,4.20707,50.9619,,,,,,,,,,,1,2,0,0,1,1,0,0,0
+BE-M7644-2021,N211,regional road,BE241,Vilvoorde,532,both,50,1,yes,16458,4.4417,50.9234,,,,,,,,,,,0,0,0,0,1,1,3,4,0
+BE-M7686-2021,N211,regional road,BE241,Vilvoorde,169,both,50,1,yes,18030,4.41089,50.9233,,,,,,,,,,,0,0,1,0,2,2,0,1,0
+BE-M772-2021,N211,regional road,BE241,Meise,113,both,50,1,yes,21504,4.30072,50.95235,,,,,,,,,,,0,1,0,1,0,0,0,0,0
+BE-M7917-2021,N211,regional road,BE241,Steenokkerzeel,95,both,70,3,yes,28337,4.46187,50.91035,,,,,,,,,,,0,0,0,1,1,0,0,0,0
+BE-M8938-2021,N211,regional road,BE241,Vilvoorde,108,both,50,2,yes,26032,4.42487,50.92656,,,,,,,,,,,0,0,0,1,0,1,1,1,0
+BE-M8953-2021,N211,regional road,BE241,Grimbergen,159,both,50,2,yes,15449,4.38234,50.92956,,,,,,,,,,,1,0,1,0,1,0,3,2,1
+BE-M9009-2021,N211,regional road,BE241,Vilvoorde,322,both,50,2,yes,27738,4.42163,50.92592,,,,,,,,,,,0,0,0,0,0,0,7,0,0
+BE-M9014-2021,N211,regional road,BE241,Merchtem,127,both,50,1,yes,19421,4.23248,50.95901,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M9117-2021,N211,regional road,BE241,Meise,129,both,70,4,yes,22595,4.32727,50.94425,,,,,,,,,,,0,0,0,0,0,0,1,1,0
+BE-M4195-2021,N226,regional road,BE241,Kraainem,226,both,50,1,yes,11444,4.46862,50.84811,,,,,,,,,,,0,0,0,0,1,0,0,2,0
+BE-M4437-2021,N226,regional road,BE241,Wezembeek-Oppem,234,both,50,2,yes,14085,4.47651,50.84845,,,,,,,,,,,0,0,0,0,0,0,2,1,2
+BE-M4767-2021,N226,regional road,BE241,Kraainem,202,both,50,1,yes,12410,4.47136,50.84812,,,,,,,,,,,0,6,0,0,1,1,1,3,2
+BE-M5921-2021,N226,regional road,BE241,Wezembeek-Oppem,234,both,50,1,yes,10298,4.47952,50.84921,,,,,,,,,,,2,0,0,0,0,2,0,0,0
+BE-M6944-2021,N226,regional road,BE241,Wezembeek-Oppem,383,both,50,1,yes,9503,4.48193,50.84984,,,,,,,,,,,2,0,0,0,0,0,0,0,0
+BE-M9059-2021,N226,regional road,BE241,Kraainem,97,both,50,1,yes,11907,4.47393,50.84812,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1112-2021,N227,regional road,BE241,Steenokkerzeel,567,both,50,1,yes,14222,4.51359,50.9022,,,,,,,,,,,0,2,0,0,1,0,0,1,0
+BE-M1561-2021,N227,regional road,BE241,Zemst,92,both,50,2,yes,11635,4.49681,50.9605,,,,,,,,,,,0,0,0,0,0,1,2,3,0
+BE-M1580-2021,N227,regional road,BE241,Steenokkerzeel,16,both,70,2,yes,11781,4.4973,50.92615,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M1654-2021,N227,regional road,BE241,Zaventem,200,both,120,2,yes,23641,4.51012,50.87113,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M1894-2021,N227,regional road,BE241,Steenokkerzeel,126,both,30,1,yes,8450,4.49771,50.93161,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1999-2021,N227,regional road,BE241,Steenokkerzeel,110,both,70,2,yes,18411,4.50243,50.91869,,,,,,,,,,,0,2,0,0,0,2,1,1,1
+BE-M2108-2021,N227,regional road,BE241,Zaventem,213,both,70,2,yes,17350,4.51081,50.86931,,,,,,,,,,,0,1,1,0,0,0,0,0,2
+BE-M2488-2021,N227,regional road,BE241,Zaventem,167,both,50,2,yes,16542,4.50723,50.87897,,,,,,,,,,,0,0,0,0,0,0,0,1,3
+BE-M2530-2021,N227,regional road,BE241,Steenokkerzeel,222,both,50,2,yes,10630,4.49646,50.9534,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2645-2021,N227,regional road,BE241,Steenokkerzeel,42,both,30,1,yes,8767,4.49716,50.93244,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2783-2021,N227,regional road,BE241,Steenokkerzeel,982,both,50,2,yes,10820,4.49442,50.9399,,,,,,,,,,,1,0,2,0,1,0,0,0,0
+BE-M3049-2021,N227,regional road,BE241,Steenokkerzeel,1556,both,70,2,yes,13931,4.51054,50.89198,,,,,,,,,,,0,0,0,0,0,0,0,1,1
+BE-M3200-2021,N227,regional road,BE241,Zemst,140,both,50,2,yes,12392,4.49617,50.96149,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M3359-2021,N227,regional road,BE241,Zaventem,388,both,70,2,yes,12749,4.50679,50.85129,,,,,,,,,,,0,0,2,1,0,1,0,1,2
+BE-M3403-2021,N227,regional road,BE241,Wezembeek-Oppem,140,both,50,2,yes,8507,4.49024,50.83785,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M3491-2021,N227,regional road,BE241,Steenokkerzeel,468,both,70,2,yes,9837,4.49774,50.92862,,,,,,,,,,,0,0,1,0,0,0,1,0,0
+BE-M4003-2021,N227,regional road,BE241,Zemst,158,both,70,3,yes,8706,4.50592,50.979,,,,,,,,,,,0,1,2,1,0,0,0,1,0
+BE-M4064-2021,N227,regional road,BE241,Zemst,581,both,70,2,yes,11520,4.49709,50.97033,,,,,,,,,,,1,0,0,1,1,2,0,0,0
+BE-M4172-2021,N227,regional road,BE241,Zaventem,790,both,50,2,yes,12562,4.51109,50.85589,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M4272-2021,N227,regional road,BE241,Steenokkerzeel,131,both,50,2,yes,11666,4.49596,50.93515,,,,,,,,,,,0,0,0,0,1,1,0,0,0
+BE-M4367-2021,N227,regional road,BE241,Wezembeek-Oppem,471,both,50,2,yes,12966,4.49596,50.84144,,,,,,,,,,,1,3,1,1,0,2,0,0,2
+BE-M4449-2021,N227,regional road,BE241,Steenokkerzeel,216,both,70,2,yes,13239,4.50097,50.91978,,,,,,,,,,,2,2,0,0,1,0,4,0,2
+BE-M4459-2021,N227,regional road,BE241,Zemst,978,both,70,2,yes,8434,4.49908,50.98635,,,,,,,,,,,2,1,3,2,2,1,3,1,0
+BE-M4988-2021,N227,regional road,BE241,Zaventem,618,both,50,2,yes,19374,4.51354,50.86594,,,,,,,,,,,1,3,1,0,0,0,0,2,2
+BE-M504-2021,N227,regional road,BE241,Steenokkerzeel,857,both,70,2,yes,10573,4.49505,50.94854,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5103-2021,N227,regional road,BE241,Mechelen,303,both,70,1,yes,8774,4.48908,50.99648,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M5343-2021,N227,regional road,BE241,Kraainem,129,both,70,1,yes,11616,4.47929,50.82355,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M546-2021,N227,regional road,BE241,Zemst,173,both,50,2,yes,11090,4.49743,50.95957,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M5702-2021,N227,regional road,BE241,Zaventem,238,both,50,2,yes,17074,4.51505,50.86231,,,,,,,,,,,3,3,2,0,0,0,0,0,0
+BE-M5708-2021,N227,regional road,BE241,Zemst,474,both,70,2,yes,8422,4.50485,50.98135,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5971-2021,N227,regional road,BE241,Steenokkerzeel,617,both,30,1,yes,18497,4.50947,50.91326,,,,,,,,,,,0,0,0,0,1,1,2,1,2
+BE-M6109-2021,N227,regional road,BE241,Steenokkerzeel,683,both,70,2,yes,11710,4.4987,50.92313,,,,,,,,,,,0,0,1,0,0,0,5,2,2
+BE-M6221-2021,N227,regional road,BE241,Wezembeek-Oppem,251,both,50,2,yes,8987,4.49165,50.83878,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6249-2021,N227,regional road,BE241,Kraainem,654,both,70,2,yes,11706,4.48318,50.82892,,,,,,,,,,,0,0,0,0,1,0,0,1,0
+BE-M6449-2021,N227,regional road,BE241,Kraainem,119,both,120,2,yes,32995,4.47779,50.82131,,,,,,,,,,,1,1,1,3,0,1,0,0,0
+BE-M6874-2021,N227,regional road,BE241,Wezembeek-Oppem,547,both,50,2,yes,10878,4.50306,50.84775,,,,,,,,,,,0,1,0,0,0,0,1,0,0
+BE-M6875-2021,N227,regional road,BE241,Zaventem,718,both,70,2,yes,20248,4.5083,50.87505,,,,,,,,,,,1,0,0,0,1,3,2,2,0
+BE-M7093-2021,N227,regional road,BE241,Zaventem,356,both,50,2,yes,14327,4.50818,50.884,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M7096-2021,N227,regional road,BE241,Steenokkerzeel,737,both,30,1,yes,16764,4.51345,50.90782,,,,,,,,,,,1,0,0,0,1,1,2,0,0
+BE-M7173-2021,N227,regional road,BE241,Wezembeek-Oppem,138,both,50,2,yes,9204,4.49318,50.83972,,,,,,,,,,,0,0,0,0,0,0,1,0,1
+BE-M7236-2021,N227,regional road,BE241,Steenokkerzeel,3,both,70,2,yes,18411,4.50391,50.91739,,,,,,,,,,,0,0,2,0,0,0,0,1,0
+BE-M7438-2021,N227,regional road,BE241,Wezembeek-Oppem,344,both,50,2,yes,11198,4.49944,50.84431,,,,,,,,,,,0,3,0,0,0,0,0,1,1
+BE-M7609-2021,N227,regional road,BE241,Wezembeek-Oppem,383,both,70,2,yes,11612,4.48624,50.83292,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M788-2021,N227,regional road,BE241,Steenokkerzeel,106,both,30,1,yes,8564,4.49834,50.93095,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M8173-2021,N227,regional road,BE241,Zemst,779,both,70,2,yes,11688,4.50268,50.9754,,,,,,,,,,,0,1,5,1,1,1,1,3,3
+BE-M8176-2021,N227,regional road,BE241,Kraainem,125,both,70,2,yes,30362,4.4783,50.82229,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8325-2021,N227,regional road,BE241,Zaventem,335,both,50,2,yes,14326,4.50737,50.88126,,,,,,,,,,,0,1,1,1,1,0,1,1,1
+BE-M8368-2021,N227,regional road,BE241,Zaventem,75,both,50,3,yes,17690,4.51631,50.86345,,,,,,,,,,,1,1,0,1,1,0,1,0,1
+BE-M8405-2021,N227,regional road,BE241,Zaventem,284,both,50,2,yes,12558,4.51385,50.86024,,,,,,,,,,,0,0,1,1,0,1,0,0,0
+BE-M8650-2021,N227,regional road,BE241,Kraainem,78,both,70,1,yes,12265,4.47873,50.8231,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8714-2021,N227,regional road,BE241,Steenokkerzeel,537,both,50,2,yes,11090,4.49737,50.95649,,,,,,,,,,,0,0,1,1,2,2,0,1,0
+BE-M8955-2021,N227,regional road,BE241,Kraainem,61,both,70,2,yes,11620,4.48017,50.8246,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8963-2021,N227,regional road,BE241,Zemst,194,both,50,2,yes,8523,4.49353,50.99045,,,,,,,,,,,0,0,0,0,0,0,0,0,2
+BE-M9034-2021,N227,regional road,BE241,Steenokkerzeel,186,both,30,1,yes,8654,4.49651,50.93367,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M905-2021,N227,regional road,BE241,Kraainem,41,both,70,3,yes,33141,4.47734,50.82058,,,,,,,,,,,0,0,1,0,1,0,0,1,0
+BE-M907-2021,N227,regional road,BE241,Zemst,662,both,70,2,yes,11405,4.49607,50.96484,,,,,,,,,,,0,1,1,1,0,0,0,1,0
+BE-M986-2021,N227,regional road,BE241,Kraainem,216,both,70,2,yes,11693,4.48103,50.82583,,,,,,,,,,,0,1,0,1,0,2,3,1,0
+BE-M1071-2021,N253,regional road,BE241,Overijse,1434,both,70,2,yes,16943,4.55013,50.77652,,,,,,,,,,,0,0,2,0,0,2,1,0,1
+BE-M1431-2021,N253,regional road,BE241,Overijse,1310,both,50,1,yes,26860,4.50899,50.74101,,,,,,,,,,,2,3,1,0,1,0,2,1,1
+BE-M2054-2021,N253,regional road,BE241,Overijse,186,both,50,1,yes,24191,4.52042,50.74919,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3381-2021,N253,regional road,BE241,Overijse,146,both,70,2,yes,13704,4.54136,50.76552,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3673-2021,N253,regional road,BE241,Overijse,104,both,50,1,yes,24331,4.52194,50.75011,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3839-2021,N253,regional road,BE241,Overijse,120,both,50,2,yes,12581,4.54104,50.76972,,,,,,,,,,,0,1,1,0,0,0,0,0,0
+BE-M4498-2021,N253,regional road,BE241,Overijse,459,both,30,2,yes,26888,4.51702,50.74704,,,,,,,,,,,0,2,0,0,2,1,3,0,0
+BE-M4787-2021,N253,regional road,BE241,Overijse,197,both,30,2,yes,12801,4.54102,50.77112,,,,,,,,,,,0,0,1,1,0,0,0,0,1
+BE-M6693-2021,N253,regional road,BE241,Overijse,206,both,70,2,yes,16959,4.53164,50.75989,,,,,,,,,,,0,2,0,0,0,1,0,0,0
+BE-M7356-2021,N253,regional road,BE241,Overijse,655,both,70,2,yes,17171,4.52871,50.75705,,,,,,,,,,,3,2,2,1,0,3,0,0,3
+BE-M7547-2021,N253,regional road,BE241,Overijse,73,both,70,2,yes,16959,4.53372,50.76029,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7997-2021,N253,regional road,BE241,Overijse,426,both,70,2,yes,13803,4.54215,50.76765,,,,,,,,,,,0,0,1,1,0,1,0,0,1
+BE-M8050-2021,N253,regional road,BE241,Overijse,459,both,50,2,yes,26269,4.52433,50.75207,,,,,,,,,,,0,3,1,1,0,1,3,1,2
+BE-M8489-2021,N253,regional road,BE241,Overijse,622,both,70,2,yes,13696,4.53791,50.76282,,,,,,,,,,,0,0,0,0,1,1,1,0,2
+BE-M98-2021,N253,regional road,BE241,Overijse,92,both,50,1,yes,23213,4.52624,50.75422,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1038-2021,N255,regional road,BE241,Pajottegem,66,both,50,2,yes,12479,4.03607,50.69674,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1349-2021,N255,regional road,BE241,Pajottegem,163,both,70,2,yes,8434,4.0262,50.74038,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1565-2021,N255,regional road,BE241,Pajottegem,215,both,50,2,yes,8572,4.02783,50.72409,,,,,,,,,,,0,0,0,0,0,0,1,0,1
+BE-M2483-2021,N255,regional road,BE241,Pajottegem,568,both,70,2,yes,12008,4.03279,50.70114,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M3399-2021,N255,regional road,BE241,Pajottegem,52,both,50,2,yes,11897,4.03592,50.69752,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3573-2021,N255,regional road,BE241,Pajottegem,228,both,50,2,yes,11854,4.03567,50.69862,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M4278-2021,N255,regional road,BE241,Pajottegem,188,both,70,2,yes,8940,4.02631,50.73948,,,,,,,,,,,0,0,0,0,0,3,0,0,0
+BE-M5458-2021,N255,regional road,BE241,Pajottegem,54,both,30,2,yes,10032,4.02495,50.7615,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5491-2021,N255,regional road,BE241,Pajottegem,10,both,70,2,yes,8950,4.02642,50.73858,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M612-2021,N255,regional road,BE241,Pajottegem,345,both,50,2,yes,10186,4.02472,50.76296,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6125-2021,N255,regional road,BE241,Pajottegem,1269,both,70,2,yes,9025,4.02421,50.77123,,,,,,,,,,,0,1,1,0,0,1,0,0,0
+BE-M6993-2021,N255,regional road,BE241,Pajottegem,818,both,50,2,yes,9963,4.02519,50.75801,,,,,,,,,,,0,0,0,0,2,0,0,1,3
+BE-M7580-2021,N255,regional road,BE241,Pajottegem,1515,both,70,2,yes,9002,4.02729,50.73179,,,,,,,,,,,1,2,0,0,0,1,0,0,0
+BE-M8553-2021,N255,regional road,BE241,Pajottegem,57,both,50,2,yes,9056,4.02808,50.72501,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1764-2021,N259,regional road,BE241,Londerzeel,728,both,50,1,yes,9398,4.3006,51.03576,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M2064-2021,N259,regional road,BE241,Londerzeel,577,both,50,1,yes,12830,4.30087,51.00703,,,,,,,,,,,1,1,0,1,4,1,1,6,1
+BE-M2958-2021,N259,regional road,BE241,Londerzeel,1558,both,50,2,yes,11259,4.29152,51.01816,,,,,,,,,,,1,0,1,0,1,2,0,1,1
+BE-M3723-2021,N259,regional road,BE241,Meise,252,both,30,1,yes,9860,4.30979,50.95148,,,,,,,,,,,1,0,0,0,0,1,0,0,0
+BE-M3908-2021,N259,regional road,BE241,Londerzeel,320,both,30,2,yes,10990,4.29809,51.01069,,,,,,,,,,,0,0,1,0,1,0,0,1,1
+BE-M468-2021,N259,regional road,BE241,Londerzeel,669,both,50,1,yes,9656,4.29698,51.0302,,,,,,,,,,,0,1,0,0,0,1,0,1,0
+BE-M5019-2021,N259,regional road,BE241,Meise,279,both,30,1,yes,9041,4.31209,50.95332,,,,,,,,,,,0,0,0,0,0,0,0,1,2
+BE-M5804-2021,N259,regional road,BE241,Londerzeel,201,both,30,1,yes,13134,4.30203,51.00399,,,,,,,,,,,1,0,2,0,0,1,2,0,0
+BE-M6804-2021,N259,regional road,BE241,Londerzeel,383,both,30,1,yes,10770,4.29415,51.02587,,,,,,,,,,,1,1,0,0,0,0,1,0,0
+BE-M777-2021,N259,regional road,BE241,Meise,490,both,70,2,yes,8328,4.31571,50.9594,,,,,,,,,,,2,2,0,0,1,1,0,0,0
+BE-M1233-2021,N26,regional road,BE241,Kampenhout,534,both,70,1,yes,16893,4.58938,50.95802,,,,,,,,,,,2,0,2,0,1,2,5,1,1
+BE-M1333-2021,N26,regional road,BE241,Kampenhout,54,both,70,1,yes,27700,4.59327,50.95553,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M2688-2021,N26,regional road,BE241,Kampenhout,1335,both,70,2,yes,18341,4.60439,50.94837,,,,,,,,,,,3,1,1,0,0,2,0,1,0
+BE-M3303-2021,N26,regional road,BE241,Kampenhout,328,both,70,1,yes,18262,4.58439,50.96121,,,,,,,,,,,1,0,1,0,1,1,1,0,1
+BE-M3833-2021,N26,regional road,BE241,Kampenhout,109,both,70,1,yes,18808,4.59441,50.95491,,,,,,,,,,,0,0,0,1,0,0,0,1,1
+BE-M4214-2021,N26,regional road,BE241,Kampenhout,564,both,70,2,yes,18649,4.61387,50.9423,,,,,,,,,,,0,0,0,1,1,0,1,1,0
+BE-M514-2021,N26,regional road,BE241,Kampenhout,339,both,70,1,yes,18341,4.59637,50.95356,,,,,,,,,,,1,2,0,2,0,0,0,1,1
+BE-M8070-2021,N26,regional road,BE241,Kampenhout,125,both,70,1,yes,16942,4.58645,50.95989,,,,,,,,,,,0,2,1,2,0,1,2,0,4
+BE-M8502-2021,N26,regional road,BE241,Kampenhout,151,both,120,2,yes,27017,4.59226,50.95614,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M1547-2021,N261,regional road,BE241,Drogenbos,127,both,70,,yes,48240,4.30724,50.79256,,,,,,,,,,,3,2,1,1,0,2,1,1,0
+BE-M5479-2021,N261,regional road,BE241,Sint-Pieters-Leeuw,202,both,70,2,yes,36918,4.3025,50.79268,,,,,,,,,,,0,0,0,0,1,1,1,2,0
+BE-M6421-2021,N261,regional road,BE241,Sint-Pieters-Leeuw,177,both,70,2,yes,39560,4.30525,50.7925,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M7892-2021,N261,regional road,BE241,Drogenbos,405,both,120,,yes,41503,4.31187,50.7939,,,,,,,,,,,0,1,0,1,1,1,0,1,0
+BE-M8032-2021,N261,regional road,BE241,Drogenbos,73,both,50,,yes,41503,4.30848,50.79281,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8082-2021,N261,regional road,BE241,Drogenbos,256,both,50,,yes,38068,4.31583,50.79521,,,,,,,,,,,1,0,0,1,0,1,0,0,0
+BE-M1100-2021,N262,regional road,BE241,Zaventem,242,both,50,2,yes,16766,4.47155,50.89364,,,,,,,,,,,1,1,2,0,0,0,1,0,0
+BE-M1207-2021,N262,regional road,BE241,Zaventem,576,both,70,2,yes,9675,4.47241,50.87835,,,,,,,,,,,0,0,2,1,1,0,2,0,0
+BE-M1833-2021,N262,regional road,BE241,Zaventem,136,both,30,2,yes,15705,4.47204,50.88954,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M2279-2021,N262,regional road,BE241,Zaventem,440,both,50,2,yes,11267,4.47371,50.88756,,,,,,,,,,,2,0,2,0,0,2,0,1,1
+BE-M2453-2021,N262,regional road,BE241,Zaventem,315,both,30,2,yes,9699,4.47425,50.88179,,,,,,,,,,,0,1,1,1,1,2,2,1,2
+BE-M3569-2021,N262,regional road,BE241,Zaventem,492,both,70,2,yes,9822,4.47108,50.87441,,,,,,,,,,,1,0,0,0,0,0,1,0,0
+BE-M3577-2021,N262,regional road,BE241,Zaventem,33,both,50,2,yes,9624,4.4744,50.88024,,,,,,,,,,,0,1,0,0,0,1,0,0,0
+BE-M3627-2021,N262,regional road,BE241,Zaventem,94,both,50,1,yes,17537,4.47131,50.8901,,,,,,,,,,,0,0,0,0,1,0,0,1,0
+BE-M4856-2021,N262,regional road,BE241,Zaventem,217,both,50,2,yes,16790,4.47129,50.89151,,,,,,,,,,,1,0,0,0,0,1,3,3,1
+BE-M5138-2021,N262,regional road,BE241,Zaventem,36,both,50,2,yes,12130,4.47426,50.88525,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M7346-2021,N262,regional road,BE241,Zaventem,214,both,30,2,yes,9560,4.47414,50.88393,,,,,,,,,,,2,0,1,0,0,0,0,0,1
+BE-M2827-2021,N266,regional road,BE241,Drogenbos,566,both,70,,yes,10417,4.30293,50.80656,,,,,,,,,,,0,0,2,0,0,1,3,0,2
+BE-M4354-2021,N266,regional road,BE241,Drogenbos,270,both,70,,yes,10417,4.30258,50.80252,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M5193-2021,N266,regional road,BE241,Sint-Pieters-Leeuw,777,both,70,2,yes,16537,4.30264,50.79456,,,,,,,,,,,4,3,2,0,2,0,1,2,0
+BE-M6862-2021,N266,regional road,BE241,Drogenbos,434,both,70,,yes,10417,4.30512,50.81015,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1102-2021,N267,regional road,BE241,Zemst,215,both,120,2,yes,10473,4.4888,50.97612,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1725-2021,N267,regional road,BE241,Zemst,467,both,50,1,yes,18784,4.50869,50.97859,,,,,,,,,,,1,1,0,1,0,1,1,3,1
+BE-M3269-2021,N267,regional road,BE241,Zemst,1134,both,70,3,yes,15271,4.49774,50.97843,,,,,,,,,,,0,1,1,0,0,0,0,1,1
+BE-M5032-2021,N267,regional road,BE241,Boortmeerbeek,1735,both,50,2,yes,11011,4.51966,50.98561,,,,,,,,,,,1,0,0,0,2,0,2,2,2
+BE-M4107-2021,N272,regional road,BE241,Pajottegem,409,both,70,2,yes,10632,4.12896,50.76223,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7716-2021,N272,regional road,BE241,Pajottegem,106,both,30,2,yes,8427,4.12035,50.76432,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8680-2021,N272,regional road,BE241,Pajottegem,114,both,30,2,yes,9188,4.11911,50.76386,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8729-2021,N272,regional road,BE241,Pajottegem,545,both,30,2,yes,10648,4.12404,50.7638,,,,,,,,,,,0,0,0,0,1,0,0,1,0
+BE-M8906-2021,N272,regional road,BE241,Pajottegem,449,both,70,2,yes,9042,4.13565,50.76256,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M2428-2021,N275,regional road,BE241,Hoeilaart,30,both,120,,yes,20850,4.44375,50.76791,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2910-2021,N275,regional road,BE241,Hoeilaart,209,both,50,,yes,28276,4.43368,50.77752,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M3312-2021,N275,regional road,BE241,Hoeilaart,201,both,50,,yes,28276,4.43801,50.77284,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3443-2021,N275,regional road,BE241,Hoeilaart,62,both,120,,yes,37045,4.44331,50.76904,,,,,,,,,,,1,1,1,0,0,0,0,0,2
+BE-M5000-2021,N275,regional road,BE241,Hoeilaart,207,both,50,,yes,21450,4.45874,50.7588,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M5733-2021,N275,regional road,BE241,Hoeilaart,180,both,120,,yes,21043,4.44582,50.7663,,,,,,,,,,,0,1,0,0,1,1,1,2,2
+BE-M8301-2021,N275,regional road,BE241,Hoeilaart,741,both,120,,yes,21184,4.45104,50.7638,,,,,,,,,,,1,1,2,0,0,0,1,0,0
+BE-M865-2021,N275,regional road,BE241,Hoeilaart,107,both,120,,yes,35166,4.44346,50.76852,,,,,,,,,,,7,5,0,0,1,0,0,0,0
+BE-M7319-2021,N276,regional road,BE241,Grimbergen,149,both,70,1,yes,15079,4.34748,50.90228,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M156-2021,N277,regional road,BE241,Meise,492,both,70,2,yes,10124,4.31821,50.94593,,,,,,,,,,,0,1,2,1,1,0,0,2,2
+BE-M2057-2021,N277,regional road,BE241,Meise,653,both,70,2,yes,9113,4.32732,50.93823,,,,,,,,,,,0,1,1,1,0,1,0,2,0
+BE-M2281-2021,N277,regional road,BE241,Meise,393,both,50,1,yes,10640,4.33079,50.93424,,,,,,,,,,,0,2,0,0,0,2,0,0,2
+BE-M4845-2021,N277,regional road,BE241,Meise,347,both,70,2,yes,9262,4.32278,50.94157,,,,,,,,,,,0,1,1,0,0,0,1,0,0
+BE-M6246-2021,N277,regional road,BE241,Grimbergen,1541,both,70,2,yes,10166,4.33958,50.91334,,,,,,,,,,,1,2,2,1,5,1,1,4,2
+BE-M6275-2021,N277,regional road,BE241,Grimbergen,269,both,70,3,yes,11471,4.34409,50.90588,,,,,,,,,,,0,2,1,0,0,0,1,0,0
+BE-M7239-2021,N277,regional road,BE241,Meise,1091,both,70,2,yes,12075,4.33578,50.92498,,,,,,,,,,,3,2,1,0,1,5,0,2,1
+BE-M7813-2021,N277,regional road,BE241,Meise,146,both,70,2,yes,9944,4.3205,50.94346,,,,,,,,,,,1,1,0,0,0,0,1,0,1
+BE-M7935-2021,N277,regional road,BE241,Grimbergen,286,both,70,3,yes,17288,4.34494,50.9035,,,,,,,,,,,0,1,1,1,2,1,0,0,0
+BE-M8289-2021,N277,regional road,BE241,Meise,403,both,50,2,yes,16794,4.33287,50.93142,,,,,,,,,,,1,0,0,1,1,1,0,0,0
+BE-M3347-2021,N278,regional road,BE241,Steenokkerzeel,649,both,70,2,yes,8346,4.47985,50.9337,,,,,,,,,,,0,0,1,0,0,1,3,1,0
+BE-M434-2021,N278,regional road,BE241,Steenokkerzeel,463,both,50,2,yes,8336,4.48666,50.93498,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6066-2021,N278,regional road,BE241,Vilvoorde,475,both,70,2,yes,8360,4.46797,50.93002,,,,,,,,,,,1,1,1,0,1,1,1,1,2
+BE-M7384-2021,N278,regional road,BE241,Vilvoorde,648,both,70,2,yes,8357,4.4732,50.93246,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1369-2021,N28,regional road,BE241,Pajottegem,978,both,70,2,yes,16412,4.12952,50.77227,,,,,,,,,,,1,1,1,0,0,1,0,1,0
+BE-M1681-2021,N28,regional road,BE241,Pajottegem,312,both,50,2,yes,15047,4.12298,50.77595,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M1805-2021,N28,regional road,BE241,Pajottegem,120,both,70,2,yes,16412,4.13636,50.76896,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M2615-2021,N28,regional road,BE241,Halle,119,both,50,2,yes,28268,4.22703,50.74,,,,,,,,,,,0,0,0,2,0,0,0,0,0
+BE-M2674-2021,N28,regional road,BE241,Halle,277,both,50,2,yes,26609,4.23003,50.73924,,,,,,,,,,,0,2,1,0,0,2,0,1,5
+BE-M3177-2021,N28,regional road,BE241,Pepingen,390,both,50,2,yes,18167,4.1734,50.755,,,,,,,,,,,0,0,1,0,0,2,0,1,1
+BE-M3326-2021,N28,regional road,BE241,Halle,638,both,50,2,yes,26643,4.20647,50.7436,,,,,,,,,,,0,1,0,0,1,0,0,0,0
+BE-M3456-2021,N28,regional road,BE241,Halle,125,both,50,,yes,27590,4.21367,50.7434,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M353-2021,N28,regional road,BE241,Halle,79,both,70,2,yes,30584,4.24992,50.72176,,,,,,,,,,,1,1,0,0,0,0,0,1,2
+BE-M3934-2021,N28,regional road,BE241,Pepingen,228,both,50,2,yes,22136,4.16128,50.75932,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M4019-2021,N28,regional road,BE241,Halle,149,both,50,2,yes,26819,4.23302,50.73847,,,,,,,,,,,0,0,1,0,1,0,0,1,2
+BE-M4402-2021,N28,regional road,BE241,Halle,518,both,50,1,yes,21555,4.25574,50.71624,,,,,,,,,,,0,0,0,0,0,1,0,1,2
+BE-M4739-2021,N28,regional road,BE241,Halle,172,both,70,2,yes,25392,4.26406,50.70036,,,,,,,,,,,1,0,1,0,0,0,0,0,1
+BE-M4996-2021,N28,regional road,BE241,Pepingen,1171,both,50,2,yes,21231,4.15201,50.76048,,,,,,,,,,,1,0,1,0,1,0,1,0,0
+BE-M5356-2021,N28,regional road,BE241,Pepingen,56,both,50,2,yes,22129,4.15927,50.75932,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5366-2021,N28,regional road,BE241,Halle,1584,both,70,2,yes,25153,4.25946,50.70756,,,,,,,,,,,1,1,0,1,1,0,0,0,0
+BE-M5503-2021,N28,regional road,BE241,Pajottegem,418,both,70,2,yes,10723,4.07042,50.79481,,,,,,,,,,,0,0,1,0,0,1,1,0,0
+BE-M583-2021,N28,regional road,BE241,Pepingen,590,both,50,2,yes,20627,4.16667,50.75784,,,,,,,,,,,0,1,0,0,1,1,0,0,1
+BE-M5961-2021,N28,regional road,BE241,Halle,262,both,50,1,yes,28520,4.2515,50.72054,,,,,,,,,,,0,0,0,0,1,0,0,1,0
+BE-M6358-2021,N28,regional road,BE241,Pajottegem,984,both,70,2,yes,12622,4.11344,50.77843,,,,,,,,,,,0,0,2,0,0,2,0,0,2
+BE-M6493-2021,N28,regional road,BE241,Pepingen,14,both,70,2,yes,18161,4.18596,50.75009,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M6496-2021,N28,regional road,BE241,Pajottegem,1730,both,70,2,yes,10309,4.08089,50.7869,,,,,,,,,,,1,1,1,0,0,0,0,2,2
+BE-M6777-2021,N28,regional road,BE241,Pepingen,754,both,70,2,yes,15044,4.14181,50.76641,,,,,,,,,,,0,0,0,0,1,0,1,0,0
+BE-M691-2021,N28,regional road,BE241,Halle,103,both,50,1,yes,21829,4.25324,50.71918,,,,,,,,,,,0,1,0,0,1,0,0,0,1
+BE-M7056-2021,N28,regional road,BE241,Halle,153,both,30,1,yes,30619,4.23391,50.73805,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M7217-2021,N28,regional road,BE241,Pepingen,934,both,70,2,yes,18167,4.18091,50.75207,,,,,,,,,,,0,0,0,0,1,2,0,1,1
+BE-M7306-2021,N28,regional road,BE241,Halle,812,both,50,2,yes,28392,4.22101,50.74153,,,,,,,,,,,2,3,2,0,1,2,1,0,4
+BE-M7430-2021,N28,regional road,BE241,Pepingen,1440,both,70,2,yes,16412,4.19436,50.7468,,,,,,,,,,,2,1,3,1,1,0,1,2,0
+BE-M7446-2021,N28,regional road,BE241,Pajottegem,215,both,50,2,yes,13269,4.12068,50.77725,,,,,,,,,,,0,0,0,0,0,1,0,1,1
+BE-M7999-2021,N28,regional road,BE241,Halle,560,both,70,2,yes,30550,4.24773,50.72406,,,,,,,,,,,1,1,0,0,1,0,0,2,1
+BE-M8333-2021,N28,regional road,BE241,Pajottegem,1510,both,70,2,yes,12326,4.098,50.77857,,,,,,,,,,,1,1,3,0,0,0,1,1,0
+BE-M2535-2021,N282,regional road,BE241,Sint-Pieters-Leeuw,1364,both,70,2,yes,15262,4.22986,50.81806,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M382-2021,N282,regional road,BE241,Lennik,552,both,50,1,yes,11619,4.17052,50.81268,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4066-2021,N282,regional road,BE241,Lennik,1992,both,50,2,yes,11619,4.18687,50.81229,,,,,,,,,,,1,0,0,0,0,1,0,0,1
+BE-M6525-2021,N282,regional road,BE241,Dilbeek,642,both,50,2,yes,16741,4.24094,50.81816,,,,,,,,,,,0,1,2,1,0,1,1,0,0
+BE-M7932-2021,N282,regional road,BE241,Lennik,444,both,50,1,yes,9935,4.1685,50.80926,,,,,,,,,,,0,0,0,0,1,0,0,0,1
+BE-M8237-2021,N282,regional road,BE241,Sint-Pieters-Leeuw,682,both,70,2,yes,16741,4.249,50.81707,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M1019-2021,N285,regional road,BE241,Lennik,456,both,70,2,yes,15276,4.13901,50.82283,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M1281-2021,N285,regional road,BE241,Ternat,236,both,50,1,yes,20266,4.1643,50.87709,,,,,,,,,,,2,0,1,2,0,0,1,3,1
+BE-M1416-2021,N285,regional road,BE241,Pajottegem,520,both,50,2,yes,15709,4.13097,50.80497,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1420-2021,N285,regional road,BE241,Asse,251,both,50,2,yes,14279,4.18587,50.90309,,,,,,,,,,,0,0,1,0,2,0,0,0,1
+BE-M1427-2021,N285,regional road,BE241,Ternat,115,both,50,1,yes,20435,4.16603,50.881,,,,,,,,,,,1,1,1,0,0,0,0,0,0
+BE-M1432-2021,N285,regional road,BE241,Ternat,46,both,50,1,yes,22490,4.16571,50.88033,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M164-2021,N285,regional road,BE241,Roosdaal,237,both,70,2,yes,15087,4.14782,50.84186,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M1707-2021,N285,regional road,BE241,Ternat,231,both,50,2,yes,18021,4.16847,50.88612,,,,,,,,,,,0,0,0,0,0,0,0,0,2
+BE-M1709-2021,N285,regional road,BE241,Asse,395,both,50,1,yes,14279,4.18923,50.90508,,,,,,,,,,,0,0,1,1,0,0,0,1,0
+BE-M2207-2021,N285,regional road,BE241,Ternat,143,both,50,1,yes,20280,4.16672,50.88243,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M2570-2021,N285,regional road,BE241,Pajottegem,354,both,50,2,yes,13294,4.0692,50.70839,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2724-2021,N285,regional road,BE241,Ternat,515,both,50,2,yes,13903,4.16211,50.87231,,,,,,,,,,,1,1,1,2,0,0,0,2,1
+BE-M2842-2021,N285,regional road,BE241,Pajottegem,323,both,70,2,yes,12760,4.11438,50.7672,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M2870-2021,N285,regional road,BE241,Pajottegem,216,both,70,2,yes,12938,4.11576,50.76984,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M3160-2021,N285,regional road,BE241,Lennik,196,both,70,2,yes,19293,4.14493,50.83576,,,,,,,,,,,0,0,1,3,0,1,0,0,0
+BE-M3687-2021,N285,regional road,BE241,Pajottegem,265,both,70,2,yes,13157,4.11676,50.77214,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3828-2021,N285,regional road,BE241,Ternat,69,both,50,1,yes,18535,4.1675,50.88408,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M406-2021,N285,regional road,BE241,Pajottegem,193,both,70,2,yes,15472,4.10523,50.75507,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M4080-2021,N285,regional road,BE241,Asse,462,both,30,1,yes,14279,4.19278,50.90856,,,,,,,,,,,2,1,1,2,0,1,2,3,0
+BE-M4110-2021,N285,regional road,BE241,Pajottegem,748,both,70,2,yes,15367,4.10231,50.75124,,,,,,,,,,,1,1,0,0,0,1,0,1,0
+BE-M4324-2021,N285,regional road,BE241,Ternat,462,both,70,2,yes,13244,4.15169,50.85015,,,,,,,,,,,3,1,0,0,0,2,1,0,1
+BE-M4353-2021,N285,regional road,BE241,Asse,266,both,50,2,yes,14279,4.18371,50.90131,,,,,,,,,,,0,0,0,0,0,0,2,0,0
+BE-M4438-2021,N285,regional road,BE241,Ternat,1240,both,70,1,yes,13001,4.15845,50.86462,,,,,,,,,,,0,1,1,2,1,1,1,7,6
+BE-M4610-2021,N285,regional road,BE241,Pajottegem,2158,both,70,2,yes,13404,4.09164,50.73697,,,,,,,,,,,2,1,1,0,0,2,0,0,0
+BE-M4671-2021,N285,regional road,BE241,Pajottegem,230,both,70,2,yes,12334,4.13219,50.8077,,,,,,,,,,,0,1,0,0,0,1,0,0,0
+BE-M4827-2021,N285,regional road,BE241,Ternat,454,both,70,2,yes,13001,4.15504,50.85724,,,,,,,,,,,0,0,4,1,3,0,1,1,1
+BE-M4846-2021,N285,regional road,BE241,Pajottegem,193,both,30,2,yes,13437,4.09849,50.74608,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4855-2021,N285,regional road,BE241,Ternat,108,both,50,1,yes,20761,4.16546,50.87966,,,,,,,,,,,0,1,1,0,0,0,0,0,0
+BE-M4878-2021,N285,regional road,BE241,Ternat,74,both,50,1,yes,18021,4.16786,50.88483,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M4927-2021,N285,regional road,BE241,Asse,751,both,70,2,yes,17572,4.17018,50.89,,,,,,,,,,,0,0,0,1,2,2,2,0,0
+BE-M5117-2021,N285,regional road,BE241,Ternat,129,both,50,1,yes,20631,4.16505,50.87875,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5378-2021,N285,regional road,BE241,Pajottegem,46,both,50,2,yes,14270,4.0995,50.74738,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5423-2021,N285,regional road,BE241,Lennik,761,both,30,2,yes,13539,4.14192,50.8291,,,,,,,,,,,0,1,1,1,0,1,0,0,1
+BE-M578-2021,N285,regional road,BE241,Pajottegem,548,both,50,2,yes,13495,4.12049,50.78092,,,,,,,,,,,0,3,2,0,0,0,2,3,1
+BE-M5789-2021,N285,regional road,BE241,Pajottegem,501,both,70,2,yes,16813,4.10678,50.75742,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M5798-2021,N285,regional road,BE241,Lennik,1027,both,70,2,yes,14794,4.13615,50.81632,,,,,,,,,,,0,1,1,0,0,1,0,0,0
+BE-M6115-2021,N285,regional road,BE241,Asse,140,both,70,2,yes,17375,4.1725,50.89531,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6133-2021,N285,regional road,BE241,Lennik,246,both,70,2,yes,14000,4.13295,50.80941,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M621-2021,N285,regional road,BE241,Pajottegem,61,both,50,2,yes,13178,4.11882,50.77753,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M6382-2021,N285,regional road,BE241,Pajottegem,629,both,70,2,yes,12760,4.11178,50.76342,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M6455-2021,N285,regional road,BE241,Asse,735,both,50,2,yes,14925,4.1782,50.89777,,,,,,,,,,,0,2,0,0,0,1,0,0,2
+BE-M6534-2021,N285,regional road,BE241,Lennik,491,both,70,2,yes,19294,4.14631,50.83866,,,,,,,,,,,0,2,0,1,0,0,0,0,0
+BE-M6741-2021,N285,regional road,BE241,Pajottegem,64,both,50,2,yes,13483,4.11917,50.77826,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6824-2021,N285,regional road,BE241,Ternat,463,both,70,2,yes,13245,4.15331,50.85371,,,,,,,,,,,1,1,1,0,0,0,2,6,1
+BE-M684-2021,N285,regional road,BE241,Lennik,120,both,70,2,yes,13664,4.1401,50.82542,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M7597-2021,N285,regional road,BE241,Pajottegem,1494,both,70,2,yes,13042,4.12418,50.78969,,,,,,,,,,,2,1,2,1,0,1,4,1,1
+BE-M7874-2021,N285,regional road,BE241,Asse,128,both,50,2,yes,15200,4.17346,50.89647,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8054-2021,N285,regional road,BE241,Pajottegem,62,both,50,1,yes,13294,4.06768,50.70716,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8291-2021,N285,regional road,BE241,Pajottegem,512,both,50,2,yes,13157,4.11803,50.77549,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M8304-2021,N285,regional road,BE241,Lennik,294,both,50,2,yes,15989,4.14403,50.8337,,,,,,,,,,,0,1,0,0,0,1,0,0,0
+BE-M8452-2021,N285,regional road,BE241,Pepingen,2313,both,70,2,yes,12936,4.07813,50.71966,,,,,,,,,,,1,0,1,0,0,2,1,0,1
+BE-M8460-2021,N285,regional road,BE241,Pajottegem,689,both,50,2,yes,14760,4.12829,50.79884,,,,,,,,,,,1,2,2,0,3,2,0,4,0
+BE-M8557-2021,N285,regional road,BE241,Ternat,19,both,50,1,yes,20095,4.16641,50.8817,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8564-2021,N285,regional road,BE241,Ternat,105,both,50,1,yes,22261,4.16715,50.8833,,,,,,,,,,,0,0,1,0,0,0,0,1,0
+BE-M8565-2021,N285,regional road,BE241,Asse,228,both,50,1,yes,15169,4.19527,50.91123,,,,,,,,,,,1,0,1,0,0,0,0,0,1
+BE-M8585-2021,N285,regional road,BE241,Lennik,186,both,70,3,yes,15709,4.13371,50.81133,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8641-2021,N285,regional road,BE241,Pajottegem,183,both,70,2,yes,16813,4.10897,50.76006,,,,,,,,,,,2,0,0,0,0,1,0,0,0
+BE-M8991-2021,N285,regional road,BE241,Asse,220,both,70,2,yes,17374,4.17181,50.8937,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M9108-2021,N285,regional road,BE241,Roosdaal,525,both,70,2,yes,13717,4.14938,50.84518,,,,,,,,,,,1,0,0,0,0,0,0,0,1
+BE-M9118-2021,N285,regional road,BE241,Ternat,182,both,50,1,yes,16616,4.16343,50.87518,,,,,,,,,,,0,1,0,1,0,0,4,1,2
+BE-M5231-2021,N290,regional road,BE241,Wemmel,67,both,50,2,yes,14222,4.30469,50.90395,,,,,,,,,,,0,0,0,0,0,1,0,1,1
+BE-M5389-2021,N290,regional road,BE241,Merchtem,2160,both,50,2,yes,10662,4.27628,50.9232,,,,,,,,,,,1,2,1,1,4,2,1,1,0
+BE-M6740-2021,N290,regional road,BE241,Wemmel,352,both,50,1,yes,14525,4.31314,50.89486,,,,,,,,,,,0,0,1,0,0,5,5,0,6
+BE-M7477-2021,N290,regional road,BE241,Wemmel,720,both,50,2,yes,12580,4.30126,50.90719,,,,,,,,,,,0,3,3,2,1,3,1,2,6
+BE-M7834-2021,N290,regional road,BE241,Merchtem,136,both,50,2,yes,16588,4.29012,50.91784,,,,,,,,,,,0,0,1,0,0,1,1,0,0
+BE-M840-2021,N290,regional road,BE241,Wemmel,1097,both,50,2,yes,16588,4.29581,50.91419,,,,,,,,,,,1,2,1,0,0,3,7,1,2
+BE-M9147-2021,N290,regional road,BE241,Wemmel,301,both,50,2,yes,14381,4.30647,50.90306,,,,,,,,,,,1,0,0,1,1,1,0,0,1
+BE-M1010-2021,N4,regional road,BE241,Overijse,432,both,50,2,yes,14717,4.53539,50.77328,,,,,,,,,,,0,1,1,1,1,0,0,1,4
+BE-M1509-2021,N4,regional road,BE241,Overijse,335,both,70,2,yes,14532,4.51959,50.77898,,,,,,,,,,,5,2,0,0,0,0,0,0,3
+BE-M1845-2021,N4,regional road,BE241,Overijse,101,both,30,2,yes,9910,4.54266,50.77202,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2360-2021,N4,regional road,BE241,Overijse,596,both,70,2,yes,8850,4.57114,50.75347,,,,,,,,,,,0,2,0,0,0,0,0,0,0
+BE-M3277-2021,N4,regional road,BE241,Overijse,1005,both,50,2,yes,10134,4.54735,50.76816,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M3450-2021,N4,regional road,BE241,Overijse,146,both,50,2,yes,18801,4.53851,50.77249,,,,,,,,,,,1,0,0,0,1,0,2,0,0
+BE-M3740-2021,N4,regional road,BE241,Overijse,880,both,70,2,yes,13588,4.507,50.78337,,,,,,,,,,,0,7,5,0,1,0,2,3,2
+BE-M3805-2021,N4,regional road,BE241,Overijse,303,both,70,1,yes,14506,4.4999,50.78613,,,,,,,,,,,1,2,3,1,3,3,3,3,4
+BE-M3975-2021,N4,regional road,BE241,Overijse,786,both,50,2,yes,15368,4.48746,50.79142,,,,,,,,,,,3,0,3,0,0,1,4,4,2
+BE-M4470-2021,N4,regional road,BE241,Overijse,454,both,70,2,yes,9655,4.57137,50.749,,,,,,,,,,,0,0,1,0,0,1,0,0,1
+BE-M4966-2021,N4,regional road,BE241,Overijse,927,both,50,2,yes,14896,4.52791,50.77685,,,,,,,,,,,2,1,1,0,0,1,0,1,0
+BE-M5403-2021,N4,regional road,BE241,Overijse,123,both,50,2,yes,15482,4.5379,50.7728,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5413-2021,N4,regional road,BE241,Overijse,83,both,30,2,yes,18953,4.53993,50.77274,,,,,,,,,,,1,0,1,0,0,0,1,0,1
+BE-M6217-2021,N4,regional road,BE241,Overijse,512,both,70,2,yes,15178,4.49512,50.78818,,,,,,,,,,,1,2,1,2,7,4,2,3,1
+BE-M6364-2021,N4,regional road,BE241,Overijse,369,both,70,2,yes,14537,4.51518,50.78051,,,,,,,,,,,1,3,1,1,0,1,1,1,2
+BE-M6714-2021,N4,regional road,BE241,Overijse,904,both,70,2,yes,10910,4.56525,50.75862,,,,,,,,,,,0,0,1,0,0,1,1,2,1
+BE-M6952-2021,N4,regional road,BE241,Overijse,93,both,30,2,yes,18698,4.54126,50.77229,,,,,,,,,,,4,3,1,0,1,0,2,0,0
+BE-M7640-2021,N4,regional road,BE241,Overijse,708,both,70,2,yes,11595,4.55605,50.76292,,,,,,,,,,,2,0,0,0,0,1,2,1,1
+BE-M5622-2021,N411,regional road,BE241,Opwijk,237,both,70,2,yes,10779,4.15421,50.96128,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M1471-2021,N47,regional road,BE241,Opwijk,66,both,70,1,yes,19165,4.15583,50.9614,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2181-2021,N47,regional road,BE241,Opwijk,606,both,70,2,yes,17176,4.15046,50.96887,,,,,,,,,,,0,0,0,2,0,0,0,1,0
+BE-M4318-2021,N47,regional road,BE241,Opwijk,450,both,70,2,yes,15107,4.15426,50.96353,,,,,,,,,,,0,0,0,0,0,0,2,0,0
+BE-M480-2021,N47,regional road,BE241,Asse,103,both,50,1,yes,21010,4.18413,50.92211,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M5553-2021,N47,regional road,BE241,Opwijk,148,both,50,2,yes,16125,4.17352,50.93922,,,,,,,,,,,0,0,1,0,1,0,0,0,1
+BE-M5589-2021,N47,regional road,BE241,Asse,1916,both,70,2,yes,20834,4.17912,50.93075,,,,,,,,,,,0,1,2,2,4,1,0,2,3
+BE-M5828-2021,N47,regional road,BE241,Opwijk,92,both,50,2,yes,16061,4.17013,50.9428,,,,,,,,,,,0,0,1,0,0,2,0,0,2
+BE-M6596-2021,N47,regional road,BE241,Opwijk,54,both,50,2,yes,16687,4.16208,50.95268,,,,,,,,,,,3,1,0,0,1,0,2,1,0
+BE-M6755-2021,N47,regional road,BE241,Asse,266,both,50,1,yes,19664,4.18501,50.9206,,,,,,,,,,,0,1,0,1,1,0,1,0,1
+BE-M7328-2021,N47,regional road,BE241,Opwijk,1108,both,50,2,yes,16087,4.16573,50.94762,,,,,,,,,,,2,1,0,1,1,2,2,0,2
+BE-M8664-2021,N47,regional road,BE241,Opwijk,351,both,50,2,yes,15762,4.17181,50.94101,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M8747-2021,N47,regional road,BE241,Opwijk,147,both,70,2,yes,15126,4.15264,50.96579,,,,,,,,,,,0,1,0,0,0,0,0,1,0
+BE-M8915-2021,N47,regional road,BE241,Opwijk,1043,both,70,2,yes,19405,4.15891,50.9571,,,,,,,,,,,2,1,3,0,0,0,1,0,1
+BE-M1678-2021,N5,regional road,BE241,Sint-Genesius-Rode,310,both,70,4,yes,40238,4.38351,50.7621,,,,,,,,,,,0,0,1,0,0,1,0,0,0
+BE-M2823-2021,N5,regional road,BE241,Sint-Genesius-Rode,393,both,70,4,yes,30625,4.38576,50.75798,,,,,,,,,,,1,0,0,0,2,0,1,0,0
+BE-M506-2021,N5,regional road,BE241,Sint-Genesius-Rode,1601,both,70,4,yes,31497,4.39462,50.7419,,,,,,,,,,,1,5,1,3,2,0,3,2,2
+BE-M6528-2021,N5,regional road,BE241,Sint-Genesius-Rode,970,both,120,4,yes,30618,4.39069,50.75267,,,,,,,,,,,0,1,4,1,1,2,1,2,1
+BE-M834-2021,N5,regional road,BE241,Sint-Genesius-Rode,188,both,70,4,yes,31235,4.38428,50.76001,,,,,,,,,,,0,0,0,0,0,0,3,1,3
+BE-M1154-2021,N6,regional road,BE241,Halle,219,both,50,2,yes,46014,4.22592,50.72192,,,,,,,,,,,0,0,0,0,2,2,0,0,0
+BE-M136-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,258,both,50,2,yes,38124,4.28881,50.80653,,,,,,,,,,,1,1,2,1,1,2,2,2,2
+BE-M1864-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,1364,both,70,2,yes,31187,4.2582,50.76868,,,,,,,,,,,0,1,2,0,1,2,2,1,0
+BE-M2333-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,179,both,70,2,yes,34234,4.25151,50.75977,,,,,,,,,,,0,2,0,0,0,0,1,1,0
+BE-M2856-2021,N6,regional road,BE241,Halle,351,both,50,1,yes,51242,4.24183,50.74447,,,,,,,,,,,1,4,0,1,0,0,0,3,1
+BE-M2907-2021,N6,regional road,BE241,Halle,530,both,50,2,yes,32771,4.22886,50.72894,,,,,,,,,,,0,0,0,4,3,3,1,3,1
+BE-M3288-2021,N6,regional road,BE241,Halle,393,both,70,1,yes,41383,4.22833,50.7249,,,,,,,,,,,1,0,1,2,1,0,2,2,0
+BE-M336-2021,N6,regional road,BE241,Halle,147,both,70,3,yes,48884,4.24761,50.75357,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M4225-2021,N6,regional road,BE241,Halle,313,both,50,1,yes,53737,4.22987,50.73478,,,,,,,,,,,2,0,1,1,1,0,0,1,1
+BE-M4283-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,610,both,50,1,yes,30289,4.28023,50.78965,,,,,,,,,,,2,2,1,0,1,2,1,0,2
+BE-M4502-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,1172,both,50,2,yes,35698,4.2884,50.80004,,,,,,,,,,,1,9,2,2,3,5,4,9,10
+BE-M4738-2021,N6,regional road,BE241,Halle,1000,both,70,1,yes,30974,4.21566,50.71079,,,,,,,,,,,1,2,0,1,1,3,1,1,1
+BE-M4743-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,318,both,50,4,yes,34071,4.28333,50.79356,,,,,,,,,,,5,0,0,0,1,0,0,0,0
+BE-M500-2021,N6,regional road,BE241,Halle,299,both,70,3,yes,39556,4.24654,50.75186,,,,,,,,,,,0,0,0,0,0,2,0,0,1
+BE-M5602-2021,N6,regional road,BE241,Halle,75,both,50,2,yes,31044,4.21993,50.71476,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M579-2021,N6,regional road,BE241,Halle,91,both,50,3,yes,51052,4.23546,50.73903,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M5869-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,42,both,70,2,yes,31651,4.26581,50.77272,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5994-2021,N6,regional road,BE241,Halle,296,both,50,1,yes,50865,4.23929,50.74118,,,,,,,,,,,1,1,1,1,0,0,1,0,1
+BE-M6594-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,87,both,50,1,yes,31908,4.28248,50.79249,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M6739-2021,N6,regional road,BE241,Halle,103,both,50,1,yes,55905,4.22943,50.73289,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M6920-2021,N6,regional road,BE241,Halle,139,both,50,1,yes,53706,4.23107,50.73649,,,,,,,,,,,0,1,0,1,0,0,1,0,0
+BE-M7200-2021,N6,regional road,BE241,Halle,223,both,50,3,yes,54795,4.23258,50.7376,,,,,,,,,,,0,1,1,0,0,0,2,0,0
+BE-M7289-2021,N6,regional road,BE241,Halle,181,both,50,2,yes,30888,4.22062,50.71554,,,,,,,,,,,0,0,0,0,3,0,2,0,1
+BE-M7370-2021,N6,regional road,BE241,Halle,163,both,70,2,yes,46173,4.2268,50.72298,,,,,,,,,,,0,0,0,0,0,0,0,0,2
+BE-M7399-2021,N6,regional road,BE241,Halle,450,both,50,3,yes,43788,4.22313,50.7186,,,,,,,,,,,0,3,1,1,1,2,0,6,3
+BE-M7570-2021,N6,regional road,BE241,Halle,22,both,50,2,yes,31861,4.22127,50.71633,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M7791-2021,N6,regional road,BE241,Halle,596,both,50,3,yes,52833,4.24403,50.74794,,,,,,,,,,,2,2,0,0,0,1,0,0,0
+BE-M7902-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,92,both,50,3,yes,45134,4.28897,50.80804,,,,,,,,,,,1,2,3,2,0,0,2,2,1
+BE-M7911-2021,N6,regional road,BE241,Halle,198,both,50,1,yes,54345,4.23019,50.73175,,,,,,,,,,,3,1,4,3,3,3,3,1,5
+BE-M8363-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,121,both,50,2,yes,36268,4.27782,50.78669,,,,,,,,,,,0,0,0,0,0,0,1,0,1
+BE-M8435-2021,N6,regional road,BE241,Halle,32,both,50,1,yes,51359,4.24054,50.74248,,,,,,,,,,,0,0,1,0,0,1,0,0,0
+BE-M8813-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,1699,both,70,2,yes,37065,4.27215,50.7795,,,,,,,,,,,0,4,3,1,0,4,3,2,8
+BE-M8968-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,460,both,70,4,yes,34166,4.2499,50.75717,,,,,,,,,,,1,2,0,1,0,0,2,0,0
+BE-M9099-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,502,both,70,2,yes,34975,4.25158,50.76249,,,,,,,,,,,1,0,2,1,0,1,1,1,2
+BE-M9130-2021,N6,regional road,BE241,Sint-Pieters-Leeuw,119,both,120,2,yes,50399,4.24819,50.75455,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M991-2021,N6,regional road,BE241,Halle,143,both,50,3,yes,51028,4.23767,50.74003,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M115-2021,N7,regional road,BE241,Halle,114,both,70,2,yes,10100,4.17896,50.71382,,,,,,,,,,,0,0,0,0,0,0,1,1,0
+BE-M2658-2021,N7,regional road,BE241,Halle,961,both,50,2,yes,13821,4.19451,50.71909,,,,,,,,,,,3,2,0,0,0,0,1,1,0
+BE-M3017-2021,N7,regional road,BE241,Halle,155,both,50,2,yes,38774,4.22142,50.72809,,,,,,,,,,,0,0,0,0,1,1,1,1,0
+BE-M3530-2021,N7,regional road,BE241,Halle,168,both,70,1,yes,37371,4.21865,50.72717,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4203-2021,N7,regional road,BE241,Halle,76,both,70,1,yes,28320,4.21569,50.72642,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5646-2021,N7,regional road,BE241,Halle,124,both,70,1,yes,32784,4.21701,50.72667,,,,,,,,,,,0,1,1,0,0,0,0,0,2
+BE-M5663-2021,N7,regional road,BE241,Halle,30,both,50,1,yes,42925,4.22986,50.73092,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6302-2021,N7,regional road,BE241,Halle,522,both,70,2,yes,20230,4.21227,50.72503,,,,,,,,,,,0,0,0,2,1,0,2,1,0
+BE-M6514-2021,N7,regional road,BE241,Halle,136,both,70,2,yes,15347,4.18037,50.7143,,,,,,,,,,,0,1,1,0,2,0,0,0,1
+BE-M6628-2021,N7,regional road,BE241,Halle,139,both,50,2,yes,37602,4.22019,50.72768,,,,,,,,,,,0,1,1,0,1,0,0,0,1
+BE-M822-2021,N7,regional road,BE241,Halle,591,both,50,2,yes,41624,4.22549,50.72946,,,,,,,,,,,2,3,1,1,2,2,1,3,1
+BE-M848-2021,N7,regional road,BE241,Halle,672,both,70,2,yes,14778,4.20481,50.72254,,,,,,,,,,,1,2,2,0,0,1,2,1,0
+BE-M8942-2021,N7,regional road,BE241,Halle,585,both,70,2,yes,15406,4.18485,50.71582,,,,,,,,,,,0,1,1,0,2,0,0,0,1
+BE-M1232-2021,N8,regional road,BE241,Roosdaal,824,both,70,4,yes,19974,4.11107,50.83288,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M1288-2021,N8,regional road,BE241,Dilbeek,58,both,50,2,yes,34582,4.275,50.84492,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M1953-2021,N8,regional road,BE241,Dilbeek,788,both,120,2,yes,33618,4.22323,50.84055,,,,,,,,,,,0,0,0,0,2,0,2,1,1
+BE-M1980-2021,N8,regional road,BE241,Dilbeek,71,both,50,2,yes,33952,4.26944,50.84445,,,,,,,,,,,1,1,0,0,0,1,0,0,0
+BE-M2536-2021,N8,regional road,BE241,Lennik,381,both,70,4,yes,27379,4.14035,50.83463,,,,,,,,,,,1,1,1,1,1,0,0,0,2
+BE-M276-2021,N8,regional road,BE241,Dilbeek,330,both,50,2,yes,34486,4.27218,50.84468,,,,,,,,,,,1,0,0,0,0,2,1,1,1
+BE-M345-2021,N8,regional road,BE241,Roosdaal,571,both,70,2,yes,19974,4.12074,50.83349,,,,,,,,,,,2,0,1,1,1,0,0,0,1
+BE-M3658-2021,N8,regional road,BE241,Dilbeek,562,both,50,2,yes,29425,4.26519,50.84409,,,,,,,,,,,2,4,1,1,0,0,1,1,1
+BE-M4798-2021,N8,regional road,BE241,Dilbeek,789,both,50,4,yes,30218,4.20175,50.83872,,,,,,,,,,,4,2,1,1,0,5,2,2,3
+BE-M5447-2021,N8,regional road,BE241,Dilbeek,206,both,50,2,yes,35155,4.27709,50.84509,,,,,,,,,,,2,1,2,1,3,3,1,2,0
+BE-M5510-2021,N8,regional road,BE241,Lennik,776,both,70,4,yes,26940,4.13086,50.83408,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6067-2021,N8,regional road,BE241,Lennik,112,both,120,2,yes,26699,4.13672,50.83448,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6178-2021,N8,regional road,BE241,Dilbeek,162,both,50,2,yes,29429,4.25554,50.84327,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M6224-2021,N8,regional road,BE241,Dilbeek,187,both,50,2,yes,28801,4.25875,50.84354,,,,,,,,,,,1,0,1,0,0,1,0,0,0
+BE-M6475-2021,N8,regional road,BE241,Roosdaal,335,both,70,4,yes,20797,4.07016,50.83059,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M6684-2021,N8,regional road,BE241,Dilbeek,771,both,50,4,yes,31682,4.19059,50.83779,,,,,,,,,,,0,1,0,1,1,1,3,3,0
+BE-M6910-2021,N8,regional road,BE241,Dilbeek,754,both,70,4,yes,31254,4.17941,50.8369,,,,,,,,,,,1,3,1,0,0,1,2,0,1
+BE-M6924-2021,N8,regional road,BE241,Roosdaal,967,both,70,4,yes,20335,4.09912,50.83222,,,,,,,,,,,0,0,3,2,1,1,4,2,2
+BE-M7228-2021,N8,regional road,BE241,Dilbeek,753,both,70,4,yes,30224,4.2124,50.83961,,,,,,,,,,,2,1,0,1,0,0,1,0,0
+BE-M7276-2021,N8,regional road,BE241,Roosdaal,981,both,70,2,yes,19830,4.08529,50.83149,,,,,,,,,,,0,0,0,2,0,0,0,1,0
+BE-M7375-2021,N8,regional road,BE241,Lennik,174,both,50,2,yes,28761,4.14431,50.83492,,,,,,,,,,,0,0,1,1,0,0,1,4,0
+BE-M7385-2021,N8,regional road,BE241,Roosdaal,31,both,70,4,yes,20301,4.10585,50.83261,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M7548-2021,N8,regional road,BE241,Dilbeek,959,both,70,2,yes,29429,4.24783,50.84262,,,,,,,,,,,1,1,0,0,3,1,4,3,1
+BE-M7635-2021,N8,regional road,BE241,Lennik,2037,both,70,4,yes,30228,4.15974,50.83576,,,,,,,,,,,4,2,1,0,2,2,1,1,0
+BE-M8183-2021,N8,regional road,BE241,Dilbeek,162,both,50,2,yes,39928,4.28334,50.84562,,,,,,,,,,,0,0,1,0,0,1,2,1,1
+BE-M8332-2021,N8,regional road,BE241,Roosdaal,147,both,70,2,yes,20787,4.07291,50.8308,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M8604-2021,N8,regional road,BE241,Dilbeek,948,both,70,2,yes,34398,4.2354,50.84157,,,,,,,,,,,1,1,2,0,1,4,5,4,1
+BE-M8706-2021,N8,regional road,BE241,Dilbeek,75,both,50,2,yes,28697,4.26086,50.84372,,,,,,,,,,,0,0,0,0,0,0,1,1,2
+BE-M8710-2021,N8,regional road,BE241,Roosdaal,250,both,70,2,yes,20342,4.07507,50.83091,,,,,,,,,,,1,0,0,0,0,0,1,0,0
+BE-M8817-2021,N8,regional road,BE241,Dilbeek,150,both,50,6,yes,38997,4.28105,50.84544,,,,,,,,,,,0,0,0,1,0,0,3,0,2
+BE-M8882-2021,N8,regional road,BE241,Dilbeek,111,both,50,2,yes,33406,4.27924,50.84529,,,,,,,,,,,5,9,4,3,3,3,1,2,1
+BE-M1305-2021,N9,regional road,BE241,Asse,156,both,50,2,yes,23148,4.21537,50.90186,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M1343-2021,N9,regional road,BE241,Asse,1348,both,50,1,yes,24409,4.22197,50.89977,,,,,,,,,,,4,3,2,4,2,2,3,0,2
+BE-M1380-2021,N9,regional road,BE241,Asse,538,both,90,2,yes,23108,4.27183,50.89031,,,,,,,,,,,0,0,0,0,0,0,2,2,1
+BE-M1485-2021,N9,regional road,BE241,Asse,308,both,50,1,yes,13864,4.28646,50.8812,,,,,,,,,,,0,1,0,1,0,1,0,0,0
+BE-M1625-2021,N9,regional road,BE241,Asse,154,both,50,2,yes,14577,4.15796,50.91871,,,,,,,,,,,0,0,0,1,0,0,2,0,0
+BE-M1688-2021,N9,regional road,BE241,Asse,642,both,120,2,yes,25142,4.26439,50.89057,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M1755-2021,N9,regional road,BE241,Asse,75,both,50,2,yes,26057,4.24138,50.89512,,,,,,,,,,,0,0,1,0,0,0,0,1,0
+BE-M2359-2021,N9,regional road,BE241,Asse,118,both,50,1,yes,13519,4.28438,50.87642,,,,,,,,,,,0,0,1,0,0,1,0,2,4
+BE-M2476-2021,N9,regional road,BE241,Asse,290,both,50,3,yes,15816,4.28214,50.87777,,,,,,,,,,,5,0,0,0,1,0,0,1,1
+BE-M2911-2021,N9,regional road,BE241,Affligem,553,both,50,2,yes,10532,4.10707,50.91309,,,,,,,,,,,1,1,0,0,0,1,1,2,2
+BE-M2999-2021,N9,regional road,BE241,Asse,198,both,50,2,yes,26999,4.19621,50.91205,,,,,,,,,,,0,2,1,0,3,0,2,0,1
+BE-M3083-2021,N9,regional road,BE241,Asse,318,both,50,1,yes,27396,4.20064,50.91052,,,,,,,,,,,2,1,3,1,0,2,2,3,1
+BE-M3188-2021,N9,regional road,BE241,Affligem,121,both,50,2,yes,11529,4.12666,50.91162,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3741-2021,N9,regional road,BE241,Affligem,509,both,70,1,yes,10307,4.14266,50.91407,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3752-2021,N9,regional road,BE241,Asse,584,both,50,2,yes,25914,4.23168,50.89764,,,,,,,,,,,3,2,5,2,0,0,0,0,1
+BE-M4041-2021,N9,regional road,BE241,Asse,390,both,50,1,yes,11878,4.28419,50.87934,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M4254-2021,N9,regional road,BE241,Asse,65,both,50,2,yes,13823,4.15652,50.9171,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M4752-2021,N9,regional road,BE241,Asse,1406,both,70,2,yes,14758,4.16931,50.9208,,,,,,,,,,,4,1,4,1,1,1,0,3,4
+BE-M5331-2021,N9,regional road,BE241,Asse,40,both,50,2,yes,25873,4.23571,50.89676,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5740-2021,N9,regional road,BE241,Dilbeek,126,both,50,2,yes,17737,4.28577,50.87386,,,,,,,,,,,1,0,0,0,0,0,1,0,0
+BE-M584-2021,N9,regional road,BE241,Asse,376,both,50,2,yes,26057,4.23856,50.89595,,,,,,,,,,,2,1,7,1,0,1,2,2,1
+BE-M5920-2021,N9,regional road,BE241,Asse,115,both,30,2,yes,27465,4.1978,50.91116,,,,,,,,,,,1,1,0,0,0,0,1,0,1
+BE-M6044-2021,N9,regional road,BE241,Asse,490,both,70,1,yes,19253,4.28334,50.88301,,,,,,,,,,,2,1,0,0,0,0,0,1,0
+BE-M6257-2021,N9,regional road,BE241,Asse,557,both,70,1,yes,13906,4.15007,50.91559,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6397-2021,N9,regional road,BE241,Asse,172,both,70,2,yes,14204,4.15507,50.91658,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6468-2021,N9,regional road,BE241,Dilbeek,91,both,50,2,yes,17632,4.28633,50.87266,,,,,,,,,,,0,0,1,0,0,0,1,0,0
+BE-M654-2021,N9,regional road,BE241,Affligem,842,both,70,1,yes,11136,4.1338,50.91223,,,,,,,,,,,0,1,2,0,2,2,0,0,1
+BE-M6542-2021,N9,regional road,BE241,Asse,473,both,70,1,yes,27448,4.24532,50.89394,,,,,,,,,,,1,0,0,0,0,1,0,0,1
+BE-M6894-2021,N9,regional road,BE241,Asse,1024,both,50,2,yes,26186,4.19013,50.9164,,,,,,,,,,,1,2,2,1,0,4,1,9,4
+BE-M7057-2021,N9,regional road,BE241,Asse,203,both,50,1,yes,14837,4.28509,50.87516,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7467-2021,N9,regional road,BE241,Affligem,1022,both,50,2,yes,11484,4.11782,50.91215,,,,,,,,,,,1,1,0,0,1,0,5,0,4
+BE-M7840-2021,N9,regional road,BE241,Asse,839,both,70,1,yes,31277,4.25241,50.89197,,,,,,,,,,,2,0,0,1,1,2,4,4,3
+BE-M7861-2021,N9,regional road,BE241,Asse,131,both,50,2,yes,13539,4.15715,50.91768,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7910-2021,N9,regional road,BE241,Asse,501,both,120,3,yes,30398,4.2781,50.88766,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M798-2021,N9,regional road,BE241,Asse,352,both,70,1,yes,26930,4.25841,50.89087,,,,,,,,,,,1,0,1,0,0,2,2,2,1
+BE-M8805-2021,N9,regional road,BE241,Asse,151,both,70,2,yes,15268,4.17956,50.92019,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8866-2021,N9,regional road,BE241,Asse,1238,both,50,1,yes,23062,4.20864,50.90583,,,,,,,,,,,8,4,2,2,3,4,4,5,2
+BE-M9086-2021,N9,regional road,BE241,Asse,380,both,50,2,yes,15794,4.18246,50.91982,,,,,,,,,,,2,2,1,2,0,0,0,1,3
+BE-M3875-2021,R0,regional road,BE241,Machelen,1260,both,100,3,yes,143037,4.43118,50.90561,,,,,,,,,,,7,4,6,2,7,2,4,5,7
+BE-M4650-2021,R0,regional road,BE241,Hoeilaart,1804,both,90,2,yes,77632,4.45045,50.7788,,,,,,,,,,,3,6,5,3,1,5,2,4,5
+BE-M5213-2021,R0,regional road,BE241,Zaventem,897,both,100,3,yes,157073,4.45811,50.8874,,,,,,,,,,,7,5,5,5,2,7,6,2,3
+BE-M5629-2021,R0,regional road,BE241,Wemmel,128,both,100,3,yes,149662,4.31493,50.89532,,,,,,,,,,,0,0,0,1,0,0,0,2,0
+BE-M5826-2021,R0,regional road,BE241,Tervuren,740,both,120,2,yes,98965,4.47732,50.82035,,,,,,,,,,,2,1,2,1,3,1,0,2,2
+BE-M5836-2021,R0,regional road,BE241,Dilbeek,2123,both,100,3,yes,136659,4.27743,50.87799,,,,,,,,,,,5,6,11,6,6,14,10,12,12
+BE-M6022-2021,R0,regional road,BE241,Grimbergen,2706,both,120,3,yes,118976,4.33561,50.90878,,,,,,,,,,,6,9,12,6,4,8,13,12,7
+BE-M6995-2021,R0,regional road,BE241,Machelen,1169,both,120,3,yes,148467,4.44846,50.8955,,,,,,,,,,,3,2,1,4,1,3,4,3,2
+BE-M86-2021,R0,regional road,BE241,Zaventem,835,both,100,3,yes,114772,4.47118,50.86597,,,,,,,,,,,3,1,5,4,3,6,4,5,5
+BE-V1021001709,R0,motorway,BE241,Hoeilaart,563,one,70,,no,,4.444,50.76809,"observed, calculated by the source",28614,29379,29720,23945,25730,29229,29870,27888,29863,1,0,0,0,0,0,1,0,0
+BE-V1322001708,R0,motorway,BE241,Hoeilaart,563,one,70,,yes,,4.44293,50.7683,"observed, calculated by the source",26560,28048,27877,24675,23719,27031,28383,18109,25290,1,0,0,0,0,0,1,0,0
+BE-V1326001330,R0,motorway,BE241,Dilbeek,482,one,100,3,yes,,4.27108,50.86443,"observed, calculated by the source",66858,67754,69331,57811,64639,66760,67594,65433,65100,3,0,3,0,1,1,1,1,0
+BE-V1329001333,R0,motorway,BE241,Dilbeek,395,one,100,3,yes,,4.26977,50.86494,"observed, calculated by the source",67552,68205,69743,58592,64896,66213,68990,67443,66261,0,0,1,0,1,2,0,2,1
+BE-V1330003545,R0,motorway,BE241,Dilbeek,605,one,100,4,yes,,4.27055,50.86918,"observed, calculated by the source",71568,72393,72206,61529,68861,71372,72414,70385,70403,0,1,1,0,1,1,1,0,2
+BE-V13305001722,R0,motorway,BE241,Sint-Pieters-Leeuw,266,one,100,3,yes,,4.29907,50.77464,"observed, calculated by the source",63882,64821,65707,52330,58574,61473,63049,59594,61178,0,0,2,0,1,0,0,0,0
+BE-V1333001878,R0,motorway,BE241,Dilbeek,568,one,100,4,yes,,4.27052,50.86057,"observed, calculated by the source",73245,74260,73561,64074,69534,71862,75010,72151,71528,2,0,3,0,1,1,1,3,1
+BE-V1613000673,R0,motorway,BE241,Overijse,536,one,120,2,yes,,4.45295,50.78176,"observed, calculated by the source",36726,37739,37734,29756,35379,36119,36213,34086,36419,2,0,2,0,0,3,2,1,0
+BE-V1644002906,R0,motorway,BE241,Beersel,776,one,100,3,yes,,4.29484,50.77076,"observed, calculated by the source",63942,64430,65742,52519,58880,61453,62467,62136,62332,2,1,0,0,1,0,2,2,2
+BE-V1708008819,R0,motorway,BE241,Hoeilaart,3592,one,100,,yes,,4.4321,50.75108,"observed, calculated by the source",32339,33883,34158,29352,28507,32377,34424,27778,32394,1,3,2,0,3,1,1,2,0
+BE-V1722003162,R0,motorway,BE241,Sint-Pieters-Leeuw,863,one,100,3,yes,,4.30089,50.77747,"observed, calculated by the source",60887,61800,62728,50006,56545,58686,60131,56825,58388,1,0,1,1,1,0,0,1,0
+BE-V1878001882,R0,motorway,BE241,Dilbeek,580,one,100,3,yes,,4.27256,50.8555,"observed, calculated by the source",70690,71506,70435,63201,67066,69516,72431,68059,67841,0,0,0,0,1,1,0,0,1
+BE-V1879001883,R0,motorway,BE241,Dilbeek,695,one,100,3,yes,,4.2739,50.85542,"observed, calculated by the source",70366,71214,70192,60147,66843,69930,71434,68956,68665,3,1,0,0,1,2,0,1,1
+BE-V1882002922,R0,motorway,BE241,Dilbeek,637,one,100,3,yes,,4.27514,50.85057,"observed, calculated by the source",73656,74491,73928,64328,69927,72889,76013,73685,72537,2,1,0,0,0,0,0,1,1
+BE-V1883001326,R0,motorway,BE241,Dilbeek,436,one,100,4,yes,,4.27187,50.8604,"observed, calculated by the source",72675,73856,73156,62200,69283,72402,73616,71405,71145,2,1,2,0,2,1,2,2,1
+BE-V2174001644,R0,motorway,BE241,Sint-Pieters-Leeuw,958,one,100,3,yes,,4.29884,50.77655,"observed, calculated by the source",60375,60782,61064,48534,55453,57997,58642,57885,58159,1,2,0,0,0,0,2,5,2
+BE-V2301004959,R0,motorway,BE241,Wezembeek-Oppem,2349,one,100,3,yes,,4.48309,50.83807,"observed, calculated by the source",51416,53613,53478,41650,48055,52261,51270,29225,44333,3,2,2,1,3,1,3,11,2
+BE-V2302005106,R0,motorway,BE241,Kraainem,1597,one,100,3,yes,,4.47594,50.85737,"observed, calculated by the source",53567,55335,55263,43626,49061,51478,51262,48238,51396,1,0,1,3,3,2,2,4,0
+BE-V2427002431,R0,motorway,BE241,Beersel,659,one,100,3,yes,,4.27505,50.74117,"observed, calculated by the source",51958,52847,52408,42969,48999,51704,52974,51414,52308,0,2,0,1,0,0,0,0,0
+BE-V2430002434,R0,motorway,BE241,Beersel,690,one,100,3,yes,,4.27321,50.74063,"observed, calculated by the source",54511,55002,55102,43834,49050,52229,53484,54532,54941,2,1,0,0,0,0,3,2,1
+BE-V2434005039,R0,motorway,BE241,Halle,1390,one,100,3,yes,,4.27041,50.73284,"observed, calculated by the source",59094,59521,59885,47919,53652,56897,58175,58663,58628,0,1,0,1,0,2,4,4,4
+BE-V2435002903,R0,motorway,BE241,Beersel,2065,one,100,3,yes,,4.28562,50.7518,"observed, calculated by the source",59877,60830,60071,47868,55849,58017,60278,58236,59419,5,3,2,2,0,0,0,0,0
+BE-V2501002301,R0,motorway,BE241,Wezembeek-Oppem,567,one,100,3,yes,,4.47866,50.84901,"observed, calculated by the source",45659,47584,47529,37074,43448,46852,45709,26740,40320,2,0,0,1,1,1,0,0,1
+BE-V2502002302,R0,motorway,BE241,Wezembeek-Oppem,542,one,100,3,yes,,4.47976,50.84932,"observed, calculated by the source",47656,48234,48249,37828,43062,44971,44023,40358,43629,1,0,0,0,0,0,0,0,0
+BE-V2903002909,R0,motorway,BE241,Beersel,1111,one,100,3,yes,,4.29129,50.76291,"observed, calculated by the source",56496,57402,56632,43810,52208,53284,56023,53822,55222,1,3,2,2,0,1,0,0,0
+BE-V2906002908,R0,motorway,BE241,Beersel,882,one,100,3,yes,,4.28976,50.76278,"observed, calculated by the source",56676,57096,59526,46919,51636,54457,55663,55778,55993,2,0,0,0,0,1,1,2,2
+BE-V2908002430,R0,motorway,BE241,Beersel,2000,one,100,3,yes,,4.28458,50.75244,"observed, calculated by the source",60744,61287,62298,49542,55249,58404,59827,60128,60619,0,4,4,1,0,5,6,4,1
+BE-V2909013305,R0,motorway,BE241,Beersel,454,one,100,3,yes,,4.29648,50.77102,"observed, calculated by the source",63889,64835,64916,51659,58912,60733,62870,59595,61312,0,0,2,0,0,0,0,0,0
+BE-V2922005262,R0,motorway,BE241,Dilbeek,276,one,100,3,yes,,4.27905,50.84625,"observed, calculated by the source",62093,62593,61877,52193,57860,60697,63519,63427,61888,0,0,1,1,1,1,1,1,2
+BE-V2923001879,R0,motorway,BE241,Dilbeek,555,one,100,3,yes,,4.27722,50.84966,"observed, calculated by the source",73805,74138,74331,62952,69434,72381,73771,70938,70616,0,1,1,0,0,0,0,0,2
+BE-V3144003146,R0,motorway,BE241,Sint-Pieters-Leeuw,719,one,90,,yes,,4.30491,50.792,"observed, calculated by the source",52155,52856,52600,43463,48597,50591,49471,49124,50622,0,0,4,0,0,2,1,0,0
+BE-V3149002174,R0,motorway,BE241,Sint-Pieters-Leeuw,743,one,100,3,yes,,4.30303,50.78638,"observed, calculated by the source",63902,64473,64413,51953,59307,61700,62669,62341,62513,1,2,2,1,2,1,0,1,1
+BE-V3162003144,R0,motorway,BE241,Sint-Pieters-Leeuw,656,one,100,3,yes,,4.30427,50.78582,"observed, calculated by the source",64189,64934,65253,53075,59637,61686,61774,59741,61337,1,1,2,0,2,1,0,0,1
+BE-V3525004295,R0,motorway,BE241,Wemmel,365,one,100,4,yes,,4.31785,50.89679,"observed, calculated by the source",96808,97114,98303,82729,93848,97795,98144,98244,96747,1,1,0,0,2,0,2,0,0
+BE-V3536004273,R0,motorway,BE241,Grimbergen,398,one,120,4,yes,,4.35686,50.91705,"observed, calculated by the source",80359,82545,82270,69127,76892,80061,75285,69833,67862,0,0,1,0,0,1,2,2,1
+BE-V3544001329,R0,motorway,BE241,Dilbeek,544,one,100,4,yes,,4.26924,50.86954,"observed, calculated by the source",71356,72051,72107,61658,68607,69964,73245,72003,70909,2,1,0,0,2,0,1,0,1
+BE-V3549004292,R0,motorway,BE241,,1822,one,100,3,yes,,4.2943,50.88884,"observed, calculated by the source",91687,93278,92779,78705,86800,89992,90634,88065,87901,3,3,7,6,2,8,5,2,3
+BE-V3690003694,R0,motorway,BE241,Vilvoorde,993,one,100,3,yes,,4.38909,50.91259,"observed, calculated by the source",76068,77940,77823,63493,69370,73869,71324,66410,61927,3,0,2,1,0,1,2,1,5
+BE-V3691003695,R0,motorway,BE241,Vilvoorde,1006,one,100,3,yes,,4.39237,50.91276,"observed, calculated by the source",72828,73642,74490,60755,67633,71768,72820,73408,70341,0,0,1,2,0,1,1,1,1
+BE-V3694004617,R0,motorway,BE241,Machelen,2833,one,90,3,yes,,4.42674,50.91058,"observed, calculated by the source",84532,86870,87090,70146,70167,,,,,3,5,7,5,6,6,9,1,3
+BE-V3695004276,R0,motorway,BE241,Vilvoorde,888,one,100,3,yes,,4.38312,50.91481,"observed, calculated by the source",80279,81487,82580,67513,73642,77498,78837,79930,77713,0,1,2,0,3,0,0,1,1
+BE-V3853004247,R0,motorway,BE241,Zaventem,688,one,100,5,yes,,4.46595,50.87435,"observed, calculated by the source",90884,91181,90624,73094,75965,78223,78006,80323,80373,3,4,6,4,4,2,4,9,7
+BE-V4041002923,R0,motorway,BE241,Dilbeek,371,one,120,3,yes,,4.28105,50.8457,"observed, calculated by the source",61638,62211,61447,51504,57270,59877,61534,58544,58266,0,0,1,2,0,2,3,0,1
+BE-V4247004885,R0,motorway,BE241,Zaventem,321,one,100,4,yes,,4.46316,50.87838,"observed, calculated by the source",84972,86067,85045,68489,68683,,,,,5,1,6,1,5,2,6,3,6
+BE-V4250003852,R0,motorway,BE241,Zaventem,697,one,100,4,yes,,4.46408,50.87504,"observed, calculated by the source",93806,93721,94568,73750,77051,97123,96811,66884,65175,5,3,1,3,3,3,4,7,3
+BE-V4273004279,R0,motorway,BE241,Grimbergen,875,one,120,3,yes,,4.36706,50.91704,"observed, calculated by the source",74871,76783,76309,63583,70116,73137,68730,62798,60743,2,1,4,1,2,2,0,3,4
+BE-V4275003535,R0,motorway,BE241,Grimbergen,587,one,100,4,yes,,4.35384,50.91753,"observed, calculated by the source",78998,79874,80968,66702,74011,77461,77866,77474,76688,1,5,1,1,4,3,3,3,3
+BE-V4276004275,R0,motorway,BE241,Grimbergen,833,one,100,3,yes,,4.36793,50.91776,"observed, calculated by the source",74070,74740,75566,61618,68109,71165,71589,72586,70247,1,1,1,2,1,0,1,1,0
+BE-V4279003690,R0,motorway,BE241,Vilvoorde,848,one,100,4,yes,,4.38198,50.91423,"observed, calculated by the source",82306,84716,84773,69635,76538,80955,76968,71629,68851,5,1,1,1,2,5,0,1,0
+BE-V4292004296,R0,motorway,BE241,Wemmel,531,one,100,3,yes,,4.31249,50.89419,"observed, calculated by the source",86686,86972,86336,72605,79947,83393,83030,80115,80009,2,0,2,1,2,0,1,0,0
+BE-V4296005036,R0,motorway,BE241,Wemmel,341,one,120,4,yes,,4.31932,50.89648,"observed, calculated by the source",97605,98087,98001,83006,90689,95140,94779,91331,90226,0,0,0,0,0,2,2,0,2
+BE-V4617005067,R0,motorway,BE241,Machelen,2833,one,90,3,no,,4.43015,50.90619,"observed, calculated by the source",77080,79881,80408,64151,67754,,,,,3,5,7,5,6,6,9,1,3
+BE-V4875005074,R0,motorway,BE241,Machelen,495,one,100,4,yes,,4.44367,50.89803,"observed, calculated by the source",91039,97458,97871,76178,85301,92139,93557,93140,96750,7,2,5,2,0,2,1,3,1
+BE-V4884004250,R0,motorway,BE241,Zaventem,1347,one,120,3,yes,,4.461,50.87957,"observed, calculated by the source",87094,87923,86909,68552,66561,,,,,0,3,4,0,5,3,5,5,0
+BE-V4962002502,R0,motorway,BE241,Wezembeek-Oppem,2374,one,100,3,yes,,4.4843,50.83793,"observed, calculated by the source",52584,53064,52936,41703,48023,50621,49814,44917,48544,3,5,3,3,2,5,2,3,1
+BE-V5036005116,R0,motorway,BE241,Wemmel,605,one,120,3,yes,,4.32521,50.90052,"observed, calculated by the source",85403,86881,86983,73296,80316,84716,83946,80454,79893,2,0,2,2,3,3,3,3,0
+BE-V5039005041,R0,motorway,BE241,Halle,768,one,100,3,yes,,4.26753,50.72309,"observed, calculated by the source",37377,37903,38256,29503,33978,36174,37449,38184,37177,2,0,0,0,1,0,1,2,4
+BE-V5041008795,R0,motorway,BE241,Halle,3654,one,100,3,yes,,4.27038,50.70502,"observed, calculated by the source",44311,45404,45894,35672,40847,43616,45075,45151,46123,9,4,4,4,5,2,6,8,5
+BE-V5064003691,R0,motorway,BE241,Machelen,2401,one,90,3,yes,,4.42789,50.91093,"observed, calculated by the source",80133,81560,82392,66695,73414,78067,79243,79144,77270,3,0,2,6,1,7,4,3,1
+BE-V5109002501,R0,motorway,BE241,Kraainem,1465,one,100,3,yes,,4.47466,50.85757,"observed, calculated by the source",52642,55139,55329,43253,49933,53907,53565,36828,48825,1,2,1,5,4,2,0,0,2
+BE-V5115003525,R0,motorway,BE241,Wemmel,604,one,100,3,yes,,4.32388,50.90067,"observed, calculated by the source",81526,81529,83172,70224,76992,80377,81064,80538,80338,2,3,3,0,0,2,3,1,1
+BE-V5262000523,R0,motorway,BE241,Dilbeek,670,one,100,3,yes,,4.28163,50.84344,"observed, calculated by the source",55858,55983,55178,46913,51853,54028,57099,57148,56159,0,0,0,0,0,1,1,1,0
+BE-V5380003149,R0,motorway,BE241,Sint-Pieters-Leeuw,768,one,120,,yes,,4.30364,50.79208,"observed, calculated by the source",51869,52600,51953,42005,48174,50276,51554,52198,51889,2,2,0,0,1,1,0,0,1
+BE-V5467005469,R0,motorway,BE241,Halle,358,one,100,3,yes,,4.26974,50.72496,"observed, calculated by the source",35516,36304,37060,28903,33442,35957,37588,34778,36957,0,0,3,0,0,0,0,0,0
+BE-V5469002427,R0,motorway,BE241,Halle,1304,one,100,3,yes,,4.2718,50.73295,"observed, calculated by the source",55613,56704,56978,46473,52851,56005,57526,54918,56271,0,3,3,3,3,0,0,0,0
+BE-V549000552,R0,motorway,BE241,Machelen,851,one,100,3,yes,,4.44505,50.8964,"observed, calculated by the source",97464,99096,98901,76761,84634,92601,92480,90764,88576,1,3,3,3,1,3,4,1,2
+BE-V6197003548,R0,motorway,BE241,Asse,1867,one,100,3,yes,,4.29575,50.8905,"observed, calculated by the source",91953,92682,92354,77514,85057,89279,90028,90329,88462,9,12,6,6,9,10,12,12,10
+BE-V8801005467,R0,motorway,BE241,Halle,4092,one,100,4,yes,,4.26941,50.70795,"observed, calculated by the source",42836,43912,44884,34921,40532,43558,44833,41995,45858,7,2,5,2,1,0,0,0,0
+BE-M1117-2021,R22,regional road,BE241,Machelen,452,both,50,2,yes,22459,4.429,50.90866,,,,,,,,,,,3,2,2,0,0,0,0,0,0
+BE-M130-2021,R22,regional road,BE241,Vilvoorde,1423,both,90,2,yes,11757,4.44892,50.94027,,,,,,,,,,,0,0,1,1,0,1,0,1,1
+BE-M1756-2021,R22,regional road,BE241,Machelen,354,both,70,2,yes,27681,4.42907,50.89866,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2992-2021,R22,regional road,BE241,Machelen,33,both,70,1,yes,28914,4.44195,50.89433,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3035-2021,R22,regional road,BE241,Machelen,183,both,70,2,yes,18229,4.43367,50.91491,,,,,,,,,,,0,3,1,0,1,0,1,0,0
+BE-M3040-2021,R22,regional road,BE241,Machelen,269,both,50,2,yes,28251,4.42715,50.90144,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M400-2021,R22,regional road,BE241,Zaventem,779,both,70,2,yes,32143,4.45371,50.86934,,,,,,,,,,,0,2,1,1,0,0,0,1,2
+BE-M4034-2021,R22,regional road,BE241,Machelen,555,both,90,2,yes,11346,4.43742,50.91742,,,,,,,,,,,2,0,1,2,0,0,0,0,0
+BE-M415-2021,R22,regional road,BE241,Zaventem,558,both,50,1,yes,15110,4.46164,50.87718,,,,,,,,,,,0,3,2,1,0,1,0,0,0
+BE-M43-2021,R22,regional road,BE241,Machelen,40,both,70,3,yes,21492,4.43171,50.91277,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4620-2021,R22,regional road,BE241,Vilvoorde,85,both,70,1,yes,13394,4.44478,50.92224,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4977-2021,R22,regional road,BE241,Zaventem,334,both,50,1,yes,11267,4.46357,50.87915,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5316-2021,R22,regional road,BE241,Zaventem,614,both,120,4,yes,41562,4.46008,50.88568,,,,,,,,,,,0,1,3,0,0,1,0,2,2
+BE-M5453-2021,R22,regional road,BE241,Kraainem,75,both,70,3,yes,33412,4.45209,50.86642,,,,,,,,,,,2,0,0,0,0,0,0,2,0
+BE-M5495-2021,R22,regional road,BE241,Zaventem,184,both,70,3,yes,37438,4.45253,50.86743,,,,,,,,,,,0,0,0,0,0,1,0,0,1
+BE-M5688-2021,R22,regional road,BE241,Zaventem,669,both,70,2,yes,30466,4.44856,50.85828,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5954-2021,R22,regional road,BE241,Kraainem,81,both,120,4,yes,32402,4.45176,50.86539,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5984-2021,R22,regional road,BE241,Machelen,46,both,70,2,yes,28148,4.42743,50.90036,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6232-2021,R22,regional road,BE241,Machelen,179,both,70,2,yes,18229,4.4323,50.91352,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M6393-2021,R22,regional road,BE241,Machelen,284,both,50,2,yes,27703,4.43149,50.89744,,,,,,,,,,,0,0,1,0,1,0,0,3,1
+BE-M6425-2021,R22,regional road,BE241,Zaventem,30,both,120,2,yes,30405,4.44674,50.85657,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7072-2021,R22,regional road,BE241,Vilvoorde,455,both,70,2,yes,13565,4.44703,50.92371,,,,,,,,,,,0,0,0,0,0,2,1,0,0
+BE-M7348-2021,R22,regional road,BE241,Zaventem,378,both,70,2,yes,32043,4.45138,50.8631,,,,,,,,,,,3,1,1,0,0,0,0,0,0
+BE-M8129-2021,R22,regional road,BE241,Machelen,62,both,120,2,yes,33392,4.43391,50.89652,,,,,,,,,,,2,0,0,0,0,1,0,0,1
+BE-M8234-2021,R22,regional road,BE241,Machelen,248,both,70,2,yes,32199,4.43924,50.89499,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8538-2021,R22,regional road,BE241,Machelen,746,both,50,1,yes,26326,4.42708,50.90414,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8574-2021,R22,regional road,BE241,Zaventem,334,both,100,1,yes,37351,4.46104,50.88153,,,,,,,,,,,1,0,0,1,0,1,0,0,0
+BE-M87-2021,R22,regional road,BE241,Zaventem,72,both,50,2,yes,29009,4.45853,50.87492,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M8961-2021,R22,regional road,BE241,Vilvoorde,355,both,90,2,yes,19633,4.44193,50.92035,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M8999-2021,R22,regional road,BE241,Machelen,205,both,50,3,yes,22490,4.43103,50.91177,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M998-2021,R22,regional road,BE241,Machelen,188,both,50,2,yes,28300,4.43566,50.89599,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-V1025002824,A2,motorway,BE242,Rotselaar,3389,one,120,2,yes,,4.76005,50.94193,"observed, calculated by the source",35422,35550,36033,27004,26551,30035,33691,36833,37926,3,2,6,2,2,2,1,1,0
+BE-V1036002856,A2,motorway,BE242,Holsbeek,2785,one,120,2,yes,,4.80642,50.9561,"observed, calculated by the source",36105,35910,36558,26992,25674,29540,34284,38148,38266,1,2,2,0,1,0,0,0,0
+BE-V1719001025,A2,motorway,BE242,Rotselaar,518,one,120,2,yes,,4.79203,50.95134,"observed, calculated by the source",32752,32718,33223,24916,24914,31548,32951,34502,35581,1,0,0,1,0,0,0,0,0
+BE-V1901001905,A2,motorway,BE242,Leuven,379,one,120,2,yes,,4.6516,50.86724,"observed, calculated by the source",36229,35667,37076,28038,31078,34635,35329,36224,36913,0,0,0,0,1,0,0,0,0
+BE-V1902001906,A2,motorway,BE242,Leuven,541,one,120,2,yes,,4.6514,50.8657,"observed, calculated by the source",35195,34422,36016,27179,29464,34364,35679,37069,36724,1,0,0,0,0,1,1,1,0
+BE-V1905005167,A2,motorway,BE242,Leuven,634,one,120,,yes,,4.64854,50.86443,"observed, calculated by the source",43145,42944,43879,33056,36628,40763,41352,41890,42350,1,0,0,0,0,0,0,0,0
+BE-V1906003349,A2,motorway,BE242,Leuven,1052,one,120,2,yes,,4.65515,50.87066,"observed, calculated by the source",38938,37983,39532,29924,32608,38161,39719,41205,40981,1,2,0,1,0,1,2,0,1
+BE-V2088001036,A2,motorway,BE242,Rotselaar,556,one,120,2,yes,,4.79266,50.95069,"observed, calculated by the source",33474,33126,33848,24924,23190,31560,33662,35188,35406,1,0,0,0,0,0,0,0,0
+BE-V2811002815,A2,motorway,BE242,Bekkevoort,430,one,120,2,yes,,4.99742,50.95422,"observed, calculated by the source",25742,25892,26325,19432,21475,24191,24975,25940,26813,1,0,0,0,0,0,0,0,0
+BE-V2814003052,A2,motorway,BE242,Bekkevoort,364,one,120,2,yes,,5.00166,50.95126,"observed, calculated by the source",25241,25436,25801,19956,20277,23684,24268,25970,25942,0,0,0,0,0,0,0,0,0
+BE-V2815003269,A2,motorway,BE242,Bekkevoort,4159,one,120,2,yes,,4.94655,50.95636,"observed, calculated by the source",29662,29775,30090,22460,24354,28133,29083,30544,31360,3,6,3,0,1,0,1,1,4
+BE-V2824002828,A2,motorway,BE242,Leuven,739,one,120,2,yes,,4.74343,50.93258,"observed, calculated by the source",33137,32985,33321,24109,22757,31363,32922,34207,35033,1,1,1,0,0,0,1,0,0
+BE-V2825002829,A2,motorway,BE242,Leuven,634,one,120,2,yes,,4.74401,50.93182,"observed, calculated by the source",33714,33364,33363,24089,22480,31499,33823,35451,35402,0,1,1,0,0,2,0,1,0
+BE-V2828003153,A2,motorway,BE242,Leuven,2719,one,120,2,yes,,4.72886,50.92009,"observed, calculated by the source",40857,40885,40717,33022,31539,33699,37993,40611,42000,4,0,0,0,0,1,1,3,1
+BE-V2829002088,A2,motorway,BE242,Rotselaar,3484,one,120,2,yes,,4.76061,50.94126,"observed, calculated by the source",36467,36098,36592,27071,25385,30396,34741,38191,38231,6,2,4,1,0,2,1,2,0
+BE-V2852001719,A2,motorway,BE242,Holsbeek,2516,one,120,2,yes,,4.80604,50.95686,"observed, calculated by the source",35340,35243,35795,26789,24575,28989,32987,36528,37644,1,1,1,1,1,0,2,1,2
+BE-V2856002860,A2,motorway,BE242,Aarschot,528,one,120,2,yes,,4.83387,50.96409,"observed, calculated by the source",26116,26568,26744,19638,19022,24832,26050,26804,26768,1,0,0,0,0,0,0,0,2
+BE-V2857002852,A2,motorway,BE242,Aarschot,1321,one,120,2,yes,,4.83473,50.96463,"observed, calculated by the source",26361,26503,26776,19935,19075,25101,25717,26633,27455,0,1,0,0,1,2,0,2,0
+BE-V2860003698,A2,motorway,BE242,Aarschot,6513,one,120,2,yes,,4.87627,50.96086,"observed, calculated by the source",31031,30860,31485,23387,23900,29455,31067,32381,32349,3,3,4,1,3,2,9,4,3
+BE-V3153003157,A2,motorway,BE242,Leuven,636,one,120,2,yes,,4.71493,50.90815,"observed, calculated by the source",37255,37079,36704,,,35266,36108,36672,38484,1,0,0,0,0,0,1,0,0
+BE-V3154003158,A2,motorway,BE242,Leuven,287,one,120,2,yes,,4.71437,50.90647,"observed, calculated by the source",37043,35047,33021,31582,28614,32968,30399,36943,37870,0,0,0,0,1,0,0,0,0
+BE-V3157005360,A2,motorway,BE242,Leuven,1696,one,120,3,yes,,4.7001,50.90142,"observed, calculated by the source",43379,40574,43293,34593,37783,40393,41687,41909,43903,0,0,2,2,1,3,0,3,1
+BE-V3158002825,A2,motorway,BE242,Holsbeek,3030,one,120,2,yes,,4.72864,50.91863,"observed, calculated by the source",40695,39840,38276,30626,27291,32765,37233,41779,42383,2,0,2,3,1,5,6,1,5
+BE-V3269003701,A2,motorway,BE242,Tielt-Winge,444,one,120,2,yes,,4.93271,50.95769,"observed, calculated by the source",27549,27843,28134,20918,22428,26273,27105,28356,29156,0,0,1,0,0,0,0,0,0
+BE-V3348001901,A2,motorway,BE242,Leuven,913,one,120,2,yes,,4.65497,50.87301,"observed, calculated by the source",40001,39301,40806,30862,34540,38488,39037,40211,41016,0,1,0,1,0,0,0,0,0
+BE-V3349003626,A2,motorway,BE242,Leuven,560,one,120,2,yes,,4.66376,50.87768,"observed, calculated by the source",36343,35796,36932,27561,29916,35498,37086,38427,38259,1,0,0,0,0,0,0,0,0
+BE-V3352003348,A2,motorway,BE242,Leuven,592,one,120,2,yes,,4.66143,50.87772,"observed, calculated by the source",37506,37172,38155,28489,31816,35400,36041,37001,37899,2,0,0,0,0,0,0,0,0
+BE-V3626005451,A2,motorway,BE242,Leuven,481,one,120,,yes,,4.6699,50.8806,"observed, calculated by the source",40323,38966,40850,31081,33786,39421,41787,42976,42787,0,0,0,0,0,1,0,0,0
+BE-V3698003700,A2,motorway,BE242,Tielt-Winge,441,one,120,2,yes,,4.93268,50.95693,"observed, calculated by the source",27494,27332,27728,20231,21284,25720,26955,28329,28240,0,0,0,0,1,0,2,0,0
+BE-V3700002814,A2,motorway,BE242,Bekkevoort,4685,one,120,2,yes,,4.99509,50.95421,"observed, calculated by the source",29374,29313,29713,22403,23123,27619,28551,30494,30517,0,2,2,0,0,1,0,2,0
+BE-V3701002857,A2,motorway,BE242,Aarschot,6084,one,120,2,yes,,4.88131,50.96127,"observed, calculated by the source",31252,31327,31817,23983,23659,29661,30805,32217,33103,6,7,2,2,1,4,6,1,3
+BE-V5169001902,A2,motorway,BE242,Leuven,2047,one,70,,yes,,4.64736,50.8619,"observed, calculated by the source",44105,43722,44802,33491,36648,42042,43230,44357,43598,0,1,6,0,3,1,0,0,1
+BE-V5175005361,A2,motorway,BE242,Leuven,793,one,120,2,yes,,4.68016,50.89067,"observed, calculated by the source",40421,38942,40923,30904,32951,38770,41726,41348,41226,2,1,0,3,0,0,0,1,1
+BE-V5360005366,A2,motorway,BE242,Herent,736,one,120,2,yes,,4.68748,50.89444,"observed, calculated by the source",34207,32323,34306,24078,27830,32248,33358,33526,35023,2,0,1,0,1,0,0,1,0
+BE-V5361005363,A2,motorway,BE242,Leuven,675,one,120,2,yes,,4.68799,50.89374,"observed, calculated by the source",33188,31896,33564,24365,26333,30733,33560,34393,34431,0,0,2,0,1,0,1,0,0
+BE-V5363003154,A2,motorway,BE242,Leuven,1765,one,120,2,yes,,4.7001,50.90047,"observed, calculated by the source",42694,41524,41428,32619,33577,39025,40004,42719,42949,3,3,3,1,1,1,2,2,2
+BE-V5366005450,A2,motorway,BE242,Herent,742,one,120,2,yes,,4.67907,50.89109,"observed, calculated by the source",42327,40783,42583,31494,34708,39958,42123,41187,41933,0,0,0,0,0,0,0,0,1
+BE-V5450000559,A2,motorway,BE242,Herent,895,one,120,,yes,,4.6734,50.88598,"observed, calculated by the source",36318,35113,36897,27257,30773,34714,35836,36303,36470,0,0,0,1,0,1,1,1,0
+BE-V5451005175,A2,motorway,BE242,Leuven,798,one,120,,yes,,4.67412,50.8852,"observed, calculated by the source",35554,34030,35977,26876,29148,34741,37164,37566,36783,1,0,0,1,1,0,1,0,1
+BE-V559003352,A2,motorway,BE242,Herent,448,one,120,,yes,,4.668,50.8804,"observed, calculated by the source",40316,39327,40990,30965,34554,38104,39283,40124,40991,1,0,0,0,0,0,0,0,0
+BE-V2443005425,A3,motorway,BE242,Bertem,6929,one,120,3,yes,,4.58917,50.86412,"observed, calculated by the source",63442,65566,65888,49130,54558,57828,61120,64025,62347,8,1,3,2,5,8,5,4,5
+BE-V2561003254,A3,motorway,BE242,Leuven,840,one,120,3,yes,,4.71769,50.84515,"observed, calculated by the source",27999,27637,26021,21548,24172,25306,26934,27045,27259,1,2,1,0,0,0,0,0,0
+BE-V2618002518,A3,motorway,BE242,Landen,694,one,120,3,yes,,5.08109,50.71304,"observed, calculated by the source",17635,17787,17509,13571,15576,15840,16700,16016,16775,0,0,0,0,0,0,0,0,1
+BE-V2870006088,A3,motorway,BE242,Oud-Heverlee,338,one,120,,yes,,4.71498,50.8445,"observed, calculated by the source",34603,36204,36733,27744,31460,32290,33578,34338,35207,1,0,0,1,1,0,0,0,0
+BE-V3252003712,A3,motorway,BE242,Bierbeek,6693,one,120,,yes,,4.78044,50.83382,"observed, calculated by the source",32003,33178,33503,25700,28512,29837,31026,31651,32323,1,4,0,2,3,1,7,0,6
+BE-V3254001016,A3,motorway,BE242,Oud-Heverlee,3534,one,120,,yes,,4.6701,50.85062,"observed, calculated by the source",39249,39190,39332,30681,34641,35510,37909,38705,38957,0,2,0,3,5,4,2,2,2
+BE-V3575005395,A3,motorway,BE242,Tienen,694,one,120,3,yes,,4.92157,50.78157,"observed, calculated by the source",20237,20333,19976,15580,17545,18007,18780,19313,19403,0,0,1,0,0,0,2,0,0
+BE-V3712003716,A3,motorway,BE242,Boutersem,806,one,120,3,yes,,4.81573,50.8259,"observed, calculated by the source",27874,28428,28507,21849,25487,25815,26667,27419,28027,1,0,0,0,0,0,0,1,0
+BE-V3713003717,A3,motorway,BE242,Boutersem,456,one,120,3,yes,,4.81442,50.82703,"observed, calculated by the source",28026,28192,28034,21562,25296,25286,26587,27167,27441,0,0,0,0,0,0,0,0,1
+BE-V3716003726,A3,motorway,BE242,Hoegaarden,8111,one,120,3,yes,,4.88229,50.80082,"observed, calculated by the source",28592,28955,29500,22742,26313,26635,27681,28331,28732,4,3,3,2,2,1,8,5,3
+BE-V3717002561,A3,motorway,BE242,Bierbeek,6516,one,120,3,yes,,4.77861,50.83504,"observed, calculated by the source",32391,32499,32074,25458,28033,29355,31116,31381,31853,6,11,9,5,6,6,3,2,5
+BE-V3726005398,A3,motorway,BE242,Hoegaarden,985,one,120,3,yes,,4.92054,50.78117,"observed, calculated by the source",19913,20172,21080,15945,18002,18616,19224,19789,20174,0,1,0,2,0,0,0,0,0
+BE-V5164005423,A3,motorway,BE242,Bertem,1185,one,120,,yes,,4.62295,50.85988,"observed, calculated by the source",64867,64234,65624,49890,54694,56998,61357,61870,61899,8,3,4,2,3,0,0,3,0
+BE-V5174002870,A3,motorway,BE242,Oud-Heverlee,3645,one,120,,yes,,4.66968,50.84989,"observed, calculated by the source",39251,40062,40288,30679,34666,35723,37501,39405,39211,2,3,5,3,1,2,0,5,2
+BE-V5395003713,A3,motorway,BE242,Tienen,8558,one,120,3,yes,,4.88336,50.80128,"observed, calculated by the source",28711,28864,28731,22385,25910,26080,27443,27955,28132,7,7,1,1,2,7,3,5,7
+BE-V5398006426,A3,motorway,BE242,Hoegaarden,3070,one,120,3,yes,,4.9404,50.76373,"observed, calculated by the source",22491,23070,23514,18012,20309,20939,21520,22215,22640,2,0,0,2,0,1,0,0,0
+BE-V5423005429,A3,motorway,BE242,Bertem,376,one,120,,yes,,4.609,50.86177,"observed, calculated by the source",59411,59933,60242,45272,50728,53628,55375,55610,54879,0,1,0,0,0,0,0,0,0
+BE-V5425005432,A3,motorway,BE242,Bertem,375,one,120,,yes,,4.61508,50.86012,"observed, calculated by the source",61468,61744,61623,47660,51320,55815,57921,60241,57677,1,1,0,0,0,0,0,0,5
+BE-V5429002439,A3,motorway,BE242,Kortenberg,6504,one,120,4,yes,,4.58653,50.86535,"observed, calculated by the source",62331,63950,64250,48920,54110,57071,59014,59375,60072,9,7,7,5,7,9,11,5,8
+BE-V5432005163,A3,motorway,BE242,Bertem,800,one,120,,yes,,4.62477,50.85881,"observed, calculated by the source",66652,66838,67166,50942,56262,61023,63189,64740,63601,5,2,2,1,1,2,4,1,1
+BE-V6088003252,A3,motorway,BE242,Oud-Heverlee,221,one,120,,yes,,4.71866,50.8443,"observed, calculated by the source",27349,28918,29172,22334,24902,25921,26982,27415,27922,0,0,0,0,0,0,0,0,0
+BE-V6427003575,A3,motorway,BE242,Tienen,3261,one,120,3,yes,,4.94128,50.76432,"observed, calculated by the source",22687,22911,22625,17630,19875,20341,21195,21748,21905,1,2,1,0,2,1,0,0,0
+BE-V2296004627,A4,motorway,BE242,Tervuren,924,one,90,4,yes,,4.47115,50.79889,"observed, calculated by the source",55538,55364,54603,43507,49804,52877,53286,48947,47055,0,4,3,3,3,6,2,6,2
+BE-M1501-2021,N10,regional road,BE242,Aarschot,2151,both,70,1,yes,14201,4.86288,50.97842,,,,,,,,,,,5,3,3,1,4,2,3,3,4
+BE-M1804-2021,N10,regional road,BE242,Begijnendijk,56,both,50,1,yes,21822,4.78995,51.02205,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M206-2021,N10,regional road,BE242,Scherpenheuvel-Zichem,99,both,70,1,yes,10448,4.9489,50.97823,,,,,,,,,,,1,0,0,1,0,0,0,1,0
+BE-M2243-2021,N10,regional road,BE242,Scherpenheuvel-Zichem,833,both,70,2,yes,11454,4.95472,50.97867,,,,,,,,,,,1,2,1,1,1,1,2,1,2
+BE-M2752-2021,N10,regional road,BE242,Begijnendijk,858,both,70,2,yes,22135,4.78488,51.02466,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M3471-2021,N10,regional road,BE242,Aarschot,288,both,50,2,yes,17868,4.82981,51.00075,,,,,,,,,,,3,2,1,0,1,1,1,1,1
+BE-M3732-2021,N10,regional road,BE242,Aarschot,98,both,70,2,yes,17127,4.82768,51.00236,,,,,,,,,,,0,0,0,1,2,0,0,1,0
+BE-M3767-2021,N10,regional road,BE242,Aarschot,105,both,50,1,yes,11506,4.89497,50.9743,,,,,,,,,,,0,0,1,0,0,0,0,0,1
+BE-M4386-2021,N10,regional road,BE242,Begijnendijk,2452,both,70,2,yes,16647,4.80485,51.01461,,,,,,,,,,,3,3,1,3,3,1,3,3,3
+BE-M4587-2021,N10,regional road,BE242,Begijnendijk,901,both,70,2,yes,19816,4.77513,51.02955,,,,,,,,,,,0,1,1,1,0,0,0,1,0
+BE-M4665-2021,N10,regional road,BE242,Diest,399,both,30,1,yes,13191,5.0454,50.98015,,,,,,,,,,,0,0,0,0,1,0,1,1,0
+BE-M4760-2021,N10,regional road,BE242,Scherpenheuvel-Zichem,132,both,30,1,yes,10007,4.97695,50.98012,,,,,,,,,,,1,0,0,0,2,1,1,1,0
+BE-M4870-2021,N10,regional road,BE242,Aarschot,976,both,70,2,yes,17142,4.82075,51.00523,,,,,,,,,,,3,1,0,3,1,0,3,2,1
+BE-M525-2021,N10,regional road,BE242,Begijnendijk,129,both,50,1,yes,18058,4.79106,51.0215,,,,,,,,,,,0,0,0,1,0,0,1,0,0
+BE-M549-2021,N10,regional road,BE242,Aarschot,1184,both,50,1,yes,13700,4.88619,50.97537,,,,,,,,,,,0,0,1,2,0,0,5,0,1
+BE-M6228-2021,N10,regional road,BE242,Scherpenheuvel-Zichem,1234,both,50,2,yes,10607,4.96753,50.97957,,,,,,,,,,,5,3,2,1,0,1,1,4,0
+BE-M6572-2021,N10,regional road,BE242,Scherpenheuvel-Zichem,321,both,70,1,yes,13703,4.93191,50.97704,,,,,,,,,,,0,1,0,1,3,2,1,0,0
+BE-M6791-2021,N10,regional road,BE242,Aarschot,1767,both,70,2,yes,9547,4.91461,50.97587,,,,,,,,,,,2,1,2,3,3,0,0,2,1
+BE-M6811-2021,N10,regional road,BE242,Begijnendijk,75,both,50,1,yes,17917,4.79221,51.02091,,,,,,,,,,,0,1,0,1,0,0,1,1,1
+BE-M752-2021,N10,regional road,BE242,Aarschot,609,both,50,2,yes,9188,4.89884,50.97444,,,,,,,,,,,0,0,1,1,1,2,0,1,0
+BE-M8013-2021,N10,regional road,BE242,Scherpenheuvel-Zichem,261,both,70,1,yes,10189,4.92841,50.97682,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M9162-2021,N10,regional road,BE242,Aarschot,306,both,70,1,yes,18216,4.84567,50.98042,,,,,,,,,,,0,0,0,0,1,0,1,0,0
+BE-M1051-2021,N127,regional road,BE242,Diest,747,both,50,2,yes,9808,5.03021,51.00048,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M2217-2021,N127,regional road,BE242,Diest,121,both,50,2,yes,11682,5.03264,50.99642,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M4473-2021,N127,regional road,BE242,Diest,91,both,50,2,yes,13569,5.03238,50.99521,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4686-2021,N127,regional road,BE242,Scherpenheuvel-Zichem,1086,both,50,2,yes,9196,5.01592,51.0263,,,,,,,,,,,0,0,2,1,0,0,2,1,0
+BE-M5496-2021,N127,regional road,BE242,Scherpenheuvel-Zichem,223,both,50,2,yes,9475,5.01328,51.03178,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M5497-2021,N127,regional road,BE242,Diest,221,both,50,2,yes,9328,5.03269,50.99773,,,,,,,,,,,0,1,0,0,1,0,0,0,0
+BE-M6833-2021,N127,regional road,BE242,Diest,1647,both,50,2,yes,9232,5.02274,51.01229,,,,,,,,,,,0,1,1,0,1,1,0,1,2
+BE-M6996-2021,N127,regional road,BE242,Diest,171,both,50,2,yes,9838,5.02797,51.004,,,,,,,,,,,0,0,0,0,1,0,0,0,1
+BE-M7582-2021,N127,regional road,BE242,Diest,559,both,70,2,yes,14259,5.03531,50.9943,,,,,,,,,,,2,1,0,0,0,0,0,0,0
+BE-M7667-2021,N127,regional road,BE242,Scherpenheuvel-Zichem,311,both,70,2,yes,9542,5.01884,51.02029,,,,,,,,,,,0,0,1,0,0,0,0,2,0
+BE-M5474-2021,N165,regional road,BE242,Scherpenheuvel-Zichem,376,both,70,2,yes,9220,4.97922,51.03167,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1440-2021,N174,regional road,BE242,Diest,668,both,70,1,yes,10227,5.07216,51.01031,,,,,,,,,,,0,0,0,1,0,2,2,3,0
+BE-M217-2021,N174,regional road,BE242,Diest,1053,both,70,2,yes,12505,5.07428,51.01739,,,,,,,,,,,2,1,0,0,0,1,0,0,1
+BE-M443-2021,N174,regional road,BE242,Diest,384,both,50,2,yes,10137,5.06866,50.9967,,,,,,,,,,,1,0,0,1,1,1,3,0,2
+BE-M6506-2021,N174,regional road,BE242,Diest,1032,both,70,2,yes,10130,5.07102,51.00277,,,,,,,,,,,1,0,1,0,1,0,1,0,1
+BE-M124-2021,N19,regional road,BE242,Leuven,116,both,50,1,yes,12332,4.70651,50.88747,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1315-2021,N19,regional road,BE242,Leuven,1470,both,50,2,yes,12901,4.72627,50.93339,,,,,,,,,,,1,4,2,2,1,6,2,3,3
+BE-M1410-2021,N19,regional road,BE242,Aarschot,338,both,50,2,yes,9809,4.82151,50.98001,,,,,,,,,,,0,1,0,0,0,1,1,2,1
+BE-M1419-2021,N19,regional road,BE242,Leuven,125,both,30,2,yes,16534,4.71286,50.90919,,,,,,,,,,,0,0,0,0,2,2,0,0,0
+BE-M1798-2021,N19,regional road,BE242,Aarschot,87,both,50,1,yes,17732,4.83478,51.00026,,,,,,,,,,,0,2,1,0,1,0,1,0,2
+BE-M197-2021,N19,regional road,BE242,Leuven,863,both,50,2,yes,15950,4.71787,50.91824,,,,,,,,,,,1,1,0,1,1,3,0,0,0
+BE-M1987-2021,N19,regional road,BE242,Aarschot,774,both,50,2,yes,17008,4.82767,50.98238,,,,,,,,,,,0,0,0,2,1,1,2,0,1
+BE-M2267-2021,N19,regional road,BE242,Aarschot,1040,both,70,2,yes,19189,4.83912,51.01066,,,,,,,,,,,1,1,2,0,2,2,3,1,3
+BE-M2372-2021,N19,regional road,BE242,Leuven,674,both,50,2,yes,14199,4.71126,50.90633,,,,,,,,,,,0,1,1,3,1,6,0,0,5
+BE-M2500-2021,N19,regional road,BE242,Aarschot,183,both,30,1,yes,22921,4.8399,50.99216,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M2537-2021,N19,regional road,BE242,Aarschot,130,both,50,2,yes,21086,4.83669,51.00484,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2631-2021,N19,regional road,BE242,Leuven,55,both,50,1,yes,14170,4.70916,50.90358,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M3249-2021,N19,regional road,BE242,Rotselaar,1618,both,50,2,yes,17152,4.74464,50.94374,,,,,,,,,,,1,4,6,4,3,4,6,2,1
+BE-M4083-2021,N19,regional road,BE242,Aarschot,854,both,70,2,yes,10404,4.81223,50.97642,,,,,,,,,,,0,0,1,0,3,0,0,0,1
+BE-M411-2021,N19,regional road,BE242,Aarschot,373,both,50,1,yes,20871,4.8357,51.00241,,,,,,,,,,,0,0,1,0,0,3,0,1,4
+BE-M4312-2021,N19,regional road,BE242,Leuven,459,both,50,2,yes,16187,4.71463,50.9124,,,,,,,,,,,1,0,1,1,2,1,6,3,3
+BE-M4456-2021,N19,regional road,BE242,Aarschot,827,both,50,2,yes,22357,4.83534,50.99605,,,,,,,,,,,1,3,0,1,2,0,4,5,2
+BE-M4504-2021,N19,regional road,BE242,Leuven,277,both,50,2,yes,15747,4.72039,50.92279,,,,,,,,,,,0,1,0,0,1,1,0,2,1
+BE-M4705-2021,N19,regional road,BE242,Aarschot,1603,both,70,2,yes,13034,4.79764,50.97076,,,,,,,,,,,1,3,3,0,2,1,1,0,1
+BE-M4849-2021,N19,regional road,BE242,Aarschot,96,both,30,1,yes,21024,4.83705,51.00571,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M635-2021,N19,regional road,BE242,Holsbeek,46,both,50,2,yes,15997,4.71584,50.91457,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M6673-2021,N19,regional road,BE242,Leuven,522,both,50,2,yes,14505,4.70702,50.89718,,,,,,,,,,,2,1,1,0,0,0,0,2,1
+BE-M6812-2021,N19,regional road,BE242,Leuven,34,both,50,2,yes,14169,4.70955,50.90424,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6871-2021,N19,regional road,BE242,Leuven,372,both,30,2,yes,12906,4.72193,50.92558,,,,,,,,,,,2,3,2,3,0,2,3,1,1
+BE-M7161-2021,N19,regional road,BE242,Rotselaar,213,both,70,2,yes,16146,4.73495,50.93858,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7181-2021,N19,regional road,BE242,Aarschot,56,both,30,1,yes,21087,4.83642,51.00418,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7387-2021,N19,regional road,BE242,Aarschot,73,both,30,2,yes,22914,4.83861,50.99288,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M740-2021,N19,regional road,BE242,Aarschot,152,both,70,2,yes,9302,4.8183,50.97877,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7473-2021,N19,regional road,BE242,Rotselaar,40,both,30,2,yes,20134,4.75349,50.94841,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7700-2021,N19,regional road,BE242,Leuven,264,both,50,1,yes,14376,4.70922,50.90173,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7894-2021,N19,regional road,BE242,Leuven,856,both,50,2,yes,14576,4.70692,50.89112,,,,,,,,,,,1,1,1,0,2,2,0,4,0
+BE-M8112-2021,N19,regional road,BE242,Aarschot,148,both,50,2,yes,21732,4.8344,50.99929,,,,,,,,,,,1,0,1,1,0,1,0,3,0
+BE-M8293-2021,N19,regional road,BE242,Leuven,35,both,30,2,yes,16432,4.71333,50.91006,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8496-2021,N19,regional road,BE242,Leuven,110,both,50,1,yes,14238,4.70946,50.9029,,,,,,,,,,,0,0,1,1,2,0,0,0,0
+BE-M8657-2021,N19,regional road,BE242,Leuven,78,both,70,2,yes,14505,4.70708,50.9005,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8854-2021,N19,regional road,BE242,Rotselaar,3170,both,70,2,yes,18001,4.77035,50.95796,,,,,,,,,,,3,1,2,3,4,5,4,1,6
+BE-M1065-2021,N2,regional road,BE242,Lubbeek,422,both,70,2,yes,17608,4.81281,50.89385,,,,,,,,,,,0,1,0,0,0,0,0,0,1
+BE-M1193-2021,N2,regional road,BE242,Leuven,288,both,50,2,yes,13320,4.74273,50.88638,,,,,,,,,,,0,0,1,0,0,2,1,0,3
+BE-M1264-2021,N2,regional road,BE242,Diest,630,both,50,1,yes,18031,5.06669,50.97424,,,,,,,,,,,0,1,0,0,0,2,2,3,3
+BE-M1291-2021,N2,regional road,BE242,Leuven,150,both,50,3,yes,19095,4.71582,50.88455,,,,,,,,,,,1,1,0,2,2,0,1,0,1
+BE-M1390-2021,N2,regional road,BE242,Diest,1136,both,70,1,yes,16577,5.03034,50.96637,,,,,,,,,,,0,3,0,0,0,1,0,0,0
+BE-M1401-2021,N2,regional road,BE242,Kortenberg,898,both,50,2,yes,17816,4.53071,50.88465,,,,,,,,,,,1,1,1,2,0,0,1,0,0
+BE-M1412-2021,N2,regional road,BE242,Diest,134,both,70,2,yes,20198,5.07794,50.96583,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M1439-2021,N2,regional road,BE242,Leuven,195,both,50,2,yes,14148,4.73937,50.88578,,,,,,,,,,,0,2,0,0,0,0,1,0,0
+BE-M1639-2021,N2,regional road,BE242,Bekkevoort,31,both,120,2,yes,11439,4.99739,50.95192,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M184-2021,N2,regional road,BE242,Lubbeek,406,both,70,1,yes,17870,4.79575,50.89168,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M188-2021,N2,regional road,BE242,Kortenberg,1312,both,70,2,yes,11710,4.5791,50.89242,,,,,,,,,,,2,0,2,0,1,0,0,0,1
+BE-M1948-2021,N2,regional road,BE242,Leuven,162,both,50,2,yes,17456,4.71919,50.88371,,,,,,,,,,,1,0,0,2,3,1,1,2,1
+BE-M2058-2021,N2,regional road,BE242,Lubbeek,70,both,70,1,yes,18189,4.82874,50.89739,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2224-2021,N2,regional road,BE242,Leuven,552,both,50,2,yes,14571,4.73252,50.88487,,,,,,,,,,,4,0,1,1,2,1,2,2,1
+BE-M2448-2021,N2,regional road,BE242,Bekkevoort,1142,both,70,2,yes,9841,4.96327,50.94154,,,,,,,,,,,1,1,4,2,0,0,0,0,0
+BE-M2455-2021,N2,regional road,BE242,Kortenberg,460,both,70,1,yes,15198,4.5669,50.89115,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M2506-2021,N2,regional road,BE242,Kortenberg,554,both,50,2,yes,16536,4.54006,50.88725,,,,,,,,,,,4,3,3,1,1,2,2,1,2
+BE-M2508-2021,N2,regional road,BE242,Tielt-Winge,114,both,50,2,yes,15372,4.87981,50.90817,,,,,,,,,,,0,0,0,1,0,1,1,0,0
+BE-M2627-2021,N2,regional road,BE242,Kortenberg,734,both,70,2,yes,14856,4.55876,50.89034,,,,,,,,,,,0,1,1,0,0,0,2,1,0
+BE-M2726-2021,N2,regional road,BE242,Herent,407,both,50,,yes,19582,4.66937,50.88622,,,,,,,,,,,3,2,1,1,0,3,1,2,4
+BE-M2768-2021,N2,regional road,BE242,Bekkevoort,368,both,30,1,yes,13732,4.97764,50.94549,,,,,,,,,,,0,0,1,0,1,0,1,0,0
+BE-M2790-2021,N2,regional road,BE242,Bekkevoort,167,both,50,1,yes,9841,4.97304,50.94421,,,,,,,,,,,0,0,1,0,1,0,0,0,0
+BE-M3007-2021,N2,regional road,BE242,Diest,1151,both,50,1,yes,16577,5.0401,50.97419,,,,,,,,,,,1,0,6,1,1,3,4,7,13
+BE-M3053-2021,N2,regional road,BE242,Tielt-Winge,436,both,50,1,yes,14157,4.87401,50.9075,,,,,,,,,,,2,1,1,0,0,1,2,2,0
+BE-M3139-2021,N2,regional road,BE242,Bekkevoort,67,both,50,1,yes,13732,4.98042,50.94623,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3190-2021,N2,regional road,BE242,Leuven,8,both,50,2,yes,17041,4.7282,50.8845,,,,,,,,,,,0,1,1,0,0,0,0,0,1
+BE-M3314-2021,N2,regional road,BE242,Tielt-Winge,236,both,70,2,yes,12866,4.94737,50.93722,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3322-2021,N2,regional road,BE242,Kortenberg,399,both,70,1,yes,18642,4.52284,50.88241,,,,,,,,,,,0,0,0,0,0,0,0,2,0
+BE-M3340-2021,N2,regional road,BE242,Leuven,121,both,50,2,yes,11939,4.74523,50.88683,,,,,,,,,,,0,0,0,0,0,1,1,0,1
+BE-M3395-2021,N2,regional road,BE242,Leuven,152,both,70,2,yes,12001,4.75277,50.88818,,,,,,,,,,,2,1,0,1,2,0,0,0,0
+BE-M3597-2021,N2,regional road,BE242,Tielt-Winge,1065,both,70,2,yes,10518,4.92789,50.9286,,,,,,,,,,,0,0,2,0,1,1,1,0,1
+BE-M364-2021,N2,regional road,BE242,Bekkevoort,62,both,120,2,yes,20035,4.99848,50.95232,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3765-2021,N2,regional road,BE242,Kortenberg,237,both,50,1,yes,14856,4.55183,50.88961,,,,,,,,,,,0,0,0,0,0,1,1,1,0
+BE-M3928-2021,N2,regional road,BE242,Leuven,150,both,120,2,yes,20424,4.67302,50.88538,,,,,,,,,,,2,0,3,1,1,2,1,0,0
+BE-M4168-2021,N2,regional road,BE242,Leuven,149,both,50,2,yes,14176,4.73713,50.88539,,,,,,,,,,,0,0,1,0,0,0,1,0,0
+BE-M4389-2021,N2,regional road,BE242,Tielt-Winge,968,both,70,2,yes,14474,4.86584,50.90585,,,,,,,,,,,1,1,1,2,0,3,1,3,3
+BE-M4505-2021,N2,regional road,BE242,Bekkevoort,158,both,50,1,yes,11795,4.98153,50.94653,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4533-2021,N2,regional road,BE242,Lubbeek,538,both,70,1,yes,16733,4.78245,50.89063,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M4666-2021,N2,regional road,BE242,Bekkevoort,1173,both,70,3,yes,10991,4.98999,50.94943,,,,,,,,,,,1,0,2,0,0,1,1,3,1
+BE-M4673-2021,N2,regional road,BE242,Leuven,834,both,70,2,yes,12921,4.7629,50.88909,,,,,,,,,,,1,1,0,1,2,0,2,0,9
+BE-M4709-2021,N2,regional road,BE242,Lubbeek,618,both,70,1,yes,16228,4.77465,50.89001,,,,,,,,,,,1,0,1,0,1,0,0,0,0
+BE-M4729-2021,N2,regional road,BE242,Tielt-Winge,2295,both,70,3,yes,12814,4.89872,50.91484,,,,,,,,,,,0,3,0,0,0,1,3,1,1
+BE-M4847-2021,N2,regional road,BE242,Herent,617,both,70,,yes,14730,4.61594,50.89618,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M5016-2021,N2,regional road,BE242,Bekkevoort,545,both,70,1,yes,16577,5.02255,50.96068,,,,,,,,,,,0,1,0,1,0,0,0,1,0
+BE-M5078-2021,N2,regional road,BE242,Leuven,260,both,50,2,yes,15830,4.67573,50.88482,,,,,,,,,,,0,0,1,0,0,2,0,4,0
+BE-M5164-2021,N2,regional road,BE242,Kortenberg,859,both,70,2,yes,15967,4.59375,50.89392,,,,,,,,,,,0,1,1,0,1,0,0,0,0
+BE-M5173-2021,N2,regional road,BE242,Lubbeek,66,both,70,1,yes,17882,4.79991,50.892,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M5187-2021,N2,regional road,BE242,Leuven,378,both,50,2,yes,11747,4.74886,50.88748,,,,,,,,,,,0,0,0,0,0,2,0,0,1
+BE-M5198-2021,N2,regional road,BE242,Leuven,290,both,50,1,yes,16009,4.67936,50.884,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5464-2021,N2,regional road,BE242,Leuven,66,both,50,2,yes,19198,4.71693,50.88401,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M561-2021,N2,regional road,BE242,Herent,892,both,70,,yes,15754,4.63278,50.89434,,,,,,,,,,,0,1,1,0,0,0,1,1,0
+BE-M5712-2021,N2,regional road,BE242,Lubbeek,1021,both,70,1,yes,15796,4.83994,50.90007,,,,,,,,,,,0,1,1,1,0,0,0,0,0
+BE-M5730-2021,N2,regional road,BE242,Lubbeek,949,both,70,1,yes,18258,4.82199,50.89578,,,,,,,,,,,2,1,1,3,0,0,0,2,0
+BE-M5845-2021,N2,regional road,BE242,Leuven,570,both,50,2,yes,17230,4.72386,50.88412,,,,,,,,,,,4,5,8,3,3,6,6,5,3
+BE-M5912-2021,N2,regional road,BE242,Herent,315,both,70,,yes,14746,4.62442,50.89619,,,,,,,,,,,1,0,0,0,0,0,0,0,2
+BE-M6002-2021,N2,regional road,BE242,Leuven,115,both,70,2,yes,11636,4.7541,50.8884,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M6190-2021,N2,regional road,BE242,Leuven,131,both,50,1,yes,13183,4.68211,50.88339,,,,,,,,,,,0,0,1,1,3,3,1,1,0
+BE-M631-2021,N2,regional road,BE242,Lubbeek,295,both,70,1,yes,17046,4.83128,50.898,,,,,,,,,,,0,0,0,1,1,0,0,1,0
+BE-M6312-2021,N2,regional road,BE242,Tielt-Winge,289,both,70,1,yes,12814,4.91336,50.92194,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6855-2021,N2,regional road,BE242,Kortenberg,452,both,50,1,yes,17196,4.54676,50.88909,,,,,,,,,,,0,2,2,0,0,1,0,0,0
+BE-M6885-2021,N2,regional road,BE242,Leuven,225,both,70,2,yes,11853,4.75548,50.8885,,,,,,,,,,,0,0,0,0,0,2,0,0,0
+BE-M6982-2021,N2,regional road,BE242,Tielt-Winge,455,both,70,3,yes,11338,4.91885,50.92448,,,,,,,,,,,1,1,1,0,0,0,0,0,0
+BE-M6994-2021,N2,regional road,BE242,Tielt-Winge,152,both,50,2,yes,15389,4.87818,50.9078,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M7203-2021,N2,regional road,BE242,Diest,665,both,50,1,yes,19201,5.05927,50.97751,,,,,,,,,,,3,7,0,1,2,1,3,2,1
+BE-M7350-2021,N2,regional road,BE242,Bekkevoort,269,both,120,2,yes,20034,5.0003,50.95294,,,,,,,,,,,0,0,2,0,1,1,0,3,0
+BE-M7367-2021,N2,regional road,BE242,Tielt-Winge,247,both,50,2,yes,14560,4.88195,50.90884,,,,,,,,,,,1,1,0,0,0,0,1,1,0
+BE-M741-2021,N2,regional road,BE242,Lubbeek,219,both,70,1,yes,17451,4.79152,50.89135,,,,,,,,,,,0,0,0,0,0,1,0,0,1
+BE-M7651-2021,N2,regional road,BE242,Lubbeek,685,both,70,2,yes,17608,4.80507,50.89272,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M7691-2021,N2,regional road,BE242,Tielt-Winge,100,both,70,1,yes,11338,4.91585,50.92306,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7814-2021,N2,regional road,BE242,Diest,842,both,70,1,yes,19156,5.07395,50.96947,,,,,,,,,,,1,2,0,1,0,0,1,1,1
+BE-M7904-2021,N2,regional road,BE242,Bekkevoort,711,both,70,1,yes,15455,5.01431,50.95783,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M8227-2021,N2,regional road,BE242,Tielt-Winge,859,both,70,1,yes,13760,4.85384,50.90321,,,,,,,,,,,0,0,1,0,1,0,0,1,0
+BE-M8303-2021,N2,regional road,BE242,Bekkevoort,671,both,70,1,yes,17856,5.00565,50.95482,,,,,,,,,,,1,0,0,0,1,1,1,0,1
+BE-M8393-2021,N2,regional road,BE242,Herent,670,both,70,,yes,15984,4.6045,50.89501,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M8483-2021,N2,regional road,BE242,Bekkevoort,109,both,70,1,yes,12523,4.95235,50.93857,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8521-2021,N2,regional road,BE242,Tielt-Winge,1060,both,70,2,yes,11743,4.94015,50.9342,,,,,,,,,,,0,2,0,0,1,0,0,0,0
+BE-M8683-2021,N2,regional road,BE242,Herent,522,both,70,,yes,16652,4.64275,50.89215,,,,,,,,,,,0,0,0,0,0,1,1,4,0
+BE-M8791-2021,N2,regional road,BE242,Lubbeek,313,both,70,1,yes,17275,4.78839,50.8911,,,,,,,,,,,0,1,1,0,0,0,0,0,0
+BE-M880-2021,N2,regional road,BE242,Herent,1482,both,50,,yes,16660,4.65621,50.88917,,,,,,,,,,,0,0,5,0,3,2,0,5,4
+BE-M9001-2021,N2,regional road,BE242,Tielt-Winge,119,both,50,1,yes,13590,4.88406,50.90947,,,,,,,,,,,0,0,0,0,0,0,2,0,0
+BE-M1296-2021,N21,regional road,BE242,Rotselaar,985,both,50,2,yes,18508,4.702,50.96957,,,,,,,,,,,1,0,0,0,0,1,2,0,0
+BE-M216-2021,N21,regional road,BE242,Haacht,278,both,30,2,yes,15520,4.63927,50.97548,,,,,,,,,,,1,0,2,2,1,1,0,0,1
+BE-M2979-2021,N21,regional road,BE242,Rotselaar,127,both,50,1,yes,19166,4.69023,50.96936,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4276-2021,N21,regional road,BE242,Haacht,88,both,30,1,yes,16019,4.63839,50.97682,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M4277-2021,N21,regional road,BE242,Haacht,1181,both,70,2,yes,15692,4.61573,50.96811,,,,,,,,,,,0,5,4,1,4,2,0,2,1
+BE-M5203-2021,N21,regional road,BE242,Boortmeerbeek,1070,both,70,2,yes,17283,4.60193,50.96131,,,,,,,,,,,5,3,4,2,2,1,2,2,2
+BE-M5522-2021,N21,regional road,BE242,Haacht,312,both,50,2,yes,19606,4.64277,50.9744,,,,,,,,,,,0,1,0,0,0,1,1,1,1
+BE-M625-2021,N21,regional road,BE242,Rotselaar,276,both,50,1,yes,22524,4.69297,50.96905,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6307-2021,N21,regional road,BE242,Haacht,102,both,70,1,yes,18121,4.66041,50.97253,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M667-2021,N21,regional road,BE242,Haacht,1035,both,70,2,yes,15355,4.66829,50.97171,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6808-2021,N21,regional road,BE242,Haacht,1009,both,50,2,yes,11162,4.62872,50.97451,,,,,,,,,,,2,1,1,4,1,2,1,3,2
+BE-M6953-2021,N21,regional road,BE242,Haacht,240,both,30,2,yes,15282,4.63613,50.97691,,,,,,,,,,,0,0,1,0,0,1,1,0,0
+BE-M7149-2021,N21,regional road,BE242,Haacht,1083,both,70,2,yes,18312,4.65251,50.97338,,,,,,,,,,,0,1,0,0,0,2,0,1,3
+BE-M7848-2021,N21,regional road,BE242,Rotselaar,1013,both,70,2,yes,18722,4.68329,50.97012,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M929-2021,N21,regional road,BE242,Boortmeerbeek,226,both,50,2,yes,15692,4.60817,50.96438,,,,,,,,,,,0,0,0,1,0,3,0,1,0
+BE-M2356-2021,N212,regional road,BE242,Scherpenheuvel-Zichem,893,both,30,2,yes,9853,4.98913,51.00571,,,,,,,,,,,0,2,3,0,0,2,1,1,2
+BE-M6517-2021,N212,regional road,BE242,Scherpenheuvel-Zichem,543,both,30,2,yes,9171,4.98118,51.00058,,,,,,,,,,,0,1,0,2,2,0,1,0,1
+BE-M6742-2021,N212,regional road,BE242,Scherpenheuvel-Zichem,382,both,50,2,yes,8353,4.9794,51.02948,,,,,,,,,,,1,1,1,1,1,1,0,0,0
+BE-M7859-2021,N212,regional road,BE242,Scherpenheuvel-Zichem,1534,both,50,2,yes,10196,4.98726,51.02296,,,,,,,,,,,4,2,0,2,2,0,2,0,1
+BE-M8318-2021,N212,regional road,BE242,Scherpenheuvel-Zichem,280,both,30,2,yes,9332,4.98602,51.00172,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M1978-2021,N223,regional road,BE242,Lubbeek,825,both,70,2,yes,11090,4.88776,50.86783,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M1994-2021,N223,regional road,BE242,Tielt-Winge,2025,both,70,3,yes,9080,4.86097,50.91425,,,,,,,,,,,0,0,0,0,1,1,1,6,1
+BE-M2021-2021,N223,regional road,BE242,Tielt-Winge,633,both,70,2,yes,9030,4.87484,50.90259,,,,,,,,,,,0,0,0,0,0,0,2,1,1
+BE-M2311-2021,N223,regional road,BE242,Aarschot,173,both,70,2,yes,24800,4.83699,50.96314,,,,,,,,,,,1,1,0,0,0,0,0,0,0
+BE-M2407-2021,N223,regional road,BE242,Aarschot,198,both,70,2,yes,24800,4.83661,50.96465,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2529-2021,N223,regional road,BE242,Holsbeek,133,both,120,2,yes,19349,4.83726,50.96208,,,,,,,,,,,0,1,0,1,0,0,0,0,1
+BE-M3367-2021,N223,regional road,BE242,Lubbeek,22,both,50,2,yes,11094,4.88492,50.8708,,,,,,,,,,,0,1,0,0,0,0,0,0,1
+BE-M4054-2021,N223,regional road,BE242,Tielt-Winge,8,both,70,3,yes,9099,4.87183,50.9051,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M408-2021,N223,regional road,BE242,Aarschot,378,both,70,4,yes,12569,4.82501,50.97939,,,,,,,,,,,0,0,1,0,0,0,0,1,1
+BE-M4596-2021,N223,regional road,BE242,Tienen,2330,both,70,2,yes,9214,4.90957,50.84589,,,,,,,,,,,2,3,1,0,2,1,5,1,1
+BE-M4762-2021,N223,regional road,BE242,Lubbeek,435,both,50,2,yes,11020,4.88236,50.8733,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M5538-2021,N223,regional road,BE242,Aarschot,77,both,120,2,yes,13560,4.82676,50.9778,,,,,,,,,,,1,1,0,0,2,0,0,0,0
+BE-M5685-2021,N223,regional road,BE242,Aarschot,1303,both,90,2,yes,31705,4.83232,50.97278,,,,,,,,,,,1,2,0,1,0,2,4,1,2
+BE-M5913-2021,N223,regional road,BE242,Lubbeek,362,both,50,1,yes,11370,4.88137,50.87622,,,,,,,,,,,5,1,0,0,1,0,1,0,0
+BE-M5944-2021,N223,regional road,BE242,Tielt-Winge,205,both,70,3,yes,9653,4.87074,50.90602,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M596-2021,N223,regional road,BE242,Lubbeek,539,both,70,2,yes,8251,4.89806,50.85748,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6194-2021,N223,regional road,BE242,Lubbeek,136,both,50,2,yes,11059,4.88388,50.87141,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M6699-2021,N223,regional road,BE242,Holsbeek,1202,both,70,2,yes,19144,4.83862,50.95677,,,,,,,,,,,0,1,0,0,0,2,0,1,2
+BE-M6942-2021,N223,regional road,BE242,Lubbeek,833,both,70,2,yes,8418,4.89313,50.86242,,,,,,,,,,,1,0,0,0,0,1,0,0,0
+BE-M7082-2021,N223,regional road,BE242,Aarschot,100,both,70,2,yes,30305,4.83593,50.96714,,,,,,,,,,,0,2,0,0,0,0,0,0,0
+BE-M718-2021,N223,regional road,BE242,Tielt-Winge,318,both,70,1,yes,10825,4.87743,50.89894,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7593-2021,N223,regional road,BE242,Aarschot,91,both,70,2,yes,30154,4.8362,50.96619,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M8433-2021,N223,regional road,BE242,Tielt-Winge,1310,both,90,1,yes,10415,4.85194,50.92799,,,,,,,,,,,0,1,0,0,0,1,1,2,1
+BE-M8524-2021,N223,regional road,BE242,Tielt-Winge,2251,both,70,2,yes,10825,4.87927,50.88748,,,,,,,,,,,0,3,0,0,1,1,1,4,1
+BE-M8555-2021,N223,regional road,BE242,Holsbeek,1020,both,90,2,yes,12685,4.8449,50.93694,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8645-2021,N223,regional road,BE242,Holsbeek,103,both,90,1,yes,12670,4.84137,50.94147,,,,,,,,,,,0,3,0,0,0,0,0,0,0
+BE-M9081-2021,N223,regional road,BE242,Holsbeek,1098,both,70,2,yes,13661,4.83855,50.94648,,,,,,,,,,,0,0,0,0,0,1,0,0,1
+BE-M2045-2021,N227,regional road,BE242,Tervuren,142,both,70,4,yes,36256,4.4768,50.81979,,,,,,,,,,,0,0,1,0,0,0,0,0,0
+BE-M2292-2021,N229,regional road,BE242,Rotselaar,182,both,30,2,yes,15880,4.71068,50.95092,,,,,,,,,,,0,2,1,1,0,0,1,0,0
+BE-M2777-2021,N229,regional road,BE242,Rotselaar,28,both,70,2,yes,19003,4.73677,50.93923,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M3079-2021,N229,regional road,BE242,Rotselaar,772,both,50,2,yes,15798,4.70652,50.95429,,,,,,,,,,,1,1,0,0,0,1,0,1,0
+BE-M3537-2021,N229,regional road,BE242,Rotselaar,356,both,50,2,yes,17494,4.69228,50.96786,,,,,,,,,,,1,0,0,0,0,1,0,0,0
+BE-M4923-2021,N229,regional road,BE242,Leuven,134,both,70,1,yes,9947,4.7437,50.93251,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5390-2021,N229,regional road,BE242,Rotselaar,629,both,70,2,yes,13848,4.72924,50.94354,,,,,,,,,,,0,1,2,0,1,0,1,0,1
+BE-M623-2021,N229,regional road,BE242,Rotselaar,425,both,70,2,yes,14828,4.73446,50.94054,,,,,,,,,,,0,2,0,0,1,2,2,1,2
+BE-M6235-2021,N229,regional road,BE242,Rotselaar,268,both,70,2,yes,19003,4.73865,50.93824,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M7074-2021,N229,regional road,BE242,Leuven,254,both,70,2,yes,16906,4.74026,50.93643,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M8160-2021,N229,regional road,BE242,Leuven,398,both,70,2,yes,15282,4.74208,50.93438,,,,,,,,,,,0,0,0,0,0,3,1,0,0
+BE-M8607-2021,N229,regional road,BE242,Rotselaar,1255,both,70,2,yes,17644,4.69863,50.96181,,,,,,,,,,,0,0,1,0,2,0,1,2,1
+BE-M8910-2021,N229,regional road,BE242,Rotselaar,1094,both,70,1,yes,12657,4.71821,50.94802,,,,,,,,,,,2,0,0,0,1,2,0,0,2
+BE-M4031-2021,N234,regional road,BE242,Boutersem,243,both,30,1,yes,10534,4.83416,50.83449,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M4725-2021,N234,regional road,BE242,Boutersem,371,both,30,1,yes,10197,4.83166,50.8326,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M6500-2021,N234,regional road,BE242,Boutersem,564,both,70,2,yes,10947,4.82216,50.82863,,,,,,,,,,,0,0,0,0,0,0,1,0,1
+BE-M6581-2021,N234,regional road,BE242,Boutersem,620,both,30,1,yes,10535,4.83854,50.83678,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7246-2021,N234,regional road,BE242,Boutersem,343,both,70,2,yes,10167,4.82747,50.83095,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M7795-2021,N234,regional road,BE242,Boutersem,262,both,70,1,yes,9610,4.8174,50.82621,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M1242-2021,N25,regional road,BE242,Leuven,483,both,90,2,yes,11929,4.73825,50.86616,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M340-2021,N25,regional road,BE242,Leuven,1368,both,90,2,yes,11889,4.73027,50.86022,,,,,,,,,,,0,1,0,1,0,3,2,1,1
+BE-M3401-2021,N25,regional road,BE242,Leuven,302,both,70,2,yes,14730,4.72122,50.85002,,,,,,,,,,,0,0,1,0,1,0,0,0,0
+BE-M3889-2021,N25,regional road,BE242,Oud-Heverlee,2197,both,90,,yes,15453,4.70845,50.83551,,,,,,,,,,,2,0,1,2,0,1,1,1,0
+BE-M3892-2021,N25,regional road,BE242,Leuven,405,both,70,2,yes,10142,4.72432,50.85303,,,,,,,,,,,1,0,0,0,1,0,0,0,0
+BE-M4325-2021,N25,regional road,BE242,Leuven,70,both,70,2,yes,8954,4.71792,50.84577,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5116-2021,N25,regional road,BE242,Leuven,330,both,70,2,yes,12828,4.71907,50.84742,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M6975-2021,N25,regional road,BE242,Leuven,90,both,70,2,yes,11127,4.71756,50.84526,,,,,,,,,,,0,0,0,0,0,0,0,1,0
+BE-M8912-2021,N25,regional road,BE242,Oud-Heverlee,175,both,50,,yes,15585,4.71688,50.84438,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M9000-2021,N25,regional road,BE242,Bierbeek,1028,both,70,2,yes,15965,4.70846,50.80201,,,,,,,,,,,2,0,0,0,0,1,1,0,0
+BE-M9038-2021,N25,regional road,BE242,Oud-Heverlee,636,both,120,,yes,17218,4.70288,50.82153,,,,,,,,,,,0,0,0,2,0,0,0,0,0
+BE-M1482-2021,N251,regional road,BE242,Leuven,488,both,50,2,yes,8879,4.69581,50.85848,,,,,,,,,,,2,1,2,5,1,2,3,0,2
+BE-M1597-2021,N251,regional road,BE242,Leuven,308,both,30,2,yes,14716,4.69728,50.86716,,,,,,,,,,,3,2,1,1,4,2,1,0,1
+BE-M1626-2021,N251,regional road,BE242,Leuven,52,both,50,2,yes,8658,4.69573,50.85563,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2609-2021,N251,regional road,BE242,Leuven,116,both,50,2,yes,9748,4.6959,50.86194,,,,,,,,,,,2,0,2,0,0,0,0,1,0
+BE-M3052-2021,N251,regional road,BE242,Leuven,174,both,50,2,yes,8763,4.69575,50.85637,,,,,,,,,,,3,0,2,0,0,0,0,0,0
+BE-M3915-2021,N251,regional road,BE242,Oud-Heverlee,988,both,50,,yes,13172,4.70048,50.82981,,,,,,,,,,,0,1,1,1,0,0,0,0,4
+BE-M4646-2021,N251,regional road,BE242,Leuven,164,both,70,2,yes,8529,4.69567,50.84672,,,,,,,,,,,0,1,0,0,0,0,0,1,0
+BE-M4664-2021,N251,regional road,BE242,Leuven,382,both,50,2,yes,10763,4.69597,50.86436,,,,,,,,,,,5,0,2,2,1,1,0,1,3
+BE-M5599-2021,N251,regional road,BE242,Leuven,1271,both,70,2,yes,8517,4.69742,50.84055,,,,,,,,,,,0,0,1,0,1,0,1,0,0
+BE-M8705-2021,N251,regional road,BE242,Leuven,46,both,50,4,yes,15160,4.69839,50.86854,,,,,,,,,,,1,3,1,0,1,1,0,1,0
+BE-M9148-2021,N251,regional road,BE242,Oud-Heverlee,63,both,50,,yes,14576,4.70172,50.82618,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1007-2021,N253,regional road,BE242,Huldenberg,290,both,30,2,yes,12044,4.62398,50.81751,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M1085-2021,N253,regional road,BE242,Huldenberg,513,both,70,2,yes,12320,4.59858,50.79557,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1448-2021,N253,regional road,BE242,Bertem,257,both,50,,yes,10279,4.64153,50.84345,,,,,,,,,,,0,1,0,0,0,0,0,0,0
+BE-M2044-2021,N253,regional road,BE242,Huldenberg,204,both,50,2,yes,15940,4.58153,50.78951,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M2122-2021,N253,regional road,BE242,Bertem,336,both,50,,yes,10645,4.63614,50.83619,,,,,,,,,,,1,0,0,0,0,0,0,0,0
+BE-M2258-2021,N253,regional road,BE242,Huldenberg,934,both,50,2,yes,13130,4.63441,50.828,,,,,,,,,,,0,0,0,0,1,0,1,0,1
+BE-M2377-2021,N253,regional road,BE242,Huldenberg,2011,both,70,2,yes,16619,4.5685,50.78569,,,,,,,,,,,1,0,1,1,1,1,0,1,0
+BE-M2589-2021,N253,regional road,BE242,Leuven,1362,both,50,2,yes,10181,4.64923,50.84981,,,,,,,,,,,1,3,1,0,0,0,2,1,1
+BE-M2801-2021,N253,regional road,BE242,Huldenberg,1390,both,50,1,yes,12349,4.61383,50.81241,,,,,,,,,,,0,1,1,1,1,2,0,0,0
+BE-M3494-2021,N253,regional road,BE242,Leuven,748,both,70,2,yes,10205,4.6552,50.85843,,,,,,,,,,,0,0,0,1,0,0,0,1,1
+BE-M3855-2021,N253,regional road,BE242,Leuven,425,both,30,2,yes,12752,4.65956,50.86281,,,,,,,,,,,0,1,1,1,1,1,0,1,0
+BE-M4048-2021,N253,regional road,BE242,Bertem,117,both,50,,yes,12462,4.63984,50.84181,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4269-2021,N253,regional road,BE242,Huldenberg,60,both,50,2,yes,16605,4.57978,50.79007,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4404-2021,N253,regional road,BE242,Bertem,37,both,50,,yes,15082,4.64023,50.84102,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M4556-2021,N253,regional road,BE242,Huldenberg,184,both,50,2,yes,12439,4.62136,50.81687,,,,,,,,,,,1,0,0,0,0,0,0,1,2
+BE-M4691-2021,N253,regional road,BE242,Bertem,85,both,50,,yes,9739,4.6385,50.83848,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M4829-2021,N253,regional road,BE242,Bertem,124,both,50,,yes,10210,4.63763,50.83766,,,,,,,,,,,0,0,0,0,0,0,0,1,1
+BE-M4941-2021,N253,regional road,BE242,Bertem,244,both,50,,yes,10108,4.63934,50.83994,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M4991-2021,N253,regional road,BE242,Huldenberg,675,both,50,2,yes,15240,4.58765,50.78963,,,,,,,,,,,1,1,0,0,0,0,0,0,1
+BE-M5437-2021,N253,regional road,BE242,Bertem,179,both,50,,yes,10722,4.63526,50.83269,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M5792-2021,N253,regional road,BE242,Huldenberg,1037,both,70,2,yes,11717,4.60448,50.803,,,,,,,,,,,0,0,2,1,0,1,0,1,0
+BE-M614-2021,N253,regional road,BE242,Huldenberg,434,both,70,2,yes,13750,4.59462,50.79203,,,,,,,,,,,0,0,0,0,0,1,0,0,0
+BE-M6276-2021,N253,regional road,BE242,Huldenberg,165,both,50,2,yes,12287,4.59947,50.79981,,,,,,,,,,,0,0,0,0,2,0,0,0,0
+BE-M6465-2021,N253,regional road,BE242,Huldenberg,956,both,50,2,yes,12602,4.62994,50.82006,,,,,,,,,,,0,1,0,0,1,3,0,0,0
+BE-M6474-2021,N253,regional road,BE242,Bertem,156,both,50,,yes,10260,4.64379,50.84447,,,,,,,,,,,0,0,0,1,0,0,0,0,0
+BE-M6655-2021,N253,regional road,BE242,Huldenberg,129,both,70,2,yes,12320,4.59892,50.79864,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8480-2021,N253,regional road,BE242,Bertem,90,both,50,,yes,10633,4.63627,50.83429,,,,,,,,,,,0,0,0,0,0,0,1,0,0
+BE-M328-2021,N258,regional road,BE242,Scherpenheuvel-Zichem,784,both,70,2,yes,12650,4.92918,50.9735,,,,,,,,,,,1,0,1,0,0,0,0,0,0
+BE-M392-2021,N258,regional road,BE242,Scherpenheuvel-Zichem,361,both,70,2,yes,12344,4.93285,50.96336,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M8486-2021,N258,regional road,BE242,Scherpenheuvel-Zichem,680,both,70,2,yes,12698,4.9316,50.96771,,,,,,,,,,,1,4,2,0,1,0,1,0,1
+BE-M122-2021,N26,regional road,BE242,Herent,866,both,70,,yes,18150,4.67869,50.90405,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M1260-2021,N26,regional road,BE242,Herent,112,both,70,,yes,16945,4.67624,50.91008,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M1280-2021,N26,regional road,BE242,Herent,58,both,70,,yes,18136,4.67716,50.90945,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M2678-2021,N26,regional road,BE242,Herent,38,both,70,,yes,24524,4.68739,50.89509,,,,,,,,,,,3,1,1,0,3,0,2,0,0
+BE-M2833-2021,N26,regional road,BE242,Leuven,44,both,70,3,yes,22670,4.68897,50.89347,,,,,,,,,,,0,3,3,0,0,0,0,0,0
+BE-M2885-2021,N26,regional road,BE242,Herent,582,both,70,,yes,24543,4.68351,50.89765,,,,,,,,,,,1,0,1,0,1,0,2,0,3
+BE-M3136-2021,N26,regional road,BE242,Herent,960,both,70,2,yes,16876,4.62353,50.93611,,,,,,,,,,,4,1,1,0,0,0,1,0,1
+BE-M3637-2021,N26,regional road,BE242,Herent,115,both,70,,yes,16950,4.67519,50.9106,,,,,,,,,,,0,0,0,0,0,1,0,0,1
+BE-M3786-2021,N26,regional road,BE242,Boortmeerbeek,1169,both,70,2,yes,22136,4.55527,50.97978,,,,,,,,,,,5,4,0,2,0,3,1,1,3
+BE-M3807-2021,N26,regional road,BE242,Herent,113,both,70,,yes,15406,4.65958,50.91312,,,,,,,,,,,0,0,0,0,1,0,0,0,0
+BE-M3909-2021,N26,regional road,BE242,Herent,199,both,70,,yes,15515,4.65802,50.91403,,,,,,,,,,,0,0,0,0,0,0,0,0,1
+BE-M4382-2021,N26,regional road,BE242,Herent,202,both,50,,yes,21753,4.68066,50.89949,,,,,,,,,,,1,0,1,0,1,1,2,1,0
+BE-M4939-2021,N26,regional road,BE242,Herent,156,both,70,,yes,15515,4.65632,50.91512,,,,,,,,,,,0,0,0,0,0,0,0,0,0
+BE-M5026-2021,N26,regional road,BE242,Leuven,531,both,70,2,yes,17144,4.69088,50.89137,,,,,,,,,,,1,1,1,0,0,1,1,3,2
+BE-M5049-2021,N26,regional road,BE242,Boortmeerbeek,241,both,70,2,yes,18985,4.56853,50.97131,,,,,,,,,,,0,1,1,0,0,0,0,0,0
+BE-M547-2021,N26,regional road,BE242,Boortmeerbeek,615,both,70,2,yes,18798,4.56425,50.97404,,,,,,,,,,,0,1,3,1,1,0,1,2,0
+BE-M5677-2021,N26,regional road,BE242,Herent,2344,both,70,,yes,15120,4.64294,50.92366,,,,,,,,,,,4,3,0,2,2,1,0,1,0
+BE-M6585-2021,N26,regional road,BE242,Leuven,75,both,50,2,yes,13528,4.6921,50.889,,,,,,,,,,,1,0,1,0,0,0,0,0,2
+BE-M6906-2021,N26,regional road,BE242,Boortmeerbeek,560,both,70,1,yes,18273,4.57892,50.9647,,,,,,,,,,,1,0,1,0,0,3,1,3,1
+BE-M7208-2021,N26,regional road,BE242,Boortmeerbeek,640,both,70,2,yes,18306,4.57285,50.96854,,,,,,,,,,,1,4,0,0,2,1,1,1,0
+BE-M7240-2021,N26,regional road,BE242,Boortmeerbeek,853,both,70,2,yes,18064,4.54526,50.98616,,,,,,,,,,,4,1,1,2,1,2,3,4,2
+BE-M7396-2021,N26,regional road,BE242,Leuven,116,both,70,2,yes,23654,4.68831,50.8942,,,,,,,,,,,0,1,0,0,1,2,0,0,1

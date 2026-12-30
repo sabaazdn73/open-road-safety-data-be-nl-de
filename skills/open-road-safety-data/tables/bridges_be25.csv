@@ -1,0 +1,1157 @@
+bridge_id,name,nuts3,municipality,road,crosses,owner,year_built,length_m,width_m,condition_mark,class_2020,class_2022,class_2026,last_inspection,mass_limit_sign_t,height_limit_sign_m,injury_crashes_100m,fatal_crashes_100m,lon,lat,streets
+BR-BE-004406,,BE251,Jabbeke,A10; A10b,,,,,,,,,,,,,4,0,3.10025,51.18863,Legeweg
+BR-BE-004407,,BE251,Jabbeke,A18,,,,,,,2,2,,2018,,,0,0,3.06123,51.1902,Gemeneweidestraat
+BR-BE-004408,,BE251,Jabbeke,A10; A10e; N377,,,,,,,1,2,,2020,,,6,0,3.09239,51.19067,
+BR-BE-004409,,BE251,Jabbeke,A10; A10b; A18,,,,,,,3,3,,2019,,,2,0,3.07074,51.19295,
+BR-BE-004410,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.0826,51.20432,Cathilleweg
+BR-BE-004411,,BE251,Jabbeke,N377,,,,,,,,,,,,,0,0,3.09391,51.20023,
+BR-BE-004412,Stalhillebrug,BE251,Jabbeke,N377,waterway,,,,,,3,3,,2021,,,0,0,3.09389,51.20317,Vaartdijk-Noord; Vaartdijk-Zuid
+BR-BE-004413,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.11157,51.20731,Nachtegaalstraat
+BR-BE-004414,,BE251,Jabbeke,A10; N367,,,,,,,2,2,,2020,,,1,0,3.1326,51.17751,Autosnelweg; Gistelsteenweg
+BR-BE-004415,,BE251,Jabbeke,A10,,,,,,,,,,,,,5,1,3.12243,51.18101,Autosnelweg; Ieftepoortstraat
+BR-BE-004416,Nieuwegebrug,BE251,Jabbeke,,waterway,,,,,,,,,,,,2,0,3.12544,51.20872,Westernieuwweg
+BR-BE-004417,,BE251,Knokke-Heist,,,,,,,,,,,,,,0,0,3.3203,51.31487,Kromwaterdreef
+BR-BE-004418,,BE251,Brugge,N376,,,,,,,,,,,,,4,0,3.26172,51.29595,Westkapelse Steenweg
+BR-BE-004419,,BE251,Knokke-Heist,N300,,,,,,,,,,,,,2,0,3.23621,51.3333,Heistlaan
+BR-BE-004420,,BE251,Knokke-Heist,,,,,,,,,,,,,,3,0,3.23982,51.33401,
+BR-BE-004421,,BE251,Knokke-Heist,,,,,,,,,,,,15.0,3.7,3,0,3.24603,51.33528,Westkapellestraat; Hendrik Consciencestraat; Hendrik Consciencepad
+BR-BE-004422,,BE251,Knokke-Heist,,,,,,,,,,,,,2.2,4,0,3.25615,51.33733,Krommedijk
+BR-BE-004423,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.1655,51.29285,
+BR-BE-004424,,BE251,Blankenberge,N34,,,,,,,,,,,,,2,0,3.11559,51.30933,Koninklijkelaan
+BR-BE-004425,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.12319,51.2947,Scharebrugstraat
+BR-BE-004426,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.16839,51.29083,
+BR-BE-004427,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.14559,51.29359,Kuiperscheeweg
+BR-BE-004428,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.17538,51.31712,Doornhaagstraat
+BR-BE-004429,Brug bovenhoofd Nieuwe Dampoortsluis,BE251,Brugge,,waterway,,,,,,,,,,3.5,,18,0,3.23418,51.22098,
+BR-BE-004430,Sint-Kruispoortbrug I,BE251,Brugge,N9,waterway,,,,,,,,,,,,19,0,3.2408,51.21174,
+BR-BE-004431,Sint-Kruispoortbrug II,BE251,Brugge,,waterway,,,,,,,,,,,3.7,31,0,3.24044,51.21264,Langestraat
+BR-BE-004432,Sint-Kathelijnepoortbrug,BE251,Brugge,N50,waterway,,,,,,,,,,,,30,1,3.23002,51.19944,
+BR-BE-004433,,BE251,Brugge,,,,,,,,,,,,,,5,0,3.23452,51.20716,
+BR-BE-004434,Gentpoortbrug,BE251,Brugge,,waterway,,,,,,,,,,,,19,1,3.23513,51.20281,Gentpoortstraat
+BR-BE-004435,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22616,51.20448,Groeninge
+BR-BE-004436,,BE251,Brugge,,,,,,,,,,,,,,9,0,3.23201,51.20916,Predikherenstraat
+BR-BE-004437,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.22566,51.19882,
+BR-BE-004438,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.23072,51.21143,
+BR-BE-004439,,BE251,Brugge,,,,,,,,,,,,5.0,3.5,4,0,3.22944,51.21273,Spinolarei
+BR-BE-004440,,BE251,Brugge,,,,,,,,,,,,,,6,0,3.22497,51.20554,Dijver
+BR-BE-004441,,BE251,Brugge,,,,,,,,,,,,10.0,,1,0,3.22012,51.20067,Westmeers
+BR-BE-004442,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.22796,51.21217,Koningstraat
+BR-BE-004443,,BE251,Brugge,,,,,,,,,,,,3.5,,25,0,3.23005,51.20913,Peerdenstraat
+BR-BE-004444,,BE251,Brugge,,,,,,,,,,,,3.5,,18,0,3.22925,51.20883,Meestraat
+BR-BE-004445,,BE251,Brugge,,,,,,,,,,,,,,13,0,3.2277,51.20805,Blinde-Ezelstraat
+BR-BE-004446,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.22344,51.20266,Zonnekemeers
+BR-BE-004447,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.22378,51.20058,Wijngaardplein
+BR-BE-004448,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.22648,51.19877,Katelijnevest
+BR-BE-004449,,BE251,Brugge,,,,,,,,,,,,,,4,0,3.22443,51.2012,Wijngaardplein
+BR-BE-004450,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22586,51.1985,Hendrik Pulinxpad
+BR-BE-004451,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.22299,51.20063,Begijnhof
+BR-BE-004452,,BE251,Brugge,,,,,,,,,,,,,,5,0,3.22388,51.20172,Wijngaardplein
+BR-BE-004453,,BE251,Brugge,,,,,,,,,,,,5.0,3.5,5,0,3.22896,51.2133,
+BR-BE-004454,,BE251,Brugge,,,,,,,,,,,,10.0,,1,0,3.22091,51.20056,Oostmeers
+BR-BE-004455,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22406,51.19865,Katelijnevest
+BR-BE-004456,,BE251,Brugge,,,,,,,,,,,,,,16,0,3.22694,51.20703,Wollestraat
+BR-BE-004457,,BE251,Brugge,,,,,,,,,,,,3.5,,10,0,3.23343,51.22088,
+BR-BE-004458,,BE251,Brugge,,,,,,,,,,,,5.0,,7,0,3.22923,51.21522,Snaggaardstraat
+BR-BE-004459,Brug benedenhoofd Nieuwe Dampoortsluis,BE251,Brugge,N374,waterway,,,,,,,,,,3.5,,30,1,3.23358,51.22165,Buiten de Dampoort
+BR-BE-004460,,BE251,Brugge,N374,,,,,,,,,,,3.5,,11,0,3.2331,51.22136,
+BR-BE-004461,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.22598,51.21331,Torenbrug
+BR-BE-004462,,BE251,Brugge,N374,,,,,,,,,,,5.0,3.5,5,0,3.22861,51.21343,Langerei
+BR-BE-004463,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.2248,51.21315,Spanjaardstraat
+BR-BE-004464,Krakelebrug,BE251,Brugge,R30-9,waterway,,,,,,,,,,,2.1,16,0,3.22151,51.22194,IJzerstraat
+BR-BE-004465,Warandebrug,BE251,Brugge,R30,waterway,,,,,,2,2,,2019,,,17,1,3.22704,51.22226,Walweinstraat
+BR-BE-004466,,BE251,Brugge,N374,,,,,,,,,,,3.5,,8,0,3.23227,51.22079,Wulpenstraat
+BR-BE-004467,,BE251,Brugge,,,,,,,,,,,,3.5,,1,0,3.22935,51.21787,
+BR-BE-004468,,BE251,Brugge,N32,,,,,,,,,,,5.0,3.5,15,0,3.21263,51.20467,Smedenstraat
+BR-BE-004469,,BE251,Brugge,N9,,,,,,,,,,,8.0,,9,0,3.22062,51.21149,Ezelstraat
+BR-BE-004470,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.21797,51.20773,Wulfhagestraat
+BR-BE-004471,,BE251,Brugge,,,,,,,,,,,,8.0,,2,0,3.21914,51.21,Leeuwstraat
+BR-BE-004472,,BE251,Torhout,A17,,,,,,,3,3,,2020,,,3,1,3.15439,51.06808,Ruddervoordestraat
+BR-BE-004473,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.11854,51.29234,Scharebrugstraat
+BR-BE-004474,,BE251,Beernem,A10; N368,,,,,,,1,1,,2021,,,3,0,3.30356,51.12688,Wellingstraat
+BR-BE-004475,,BE251,Beernem,A10,,,,,,,2,2,,2020,,,4,0,3.35225,51.11325,Vijverstraat
+BR-BE-004476,,BE251,Beernem,A10; N370,,,,,,,2,2,,2019,,,4,0,3.32408,51.12114,Reigerlostraat; Wingene Steenweg
+BR-BE-004477,,BE251,Beernem,,,,,,,,,,,,,,0,0,3.3511,51.12038,Vijverstraat
+BR-BE-004478,,BE251,Beernem,N370,,,,,,,,,,,,3.6,1,0,3.32866,51.12844,Stationsstraat
+BR-BE-004479,Louisabrug,BE251,Beernem,N370,waterway,,,,,,2,2,,2020,,,5,0,3.32932,51.13917,Parkstraat; Vaart-Noord; Fortstraat; Stationsstraat
+BR-BE-004480,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.27212,51.18651,Koeiendreef
+BR-BE-004481,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.27338,51.18041,Koeiendreef
+BR-BE-004482,,BE251,Brugge,,,,,,,,,,,,,,6,0,3.23595,51.22099,
+BR-BE-004483,,BE251,Brugge,,,,,,,,,,,,3.5,,1,0,3.23856,51.22143,
+BR-BE-004484,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.24161,51.22167,Karel van Manderstraat
+BR-BE-004485,,BE251,Brugge,,,,,,,,,,,,,,2,0,3.25464,51.22359,Gemeneweideweg-Noord
+BR-BE-004486,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.25954,51.22984,
+BR-BE-004487,,BE251,Brugge,,,,,,,,,,,,,,11,0,3.23965,51.22431,
+BR-BE-004488,,BE251,Brugge,R30,,,,,,,,,,,3.5,,30,1,3.23448,51.22164,Buiten Kruisvest
+BR-BE-004489,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.25956,51.2341,
+BR-BE-004490,,BE251,Brugge,,,,,,,,,,,,3.5,,2,0,3.22244,51.19784,
+BR-BE-004491,Brug - R30,BE251,Brugge,R30,waterway,,,,,,3,4,4,2017,,,10,0,3.22798,51.19756,Buiten Katelijnevest; Bargeweg
+BR-BE-004492,,BE251,Brugge,R30,,,,,,,,,,,3.5,,8,0,3.22273,51.19702,Buiten Begijnenvest
+BR-BE-004493,,BE251,Brugge,,,,,,,,,,,,,,9,0,3.22415,51.18566,Ten Briele
+BR-BE-004494,,BE251,Brugge,N342; N397,,,,,,,,,,,,,6,1,3.21504,51.19916,Koning Albert I-laan; Stationslaan
+BR-BE-004495,,BE251,Brugge,N32,,,,,,,,,,,,3.5,27,0,3.20973,51.204,Gistelse Steenweg
+BR-BE-004496,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20864,51.205,Legeweg
+BR-BE-004497,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.21238,51.20304,Singel
+BR-BE-004498,,BE251,Brugge,N31; N367,,,,,,,2,2,,2020,,,29,0,3.19469,51.20009,Expresweg; Gistelse Steenweg
+BR-BE-004499,,BE251,Brugge,N31; N32,,,,,,,1,1,,2021,,,12,0,3.19747,51.19331,Expresweg; Torhoutse Steenweg
+BR-BE-004500,,BE251,Brugge,,,,,,,,,,,,,3.65,3,0,3.20349,51.20802,Peter Benoitlaan
+BR-BE-004501,,BE251,Brugge,,,,,,,,,,,,,3.65,6,0,3.20493,51.20879,Peter Benoitlaan
+BR-BE-004502,,BE251,Brugge,N31,,,,,,,,,,,,,19,0,3.20031,51.18889,Expresweg
+BR-BE-004503,,BE251,Brugge,N31,,,,,,,,,,,,,22,0,3.20082,51.18817,Expresweg
+BR-BE-004504,,BE251,Brugge,N31; T314,,,,,,,1,2,,2021,,,4,0,3.20048,51.18008,Expresweg; Tillegemstraat
+BR-BE-004505,,BE251,Brugge,N31; N309,,,,,,,2,2,,2020,,,1,0,3.21082,51.16702,Expresweg; Heidelbergstraat
+BR-BE-004506,Steenbruggebrug,BE251,Brugge,N50,waterway,,,,,,2,4,,2019,,2.0,23,0,3.23398,51.17943,Baron Ruzettelaan
+BR-BE-004507,,BE251,Brugge,N309,,,,,,,,,,,,3.9,4,0,3.2283,51.17741,Sint-Michielsestraat
+BR-BE-004508,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.21089,51.17704,
+BR-BE-004509,,BE251,Zedelgem,A10; N397,,,,,,,2,2,,2019,,,6,0,3.19309,51.16286,Autobaan
+BR-BE-004510,,BE251,Brugge,A10,,,,,,,,,,,,2.75,4,0,3.18914,51.16365,
+BR-BE-004511,,BE251,Zedelgem,A10,,,,,,,,,,,,,2,0,3.19887,51.16146,
+BR-BE-004512,,BE251,Brugge,A10; N32,,,,,,,2,2,,2020,,,1,0,3.17267,51.16698,Autosnelweg; Torhoutsesteenweg
+BR-BE-004513,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20204,51.17233,
+BR-BE-004514,,BE251,Brugge,A10,,,,,,,2,2,,2020,,,3,0,3.13923,51.17523,Autosnelweg; Doornstraat
+BR-BE-004515,Brug van Mylle - N31,BE251,Brugge,N31,waterway,,,,,,3,4,,2021,,,1,0,3.1887,51.2173,Expresweg; Waggelwater; Steenkaai
+BR-BE-004516,Brugge brug in de Waggelwaterstraat over de Bevrijdingslaan,BE251,Brugge,N339; N351; N351e,,Agentschap Wegen en Verkeer,,76.0,16.0,,3,4,4,2020,,,3,0,3.20077,51.21176,Bevrijdingslaan; Waggelwaterstraat
+BR-BE-004517,,BE251,Brugge,N31,,,,,,,,,,,,,2,0,3.19083,51.21033,Expresweg; Koestraat
+BR-BE-004518,,BE251,Damme,,,,,,,,,,,,,,1,0,3.30833,51.2613,Oude Sluissedijk
+BR-BE-004519,,BE251,Damme,N374,,,,,,,,,,,,,3,0,3.28129,51.27722,Koolkerkesteenweg
+BR-BE-004520,,BE251,Damme,,,,,,,,,,,,10.0,,3,0,3.29652,51.26521,Sifon
+BR-BE-004521,,BE251,Damme,,,,,,,,,,,,,,0,0,3.28394,51.24863,Kerkstraat
+BR-BE-004522,,BE251,Damme,,,,,,,,,,,,,,0,0,3.28645,51.25352,Rabattestraat
+BR-BE-004523,,BE251,Damme,,,,,,,,,,,,10.0,,14,0,3.28021,51.25222,
+BR-BE-004524,,BE251,Damme,,,,,,,,,,,,,,0,0,3.35515,51.24558,Middelburgsesteenweg
+BR-BE-004525,,BE251,Damme,,,,,,,,,,,,10.0,,6,0,3.34016,51.25119,
+BR-BE-004526,,BE251,Damme,,,,,,,,,,,,,,4,0,3.3563,51.24575,Hoornstraat
+BR-BE-004527,,BE251,Damme,,,,,,,,,,,,10.0,,5,0,3.33978,51.25073,
+BR-BE-004528,,BE251,Damme,,,,,,,,,,,,,,3,0,3.30934,51.26151,Oude Sluissedijk
+BR-BE-004529,,BE251,Damme,,,,,,,,,,,,,,0,0,3.3609,51.27431,Lapscheurestraat
+BR-BE-004530,,BE251,Damme,,,,,,,,,,,,10.0,,2,0,3.30411,51.27249,Monnikeredestraat
+BR-BE-004531,,BE251,Damme,N374,,,,,,,,,,,,,2,0,3.282,51.27753,Koolkerkesteenweg
+BR-BE-004532,,BE251,Damme,,,,,,,,,,,,10.0,,3,0,3.29763,51.26614,Sifon
+BR-BE-004533,,BE251,Damme,,,,,,,,,,,,,,4,0,3.33693,51.29144,Oude Westkapellestraat
+BR-BE-004534,,BE251,Damme,A11,,,,,,,,,,,,,1,1,3.33814,51.29198,Natiënlaan; Damse Vaart-Noord; Damse Vaart-Oost
+BR-BE-004535,,BE251,Damme,A11,,,,,,,,,,,,,4,1,3.33795,51.29189,Natiënlaan; Damse Vaart-Oost; Damse Vaart-Noord
+BR-BE-004536,,BE251,Brugge,,,,,,,,,,,,,,2,0,3.21176,51.33005,
+BR-BE-004537,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.16068,51.32241,
+BR-BE-004538,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.17933,51.33654,Albert II-laan; Pieter Troostlaan
+BR-BE-004539,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.21348,51.33049,
+BR-BE-004540,,BE251,Brugge,N31d,,,,,,,,,,,,,2,0,3.18647,51.3289,New Yorklaan
+BR-BE-004541,,BE251,Brugge,N31; N31d,,,,,,,,,,,,,2,0,3.18496,51.32958,Leopold II-dam; Minister Beernaertstraat; New Yorklaan; Doverlaan
+BR-BE-004542,,BE251,Brugge,N34,,,,,,,,,,,,,3,0,3.2193,51.33154,Isabellalaan
+BR-BE-004543,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.21249,51.33024,Evendijk-Oost
+BR-BE-004544,,BE251,Brugge,N34i,,,,,,,,,,,,,3,0,3.19841,51.32683,Hullstraat
+BR-BE-004545,,BE251,Brugge,N34,,,,,,,,,,,,,3,0,3.21944,51.33138,Isabellalaan
+BR-BE-004546,,BE251,Brugge,N31; N34,,,,,,,1,1,,2019,3.0,,8,1,3.18532,51.32737,Baron de Maerelaan; Leopold II-dam; Kustlaan
+BR-BE-004547,,BE251,Brugge,N34i,,,,,,,,,,,,,1,0,3.21491,51.33656,Kustlaan
+BR-BE-004548,,BE251,Brugge,N34i,,,,,,,,,,,,,1,0,3.21504,51.3364,Kustlaan
+BR-BE-004549,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.18126,51.33779,Engelandstraat
+BR-BE-004550,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.18056,51.33806,Engelandstraat
+BR-BE-004551,,BE251,Brugge,N34,,,,,,,,,,,3.0,,10,1,3.18589,51.32742,Kustlaan
+BR-BE-004552,,BE251,Brugge,N34,,,,,,,,,,,7.5,,17,2,3.1978,51.32863,Kustlaan
+BR-BE-004553,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.21235,51.2369,
+BR-BE-004554,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.21023,51.24075,Zeveneke
+BR-BE-004555,Ophaalbrug benedenhoofd Boudewijnsluis Brugge,BE251,Brugge,,canal Boudewijnkanaal,De Vlaamse Waterweg,1972,,,2,2,2,,2019,,,0,0,3.22317,51.2237,Sluisstraat
+BR-BE-004556,,BE251,Brugge,N348,,,,,,,1,,,2019,,,3,0,3.21312,51.26989,Herdersbrug
+BR-BE-004557,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20993,51.23656,
+BR-BE-004558,,BE251,Brugge,,,,,,,,,,,,,2.1,5,1,3.22349,51.22242,Sint-Pieterskaai
+BR-BE-004559,,BE251,Brugge,N371g,,,,,,,,,,,,,0,0,3.20166,51.26653,Arthur Vierendeelweg
+BR-BE-004560,Boudewijnbrug Brugge,BE251,Brugge,R30,waterway,,,,,,2,2,,2019,,2.1,4,1,3.22347,51.2225,Sint-Pieterskaai
+BR-BE-004561,,BE251,Brugge,N348,,,,,,,,,,,,,1,1,3.21217,51.27445,Ter Doeststraat; Emile Cousinweg
+BR-BE-004562,,BE251,Brugge,N351,,,,,,,,,,,,,4,0,3.21244,51.21031,Bevrijdingslaan
+BR-BE-004563,,BE251,Brugge,,,,,,,,,,,,,3.5,10,0,3.20152,51.21727,Steenkaai
+BR-BE-004564,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20306,51.22723,
+BR-BE-004565,Scheepsdalebrug,BE251,Brugge,N9,waterway,,,,,,1,1,,2020,,3.5,16,0,3.20968,51.21906,Scheepsdalelaan; Blankenbergse Steenweg
+BR-BE-004566,,BE251,Brugge,N9,,,,,,,,,,,5.0,4.3,4,0,3.20197,51.22353,Oostendse Steenweg
+BR-BE-004567,,BE251,Brugge,,,,,,,,,,,,5.0,3.1,16,0,3.20658,51.22978,Sint-Pieterskerklaan
+BR-BE-004568,,BE251,Brugge,N351,,,,,,,,,,,,,4,0,3.20305,51.21174,Bevrijdingslaan
+BR-BE-004569,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.21298,51.21105,Oude Vestingstraat
+BR-BE-004570,,BE251,Brugge,,,,,,,,,,,,5.0,,11,0,3.20706,51.21221,
+BR-BE-004571,,BE251,Brugge,,,,,,,,,,,,5.0,,11,0,3.20681,51.21227,Leopold I-laan
+BR-BE-004572,,BE251,Brugge,,,,,,,,,,,,5.0,,11,0,3.20664,51.21234,
+BR-BE-004573,,BE251,Brugge,N31,,,,,,,1,1,,2020,,,2,0,3.18602,51.24184,Expresweg; Spreeuwenstraat
+BR-BE-004574,,BE251,Brugge,N371,,,,,,,,,,,,,7,0,3.20449,51.23204,Blankenbergse Steenweg
+BR-BE-004575,Brug N339,BE251,Brugge,N339,waterway,,,,,,2,3,,2020,,3.5,10,0,3.20098,51.21724,Waggelwaterstraat; Steenkaai
+BR-BE-004576,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.17336,51.22586,Speistraat
+BR-BE-004577,,BE251,Brugge,,,,,,,,,,,,,,6,0,3.18557,51.3219,Karveelstraat
+BR-BE-004578,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.19682,51.2976,Lisseweegs Vaartje
+BR-BE-004579,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.1968,51.29664,
+BR-BE-004580,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.19684,51.29604,
+BR-BE-004581,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.19695,51.29442,Stationsstraat
+BR-BE-004582,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.19175,51.31771,
+BR-BE-004583,,BE251,Brugge,,,,,,,,,,,,3.5,,0,0,3.20547,51.29384,Jakob Reyvaertstraat
+BR-BE-004584,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.19688,51.29519,
+BR-BE-004585,,BE251,Brugge,N376,,,,,,,,,,,,,3,0,3.2611,51.29556,Westkapelse Steenweg
+BR-BE-004586,,BE251,Knokke-Heist,,,,,,,,,,,,,,0,0,3.23076,51.33494,Sashulpad
+BR-BE-004587,,BE251,Knokke-Heist,,,,,,,,,,,,,,1,0,3.29437,51.31634,
+BR-BE-004588,,BE251,Knokke-Heist,N34,,,,,,,,,,,,,0,0,3.22726,51.3388,Elizabetlaan
+BR-BE-004589,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.17139,51.12337,Baesveld
+BR-BE-004590,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.15272,51.14255,
+BR-BE-004591,,BE251,Zedelgem,A10,,,,,,,,,,,,,2,0,3.19918,51.16143,
+BR-BE-004592,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.17621,51.1279,Merkemveldweg
+BR-BE-004593,,BE251,Zedelgem,,,,,,,,,,,,,,2,0,3.18773,51.15725,Eninkstraat
+BR-BE-004594,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.1465,51.10506,Boudewijn Hapkenstraat
+BR-BE-004595,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.15328,51.15072,Abdijhoek
+BR-BE-004596,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.14728,51.14923,Koornemoezen
+BR-BE-004597,,BE251,Zedelgem,A10; N309,,,,,,,2,2,,2019,,3.6,3,1,3.20225,51.16042,Steenbrugsestraat
+BR-BE-004598,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.18169,51.13621,Pierlapont
+BR-BE-004599,,BE251,Zedelgem,A17; N31,,,,,,,,,,,,,2,0,3.21307,51.16368,
+BR-BE-004600,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.15908,51.11391,Veldegemsestraat
+BR-BE-004601,,BE251,Zedelgem,,,,,,,,,,,,,,1,0,3.18521,51.15084,
+BR-BE-004602,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.1559,51.11068,Veldegemsestraat
+BR-BE-004603,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.07745,51.13459,Boterweg
+BR-BE-004604,,BE251,Zedelgem,,,,,,,,,,,,,,1,0,3.17871,51.11294,Hoogveldstraat
+BR-BE-004605,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.15699,51.11204,Veldegemsestraat
+BR-BE-004606,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.15255,51.10815,Koning Albertstraat
+BR-BE-004607,,BE251,Zedelgem,,,,,,,,,,,,,,1,0,3.15516,51.10977,Veldegemsestraat
+BR-BE-004608,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.06488,51.13145,
+BR-BE-004609,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.16128,51.11728,Hutstraat
+BR-BE-004610,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.12176,51.10873,Moubekestraat
+BR-BE-004611,,BE251,Zedelgem,N31,,,,,,,,,,,,,0,0,3.21249,51.16482,
+BR-BE-004612,,BE251,Zedelgem,A17,,,,,,,,,,,,,6,0,3.20484,51.14684,
+BR-BE-004613,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.1335,51.11422,Hollevoordestraat
+BR-BE-004614,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.1819,51.14106,Zeedijkweg
+BR-BE-004615,,BE251,Zedelgem,N397,,,,,,,,,,,,,3,0,3.19119,51.15994,Autobaan
+BR-BE-004616,,BE251,Oostkamp,,,,,,,,,,,,,,3,0,3.2145,51.15933,Loppemsestraat
+BR-BE-004617,,BE251,Oostkamp,N368,,,,,,,,,,,,,0,0,3.25458,51.10543,Proosdijstraat
+BR-BE-004618,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.18897,51.08849,Hogestraat
+BR-BE-004619,,BE251,Oostkamp,A10,,,,,,,2,2,,2019,,,2,1,3.26118,51.13872,Erkegemstraat
+BR-BE-004620,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.24433,51.16169,
+BR-BE-004621,,BE251,Oostkamp,A10,,,,,,,,,,,,,7,0,3.27844,51.13389,Stuivenbergstraat
+BR-BE-004622,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.25174,51.17127,Legeweg
+BR-BE-004623,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.24457,51.09898,Scharestraat
+BR-BE-004624,,BE251,Oostkamp,N50,,,,,,,,,,,,,1,0,3.23369,51.17083,Gaston Roelandtsstraat
+BR-BE-004625,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.16046,51.06944,Torhoutsestraat
+BR-BE-004626,,BE251,Oostkamp,A17; N368,,,,,,,1,2,,2020,,,0,0,3.18392,51.1106,Zedelgemsestraat
+BR-BE-004627,,BE251,Oostkamp,,,,,,,,,,,,,,2,0,3.25791,51.16125,Westdijk
+BR-BE-004628,,BE251,Oostkamp,,,,,,,,,,,,2.0,,0,0,3.24124,51.12999,
+BR-BE-004629,Moerbruggebrug,BE251,Oostkamp,,waterway,,,,,,,,,,,,5,0,3.26053,51.1599,Moerbrugsestraat; Sint-Godelievestraat
+BR-BE-004630,,BE251,Oostkamp,N309,,,,,,,,,,,,3.9,8,0,3.23235,51.17745,Sint-Michielsestraat
+BR-BE-004631,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.27796,51.1537,Beernemsestraat
+BR-BE-004632,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.2352,51.12545,Waterstraat
+BR-BE-004633,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.2705,51.14503,Stuivenbergstraat
+BR-BE-004634,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.20869,51.14539,Vliegweg
+BR-BE-004635,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.25376,51.13213,Kampveldstraat
+BR-BE-004636,,BE251,Oostkamp,,,,,,,,,,,,,,3,0,3.25078,51.13936,Hertsbergsestraat
+BR-BE-004637,,BE251,Oostkamp,A10; A10e; A17; A17e,,,,,,,2,2,,2019,,,6,1,3.21234,51.15554,
+BR-BE-004638,,BE251,Oostkamp,,,,,,,,,,,,,,2,0,3.18849,51.08922,Hogestraat
+BR-BE-004639,,BE251,Oostkamp,A17,,,,,,,,,,,,,5,0,3.21389,51.15947,Loppemsestraat
+BR-BE-004640,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.16939,51.08021,Vrijgeweidestraat
+BR-BE-004641,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.25083,51.16825,
+BR-BE-004642,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.18932,51.06336,Watermolenstraat
+BR-BE-004643,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.19208,51.08372,Westmolenstraat
+BR-BE-004644,,BE251,Oostkamp,N50,,,,,,,,,,,,,3,0,3.23394,51.16849,Brugsestraat
+BR-BE-004645,,BE251,Oostkamp,,,,,,,,,,,,,,1,0,3.25306,51.15319,Stationsstraat
+BR-BE-004646,,BE251,Oostkamp,,,,,,,,,,,,,,2,0,3.26253,51.13807,Erkegemstraat
+BR-BE-004647,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.26461,51.09637,Hertsbergeveldstraat
+BR-BE-004648,,BE251,Wingene,,,,,,,,,,,,,,0,0,3.28149,51.09584,Blauwhuisstraat
+BR-BE-004649,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.16472,51.07703,Cijnsdreef
+BR-BE-004650,,BE251,Oostkamp,N309,,,,,,,,,,,,3.9,1,0,3.23082,51.17693,Sint-Michielsestraat
+BR-BE-004651,,BE251,Wingene,,,,,,,,,,,,,,0,0,3.28244,51.09633,Blauwhuisstraat
+BR-BE-004652,,BE251,Oostkamp,A10; N50i,,,,,,,3,3,,2021,,,9,0,3.24803,51.1424,Kapellestraat
+BR-BE-004653,,BE251,Oostkamp,,,,,,,,,,,,,,1,0,3.17913,51.07662,Vrijlatenstraat
+BR-BE-004654,,BE251,Oostkamp,N50,,,,,,,,,,,10.0,,6,1,3.21982,51.11257,Kortrijksestraat
+BR-BE-004655,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.20867,51.14416,Larestraat
+BR-BE-004656,,BE251,Oostkamp,A17,,,,,,,,,,,,,2,0,3.17375,51.09988,Veldegemsestraat; Hogestraat
+BR-BE-004657,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.18361,51.05906,Westkantstraat
+BR-BE-004658,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.25481,51.17413,
+BR-BE-004659,,BE251,Oostkamp,A17,,,,,,,,,,,,,6,0,3.19119,51.12239,Sijslostraat
+BR-BE-004660,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.26054,51.12549,Papenvijversstraat
+BR-BE-004661,,BE251,Oostkamp,A10,,,,,,,,,,,,,1,0,3.25384,51.14074,
+BR-BE-004662,,BE251,Oostkamp,A10; N50,,,,,,,,,,,,,24,0,3.23184,51.14691,Kortrijksestraat
+BR-BE-004663,,BE251,Oostkamp,,,,,,,,,,,,,3.25,0,0,3.22911,51.1707,Wilgenbroekstraat
+BR-BE-004664,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.20426,51.10345,Hillestraat
+BR-BE-004665,,BE251,Oostkamp,N50,,,,,,,,,,,,3.9,10,0,3.23359,51.17704,Gaston Roelandtsstraat
+BR-BE-004666,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.25747,51.10259,Sterredreef
+BR-BE-004667,,BE251,Oostkamp,N368,,,,,,,,,,,,,0,0,3.20007,51.09671,Sijslostraat
+BR-BE-004668,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.1986,51.09112,Papenhoekstraat
+BR-BE-004669,,BE251,Oostkamp,A17,,,,,,,,,,,,,1,0,3.15686,51.08526,Korenbloemstraat
+BR-BE-004670,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.17149,51.0816,
+BR-BE-004671,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.18199,51.07963,Torhoutsestraat
+BR-BE-004672,,BE251,Torhout,,,,,,,,,,,,,3.85,3,0,3.10799,51.06926,Sint-Jozefstraat
+BR-BE-004673,,BE251,Torhout,,,,,,,,,,,,,3.6,5,0,3.10623,51.0666,Papebrugstraat
+BR-BE-004674,,BE251,Torhout,R34,,,,,,,,,,,,,3,0,3.11551,51.07705,
+BR-BE-004675,Zuidleiebrug,BE251,Beernem,,waterway,,,,,,,,,,3.5,,2,0,3.33309,51.1365,
+BR-BE-004676,,BE251,Torhout,R34,,,,,,,,,,,,,5,0,3.1388,51.07848,Ruitjesbosstraat; Ventweg Noord; Ventweg Zuid
+BR-BE-004677,,BE251,Oostkamp,A17; A17e; R34,,,,,,,1,1,,2020,,,5,0,3.15351,51.07868,
+BR-BE-004678,,BE251,Oostkamp,R34,,,,,,,,,,,,,3,0,3.15205,51.07877,
+BR-BE-004679,,BE251,Torhout,,,,,,,,,,,,,,10,0,3.10605,51.06131,Tinnenburgstraat
+BR-BE-004680,,BE251,Torhout,,,,,,,,,,,,,,0,0,3.09507,51.05286,Meibosstraat
+BR-BE-004681,,BE251,Knokke-Heist,,,,,,,,,,,,,,0,0,3.28081,51.33568,
+BR-BE-004682,,BE251,Zuienkerke,,,,,,,,,,,,,,2,0,3.14009,51.2441,Oostendse Steenweg
+BR-BE-004683,,BE251,Zuienkerke,,,,,,,,,,,,,,0,0,3.11169,51.24312,Oosternieuwweg Noord
+BR-BE-004684,,BE251,Zuienkerke,N9,,,,,,,,,,,,,0,0,3.08842,51.23817,Oostendse Steenweg
+BR-BE-004685,,BE251,Zuienkerke,,,,,,,,,,,,,,2,0,3.10013,51.23862,Westernieuwweg Noord
+BR-BE-004686,,BE251,Zuienkerke,N326,,,,,,,,,,,,,1,0,3.13498,51.26185,Nieuwe Steenweg
+BR-BE-004687,,BE251,Torhout,,,,,,,,,,,,3.5,,0,0,3.06806,51.08957,Smissestraat
+BR-BE-004688,,BE251,Torhout,,,,,,,,,,,,3.5,,2,0,3.06321,51.09198,Steenstraat
+BR-BE-004689,,BE251,Torhout,,,,,,,,,,,,3.5,,0,0,3.09267,51.07874,Warandestraat
+BR-BE-004690,,BE251,Torhout,,,,,,,,,,,,3.5,2.3,0,0,3.11912,51.08081,Pottebezemstraat
+BR-BE-004691,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.22314,51.17793,Jan Garemijnstraat
+BR-BE-004692,,BE251,Brugge,N31; N397,,,,,,,,,,,,2.1,8,0,3.20232,51.17696,Expresweg; Koning Albert I-laan
+BR-BE-004693,,BE251,Brugge,,,,,,,,,,,,5.0,3.5,15,0,3.21252,51.20451,
+BR-BE-004694,,BE251,Brugge,N31; N397,,,,,,,,,,,,2.1,6,0,3.20188,51.17722,Expresweg; Koning Albert I-laan
+BR-BE-004695,,BE251,Brugge,,,,,,,,,,,,5.0,3.5,16,0,3.2124,51.20474,
+BR-BE-004696,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22718,51.33925,
+BR-BE-004697,,BE251,Brugge,,,,,,,,,,,,,,27,0,3.21584,51.21538,
+BR-BE-004698,,BE251,Brugge,,,,,,,,,,,,,,28,0,3.21554,51.21554,
+BR-BE-004699,,BE251,Brugge,,,,,,,,,,,,5.0,,0,0,3.22993,51.19337,Lappersfortstraat
+BR-BE-004700,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22369,51.1774,Gustaaf Baertstraat
+BR-BE-004701,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22126,51.17921,Sint-Godelievelaan
+BR-BE-004702,,BE251,Brugge,N31; N397,,,,,,,,,,,,,4,0,3.20264,51.17635,Expresweg; Koning Albert I-laan
+BR-BE-004703,,BE251,Brugge,,,,,,,,,,,,5.0,,0,0,3.20954,51.22681,Sint-Pietersgroenestraat
+BR-BE-004704,,BE251,Brugge,,,,,,,,,,,,5.0,,0,0,3.2302,51.19314,Edward Joossensplein
+BR-BE-004705,,BE251,Brugge,,,,,,,,,,,,3.5,,9,0,3.23547,51.22076,
+BR-BE-004706,Waggelwaterbrug,BE251,Brugge,,waterway,,,,,,,,,,,3.5,10,0,3.20138,51.21727,Steenkaai
+BR-BE-004707,,BE251,Blankenberge,,,,,,,,,,,,,,0,0,3.11739,51.28787,Koeistraat
+BR-BE-004708,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.1717,51.31062,Groendijk
+BR-BE-004709,,BE251,Beernem,,,,,,,,,,,,,,0,0,3.29094,51.17474,Bootsdreef
+BR-BE-004710,,BE251,Zuienkerke,,,,,,,,,,,,,,0,0,3.14302,51.2231,Moerstraat
+BR-BE-004711,,BE251,Beernem,,,,,,,,,,,,,,0,0,3.31743,51.13251,Wellingstraat; Halfzotmolenstraat
+BR-BE-004712,,BE251,Zuienkerke,,,,,,,,,,,,,,2,0,3.12983,51.26054,
+BR-BE-004713,,BE251,Zuienkerke,,,,,,,,,,,,,,1,0,3.13483,51.26194,
+BR-BE-004714,,BE251,Zuienkerke,,,,,,,,,,,,,,0,0,3.14426,51.26275,
+BR-BE-004715,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.08971,51.1924,Bekedijkstraat
+BR-BE-004716,,BE251,Brugge,N31,,,,,,,,,,,,,3,0,3.20713,51.17123,Expresweg; Chartreuseweg
+BR-BE-004717,,BE251,Brugge,N31,,,,,,,,,,,,,1,0,3.20582,51.17151,Expresweg; Chartreuseweg
+BR-BE-004718,,BE251,Oostkamp,,,,,,,,,,,,,2.45,0,0,3.2695,51.14959,
+BR-BE-004719,,BE251,Knokke-Heist,A11; N300,,,,,,,,,,,,,2,0,3.26411,51.29934,Heistlaan
+BR-BE-004720,,BE251,Knokke-Heist,A11,,,,,,,,,,,,,0,0,3.32294,51.30553,
+BR-BE-004721,,BE251,Knokke-Heist,A11; N49,,,,,,,,,,,,,0,0,3.3241,51.30627,Natiënlaan
+BR-BE-004722,,BE251,Brugge,N31i,,,,,,,,,,,5.0,,0,0,3.19055,51.30975,
+BR-BE-004723,,BE251,Damme,,,,,,,,,,,,,,1,0,3.32935,51.29916,Oude Heernisstraat
+BR-BE-004724,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20714,51.24507,
+BR-BE-004725,,BE251,Damme,,,,,,,,,,,,,,1,0,3.34317,51.2413,
+BR-BE-004726,,BE251,Brugge,N342; N397,,,,,,,,,,,,,12,1,3.21472,51.19858,Koning Albert I-laan; Stationslaan
+BR-BE-004727,,BE251,Brugge,N300i,,,,,,,,,,,,,0,0,3.25948,51.2981,Emmanuel De Cloedtweg; Vaartdijk
+BR-BE-004728,,BE251,Knokke-Heist,N49; N376,,,,,,,,,,,,,15,0,3.31024,51.31486,Natiënlaan
+BR-BE-004729,,BE251,Knokke-Heist,N49; N376,,,,,,,,,,,,,15,0,3.31053,51.31516,Natiënlaan
+BR-BE-004730,,BE251,Knokke-Heist,N49; N376,,,,,,,,,,,,,16,0,3.31157,51.31476,Natiënlaan
+BR-BE-004731,,BE251,Knokke-Heist,N300; N300i,,,,,,,,,,,,,2,0,3.26384,51.29957,Heistlaan
+BR-BE-004732,,BE251,Damme,A11; N49,,,,,,,,,,,,,1,0,3.32879,51.30069,Natiënlaan; Roden-Ossestraat
+BR-BE-004733,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.21118,51.17887,
+BR-BE-004734,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.21116,51.17878,
+BR-BE-004735,,BE251,Brugge,A11,,,,,,,,,,,,,0,0,3.26002,51.2976,Vaartdijk
+BR-BE-004736,,BE251,Brugge,A11; N31; N371g,,,,,,,,,,,,,0,0,3.19606,51.26207,Zeelaan; Arthur Vierendeelweg
+BR-BE-004737,,BE251,Brugge,A11; N31,,,,,,,,,,,,,0,0,3.19869,51.26494,Zeelaan
+BR-BE-004738,,BE251,Brugge,A11; N31,,,,,,,,,,,,,0,0,3.19846,51.26507,Zeelaan
+BR-BE-004739,,BE251,Brugge,N348,,,,,,,,,,,,,0,0,3.1955,51.26775,Stationsweg
+BR-BE-004740,,BE251,Brugge,A11; N31,,,,,,,,,,,,,0,0,3.19809,51.26538,Zeelaan
+BR-BE-004741,,BE251,Brugge,N310,,,,,,,,,,,,,0,0,3.22016,51.27634,Zwaanhofstraat
+BR-BE-004742,,BE251,Brugge,N300i,,,,,,,,,,,,,1,0,3.25832,51.29792,Emmanuel De Cloedtweg
+BR-BE-004743,,BE251,Brugge,A11; N350,,,,,,,,,,,,,3,1,3.25463,51.29532,
+BR-BE-004744,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.19729,51.26837,
+BR-BE-004745,,BE251,Brugge,N348,,,,,,,,,,,,,1,0,3.20096,51.26885,Stationsweg
+BR-BE-004746,,BE251,Brugge,A11; N348,,,,,,,,,,,,,0,0,3.20741,51.27174,Ter Doeststraat; Stationsweg; Emile Cousinweg
+BR-BE-004747,,BE251,Brugge,A11; N348,,,,,,,,,,,,,0,0,3.20723,51.27198,Ter Doeststraat; Stationsweg; Emile Cousinweg
+BR-BE-004748,,BE251,Brugge,A11,,,,,,,,,,,,,1,0,3.25912,51.29722,
+BR-BE-004749,,BE251,Brugge,N31; N348,,,,,,,,,,,,,2,0,3.19684,51.26816,Zeelaan; Stationsweg
+BR-BE-004750,,BE251,Brugge,N31; N371; N371g,,,,,,,,,,,,,2,0,3.19105,51.25558,Zeelaan; Blankenbergse Steenweg; Arthur Vierendeelweg
+BR-BE-004751,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.18824,51.21764,Steenkaai
+BR-BE-004752,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22487,51.27968,
+BR-BE-004753,,BE251,Oostkamp,,,,,,,,,,,,,,1,0,3.25308,51.15372,Moerbrugsestraat
+BR-BE-004754,,BE251,Oostkamp,,,,,,,,,,,,,,0,0,3.2556,51.15518,Moerbrugsestraat
+BR-BE-004755,,BE251,Brugge,N31; N351,,,,,,,,,,,,,3,0,3.18983,51.21289,Expresweg
+BR-BE-004756,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.18834,51.2171,Waggelwater
+BR-BE-004757,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.23527,51.23281,
+BR-BE-004758,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20745,51.2451,
+BR-BE-004759,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.20742,51.24404,Kolvestraat
+BR-BE-004760,,BE251,Brugge,,,,,,,,,,,,,,5,0,3.21393,51.20014,
+BR-BE-004761,,BE251,Brugge,,,,,,,,,,,,,,10,0,3.21433,51.2003,
+BR-BE-004762,,BE251,Brugge,,,,,,,,,,,,,,6,0,3.21484,51.20043,
+BR-BE-004763,,BE251,Brugge,,,,,,,,,,,,3.5,,6,0,3.2354,51.22071,Dampoortstraat
+BR-BE-004764,,BE251,Zedelgem,N309,,,,,,,,,,,,,1,0,3.1853,51.155,Heidelbergstraat
+BR-BE-004765,,BE251,Brugge,N34,,,,,,,,,,,,,0,0,3.22172,51.33803,Kustlaan; Hendrik van Minderhoutstraat
+BR-BE-004766,,BE251,Knokke-Heist,,,,,,,,,,,,,,1,0,3.31739,51.31189,Zwinvaartstraat
+BR-BE-004767,Sint-Jorisbrug,BE251,Beernem,N368,waterway,,,,,,,,,,3.5,,3,0,3.37461,51.12618,Sint-Jorisstraat; Kauter; Overleiestraat
+BR-BE-004768,,BE251,Beernem,N370,,,,,,,,,,,,3.6,3,0,3.32836,51.12802,Stationsstraat; Hubert d'Ydewallestraat; Stationsplein
+BR-BE-004769,,BE251,Jabbeke,,,,,,,,,,,,,,1,0,3.09418,51.18207,
+BR-BE-004770,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.09434,51.18154,
+BR-BE-004771,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.09514,51.18131,
+BR-BE-004772,,BE251,Beernem,,,,,,,,,,,,,,0,0,3.33968,51.12448,
+BR-BE-004773,,BE251,Damme,,,,,,,,,,,,,,0,0,3.3047,51.29636,
+BR-BE-004774,,BE251,Torhout,,,,,,,,,,,,,,10,0,3.10621,51.06133,Tinnenburgstraat
+BR-BE-004775,,BE251,Brugge,N9; N31,,,,,,,2,2,,2019,,,4,0,3.18875,51.22976,Expresweg; Oostendse Steenweg
+BR-BE-004776,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.21082,51.31232,
+BR-BE-004777,,BE251,Knokke-Heist,,,,,,,,,,,,,,0,0,3.29646,51.31982,Touwslagerspad
+BR-BE-004778,,BE251,Knokke-Heist,,,,,,,,,,,,,,0,0,3.24962,51.33581,
+BR-BE-004779,,BE251,Knokke-Heist,,,,,,,,,,,,,,0,0,3.25064,51.33603,
+BR-BE-004780,,BE251,Damme,,,,,,,,,,,,,,1,0,3.27533,51.25813,
+BR-BE-004781,,BE251,Brugge,,,,,,,,,,,,15.0,,1,0,3.21976,51.20024,Koning Albert I-park
+BR-BE-004782,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.18475,51.20983,
+BR-BE-004783,Fiets - en voetgangersbrug,BE251,Brugge,,waterway,,,,,,,,,,5.0,2.9,0,0,3.23066,51.19223,Lappersfortstraat
+BR-BE-004784,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.09597,51.20405,
+BR-BE-004785,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.09015,51.18671,
+BR-BE-004786,,BE251,Jabbeke,,,,,,,,,,,,,,0,0,3.07356,51.20151,
+BR-BE-004787,Voetgangersbrug Stalhille,BE251,Jabbeke,,waterway,,,,,,,,,,,,1,0,3.08373,51.20378,Stationsstraat
+BR-BE-004788,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.14025,51.14659,
+BR-BE-004789,,BE251,Zedelgem,,,,,,,,,,,,,,0,0,3.13637,51.14679,
+BR-BE-004790,,BE251,Knokke-Heist,,,,,,,,,,,,,,1,0,3.25445,51.33699,
+BR-BE-004791,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.20016,51.25616,
+BR-BE-004792,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.21335,51.18553,
+BR-BE-004793,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.22479,51.19922,Minnewater
+BR-BE-004794,,BE251,Brugge,,,,,,,,,,,,,2.3,1,0,3.22633,51.19953,
+BR-BE-004795,,BE251,Brugge,,,,,,,,,,,,,,0,0,3.22445,51.21953,
+BR-BE-004796,,BE251,Damme,A11,,,,,,,,,,,,,1,0,3.39473,51.25137,Natiënlaan; Tramweg
+BR-BE-004797,,BE251,Brugge,,,,,,,,,,,,,,1,0,3.21377,51.18691,
+BR-BE-004798,,BE251,Brugge,,,,,,,,,,,,,,3,0,3.21355,51.18736,
+BR-BE-004799,Voetgangersbrug Elzendamme,BE252,Vleteren,,waterway,,,,,,,,,,,,1,0,2.72111,50.95039,
+BR-BE-004800,,BE252,Houthulst,,,,,,,,,,,,,,0,0,2.82596,50.98489,
+BR-BE-004801,,BE252,Houthulst,,,,,,,,,,,,,,0,0,2.82609,50.95739,Ketsedijk
+BR-BE-004802,Driegrachtenbrug,BE252,Lo-Reninge,,waterway,,,,,,,,,,,,1,0,2.8233,50.95956,Drie Grachten; Ketsedijk
+BR-BE-004803,,BE252,Diksmuide,N364,,,,,,,,,,,1.5,,0,0,2.79383,50.99446,Lostraat
+BR-BE-004804,Lobrug,BE252,Lo-Reninge,N364,waterway,,,,,,,,,,3.5,,6,1,2.74188,50.98018,Lobrug
+BR-BE-004805,,BE252,Lo-Reninge,,,,,,,,,,,,3.5,,1,0,2.73946,50.99166,Lolege
+BR-BE-004806,Knokkebrug,BE252,Lo-Reninge,,waterway,,,,,,,,,,3.5,,0,0,2.80598,50.98146,Knokkestraat
+BR-BE-004807,Reningebrug,BE252,Lo-Reninge,,waterway,,,,,,,,,,,,4,0,2.77997,50.95949,Reningesteenweg; Lostraat
+BR-BE-004808,Kellenaarsbrug,BE252,Lo-Reninge,,waterway,,,,,,,,,,3.5,,2,0,2.7377,50.97193,Vaartstraat
+BR-BE-004809,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.73854,50.95845,Fintele
+BR-BE-004810,Brug over Fintelesluis,BE252,Lo-Reninge,,waterway,,,,,,,,,,3.5,,0,0,2.73621,50.95724,Fintele
+BR-BE-004811,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.79207,50.96142,Waterhoek
+BR-BE-004812,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.83932,50.98872,Noordbroekstraat
+BR-BE-004813,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.82886,51.00096,
+BR-BE-004814,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.85768,51.02978,Heernisse
+BR-BE-004815,,BE252,Diksmuide,N364,,,,,,,,,,,,,0,0,2.82864,51.03512,Oudekapellestraat
+BR-BE-004816,Hogebrug,BE252,Diksmuide,N35,waterway,,,,,,,,,,3.5,3.5,12,0,2.85468,51.0334,Ijzerlaan; Kaaskerkestraat
+BR-BE-004817,,BE252,Diksmuide,N302,,,,,,,,,,,3.5,2.5,0,0,2.82206,51.099,Schorestraat; Ijzerdijk
+BR-BE-004818,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.85564,51.03596,
+BR-BE-004819,Spoorwegbrug,BE252,Diksmuide,,waterway,,,,,,,,,,,3.5,0,0,2.85448,51.03016,Ijzerdijk
+BR-BE-004820,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.80119,51.09576,Proostdijk
+BR-BE-004821,,BE252,Diksmuide,N369,,,,,,,,,,,3.5,3.95,1,0,2.86396,51.0298,Woumenweg
+BR-BE-004822,,BE252,Diksmuide,,,,,,,,,,,,,,2,0,2.86364,51.0351,Vismarkt; Alleyepad
+BR-BE-004823,Tervatebrug,BE252,Diksmuide,,waterway,,,,,,,,,,3.5,,3,0,2.84158,51.08116,Tervaetestraat
+BR-BE-004824,,BE252,Kortemark,,,,,,,,,,,,,,0,0,2.94626,51.02375,Steenstraat
+BR-BE-004825,,BE252,Diksmuide,,,,,,,,,,,,,,1,0,2.90797,51.03645,Vladslostraat
+BR-BE-004826,,BE252,Kortemark,,,,,,,,,,,,,,0,0,2.95189,51.01952,
+BR-BE-004827,,BE252,Nieuwpoort,N355,,,,,,,,,,,,,0,0,2.78087,51.09197,
+BR-BE-004828,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.82931,51.00122,
+BR-BE-004829,,BE252,Gistel,,,,,,,,,,,,,,1,0,2.9789,51.12715,Leugenboomstraat
+BR-BE-004830,,BE252,Gistel,,,,,,,,,,,,,,0,0,2.9751,51.12527,Ijskelderdreef
+BR-BE-004831,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.8219,50.94831,Noordooststraat
+BR-BE-004832,,BE252,Gistel,,,,,,,,,,,,,,0,0,2.97001,51.1226,Gistelstraat
+BR-BE-004833,,BE252,Diksmuide,,,,,,,,,,,,3.5,3.5,11,0,2.85457,51.03368,
+BR-BE-004834,,BE252,Diksmuide,,,,,,,,,,,,3.5,3.5,12,0,2.8544,51.03316,
+BR-BE-004835,,BE252,Diksmuide,,,,,,,,,,,,,,1,0,2.85811,51.03485,Hof ter Bloemmolens
+BR-BE-004836,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.87279,51.04029,Atheneumpad
+BR-BE-004837,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.83228,51.05844,Oud Stuivekenspad
+BR-BE-004838,,BE252,Kortemark,N35,,,,,,,,,,,,,0,0,3.03428,51.02289,Staatsbaan
+BR-BE-004839,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.73086,50.9557,
+BR-BE-004840,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.73331,50.95619,
+BR-BE-004841,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.73183,50.95596,
+BR-BE-004842,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.72921,50.95518,
+BR-BE-004843,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.72665,50.95447,
+BR-BE-004844,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.72547,50.95411,
+BR-BE-004845,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.72245,50.95311,
+BR-BE-004846,,BE252,Lo-Reninge,,,,,,,,,,,,,,0,0,2.72804,50.95496,
+BR-BE-004847,,BE252,Vleteren,,,,,,,,,,,,,,0,0,2.72124,50.95182,
+BR-BE-004848,,BE252,Diksmuide,,,,,,,,,,,,1.5,,0,0,2.79375,50.9945,
+BR-BE-004849,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.77728,51.00936,
+BR-BE-004850,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.80588,51.06748,
+BR-BE-004851,,BE252,Diksmuide,N35,,,,,,,,,,,5.5,,0,0,2.80834,51.04882,Pervijzestraat
+BR-BE-004852,Hullebrug,BE252,Lo-Reninge,,waterway,,,,,,,,,,,,1,0,2.73605,50.9655,
+BR-BE-004853,,BE252,Kortemark,,,,,,,,,,,,,,0,0,3.03787,51.02566,
+BR-BE-004854,,BE252,Diksmuide,,,,,,,,,,,,,,0,0,2.8475,51.00476,Oostdijk
+BR-BE-004855,Schoorbakkebrug,BE252,Middelkerke,N302,waterway,,,,,,,,,,3.0,2.5,0,0,2.82234,51.09915,Schorestraat
+BR-BE-004856,,BE252,Kortemark,,,,,,,,,,,,,,0,0,2.99864,50.99769,
+BR-BE-004857,,BE253,Ieper,,,,,,,,,,,,,,8,0,2.88248,50.86014,Westkaai
+BR-BE-004858,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.8815,50.85995,
+BR-BE-004859,,BE253,Ieper,N38; N369,,,,,,,2,2,,2018,,,4,0,2.87326,50.86973,Noorderring; Diksmuidseweg
+BR-BE-004860,,BE253,Ieper,N369,,,,,,,,,,,,,0,0,2.85426,50.90016,Randweg
+BR-BE-004861,,BE253,Ieper,N369,,,,,,,,,,,,,0,0,2.86398,50.8945,Randweg
+BR-BE-004862,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.86505,50.89399,Ledwidgepad
+BR-BE-004863,Boezingebrug,BE253,Ieper,,waterway,,,,,,,,,,5.5,,3,0,2.86275,50.89608,Dekemelelaan
+BR-BE-004864,Brug - N38,BE253,Ieper,N38,waterway,,,,,,,,,,,,1,0,2.87551,50.87013,Noorderring; Oostkaai; Westkaaipad
+BR-BE-004865,,BE253,Ieper,N8,,,,,,,,,,,,,2,0,2.81563,50.88595,Veurnseweg
+BR-BE-004866,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.81436,50.88514,Bollemeersstraat
+BR-BE-004867,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.81175,50.87774,Hospitaalstraat
+BR-BE-004868,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.80851,50.89907,
+BR-BE-004869,,BE253,Lo-Reninge,,,,,,,,,,,,,,4,1,2.81461,50.90485,Steenstraat
+BR-BE-004870,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.84981,50.91025,
+BR-BE-004871,,BE253,Lo-Reninge,,,,,,,,,,,,,,0,0,2.8253,50.9226,Bernardplaatsstraat
+BR-BE-004872,Steenstratebrug,BE253,Langemark-Poelkapelle,N369,waterway,,,,,,3,3,,2020,,,3,0,2.84424,50.92012,Diksmuidseweg
+BR-BE-004873,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.9002,50.86082,Bellewaardebeekpad
+BR-BE-004874,,BE253,Ieper,A19; N38,,,,,,,2,2,,2020,,,6,0,2.91674,50.87496,Noorderring; A19
+BR-BE-004875,,BE253,Ieper,A19; N313,,,,,,,2,3,,2020,,,2,0,2.92025,50.87364,A19; Brugseweg; Wieltje
+BR-BE-004876,,BE253,Ieper,,,,,,,,,,,,,,1,0,2.87951,50.85662,Werfstraat
+BR-BE-004877,,BE253,Ieper,,,,,,,,,,,,3.5,,0,0,2.89219,50.84847,Poternebrug
+BR-BE-004878,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.86663,50.84365,
+BR-BE-004879,,BE253,Ieper,,,,,,,,,,,,,2.68,0,0,2.9468,50.80474,Kortewildestraat
+BR-BE-004880,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.91735,50.81325,
+BR-BE-004881,,BE253,Ieper,,,,,,,,,,,,,3.75,0,0,2.93941,50.81378,Kasteelhoekstraat
+BR-BE-004882,,BE253,Ieper,N38,,,,,,,,,,,,,1,0,2.84282,50.85121,Noorderring
+BR-BE-004883,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.8217,50.8534,
+BR-BE-004884,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.89367,50.84851,
+BR-BE-004885,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.89406,50.84826,
+BR-BE-004886,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.89586,50.84738,
+BR-BE-004887,,BE253,Ieper,N38; N308,,,,,,,1,1,,2020,5.0,,6,0,2.84393,50.85206,Noorderring; Poperingseweg
+BR-BE-004888,,BE253,Poperinge,R33,,,,,,,,,,,,,0,0,2.71679,50.8451,Zuidlaan
+BR-BE-004889,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.74474,50.8662,Pezelhoekstraat
+BR-BE-004890,,BE253,Poperinge,N333,,,,,,,,,,,,,2,0,2.76084,50.86997,Elverdingseweg
+BR-BE-004891,,BE253,Poperinge,N308,,,,,,,,,,,,,0,0,2.76449,50.85554,Ieperseweg
+BR-BE-004892,,BE253,Poperinge,R33,,,,,,,,,,,,,0,0,2.73702,50.86167,Oostlaan
+BR-BE-004893,,BE253,Poperinge,N347,,,,,,,,,,,,,0,0,2.73356,50.86032,Switch Road
+BR-BE-004894,,BE253,Poperinge,,,,,,,,,,,,,,2,0,2.71136,50.84031,Boescheepseweg
+BR-BE-004895,,BE253,Poperinge,,,,,,,,,,,,,,1,0,2.71605,50.84404,Abeelseweg
+BR-BE-004896,,BE253,Alveringem,,,,,,,,,,,,,,0,0,2.65332,50.91642,Waaienburgstraat
+BR-BE-004897,Roesbruggebrug,BE253,Poperinge,N308,waterway,,,,,,1,1,,2021,,,1,0,2.6229,50.92013,Bergenstraat
+BR-BE-004898,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.62329,50.83724,Steenvoordestraat
+BR-BE-004899,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.59904,50.85207,Warandestraat
+BR-BE-004900,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.61972,50.85972,Kleine Markt
+BR-BE-004901,,BE253,Poperinge,,,,,,,,,,,,,,2,0,2.62064,50.85962,Moenaardestraat
+BR-BE-004902,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.60962,50.86102,Winnezelestraat
+BR-BE-004903,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.60633,50.87502,Houtkerkestraat
+BR-BE-004904,,BE253,Heuvelland,N314,,,,,,,,,,,,,0,0,2.85128,50.75884,Nieuwkerkestraat
+BR-BE-004905,Molenbrug,BE253,Wervik,,waterway,,,,,,,,,,,,0,0,3.03425,50.77431,De Balokken
+BR-BE-004906,,BE253,Wervik,A19,,,,,,,2,2,,2019,,,1,0,3.07031,50.82201,Magerheidstraat; Geluwemolenstraat
+BR-BE-004907,,BE253,Wervik,,,,,,,,,,,,,,1,0,3.05926,50.81666,
+BR-BE-004908,,BE253,Wervik,A19,,,,,,,,,,,,,0,0,3.09742,50.81698,
+BR-BE-004909,,BE253,Wervik,A19,,,,,,,2,2,,2020,,,0,0,3.09286,50.81751,Schendekouterstraat
+BR-BE-004910,,BE253,Wervik,A19,,,,,,,2,2,,2019,,,1,0,3.04832,50.82733,Beselarestraat
+BR-BE-004911,,BE253,Wervik,A19,,,,,,,1,2,,2020,,,2,0,3.08241,50.8193,Dadizelestraat
+BR-BE-004912,,BE253,Wervik,,,,,,,,,,,,,,1,0,3.07537,50.81099,
+BR-BE-004913,,BE253,Vleteren,N321,,,,,,,,,,,,,0,0,2.7225,50.92848,Westvleterenstraat
+BR-BE-004914,,BE253,Vleteren,N321i,,,,,,,,,,,,,0,0,2.7273,50.92435,Hogebrugstraat
+BR-BE-004915,,BE253,Vleteren,,,,,,,,,,,,,,0,0,2.74065,50.91344,Kruisboomstraat
+BR-BE-004916,,BE253,Vleteren,,,,,,,,,,,,,,0,0,2.75836,50.89229,
+BR-BE-004917,,BE253,Vleteren,,,,,,,,,,,,,,1,0,2.72882,50.93975,Veurnestraat
+BR-BE-004918,,BE253,Vleteren,N8,,,,,,,3,3,,2021,,,0,0,2.72044,50.949,Veurnestraat; Stavelestraat
+BR-BE-004919,,BE253,Vleteren,N8,,,,,,,,,,,,,1,0,2.72923,50.93993,Veurnestraat
+BR-BE-004920,Elzendammebrug,BE253,Alveringem,N8,waterway,,,,,,,,,,,,0,0,2.71983,50.94966,Veurnestraat
+BR-BE-004921,,BE253,Zonnebeke,A19; N303,,,,,,,2,2,,2019,,,4,0,3.01224,50.83606,Wervikstraat
+BR-BE-004922,,BE253,Zonnebeke,A19,,,,,,,2,2,,2021,,,1,0,3.00485,50.83785,Kasteelstraat; Poezelhoekstraat
+BR-BE-004923,,BE253,Zonnebeke,A19,,,,,,,2,2,,2019,,,2,0,2.98099,50.84831,Oude Kortrijkstraat
+BR-BE-004924,,BE253,Zonnebeke,A19,,,,,,,2,2,,2019,,,0,0,2.97056,50.85686,Grote Molenstraat; Tresoriersstraat
+BR-BE-004925,,BE253,Zonnebeke,A19; N332,,,,,,,3,3,,2019,,,1,0,2.94223,50.8668,Ieperstraat
+BR-BE-004926,,BE253,Heuvelland,,,,,,,,,,,,3.5,,1,0,2.83055,50.76125,Kemmelstraat
+BR-BE-004927,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.95243,50.79974,
+BR-BE-004928,,BE253,Ieper,,,,,,,,,,,,,,1,0,2.92761,50.82389,Zwarteleenstraat
+BR-BE-004929,,BE253,Heuvelland,,,,,,,,,,,,,,0,0,2.82732,50.78687,
+BR-BE-004930,,BE253,Wervik,,,,,,,,,,,,,,0,0,3.03783,50.77291,
+BR-BE-004931,Brug Wervik,BE253,,N311,waterway,,,,,,,,,,,,1,0,3.0432,50.77655,Akademiestraat
+BR-BE-004932,,BE253,Poperinge,,,,,,,,,,,,,,1,0,2.71648,50.84385,
+BR-BE-004933,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.92366,50.83598,Van Wonterghempad
+BR-BE-004934,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.76279,50.88633,Woestenseweg
+BR-BE-004935,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.84982,50.90961,Westkaaipad
+BR-BE-004936,Balokkenbrug,BE253,Wervik,,waterway,,,,,,,,,,,,0,0,3.02418,50.77387,Koestraat
+BR-BE-004937,Voetgangersbrug Boezinge,BE253,Ieper,,waterway,,,,,,,,,,,,0,0,2.86564,50.89429,Ledwidgepad
+BR-BE-004938,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.83272,50.85483,
+BR-BE-004939,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.71284,50.84944,
+BR-BE-004940,,BE253,Poperinge,,,,,,,,,,,,,,0,0,2.71343,50.84988,
+BR-BE-004941,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.90447,50.85468,Aquapad
+BR-BE-004942,,BE253,Ieper,,,,,,,,,,,,,,0,0,2.9055,50.85498,Aquapad
+BR-BE-004943,,BE253,Ieper,,,,,,,,,,,,,,1,0,2.9618,50.84329,
+BR-BE-004944,,BE253,Ieper,N336,,,,,,,,,,,,,10,0,2.89025,50.84437,Rijselstraat; Willemspad
+BR-BE-004945,,BE253,Heuvelland,,,,,,,,,,,,,,0,0,2.74788,50.79975,
+BR-BE-004946,,BE253,Zonnebeke,A19; N37,,,,,,,2,2,,2019,,,4,0,2.95524,50.86337,Briekestraat
+BR-BE-004947,,BE254,Harelbeke,N36i,,,,,,,,,,,7.0,3.5,4,0,3.32027,50.85959,Deerlijksestraat
+BR-BE-004948,,BE254,Harelbeke,N36,,,,,,,,,,,,,4,0,3.32747,50.862,
+BR-BE-004949,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.31691,50.87881,Bruyelvoetweg
+BR-BE-004950,Brug - N36,BE254,Harelbeke,N36,waterway,,,,,,,,,,,,0,0,3.31505,50.86672,Jaagpad
+BR-BE-004951,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.28679,50.87859,Kapelstraat
+BR-BE-004952,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.2836,50.87973,Vrijlegemstraat
+BR-BE-004953,,BE254,Harelbeke,,,,,,,,,,,,,,2,0,3.29656,50.83842,Venetiëlaan
+BR-BE-004954,,BE254,Harelbeke,,,,,,,,,,,,5.5,,0,0,3.30194,50.845,Gulden-Sporenstraat
+BR-BE-004955,,BE254,Harelbeke,,,,,,,,,,,,,,2,0,3.29575,50.83946,Venetiëlaan
+BR-BE-004956,Brug - E17,BE254,Harelbeke,A14,waterway,,,,,,1,2,,2019,,,3,0,3.32004,50.8279,Kanaalstraat
+BR-BE-004957,Stasegembrug,BE254,Kortrijk,R8,waterway,,,,,,,,,,5.0,,1,0,3.29495,50.82908,Spinnerijstraat
+BR-BE-004958,,BE254,Harelbeke,A14,,,,,,,2,2,,2018,5.5,,2,0,3.3116,50.82431,Keizersstraat
+BR-BE-004959,,BE254,Harelbeke,R8,,,,,,,,,,,,,2,0,3.29073,50.83495,Spoorwegstraat
+BR-BE-004960,,BE254,Harelbeke,R8,,,,,,,,,,,,,12,0,3.28558,50.8396,
+BR-BE-004961,,BE254,Kortrijk,R8,,,,,,,,,,,,,12,0,3.28521,50.83936,
+BR-BE-004962,,BE254,Kortrijk,A14,,,,,,,,,,,,,1,0,3.30839,50.8229,
+BR-BE-004963,,BE254,Kortrijk,R8,,,,,,,,,,,5.5,3.2,0,0,3.29391,50.83222,Hoevestraat; Boerderijstraat
+BR-BE-004964,,BE254,Kortrijk,R8,,,,,,,,,,,5.0,,4,0,3.29394,50.82944,Stasegemsestraat; Stasegemsesteenweg
+BR-BE-004965,Brug in de E17 over de Beneluxlaan,BE254,Harelbeke,A14,,Agentschap Wegen en Verkeer,,50.0,40.0,,3,4,4,2020,5.5,,4,0,3.32382,50.82975,Beneluxlaan
+BR-BE-004966,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.32602,50.8402,Gaversstraat
+BR-BE-004967,,BE254,Harelbeke,A14,,,,,,,,,,,,,2,0,3.33764,50.83555,Steenbrugstraat; Oudenaardsestraat
+BR-BE-004968,Beneluxbrug,BE254,Harelbeke,,waterway,,,,,,,,,,,4.3,4,0,3.32357,50.82784,Beneluxlaan; Kanaalstraat
+BR-BE-004969,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.3327,50.84278,Meersstraat
+BR-BE-004970,,BE254,Harelbeke,A14,,,,,,,3,3,,2020,,,4,0,3.33116,50.83275,Iepersestraat
+BR-BE-004971,,BE254,Harelbeke,,,,,,,,,,,,,4.0,8,0,3.30876,50.851,Stasegemsestraat
+BR-BE-004972,,BE254,Harelbeke,,,,,,,,,,,,5.0,,8,0,3.31373,50.85551,Stationsstraat
+BR-BE-004973,,BE254,Harelbeke,,,,,,,,,,,,,,1,0,3.3056,50.82939,
+BR-BE-004974,Luipaardbrug,BE254,Kortrijk,,waterway,,,,,,,,,,5.5,,2,0,3.3037,50.82823,Steentje; Kanaalstraat
+BR-BE-004975,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.33907,50.86539,Spijkerlaan
+BR-BE-004976,,BE254,Waregem,,,,,,,,,,,,,,2,0,3.36773,50.87379,Sprietestraat
+BR-BE-004977,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.35365,50.86965,Paanderstraat
+BR-BE-004978,,BE254,Waregem,N382,,,,,,,1,1,,2020,,,3,0,3.39505,50.90088,Expresweg; Schoendalestraat
+BR-BE-004979,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.37875,50.87702,Leemputstraat
+BR-BE-004980,Brug - N382,BE254,Wielsbeke,N382,waterway,,,,,,,,,,,,3,0,3.38657,50.90272,Expresweg; Barrage
+BR-BE-004981,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.41267,50.90584,Neerstraat
+BR-BE-004982,Hogebrug Sint-Eloois-Vijve,BE254,Waregem,N357,waterway,,,,,,2,3,,2021,,,1,0,3.40374,50.90901,Barrage; Ketsersstraat; Leiesas
+BR-BE-004983,,BE254,Waregem,,,,,,,,,,,,,,1,0,3.41941,50.9102,Emiel Clausstraat
+BR-BE-004984,,BE254,Waregem,N382,,,,,,,2,2,,2019,,,0,0,3.40848,50.88741,Expresweg; Waterstraat
+BR-BE-004985,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.43114,50.89699,
+BR-BE-004986,,BE254,Waregem,,,,,,,,,,,,,2.5,5,0,3.41565,50.88776,Hugo Verrieststraat
+BR-BE-004987,,BE254,Waregem,,,,,,,,,,,,,4.0,5,0,3.42031,50.88956,Roger Vansteenbruggestraat
+BR-BE-004988,,BE254,Waregem,N357,,,,,,,,,,,,3.95,7,0,3.42623,50.893,Vijfseweg
+BR-BE-004989,,BE254,Waregem,N382,,,,,,,,,,,,,0,0,3.41026,50.88616,Expresweg
+BR-BE-004990,,BE254,Waregem,,,,,,,,,,,,,2.5,0,0,3.40114,50.8835,Tapuitstraat
+BR-BE-004991,,BE254,Waregem,A14,,,,,,,1,3,,2020,,,2,0,3.40294,50.85795,E17-A14; Blauwe-Zwaanstraat
+BR-BE-004992,,BE254,Waregem,A14,,,,,,,2,2,,2019,,,1,0,3.41064,50.86043,E17-A14; Vichtseweg
+BR-BE-004993,,BE254,Waregem,A14,,,,,,,,,,,,,9,0,3.42756,50.86588,E17-A14; Industrielaan
+BR-BE-004994,,BE254,Waregem,A14; N382,,,,,,,3,3,,2020,,,9,0,3.44285,50.87131,Expresweg
+BR-BE-004995,,BE254,Waregem,A14,,,,,,,3,3,,2021,,,3,0,3.44929,50.87434,E17-A14; Wortegemseweg
+BR-BE-004996,,BE254,Waregem,A14,,,,,,,,,,,,,3,1,3.46222,50.88307,E17-A14; Bergstraat
+BR-BE-004997,,BE254,Waregem,A14,,,,,,,4,5,5,2018,,,4,1,3.46718,50.88769,E17-A14; Nokerseweg
+BR-BE-004998,,BE254,Waregem,A14; N437,,,,,,,3,4,4,2020,,,0,0,3.47216,50.89268,E17-A14; Kruishoutemseweg
+BR-BE-004999,,BE254,Waregem,A14,,,,,,,3,3,,2019,,,1,0,3.45578,50.87818,E17-A14; Galgestraat
+BR-BE-005000,,BE254,Lendelede,N36,,,,,,,,,,,,,0,0,3.25107,50.88869,Rijksweg
+BR-BE-005001,,BE254,Menen,,,,,,,,,,,,,,0,0,3.10259,50.79466,Westhoeklaan
+BR-BE-005002,,BE254,Menen,N338,,,,,,,,,,,,,0,0,3.08907,50.79125,Ringlaan
+BR-BE-005003,Brug Menen,BE254,Menen,N32i,waterway,,,,,,,,,,,,5,0,3.12509,50.79074,Rijselstraat; Oostkaai; Noordkaai
+BR-BE-005004,,BE254,Menen,A19; N32,,,,,,,,,,,,,9,0,3.12664,50.81673,
+BR-BE-005005,,BE254,Menen,A19; N32i,,,,,,,2,2,,2017,,,4,0,3.11998,50.81629,Bruggestraat
+BR-BE-005006,,BE254,Menen,A19,,,,,,,2,3,,2021,,,1,0,3.13699,50.81801,Moorselestraat; Wolfstraat
+BR-BE-005007,,BE254,Menen,N8; N32,,,,,,,1,1,,2016,,,9,0,3.13598,50.79868,Kortrijkstraat
+BR-BE-005008,,BE254,Menen,,,,,,,,,,,,,,1,0,3.13265,50.79335,Noordkaai
+BR-BE-005009,,BE254,Menen,N32; N32i,,,,,,,,,,,,,0,0,3.13531,50.80827,Moorselestraat; Processiestraat
+BR-BE-005010,Brug Menen-Halluin,BE254,Menen,N32,waterway,,,,,,3,3,,2021,,,0,0,3.13734,50.79452,Noordkaai; Oostkaai
+BR-BE-005011,,BE254,Menen,A14; A14i,,,,,,,2,2,,2020,,,6,0,3.16896,50.76473,Paradijsstraat
+BR-BE-005012,,BE254,Menen,N43; N58,,,,,,,,,,,,,16,0,3.20084,50.759,Gentstraat
+BR-BE-005013,,BE254,Menen,A14; N366,,,,,,,3,3,,2019,,,3,0,3.18196,50.76796,Grote Weg
+BR-BE-005014,,BE254,Menen,A14; N58,,,,,,,2,2,,2019,,,7,0,3.19003,50.77046,
+BR-BE-005015,,BE254,Menen,A14,,,,,,,3,3,,2020,7.5,,3,0,3.19636,50.77304,Triloystraat
+BR-BE-005016,,BE254,Menen,,,,,,,,,,,,,,3,0,3.20728,50.79585,Lauwbergstraat
+BR-BE-005017,,BE254,Menen,,,,,,,,,,,,,,2,0,3.20495,50.79351,Dronckaertstraat
+BR-BE-005018,,BE254,Kortrijk,R8,,,,,,,,,,,5.0,,6,0,3.22466,50.84408,Gullegemsestraat
+BR-BE-005019,,BE254,Kortrijk,R8,,,,,,,2,2,,2019,,,5,0,3.22772,50.8474,Steenstraat
+BR-BE-005020,,BE254,Kortrijk,R8,,,,,,,1,2,,2020,7.5,,0,0,3.23022,50.84853,Mellestraat
+BR-BE-005021,,BE254,Kortrijk,R8,,,,,,,2,2,,2020,,,0,0,3.23729,50.85151,Wittestraat
+BR-BE-005022,,BE254,Kortrijk,N395i; R8,,,,,,,,,,,,,2,0,3.24237,50.85314,Ringlaan
+BR-BE-005023,,BE254,Kortrijk,R8,,,,,,,,,,,,,2,0,3.22009,50.82448,
+BR-BE-005024,,BE254,Kortrijk,R8,,,,,,,2,2,,2019,,,0,0,3.22279,50.83837,Oogststraat
+BR-BE-005025,,BE254,Kortrijk,R8,,,,,,,3,3,,2019,,,5,0,3.21774,50.82609,Zonnekestraat
+BR-BE-005026,,BE254,Kortrijk,R8; R8-1,,,,,,,,,,,,,10,1,3.2153,50.83153,Gullegemsesteenweg
+BR-BE-005027,,BE254,Kortrijk,R8,,,,,,,3,3,,2021,7.5,,5,1,3.22024,50.83585,Oude Ieperseweg
+BR-BE-005028,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.24126,50.83906,Warande
+BR-BE-005029,,BE254,Kortrijk,N8,,,,,,,,,,,,,2,0,3.24839,50.82909,Meensesteenweg
+BR-BE-005030,Brug - R8 (middenstuk),BE254,Kortrijk,R8,waterway,,,,,,,,,,,,3,0,3.28354,50.8404,Ringlaan; Jaagpad; Wikingerpad
+BR-BE-005031,,BE254,Kortrijk,R8,,,,,,,3,3,,2020,,,0,0,3.29584,50.82548,Guldenspoorpad
+BR-BE-005032,Brug - R8,BE254,Kortrijk,R8,waterway,,,,,,,,,,5.0,,6,0,3.294,50.82888,Visserskaai
+BR-BE-005033,,BE254,Kortrijk,R8,,,,,,,,,,,5.0,,4,0,3.29472,50.82856,Visserskaai
+BR-BE-005034,,BE254,Kortrijk,R8,,,,,,,2,2,,2019,5.0,,4,0,3.29701,50.82387,Kapel ter Bede
+BR-BE-005035,,BE254,Kortrijk,N8; R8,,,,,,,3,4,,2021,,,8,0,3.29528,50.81944,Oudenaardsesteenweg; Ringlaan
+BR-BE-005036,,BE254,Kortrijk,A14; N8,,,,,,,3,4,4,2021,,,43,0,3.29794,50.81849,Oudenaardsesteenweg
+BR-BE-005037,,BE254,Kortrijk,A14,,,,,,,3,4,4,2020,,,9,0,3.28835,50.81476,Maandagweg
+BR-BE-005038,Groeningebrug,BE254,Kortrijk,R36,waterway,,,,,,2,2,,2021,,,0,0,3.26934,50.83456,Burgemeester Vercruysselaan; Diksmuidekaai; Guido Gezellepad
+BR-BE-005039,,BE254,Kortrijk,,,,,,,,,,,,,,1,0,3.26965,50.83368,Ijzerkaai; Guido Gezellepad
+BR-BE-005040,,BE254,Kortrijk,R36,,,,,,,,,,,5.0,,38,0,3.27252,50.82466,Zwevegemsestraat
+BR-BE-005041,,BE254,Kortrijk,,,,,,,,,,,,,,8,0,3.27882,50.82578,
+BR-BE-005042,Spoorbrug over sluis 9,BE254,Kortrijk,,waterway,,,,,,,,,,5.5,,10,0,3.28614,50.83088,Stasegemsesteenweg; Visserskaai
+BR-BE-005043,Brug over sluis 10,BE254,Kortrijk,N43,waterway,,,,,,,,,,5.0,,24,0,3.27705,50.833,Gentsesteenweg
+BR-BE-005044,,BE254,Kortrijk,,,,,,,,,,,,10.0,,19,2,3.26431,50.82963,
+BR-BE-005045,,BE254,Kortrijk,,,,,,,,,,,,,,4,0,3.26694,50.83044,
+BR-BE-005046,,BE254,Kortrijk,N50i; R36,,,,,,,,,,,5.0,,28,0,3.26814,50.82428,Minister Tacklaan; Doenaertpad
+BR-BE-005047,Spoorbrug Drie duikers,BE254,Kortrijk,,waterway,,,,,,,,,,,,0,0,3.25055,50.82748,Trakelweg; Havenkaai
+BR-BE-005048,,BE254,Kortrijk,,,,,,,,,,,,,,1,0,3.26932,50.83152,Kalkovenbrug
+BR-BE-005049,,BE254,Kortrijk,,,,,,,,,,,,,3.9,8,0,3.25572,50.82454,Magdalenastraat
+BR-BE-005050,,BE254,Kortrijk,,,,,,,,,,,,,3.0,1,0,3.25402,50.82372,Marksesteenweg
+BR-BE-005051,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.23922,50.80977,Markebekepad
+BR-BE-005052,,BE254,Kortrijk,,,,,,,,,,,,,,5,0,3.23793,50.81181,
+BR-BE-005053,,BE254,Kortrijk,R8,,,,,,,,,,,,,0,0,3.23918,50.81287,Markebekestraat; Kleine Marktstraat
+BR-BE-005054,Brug - R8,BE254,Kortrijk,R8,waterway,,,,,,,,,,,,1,0,3.23198,50.81615,Wevelgemsevoetweg; Trakelweg
+BR-BE-005055,,BE254,Kortrijk,,,,,,,,,,,,,3.9,4,0,3.22908,50.81,Aardweg
+BR-BE-005056,,BE254,Kortrijk,,,,,,,,,,,,,,4,0,3.23613,50.81269,Rekkemsestraat
+BR-BE-005057,,BE254,Kortrijk,,,,,,,,,,,,,3.9,0,0,3.25372,50.82224,Burgemeester Felix de Bethunelaan; Doenaertpad
+BR-BE-005058,,BE254,Kortrijk,N8; R8,,,,,,,3,3,4,2019,,,25,2,3.22406,50.8218,Meensesteenweg
+BR-BE-005059,Brug in E403 over de Leievallei,BE254,Kortrijk,A17,waterway,Agentschap Wegen en Verkeer,,245.0,34.8,,3,4,4,2019,,,1,0,3.20872,50.80704,Pontestraat
+BR-BE-005060,,BE254,Kortrijk,A17,,,,,,,,,,,,,1,0,3.2134,50.80188,
+BR-BE-005061,,BE254,Kortrijk,A17,,,,,,,1,1,,2020,,,4,0,3.22217,50.79435,Preshoekstraat
+BR-BE-005062,,BE254,Kortrijk,A14; A14e; A17; A17e,,,,,,,,,,,,,2,1,3.23005,50.78891,
+BR-BE-005063,,BE254,Kortrijk,A14; A14e,,,,,,,,,,,,,5,0,3.22583,50.7865,Kapelhoekstraat
+BR-BE-005064,,BE254,Kortrijk,,,,,,,,,,,,,,1,0,3.23765,50.80566,Markebekepad
+BR-BE-005065,,BE254,Kortrijk,A14,,,,,,,,,,,5.0,,2,0,3.21692,50.78186,Lauwsestraat
+BR-BE-005066,,BE254,Menen,,,,,,,,,,,,,,0,0,3.20332,50.78199,
+BR-BE-005067,,BE254,Kortrijk,A14,,,,,,,1,3,4,2020,,,0,0,3.2082,50.77813,Brumierstraat
+BR-BE-005068,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.21719,50.76896,Blauwkasteelstraat
+BR-BE-005069,,BE254,Kortrijk,,,,,,,,,,,,,3.1,1,0,3.21184,50.7735,Brumierstraat
+BR-BE-005070,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.20902,50.7759,
+BR-BE-005071,,BE254,Kortrijk,A14,,,,,,,,,,,,,0,0,3.20702,50.7776,
+BR-BE-005072,,BE254,Kortrijk,A14; A17; A17e; N43,,,,,,,3,3,,2018,,,3,0,3.23525,50.78597,Moeskroensesteenweg
+BR-BE-005073,,BE254,Kortrijk,A17,,,,,,,3,3,,2021,,,3,0,3.24496,50.78158,A17 Doornik; Lampestraat
+BR-BE-005074,,BE254,Kortrijk,A17,,,,,,,,,,,,,1,0,3.26078,50.77475,A17 Doornik; Rollegemsestraat
+BR-BE-005075,,BE254,Kortrijk,A17,,,,,,,,,,,,,0,0,3.25298,50.77812,A17 Doornik; Marksestraat
+BR-BE-005076,,BE254,Kortrijk,R8,,,,,,,1,2,,2020,,,7,0,3.25685,50.80758,Bruyningpad
+BR-BE-005077,,BE254,Kortrijk,R8,,,,,,,1,2,,2020,,,3,0,3.26933,50.81139,Walle
+BR-BE-005078,,BE254,Kortrijk,A14; R8,,,,,,,,,,,,,4,0,3.26587,50.8072,
+BR-BE-005079,,BE254,Kortrijk,R8,,,,,,,,,,,,,9,0,3.26754,50.80786,
+BR-BE-005080,,BE254,Kortrijk,N43; R8,,,,,,,3,3,,2019,,,16,0,3.24909,50.80877,Pottelberg
+BR-BE-005081,,BE254,Kortrijk,A14,,,,,,,2,2,,2018,,4.5,2,1,3.2635,50.80497,Bruyningpad
+BR-BE-005082,,BE254,Kortrijk,A14; R8,,,,,,,,,,,,,10,0,3.26823,50.80699,
+BR-BE-005083,,BE254,Kortrijk,A14,,,,,,,3,3,,2021,,,4,0,3.25648,50.80187,Cannaertstraat
+BR-BE-005084,,BE254,Kortrijk,A14,,,,,,,,,,,,,2,0,3.24837,50.7983,Sint-Anna
+BR-BE-005085,,BE254,Kortrijk,A14; N43,,,,,,,,,,,,,8,0,3.24091,50.79493,Torkonjestraat
+BR-BE-005086,,BE254,Kortrijk,A14,,,,,,,3,3,,2020,,,4,0,3.28283,50.81268,Erasmuslaan
+BR-BE-005087,Brug in de N50 over de E17,BE254,Kortrijk,A14; N50,,Agentschap Wegen en Verkeer,,103.5,22.5,,3,4,4,2021,,,4,0,3.27696,50.81021,Doorniksesteenweg
+BR-BE-005088,,BE254,Kortrijk,A14; R8,,,,,,,,,,,,,13,0,3.27315,50.80896,
+BR-BE-005089,,BE254,Kortrijk,R8,,,,,,,,,,,,,3,0,3.27179,50.8101,
+BR-BE-005090,,BE254,Kortrijk,A17,,,,,,,,,,,,,0,0,3.28041,50.76496,A17 Doornik; Kwabrugstraat
+BR-BE-005091,,BE254,Kortrijk,A17,,,,,,,3,3,,2019,,,2,0,3.29435,50.75239,A17 Doornik; Ronsevaalstraat
+BR-BE-005092,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.20441,50.80748,Trakelweg
+BR-BE-005093,,BE254,Wevelgem,A17,,,,,,,2,2,,2018,7.5,,0,0,3.19334,50.82429,Gullegemstraat
+BR-BE-005094,,BE254,Wevelgem,A17,,,,,,,,,,,,,1,0,3.19712,50.82037,Bieststraat
+BR-BE-005095,,BE254,Wevelgem,A17; N343,,,,,,,3,3,,2018,,,3,0,3.17952,50.83886,Rijksweg; Bergelen
+BR-BE-005096,,BE254,Wevelgem,A19,,,,,,,3,3,,2019,,,1,0,3.17288,50.82737,Roeselarestraat; Warandestraat
+BR-BE-005097,,BE254,Wevelgem,A17; A17e; A19; A19e,,,,,,,3,3,4,2020,,,2,0,3.18793,50.82978,
+BR-BE-005098,,BE254,Wevelgem,A19; A19e,,,,,,,3,4,4,2020,,,2,0,3.19705,50.82938,Gullegemstraat
+BR-BE-005099,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.20059,50.84822,
+BR-BE-005100,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.20083,50.84885,De Westakker
+BR-BE-005101,,BE254,Wevelgem,,,,,,,,,,,,,,2,0,3.21098,50.84445,Beekstraat
+BR-BE-005102,,BE254,Wevelgem,,,,,,,,,,,,,,1,1,3.17423,50.85093,Muizelstraat; Meerlaanstraat
+BR-BE-005103,,BE254,Wevelgem,A17,,,,,,,2,2,,2019,,,0,0,3.17322,50.85083,Meerlaanstraat; Sint-Eloois-Winkelstraat
+BR-BE-005104,,BE254,Wevelgem,A17; N343,,,,,,,2,2,,2019,,,2,0,3.1761,50.84311,Rijksweg; Rozenstraat
+BR-BE-005105,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.17229,50.84354,Sint-Eloois-Winkelstraat
+BR-BE-005106,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.17386,50.82133,
+BR-BE-005107,,BE254,Wevelgem,A19,,,,,,,1,1,,2020,,2.7,1,0,3.16178,50.824,Moorselestraat
+BR-BE-005108,Brug Wevelgem-Lauwe,BE254,Menen,,waterway,,,,,,,,,,7.5,,2,0,3.1888,50.80115,Wevelgemstraat
+BR-BE-005109,,BE254,Harelbeke,N391,,,,,,,2,2,,2019,,,0,0,3.33099,50.82775,Kanaalstraat
+BR-BE-005110,,BE254,Menen,,,,,,,,,,,,,,0,0,3.20283,50.78194,Kleine Molenstraat
+BR-BE-005111,,BE254,Kuurne,,,,,,,,,,,,,,1,0,3.29003,50.84732,Luit.-Gen. Gérardstraat
+BR-BE-005112,,BE254,Kuurne,,,,,,,,,,,,,,7,0,3.27916,50.84689,Kortrijksestraat
+BR-BE-005113,Brug Deerlijkstraat,BE254,Zwevegem,,waterway,,,,,,,,,,,,1,0,3.34413,50.82346,Deerlijkstraat
+BR-BE-005114,,BE254,Zwevegem,N391,,,,,,,,,,,,,1,0,3.31183,50.81647,Oudenaardsesteenweg
+BR-BE-005115,Knokkebrug,BE254,Zwevegem,N8,waterway,,,,,,3,3,,2019,,,0,0,3.36622,50.79855,
+BR-BE-005116,La Flandre brug in de Otegemstraat,BE254,Zwevegem,N391,waterway,De Vlaamse Waterweg,,99.0,14.6,,4,4,,2020,,,3,0,3.35262,50.81624,Kanaalweg; Otegemstraat
+BR-BE-005117,Smalspoorbrug,BE254,Zwevegem,,waterway,,,,,,,,,,,,1,0,3.37081,50.7925,Kwatanestraat
+BR-BE-005118,St-Denijsbrug,BE254,Zwevegem,,waterway,,,,,,,,,,,,1,0,3.39667,50.76592,Verzetslaan; Trekweg; Sluislaan
+BR-BE-005119,,BE254,Zwevegem,,,,,,,,,,,,,,0,0,3.38236,50.78212,Knokkestraat
+BR-BE-005120,Brug over sluis Moen,BE254,Zwevegem,,waterway,,,,,,,,,,,,3,0,3.38048,50.77881,Kraaibosstraat
+BR-BE-005121,,BE254,Zwevegem,,,,,,,,,,,,,,1,0,3.37939,50.77848,Kraaibosstraat
+BR-BE-005122,,BE254,Zwevegem,,,,,,,,,,,,,,6,0,3.35711,50.81613,Otegemstraat
+BR-BE-005123,Kluisbergenbrug Berchem,BE254,Kluisbergen,N8,waterway,,,,,,3,,,2018,,,1,0,3.50476,50.79395,Kerkstraat; Scheldekaai
+BR-BE-005124,,BE254,Avelgem,,,,,,,,,,,,,,0,0,3.48782,50.78859,O. L. Vrouwstraat
+BR-BE-005125,Brug over sluis Bossuit,BE254,Avelgem,N353,waterway,,,,,,,,,,,,3,0,3.41191,50.74893,Doorniksesteenweg
+BR-BE-005126,Gerechtshofbrug (afgebroken),BE254,Kortrijk,R36-9,waterway,,,,,,,,,,3.5,,15,0,3.25629,50.82945,Havenkaai; Vlaskaai
+BR-BE-005127,,BE254,Kortrijk,R8,,,,,,,,,,,,3.0,2,0,3.2772,50.84227,Ringlaan; Antoon Van Dycklaan
+BR-BE-005128,Ronde van Vlaanderenbrug,BE254,Kortrijk,R36,waterway,,,,,,,,,,,3.5,0,0,3.25335,50.82867,Burgemeester Lambrechtlaan; Trakelweg; Havenkaai
+BR-BE-005129,Collegebrug,BE254,Kortrijk,,waterway,,,,,,,,,,,,8,0,3.26728,50.83342,Diksmuidekaai
+BR-BE-005130,,BE254,Kortrijk,R36,,,,,,,,,,,5.0,,37,0,3.27255,50.82458,Zwevegemsestraat; Guldenspoorpad
+BR-BE-005131,,BE254,Deerlijk,A14,,,,,,,,,,,,,5,0,3.36529,50.84579,Pontstraat
+BR-BE-005132,,BE254,Deerlijk,A14,,,,,,,,,,,,,3,0,3.38063,50.85074,E17-A14; Breestraat
+BR-BE-005133,,BE254,Deerlijk,,,,,,,,,,,,,,5,0,3.35035,50.84405,Stationsstraat
+BR-BE-005134,,BE254,Deerlijk,,,,,,,,,,,,,,5,0,3.35024,50.84405,
+BR-BE-005135,,BE254,Deerlijk,A14,,,,,,,,,,,,,8,0,3.34969,50.84057,Stationsstraat
+BR-BE-005136,,BE254,Menen,,,,,,,,,,,,,3.5,0,0,3.21087,50.79941,Dronckaertstraat
+BR-BE-005137,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.20361,50.84884,
+BR-BE-005138,,BE254,Waregem,N43; N382,,,,,,,2,2,,2022,,,15,0,3.39833,50.89802,Expresweg; Gentseweg
+BR-BE-005139,,BE254,Anzegem,N36,,,,,,,,,,,,,0,0,3.40852,50.83318,Peter Benoitstraat
+BR-BE-005140,,BE254,Anzegem,,,,,,,,,,,,,2.3,0,0,3.43814,50.83214,
+BR-BE-005141,,BE254,Anzegem,N494,,,,,,,,,,,,,3,0,3.4704,50.82886,Berglaan
+BR-BE-005142,,BE254,Anzegem,N494,,,,,,,,,,,,3.0,0,0,3.46487,50.82281,Tiegemberg; Bergdries
+BR-BE-005143,,BE254,Anzegem,,,,,,,,,,,,,3.46,0,0,3.45778,50.831,Landergemstraat
+BR-BE-005144,,BE254,Deerlijk,A14; N36,,,,,,,3,3,,2018,,,7,0,3.37394,50.84858,E17-A14; Vichtesteenweg; Ringlaan
+BR-BE-005145,,BE254,Deerlijk,,,,,,,,,,,,,,0,0,3.32879,50.84872,
+BR-BE-005146,,BE254,Deerlijk,,,,,,,,,,,,,,0,0,3.33555,50.84382,Gaversstraat
+BR-BE-005147,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.15752,50.84295,
+BR-BE-005148,Brug te Spiere,BE254,Spiere-Helkijn,N353,waterway,,,,,,,,,,,,0,0,3.356,50.71611,Oudenaardseweg
+BR-BE-005149,,BE254,Spiere-Helkijn,,,,,,,,,,,,,,0,0,3.36447,50.72087,Sluisweg
+BR-BE-005150,,BE254,Spiere-Helkijn,,,,,,,,,,,,,,0,0,3.35582,50.71636,
+BR-BE-005151,,BE254,Menen,,,,,,,,,,,,,,0,0,3.20064,50.79671,
+BR-BE-005152,,BE254,Wevelgem,,,,,,,,,,,,3.5,,1,0,3.16282,50.84217,Sint-Maartensplein
+BR-BE-005153,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.15988,50.84191,
+BR-BE-005154,,BE254,Kuurne,,,,,,,,,,,,,,1,0,3.28467,50.84093,
+BR-BE-005155,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.32036,50.83066,
+BR-BE-005156,,BE254,Menen,,,,,,,,,,,,,,1,0,3.16258,50.78888,
+BR-BE-005157,,BE254,Kortrijk,R8,,,,,,,,,,,,,7,0,3.2551,50.85089,Noordlaan
+BR-BE-005158,,BE254,Kortrijk,,,,,,,,,,,,,3.05,1,0,3.28131,50.82622,Lode de Boningelaan; Guldenspoorpad
+BR-BE-005159,,BE254,Kortrijk,,,,,,,,,,,,,,6,0,3.2885,50.82577,Minister De Taeyelaan; Guldenspoorpad
+BR-BE-005160,Budabrug,BE254,Kortrijk,,waterway,,,,,,,,,,,,9,0,3.2617,50.83144,Budastraat
+BR-BE-005161,,BE254,Kuurne,,,,,,,,,,,,,,0,0,3.25671,50.86026,
+BR-BE-005162,,BE254,Kortrijk,,,,,,,,,,,,,2.5,1,0,3.293,50.82558,Populierenlaan; Guldenspoorpad
+BR-BE-005163,Hogebrug,BE254,Harelbeke,N36i,waterway,,,,,,,,,,3.5,4.3,8,0,3.30909,50.85771,Leiestraat; Vrijdomkaai; Broelkaai
+BR-BE-005164,,BE254,Kortrijk,,,,,,,,,,,,,4.5,0,0,3.26412,50.80448,Ziekenhuisweg; Bruyningpad
+BR-BE-005165,,BE254,Kortrijk,R8,,,,,,,,,,,,,6,0,3.25147,50.85238,Izegemsestraat
+BR-BE-005166,,BE254,Waregem,,,,,,,,,,,,,3.7,2,0,3.43352,50.88461,Schakelstraat; Zuiderpromenade; Gemeenteplein
+BR-BE-005167,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.24787,50.79471,
+BR-BE-005168,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.25014,50.79529,
+BR-BE-005169,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.25058,50.79574,
+BR-BE-005170,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.25027,50.80464,Cistercïenzerspad
+BR-BE-005171,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.23586,50.80455,Markebekepad
+BR-BE-005172,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.29009,50.80632,Pietje-Paterspad
+BR-BE-005173,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.29117,50.80754,Pietje-Paterspad
+BR-BE-005174,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.30135,50.81406,
+BR-BE-005175,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.23358,50.82266,Neerbeekpad
+BR-BE-005176,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.23214,50.82314,Neerbeekpad
+BR-BE-005177,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.2253,50.8244,Minnekespad
+BR-BE-005178,,BE254,Kortrijk,,,,,,,,,,,,,,8,0,3.27891,50.82571,Guldenspoorpad
+BR-BE-005179,,BE254,Kortrijk,,,,,,,,,,,,,,6,0,3.2311,50.84203,Kasteelpark
+BR-BE-005180,,BE254,Kortrijk,,,,,,,,,,,,,,6,0,3.23092,50.84224,Kasteelpark
+BR-BE-005181,,BE254,Kortrijk,,,,,,,,,,,,,,2,0,3.23161,50.84264,Kasteelpark
+BR-BE-005182,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.23239,50.84264,Kasteelpark
+BR-BE-005183,,BE254,Kortrijk,,,,,,,,,,,,,,3,0,3.23296,50.84332,Kasteelpark; Pastorieplein
+BR-BE-005184,,BE254,Anzegem,,,,,,,,,,,,,,0,0,3.41529,50.83302,Klijtberg
+BR-BE-005185,,BE254,Menen,,,,,,,,,,,,,,0,0,3.20445,50.7723,
+BR-BE-005186,,BE254,Harelbeke,,,,,,,,,,,,,,1,0,3.3291,50.84148,
+BR-BE-005187,,BE254,Zwevegem,,,,,,,,,,,,,,2,0,3.30812,50.81521,
+BR-BE-005188,,BE254,Deerlijk,N36,,,,,,,,,,,,,0,0,3.34184,50.84806,Ringlaan; Kortrijkse heerweg
+BR-BE-005189,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.39375,50.88135,Desselgemseweg
+BR-BE-005190,,BE254,Avelgem,,,,,,,,,,,,,,0,0,3.49278,50.79062,
+BR-BE-005191,,BE254,Harelbeke,,,,,,,,,,,,,,0,0,3.30492,50.8554,Jaagpad
+BR-BE-005192,,BE254,Deerlijk,,,,,,,,,,,,,,0,0,3.36798,50.85165,
+BR-BE-005193,,BE254,Kortrijk,,,,,,,,,,,,,,3,0,3.25601,50.82581,Burgemeester Lambrechtlaan
+BR-BE-005194,,BE254,Kortrijk,R36,,,,,,,,,,,,,3,0,3.25616,50.82589,Burgemeester Lambrechtlaan
+BR-BE-005195,,BE254,Kortrijk,,,,,,,,,,,,,,3,0,3.25628,50.82599,Burgemeester Lambrechtlaan
+BR-BE-005196,,BE254,Harelbeke,,,,,,,,,,,,,,1,0,3.30111,50.85181,Watermolenstraat
+BR-BE-005197,,BE254,Zwevegem,,,,,,,,,,,,,,0,0,3.35784,50.82115,
+BR-BE-005198,,BE254,Harelbeke,,,,,,,,,,,,5.5,,4,0,3.30421,50.85383,
+BR-BE-005199,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.16403,50.83458,
+BR-BE-005200,,BE254,Wevelgem,,,,,,,,,,,,,,1,0,3.16403,50.83499,
+BR-BE-005201,Brug Ooigem-Desselgem,BE254,Waregem,,waterway,,,,,,,,,,,,1,0,3.3438,50.88972,Ooigemstraat; Desselgemsestraat; Desselgem-Trakel
+BR-BE-005202,,BE254,Deerlijk,,,,,,,,,,,,,,0,0,3.37186,50.84543,
+BR-BE-005203,,BE254,Kortrijk,,,,,,,,,,,,,,2,0,3.25985,50.83043,Nijverheidskaai
+BR-BE-005204,,BE254,Avelgem,,,,,,,,,,,,,,0,0,3.45949,50.78934,
+BR-BE-005205,Brug Bissegem,BE254,Kortrijk,,waterway,,,,,,,,,,,,2,0,3.23291,50.81733,Overzetweg; Driekerkenstraat; Trakelweg
+BR-BE-005206,,BE254,Wevelgem,,,,,,,,,,,,,,0,0,3.17638,50.8052,
+BR-BE-005207,,BE254,Waregem,,,,,,,,,,,,3.5,,1,0,3.43302,50.86188,
+BR-BE-005208,,BE254,Waregem,,,,,,,,,,,,,,0,0,3.33138,50.88035,Beveren-Trakel
+BR-BE-005209,,BE254,Anzegem,,,,,,,,,,,,,,0,0,3.43987,50.85032,
+BR-BE-005210,,BE254,Avelgem,,,,,,,,,,,,,,0,0,3.44865,50.76703,
+BR-BE-005211,,BE254,Zwevegem,,,,,,,,,,,,,,0,0,3.35972,50.82203,
+BR-BE-005212,,BE254,Kortrijk,,,,,,,,,,,,,,3,0,3.26098,50.82955,Kasteelbrug
+BR-BE-005213,,BE254,Kortrijk,R8,,,,,,,,,,,,,10,0,3.21486,50.82955,
+BR-BE-005214,,BE254,Kortrijk,,,,,,,,,,,,,,4,0,3.26806,50.82909,Bersacques Poortje
+BR-BE-005215,,BE254,Menen,,,,,,,,,,,,,,1,0,3.21518,50.79935,
+BR-BE-005216,,BE254,Menen,A17,,,,,,,,,,,,,1,0,3.21561,50.79972,
+BR-BE-005217,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.23404,50.8344,Siberie Reke
+BR-BE-005218,,BE254,Kortrijk,,,,,,,,,,,,,,0,0,3.2337,50.83447,
+BR-BE-005219,,BE254,Menen,,,,,,,,,,,,,,1,0,3.13224,50.79274,Noordkaai
+BR-BE-005220,,BE254,Kortrijk,,,,,,,,,,,,,,2,0,3.24152,50.79684,
+BR-BE-005221,Kuurnebrug,BE254,Harelbeke,,waterway,,,,,,,,,,,,1,0,3.3002,50.85059,Harelbeeksestraat
+BR-BE-005222,,BE254,Harelbeke,,,,,,,,,,,,,,2,0,3.30876,50.87617,
+BR-BE-005223,,BE254,Menen,A19,,,,,,,,,,,,,4,0,3.12009,50.81629,
+BR-BE-005224,,BE254,Menen,A19,,,,,,,,,,,,,9,0,3.12689,50.81675,
+BR-BE-005225,Voetbrug over sluis 11,BE254,Kortrijk,,waterway,,,,,,,,,,5.0,,2,0,3.27044,50.83465,
+BR-BE-012007,Voetbrug over sluis 9,BE254,Kortrijk,,waterway,,,,,,,,,,5.5,,11,0,3.2863,50.83087,
+BR-BE-005226,,BE255,De Haan,N9e; N377,,,,,,,,,,,,,2,1,3.0606,51.23205,
+BR-BE-005227,,BE255,Jabbeke,,,,,,,,,,,,,,4,0,3.07581,51.23555,Spanjaardstraat
+BR-BE-005228,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.7519,51.14799,Schoolstraat
+BR-BE-005229,Rattevallebrug,BE255,Middelkerke,,waterway,,,,,,,,,,,,5,0,2.80016,51.15146,Loviestraat
+BR-BE-005230,Slijpebrug,BE255,Middelkerke,N325,waterway,,,,,,2,2,,2021,,,8,0,2.83123,51.16448,Spermaliestraat
+BR-BE-005231,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.86738,51.15227,Gistelstraat
+BR-BE-005232,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.84815,51.15912,Donkermaneschijnweg
+BR-BE-005233,,BE255,Middelkerke,A18,,,,,,,2,2,,2018,,,3,0,2.89245,51.1457,Zevekotesteenweg; Steenstraat
+BR-BE-005234,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.90461,51.1529,Zwarteweg
+BR-BE-005235,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.89147,51.15865,Cabinestraat
+BR-BE-005236,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.90248,51.16025,Cabinestraat
+BR-BE-005237,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.89404,51.1612,Langekoestalstraat
+BR-BE-005238,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.90661,51.16342,Onze-Lieve-Vrouwstraat
+BR-BE-005239,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.90538,51.16953,Snaaskerkestraat
+BR-BE-005240,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.91505,51.16982,Snaaskerkestraat
+BR-BE-005241,,BE255,Gistel,,,,,,,,,,,,,,0,0,2.91757,51.17001,Snaaskerkestraat
+BR-BE-005242,Leffingebrug,BE255,Middelkerke,,waterway,,,,,,,,,,3.5,,8,0,2.87916,51.17176,Dorpsstraat
+BR-BE-005243,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.89158,51.17785,Cleyemeereweg
+BR-BE-005244,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.87876,51.17787,
+BR-BE-005245,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.83668,51.12989,Zwarteweg
+BR-BE-005246,,BE255,Middelkerke,A18; N369,,,,,,,2,2,,2018,,,3,0,2.86032,51.14138,Diksmuidestraat
+BR-BE-005247,,BE255,Middelkerke,A18,,,,,,,2,2,,2018,,,2,1,2.81287,51.13321,Rattevallestraat
+BR-BE-005248,,BE255,Middelkerke,,,,,,,,,,,,,,1,0,2.8675,51.11298,Zilverspeiestraat
+BR-BE-005249,,BE255,De Haan,,,,,,,,,,,,,,0,0,3.04091,51.22814,Watergangstraat
+BR-BE-005250,,BE255,De Haan,,,,,,,,,,,,5.0,,6,0,3.00625,51.22606,Clemensheulestraat
+BR-BE-005251,,BE255,De Haan,,,,,,,,,,,,,,0,0,3.02245,51.22826,Brugse Baan
+BR-BE-005252,,BE255,De Haan,,,,,,,,,,,,,,0,0,3.07468,51.25504,Lepelemstraat
+BR-BE-005253,,BE255,De Haan,N34; N34i,,,,,,,,,,,,,1,0,3.00266,51.26441,Nieuwe Rijksweg; Koninklijke Baan
+BR-BE-005254,,BE255,Oostende,N34,,,,,,,,,,,,,27,0,2.94126,51.22381,Slijkensesteenweg; Tweebruggenstraat
+BR-BE-005255,,BE255,Oostende,,,,,,,,,,,,,,28,0,2.94094,51.22395,Slijkensesteenweg
+BR-BE-005256,,BE255,Oostende,N34; N34i,,,,,,,,,,,,2.5,4,0,2.92855,51.2252,Graaf de Smet de Naeyerlaan; Slijkensesteenweg
+BR-BE-005257,,BE255,Oostende,N34,,,,,,,,,,,,4.0,5,0,2.93043,51.22594,Slijkensesteenweg
+BR-BE-005258,,BE255,Oostende,,,,,,,,,,,,,,8,0,2.92426,51.22927,
+BR-BE-005259,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.92967,51.23594,Slipwaykaai
+BR-BE-005260,,BE255,Oostende,,,,,,,,,,,,,,4,0,2.92408,51.22991,
+BR-BE-005261,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.93085,51.23585,Hendrik Baelskaai
+BR-BE-005262,,BE255,Oostende,N34i,,,,,,,,,,,,4.0,0,0,2.93167,51.22481,Graaf de Smet de Naeyerlaan
+BR-BE-005263,,BE255,Oostende,N34,,,,,,,,,,,,,12,0,2.9414,51.22516,Dokter Eduard Moreauxlaan; Slijkensesteenweg
+BR-BE-005264,,BE255,Bredene,,,,,,,,,,,,,,0,0,2.95638,51.22457,Spaarzaamheidstraat
+BR-BE-005265,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.99556,51.21597,
+BR-BE-005266,Brug opwaarts sas Slijkens,BE255,Oostende,N9,waterway,,,,,,,,,,,,2,0,2.949,51.22217,Prins Albertlaan
+BR-BE-005267,Nieuwe grote Plassendalebrug,BE255,Oudenburg,N358i,waterway,,,,,,,,,,,,3,0,3.00224,51.21087,Plassendale
+BR-BE-005268,,BE255,Oostende,R31,,,,,,,,,,,,,0,0,2.93884,51.22046,Ringlaan
+BR-BE-005269,,BE255,Oostende,,,,,,,,,,,,,,19,0,2.93669,51.21761,Ijzerwegstraat
+BR-BE-005270,,BE255,Oostende,,,,,,,,,,,,5.0,,1,0,2.94715,51.21305,Zandvoordestraat
+BR-BE-005271,,BE255,Oostende,R31; T308,,,,,,,,,,,,,0,0,2.93861,51.22056,Ringlaan
+BR-BE-005272,,BE255,Bredene,,,,,,,,,,,,,,0,0,2.94598,51.22365,
+BR-BE-005273,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.97005,51.21751,
+BR-BE-005274,,BE255,Oostende,N358,,,,,,,,,,,,,3,0,2.95063,51.2209,Oudenburgsesteenweg
+BR-BE-005275,,BE255,Oostende,,,,,,,,,,,,,,1,0,2.94724,51.21919,Vergunningenstraat
+BR-BE-005276,,BE255,Oostende,R31; T308,,,,,,,,,,,,,3,1,2.93745,51.21902,Ringlaan; Sloepenstraat; Tweebruggenstraat; Camerlinksstraat
+BR-BE-005277,,BE255,Oostende,A10,,,,,,,,,,,,,2,0,2.9424,51.20938,Autoweg A 10; Zandvoordeschorredijkstraat
+BR-BE-005278,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.94702,51.19233,Snaaskerkestraat
+BR-BE-005279,,BE255,Oostende,A10,,,,,,,,,,,,,2,0,2.95784,51.2075,Autoweg A 10
+BR-BE-005280,,BE255,Oostende,,,,,,,,,,,,,3.75,0,0,2.95485,51.20292,Grintweg
+BR-BE-005281,,BE255,Oostende,,,,,,,,,,,,,3.95,0,0,2.95723,51.20586,Karperstraat
+BR-BE-005282,,BE255,Oostende,N346,,,,,,,,,,,,,1,0,2.93777,51.20143,Gistelsesteenweg
+BR-BE-005283,,BE255,Oostende,A10,,,,,,,,,,,,,2,0,2.97826,51.205,Autoweg A 10; Zandvoordestraat
+BR-BE-005284,,BE255,Oostende,N346,,,,,,,,,,,,,1,0,2.95027,51.19798,Gistelsesteenweg
+BR-BE-005285,,BE255,Oostende,A10,,,,,,,,,,,,,1,0,2.93516,51.2114,Autoweg A 10; Oprit
+BR-BE-005286,,BE255,Oostende,,,,,,,,,,,,,,1,0,2.92621,51.22175,Populierendreef; Maria Hendrikapark; Nelson Mandelabrug
+BR-BE-005287,Maria Hendrikabrug,BE255,Oostende,N340,,Agentschap Wegen en Verkeer,,80.3,12.3,,3,4,4,2019,5.5,,4,0,2.91792,51.22019,Verenigde-Natieslaan; Groendreef; Boogschuttersstraat
+BR-BE-005288,,BE255,Oostende,,,,,,,,,,,,,,17,0,2.92161,51.2276,Kapellestraat
+BR-BE-005289,,BE255,Oostende,,,,,,,,,,,,,,17,0,2.91384,51.22899,Leopoldpark
+BR-BE-005290,,BE255,Oostende,,,,,,,,,,,,,,2,0,2.91401,51.22814,Leopoldpark
+BR-BE-005291,,BE255,Oostende,,,,,,,,,,,,,,2,0,2.92863,51.22304,Platanendreef
+BR-BE-005292,,BE255,Oostende,,,,,,,,,,,,,3.6,1,0,2.91472,51.2211,Koninginnelaan; Leffingestraat
+BR-BE-005293,,BE255,Oostende,,,,,,,,,,,,,2.5,8,0,2.92738,51.22486,Slachthuiskaai; Graaf de Smet de Naeyerlaan
+BR-BE-005294,Viaduct Oudenburg,BE255,Oudenburg,A10; N358,waterway,Agentschap Wegen en Verkeer,,675.0,23.4,,3,4,4,2020,,,0,0,3.00343,51.20191,Autoweg A 10; Stationsstraat; Zwaanhoek
+BR-BE-005295,,BE255,Oudenburg,A10,,,,,,,2,2,,2020,,,1,0,3.03541,51.19883,Paddegatstraat
+BR-BE-005296,Spoorwegbrug Oudenburg,BE255,Oudenburg,N358,waterway,,,,,,,,,,,,2,0,3.00289,51.20628,Plassendale; Zwaanhoek
+BR-BE-005297,,BE255,Oudenburg,,,,,,,,,,,,,,2,0,2.99863,51.21445,Kwadeweg
+BR-BE-005298,Nieuwe kleine Plassendalebrug,BE255,Oudenburg,N358i,waterway,,,,,,,,,,,,1,0,3.00311,51.20869,
+BR-BE-005299,Gistelbrug,BE255,Gistel,N346,waterway,,,,,,,,,,,,13,0,2.9619,51.18155,Oostendsesteenweg
+BR-BE-005300,,BE255,Oudenburg,A18,,,,,,,1,2,,2020,,,4,0,3.03996,51.18531,Paddegatstraat
+BR-BE-005301,,BE255,Oudenburg,,,,,,,,,,,,,,1,0,3.02826,51.18461,Pompestraat
+BR-BE-005302,,BE255,Oudenburg,A18,,,,,,,,,,,,,1,0,2.98958,51.1719,Noordstraat
+BR-BE-005303,,BE255,Oudenburg,A18; N368,,,,,,,1,2,,2016,,,3,0,3.00784,51.17516,Westkerksestraat
+BR-BE-005304,,BE255,Oudenburg,A18,,,,,,,,,,,,,2,0,3.01991,51.17982,Zeeweg
+BR-BE-005305,,BE255,Oudenburg,A18,,,,,,,,,,,,,10,0,3.02435,51.18153,Ettelgemsestraat
+BR-BE-005306,,BE255,Oudenburg,,,,,,,,,,,,,,2,0,2.98245,51.18148,
+BR-BE-005307,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.94233,51.21648,
+BR-BE-005308,,BE255,Bredene,,,,,,,,,,,,,,9,0,2.96116,51.224,Buurtspoorwegstraat
+BR-BE-005309,,BE255,Bredene,N9,,,,,,,,,,,3.5,,4,0,2.99068,51.22358,Brugsesteenweg
+BR-BE-005310,,BE255,Bredene,,,,,,,,,,,,3.5,,5,0,2.98954,51.22371,Brugsesteenweg
+BR-BE-005311,,BE255,Bredene,N34,,,,,,,,,,,,,2,0,2.97473,51.25318,Koninklijke Baan
+BR-BE-005312,,BE255,Bredene,N34,,,,,,,,,,,,2.0,0,0,2.96835,51.2512,Koninklijke Baan
+BR-BE-005313,Oude kleine Plassendalebrug,BE255,Oudenburg,N358,waterway,,,,,,,,,,,,2,0,3.00396,51.20982,
+BR-BE-005314,,BE255,Gistel,A18,,,,,,,,,,,,,2,0,2.96608,51.16835,Vaartstraat
+BR-BE-005315,,BE255,Gistel,A18,,,,,,,3,4,4,2020,,,3,0,2.95117,51.16449,Snaaskerkestraat
+BR-BE-005316,,BE255,Gistel,,,,,,,,,,,,,,0,0,2.93004,51.17749,
+BR-BE-005317,,BE255,Gistel,N367,,,,,,,,,,,5.0,,3,0,2.92931,51.13945,Nieuwpoortse Steenweg
+BR-BE-005318,,BE255,Gistel,A18,,,,,,,,,,,,,0,0,2.92156,51.15314,
+BR-BE-005319,,BE255,Gistel,,,,,,,,,,,,,,0,0,2.98586,51.14976,Lantaarnstraat
+BR-BE-005320,,BE255,Gistel,A18; N33,,,,,,,2,2,,2022,,,3,0,2.93787,51.15938,Oostendse Baan
+BR-BE-005321,,BE255,Gistel,,,,,,,,,,,,,,0,0,2.90554,51.1361,Bazelaar
+BR-BE-005322,,BE255,Gistel,,,,,,,,,,,,,,3,0,2.89272,51.14536,Steenstraat
+BR-BE-005323,Oude grote Plassendalebrug,BE255,Oostende,,waterway,,,,,,,,,,,,2,0,3.00366,51.21044,
+BR-BE-005324,,BE255,Oudenburg,,,,,,,,,,,,,,3,1,3.00576,51.18702,
+BR-BE-005325,,BE255,Oudenburg,,,,,,,,,,,,,,0,0,3.00536,51.19112,
+BR-BE-005326,,BE255,Oudenburg,,,,,,,,,,,,,,0,0,3.00839,51.20537,
+BR-BE-005327,,BE255,Oudenburg,,,,,,,,,,,,,,0,0,3.0036,51.18672,Ieperleedpad
+BR-BE-005328,,BE255,Ichtegem,,,,,,,,,,,,,,0,0,2.98606,51.12774,Jokweg
+BR-BE-005329,,BE255,Gistel,,,,,,,,,,,,,,0,0,2.97235,51.1535,
+BR-BE-005330,Voetgangersbrug Snaaskerke,BE255,Gistel,N358,waterway,,,,,,,,,,,,1,0,2.93883,51.17872,Kanaalstraat
+BR-BE-005331,,BE255,Middelkerke,A18,,,,,,,2,2,,2019,,,0,0,2.84369,51.1388,Tempelhofstraat
+BR-BE-005332,Kalsijdebrug Snaaskerke,BE255,Gistel,N33; N358,waterway,,,,,,2,3,,2021,,,5,0,2.91332,51.17443,Oostendse Baan; Kanaalstraat
+BR-BE-005333,Zandvoordebrug,BE255,Oudenburg,,waterway,,,,,,,,,,5.0,,9,0,2.99562,51.18766,Zandvoordsestraat
+BR-BE-005334,,BE255,Middelkerke,N367,,,,,,,,,,,,,3,0,2.80212,51.12703,Brugsesteenweg
+BR-BE-005335,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.83322,51.18694,
+BR-BE-005336,,BE255,Oudenburg,,,,,,,,,,,,,,0,0,2.95605,51.17952,
+BR-BE-005337,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.85076,51.18419,
+BR-BE-005338,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.85784,51.18559,
+BR-BE-005339,,BE255,Oudenburg,,,,,,,,,,,,,,0,0,3.01086,51.18189,Elzenbroek
+BR-BE-005340,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.94356,51.21647,
+BR-BE-005341,,BE255,Oostende,,,,,,,,,,,,,,2,0,2.93822,51.21783,Camerlinksstraat
+BR-BE-005342,,BE255,Oostende,,,,,,,,,,,,5.5,,9,0,2.89143,51.21682,
+BR-BE-005343,,BE255,Middelkerke,,,,,,,,,,,,,,0,0,2.8506,51.15656,
+BR-BE-005344,,BE255,De Haan,,,,,,,,,,,,,,0,0,3.08613,51.26728,
+BR-BE-005345,,BE255,Gistel,,,,,,,,,,,,,,0,0,2.9649,51.15274,
+BR-BE-005346,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.96189,51.18988,
+BR-BE-005347,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.93058,51.20176,
+BR-BE-005348,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.93206,51.20258,
+BR-BE-005349,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.93311,51.20302,
+BR-BE-005350,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.934,51.2031,
+BR-BE-005351,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.93073,51.20479,
+BR-BE-005352,,BE255,Oostende,,,,,,,,,,,,,,5,0,2.91603,51.21295,
+BR-BE-005353,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.84792,51.20013,
+BR-BE-005354,,BE255,Oostende,,,,,,,,,,,,,,0,0,2.84894,51.20028,
+BR-BE-005355,Brug over kanaal Plassendale - Nieuwpoort,BE255,Oudenburg,,,Agentschap Wegen en Verkeer,,124.0,24.0,,2,2,4,2021,,,4,0,3.006,51.202,
+BR-BE-005357,,BE256,Tielt,,,,,,,,,,,,,,1,0,3.28604,50.92257,Knorrebosstraat
+BR-BE-005358,,BE256,Ledegem,A17,,,,,,,2,2,,2019,,,0,0,3.17259,50.88254,Oekensestraat; Knokstraat
+BR-BE-005359,,BE256,Ledegem,,,,,,,,,,,,,,0,0,3.18788,50.86053,Steenbeekpad
+BR-BE-005360,,BE256,Ledegem,A17,,,,,,,2,2,,2019,,,4,0,3.17153,50.87297,Rollegem-Kapelsestraat
+BR-BE-005361,Emelgembrug,BE256,Izegem,,waterway,,,,,,,,,,,,0,0,3.23024,50.92072,Italianenlaan; Zuidkaai
+BR-BE-005362,,BE256,Roeselare,A17,,,,,,,,,,,,,4,0,3.17409,50.94481,Kachtemsestraat; Rhodesstraat
+BR-BE-005363,,BE256,Izegem,A17,,,,,,,3,3,,2020,,,0,0,3.17589,50.953,Izegemseaardeweg; Spinnekensambachtstraat; Smallestraat
+BR-BE-005364,,BE256,Roeselare,A17,,,,,,,,,,,,,2,0,3.1728,50.93151,
+BR-BE-005365,Brug - A17,BE256,Roeselare,A17; N382i,waterway,,,,,,,,,,,,3,0,3.17244,50.93606,Noordkaai; Linkervaartoever; Rechtervaartoever
+BR-BE-005366,,BE256,Roeselare,A17; N357,,,,,,,2,2,,2018,,,6,1,3.17301,50.93047,Roeselaarsestraat
+BR-BE-005367,,BE256,Izegem,,,,,,,,,,,,,,1,0,3.18397,50.93182,Sasstraat
+BR-BE-005368,Sasbrug,BE256,Izegem,N382i,waterway,,,,,,,,,,,,0,0,3.1812,50.93189,Noordkaai; Sasbrug; Rechtervaartoever
+BR-BE-005369,,BE256,Izegem,N357,,,,,,,,,,,,,1,0,3.17892,50.92959,Roeselaarsestraat; Sasbrug
+BR-BE-005370,,BE256,Izegem,A17,,,,,,,2,2,,2019,,,1,0,3.17712,50.90195,Ieperseweg
+BR-BE-005371,,BE256,Roeselare,A17,,,,,,,2,2,,2019,,,0,0,3.1749,50.89246,Woestijnstraat; Kerselaardreef
+BR-BE-005372,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.13806,50.96809,
+BR-BE-005373,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.13628,50.97232,
+BR-BE-005374,,BE256,Hooglede,R32,,,,,,,,,,,,,2,0,3.1229,50.98031,R32; Onledegoedstraat; Dwarsweg
+BR-BE-005375,,BE256,Staden,,,,,,,,,,,,7.5,,0,0,3.08414,50.95416,Hillestraat
+BR-BE-005376,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.10412,50.95428,
+BR-BE-005377,,BE256,Roeselare,R32,,,,,,,,,,,,,0,0,3.09944,50.95335,R32
+BR-BE-005378,,BE256,Roeselare,R32,,,,,,,,,,,,,0,0,3.09844,50.94235,R32
+BR-BE-005379,,BE256,Roeselare,,,,,,,,,,,,5.0,,2,0,3.08984,50.95416,Bietstraat
+BR-BE-005380,,BE256,Roeselare,,,,,,,,,,,,,,1,0,3.09221,50.92882,Iepersestraat
+BR-BE-005381,,BE256,Roeselare,,,,,,,,,,,,,,5,0,3.15798,50.92276,Oekensestraat
+BR-BE-005382,Bruanebrug,BE256,Roeselare,,waterway,De Vlaamse Waterweg,,22.0,12.4,,3,4,,2020,,,21,0,3.14684,50.94371,Mandellaan
+BR-BE-005383,,BE256,Roeselare,N37,,,,,,,,,,,,,7,0,3.13202,50.9453,Koning Albert I-laan
+BR-BE-005384,,BE256,Roeselare,,,,,,,,,,,,,,2,0,3.13458,50.94305,Veldstraat
+BR-BE-005385,,BE256,Roeselare,,,,,,,,,,,,,,3,0,3.13317,50.94406,
+BR-BE-005386,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.16044,50.92209,
+BR-BE-005387,,BE256,Lichtervelde,N32,,,,,,,,,,,,,2,0,3.11048,51.02838,Brugsebaan
+BR-BE-005388,,BE256,Lichtervelde,,,,,,,,,,,,,,0,0,3.13966,51.01354,Burgemeesterstraat
+BR-BE-005389,,BE256,Lichtervelde,N35,,,,,,,,,,,,,0,0,3.13078,51.01872,Ringlaan; Spoorwegstraat
+BR-BE-005390,,BE256,Lichtervelde,N35,,,,,,,,,,,,,4,1,3.13637,51.01735,Ringlaan
+BR-BE-005391,,BE256,Lichtervelde,A17; N35,,,,,,,2,2,,2020,,,3,0,3.17105,51.0092,Koolskampstraat
+BR-BE-005392,,BE256,Lichtervelde,A17,,,,,,,2,2,,2018,,,3,0,3.16816,51.02037,Bellestraat; Rijkenhoekstraat
+BR-BE-005393,,BE256,Lichtervelde,A17,,,,,,,,,,,,,0,0,3.15832,51.05886,Vrijgeweidstraat
+BR-BE-005394,,BE256,Lichtervelde,A17,,,,,,,2,2,,2019,,,1,0,3.16244,51.04294,Kleine Zwevezelestraat
+BR-BE-005395,,BE256,Lichtervelde,A17; N370,,,,,,,2,3,,2020,,4.2,2,0,3.16425,51.03574,Zwevezelestraat; Kl. Kauwentijnestraat
+BR-BE-005396,,BE256,Hooglede,N32; R32,,,,,,,,,,,,,4,0,3.11827,50.97964,Bruggesteenweg
+BR-BE-005397,,BE256,Hooglede,N32; R32,,,,,,,,,,,,,4,0,3.11896,50.97974,Bruggesteenweg
+BR-BE-005398,,BE256,Staden,,,,,,,,,,,,5.0,,0,0,2.99554,50.96401,Walstraat
+BR-BE-005399,,BE256,Izegem,,,,,,,,,,,,,,12,0,3.20853,50.90954,
+BR-BE-005400,Wantebrug,BE256,Ingelmunster,,waterway,,,,,,,,,,3.5,,0,0,3.28341,50.91288,Gentstraat; Trakelweg
+BR-BE-005401,,BE256,Ingelmunster,,,,,,,,,,,,3.5,4.0,1,0,3.28669,50.91514,Wantestraat
+BR-BE-005402,Ringbrug,BE256,Ingelmunster,N50,waterway,De Vlaamse Waterweg,,118.8,26.0,,2,4,,2020,,,1,0,3.27073,50.91476,De Ring; Zuidkaai; Gentstraat
+BR-BE-005403,,BE256,Hooglede,R32,,,,,,,,,,,,,4,0,3.11922,50.97978,
+BR-BE-005404,,BE256,Izegem,N382i,,,,,,,,,,,,,1,0,3.18358,50.93126,Noordkaai
+BR-BE-005405,,BE256,Roeselare,,,,,,,,,,,,,,4,0,3.1272,50.96106,Koning Leopold III-laan
+BR-BE-005406,,BE256,Roeselare,,,,,,,,,,,,,,4,0,3.12707,50.96109,Koning Leopold III-laan
+BR-BE-005407,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.1362,50.97819,
+BR-BE-005408,,BE256,Izegem,A17; N36,,,,,,,,,,,,,6,1,3.17656,50.91879,N36
+BR-BE-005409,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.16024,50.92211,
+BR-BE-005410,,BE256,Roeselare,,,,,,,,,,,,,2.1,12,0,3.13003,50.94991,Sint-Amandsstraat
+BR-BE-005411,,BE256,Roeselare,,,,,,,,,,,,,,18,0,3.13063,50.94846,Stationsplein
+BR-BE-005412,Schaapsbrug,BE256,Roeselare,,waterway,,,,,,,,,,,,1,0,3.16157,50.94134,Graankaai; Schaapbruggestraat; Rechtervaartoever
+BR-BE-005413,,BE256,Roeselare,N36,,,,,,,,,,,,,1,0,3.16833,50.92038,Deltalaan
+BR-BE-005414,,BE256,Moorslede,,,,,,,,,,,,,,0,0,3.06821,50.89463,
+BR-BE-005415,Dorpsbrug,BE256,Ingelmunster,N50i,waterway,,,,,,,,,,,,0,0,3.25375,50.9169,Stationsstraat; Jaagpad
+BR-BE-005416,,BE256,Roeselare,,,,,,,,,,,,,,2,0,3.12505,50.95196,
+BR-BE-005417,,BE256,Izegem,,,,,,,,,,,,,,0,0,3.19825,50.8991,
+BR-BE-005418,,BE256,Lichtervelde,,,,,,,,,,,,,,0,0,3.13754,51.02196,
+BR-BE-005419,,BE256,Moorslede,,,,,,,,,,,,,,0,0,3.10308,50.85242,
+BR-BE-005420,,BE256,Izegem,,,,,,,,,,,,,,1,0,3.22087,50.92014,
+BR-BE-005421,,BE256,Izegem,,,,,,,,,,,,,,1,0,3.22093,50.92035,
+BR-BE-005422,,BE256,Izegem,,,,,,,,,,,,,,18,0,3.21523,50.92137,Centrumbrug; Wolvestraat; Prins Albertlaan
+BR-BE-005423,Brug over Kanaal Roeselare-Leie,BE256,Izegem,,waterway,De Vlaamse Waterweg,,86.0,23.0,,3,4,,2020,5.5,,11,0,3.21589,50.92282,Centrumbrug; Zuidkaai; Noordkaai
+BR-BE-005424,,BE256,Ingelmunster,,,,,,,,,,,,,,0,0,3.24381,50.92618,
+BR-BE-005425,,BE256,Roeselare,,,,,,,,,,,,,,2,0,3.1201,50.94782,Noordhof
+BR-BE-005426,,BE256,Roeselare,,,,,,,,,,,,,,0,0,3.14672,50.9277,
+BR-BE-005427,Lysbrug,BE256,Ingelmunster,,waterway,,,,,,,,,,,,0,0,3.26478,50.91545,
+BR-BE-005428,,BE257,Tielt,,,,,,,,,,,,5.5,,0,0,3.27191,50.95015,Veldstraat
+BR-BE-005429,,BE257,Tielt,,,,,,,,,,,,,,1,0,3.27776,50.94456,Ter Borchtlaan
+BR-BE-005430,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.2812,50.94491,
+BR-BE-005431,,BE257,Ingelmunster,,,,,,,,,,,,,,0,0,3.29317,50.92112,Sint-Amandstraat
+BR-BE-005432,,BE257,Oostrozebeke,,,,,,,,,,,,,,0,0,3.30533,50.92087,Turkijenstraat
+BR-BE-005433,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.28293,50.95887,Pittemse Binnenweg
+BR-BE-005434,,BE257,Tielt,,,,,,,,,,,,5.5,,1,0,3.27085,50.94954,Veldstraat
+BR-BE-005435,,BE257,Lichtervelde,A17,,,,,,,,,,,,,2,0,3.1729,51.00204,Oude Heirweg
+BR-BE-005436,,BE257,Tielt,N35i,,,,,,,,,,,,2.4,2,0,3.34637,50.99141,Zuiderring; Dentergemstraat
+BR-BE-005437,,BE257,Dentergem,,,,,,,,,,,,,,1,0,3.3843,50.93529,Ommegangstraat
+BR-BE-005438,brug nieuwe sluis Ooigem,BE257,Wielsbeke,,waterway,,,,,,,,,,,,5,0,3.34448,50.89685,
+BR-BE-005439,,BE257,Wielsbeke,,,,,,,,,,,,,,4,0,3.3441,50.89664,Wielsbeeksestraat
+BR-BE-005440,,BE257,Dentergem,N327,,,,,,,2,2,,2019,,,1,0,3.39727,50.92817,Mandelstraat
+BR-BE-005441,,BE257,Wielsbeke,,,,,,,,,,,,,,1,0,3.42124,50.91719,Barrage
+BR-BE-005442,,BE257,Dentergem,,,,,,,,,,,,5.5,,0,0,3.41389,50.92125,Vijvestraat
+BR-BE-005443,,BE257,Ardooie,A17,,,,,,,,,,,,,2,0,3.17525,50.99228,Stratenmolenstraat; Hoogbeverenstraat
+BR-BE-005444,,BE257,Ardooie,,,,,,,,,,,,,,0,0,3.20084,50.95364,Bruinbergstraat
+BR-BE-005445,,BE257,Ardooie,A17; R32,,,,,,,3,3,,2020,,,10,0,3.17784,50.97202,
+BR-BE-005446,,BE257,Wingene,,,,,,,,,,,,,,0,0,3.20925,51.02705,Koolskampstraat
+BR-BE-005447,,BE257,Ardooie,A17; N37,,,,,,,2,3,,2021,,,3,0,3.17745,50.96399,Roeselaarsestraat
+BR-BE-005448,,BE257,Ardooie,R32,,,,,,,2,2,,2020,,,2,0,3.17312,50.97337,R32; Gapaardstraat
+BR-BE-005449,,BE257,Wingene,,,,,,,,,,,,,,0,0,3.19355,51.05931,Watermolenstraat
+BR-BE-005450,,BE257,Pittem,N37,,,,,,,,,,,,,0,0,3.26919,50.98817,Ringlaan Robert De Paepe
+BR-BE-005451,,BE257,Pittem,N50,,,,,,,,,,,,,0,0,3.23853,50.99152,Brugsesteenweg
+BR-BE-005452,,BE257,Pittem,N37,,,,,,,2,2,,2018,,,0,0,3.26593,50.9871,Ringlaan Robert De Paepe; Meulebekestraat
+BR-BE-005453,,BE257,Pittem,N37,,,,,,,,,,,,2.75,0,0,3.27429,50.98986,Ringlaan Robert De Paepe; Muizebeekstraat
+BR-BE-005454,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.28745,50.96467,Robrechtegemstraat
+BR-BE-005455,Nieuwe Olsenebrug,BE257,Dentergem,N459,waterway,,,,,,1,2,,2021,,,0,0,3.45196,50.94357,Olsenesteenweg; Leie Linkeroever; Leie Rechteroever
+BR-BE-005456,,BE257,Dentergem,,,,,,,,,,,,,,0,0,3.39561,50.95021,Oostrozebekestraat
+BR-BE-005457,,BE257,Oostrozebeke,,,,,,,,,,,,,,0,0,3.32711,50.92437,Meulebekesteenweg
+BR-BE-005458,,BE257,Oostrozebeke,,,,,,,,,,,,,,0,0,3.327,50.92436,Meulebekesteenweg
+BR-BE-005459,,BE257,Oostrozebeke,,,,,,,,,,,,,,0,0,3.37258,50.94259,Berkstraat
+BR-BE-005460,,BE257,Oostrozebeke,,,,,,,,,,,,7.5,,0,0,3.36284,50.93782,Grotstraat
+BR-BE-005461,,BE257,Zulte,,,,,,,,,,,,5.5,,0,0,3.43371,50.93349,Oeselgemstraat; Brugstraat; Meersstraat
+BR-BE-005462,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.28559,50.94901,
+BR-BE-005463,Zwaantjesbrug,BE257,Wielsbeke,N382,waterway,,,,,,,,,,,4.0,0,0,3.32549,50.90699,Expresweg; Fabiolalaan; Kanaalweg
+BR-BE-005464,,BE257,Oostrozebeke,,,,,,,,,,,,,,1,1,3.34429,50.92349,
+BR-BE-005465,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.28253,50.95863,Pittemstraat
+BR-BE-005466,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.30227,50.95034,
+BR-BE-005467,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.302,50.9503,
+BR-BE-005468,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.30143,50.95025,
+BR-BE-005469,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.30172,50.95026,
+BR-BE-005470,,BE257,Tielt,,,,,,,,,,,,,,0,0,3.30115,50.95022,
+BR-BE-005471,,BE257,Ardooie,A17,,,,,,,2,2,,2018,,,1,0,3.17801,50.9785,Beverensestraat; Burgerleenstraat
+BR-BE-005472,,BE258,De Panne,,,,,,,,,,,,,,1,0,2.59587,51.07736,Zwartenhoekstraat
+BR-BE-005473,,BE258,De Panne,,,,,,,,,,,,,,0,0,2.60361,51.08343,
+BR-BE-005474,,BE258,Koksijde,,,,,,,,,,,,3.0,,1,0,2.62053,51.08971,Svinkxstraat
+BR-BE-005475,Adinkerkebrug,BE258,De Panne,N34,waterway,,,,,,2,2,,2021,,,4,0,2.60347,51.07231,Stationsstraat
+BR-BE-005476,,BE258,De Panne,A18; N34,,,,,,,,,,,,,2,0,2.6042,51.0683,Cappoenstraat
+BR-BE-005477,,BE258,De Panne,,,,,,,,,,,,,,0,0,2.59128,51.06584,Molendam
+BR-BE-005478,,BE258,De Panne,A18,,,,,,,1,1,,2020,,,1,0,2.58644,51.06466,Moeresteenweg; Molendam; Ringslotstraat
+BR-BE-005479,,BE258,Veurne,,,,,,,,,,,,12.0,,0,0,2.61384,51.06052,Cappoenstraat
+BR-BE-005480,,BE258,Nieuwpoort,,,,,,,,,,,,3.0,,1,0,2.74723,51.12715,
+BR-BE-005481,,BE258,Nieuwpoort,,,,,,,,,,,,,,0,0,2.74162,51.13472,Sportpad
+BR-BE-005482,,BE258,Nieuwpoort,A18; N356,,,,,,,2,2,,2019,3.0,,3,0,2.7644,51.11653,Ramskapellestraat
+BR-BE-005483,,BE258,Nieuwpoort,,,,,,,,,,,,,,0,0,2.76543,51.13898,Boterdijk
+BR-BE-005484,Ieperbrug,BE258,Nieuwpoort,N380,waterway,,,,,,,,,,,,2,0,2.75856,51.1346,Sluizen
+BR-BE-005485,,BE258,Nieuwpoort,N380,,,,,,,,,,,,,4,0,2.75833,51.13552,Sluizen
+BR-BE-005486,Brug over Gravensluis,BE258,Nieuwpoort,N380,waterway,,,,,,,,,,,,4,0,2.75758,51.13615,Sluizen
+BR-BE-005487,,BE258,Nieuwpoort,A18; N367,,,,,,,3,3,,2020,,,1,0,2.79693,51.12777,Brugse Steenweg
+BR-BE-005488,brug Veurnesluis,BE258,Nieuwpoort,N380,waterway,,,,,,,,,,,,4,0,2.75683,51.13332,Sluizen
+BR-BE-005489,Brug over St-Jorissluis,BE258,Nieuwpoort,N358,waterway,,,,,,,,,,,,1,0,2.77268,51.13773,Brugsevaart
+BR-BE-005490,,BE258,Nieuwpoort,N380,,,,,,,,,,,,,4,0,2.75694,51.13638,Sluizen
+BR-BE-005491,,BE258,Nieuwpoort,N380,,,,,,,,,,,,,3,0,2.75773,51.13371,Sluizen
+BR-BE-005492,Brug - E40,BE258,Nieuwpoort,A18,waterway,,,,,,,,,,,,0,0,2.80035,51.12901,Nieuwendammeweg
+BR-BE-005493,,BE258,Nieuwpoort,A18,,,,,,,,,,,3.0,,1,0,2.76305,51.11602,
+BR-BE-005494,,BE258,Nieuwpoort,A18; N355,,,,,,,3,3,,2020,,,1,0,2.7547,51.11225,Diksmuidse Weg
+BR-BE-005495,Uniebrug,BE258,Nieuwpoort,N367,waterway,,,,,,,,,,,,3,0,2.80185,51.12701,Brugsesteenweg
+BR-BE-005496,Voetgangersbrug Adinkerke,BE258,De Panne,,waterway,,,,,,,,,,,,2,0,2.59992,51.07308,
+BR-BE-005497,Langebrug Nieuwpoort,BE258,Nieuwpoort,N34,,Agentschap Wegen en Verkeer,,80.0,29.6,,4,5,5,2021,3.0,,0,0,2.75491,51.13492,Kustweg
+BR-BE-005498,,BE258,Poperinge,N308,,,,,,,,,,,,,1,0,2.62086,50.9213,Bergenstraat
+BR-BE-005499,Stavelebrug,BE258,Alveringem,,waterway,,,,,,,,,,,,0,0,2.67214,50.94332,IJzerstraat
+BR-BE-005500,Millebrug,BE258,Veurne,,waterway,,,,,,,,,,3.5,,1,0,2.70562,51.03328,Oerenstraat
+BR-BE-005501,Fortembrug,BE258,Alveringem,N319,waterway,,,,,,3,3,,2020,3.5,,3,0,2.72793,51.01595,Fortem
+BR-BE-005502,,BE258,Vleteren,,,,,,,,,,,,,,0,0,2.71635,50.94703,Stavelestraat
+BR-BE-005503,Rozebrug,BE258,Veurne,N392,waterway,,,,,,,,,,5.0,,5,0,2.66819,51.06792,Zuidburgweg
+BR-BE-005504,Voetgangersbrug Veurne - Koksijde,BE258,Veurne,,waterway,,,,,,,,,,6.0,,1,0,2.67444,51.08802,
+BR-BE-005505,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.58323,51.00584,Pompstraat
+BR-BE-005506,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.58763,51.01157,Westmoerstraat
+BR-BE-005507,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.60178,51.01685,Schipperiestraat
+BR-BE-005508,Voetgangersbrug Veurne,BE258,Veurne,,waterway,,,,,,,,,,3.5,,18,0,2.66766,51.07295,
+BR-BE-005509,,BE258,Veurne,,,,,,,,,,,,5.0,,1,0,2.65818,51.06895,Calonnegracht
+BR-BE-005510,Duinkerkebrug,BE258,Veurne,N39,waterway,,,,,,,,,,5.0,,3,0,2.65808,51.07018,Duinkerkestraat
+BR-BE-005511,,BE258,Veurne,A18,,,,,,,,,,,10.0,,1,0,2.64675,51.06,Calonnegracht; Bewesterpoort-Oost
+BR-BE-005512,Nieuwpoortbrug,BE258,Veurne,N35,waterway,,,,,,2,2,,2021,3.5,,19,0,2.66762,51.07309,Ooststraat
+BR-BE-005513,,BE258,Veurne,N8,,,,,,,,,,,,,1,0,2.65728,51.06809,Europalaan; Calonnegracht
+BR-BE-005514,Brug - N8,BE258,Veurne,N8; N39; T316,waterway,,,,,,3,3,4,2021,,,1,0,2.65552,51.07083,Europalaan; Duinkerkestraat; Oude Duinkerkestraat
+BR-BE-005515,Ieperbrug,BE258,Veurne,N8i,waterway,,,,,,2,2,,2021,,,4,0,2.66432,51.06822,Zuidstraat
+BR-BE-005516,,BE258,Veurne,A18; N8,,,,,,,2,3,,2019,,,0,0,2.66689,51.05647,Europalaan
+BR-BE-005517,,BE258,Veurne,A18,,,,,,,2,2,,2019,,,2,0,2.66064,51.05623,Bulskampstraat
+BR-BE-005518,,BE258,Veurne,A18,,,,,,,,,,,,,1,0,2.70034,51.07348,Proostdijkstraat
+BR-BE-005519,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.70176,51.07323,
+BR-BE-005520,,BE258,Veurne,A18,,,,,,,,,,,,,2,1,2.73299,51.09332,
+BR-BE-005521,,BE258,Veurne,A18; N330,,,,,,,,,,,,,7,0,2.71257,51.0802,Toekomstlaan
+BR-BE-005522,,BE258,Veurne,N390,,,,,,,,,,,,,0,0,2.68842,51.07117,Albert I laan; Alloenestraat
+BR-BE-005523,,BE258,Veurne,A18; N35,,,,,,,2,2,,2019,,,0,0,2.69897,51.07256,Brugse Steenweg
+BR-BE-005524,Kortewildebrug,BE258,Veurne,,waterway,,,,,,,,,,3.5,,8,0,2.681,51.05292,Steengracht West
+BR-BE-005525,Brug Albert I laan,BE258,Veurne,N390; N390i,waterway,,,,,,3,3,,2021,3.5,2.9,1,0,2.67273,51.06082,Albert I laan; Vaartstraat; Lovaartdijkweg
+BR-BE-005526,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.70872,51.04716,Minnaersstraat
+BR-BE-005527,,BE258,Veurne,A18,,,,,,,,,,,,,0,0,2.69554,51.07006,Alloenestraat
+BR-BE-005528,Brug - E40,BE258,Veurne,A18,waterway,,,,,,,,,,,,0,0,2.67557,51.0583,Vaartstraat; Lovaartdijkweg
+BR-BE-005529,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.64574,51.0424,
+BR-BE-005530,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.64446,51.04644,Cromfortstraat
+BR-BE-005531,,BE258,Koksijde,T310,,,,,,,,,,,15.0,,5,0,2.69027,51.10395,
+BR-BE-005532,Wulpenbrug,BE258,Koksijde,N39i; N330,waterway,,,,,,2,3,,2021,,3.6,4,0,2.69151,51.1027,Toekomstlaan; Conterdijk; Dijk
+BR-BE-005533,,BE258,Koksijde,,,,,,,,,,,,,,0,0,2.73525,51.10261,Allaertshuizenstraat
+BR-BE-005534,,BE258,Koksijde,,,,,,,,,,,,,,0,0,2.74678,51.12142,Pelikaanstraat
+BR-BE-005535,Zeltebrug,BE258,Koksijde,N39; N355,waterway,,,,,,3,3,,2021,15.0,,3,0,2.74604,51.12061,Kinderlaan; Veurnekeiweg; Veurnevaartstraat
+BR-BE-005536,Florizoonebrug,BE258,Koksijde,,waterway,,,,,,,,,,3.5,,1,0,2.69976,51.10518,
+BR-BE-005537,,BE258,Koksijde,,,,,,,,,,,,15.0,,1,0,2.7058,51.10731,Hof ter Hillestraat
+BR-BE-005538,,BE258,De Panne,A18,,,,,,,,,,,,,0,0,2.6268,51.06669,Cappoenstraat; Potelstwegel; Buizeleedstraat
+BR-BE-005539,,BE258,Nieuwpoort,,,,,,,,,,,,,,0,0,2.79263,51.10713,Hemmestraat
+BR-BE-005540,,BE258,Nieuwpoort,,,,,,,,,,,,3.5,,0,0,2.764,51.10826,Sint-Laurentiusstraat
+BR-BE-005541,Spoorwegbrug,BE258,Veurne,,waterway,,,,,,,,,,,,5,0,2.6676,51.07445,
+BR-BE-005542,,BE258,Koksijde,,,,,,,,,,,,,,0,0,2.73781,51.10098,Allaertshuizenstraat
+BR-BE-005543,,BE258,De Panne,,,,,,,,,,,,,,0,0,2.55988,51.07012,
+BR-BE-005544,,BE258,Veurne,,,,,,,,,,,,,,0,0,2.71112,51.06777,
+BR-BE-005545,,BE258,Veurne,,,,,,,,,,,,,,1,0,2.65599,51.071,Oude Duinkerkestraat
+BR-BE-005546,,BE258,Nieuwpoort,N367,,,,,,,,,,,,,4,1,2.80154,51.127,Brugsesteenweg
+BR-BE-005547,,BE258,Nieuwpoort,N356,,,,,,,,,,,,,0,0,2.7672,51.1248,Ramskapellestraat
+BR-BE-005548,,BE258,Nieuwpoort,,,,,,,,,,,,,,0,0,2.76741,51.12478,
+BR-BE-005549,,BE258,Nieuwpoort,,,,,,,,,,,,,,1,0,2.75157,51.12545,
+BR-BE-005550,,BE258,Veurne,N8; N8f,,,,,,,,,,,,,0,0,2.6653,51.05839,Europalaan
+BR-BE-005551,,BE258,Veurne,N8; N8f,,,,,,,,,,,,,0,0,2.66497,51.05879,Europalaan
+BR-BE-005552,,BE258,Nieuwpoort,,,,,,,,,,,,,,0,0,2.7685,51.13617,
+BR-BE-005553,,BE258,De Panne,,,,,,,,,,,,,,2,0,2.60445,51.07617,
+BR-BE-005554,,BE258,Veurne,N392,,,,,,,,,,,,,0,0,2.66875,51.07047,Vaartstraat; Rozebrugpad
+BR-BE-005555,dienstbrug sluis Veurne,BE258,Veurne,,waterway,,,,,,,,,,,,0,0,2.66809,51.07061,
+BR-BE-005556,,BE258,Veurne,,,,,,,,,,,,3.5,,10,0,2.66865,51.07723,
+BR-BE-005557,Voetgangersbrug over de IJzer,BE258,Poperinge,,waterway,,,,,,,,,,,,0,0,2.60753,50.91292,
+BR-BE-005558,Oerenbrug,BE258,Alveringem,,waterway,,,,,,,,,,,,0,0,2.71621,51.02458,
+BR-BE-005559,Zandfoortbrug,BE258,Alveringem,,waterway,,,,,,,,,,3.5,,4,0,2.72066,51.02052,
+BR-BE-005560,Oude Spoorwegbrug,BE258,Nieuwpoort,,waterway,,,,,,,,,,,,0,0,2.75465,51.12499,
+BR-BE-005561,Pelikaanbrug,BE258,Koksijde,,waterway,,,,,,,,,,,,0,0,2.74798,51.12136,
