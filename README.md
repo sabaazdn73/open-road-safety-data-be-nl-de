@@ -8,6 +8,14 @@ Version 2.0.2. Data as of 22 to 26 December 2026.
 
 **[Open the map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/)** | **[Get the data](guide/get-the-data.md)** | **[All tables](guide/tables.md)** | **[Which table for which question](guide/which-table.md)** | **[Read before you use a number](guide/before-you-use.md)**
 
+## Why it exists
+
+I compiled this dataset while preparing a doctoral research proposal for Hasselt University. For the United States a joined open dataset of crashes, road networks and traffic volumes exists: ML4RoadSafety (Nippani et al., NeurIPS 2023 Datasets and Benchmarks, arXiv:2311.00164). For Belgium, and for Flanders in particular, I found the sources only as separate files, with different formats, keys and languages. A search on 22 December 2026 showed no joined open dataset. This is not proof that none exists.
+
+I therefore joined the open sources that I could reach, added the Netherlands and Germany where the same kind of source is open, and publish the result. The aim is that a researcher can take the data of any place without repeating this work.
+
+The dataset contains records and joins in space. The data files hold no result of a safety analysis and no crash model. Some traffic volumes come from models; the field method tells it where the source does. A study made with the tables is in [analysis/](analysis/volume_and_crashes); its code, results and limits stand there.
+
 ## What is in it
 
 | Files | What is in them | From where |
@@ -71,14 +79,6 @@ Each folder of data/ holds one Parquet file per country, for example BE.parquet.
 <!-- end of the level -->
 
 The meaning of complete and right starts from the guide of the road safety agency of the United States (NHTSA) for the quality of traffic records ([report DOT HS 813 544](https://rosap.ntl.bts.gov/view/dot/78153), 2024, p. 16). That guide sets no fixed limits. The limits of 95% and 80% are a choice of this project, and the project made the tests itself: no outside party has checked them. A level holds for a kind of data and not for one record. [How each level was found, for whom the data are useful, and what was not tested](guide/data-level.md)
-
-## Why it exists
-
-I compiled this dataset while preparing a doctoral research proposal for Hasselt University. For the United States a joined open dataset of crashes, road networks and traffic volumes exists: ML4RoadSafety (Nippani et al., NeurIPS 2023 Datasets and Benchmarks, arXiv:2311.00164). For Belgium, and for Flanders in particular, I found the sources only as separate files, with different formats, keys and languages. A search on 22 December 2026 showed no joined open dataset. This is not proof that none exists.
-
-I therefore joined the open sources that I could reach, added the Netherlands and Germany where the same kind of source is open, and publish the result. The aim is that a researcher can take the data of any place without repeating this work.
-
-The dataset contains records and joins in space. The data files hold no result of a safety analysis and no crash model. Some traffic volumes come from models; the field method tells it where the source does. A study made with the tables is in [analysis/](analysis/volume_and_crashes); its code, results and limits stand there.
 
 ## Public data that you have to fetch yourself
 
