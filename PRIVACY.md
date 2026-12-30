@@ -1,6 +1,6 @@
 # Privacy policy
 
-Version of 30 December 2026. It covers the plugin open-road-safety-data-be-nl-de from version 2.0.0.
+Version of 30 December 2026. It covers the plugin open-road-safety-data-be-nl-de from version 2.1.0.
 
 ## What the plugin does with data
 
@@ -14,7 +14,7 @@ The conversation with Claude falls under the privacy terms of Anthropic.
 
 ## The records in the tables
 
-The tables hold public records of roads, bridges, works, traffic counts and numbers of crashes per place and year. They hold no record of a single crash, no names of persons involved in crashes and no number plates.
+The tables hold public records of roads, bridges, works, traffic counts and numbers of crashes per place, road and year. They hold no record of a single crash, no names of persons involved in crashes and no number plates.
 
 ## How long data are kept
 

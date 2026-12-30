@@ -1,8 +1,8 @@
 {
   "name": "open-road-safety-data-be-nl-de",
   "displayName": "Open Road Safety Data: BE, NL, DE",
-  "version": "2.0.0",
-  "description": "Look up open road data of Belgium, the Netherlands and Germany: injury crashes per region and year, traffic and crashes on sections of main roads, lists of bridges with their condition where it is open, and works and bridge closures in Flanders, with the holder and licence of each source.",
+  "version": "2.1.0",
+  "description": "Look up open road data of Belgium, the Netherlands and Germany: injury crashes per region and year, traffic and crashes on numbered roads, numbers of bridges and lists of bridges in poor condition, and road works and bridge closures in Flanders, with the holder and licence of each source.",
   "author": {
     "name": "Saba Azadegan",
     "url": "https://github.com/sabaazdn73"
