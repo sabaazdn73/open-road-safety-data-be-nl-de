@@ -19,7 +19,7 @@ The tables are an extract of version 2.0.2 of the public dataset [open-road-safe
 - It uses no network, needs no account and no key, and reads no file of yours.
 - It only reads. It changes nothing.
 
-## New in version 2.1.0
+## New in version 2.1
 
 - The tables are part of the plugin. Up to version 1.4.1 Claude read them from the dataset at GitHub.
 - The plugin holds an extract. The full lists of bridges, single sections of roads, single works, speed limits and lanes, single crashes, junctions, detours, cycle paths and signs are only in the [full dataset](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de).
@@ -30,7 +30,7 @@ The tables are an extract of version 2.0.2 of the public dataset [open-road-safe
 - A relation between a crash and a bridge, a road or a work is a relation in space and not a cause.
 - The countries register crashes and list bridges in different ways. The numbers are not made for a ranking of countries.
 - An empty cell means that there is no value. It does not mean zero.
-- The page [how good the data are](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/guide/data-level.md) gives a level for each kind of data.
+- The kinds of data differ in how complete and how exact they are. The repository of the dataset describes this for each kind.
 
 ## Privacy
 
@@ -38,6 +38,6 @@ The plugin collects, stores and sends no personal data. The full text is in [PRI
 
 ## Licence and contact
 
-The text of the plugin has the MIT licence. The data keep the terms of their sources. The table of sources in the skill names holder, title and licence, and the [list of sources](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/SOURCES.md) of the dataset gives the addresses.
+The text of the plugin has the MIT licence. The data keep the terms of their sources. The table of sources in the skill names holder, title, period and licence of each source.
 
 Errors and questions: [issues of the dataset](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/issues).
