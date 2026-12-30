@@ -1,0 +1,57 @@
+data,side,area,agree,of,percent,interval_low,interval_high,highest_year_percent,level,level_certain,measure,calculated_from
+crashes per year,complete,Belgium,36967,36968,100.0,100.0,100.0,100.0,high,yes,injury crashes against the total that Statbel published. Year with the lowest share of 2017 to 2025 (2025),compiled/official_totals.csv
+crashes per year,complete,Germany,256492,289672,88.5,88.4,88.7,92.4,medium,yes,injury crashes against the total of the Statistisches Bundesamt. In 2019 one state is not in the source. Year with the lowest share of 2019 to 2025 (2022),compiled/official_totals.csv
+"crashes per year, 2017 and 2018",complete,Germany,195229,302656,64.5,64.3,64.7,68.6,low,yes,injury crashes against the total of the Statistisches Bundesamt. In 2017 four states and in 2018 three states are not in the source. Year with the lowest share of 2017 to 2018 (2017),compiled/official_totals.csv
+crashes per year,complete,Netherlands,612,759,80.6,77.7,83.3,88.9,medium,no,persons killed registered in the source against the total of Statistics Netherlands. No total of injury crashes is published. Year with the lowest share of 2019 to 2025 (2025),compiled/official_totals.csv
+crashes per year,right,Belgium,164507,166063,99.1,99.0,99.1,,high,yes,"light noted with the crash against the height of the sun in that month and hour, where the sun is more than 6 degrees above or below the horizon during the whole hour in the whole month. March and October are left out, and twilight counts as a difference",crashes
+crashes per year,right,Germany,1386094,1395376,99.3,99.3,99.3,,high,yes,"light noted with the crash against the height of the sun in that month and hour, where the sun is more than 6 degrees above or below the horizon during the whole hour in the whole month. March and October are left out, and twilight counts as a difference",crashes
+crashes per year,right,Netherlands,62094,67726,91.7,91.5,91.9,,medium,yes,"injury crashes with a certain segment: inside or outside a built-up area as noted with the crash, against the road register of today on that segment","crashes, crash_segments, road_segments"
+road segment of a crash,complete,Netherlands,73918,210260,35.2,35.0,35.4,,low,yes,injury crashes with one certain segment (field certain),"crashes, crash_segments"
+road segment of a crash,complete,Belgium,103509,326515,31.7,31.5,31.9,,low,yes,injury crashes with one certain segment (field certain),"crashes, crash_segments"
+road segment of a crash,right,Flanders,73956,81755,90.5,90.3,90.7,,medium,yes,"kind of road in the police record against the manager of the segment, crashes with a certain segment. motorway: 99.9%, municipal road: 96.2%, regional road: 78.1%","crashes, crash_segments, road_segments"
+"yearly volumes, motorways",complete,Flanders,871,903,96.5,95.0,97.5,99.4,high,yes,sections with a volume of the year. Year with the lowest share of 2017 to 2025 (2017). All years together: 98.2%,"road_sections, road_section_years"
+"yearly volumes, regional roads",complete,Flanders,0,6658,0.0,0.0,0.1,0.0,low,yes,sections with a volume of the year,"road_sections, road_section_years"
+"yearly volumes, motorways",complete,Netherlands,2300,2770,83.0,81.6,84.4,100.0,medium,yes,sections with a volume of the year. Year with the lowest share of 2017 to 2025 (2017). All years together: 88.6%,"road_sections, road_section_years"
+"yearly volumes, motorways, observed only",complete,Netherlands,1734,2770,62.6,60.8,64.4,66.3,low,yes,"sections with an observed volume of the year. The other volumes are modelled, corrected or derived by the road manager (field method). Year with the lowest share of 2017 to 2025 (2024). All years together: 64.1%","road_sections, road_section_years"
+"yearly volumes, provincial roads",complete,Netherlands,361,1156,31.2,28.6,34.0,89.5,low,yes,sections with a volume of the year. Year with the lowest share of 2017 to 2025 (2017). All years together: 52.9%,"road_sections, road_section_years"
+"yearly volumes, motorways",complete,Germany,780,1416,55.1,52.5,57.7,67.0,low,yes,"sections with a volume of the year, German sections with a permanent counter only. Year with the lowest share of 2017 to 2025 (2017). All years together: 60.0%","road_sections, road_section_years"
+"yearly volumes, federal roads",complete,Germany,634,913,69.4,66.4,72.3,84.2,low,yes,"sections with a volume of the year, German sections with a permanent counter only. Year with the lowest share of 2017 to 2025 (2025). All years together: 77.2%","road_sections, road_section_years"
+yearly volumes at the Dutch border,right,Germany,83,97,85.6,77.2,91.2,,medium,no,"yearly volume of both directions in the Dutch file and in that of the neighbour, on the same motorway at two places at most 3.5 km apart, within 10%. 7 motorways, 2012 to 2025, without the volumes marked as doubtful","traffic_per_year, count_sites"
+yearly volumes at the Dutch border,right,Flanders,39,41,95.1,83.9,98.7,,high,no,"yearly volume of both directions in the Dutch file and in that of the neighbour, on the same motorway at two places at most 3.5 km apart, within 10%. 4 motorways, 2013 to 2025, without the volumes marked as doubtful","traffic_per_year, count_sites"
+modelled traffic,complete,Belgium,390889,390889,100.0,100.0,100.0,,high,yes,links with a volume of one direction. The model gives one for every link,links
+modelled traffic,right,Belgium,1721,2173,79.2,77.4,80.9,,low,no,modelled volume within a factor of two of the counted one,compiled/modelled_traffic_against_counts.csv
+modelled traffic,complete,Netherlands,675706,675706,100.0,100.0,100.0,,high,yes,links with a volume of one direction. The model gives one for every link,links
+modelled traffic,right,Netherlands,3779,4987,75.8,74.6,76.9,,low,yes,modelled volume within a factor of two of the counted one,compiled/modelled_traffic_against_counts.csv
+modelled traffic,complete,Germany,3290486,3290486,100.0,100.0,100.0,,high,yes,links with a volume of one direction. The model gives one for every link,links
+modelled traffic,right,Germany,4429,6499,68.1,67.0,69.3,,low,yes,modelled volume within a factor of two of the counted one,compiled/modelled_traffic_against_counts.csv
+speed limits,complete,Flanders,532391,613459,86.8,86.7,86.9,,medium,yes,road segments with a speed limit,road_segments
+lanes,complete,Flanders,81447,613459,13.3,13.2,13.4,,low,yes,road segments with a number of lanes,road_segments
+"lanes, main roads",complete,Flanders,61237,66945,91.5,91.3,91.7,,medium,yes,segments of numbered roads with a number of lanes,road_segments
+speed limits,complete,Netherlands,1292471,1350803,95.7,95.6,95.7,,high,yes,"road segments with a speed limit, without paths",road_segments
+"lanes, main roads",complete,Netherlands,225857,261239,86.5,86.3,86.6,,medium,yes,"segments of motorways, expressways, regional and urban main roads with a number of lanes",road_segments
+speed limits,right,Flanders,20833,29453,70.7,70.2,71.2,,low,yes,"limit of the register equal to that of OpenStreetMap, on segments with a crash. Within 20 km/h: 96%","road_segments, links, crashes"
+speed limits,right,Netherlands,84192,93488,90.1,89.9,90.2,,medium,yes,"limit of the register equal to that of OpenStreetMap, on segments with a crash. Within 20 km/h: 97%","road_segments, links, crashes"
+"speed limits, police record of 2025",right,Netherlands,54338,62207,87.4,87.1,87.6,,medium,yes,limit that the police noted with a crash of 2025 equal to the limit of its segment in the register of December 2026 (max_speed or max_speed_lowest). For the crashes of 2018 it is 50.8% (DATA_QUALITY.md),"crashes, crash_segments, road_segments"
+"lanes, main roads",right,Netherlands,5579,6673,83.6,82.7,84.5,,medium,yes,number of lanes in two registers of the Dutch state roads,"FIELD_QUALITY.csv, road_segments, lanes"
+bridges,complete,Flanders,3025,3343,90.5,89.4,91.4,,medium,yes,"links marked as a bridge in the road network of the traffic model with a bridge of this dataset within 100 m, all classes of road","links, clusters/bridges"
+bridges on motorways,complete,Flanders,658,709,92.8,90.7,94.5,,medium,yes,"the same, motorways only","links, clusters/bridges"
+condition of bridges,complete,Belgium,568,5738,9.9,9.2,10.7,,low,yes,bridges with a condition mark or class of their owner,clusters/bridges
+bridges,complete,Netherlands,6669,15477,43.1,42.3,43.9,,low,yes,"links marked as a bridge in the road network of the traffic model with a bridge of this dataset within 100 m, all classes of road","links, clusters/bridges"
+bridges on motorways,complete,Netherlands,2400,2671,89.9,88.7,90.9,,medium,yes,"the same, motorways only","links, clusters/bridges"
+condition of bridges,complete,Netherlands,0,7151,0.0,0.0,0.1,,low,yes,bridges with a condition mark or class of their owner,clusters/bridges
+bridges,complete,Germany,36014,82576,43.6,43.3,44.0,,low,yes,"links marked as a bridge in the road network of the traffic model with a bridge of this dataset within 100 m, all classes of road","links, clusters/bridges"
+bridges on motorways,complete,Germany,13502,14372,93.9,93.5,94.3,,medium,yes,"the same, motorways only","links, clusters/bridges"
+condition of bridges,complete,Germany,39937,41509,96.2,96.0,96.4,,high,yes,bridges with a condition mark or class of their owner,clusters/bridges
+bridges,right,Flanders,72,74,97.3,90.7,99.3,,high,no,records of two registers joined to one bridge that lie at the right road,methods/result_linking_belgium.csv
+bridges,right,Netherlands,123,129,95.3,90.2,97.9,,high,no,records of two registers joined to one bridge that belong to the right structure. To the right complex of structures: 133 of 134,methods/result_linking_outlines.csv
+kind of works,right,Flanders,6022,6490,92.8,92.1,93.4,,medium,yes,"class read from the words against the type that the agency gave, records of the Agency for Roads and Traffic whose words name a class (45% of 14,311)",methods/result_classification.csv
+kind of works,complete,Belgium,48386,752876,6.4,6.4,6.5,,low,yes,records of works that say what is built,works
+"kind of works, road agency",complete,Flanders,47018,49624,94.7,94.5,94.9,,medium,yes,"the same, records of the Agency for Roads and Traffic only",works
+closures,right,Flanders,317,790,40.1,36.8,43.6,,low,yes,"class of the closure in two registers for the same request, period and place","METHODS.md, section 7"
+closures on motorways,right,Flanders,191,743,25.7,22.7,29.0,,low,yes,months registered as closed in which less than 80% of the usual traffic was counted,"LIMITS.md, works"
+type of surface,complete,Flanders,23130,23236,99.5,99.4,99.6,,high,yes,"sections with a type of surface. Roads of the Agency for Roads and Traffic, archive of 2019",pavement_surface
+date of laying,complete,Flanders,47,23236,0.2,0.2,0.3,,low,yes,sections with the date on which the surface was laid,pavement_surface
+type of surface,complete,Netherlands,143933,189210,76.1,75.9,76.3,,low,yes,sections with a type of surface. Of the area in m2: 94.9%. State roads and the provinces of Utrecht and Zuid-Holland,pavement_surface
+date of laying,complete,Netherlands,105208,189210,55.6,55.4,55.8,,low,yes,sections with the date on which the surface was laid,pavement_surface
+"files, keys",right,all,18163161,18163161,100.0,,,,high,yes,rows whose key occurs once,compiled/data_quality.csv
+"files, relations",right,all,34868061,34909733,99.9,,,,high,yes,references to another table that find their row. 5 relations miss more than 5% (7% to 20%),compiled/data_quality.csv

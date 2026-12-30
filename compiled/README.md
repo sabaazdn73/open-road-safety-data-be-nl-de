@@ -8,6 +8,7 @@ Small files that were read from documents one by one, or that sum up the large t
 | [crashes_per_year.csv](crashes_per_year.csv) | Crashes per country, year and severity, with what is missing | code/crash_totals.py | Series over the years, and totals over the same area in all years |
 | [official_totals.csv](official_totals.csv) | The crashes beside the totals that the statistical offices publish. For the Netherlands: the persons killed that the police registered, as the holder of the source publishes them, because this dataset holds crashes and not persons killed | code/official_totals.py | To judge how complete the crash tables are |
 | [data_quality.csv](data_quality.csv) | The measured quality per element, table and country, behind DATA_QUALITY.md | code/quality_report.py | To judge a table before it is used |
+| [data_level.csv](data_level.csv) | How complete and how right each kind of data is, with the level that follows, behind [guide/data-level.md](../guide/data-level.md) | code/data_level.py | To see at a glance what a kind of data can be used for |
 | [attribute_dates.csv](attribute_dates.csv) | The date to which each field of road_segments, road_sections, road_section_years and road_junctions holds, per country | code/dates_coverage.py | To see whether two fields of a road are of the same time |
 | [coverage.csv](coverage.csv) | How full the main variables of crashes, traffic and roads are, per region and year | code/dates_coverage.py | To choose regions and years before an analysis |
 | [series_breaks.csv](series_breaks.csv) | Places where a source, a method or a class changes inside a series | written one by one, each size counted from the tables | To read before a comparison of years |
@@ -23,6 +24,8 @@ Small files that were read from documents one by one, or that sum up the large t
 **tables_overview.csv**: theme; table; country; rows; first_year and last_year of the records; time (what the year means); one_row_is; file.
 
 **data_quality.csv**: element (of ISO 19157); measure; table; country; count (rows or cells with this result); of (rows or cells tested); percent; note.
+
+**data_level.csv**: data (kind of data); side (complete or right); area; agree (records that are there, or that agree); of (records tested); percent; interval_low and interval_high (95% interval, Wilson); highest_year_percent (where the row holds the lowest year of a series); level (high from 95%, medium from 80%, low below); level_certain (no where the interval reaches into another level); measure; calculated_from.
 
 **attribute_dates.csv**: table; country; area (part of the country, empty for the whole of it); field; from_date and to_date (the day or the period to which the values hold); kind_of_date (reference date given by the source, day on which the service was read, year of the row, sum over the years, date in the field itself, made from other fields, or not stated by the source); source.
 
