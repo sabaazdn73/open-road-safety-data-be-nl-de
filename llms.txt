@@ -25,6 +25,7 @@
 - [DATA_DICTIONARY.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_DICTIONARY.md): meaning of every field, share of filled cells per country
 - [code_lists.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/code_lists.csv): every value of the classes with its meaning and number of rows
 - [STRUCTURE.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/STRUCTURE.md): tables, clusters, regions and road numbers
+- [How good the data are](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/guide/data-level.md): a level for each kind of data, with the test behind it ([compiled/data_level.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/compiled/data_level.csv))
 - [DATA_QUALITY.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/DATA_QUALITY.md): measured completeness, consistency and accuracy
 - [compiled/tables_overview.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/compiled/tables_overview.csv): rows, first and last year of each table and country
 - [CATALOGUE.csv](https://raw.githubusercontent.com/sabaazdn73/open-road-safety-data-be-nl-de/main/CATALOGUE.csv): sources, holders, periods, licences, addresses

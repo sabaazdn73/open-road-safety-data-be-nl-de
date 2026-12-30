@@ -1,5 +1,14 @@
 # Changes
 
+## After 2.0.2, 30 December 2026
+
+Documents only. No table and no field changes, so the version stays 2.0.2.
+
+- The start page begins with a table of the files: what is in them and from where they come.
+- The start page also shows how complete and how right each kind of data is, in three levels. [guide/data-level.md](guide/data-level.md) gives the rule, the test behind each level and what was not tested.
+- New: code/data_level.py, which calculates the levels from the published files, and compiled/data_level.csv with one row per measure. Some of its rows rest on results that were already in the repository. Some tests are new, for example the yearly traffic volumes of two countries at their border.
+- LIMITS.md names the new test at the borders.
+
 ## 2.0.2, 28 December 2026
 
 This version corrects traffic volumes of the Flemish motorways that do not fit the stretch beside them for a year or more and were marked as plausible, and errors that were found when all tables were compared with the files of the sources once more. It adds no source, and no table or field is removed. Some codes of Dutch bridges are new.
