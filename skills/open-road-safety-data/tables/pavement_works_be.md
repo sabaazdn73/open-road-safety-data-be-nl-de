@@ -1,4 +1,4 @@
-# Pavement works that started from 2023, road agency of Flanders
+# Pavement works that started from 2023, road agency of Flanders, province of Limburg (BE22); two rows lie just outside it
 
 road|municipality|works_class|start|end|days|full_carriageway_closed
 ---|---|---|---|---|---|---
