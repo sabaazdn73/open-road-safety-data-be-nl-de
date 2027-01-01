@@ -25,7 +25,7 @@ def root(i):
     while par[i] != i: par[i] = par[par[i]]; i = par[i]
     return i
 anc = np.arange(n)      # the one record of each group that keeps the relation 'own record'
-APART = {'NL-FIS33559', 'NL-FIS62763177', 'NL-K2102340977'}      # Muntingbrug and Mienscheerbrug: bridges of another road beside the Julianabrug (N7) and the Lettelberterdiepbrug (A7), read by eye on 28 December 2026
+APART = {'NL-FIS33559', 'NL-FIS62763177', 'NL-K2102340977'}      # Muntingbrug and Mienscheerbrug: bridges of another road beside the Julianabrug (N7) and the Lettelberterdiepbrug (A7), read one by one on 28 December 2026
 def join(i, j, r, d):      # puts record i in the group of record j. The rule and its distance go to the record that was still on its own
     if (b.bridge_id[i] in APART) != (b.bridge_id[j] in APART): return
     a, z = root(i), root(j)
@@ -158,7 +158,7 @@ if len(ok):
         def lap(p, q):      # overlap of two outlines along the axis of the larger one, as a share of the length of the smaller one
             p, q = (p, q) if p.area >= q.area else (q, p); v = np.radians(az(p)); s, t = (shapely.get_coordinates(k) @ [np.cos(v), np.sin(v)] for k in (p, q)); return max(0, min(s.max(), t.max()) - max(s.min(), t.min())) / max(np.ptp(t), .01)
         A_ = {k: az(G[k]) for k in set(i) | set(j)}; S_ = [set('; '.join(x for x in v if isinstance(x, str)).split('; ')) - {''} for v in zip(b.roads_at_bridge[ok].map(lambda r_: '; '.join(r_.split('; ')[:3]) if isinstance(r_, str) else r_), b.road_numbers[ok])]; w_ = np.array([(bool(S_[x] & S_[y]) or shapely.distance(G[x], G[y]) <= .1 and lap(G[x], G[y]) <= .3) and min(abs(A_[x] - A_[y]), 180 - abs(A_[x] - A_[y])) <= 20 for x, y in zip(i, j)], bool)
-    if cc == 'BE': w_ = w_ & ~((cid[u[ok[i]]] == 'BR-BE-000713') & (cid[u[ok[j]]] == 'BR-BE-000714') | (cid[u[ok[i]]] == 'BR-BE-000714') & (cid[u[ok[j]]] == 'BR-BE-000713'))      # left apart: they share a street since the register was completed, but nobody has looked at this group on a drawing, as was done for the 99 others
+    if cc == 'BE': w_ = w_ & ~((cid[u[ok[i]]] == 'BR-BE-000713') & (cid[u[ok[j]]] == 'BR-BE-000714') | (cid[u[ok[i]]] == 'BR-BE-000714') & (cid[u[ok[j]]] == 'BR-BE-000713'))      # left apart: they share a street since the register was completed, but this group was not read on a drawing, as the 99 others were
     group(u[ok[i[w_]]], u[ok[j[w_]]])
 if cc == 'DE':
     q = pd.DataFrame(dict(k=b.group_key, u=u))[(src == 'bast_bridges') & b.position_doubtful.isna().values].drop_duplicates().sort_values('u'); q['f'] = q.groupby('k').u.transform('first'); group(q.u, q.f)

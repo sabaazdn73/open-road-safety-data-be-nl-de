@@ -74,7 +74,7 @@ def between(p, a, b, lines):
     if a in s: open(p, 'w', encoding='utf-8').write(s[:s.index(a)] + a + '\n' + '\n'.join(lines) + '\n' + s[s.index(b):]); print(os.path.relpath(p, OUT), 'written')
 between(OUT + 'guide/tables.md', '<!-- tables: written by code/overview.py -->', '<!-- end of the tables -->', L)
 # the short table of the start page
-SHORT = [('Injury crashes', 'crashes'), ('Sections of main roads with their crashes per year', 'road_sections'), ('Junctions with their crashes', 'road_junctions'), ('Road segments', 'road_segments'), ('Traffic volumes: places and years', 'traffic_per_year'), ('Bridges', 'clusters/bridges'), ('Works, events and closures', 'works'), ('Pavement sections', 'pavement_surface')]
+SHORT = [('Injury crashes', 'crashes'), ('Sections of main roads with their crashes per year', 'road_sections'), ('Junctions with their crashes', 'road_junctions'), ('Road segments', 'road_segments'), ('Traffic volumes: places and years', 'traffic_per_year'), ('Bridges and other structures', 'clusters/bridges'), ('Works, events and closures', 'works'), ('Pavement sections', 'pavement_surface')]
 q = d.set_index(['table', 'country']).rows; H = ['| | Belgium | Netherlands | Germany |', '|---|---|---|---|']
 for name, x in SHORT: H.append(f'| {name} | ' + ' | '.join(f(m[c] if x == 'crashes' else q.get((x, c))) for c in ('BE', 'NL', 'DE')) + ' |')
 y = d[d.table == 'crashes'].set_index('country'); H.append('| Years of the crashes | ' + ' | '.join(f'{y.first_year[c]} to {y.last_year[c]}' for c in ('BE', 'NL', 'DE')) + ' |')
