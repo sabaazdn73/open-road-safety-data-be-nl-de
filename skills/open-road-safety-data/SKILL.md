@@ -6,7 +6,7 @@ license: MIT. The data keep the terms of their sources.
 
 # Open road safety data: Belgium, the Netherlands, Germany
 
-This skill holds Markdown tables in the folder "tables" beside this text. They are an extract of version 2.0.2 of the open dataset "Open road safety data for Belgium, the Netherlands and Germany" by Saba Azadegan. Everything needed for an answer is in these files. The skill uses no network.
+This skill holds Markdown tables in the folder "tables" beside this text. They are an extract of version 2.0.2 of the open dataset "Open road safety data for Belgium, the Netherlands and Germany". The skill uses no network.
 
 ## Order of work
 
@@ -32,7 +32,7 @@ The endings be, nl and de stand for Belgium, the Netherlands and Germany.
 | Bridges of Rijkswaterstaat with a restriction in the Netherlands | bridges_restricted_nl |
 | Fifteen bridges in Flanders with a dated or announced closure or restriction | bridge_closures_be |
 | Number of periods for which the road agency of Flanders reserved a whole carriageway, per road and year of the start | works_full_carriageway_be |
-| Pavement works of the road agency of Flanders that started from 2023 | pavement_works_be |
+| Pavement works of the road agency of Flanders in the province of Limburg (BE22) that started from 2023 | pavement_works_be |
 | Official lists of dangerous points of 2025 in Flanders | dangerous_points_2025_be |
 
 Roads are written as on the signs in Belgium (N80, A13, R4; European numbers are not used: the E313 is the A13) and Germany (A45, B1). For the Netherlands the number stands alone: 2 for the A2, 207 for the N207.
