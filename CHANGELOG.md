@@ -1,5 +1,17 @@
 # Changes
 
+## After 2.0.2, 1 January 2027
+
+Documents only. No table and no field changes, so the version stays 2.0.2. The points were found when the files were compared with their documents once more.
+
+- DATA_DICTIONARY.md, datapackage.json, FIELD_QUALITY.csv and code/meanings.tsv: structure_code and owner of the Belgian bridges are filled for 66 records of two lists, not for 93 of three.
+- LIMITS.md: 25 rows at 10 places of Belgium lie below a tenth of the median year of their place, not 16 rows. New points: the hours of the AWV loops of 2014 to 2016; the separator in three fields of pavement_works; a value that stands twice in four cells of safety_measures; the field parts of one German section.
+- README.md: the row of clusters/bridges is named bridges and other structures, because its numbers for the Netherlands and Germany hold tunnels, underpasses, wildlife crossings and other structures too. code/overview.py writes this name.
+- docs/index.html: the text About gives the bridges of version 2.0.2 (53,626) and the counting places (about 30,000; count_sites has 34,871 rows, and some places have more than one row), and says which crashes count as having a location.
+- Three documents that describe the skill and the plugin branch: the size and the content of the plugin branch as they are (0.5 MB, 24 tables, no network). The skill folder of the branch main is another form of the skill.
+- analysis/volume_and_crashes/README.md: the years per country; 592 rows are 530 roads, and 231 rows with an own exponent are 222 roads; seven variants of the Belgian value on the same road hold zero, not four; 2.15% in place of 2.1%; pyproj in the list of packages; the rule behind the intervals of the figure. Two sentences say less than before. No number of the study changes.
+- FIELD_QUALITY.csv, code/add_condition.py and code/clusters_bridges.py: the words for how lists were read.
+
 ## After 2.0.2, 30 December 2026
 
 Documents only. No table and no field changes, so the version stays 2.0.2.

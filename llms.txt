@@ -40,7 +40,7 @@
 - [CHECKS.md](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/CHECKS.md): checks of the files
 - [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md): read-only tools for an assistant (find_bridges, get_bridge, near, crash_counts, find_works, traffic_counts, road_attributes, region_profile, sources, sql), run on your own computer
 - [Skill](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/skill/open-road-safety-data/SKILL.md): a folder for agents that load skills, with a script that fetches and queries single files
-- [Plugin for Claude](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin): the skill as text only, 0.1 MB, listed in the plugin directory of Claude as Open Road Safety Data: BE, NL, DE; also for other agents that load skills
+- [Plugin for Claude](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin): the skill as text only, 0.5 MB with 24 tables, listed in the plugin directory of Claude as Open Road Safety Data: BE, NL, DE; also for other agents that load skills
 - [Set-up for Claude, Codex, Gemini CLI, Cursor, GitHub Copilot and others](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/AGENT_SETUP.md)
 - [code/](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/code): download.py, extract.py, and the scripts that made the files
 

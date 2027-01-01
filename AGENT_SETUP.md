@@ -22,7 +22,7 @@ A chat that cannot open web addresses can read a file that you attach: take the 
 
 ## 2. As a skill
 
-The branch [claude-plugin](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin) holds the skill in 0.1 MB: instructions, the list of the tables, the fields and the sources. It is text only and works with any agent that follows the open format of skills. The same branch is the plugin that is listed in the plugin directory of Claude since 24 December 2026:
+The branch [claude-plugin](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin) holds the skill in 0.5 MB: instructions and 24 tables, an extract of version 2.0.2, with the fields and the sources. It is text only, uses no network and works with any agent that follows the open format of skills. The same branch is the plugin that is listed in the plugin directory of Claude since 24 December 2026:
 
 <img src="docs/claude-directory.png" alt="Page of the plugin Open Road Safety Data: BE, NL, DE in the directory of Claude: published, listed in Claude Code, Cowork and the Claude apps" width="700">
 
@@ -41,7 +41,7 @@ mkdir -p ~/.agents/skills
 cp -r road-skill/skills/open-road-safety-data ~/.agents/skills/
 ```
 
-The folder [skill/open-road-safety-data](skill/open-road-safety-data) of the branch main has the same skill with a command-line script instead of code to copy.
+The folder [skill/open-road-safety-data](skill/open-road-safety-data) of the branch main has another form of the skill, which reads the files of the dataset with a command-line script.
 
 ## 3. As an MCP server
 

@@ -168,7 +168,7 @@
      {
       "name": "owner",
       "type": "string",
-      "description": "Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 93 records of three lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office",
+      "description": "Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 66 records of two lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office",
       "filled": 0.01,
       "stored": "string"
      },
@@ -481,7 +481,7 @@
      {
       "name": "structure_code",
       "type": "string",
-      "description": "Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (93 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer)",
+      "description": "Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (66 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer)",
       "filled": 0.01,
       "stored": "string"
      },
@@ -1171,7 +1171,7 @@
      {
       "name": "owner",
       "type": "string",
-      "description": "Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 93 records of three lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office",
+      "description": "Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 66 records of two lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office",
       "filled": 0.597,
       "stored": "string"
      },
@@ -1481,7 +1481,7 @@
      {
       "name": "structure_code",
       "type": "string",
-      "description": "Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (93 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer)",
+      "description": "Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (66 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer)",
       "filled": 0.566,
       "stored": "string"
      },
@@ -2164,7 +2164,7 @@
      {
       "name": "owner",
       "type": "string",
-      "description": "Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 93 records of three lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office",
+      "description": "Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 66 records of two lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office",
       "filled": 0,
       "stored": "string"
      },
@@ -2475,7 +2475,7 @@
      {
       "name": "structure_code",
       "type": "string",
-      "description": "Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (93 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer)",
+      "description": "Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (66 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer)",
       "filled": 0.968,
       "stored": "string"
      },

@@ -49,7 +49,7 @@ Each folder of data/ holds one Parquet file per country, for example BE.parquet.
 | Junctions with their crashes | 239,517 | 474,446 | none |
 | Road segments | 645,288 | 1,676,590 | none |
 | Traffic volumes: places and years | 39,204 | 128,223 | 43,490 |
-| Bridges | 5,738 | 7,151 | 41,509 |
+| Bridges and other structures | 5,738 | 7,151 | 41,509 |
 | Works, events and closures | 752,876 | 9,231 | none |
 | Pavement sections | 23,236 | 189,210 | none |
 | Years of the crashes | 2017 to 2025 | 2016 to 2025 | 2017 to 2025 |

@@ -23,7 +23,7 @@ One row per record of a source: a bridge, a part of a bridge or another structur
 | road_numbers | Flanders: numbers of regional roads and motorways that meet the outline |  | 34% | 0% | 0% |
 | road_class | Class of the main road | class | 69% | 0% | 0% |
 | road_manager | Manager of the main road |  | 82% | 0% | 0% |
-| owner | Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 93 records of three lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office |  | 1% | 60% | 0% |
+| owner | Owner, only where the source tells it in words or by a clear code. Belgium: Agentschap Wegen en Verkeer or De Vlaamse Waterweg, for the 66 records of two lists. Netherlands: Rijkswaterstaat, municipality, province or water authority. Germany: empty, because the source names only the office that keeps the file, see file_office |  | 1% | 60% | 0% |
 | design | Structural type, source language. Germany: text of the older layer of BASt, or of the csv file of March 2026 where the older layer has none or names another type (352 parts) |  | 0% | 0% | 97% |
 | material | Main material | class | 0% | 0% | 97% |
 | year_built | Year of construction | year | 0% | 51% | 97% |
@@ -46,7 +46,7 @@ One row per record of a source: a bridge, a part of a bridge or another structur
 | group_key | Structures with the same value are parts of one bridge (Germany: structure number) |  | 86% | 0% | 97% |
 | lon | Longitude, WGS 84 | degree (WGS 84) | 100% | 100% | 99% |
 | lat | Latitude, WGS 84 | degree (WGS 84) | 100% | 100% | 99% |
-| structure_code | Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (93 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer) |  | 1% | 57% | 97% |
+| structure_code | Code of the structure at its owner. Belgium: number of the structure in the lists of the Flemish administration (66 records), the key to bridge_condition. Netherlands: code of Rijkswaterstaat (map sheet, complex, object), the same in KernGIS and in the state of the infrastructure; the first seven characters name the complex. Germany: structure number (Bauwerksnummer) |  | 1% | 57% | 97% |
 | load_index_source | Germany: the text of the source in the field of the Traglastindex. Beside I to V it has kZN (1,700 parts), GR (807), * (376) and >GR (89). The sign - of the source (about 1,470 parts) is left empty. The files do not explain these codes. GR stands mostly at foot and cycle bridges | class | 0% | 0% | 94% |
 | runs_beside | Germany: road that runs beside the structure. The source marks it with the prefix E, so the structure does not carry it |  | 0% | 0% | 3% |
 | movable | yes when the source describes a movable bridge, no when it describes a fixed one. Empty when the source does not say. It keeps this property for rail, foot and cycle bridges | class | 13% | 41% | 3% |
